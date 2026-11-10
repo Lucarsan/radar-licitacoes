@@ -26,24 +26,35 @@ def _ts(s):
     return datetime.fromisoformat(s) if s else None
 
 
-def listar(ini: date, fim: date, modo: str):
-    """Contratações do CE publicadas (modo='publicacao') ou atualizadas (modo='atualizacao') no período."""
-    out = []
+def janelas(ini: date, fim: date, dias=14):
     d = ini
     while d <= fim:
-        ate = min(d + timedelta(days=14), fim)
+        ate = min(d + timedelta(days=dias), fim)
+        yield d, ate
+        d = ate + timedelta(days=1)
+
+
+def listar(ini: date, fim: date, modo: str):
+    """Contratações do CE publicadas (modo='publicacao') ou atualizadas (modo='atualizacao') no período.
+    Uma página que falha é pulada (com aviso) em vez de derrubar a rodada."""
+    out = []
+    for d, ate in janelas(ini, fim):
         for mod in MODALIDADES:
-            p = 1
-            while True:
-                j = pncp.get(f"{pncp.BASE}/consulta/v1/contratacoes/{modo}?dataInicial={d:%Y%m%d}&dataFinal={ate:%Y%m%d}"
-                             f"&codigoModalidadeContratacao={mod}&uf=CE&pagina={p}&tamanhoPagina=50")
+            p, total = 1, 1
+            while p <= total:
+                url = (f"{pncp.BASE}/consulta/v1/contratacoes/{modo}?dataInicial={d:%Y%m%d}&dataFinal={ate:%Y%m%d}"
+                       f"&codigoModalidadeContratacao={mod}&uf=CE&pagina={p}&tamanhoPagina=50")
+                try:
+                    j = pncp.get(url, tentativas=6)
+                except Exception as ex:
+                    print(f"  aviso: página pulada ({d:%d/%m}-{ate:%d/%m}, modalidade {mod}, página {p}): {ex}")
+                    p += 1
+                    continue
                 if not j or not j.get("data"):
                     break
                 out += j["data"]
-                if p >= (j.get("totalPaginas") or 1):
-                    break
+                total = j.get("totalPaginas") or 1
                 p += 1
-        d = ate + timedelta(days=1)
     vistos, unicos = set(), []
     for c in out:
         if c["numeroControlePNCP"] not in vistos:
@@ -177,13 +188,21 @@ def rodar(dias=None, limite_tempo=None):
     db.preparar(conn)
     hoje = date.today()
     primeira = conn.execute("SELECT count(*) FROM precos_lidos").fetchone()[0] == 0
+    inicio = time.time()
+    novos = 0
     if dias or primeira:
         dias = dias or 120
-        print(f"Carga do histórico: publicadas nos últimos {dias} dias")
-        compras = listar(hoje - timedelta(days=dias), hoje, "publicacao")
+        print(f"Carga do histórico: publicadas nos últimos {dias} dias, 15 dias por vez (da mais recente para a mais antiga)")
+        for d, ate in reversed(list(janelas(hoje - timedelta(days=dias), hoje))):
+            resta = limite_tempo - (time.time() - inicio) if limite_tempo else None
+            if resta is not None and resta <= 0:
+                print("limite de tempo; o resto entra na próxima rodada")
+                break
+            print(f"Janela {d:%d/%m} a {ate:%d/%m}")
+            novos += coletar(conn, listar(d, ate, "publicacao"), resta)
+            recalcular_refs(conn)
     else:
-        compras = listar(hoje - timedelta(days=3), hoje, "atualizacao")
-    novos = coletar(conn, compras, limite_tempo)
+        novos = coletar(conn, listar(hoje - timedelta(days=3), hoje, "atualizacao"), limite_tempo)
     n_refs = recalcular_refs(conn)
     n_m = match.recalcular(conn, db.cfg(conn))
     conn.commit()

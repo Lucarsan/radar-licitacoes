@@ -2,7 +2,7 @@ name: Preço vencedor
 
 on:
   schedule:
-    - cron: "30 5 * * *"   # 02:30 em Fortaleza
+    - cron: "47 5 * * *"   # 02:47 em Fortaleza (fora do pico do GitHub)
   workflow_dispatch:
     inputs:
       dias:

@@ -40,19 +40,19 @@
 
 <div class="panel stats">
   <div><b>{{ ops|length }}</b><span class="muted small">{{ 'licitações abertas' if todas else ('licitações com item que dá margem' if itens == 'margem' else 'licitações com item que você tem preço') }}</span></div>
-  <div><b>{{ brl(ops|sum(attribute='lucro'), 0) }}</b><span class="muted small">lucro somado no preço vencedor</span></div>
+  <div><b>{{ brl(ops|sum(attribute='lucro'), 0) }}</b><span class="muted small">lucro somado no preço histórico vencedor</span></div>
   <div><b>{{ cfg.margem_min_pct|round|int }}%</b><span class="muted small">margem mínima · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%</span></div>
 </div>
 
 <details class="panel">
   <summary>Como ler os números</summary>
   <div class="legend">
-    <div><b>Preço vencedor</b>: preço unitário que costuma ganhar este item no Ceará (mediana dos resultados homologados no PNCP, atualizada toda noite). Nunca passa do valor do órgão. Quando aparece <span style="color:var(--warn)">estimado</span>, ainda não há histórico e usamos o valor do órgão −{{ cfg.desconto_sem_historico_pct|round|int }}%.</div>
-    <div><b>Custo de compra</b>: preço do fornecedor × quantidade. Só o produto.</div>
-    <div><b>Custo final</b>: compra + frete ({{ cfg.frete_pct|round(1) }}% sobre a compra) + impostos e taxas ({{ (cfg.imposto_pct + cfg.taxas_pct)|round(1) }}% sobre a venda), vendendo no preço vencedor.</div>
-    <div><b>Margem</b>: quanto sobra do preço vencedor depois do custo final. <span class="badge b-ok">verde</span> passa da margem mínima de {{ cfg.margem_min_pct|round|int }}%, <span class="badge b-warn">laranja</span> positiva mas abaixo dela, <span class="badge b-bad">vermelho</span> prejuízo.</div>
-    <div><b>Lance mínimo</b>: o menor preço unitário que ainda deixa {{ cfg.margem_min_pct|round|int }}% de margem. Na disputa, não desça abaixo dele.</div>
-    <div><b>Lucro</b>: vendendo toda a quantidade no preço vencedor. Em registro de preços a quantidade é o máximo; o órgão pode comprar menos.</div>
+    <div><b>Órgão quer pagar</b>: valor unitário estimado pelo órgão, que é o teto da disputa. Embaixo, o total.</div>
+    <div><b>Custo dos itens</b>: preço do fornecedor × quantidade. Só o produto.</div>
+    <div><b>Custo final</b>: custo dos itens + frete ({{ cfg.frete_pct|round(1) }}% sobre a compra) + impostos e taxas ({{ (cfg.imposto_pct + cfg.taxas_pct)|round(1) }}% sobre a venda, no preço histórico vencedor).</div>
+    <div><b>Preço histórico vencedor</b>: preço unitário que costuma ganhar este item no Ceará (mediana dos resultados homologados no PNCP, atualizada toda noite), limitado ao teto do órgão. <span style="color:var(--warn)">Estimado</span> = ainda sem histórico; usa o valor do órgão −{{ cfg.desconto_sem_historico_pct|round|int }}%.</div>
+    <div><b>Lucro no preço histórico</b>: preço histórico vencedor × quantidade − custo final. A cor mostra a margem: <span class="badge b-ok">verde</span> passa de {{ cfg.margem_min_pct|round|int }}%, <span class="badge b-warn">laranja</span> positiva mas abaixo, <span class="badge b-bad">vermelho</span> prejuízo.</div>
+    <div><b>Lucro no lance mínimo</b>: o lucro se você precisar descer até o menor lance que ainda deixa {{ cfg.margem_min_pct|round|int }}% de margem. Embaixo, o valor desse lance por unidade; não desça abaixo dele.</div>
   </div>
 </details>
 
@@ -66,7 +66,7 @@
     {% if o.lucro %}
     <div style="text-align:right">
       <div class="lucro">{{ brl(o.lucro, 0) }}</div>
-      <div class="tiny muted">lucro no preço vencedor · custo final {{ brl(o.custo, 0) }}</div>
+      <div class="tiny muted">lucro no preço histórico · custo final {{ brl(o.custo, 0) }}</div>
     </div>
     {% endif %}
   </div>

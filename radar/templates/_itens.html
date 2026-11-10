@@ -1,42 +1,43 @@
-{# Tabela de itens com custos e margens. lista: dicts de ITEM_COLS. sel: dict item_numero -> participação (ou None) #}
-{% macro badge_margem(m, mm) -%}
-  {%- if m is none -%}<span class="muted">—</span>
-  {%- else -%}<span class="badge {{ 'b-ok' if m >= mm else ('b-warn' if m >= 0 else 'b-bad') }}">{{ pct(m) }}</span>{%- endif -%}
-{%- endmacro %}
-
+{# Tabela de itens. Colunas: Item | Qtd | Órgão quer pagar | Custo dos itens | Custo final | Preço histórico vencedor |
+   Lucro no preço histórico vencedor | Lucro no lance mínimo #}
 {% macro tabela(lista, cfg, mm, selecionavel=false, sel=none, limite=999) %}
 <div class="tbl"><table>
   <thead><tr>
     {% if selecionavel %}<th></th>{% endif %}
-    <th>Item</th><th class="r">Qtd</th>
-    <th class="r hide-m" title="Valor unitário estimado pelo órgão (teto)">Órgão paga</th>
-    <th class="r" title="Preço unitário que costuma vencer este item no Ceará">Preço vencedor</th>
-    <th class="r" title="Preço do fornecedor × quantidade, sem frete e impostos">Custo de compra</th>
-    <th class="r" title="Compra + frete + impostos e taxas, vendendo no preço vencedor">Custo final</th>
-    <th class="r" title="Menor preço unitário que ainda deixa a margem mínima">Lance mínimo</th>
-    <th class="r" title="Margem vendendo no preço vencedor">Margem</th>
-    <th class="r">Lucro</th>
+    <th>Item</th>
+    <th class="r">Qtd</th>
+    <th class="r" title="Valor unitário estimado pelo órgão (teto da disputa)">Órgão quer pagar</th>
+    <th class="r" title="Preço do fornecedor × quantidade">Custo dos itens</th>
+    <th class="r" title="Custo dos itens + frete + impostos e taxas, vendendo no preço histórico vencedor">Custo final</th>
+    <th class="r" title="Preço unitário que costuma vencer este item no Ceará">Preço histórico vencedor</th>
+    <th class="r" title="Vendendo toda a quantidade no preço histórico vencedor, menos o custo final">Lucro no preço histórico</th>
+    <th class="r" title="Vendendo no menor lance que ainda deixa a margem mínima">Lucro no lance mínimo</th>
   </tr></thead>
   <tbody>
   {% for m in lista[:limite] %}
     {% set q = (m.qtd or 0)|float %}
+    {% set pv = m.pv|float if m.pv is not none else none %}
+    {% set pmin = m.pmin|float if m.pmin is not none else none %}
     <tr class="{{ 'hit' if sel and sel.get(m.numero) }}">
       {% if selecionavel %}<td><input type="checkbox" name="item" value="{{ m.numero }}" {{ 'checked' if sel and sel.get(m.numero) }} aria-label="participar com o item {{ m.numero }}"></td>{% endif %}
       <td>{{ m.numero }}. <a href="/catalogo/item/{{ m.cat }}">{{ m.nome }}</a>
         {% if m.conf != 'alta' %}<span class="badge {{ 'b-bad' if m.conf == 'baixa' else 'b-warn' }}" title="{{ m.alerta or '' }}">conferir</span>{% endif %}
         <div class="tiny muted">{{ (m.un or '')|lower }}{% if m.forn %} · {{ m.forn }}{% endif %}</div></td>
       <td class="r">{{ num(m.qtd) }}</td>
-      <td class="r hide-m">{{ brl(m.pv) }}</td>
+      <td class="r">{{ brl(pv) }}<div class="tiny muted">{{ brl(pv * q, 0) if pv is not none else '' }}</div></td>
+      <td class="r"><b>{{ brl((m.custo|float) * q) }}</b><div class="tiny muted">{{ brl(m.custo) }} × {{ num(m.qtd) }}</div></td>
+      <td class="r">{% if m.cfinal is not none %}<b>{{ brl((m.cfinal|float) * q) }}</b><div class="tiny muted">{{ brl(m.cfinal) }}/un</div>{% else %}—{% endif %}</td>
       <td class="r">{{ brl(m.alvo) }}
         {% if m.fonte == 'estimado' %}<div class="tiny" style="color:var(--warn)" title="Sem histórico: valor do órgão −{{ cfg.desconto_sem_historico_pct|round|int }}%">estimado</div>
         {% elif m.fonte == 'teto do órgão' %}<div class="tiny muted" title="O preço que costuma vencer é maior que o teto deste órgão">limitado ao teto</div>
         {% elif m.ref_n %}<div class="tiny muted">{{ m.ref_n }} compras</div>{% endif %}</td>
-      <td class="r">{{ brl(m.custo) }} × {{ num(m.qtd) }}<div class="tiny"><b>{{ brl((m.custo|float) * q) }}</b></div></td>
-      <td class="r"><b>{{ brl((m.cfinal or 0)|float * q) if m.cfinal is not none else '—' }}</b>
-        <div class="tiny muted">{{ brl(m.cfinal) }}/un</div></td>
-      <td class="r">{{ brl(m.pmin) }}</td>
-      <td class="r">{{ badge_margem(m.margem, mm) }}</td>
-      <td class="r">{% if m.lucro is not none %}<span style="{{ 'color:var(--bad)' if m.lucro < 0 else '' }}">{{ brl(m.lucro, 0) }}</span>{% else %}—{% endif %}</td>
+      <td class="r">{% if m.lucro is not none %}
+          <b style="{{ 'color:var(--bad)' if m.lucro < 0 else '' }}">{{ brl(m.lucro, 0) }}</b>
+          <div><span class="badge {{ 'b-ok' if m.margem >= mm else ('b-warn' if m.margem >= 0 else 'b-bad') }}" title="margem no preço histórico">{{ pct(m.margem) }}</span></div>
+        {% else %}—{% endif %}</td>
+      <td class="r">{% if pmin is none %}—
+        {% elif pv is not none and pmin > pv %}<span class="tiny" style="color:var(--bad)">lance mínimo ({{ brl(pmin) }}) acima do teto</span>
+        {% else %}<b>{{ brl(pmin * mm * q, 0) }}</b><div class="tiny muted">lance mín. {{ brl(pmin) }}/un</div>{% endif %}</td>
     </tr>
   {% endfor %}
   {% if lista|length > limite %}<tr><td colspan="10" class="muted small">e mais {{ lista|length - limite }} itens no detalhe</td></tr>{% endif %}

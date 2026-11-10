@@ -7,7 +7,7 @@
     <h1>{{ c.municipio }}{% if c.km is not none %} <span class="muted small" style="font-weight:400">· {{ c.km }} km</span>{% endif %}</h1>
     <div class="muted">{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · {{ c.unidade }}{% endif %}</div>
   </div>
-  {% if lucro %}<div style="text-align:right"><div class="lucro">{{ brl(lucro, 0) }}</div><div class="tiny muted">lucro no preço vencedor · custo final {{ brl(custo, 0) }}</div></div>{% endif %}
+  {% if lucro %}<div style="text-align:right"><div class="lucro">{{ brl(lucro, 0) }}</div><div class="tiny muted">lucro no preço histórico · custo final {{ brl(custo, 0) }}</div></div>{% endif %}
 </div>
 
 <div class="row small">

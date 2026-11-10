@@ -23,7 +23,7 @@ def get(url, tentativas=4):
             erro = e
         except Exception as e:  # rede, timeout, JSON truncado
             erro = e
-        time.sleep(2 * (i + 1))
+        time.sleep(min(3 * (i + 1), 15))
     raise RuntimeError(f"PNCP não respondeu: {url} ({erro})")
 
 

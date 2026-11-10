@@ -2,8 +2,8 @@ name: Coletor do radar
 
 on:
   schedule:
-    # a cada 30 min, das 6h às 22h de Fortaleza (09h–01h UTC); cabe no limite grátis do GitHub
-    - cron: "*/30 0,9-23 * * *"
+    # a cada 30 min (minutos 13 e 43, fora do pico do GitHub), das 6h às 22h de Fortaleza
+    - cron: "13,43 0,9-23 * * *"
   workflow_dispatch: {}
 
 concurrency:
