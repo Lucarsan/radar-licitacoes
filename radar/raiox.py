@@ -56,6 +56,9 @@ def _itens(conn, cid, its):
                           i.get("tipoBeneficioNome"), i.get("situacaoCompraItemNome"), i.get("catalogoCodigoItem"))
                          for i in its])
     conn.execute("UPDATE compras SET itens_ok=true WHERE id=%s", (cid,))
+    # grupos lidos do relatório da plataforma continuam valendo depois de recarregar os itens
+    conn.execute("""UPDATE compra_itens ci SET grupo=dl.lote FROM disputa_lotes dl
+                    WHERE ci.compra_id=%s AND dl.compra_id=ci.compra_id AND ci.numero = ANY(dl.itens)""", (cid,))
 
 
 def atualizar(conn, ids=None):
