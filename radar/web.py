@@ -345,8 +345,10 @@ def julgamento_salvar(req: Request, cid: str, modo: str = Form(""), grupos: str 
 @app.post("/compra/{cid:path}/acompanhar")
 def acompanhar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     _garantir_acompanhamento(conn, _compra(conn, cid))
+    # o que eu acompanho entra no raio-X: depois da disputa, o robô traz quem ganhou e por quanto
+    conn.execute("INSERT INTO observadas(compra_id, motivo) VALUES (%s, 'acompanhando') ON CONFLICT DO NOTHING", (cid,))
     conn.commit()
-    return RedirectResponse(f"/compra/{cid}", status_code=303)
+    return voltar(req, f"/compra/{cid}")
 
 
 @app.post("/compra/{cid:path}/participar")
@@ -982,23 +984,32 @@ def raiox_ver(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao))
     else:
         so, mostrar = "todos", linhas
     return render(req, "raiox.html", c=c, ob=ob, linhas=mostrar, total=len(linhas), resumo=resumo, notas=notas, arqs=arqs,
-                  cfg=cfg, so=so, agora=db.agora(), lido=req.query_params.get("lido"))
+                  cfg=cfg, so=so, agora=db.agora(), lido=req.query_params.get("lido"), tarefa=TAREFA)
 
 
 @app.post("/raiox-relatorio")
-async def raiox_relatorio(req: Request, c: str, arquivo: UploadFile = File(...), u=Depends(usuario), conn=Depends(conexao)):
-    """ZIP 'Todos os relatórios e termos' da Compras.gov.br: participantes, lances, marcas, inabilitações e chat."""
+async def raiox_relatorio(req: Request, c: str, arquivo: UploadFile = File(...), u=Depends(usuario)):
+    """ZIP 'Todos os relatórios e termos' da Compras.gov.br: participantes, lances, marcas, inabilitações e chat.
+    A leitura dos PDFs é pesada para o servidor gratuito: roda em segundo plano para o painel não travar."""
     from urllib.parse import quote
-    from . import relatorio_cnet
     dados = await arquivo.read()
-    try:
+
+    def fn():
+        from . import relatorio_cnet
         rels = relatorio_cnet.ler_zip(dados)
-    except Exception as ex:
-        return RedirectResponse(f"/raiox/{c}?lido=" + quote(f"não consegui ler: {ex}"[:120]), status_code=303)
-    if not rels:
-        return RedirectResponse(f"/raiox/{c}?lido=" + quote("nenhum relatório de julgamento no arquivo"), status_code=303)
-    n = relatorio_cnet.gravar(conn, c, rels)
-    conn.execute("INSERT INTO observadas(compra_id, motivo, status) VALUES (%s,'relatório enviado','resultado') ON CONFLICT DO NOTHING", (c,))
-    conn.commit()
-    msg = f"lidos {len(rels)} relatórios: {n['lotes']} grupos, {n['participantes']} propostas por item, {n['mensagens']} mensagens"
-    return RedirectResponse(f"/raiox/{c}?so=todos&lido=" + quote(msg), status_code=303)
+        if not rels:
+            print("nenhum relatório de julgamento no arquivo")
+            return
+        conn = db.conectar()
+        try:
+            n = relatorio_cnet.gravar(conn, c, rels)
+            conn.execute("""INSERT INTO observadas(compra_id, motivo, status) VALUES (%s,'relatório enviado','resultado')
+                            ON CONFLICT DO NOTHING""", (c,))
+            conn.commit()
+        finally:
+            conn.close()
+        print(f"lidos {len(rels)} relatórios: {n['lotes']} grupos, {n['participantes']} propostas por item, {n['mensagens']} mensagens")
+
+    if not _em_segundo_plano("Ler relatório da plataforma", fn):
+        return RedirectResponse(f"/raiox/{c}?lido=" + quote("já tem uma tarefa rodando; tente de novo em um minuto"), status_code=303)
+    return RedirectResponse(f"/raiox/{c}?so=todos", status_code=303)

@@ -36,7 +36,12 @@
     Ele traz todos os participantes, lances, marca e modelo, quem foi inabilitado ou desclassificado e o chat com o pregoeiro.</span>
   <input type="file" name="arquivo" accept=".zip,.pdf" required>
   <button class="pri">Ler relatório</button>
-  {% if lido %}<span class="badge b-ok">{{ lido }}</span>{% endif %}
+  {% if lido %}<span class="badge b-warn">{{ lido }}</span>{% endif %}
+  {% if tarefa.nome == 'Ler relatório da plataforma' %}
+    {% if not tarefa.fim %}<meta http-equiv="refresh" content="8"><span class="badge b-info">Lendo o relatório desde {{ tarefa.inicio.strftime('%H:%M') }}… a página atualiza sozinha</span>
+    {% elif tarefa.erro %}<span class="badge b-bad">Não consegui ler: {{ tarefa.erro[:160] }}</span>
+    {% elif tarefa.saida %}<span class="badge b-ok">{{ tarefa.saida.strip().splitlines()[-1] }} ({{ tarefa.fim.strftime('%H:%M') }})</span>{% endif %}
+  {% endif %}
 </form>
 
 {% if resumo.vencedores %}

@@ -24,8 +24,9 @@
 <div class="row">
   {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
   <a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>
+  {% if not ac %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
   {% if observada %}<a class="btn" href="/raiox/{{ c.id }}">Ver raio-X</a>{% endif %}
-  <form class="inline" method="post" action="/compra/{{ c.id }}/observar"><button title="Acompanhar até o resultado: quem ganhou, quem participou, por que perderam">{{ 'Parar de observar' if observada else 'Observar no raio-X' }}</button></form>
+  <form class="inline" method="post" action="/compra/{{ c.id }}/observar"><button title="Acompanhar até o resultado: quem ganhou, quem participou, por que perderam">{{ 'Tirar do raio-X' if observada else 'Só raio-X' }}</button></form>
   <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">{{ 'Voltar a mostrar no radar' if c.descartada else 'Não me interessa' }}</button></form>
 </div>
 

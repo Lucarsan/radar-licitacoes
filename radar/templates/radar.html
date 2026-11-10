@@ -110,6 +110,7 @@
     <a class="btn pri" href="/compra/{{ o.id }}">{{ 'Abrir participação' if o.n_part else ('Abrir e escolher grupos' if o.a.composicao else 'Abrir e escolher itens') }}</a>
     {% if o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
     <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
+    {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
     <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>
   </div>
   </div>
