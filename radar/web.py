@@ -1,6 +1,7 @@
 """Painel web do radar (FastAPI)."""
 import json
 import os
+import threading
 import re
 import secrets
 from datetime import datetime, timedelta
@@ -54,12 +55,47 @@ def conexao():
         conn.close()
 
 
+TAREFA = {"nome": None, "inicio": None, "fim": None, "erro": None, "saida": ""}
+
+
+def _em_segundo_plano(nome, fn):
+    """Roda fn numa thread; só uma tarefa por vez."""
+    if TAREFA["nome"] and not TAREFA["fim"]:
+        return False
+    TAREFA.update(nome=nome, inicio=db.agora(), fim=None, erro=None, saida="")
+
+    def run():
+        import contextlib
+        import io
+        buf = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(buf):
+                fn()
+        except Exception as ex:  # noqa: BLE001
+            TAREFA["erro"] = repr(ex)
+        TAREFA["saida"] = buf.getvalue()[-3000:]
+        TAREFA["fim"] = db.agora()
+
+    threading.Thread(target=run, daemon=True).start()
+    return True
+
+
+def _recalcular():
+    c = db.conectar()
+    try:
+        match.recalcular(c, db.cfg(c))
+        c.commit()
+    finally:
+        c.close()
+
+
 @app.on_event("startup")
 def _preparar():
     if os.environ.get("DATABASE_URL"):
         c = db.conectar()
         db.preparar(c)
         c.close()
+        _em_segundo_plano("Recalcular margens", _recalcular)
 
 
 def render(req, nome, **ctx):
@@ -631,7 +667,10 @@ def config(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     muns = conn.execute("SELECT ibge, nome FROM municipios ORDER BY nome").fetchall()
     coletas = conn.execute("SELECT inicio, fim, novas, com_match, alertas, erro FROM coletas ORDER BY id DESC LIMIT 12").fetchall()
     tg = bool(os.environ.get("TELEGRAM_TOKEN"))
-    return render(req, "config.html", cfg=cfg, muns=muns, coletas=coletas, tg=tg, tg_chat=cfg.get("telegram_chat_id"))
+    pv = conn.execute("""SELECT (SELECT count(*) FROM precos_lidos), (SELECT count(*) FROM precos_vencedores),
+                         (SELECT count(*) FROM refs WHERE grupo='todos'), (SELECT max(atualizado) FROM refs)""").fetchone()
+    return render(req, "config.html", cfg=cfg, muns=muns, coletas=coletas, tg=tg, tg_chat=cfg.get("telegram_chat_id"),
+                  tarefa=TAREFA, pv=pv)
 
 
 @app.post("/config")
@@ -722,3 +761,15 @@ def documento_baixar(did: int, u=Depends(usuario), conn=Depends(conexao)):
         raise HTTPException(404)
     return Response(bytes(r[0]), media_type=r[2] or "application/octet-stream",
                     headers={"Content-Disposition": f'inline; filename="{r[1] or "documento"}"'})
+
+
+
+@app.post("/atualizar")
+def atualizar(req: Request, o_que: str = Form("licitacoes"), dias: str = Form(""), u=Depends(usuario)):
+    from . import coletor, precos
+    if o_que == "precos":
+        d = int(dias) if dias.strip().isdigit() else None
+        ok = _em_segundo_plano("Atualizar preço vencedor", lambda: precos.rodar(d, 40 * 60))
+    else:
+        ok = _em_segundo_plano("Buscar licitações no PNCP", coletor.rodar)
+    return RedirectResponse("/config?tarefa=" + ("1" if ok else "ocupado") + "#robo", status_code=303)

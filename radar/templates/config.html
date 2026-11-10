@@ -73,6 +73,23 @@
   <button class="pri">Salvar dados da empresa</button>
 </form>
 
+<section class="panel" id="robo">
+  <h3>Robô</h3>
+  <p class="small muted" style="margin:0">O robô roda sozinho pelo GitHub (licitações a cada 30 min das 6h às 22h; preço vencedor às 2h30). Use os botões para rodar agora, direto daqui.</p>
+  {% if tarefa.nome %}
+    <div class="note small"><b>{{ tarefa.nome }}</b>: {% if tarefa.fim %}{{ 'terminou com erro: ' ~ tarefa.erro if tarefa.erro else 'concluído' }} às {{ tarefa.fim.strftime('%H:%M') }}{% else %}rodando desde {{ tarefa.inicio.strftime('%H:%M') }}… recarregue a página para ver{% endif %}
+      {% if tarefa.saida %}<pre class="tiny" style="white-space:pre-wrap;margin:6px 0 0">{{ tarefa.saida }}</pre>{% endif %}</div>
+  {% endif %}
+  {% if request.query_params.get('tarefa') == 'ocupado' %}<div class="alert small">Já tem uma tarefa rodando. Espere terminar.</div>{% endif %}
+  <div class="row">
+    <form class="inline" method="post" action="/atualizar"><input type="hidden" name="o_que" value="licitacoes"><button class="pri">Buscar licitações agora</button></form>
+    <form class="inline row" method="post" action="/atualizar"><input type="hidden" name="o_que" value="precos">
+      <button>Atualizar preço vencedor</button>
+      <label class="chk" style="padding:0">reler os últimos <input name="dias" value="{{ '' if pv[0] else '120' }}" style="width:60px" inputmode="numeric"> dias</label></form>
+  </div>
+  <div class="small muted">Preço vencedor: {{ pv[1] }} resultados lidos de {{ pv[0] }} licitações homologadas; {{ pv[2] }} itens com referência{% if pv[3] %}, atualizado em {{ pv[3].strftime('%d/%m %H:%M') }} UTC{% endif %}.</div>
+</section>
+
 <section class="panel">
   <h3>Últimas buscas do robô</h3>
   <div class="tbl"><table>
