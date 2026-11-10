@@ -265,7 +265,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     falta_empresa = [k for k in ("razao_social", "cnpj", "endereco", "representante", "banco") if not empresa.get(k)]
     a = oportunidade.analisar(conn, cfg, [cid])[cid]
     sugestoes = {}
-    for n, desc, *_ in [i for i in itens if i[0] not in casados][:60]:
+    for n, desc, *_ in [i for i in itens if i[0] not in casados][:40]:
         achados = tabelas.buscar(conn, desc)
         if achados:
             sugestoes[n] = achados
@@ -644,23 +644,36 @@ def fornecedores(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     for r in rows:
         grupos.setdefault(r[2] or "Outros", []).append(dict(zip(["id", "nome", "grupo", "local", "tel", "status", "nota", "frete", "atual", "ncot"], r)))
     return render(req, "fornecedores.html", grupos=grupos, status=STATUS, tabs=tabelas.resumo(conn),
-                  msg=req.query_params.get("msg"))
+                  msg=req.query_params.get("msg"), tarefa=TAREFA if (TAREFA["nome"] or "").startswith("Importar") else None)
 
 
 @app.post("/fornecedor/{fid}/tabela")
 async def fornecedor_tabela(req: Request, fid: str, arquivo: UploadFile = File(...), loja: str = Form(""),
-                            u=Depends(usuario), conn=Depends(conexao)):
-    """Importa a planilha de preços do fornecedor (substitui a tabela daquela loja) e atualiza as cotações ligadas."""
+                            u=Depends(usuario)):
+    """Importa a planilha de preços do fornecedor em segundo plano (substitui a tabela daquela loja), atualiza as
+    cotações ligadas e recalcula as margens. Em segundo plano para o painel continuar respondendo enquanto isso."""
     from urllib.parse import quote
-    try:
-        linhas = tabelas.ler_planilha(await arquivo.read())
-    except Exception as ex:  # noqa: BLE001
-        return RedirectResponse(f"/fornecedores?msg={quote('Não consegui ler a planilha: ' + str(ex))}#f-{fid}", status_code=303)
-    n = tabelas.importar(conn, fid, loja, linhas, db.agora().date())
-    k = tabelas.atualizar_cotacoes(conn, fid)
-    match.recalcular(conn, db.cfg(conn))
-    conn.commit()
-    msg = f"{n} produtos importados{(' (' + loja.strip() + ')') if loja.strip() else ''}; {k} cotações ligadas mudaram de preço."
+    conteudo = await arquivo.read()
+    loja = loja.strip()
+
+    def job():
+        c = db.conectar()
+        try:
+            linhas = tabelas.ler_planilha(conteudo)
+            n = tabelas.importar(c, fid, loja, linhas, db.agora().date())
+            k = tabelas.atualizar_cotacoes(c, fid)
+            c.commit()
+            print(f"{n} produtos importados{(' (' + loja + ')') if loja else ''}; {k} cotações ligadas mudaram de preço.")
+            match.recalcular(c, db.cfg(c))
+            c.commit()
+            print("Margens recalculadas.")
+        finally:
+            c.close()
+
+    if not _em_segundo_plano(f"Importar tabela de preços ({fid}{', ' + loja if loja else ''})", job):
+        msg = "Já tem uma tarefa rodando no painel. Espere terminar e envie de novo."
+    else:
+        msg = "Importando a planilha em segundo plano. Esta página se atualiza sozinha até terminar."
     return RedirectResponse(f"/fornecedores?msg={quote(msg)}#f-{fid}", status_code=303)
 
 
