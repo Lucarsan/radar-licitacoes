@@ -1,6 +1,7 @@
 import json
 import math
 import os
+import re
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -74,7 +75,14 @@ def conectar():
 def preparar(conn):
     """Cria as tabelas e, se o catálogo estiver vazio, carrega os dados iniciais."""
     conn.execute((RAIZ / "db" / "schema.sql").read_text())
+    # ALTER TABLE pega trava exclusiva mesmo quando a coluna já existe; o painel e o coletor iniciam juntos
+    # depois de um deploy e travavam um ao outro (deadlock). Só roda a migração que ainda falta.
+    existentes = {(t, c) for t, c in conn.execute(
+        "SELECT table_name, column_name FROM information_schema.columns WHERE table_schema = current_schema()").fetchall()}
     for m in MIGRACOES:
+        x = re.match(r"ALTER TABLE (\w+) ADD COLUMN IF NOT EXISTS (\w+)", m)
+        if x and (x.group(1), x.group(2)) in existentes:
+            continue
         conn.execute(m)
     if conn.execute("SELECT count(*) FROM documentos").fetchone()[0] == 0:
         for i, (cat, nome) in enumerate(DOCS_PADRAO):
