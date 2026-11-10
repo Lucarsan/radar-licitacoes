@@ -242,6 +242,9 @@ def resumo_manha(conn, cfg):
 
 
 def rodar():
+    if not os.environ.get("DATABASE_URL"):
+        print("DATABASE_URL ainda não configurado nos segredos do GitHub; nada a fazer.")
+        return
     conn = db.conectar()
     db.preparar(conn)
     cfg = db.cfg(conn)
