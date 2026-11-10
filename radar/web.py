@@ -116,9 +116,23 @@ ITEM_COLS = oportunidade.ITEM_COLS
 ITEM_SQL = oportunidade.ITEM_SQL
 
 
+ORDENS = [("lucro", "Maior lucro"), ("perto", "Mais próximas primeiro"), ("prazo", "Prazo mais curto"),
+          ("margem", "Maior margem"), ("custo", "Menor custo final"), ("novas", "Publicadas por último")]
+FILTROS = ("ordem", "itens", "tipo", "srp", "raio", "q", "todas", "baixa")
+
+
 @app.get("/", response_class=HTMLResponse)
 def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = "", itens: str = "margem", todas: int = 0,
-          baixa: int = 0, u=Depends(usuario), conn=Depends(conexao)):
+          baixa: int = 0, ordem: str = "lucro", limpar: int = 0, u=Depends(usuario), conn=Depends(conexao)):
+    # Lembra os últimos filtros: sem filtros na URL, reaplica os salvos no navegador.
+    from urllib.parse import urlencode
+    qp = {k: v for k, v in req.query_params.items() if k in FILTROS}
+    if limpar:
+        r = RedirectResponse("/?ordem=lucro", status_code=303)
+        r.delete_cookie("filtros")
+        return r
+    if not qp and req.cookies.get("filtros"):
+        return RedirectResponse("/?" + req.cookies["filtros"], status_code=303)
     cfg = db.cfg(conn)
     agora = db.agora()
     dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
@@ -134,7 +148,8 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
                coalesce(sum(m.custo_final * ci.quantidade) FILTER (WHERE m.margem_ref >= %(mm)s {conf}), 0) custo,
                count(m.*) FILTER (WHERE m.margem_ref >= %(mm)s {conf}) n_bons,
                count(m.*) FILTER (WHERE {cond}) n_show, a.fase,
-               (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part
+               (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part,
+               max(m.margem_ref) FILTER (WHERE {cond}) margem_max, c.publicado
         FROM compras c
         LEFT JOIN matches m ON m.compra_id=c.id
         LEFT JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
@@ -147,7 +162,8 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
         ORDER BY lucro DESC, c.encerramento LIMIT 300""",
         dict(mm=mm, agora=agora, mods=mods, srp=srp, q=q, ql=f"%{q}%", todas=todas)).fetchall()
     cols = ["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura", "link",
-            "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "lucro", "custo", "n_bons", "n_show", "fase", "n_part"]
+            "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "lucro", "custo", "n_bons", "n_show", "fase", "n_part",
+            "margem_max", "publicado"]
     ops = []
     for r in rows:
         o = dict(zip(cols, r))
@@ -163,7 +179,15 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
             continue
         o["lucro"], o["custo"] = a["lucro"], a["custo"]
         filtrados.append(o)
-    ops = sorted(filtrados, key=lambda o: (not o["a"]["confirmada"], -(o["lucro"] or 0), o["encerramento"]))
+    chave = {
+        "perto": lambda o: (o["km"] if o["km"] is not None else 9999, o["encerramento"]),
+        "prazo": lambda o: (o["encerramento"],),
+        "margem": lambda o: (-((o["lucro"] or 0) / ((o["lucro"] or 0) + (o["custo"] or 0)) if (o["lucro"] or 0) + (o["custo"] or 0) else -9),),
+        "custo": lambda o: ((o["custo"] or 9e12),),
+        "novas": lambda o: (-(o["publicado"].timestamp() if o["publicado"] else 0),),
+    }.get(ordem) or (lambda o: (-(o["lucro"] or 0), o["encerramento"]))
+    # As de conta confirmada vêm primeiro; dentro de cada bloco, a ordem escolhida.
+    ops = sorted(filtrados, key=lambda o: (not o["a"]["confirmada"],) + tuple(chave(o)))
     ids = [o["id"] for o in ops[:80]]
     lista = {}
     if ids:
@@ -174,8 +198,12 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
     ult = conn.execute("SELECT fim, novas, erro FROM coletas WHERE fim IS NOT NULL ORDER BY id DESC LIMIT 1").fetchone()
     abertas = conn.execute("SELECT count(*) FROM compras WHERE encerramento > %s", (agora,)).fetchone()[0]
     ultima = ult[0].astimezone(db.TZ).replace(tzinfo=None) if ult else None
-    return render(req, "radar.html", ops=ops, lista=lista, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
-                  itens=itens, todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME)
+    resp = render(req, "radar.html", ops=ops, lista=lista, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
+                  itens=itens, todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME,
+                  ordem=ordem, ordens=ORDENS)
+    if qp:
+        resp.set_cookie("filtros", urlencode(qp), max_age=60 * 60 * 24 * 180, samesite="lax")
+    return resp
 
 
 # ------------------------------------------------------------------ licitação

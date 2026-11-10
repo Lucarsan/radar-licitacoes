@@ -7,21 +7,32 @@
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-<header class="top"><div class="in">
-  <b>Radar LK</b>
-  {% set p = request.url.path %}
-  <nav>
-    <a href="/" class="{{ 'on' if p == '/' }}">Radar</a>
-    <a href="/acompanhamento" class="{{ 'on' if p.startswith('/acompanhamento') }}">Acompanhando</a>
-    <a href="/catalogo" class="{{ 'on' if p.startswith('/catalogo') }}">Catálogo</a>
-    <a href="/fornecedores" class="{{ 'on' if p.startswith('/fornecedores') }}">Fornecedores</a>
-    <a href="/documentos" class="{{ 'on' if p.startswith('/documentos') }}">Documentos</a>
-    <a href="/conhecimento" class="{{ 'on' if p.startswith('/conhecimento') }}">Conhecimento</a>
-    <a href="/config" class="{{ 'on' if p.startswith('/config') }}">Ajustes</a>
-  </nav>
-</div></header>
+{% set p = request.url.path %}
+<header class="cab">
+  <div class="cab-in">
+    <a class="logo" href="/" aria-label="Início">LK</a>
+    <div class="cab-linhas">
+      <div class="linha l1">
+        <span><b>Radar de Licitações</b> <span class="muted">· LK Infortech · Ceará</span></span>
+        <span class="muted small">{% block status %}{% endblock %}</span>
+      </div>
+      <nav class="linha l2" aria-label="Menu">
+        <a href="/" class="{{ 'on' if p == '/' or p.startswith('/compra') }}">Radar</a>
+        <a href="/acompanhamento" class="{{ 'on' if p.startswith('/acompanhamento') }}">Acompanhando</a>
+        <a href="/catalogo" class="{{ 'on' if p.startswith('/catalogo') }}">Catálogo</a>
+        <a href="/fornecedores" class="{{ 'on' if p.startswith('/fornecedores') }}">Fornecedores</a>
+        <a href="/documentos" class="{{ 'on' if p.startswith('/documentos') }}">Documentos</a>
+        <a href="/conhecimento" class="{{ 'on' if p.startswith('/conhecimento') }}">Conhecimento</a>
+        <a href="/config" class="{{ 'on' if p.startswith('/config') }}">Ajustes</a>
+      </nav>
+      <div class="linha l3">{% block barra %}<span class="titulo-pag">{{ self.title() }}</span>{% endblock %}</div>
+    </div>
+  </div>
+</header>
 <main>
-{% block body %}{% endblock %}
+  <div class="quadro">
+  {% block body %}{% endblock %}
+  </div>
 </main>
 </body>
 </html>

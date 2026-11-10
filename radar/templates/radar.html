@@ -1,53 +1,52 @@
 {% extends "base.html" %}
 {% from "_itens.html" import tabela %}
 {% import "_grupos.html" as gr %}
-{% block body %}
-<div class="spread">
-  <h1>Radar</h1>
-  <span class="muted small">
-    {% if ultima %}Última busca no PNCP: {{ dt(ultima) }} · {{ abertas }} licitações abertas no CE{% else %}O robô ainda não rodou.{% endif %}
-  </span>
-</div>
+{% block title %}Radar{% endblock %}
+{% block status %}{% if ultima %}Última busca no PNCP: {{ dt(ultima) }} · {{ abertas }} abertas no CE{% else %}O robô ainda não rodou{% endif %}{% endblock %}
 
-<form class="panel filters" method="get">
+{% block barra %}
+<form class="barra" method="get" id="filtros">
+  <label>Ordenar
+    <select name="ordem" onchange="this.form.submit()">
+      {% for v, n in ordens %}<option value="{{ v }}" {{ 'selected' if ordem == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
   <label>Itens
-    <span class="seg">
-      {% for v, n in [('margem', 'Só os que dão margem'), ('todos', 'Todos que tenho preço')] %}
-        <input type="radio" name="itens" id="i{{ loop.index }}" value="{{ v }}" {{ 'checked' if itens == v }} onchange="this.form.submit()"><label for="i{{ loop.index }}">{{ n }}</label>
-      {% endfor %}
-    </span></label>
+    <select name="itens" onchange="this.form.submit()">
+      <option value="margem" {{ 'selected' if itens == 'margem' }}>Só os que dão margem</option>
+      <option value="todos" {{ 'selected' if itens == 'todos' }}>Todos que tenho preço</option>
+    </select></label>
   <label>Tipo
-    <span class="seg">
-      {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão')] %}
-        <input type="radio" name="tipo" id="t{{ loop.index }}" value="{{ v }}" {{ 'checked' if tipo == v }} onchange="this.form.submit()"><label for="t{{ loop.index }}">{{ n }}</label>
-      {% endfor %}
-    </span></label>
+    <select name="tipo" onchange="this.form.submit()">
+      {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
   <label>Registro de preços
-    <span class="seg">
-      {% for v, n in [('', 'Todos'), ('sim', 'Só registro'), ('nao', 'Sem registro')] %}
-        <input type="radio" name="srp" id="s{{ loop.index }}" value="{{ v }}" {{ 'checked' if srp == v }} onchange="this.form.submit()"><label for="s{{ loop.index }}">{{ n }}</label>
-      {% endfor %}
-    </span></label>
-  <label>Distância de Fortaleza
+    <select name="srp" onchange="this.form.submit()">
+      {% for v, n in [('', 'Todos'), ('sim', 'Só registro'), ('nao', 'Sem registro')] %}<option value="{{ v }}" {{ 'selected' if srp == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
+  <label>Distância
     <select name="raio" onchange="this.form.submit()">
       <option value="" {{ 'selected' if raio == '' }}>Padrão ({{ (cfg.raio_km|int ~ ' km') if cfg.raio_km else 'CE todo' }})</option>
       <option value="0" {{ 'selected' if raio == '0' }}>CE todo</option>
       {% for k in [50, 100, 150, 200, 300] %}<option value="{{ k }}" {{ 'selected' if raio == k|string }}>até {{ k }} km</option>{% endfor %}
     </select></label>
-  <label>Buscar<input name="q" value="{{ q }}" placeholder="município, órgão, objeto"></label>
+  <label><input name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto" aria-label="Buscar"></label>
   <label class="chk"><input type="checkbox" name="todas" value="1" {{ 'checked' if todas }} onchange="this.form.submit()"> todas as abertas</label>
-  <label class="chk"><input type="checkbox" name="baixa" value="1" {{ 'checked' if baixa }} onchange="this.form.submit()"> incluir casamentos duvidosos</label>
+  <label class="chk"><input type="checkbox" name="baixa" value="1" {{ 'checked' if baixa }} onchange="this.form.submit()"> casamentos duvidosos</label>
+  <a href="/?limpar=1" class="small">limpar</a>
 </form>
+{% endblock %}
 
-<div class="panel stats">
-  <div><b>{{ ops|length }}</b><span class="muted small">{{ 'licitações abertas' if todas else ('licitações que valem a pena' if itens == 'margem' else 'licitações com item que você tem preço') }}</span></div>
+{% block body %}
+<div class="resumo">
   {% set conf_ops = ops|selectattr('a.confirmada')|list %}
-  <div><b>{{ brl(conf_ops|sum(attribute='lucro'), 0) }}</b><span class="muted small">lucro somado nas {{ conf_ops|length }} em que a conta está confirmada (por item ou grupo inteiro)</span></div>
-  {% if ops|length > conf_ops|length %}<div><b>{{ brl((ops|sum(attribute='lucro')) - (conf_ops|sum(attribute='lucro')), 0) }}</b><span class="muted small">possível nas outras {{ ops|length - conf_ops|length }}: por lote sem composição ou tipo de disputa não lido. Confira o edital</span></div>{% endif %}
-  <div><b>{{ cfg.margem_min_pct|round|int }}%</b><span class="muted small">margem mínima · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%</span></div>
+  <span><b>{{ ops|length }}</b> {{ 'licitações abertas' if todas else ('licitações que valem a pena' if itens == 'margem' else 'licitações com item que você tem preço') }}
+    · lucro com a conta confirmada <b>{{ brl(conf_ops|sum(attribute='lucro'), 0) }}</b> ({{ conf_ops|length }})
+    {% if ops|length > conf_ops|length %}· possível <b>{{ brl((ops|sum(attribute='lucro')) - (conf_ops|sum(attribute='lucro')), 0) }}</b> ({{ ops|length - conf_ops|length }}, conferir no edital){% endif %}</span>
+  <span class="muted">margem mínima {{ cfg.margem_min_pct|round|int }}% · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%
+    · <a href="#" onclick="document.getElementById('legenda').toggleAttribute('open');return false">como ler</a></span>
 </div>
 
-<details class="panel">
+<details class="panel" id="legenda">
   <summary>Como ler os números</summary>
   <div class="legend">
     <div><b>Órgão quer pagar</b>: valor unitário estimado pelo órgão, que é o teto da disputa. Embaixo, o total.</div>
@@ -61,44 +60,42 @@
 </details>
 
 {% for o in ops %}
-{% if loop.first and o.a.confirmada %}<h2 style="margin:6px 0 0">Conta confirmada</h2>{% endif %}
-{% if not o.a.confirmada and (loop.first or loop.previtem.a.confirmada) %}<h2 style="margin:6px 0 0">Possíveis: conferir no edital como é a disputa</h2>{% endif %}
-<article class="card">
-  <div class="spread">
+{% if loop.first and o.a.confirmada %}<div class="secao">Conta confirmada</div>{% endif %}
+{% if not o.a.confirmada and (loop.first or loop.previtem.a.confirmada) %}<div class="secao">Possíveis: conferir no edital como é a disputa</div>{% endif %}
+<section class="lic">
+  <div class="lic-barra">
     <div>
-      <div class="t"><a href="/compra/{{ o.id }}">{{ o.municipio }}</a>{% if o.km is not none %} <span class="muted small" style="font-weight:400">· {{ o.km }} km</span>{% endif %}</div>
-      <div class="small muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
+      <span class="t"><a href="/compra/{{ o.id }}">{{ o.municipio }}</a></span>
+      {% if o.km is not none %}<span class="muted small"> · {{ o.km }} km</span>{% endif %}
+      <span class="small muted"> · {{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</span>
+      <div class="meta" style="margin-top:4px">
+        {{ gr.selo(o.a) }}
+        <span class="badge b-info">{{ o.modalidade }}</span>
+        {% if o.disputa %}<span class="badge">{{ o.disputa }}</span>{% endif %}
+        {% if o.srp %}<span class="badge b-warn" title="A quantidade é o máximo que o órgão pode comprar">Registro de preços</span>{% endif %}
+        {% if o.n_part %}<span class="badge b-ok">Participando com {{ o.n_part }} item(ns)</span>{% elif o.fase %}<span class="badge b-acc">Acompanhando: {{ fase_nome[o.fase] }}</span>{% endif %}
+        <span class="{{ 'badge b-bad' if (o.encerramento - agora).total_seconds() < 86400 else '' }}">Propostas até <b>{{ dt(o.encerramento) }}</b> ({{ falta(o.encerramento, agora) }})</span>
+        <span class="muted">· {{ o.plataforma }}</span>
+      </div>
     </div>
-    {% if o.lucro %}
     <div style="text-align:right">
-      <div class="lucro">{{ brl(o.lucro, 0) }}</div>
-      <div class="tiny muted">{{ 'lucro dos grupos que se pagam' if o.a.composicao else ('lucro no preço histórico' if o.a.confirmada else 'lucro possível, se for por item') }} · custo final {{ brl(o.custo, 0) }}</div>
+      {% if o.lucro %}<div class="lucro">{{ brl(o.lucro, 0) }}</div><div class="tiny muted">{{ 'lucro dos grupos que se pagam' if o.a.composicao else ('lucro no preço histórico' if o.a.confirmada else 'lucro possível, se for por item') }} · custo final {{ brl(o.custo, 0) }}</div>{% endif %}
     </div>
-    {% endif %}
   </div>
-  <div class="row small">
-    {{ gr.selo(o.a) }}
-    <span class="badge b-info">{{ o.modalidade }}</span>
-    {% if o.disputa %}<span class="badge">{{ o.disputa }}</span>{% endif %}
-    {% if o.srp %}<span class="badge b-warn" title="A quantidade é o máximo que o órgão pode comprar">Registro de preços</span>{% endif %}
-    {% if o.n_part %}<span class="badge b-ok">Participando com {{ o.n_part }} item(ns)</span>{% elif o.fase %}<span class="badge b-acc">Acompanhando: {{ fase_nome[o.fase] }}</span>{% endif %}
-    <span class="{{ 'badge b-bad' if (o.encerramento - agora).total_seconds() < 86400 else 'muted' }}">Propostas até {{ dt(o.encerramento) }} ({{ falta(o.encerramento, agora) }})</span>
-    <span class="muted">· {{ o.plataforma }}</span>
-  </div>
-  {% if o.a.modo != 'item' %}{{ gr.aviso(o.a, compacto=true) }}{% endif %}
+  {% if o.a.modo != 'item' %}<div class="lic-aviso">{{ gr.aviso(o.a, compacto=true) }}</div>{% endif %}
   {% if o.a.composicao %}
-    {{ gr.resumo(o.a, mm, limite=6) }}
+    <div class="lic-grupos">{{ gr.resumo(o.a, mm, limite=6) }}
     {% set soltos = (lista.get(o.id) or [])|selectattr('numero', 'in', o.a.soltos|map(attribute='numero')|list)|list %}
-    {% if soltos %}<div class="small muted">Itens fora de grupo (disputados sozinhos):</div>{{ tabela(soltos, cfg, mm, limite=6) }}{% endif %}
+    {% if soltos %}<div class="small muted" style="margin-top:8px">Itens fora de grupo (disputados sozinhos):</div>{{ tabela(soltos, cfg, mm, limite=6) }}{% endif %}</div>
   {% elif lista.get(o.id) %}{{ tabela(lista[o.id], cfg, mm, limite=8) }}
-  {% elif todas %}<div class="small muted">{{ (o.objeto or '')[:220] }}</div>{% endif %}
-  <div class="row">
+  {% else %}<div class="vazio small muted">{{ (o.objeto or '')[:260] }}</div>{% endif %}
+  <div class="lic-acoes">
     <a class="btn pri" href="/compra/{{ o.id }}">{{ 'Abrir participação' if o.n_part else ('Abrir e escolher grupos' if o.a.composicao else 'Abrir e escolher itens') }}</a>
     {% if o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
     <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
     <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>
   </div>
-</article>
+</section>
 {% else %}
 <div class="panel muted">Nenhuma licitação com esses filtros. Tente "Todos que tenho preço", "CE todo" ou marque "todas as abertas".</div>
 {% endfor %}

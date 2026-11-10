@@ -2,7 +2,7 @@
 {% block title %}Ajustes{% endblock %}
 {% block body %}
 {% if tarefa.nome and not tarefa.fim %}<meta http-equiv="refresh" content="20">{% endif %}
-<h1>Ajustes</h1>
+
 {% if request.query_params.get('ok') %}<div class="note">Salvo. As margens foram recalculadas.</div>{% endif %}
 
 <form method="post" action="/config" class="panel">
