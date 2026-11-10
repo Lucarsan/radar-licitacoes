@@ -9,18 +9,28 @@ Fontes, da mais confiável para a menos:
 """
 import io
 import json
+import os
 import re
+import shutil
+import subprocess
+import tempfile
 import time
 import urllib.error
 import urllib.request
+import zipfile
 
 from .normaliza import norm
 
 CNET = "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-fase-externa/public/v1/compras"
 UA = "radar-licitacoes/1.0 (LK Infortech)"
 PAUSA = 1.5            # segundos entre chamadas ao Compras.gov.br (o servidor limita a frequência)
-MAX_PDF = 25_000_000   # não baixa editais maiores que isso
+MAX_PDF = int(float(os.environ.get("EDITAL_MAX_MB") or 25) * 1_000_000)   # não baixa editais maiores que isso
 MAX_PAGINAS = 60
+OCR_PAGINAS = 6        # páginas lidas por OCR quando o edital é escaneado (o critério costuma estar no começo)
+
+
+def ocr_disponivel():
+    return bool(shutil.which("tesseract") and shutil.which("pdftoppm"))
 
 
 # ------------------------------------------------------------------ Compras.gov.br
@@ -72,10 +82,11 @@ def grupos_comprasgov(compra_gov, max_grupos=60):
 
 # ------------------------------------------------------------------ texto do edital
 _CRIT = r"(?:M?ENOR PRECO|MENOR LANCE|MAIOR DESCONTO|MENOR VALOR|MAIOR PERCENTUAL DE DESCONTO)"
+_Q = r"[\"“”']?"   # aspas em volta do critério: “MENOR PREÇO”, POR GRUPO
 _PADROES = [
     # (tipo, regex, peso)
-    ("grupo", rf"{_CRIT}(?: GLOBAL| UNITARIO| TOTAL)?,?(?: -)? (?:POR|DO|DE CADA) (?:LOTE|GRUPO)", 3),
-    ("item", rf"{_CRIT}(?: UNITARIO| TOTAL)?,?(?: -)? (?:POR|DO|DE CADA) ITEM", 3),
+    ("grupo", rf"{_CRIT}{_Q}(?: GLOBAL| UNITARIO| TOTAL)?{_Q},?(?: -)? (?:POR|DO|DE CADA) (?:LOTE|GRUPO)", 3),
+    ("item", rf"{_CRIT}{_Q}(?: UNITARIO| TOTAL)?{_Q},?(?: -)? (?:(?:POR|DO|DE CADA) )?ITEM\b", 3),
     ("grupo", r"(?:LICITACAO|CONTRATACAO|DISPUTA|ADJUDICACAO) POR (?:LOTE|GRUPO)S?\b", 1),
     ("item", r"(?:LICITACAO|DISPUTA|ADJUDICACAO) POR ITENS?\b", 1),
     ("global", rf"{_CRIT} GLOBAL(?! POR (?:LOTE|GRUPO|ITEM))", 2),
@@ -86,21 +97,68 @@ _PADROES = [
 _RES = [(t, re.compile(p), w) for t, p, w in _PADROES]
 
 
+def _ocr(dados, paginas=OCR_PAGINAS):
+    """Texto das primeiras páginas de um PDF escaneado (imagem), via pdftoppm + tesseract em português."""
+    with tempfile.TemporaryDirectory() as d:
+        pdf = os.path.join(d, "e.pdf")
+        with open(pdf, "wb") as f:
+            f.write(dados)
+        try:
+            subprocess.run(["pdftoppm", "-r", "200", "-gray", "-f", "1", "-l", str(paginas), "-png", pdf, os.path.join(d, "p")],
+                           check=True, timeout=180, capture_output=True)
+        except Exception:
+            return ""
+        partes = []
+        for img in sorted(x for x in os.listdir(d) if x.endswith(".png")):
+            try:
+                r = subprocess.run(["tesseract", os.path.join(d, img), "-", "-l", "por", "--psm", "3"],
+                                   timeout=120, capture_output=True, text=True)
+                partes.append(r.stdout or "")
+            except Exception:
+                continue
+        return "\n".join(partes)
+
+
 def ler_pdf(dados):
+    """Texto do PDF. Se for escaneado (quase sem texto) e houver OCR, lê as primeiras páginas por OCR."""
     from pypdf import PdfReader
+    texto, n = "", 0
     try:
         rd = PdfReader(io.BytesIO(dados))
         partes = []
         for i, pg in enumerate(rd.pages):
             if i >= MAX_PAGINAS:
                 break
+            n += 1
             try:
                 partes.append(pg.extract_text() or "")
             except Exception:
                 continue
-        return "\n".join(partes)
+        texto = "\n".join(partes)
     except Exception:
-        return ""
+        pass
+    if len(texto.strip()) < 200 * max(1, min(n, 3)) and ocr_disponivel():
+        texto = (texto + "\n" + _ocr(dados)).strip()
+    return texto
+
+
+def _escaneado(texto):
+    return len((texto or "").strip()) < 200
+
+
+def _pdfs(dados, titulo):
+    """[(nome, bytes do PDF)]: o próprio arquivo, ou os PDFs de dentro de um ZIP (edital primeiro)."""
+    if dados.startswith(b"%PDF"):
+        return [(titulo, dados)]
+    if dados.startswith(b"PK"):
+        try:
+            z = zipfile.ZipFile(io.BytesIO(dados))
+            nomes = [n for n in z.namelist() if n.lower().endswith(".pdf") and z.getinfo(n).file_size <= MAX_PDF]
+            nomes.sort(key=lambda n: _ordem_arquivo(n, ""))
+            return [(f"{titulo} › {os.path.basename(n)}", z.read(n)) for n in nomes[:4]]
+        except Exception:
+            return []
+    return []
 
 
 def criterio_texto(texto):
@@ -148,22 +206,46 @@ def _ordem_arquivo(titulo, tipo):
 
 
 def criterio_arquivos(arquivos, max_arquivos=3):
-    """Lê os arquivos que interessam (edital, termo de participação, aviso, TR) até achar o critério.
-    Retorna (tipo, fonte, trecho, texto do arquivo)."""
-    candidatos = sorted([a for a in arquivos if a[2] and _ordem_arquivo(a[0], a[1]) < 9],
-                        key=lambda a: _ordem_arquivo(a[0], a[1]))[:max_arquivos]
+    """Lê os arquivos que interessam (edital, termo de participação, aviso, TR) até achar o critério. Sem nenhum
+    com nome conhecido, lê os primeiros arquivos publicados. Retorna (tipo, fonte, trecho, texto do arquivo);
+    quando não acha, tipo é None e fonte diz o motivo (começa com 'não lido' quando vale tentar de novo)."""
+    validos = [a for a in arquivos if a[2]]
+    candidatos = sorted([a for a in validos if _ordem_arquivo(a[0], a[1]) < 9],
+                        key=lambda a: _ordem_arquivo(a[0], a[1]))[:max_arquivos] or validos[:max_arquivos]
+    if not candidatos:
+        return None, "não lido: nenhum arquivo publicado no PNCP", None, None
+    falhas, grandes, escaneados, lidos = 0, 0, 0, 0
     for titulo, tipo, url in candidatos:
         try:
             dados = baixar(url)
         except Exception:
+            falhas += 1
             continue
-        if not dados or len(dados) > MAX_PDF or not dados.startswith(b"%PDF"):
+        if not dados:
+            grandes += 1
             continue
-        texto = ler_pdf(dados)
-        tipo_j, trecho = criterio_texto(texto)
-        if tipo_j:
-            return tipo_j, f"edital ({titulo})", trecho, texto
-    return None, None, None, None
+        if len(dados) > MAX_PDF:
+            grandes += 1
+            continue
+        for nome, pdf in _pdfs(dados, titulo):
+            texto = ler_pdf(pdf)
+            if _escaneado(texto):
+                escaneados += 1
+                continue
+            lidos += 1
+            tipo_j, trecho = criterio_texto(texto)
+            if tipo_j:
+                return tipo_j, f"edital ({nome})", trecho, texto
+    if lidos:
+        return None, "edital lido, mas o critério (por item ou por lote) não está escrito de forma reconhecível", None, None
+    if escaneados:
+        return None, ("não lido: o edital é escaneado (imagem) e o OCR não achou o critério" if ocr_disponivel()
+                      else "não lido: o edital é escaneado (imagem); vai ser lido por OCR na próxima rodada do robô"), None, None
+    if grandes:
+        return None, "não lido: o arquivo do edital é grande demais para baixar aqui", None, None
+    if falhas:
+        return None, "não lido: o PNCP não entregou o arquivo; tento de novo mais tarde", None, None
+    return None, "não lido: o arquivo publicado não é PDF", None, None
 
 
 # ------------------------------------------------------------------ composição dos grupos
@@ -272,12 +354,19 @@ def classificar(conn, cid, link, plataforma):
 
 
 def classificar_pendentes(conn, limite=25, prazo_s=240):
-    """Classifica as licitações abertas que deram match e ainda não foram lidas (as que fecham antes vêm primeiro)."""
+    """Classifica as licitações abertas que deram match e ainda não foram lidas (as que fecham antes vêm primeiro).
+    Também tenta de novo, a cada 6 h, as que ficaram sem tipo por falha de leitura; as escaneadas, só onde há OCR."""
     from . import db
+    ocr = ocr_disponivel()
     pend = conn.execute("""SELECT c.id, c.link_origem, c.plataforma FROM compras c
-                           WHERE NOT c.julgamento_ok AND c.itens_ok AND c.encerramento > %s
+                           WHERE c.itens_ok AND c.encerramento > %s
                              AND (c.julgamento_manual OR EXISTS (SELECT 1 FROM matches m WHERE m.compra_id=c.id))
-                           ORDER BY c.encerramento LIMIT %s""", (db.agora(), limite)).fetchall()
+                             AND (NOT c.julgamento_ok
+                                  OR (c.julgamento IS NULL AND NOT c.julgamento_manual
+                                      AND coalesce(c.julgamento_fonte, 'não lido') LIKE 'não lido%%'
+                                      AND (%s OR coalesce(c.julgamento_fonte, '') NOT LIKE '%%escaneado%%')
+                                      AND (c.julgamento_em IS NULL OR c.julgamento_em < now() - interval '6 hours')))
+                           ORDER BY NOT c.julgamento_ok DESC, c.encerramento LIMIT %s""", (db.agora(), ocr, limite)).fetchall()
     inicio, n = time.time(), 0
     for cid, link, plat in pend:
         if time.time() - inicio > prazo_s:

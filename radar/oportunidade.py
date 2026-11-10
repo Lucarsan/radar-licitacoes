@@ -80,8 +80,15 @@ def _rotulo(a):
                 "nesta página. Até lá, o lucro mostrado é só dos itens que você tem preço, e pode não se sustentar no lote.")
     if not a["lido"]:
         return ("Lendo o edital", "", "Ainda não li se a disputa é por item ou por lote.")
+    motivo = (a.get("fonte") or "").strip()
+    if motivo.startswith("não lido: "):
+        motivo = "Não consegui ler o edital: " + motivo[len("não lido: "):] + "."
+    elif motivo:
+        motivo = motivo[0].upper() + motivo[1:] + "."
+    else:
+        motivo = "Não achei no edital se é por item ou por lote."
     return ("Tipo de disputa não identificado", "",
-            "Não achei no edital se é por item ou por lote. Confira antes de contar com o lucro abaixo.")
+            f"{motivo} Confira no edital antes de contar com o lucro abaixo; dá para informar o tipo nesta página.")
 
 
 def analisar(conn, cfg, ids):
