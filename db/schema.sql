@@ -200,3 +200,75 @@ CREATE TABLE IF NOT EXISTS coletas (
   alertas     int DEFAULT 0,
   erro        text
 );
+
+-- ----------------------------------------------------------------- preço vencedor (histórico do PNCP)
+-- Cada item homologado no CE que casou com o catálogo, com o preço convertido para a unidade do catálogo
+CREATE TABLE IF NOT EXISTS precos_vencedores (
+  compra_id     text NOT NULL,
+  item_numero   int  NOT NULL,
+  catalogo_id   text NOT NULL,
+  grupo         text,                -- dispensa | pregao
+  data          date,
+  municipio     text,
+  orgao         text,
+  descricao     text,
+  unidade       text,
+  quantidade    numeric,
+  valor_unit    numeric,             -- valor homologado na unidade do edital
+  valor_base    numeric,             -- convertido para a unidade do catálogo
+  valor_estimado numeric,
+  fornecedor    text,
+  cnpj_fornecedor text,
+  confianca     text,
+  PRIMARY KEY (compra_id, item_numero, catalogo_id)
+);
+CREATE INDEX IF NOT EXISTS pv_cat ON precos_vencedores(catalogo_id, data);
+
+CREATE TABLE IF NOT EXISTS precos_lidos (
+  compra_id text PRIMARY KEY,
+  lido      timestamptz DEFAULT now()
+);
+
+-- Preço que costuma vencer, por item do catálogo e tipo de licitação (dispensa, pregao, todos)
+CREATE TABLE IF NOT EXISTS refs (
+  catalogo_id text NOT NULL,
+  grupo       text NOT NULL,
+  mediana     numeric,
+  p25         numeric,
+  p75         numeric,
+  n           int,
+  fonte       text,
+  atualizado  timestamptz DEFAULT now(),
+  PRIMARY KEY (catalogo_id, grupo)
+);
+
+-- ----------------------------------------------------------------- participação
+CREATE TABLE IF NOT EXISTS participacao (
+  compra_id     text NOT NULL REFERENCES compras(id) ON DELETE CASCADE,
+  item_numero   int  NOT NULL,
+  catalogo_id   text,
+  cotacao_id    text,
+  preco_inicial numeric,             -- proposta cadastrada na plataforma
+  lance_minimo  numeric,             -- não descer abaixo disso na disputa
+  preco_final   numeric,             -- valor depois da disputa/negociação
+  marca         text,
+  modelo        text,
+  fornecedor_id text,
+  obs           text,
+  criado        timestamptz DEFAULT now(),
+  PRIMARY KEY (compra_id, item_numero)
+);
+
+-- Cofre de documentos de habilitação
+CREATE TABLE IF NOT EXISTS documentos (
+  id           serial PRIMARY KEY,
+  nome         text NOT NULL,
+  categoria    text,
+  validade     date,
+  arquivo      bytea,
+  arquivo_nome text,
+  mime         text,
+  obs          text,
+  ordem        int DEFAULT 100,
+  atualizado   timestamptz DEFAULT now()
+);

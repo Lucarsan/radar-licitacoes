@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_itens.html" import tabela %}
 {% block body %}
 <div class="spread">
   <h1>Radar</h1>
@@ -7,7 +8,13 @@
   </span>
 </div>
 
-<form class="panel filters" method="get" id="f">
+<form class="panel filters" method="get">
+  <label>Itens
+    <span class="seg">
+      {% for v, n in [('margem', 'Só os que dão margem'), ('todos', 'Todos que tenho preço')] %}
+        <input type="radio" name="itens" id="i{{ loop.index }}" value="{{ v }}" {{ 'checked' if itens == v }} onchange="this.form.submit()"><label for="i{{ loop.index }}">{{ n }}</label>
+      {% endfor %}
+    </span></label>
   <label>Tipo
     <span class="seg">
       {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão')] %}
@@ -32,20 +39,20 @@
 </form>
 
 <div class="panel stats">
-  <div><b>{{ ops|length }}</b><span class="muted small">{{ 'licitações abertas' if todas else 'licitações com item que você tem preço' }}</span></div>
-  <div><b>{{ brl(ops|sum(attribute='lucro_min'), 0) }} – {{ brl(ops|sum(attribute='lucro_max'), 0) }}</b><span class="muted small">lucro somado, do lance mínimo ao valor do órgão</span></div>
-  <div><b>{{ cfg.margem_min_pct|round|int }}%</b><span class="muted small">margem mínima · imposto {{ cfg.imposto_pct|round(1) }}% · frete {{ cfg.frete_pct|round(1) }}%</span></div>
+  <div><b>{{ ops|length }}</b><span class="muted small">{{ 'licitações abertas' if todas else ('licitações com item que dá margem' if itens == 'margem' else 'licitações com item que você tem preço') }}</span></div>
+  <div><b>{{ brl(ops|sum(attribute='lucro'), 0) }}</b><span class="muted small">lucro somado no preço vencedor</span></div>
+  <div><b>{{ cfg.margem_min_pct|round|int }}%</b><span class="muted small">margem mínima · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%</span></div>
 </div>
 
 <details class="panel">
   <summary>Como ler os números</summary>
   <div class="legend">
-    <div><b>Órgão paga</b>: valor unitário estimado pelo órgão. É o teto da disputa.</div>
-    <div><b>Custo de compra</b>: quanto você paga ao fornecedor pela unidade que o edital pede. <u>Não</u> inclui imposto, frete nem margem.</div>
-    <div><b>Lance mínimo</b>: o menor preço que você pode dar e ainda ficar com {{ cfg.margem_min_pct|round|int }}% de margem, depois de pagar {{ cfg.imposto_pct|round(1) }}% de imposto e {{ cfg.frete_pct|round(1) }}% de frete. Abaixo disso, não compensa.</div>
-    <div><b>Margem máx.</b>: o que sobra se você vender pelo valor do órgão (sem disputa ou sem concorrência).</div>
-    <div><b>Margem no preço vencedor</b>: o que sobra se você vender pelo preço que costuma ganhar essas disputas no Ceará (mediana dos preços homologados em 2026 para a mesma especificação). É a referência mais realista quando há disputa. "—" quando ainda não temos esse histórico.</div>
-    <div><b>Lucro</b>: com a quantidade toda, de "vendendo no lance mínimo" até "vendendo pelo valor do órgão". Em registro de preços a quantidade é o máximo; o órgão pode comprar menos.</div>
+    <div><b>Preço vencedor</b>: preço unitário que costuma ganhar este item no Ceará (mediana dos resultados homologados no PNCP, atualizada toda noite). Nunca passa do valor do órgão. Quando aparece <span style="color:var(--warn)">estimado</span>, ainda não há histórico e usamos o valor do órgão −{{ cfg.desconto_sem_historico_pct|round|int }}%.</div>
+    <div><b>Custo de compra</b>: preço do fornecedor × quantidade. Só o produto.</div>
+    <div><b>Custo final</b>: compra + frete ({{ cfg.frete_pct|round(1) }}% sobre a compra) + impostos e taxas ({{ (cfg.imposto_pct + cfg.taxas_pct)|round(1) }}% sobre a venda), vendendo no preço vencedor.</div>
+    <div><b>Margem</b>: quanto sobra do preço vencedor depois do custo final. <span class="badge b-ok">verde</span> passa da margem mínima de {{ cfg.margem_min_pct|round|int }}%, <span class="badge b-warn">laranja</span> positiva mas abaixo dela, <span class="badge b-bad">vermelho</span> prejuízo.</div>
+    <div><b>Lance mínimo</b>: o menor preço unitário que ainda deixa {{ cfg.margem_min_pct|round|int }}% de margem. Na disputa, não desça abaixo dele.</div>
+    <div><b>Lucro</b>: vendendo toda a quantidade no preço vencedor. Em registro de preços a quantidade é o máximo; o órgão pode comprar menos.</div>
   </div>
 </details>
 
@@ -56,10 +63,10 @@
       <div class="t"><a href="/compra/{{ o.id }}">{{ o.municipio }}</a>{% if o.km is not none %} <span class="muted small" style="font-weight:400">· {{ o.km }} km</span>{% endif %}</div>
       <div class="small muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
     </div>
-    {% if o.lucro_max %}
+    {% if o.lucro %}
     <div style="text-align:right">
-      <div class="lucro">{{ brl(o.lucro_min, 0) }} – {{ brl(o.lucro_max, 0) }}</div>
-      <div class="tiny muted">lucro: no lance mínimo – no valor do órgão</div>
+      <div class="lucro">{{ brl(o.lucro, 0) }}</div>
+      <div class="tiny muted">lucro no preço vencedor · custo final {{ brl(o.custo, 0) }}</div>
     </div>
     {% endif %}
   </div>
@@ -67,40 +74,20 @@
     <span class="badge b-info">{{ o.modalidade }}</span>
     {% if o.disputa %}<span class="badge">{{ o.disputa }}</span>{% endif %}
     {% if o.srp %}<span class="badge b-warn" title="A quantidade é o máximo que o órgão pode comprar">Registro de preços</span>{% endif %}
-    {% if o.fase %}<span class="badge b-acc">Acompanhando: {{ fase_nome[o.fase] }}</span>{% endif %}
+    {% if o.n_part %}<span class="badge b-ok">Participando com {{ o.n_part }} item(ns)</span>{% elif o.fase %}<span class="badge b-acc">Acompanhando: {{ fase_nome[o.fase] }}</span>{% endif %}
     <span class="{{ 'badge b-bad' if (o.encerramento - agora).total_seconds() < 86400 else 'muted' }}">Propostas até {{ dt(o.encerramento) }} ({{ falta(o.encerramento, agora) }})</span>
     <span class="muted">· {{ o.plataforma }}</span>
   </div>
-  {% if itens.get(o.id) %}
-  <div class="tbl"><table>
-    <thead><tr><th>Item</th><th class="r">Qtd</th><th class="r">Órgão paga</th><th class="r">Custo de compra</th><th class="r">Lance mínimo</th><th class="r">Margem máx.</th><th class="r hide-m">No preço vencedor</th><th class="r hide-m">Lucro (mín. – máx.)</th></tr></thead>
-    <tbody>
-    {% for m in itens[o.id][:8] %}
-      <tr>
-        <td>{{ m.numero }}. {{ m.nome }}
-          {% if m.conf != 'alta' %}<span class="badge {{ 'b-bad' if m.conf == 'baixa' else 'b-warn' }}" title="{{ m.alerta or '' }}">conferir</span>{% endif %}
-          <div class="tiny muted">{{ (m.un or '')|lower }}</div></td>
-        <td class="r">{{ num(m.qtd) }}</td>
-        <td class="r">{{ brl(m.pv) }}</td>
-        <td class="r">{{ brl(m.custo) }}</td>
-        <td class="r"><b>{{ brl(m.pmin) }}</b></td>
-        <td class="r"><span class="badge {{ 'b-ok' if m.margem is not none and m.margem >= mm else ('b-warn' if m.margem is not none and m.margem >= 0 else 'b-bad') }}">{{ pct(m.margem) }}</span></td>
-        <td class="r hide-m">{% if m.mref is not none %}<span class="{{ 'muted' if m.mref >= mm else '' }}" style="{{ '' if m.mref >= 0 else 'color:var(--bad)' }}" title="preço vencedor típico: {{ brl(m.pref) }}">{{ pct(m.mref) }}</span>{% else %}<span class="muted">—</span>{% endif %}</td>
-        <td class="r hide-m">{% if m.margem is not none and m.margem >= mm %}{{ brl(m.lucro_min, 0) }} – {{ brl(m.lucro, 0) }}{% else %}<span class="muted">não compensa</span>{% endif %}</td>
-      </tr>
-    {% endfor %}
-    {% if itens[o.id]|length > 8 %}<tr><td colspan="8" class="muted small">e mais {{ itens[o.id]|length - 8 }} itens no detalhe</td></tr>{% endif %}
-    </tbody></table></div>
+  {% if lista.get(o.id) %}{{ tabela(lista[o.id], cfg, mm, limite=8) }}
   {% elif todas %}<div class="small muted">{{ (o.objeto or '')[:220] }}</div>{% endif %}
   <div class="row">
-    <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
+    <a class="btn pri" href="/compra/{{ o.id }}">{{ 'Abrir participação' if o.n_part else 'Abrir e escolher itens' }}</a>
     {% if o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
     <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
-    {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button>Acompanhar</button></form>{% endif %}
     <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>
   </div>
 </article>
 {% else %}
-<div class="panel muted">Nenhuma licitação aberta com esses filtros. Tente "CE todo" ou marque "todas as abertas".</div>
+<div class="panel muted">Nenhuma licitação com esses filtros. Tente "Todos que tenho preço", "CE todo" ou marque "todas as abertas".</div>
 {% endfor %}
 {% endblock %}

@@ -53,6 +53,29 @@
 </section>
 
 <section class="panel">
+  <h3>Preço que costuma vencer</h3>
+  {% if refs %}
+  <div class="stats">
+    {% for g, med, p25, p75, n, fonte, atual in refs %}
+      <div><b>{{ brl(med) }}</b><span class="muted small">{{ {'dispensa': 'Dispensas', 'pregao': 'Pregões', 'todos': 'Geral'}[g] }} · {{ n }} resultados · faixa {{ brl(p25) }} a {{ brl(p75) }}</span></div>
+    {% endfor %}
+  </div>
+  <div class="tiny muted">Mediana dos resultados homologados no Ceará nos últimos 180 dias, atualizada toda noite. Atualizado em {{ refs[0][6].strftime('%d/%m %H:%M') }} UTC.</div>
+  {% else %}<div class="muted small">Ainda sem histórico suficiente (mínimo de 5 resultados). {% if it.ref %}Usando a referência da análise anterior: {{ brl(it.ref) }}.{% endif %}</div>{% endif %}
+  {% if venc %}
+  <details><summary>Últimos {{ venc|length }} resultados</summary>
+    <div class="tbl"><table>
+      <thead><tr><th>Data</th><th>Onde</th><th>Descrição</th><th class="r">Qtd</th><th class="r">Estimado</th><th class="r">Vencedor</th><th class="r">Na unidade do catálogo</th><th>Quem ganhou</th></tr></thead>
+      <tbody>{% for d, mun, org, desc, un, q, vu, vb, ve, forn in venc %}
+        <tr><td class="small">{{ d.strftime('%d/%m') if d else '' }}</td><td class="small">{{ mun }}<div class="tiny muted">{{ (org or '')[:40] }}</div></td>
+          <td class="tiny">{{ (desc or '')[:110] }}<div class="muted">{{ un }}</div></td><td class="r">{{ num(q) }}</td>
+          <td class="r">{{ brl(ve) }}</td><td class="r"><b>{{ brl(vu) }}</b></td><td class="r">{{ brl(vb) }}</td><td class="tiny">{{ forn or '' }}</td></tr>
+      {% endfor %}</tbody></table></div>
+  </details>
+  {% endif %}
+</section>
+
+<section class="panel">
   <h3>Licitações abertas com este item</h3>
   {% for cid, mun, org, enc, desc, qtd, un, pv, mg, conf in abertas %}
     <div class="small"><a href="/compra/{{ cid }}">{{ mun }}</a> · {{ org }} · até {{ dt(enc) }} · {{ num(qtd) }} {{ (un or '')|lower }} a {{ brl(pv) }}

@@ -7,12 +7,12 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, Form, HTTPException, Request
-from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse
+from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, match, pncp
+from . import db, documentos, match, pncp
 from .fmt import brl, dt, falta, num, pct
 
 AQUI = Path(__file__).resolve().parent
@@ -76,22 +76,35 @@ def saude():
 
 
 # ------------------------------------------------------------------ radar
+ITEM_COLS = ["c", "numero", "nome", "cat", "qtd", "un", "pv", "alvo", "fonte", "ref_n", "custo", "cfinal", "margem",
+             "pmin", "lucro", "conf", "alerta", "forn", "produto", "cotacao_id"]
+ITEM_SQL = """
+    SELECT m.compra_id, ci.numero, ic.nome, ic.id, ci.quantidade, ci.unidade, m.preco_venda, m.preco_alvo, m.ref_fonte, m.ref_n,
+           m.custo_unit, m.custo_final, m.margem_ref, m.preco_minimo, m.lucro_ref, m.confianca, m.alerta,
+           co.fornecedor_nome, co.produto_cotado, m.cotacao_id
+    FROM matches m JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
+    JOIN itens_catalogo ic ON ic.id=m.catalogo_id LEFT JOIN cotacoes co ON co.id=m.cotacao_id"""
+
+
 @app.get("/", response_class=HTMLResponse)
-def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = "", todas: int = 0, baixa: int = 0,
-          u=Depends(usuario), conn=Depends(conexao)):
+def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = "", itens: str = "margem", todas: int = 0,
+          baixa: int = 0, u=Depends(usuario), conn=Depends(conexao)):
     cfg = db.cfg(conn)
     agora = db.agora()
     dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
     raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
     mods = {"dispensa": [8], "pregao": [6, 7]}.get(tipo) or cfg.get("modalidades") or [8, 6, 7]
     mm = cfg["margem_min_pct"] / 100
-    bom = f"m.margem >= %(mm)s {'' if baixa else "AND m.confianca <> 'baixa'"}"
+    conf = "" if baixa else "AND m.confianca <> 'baixa'"
+    cond = f"m.margem_ref >= %(mm)s {conf}" if itens == "margem" else f"m.catalogo_id IS NOT NULL {conf}"
     rows = conn.execute(f"""
         SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.abertura,
                c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.srp,
-               coalesce(sum(m.lucro_total) FILTER (WHERE {bom}), 0) lucro_max,
-               coalesce(sum(m.preco_minimo * %(mm)s * ci.quantidade) FILTER (WHERE {bom}), 0) lucro_min,
-               count(m.*) FILTER (WHERE {bom}) n_bons, a.fase
+               coalesce(sum(m.lucro_ref) FILTER (WHERE m.margem_ref >= %(mm)s {conf}), 0) lucro,
+               coalesce(sum(m.custo_final * ci.quantidade) FILTER (WHERE m.margem_ref >= %(mm)s {conf}), 0) custo,
+               count(m.*) FILTER (WHERE m.margem_ref >= %(mm)s {conf}) n_bons,
+               count(m.*) FILTER (WHERE {cond}) n_show, a.fase,
+               (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part
         FROM compras c
         LEFT JOIN matches m ON m.compra_id=c.id
         LEFT JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
@@ -100,11 +113,11 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
           AND (%(srp)s = '' OR (%(srp)s = 'sim' AND c.srp) OR (%(srp)s = 'nao' AND NOT coalesce(c.srp, false)))
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
         GROUP BY c.id, a.fase
-        HAVING %(todas)s = 1 OR count(m.*) FILTER (WHERE {bom}) > 0
-        ORDER BY lucro_max DESC, c.encerramento LIMIT 300""",
+        HAVING %(todas)s = 1 OR count(m.*) FILTER (WHERE {cond}) > 0
+        ORDER BY lucro DESC, c.encerramento LIMIT 300""",
         dict(mm=mm, agora=agora, mods=mods, srp=srp, q=q, ql=f"%{q}%", todas=todas)).fetchall()
     cols = ["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura", "link",
-            "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "lucro_max", "lucro_min", "n_bons", "fase"]
+            "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "lucro", "custo", "n_bons", "n_show", "fase", "n_part"]
     ops = []
     for r in rows:
         o = dict(zip(cols, r))
@@ -113,35 +126,68 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
             continue
         ops.append(o)
     ids = [o["id"] for o in ops[:80]]
-    itens = {}
+    lista = {}
     if ids:
-        for r in conn.execute(f"""
-            SELECT m.compra_id, ci.numero, ic.nome, ci.quantidade, ci.unidade, m.preco_venda, m.custo_unit, m.margem,
-                   m.preco_minimo, m.lucro_total, m.confianca, m.margem_ref, m.alerta, m.preco_ref,
-                   m.preco_minimo * %(mm)s * ci.quantidade
-            FROM matches m JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
-            JOIN itens_catalogo ic ON ic.id=m.catalogo_id
-            WHERE m.compra_id = ANY(%(ids)s) {'' if baixa else "AND m.confianca <> 'baixa'"}
-            ORDER BY m.lucro_total DESC NULLS LAST""", dict(mm=mm, ids=ids)).fetchall():
-            itens.setdefault(r[0], []).append(dict(zip(["c", "numero", "nome", "qtd", "un", "pv", "custo", "margem", "pmin",
-                                                        "lucro", "conf", "mref", "alerta", "pref", "lucro_min"], r)))
+        filtro = f"AND m.margem_ref >= %(mm)s {conf}" if itens == "margem" else conf
+        for r in conn.execute(ITEM_SQL + f" WHERE m.compra_id = ANY(%(ids)s) {filtro} ORDER BY m.lucro_ref DESC NULLS LAST",
+                              dict(mm=mm, ids=ids)).fetchall():
+            lista.setdefault(r[0], []).append(dict(zip(ITEM_COLS, r)))
     ult = conn.execute("SELECT fim, novas, erro FROM coletas WHERE fim IS NOT NULL ORDER BY id DESC LIMIT 1").fetchone()
     abertas = conn.execute("SELECT count(*) FROM compras WHERE encerramento > %s", (agora,)).fetchone()[0]
     ultima = ult[0].astimezone(db.TZ).replace(tzinfo=None) if ult else None
-    return render(req, "radar.html", ops=ops, itens=itens, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
-                  todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME)
+    return render(req, "radar.html", ops=ops, lista=lista, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
+                  itens=itens, todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME)
 
 
 # ------------------------------------------------------------------ licitação
 def _compra(conn, cid):
     r = conn.execute("""SELECT id, orgao, unidade, municipio, ibge, modalidade, disputa, encerramento, abertura, link_origem,
-                        plataforma, cnpj, ano, seq, objeto, valor_estimado, srp, numero, situacao, descartada
+                        plataforma, cnpj, ano, seq, objeto, valor_estimado, srp, numero, situacao, descartada, processo, modalidade_id
                         FROM compras WHERE id=%s""", (cid,)).fetchone()
     if not r:
         raise HTTPException(404, "Licitação não encontrada")
     return dict(zip(["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura",
                      "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
-                     "descartada"], r))
+                     "descartada", "processo", "modalidade_id"], r))
+
+
+def _itens_casados(conn, cid):
+    """{numero: melhor match} da licitação."""
+    out = {}
+    for r in conn.execute(ITEM_SQL + " WHERE m.compra_id=%s ORDER BY m.lucro_ref DESC NULLS LAST", (cid,)).fetchall():
+        d = dict(zip(ITEM_COLS, r))
+        out.setdefault(d["numero"], d)
+    return out
+
+
+def _participacao(conn, cid):
+    cols = ["numero", "catalogo_id", "cotacao_id", "preco_inicial", "lance_minimo", "preco_final", "marca", "modelo",
+            "fornecedor_id", "obs", "descricao", "qtd", "un", "pv", "forn_nome", "forn_tel", "produto"]
+    rows = conn.execute("""
+        SELECT p.item_numero, p.catalogo_id, p.cotacao_id, p.preco_inicial, p.lance_minimo, p.preco_final, p.marca, p.modelo,
+               p.fornecedor_id, p.obs, ci.descricao, ci.quantidade, ci.unidade, ci.valor_unit_est,
+               coalesce(f.nome, co.fornecedor_nome), f.telefone, co.produto_cotado
+        FROM participacao p JOIN compra_itens ci ON ci.compra_id=p.compra_id AND ci.numero=p.item_numero
+        LEFT JOIN cotacoes co ON co.id=p.cotacao_id LEFT JOIN fornecedores f ON f.id=coalesce(p.fornecedor_id, co.fornecedor_id)
+        WHERE p.compra_id=%s ORDER BY p.item_numero""", (cid,)).fetchall()
+    return [dict(zip(cols, r)) for r in rows]
+
+
+def _situacao_docs(conn, ate):
+    rows = conn.execute("SELECT nome, validade, arquivo IS NOT NULL FROM documentos ORDER BY ordem, id").fetchall()
+    sem = [n for n, v, a in rows if not a]
+    vencidos = [n for n, v, a in rows if a and v and v < ate.date()]
+    return dict(total=len(rows), com_arquivo=len(rows) - len(sem), sem=sem, vencidos=vencidos)
+
+
+def _mensagem_fornecedor(c, itens, forn):
+    linhas = [f"Olá! Aqui é o Lucas, da LK Infortech. Estou montando uma proposta para {c['orgao'].title()} ({c['municipio']}) "
+              f"e preciso confirmar preço, estoque e prazo de entrega destes itens:"]
+    for p in itens:
+        linhas.append(f"- {p['produto'] or p['descricao'][:80]}: {num(p['qtd'])} {(p['un'] or '').lower()}")
+    linhas += ["", f"A entrega seria em {c['municipio']}/CE. Vocês têm uma tabela de preço base para frete até lá?",
+               "Qual o prazo de pagamento e o pedido mínimo? Obrigado!"]
+    return "\n".join(linhas)
 
 
 @app.get("/compra/{cid:path}", response_class=HTMLResponse)
@@ -152,13 +198,9 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     c["km"] = dist.get(c["ibge"])
     itens = conn.execute("""SELECT numero, descricao, quantidade, unidade, valor_unit_est, valor_total, beneficio
                             FROM compra_itens WHERE compra_id=%s ORDER BY numero""", (cid,)).fetchall()
-    ms = {}
-    for r in conn.execute("""SELECT m.item_numero, ic.id, ic.nome, m.custo_unit, m.preco_venda, m.margem, m.preco_minimo,
-                             m.lucro_total, m.confianca, m.alerta, m.preco_ref, m.margem_ref, co.fornecedor_nome, co.produto_cotado
-                             FROM matches m JOIN itens_catalogo ic ON ic.id=m.catalogo_id
-                             LEFT JOIN cotacoes co ON co.id=m.cotacao_id WHERE m.compra_id=%s""", (cid,)).fetchall():
-        ms.setdefault(r[0], []).append(dict(zip(["n", "cat", "nome", "custo", "pv", "margem", "pmin", "lucro", "conf", "alerta",
-                                                 "pref", "mref", "forn", "produto"], r)))
+    casados = _itens_casados(conn, cid)
+    part = _participacao(conn, cid)
+    sel = {p["numero"]: p for p in part}
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
     if not arqs:
         try:
@@ -171,34 +213,119 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
             arqs = []
     ac = conn.execute("SELECT fase, notas, checklist, valor_proposta FROM acompanhamento WHERE compra_id=%s", (cid,)).fetchone()
     prazos = conn.execute("SELECT id, titulo, quando, feito FROM prazos WHERE compra_id=%s ORDER BY quando", (cid,)).fetchall()
-    temas = ["geral"] + [f"item:{m['cat']}" for lst in ms.values() for m in lst] + [f"orgao:{c['orgao']}"]
+    temas = ["geral"] + [f"item:{m['cat']}" for m in casados.values()] + [f"orgao:{c['orgao']}"]
     notas = conn.execute("SELECT tema, texto, fonte FROM conhecimento WHERE tema = ANY(%s) AND tema <> 'geral' ORDER BY id",
                          (temas,)).fetchall()
-    lucro = sum(float(m["lucro"] or 0) for lst in ms.values() for m in lst
-                if m["margem"] is not None and m["margem"] >= cfg["margem_min_pct"] / 100 and m["conf"] != "baixa")
-    return render(req, "compra.html", c=c, itens=itens, ms=ms, arqs=arqs, ac=ac, prazos=prazos, notas=notas, fases=FASES,
-                  fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, lucro=lucro)
+    mm = cfg["margem_min_pct"] / 100
+    bons = [m for m in casados.values() if m["margem"] is not None and m["margem"] >= mm and m["conf"] != "baixa"]
+    por_forn = {}
+    for p in part:
+        por_forn.setdefault((p["forn_nome"] or "Sem fornecedor", p["forn_tel"]), []).append(p)
+    msgs = [dict(nome=k[0], tel=k[1], texto=_mensagem_fornecedor(c, v, k[0])) for k, v in por_forn.items()]
+    total_part = sum(float(p["preco_final"] or p["preco_inicial"] or 0) * float(p["qtd"] or 0) for p in part)
+    empresa = cfg.get("empresa") or {}
+    falta_empresa = [k for k in ("razao_social", "cnpj", "endereco", "representante", "banco") if not empresa.get(k)]
+    return render(req, "compra.html", c=c, itens=itens, casados=casados, lista=sorted(casados.values(), key=lambda m: m["numero"]),
+                  sel=sel, part=part, msgs=msgs, total_part=total_part, arqs=arqs, ac=ac, prazos=prazos, notas=notas,
+                  fases=FASES, fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, mm=mm,
+                  lucro=sum(float(m["lucro"] or 0) for m in bons), custo=sum(float(m["cfinal"] or 0) * float(m["qtd"] or 0) for m in bons),
+                  docs=_situacao_docs(conn, c["encerramento"] or db.agora()), falta_empresa=falta_empresa,
+                  fechada=any(x in (c["disputa"] or "").lower() for x in ("sem disputa", "fechado")))
+
+
+def _garantir_acompanhamento(conn, c, extra=()):
+    r = conn.execute("SELECT checklist FROM acompanhamento WHERE compra_id=%s", (c["id"],)).fetchone()
+    lista = list(r[0] or []) if r else [{"t": t, "ok": False} for t in CHECKLIST_PADRAO]
+    ja = {x["t"] for x in lista}
+    lista += [{"t": t, "ok": False} for t in extra if t not in ja]
+    conn.execute("""INSERT INTO acompanhamento(compra_id, checklist) VALUES (%s, %s::jsonb)
+                    ON CONFLICT (compra_id) DO UPDATE SET checklist=excluded.checklist, atualizado=now()""",
+                 (c["id"], json.dumps(lista, ensure_ascii=False)))
+    if c["encerramento"] and not conn.execute("SELECT 1 FROM prazos WHERE compra_id=%s AND titulo=%s",
+                                              (c["id"], "Fim do envio de propostas")).fetchone():
+        conn.execute("INSERT INTO prazos(compra_id, titulo, quando) VALUES (%s, %s, %s)",
+                     (c["id"], "Fim do envio de propostas", c["encerramento"]))
 
 
 @app.post("/compra/{cid:path}/acompanhar")
 def acompanhar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
-    c = _compra(conn, cid)
-    lista = [{"t": t, "ok": False} for t in CHECKLIST_PADRAO]
-    conn.execute("""INSERT INTO acompanhamento(compra_id, checklist) VALUES (%s, %s::jsonb) ON CONFLICT DO NOTHING""",
-                 (cid, json.dumps(lista, ensure_ascii=False)))
-    if c["encerramento"]:
-        conn.execute("INSERT INTO prazos(compra_id, titulo, quando) VALUES (%s, %s, %s)",
-                     (cid, "Fim do envio de propostas", c["encerramento"]))
+    _garantir_acompanhamento(conn, _compra(conn, cid))
     conn.commit()
     return RedirectResponse(f"/compra/{cid}", status_code=303)
+
+
+@app.post("/compra/{cid:path}/participar")
+async def participar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    escolhidos = sorted({int(x) for x in form.getlist("item") if str(x).isdigit()})
+    c = _compra(conn, cid)
+    casados = _itens_casados(conn, cid)
+    fechada = any(x in (c["disputa"] or "").lower() for x in ("sem disputa", "fechado"))
+    conn.execute("DELETE FROM participacao WHERE compra_id=%s AND NOT (item_numero = ANY(%s))", (cid, escolhidos))
+    for n in escolhidos:
+        m = casados.get(n)
+        ci = conn.execute("SELECT valor_unit_est FROM compra_itens WHERE compra_id=%s AND numero=%s", (cid, n)).fetchone()
+        pv = float(ci[0]) if ci and ci[0] else None
+        if m:
+            # Disputa aberta: proposta inicial no teto e briga nos lances até o lance mínimo.
+            # Sem disputa / fechada: a proposta já é o preço final, então vai no preço vencedor.
+            ini = (m["alvo"] if fechada else pv) or pv
+            ini = max(float(ini), float(m["pmin"] or 0)) if ini else None
+            conn.execute("""INSERT INTO participacao(compra_id,item_numero,catalogo_id,cotacao_id,preco_inicial,lance_minimo,obs)
+                            VALUES (%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING""",
+                         (cid, n, m["cat"], m["cotacao_id"], round(ini, 2) if ini else None,
+                          round(float(m["pmin"]), 2) if m["pmin"] else None, m["produto"]))
+        else:
+            conn.execute("""INSERT INTO participacao(compra_id,item_numero,preco_inicial) VALUES (%s,%s,%s)
+                            ON CONFLICT DO NOTHING""", (cid, n, round(pv, 2) if pv else None))
+    if escolhidos:
+        forns = conn.execute("""SELECT DISTINCT coalesce(f.nome, co.fornecedor_nome) FROM participacao p
+                                LEFT JOIN cotacoes co ON co.id=p.cotacao_id LEFT JOIN fornecedores f ON f.id=co.fornecedor_id
+                                WHERE p.compra_id=%s AND co.id IS NOT NULL""", (cid,)).fetchall()
+        extra = [f"Confirmar preço, estoque e prazo com {f[0]} (mensagem pronta abaixo)" for f in forns if f[0]]
+        extra += [f"Perguntar a tabela de frete até {c['municipio']}",
+                  f"Conferir cadastro da LK na plataforma {c['plataforma']}",
+                  "Preencher marca e modelo de cada item",
+                  "Conferir no termo de referência a embalagem e a especificação de cada item escolhido",
+                  "Cadastrar a proposta inicial na plataforma",
+                  "Na disputa, não descer abaixo do lance mínimo de cada item",
+                  "Se ganhar: preencher o preço final e enviar a proposta ajustada e os documentos pedidos pelo pregoeiro"]
+        _garantir_acompanhamento(conn, c, extra)
+    conn.commit()
+    return RedirectResponse(f"/compra/{cid}#participacao", status_code=303)
+
+
+def _valor(s):
+    s = (s or "").strip().replace("R$", "").strip()
+    if not s:
+        return None
+    if "," in s:
+        s = s.replace(".", "").replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+@app.post("/compra/{cid:path}/participacao")
+async def participacao_salvar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    campos = {"ini": ("preco_inicial", _valor), "min": ("lance_minimo", _valor), "fin": ("preco_final", _valor),
+              "marca": ("marca", lambda v: (v or "").strip() or None), "modelo": ("modelo", lambda v: (v or "").strip() or None)}
+    for (n,) in conn.execute("SELECT item_numero FROM participacao WHERE compra_id=%s", (cid,)).fetchall():
+        for k, (col, conv) in campos.items():
+            if f"{k}_{n}" in form:
+                conn.execute(f"UPDATE participacao SET {col}=%s WHERE compra_id=%s AND item_numero=%s",
+                             (conv(form.get(f"{k}_{n}")), cid, n))
+    conn.commit()
+    return RedirectResponse(f"/compra/{cid}#participacao", status_code=303)
 
 
 @app.post("/compra/{cid:path}/salvar")
 def salvar_acomp(req: Request, cid: str, fase: str = Form(...), notas: str = Form(""), valor_proposta: str = Form(""),
                  u=Depends(usuario), conn=Depends(conexao)):
-    vp = float(valor_proposta.replace(".", "").replace(",", ".")) if valor_proposta.strip() else None
     conn.execute("""UPDATE acompanhamento SET fase=%s, notas=%s, valor_proposta=%s, atualizado=now() WHERE compra_id=%s""",
-                 (fase, notas, vp, cid))
+                 (fase, notas, _valor(valor_proposta), cid))
     conn.commit()
     return RedirectResponse(f"/compra/{cid}", status_code=303)
 
@@ -252,6 +379,48 @@ def nota_orgao(req: Request, cid: str, texto: str = Form(...), u=Depends(usuario
     return RedirectResponse(f"/compra/{cid}#notas", status_code=303)
 
 
+# ------------------------------------------------------------------ arquivos gerados
+def _dados_doc(conn, cid):
+    c = _compra(conn, cid)
+    part = _participacao(conn, cid)
+    if not part:
+        raise HTTPException(400, "Escolha os itens antes de gerar a proposta.")
+    return c, part, db.cfg(conn)
+
+
+def _nome_arq(c, tipo, ext):
+    base = re.sub(r"[^A-Za-z0-9]+", "_", f"{tipo}_{c['municipio']}_{c['numero'] or c['seq']}_{c['ano']}")
+    return f"{base}.{ext}"
+
+
+def _baixar(conteudo, nome, mime):
+    return Response(conteudo, media_type=mime, headers={"Content-Disposition": f'attachment; filename="{nome}"'})
+
+
+DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+
+
+@app.get("/gerar/proposta")
+def gerar_proposta(c: str, u=Depends(usuario), conn=Depends(conexao)):
+    compra_, part, cfg = _dados_doc(conn, c)
+    return _baixar(documentos.proposta(compra_, part, cfg), _nome_arq(compra_, "Proposta_LK", "docx"), DOCX)
+
+
+@app.get("/gerar/declaracoes")
+def gerar_declaracoes(c: str, u=Depends(usuario), conn=Depends(conexao)):
+    compra_, part, cfg = _dados_doc(conn, c)
+    return _baixar(documentos.declaracoes(compra_, cfg), _nome_arq(compra_, "Declaracoes_LK", "docx"), DOCX)
+
+
+@app.get("/gerar/pacote")
+def gerar_pacote(c: str, u=Depends(usuario), conn=Depends(conexao)):
+    compra_, part, cfg = _dados_doc(conn, c)
+    docs = conn.execute("SELECT nome, validade, arquivo, arquivo_nome FROM documentos WHERE arquivo IS NOT NULL ORDER BY ordem, id").fetchall()
+    z = documentos.pacote(compra_, part, cfg, docs, (compra_["encerramento"] or db.agora()).date(),
+                          _nome_arq(compra_, "Proposta_LK", "docx"), _nome_arq(compra_, "Declaracoes_LK", "docx"))
+    return _baixar(z, _nome_arq(compra_, "Pacote_LK", "zip"), "application/zip")
+
+
 # ------------------------------------------------------------------ acompanhamento
 @app.get("/acompanhamento", response_class=HTMLResponse)
 def acompanhamento(req: Request, u=Depends(usuario), conn=Depends(conexao)):
@@ -282,11 +451,14 @@ def catalogo(req: Request, u=Depends(usuario), conn=Depends(conexao)):
                (SELECT count(DISTINCT m.compra_id) FROM matches m JOIN compras c ON c.id=m.compra_id
                  WHERE m.catalogo_id=ic.id AND c.encerramento > now() AT TIME ZONE 'America/Fortaleza') abertas
         FROM itens_catalogo ic ORDER BY ic.grupo, ic.nome""").fetchall()
-    liq = 1 - cfg["imposto_pct"] / 100 - cfg["frete_pct"] / 100
+    refs = {r[0]: (float(r[1]), r[2]) for r in conn.execute(
+        "SELECT catalogo_id, mediana, n FROM refs WHERE grupo='todos' AND mediana IS NOT NULL").fetchall()}
     grupos = {}
     for r in itens:
         d = dict(zip(["id", "nome", "grupo", "unidade", "ref", "vol", "ativo", "melhor", "ncot", "abertas"], r))
-        d["margem"] = (float(d["ref"]) * liq - float(d["melhor"])) / float(d["ref"]) if d["ref"] and d["melhor"] is not None else None
+        if d["id"] in refs:
+            d["ref"], d["ref_n"] = refs[d["id"]]
+        d["margem"] = match.conta(float(d["melhor"]), float(d["ref"]), cfg)[1] if d["ref"] and d["melhor"] is not None else None
         grupos.setdefault(d["grupo"] or "Outros", []).append(d)
     orcs = conn.execute("SELECT id, fornecedor_nome, numero, data, validade, pagamento, obs, frete_tabela FROM orcamentos ORDER BY data DESC NULLS LAST").fetchall()
     return render(req, "catalogo.html", grupos=grupos, orcs=orcs, cfg=cfg)
@@ -303,14 +475,18 @@ def item(req: Request, iid: str, u=Depends(usuario), conn=Depends(conexao)):
     cots = conn.execute("""SELECT id, fornecedor_nome, data, produto_cotado, preco_cotado_txt, custo_unit, atende, obs, ativo, link
                            FROM cotacoes WHERE item_id=%s ORDER BY ativo DESC, custo_unit""", (iid,)).fetchall()
     abertas = conn.execute("""SELECT c.id, c.municipio, c.orgao, c.encerramento, ci.descricao, ci.quantidade, ci.unidade,
-                              m.preco_venda, m.margem, m.confianca FROM matches m
+                              m.preco_alvo, m.margem_ref, m.confianca FROM matches m
                               JOIN compras c ON c.id=m.compra_id JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
-                              WHERE m.catalogo_id=%s AND c.encerramento > %s ORDER BY m.margem DESC NULLS LAST LIMIT 40""",
+                              WHERE m.catalogo_id=%s AND c.encerramento > %s ORDER BY m.margem_ref DESC NULLS LAST LIMIT 40""",
                            (iid, db.agora())).fetchall()
     notas = conn.execute("SELECT texto, fonte FROM conhecimento WHERE tema=%s ORDER BY id", (f"item:{iid}",)).fetchall()
+    refs = conn.execute("SELECT grupo, mediana, p25, p75, n, fonte, atualizado FROM refs WHERE catalogo_id=%s ORDER BY grupo",
+                        (iid,)).fetchall()
+    venc = conn.execute("""SELECT data, municipio, orgao, descricao, unidade, quantidade, valor_unit, valor_base, valor_estimado, fornecedor
+                           FROM precos_vencedores WHERE catalogo_id=%s ORDER BY data DESC NULLS LAST LIMIT 25""", (iid,)).fetchall()
     forns = conn.execute("SELECT id, nome FROM fornecedores ORDER BY nome").fetchall()
     orcs = conn.execute("SELECT id, fornecedor_nome, numero FROM orcamentos ORDER BY data DESC NULLS LAST").fetchall()
-    return render(req, "item.html", it=it, cots=cots, abertas=abertas, notas=notas, forns=forns, orcs=orcs,
+    return render(req, "item.html", it=it, cots=cots, abertas=abertas, notas=notas, forns=forns, orcs=orcs, refs=refs, venc=venc,
                   agora=db.agora(), termos_txt="\n".join(", ".join(g) for g in it["termos"]),
                   excluir_txt=", ".join(it["excluir"]))
 
@@ -462,11 +638,14 @@ def config(req: Request, u=Depends(usuario), conn=Depends(conexao)):
 def config_salvar(req: Request, imposto_pct: str = Form(...), frete_pct: str = Form(...), margem_min_pct: str = Form(...),
                   cidade_base_ibge: str = Form("2304400"), raio_km: str = Form(""), mod8: str = Form(""), mod6: str = Form(""),
                   mod7: str = Form(""), alertas_ativos: str = Form(""), resumo_hora: str = Form("7"),
+                  taxas_pct: str = Form("0"), desconto_sem_historico_pct: str = Form("20"),
                   u=Depends(usuario), conn=Depends(conexao)):
     f = lambda s: float(s.replace(",", "."))
     db.set_cfg(conn, "imposto_pct", f(imposto_pct))
     db.set_cfg(conn, "frete_pct", f(frete_pct))
     db.set_cfg(conn, "margem_min_pct", f(margem_min_pct))
+    db.set_cfg(conn, "taxas_pct", f(taxas_pct or "0"))
+    db.set_cfg(conn, "desconto_sem_historico_pct", f(desconto_sem_historico_pct or "20"))
     db.set_cfg(conn, "cidade_base_ibge", cidade_base_ibge)
     db.set_cfg(conn, "raio_km", f(raio_km) if raio_km.strip() else None)
     db.set_cfg(conn, "modalidades", [m for m, v in ((8, mod8), (6, mod6), (7, mod7)) if v] or [8])
@@ -475,3 +654,71 @@ def config_salvar(req: Request, imposto_pct: str = Form(...), frete_pct: str = F
     match.recalcular(conn, db.cfg(conn))
     conn.commit()
     return RedirectResponse("/config?ok=1", status_code=303)
+
+
+@app.post("/config/empresa")
+async def config_empresa(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    campos = ["razao_social", "cnpj", "porte", "endereco", "cidade_uf", "cep", "telefone", "email", "representante",
+              "cpf_representante", "cargo", "banco", "agencia", "conta", "pix", "prazo_entrega"]
+    db.set_cfg(conn, "empresa", {k: (form.get(k) or "").strip() for k in campos})
+    v = _valor(form.get("validade_proposta_dias"))
+    if v:
+        db.set_cfg(conn, "validade_proposta_dias", int(v))
+    conn.commit()
+    return RedirectResponse("/config?ok=1#empresa", status_code=303)
+
+
+# ------------------------------------------------------------------ cofre de documentos
+@app.get("/documentos", response_class=HTMLResponse)
+def documentos_lista(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    rows = conn.execute("""SELECT id, nome, categoria, validade, arquivo_nome, octet_length(arquivo), obs, atualizado
+                           FROM documentos ORDER BY ordem, id""").fetchall()
+    grupos = {}
+    for r in rows:
+        grupos.setdefault(r[2] or "Outros", []).append(dict(zip(["id", "nome", "cat", "validade", "arq", "tam", "obs", "atual"], r)))
+    return render(req, "documentos.html", grupos=grupos, hoje=db.agora().date())
+
+
+MAX_ARQ = 8 * 1024 * 1024
+
+
+@app.post("/documentos/{did}")
+async def documento_salvar(req: Request, did: int, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    validade = (form.get("validade") or "").strip() or None
+    conn.execute("UPDATE documentos SET validade=%s, obs=%s, atualizado=now() WHERE id=%s",
+                 (validade, (form.get("obs") or "").strip() or None, did))
+    arq = form.get("arquivo")
+    if arq is not None and getattr(arq, "filename", ""):
+        dados = await arq.read()
+        if len(dados) > MAX_ARQ:
+            raise HTTPException(413, "Arquivo maior que 8 MB.")
+        if dados:
+            conn.execute("UPDATE documentos SET arquivo=%s, arquivo_nome=%s, mime=%s WHERE id=%s",
+                         (dados, arq.filename, arq.content_type, did))
+    conn.commit()
+    return RedirectResponse(f"/documentos#d{did}", status_code=303)
+
+
+@app.post("/documentos/novo/criar")
+def documento_novo(req: Request, nome: str = Form(...), categoria: str = Form("Outros"), u=Depends(usuario), conn=Depends(conexao)):
+    conn.execute("INSERT INTO documentos(nome, categoria) VALUES (%s,%s)", (nome.strip(), categoria.strip() or "Outros"))
+    conn.commit()
+    return RedirectResponse("/documentos", status_code=303)
+
+
+@app.post("/documentos/{did}/apagar")
+def documento_apagar(req: Request, did: int, u=Depends(usuario), conn=Depends(conexao)):
+    conn.execute("DELETE FROM documentos WHERE id=%s", (did,))
+    conn.commit()
+    return RedirectResponse("/documentos", status_code=303)
+
+
+@app.get("/documentos/{did}/arquivo")
+def documento_baixar(did: int, u=Depends(usuario), conn=Depends(conexao)):
+    r = conn.execute("SELECT arquivo, arquivo_nome, mime FROM documentos WHERE id=%s", (did,)).fetchone()
+    if not r or r[0] is None:
+        raise HTTPException(404)
+    return Response(bytes(r[0]), media_type=r[2] or "application/octet-stream",
+                    headers={"Content-Disposition": f'inline; filename="{r[1] or "documento"}"'})

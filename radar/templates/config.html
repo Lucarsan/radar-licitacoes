@@ -7,9 +7,11 @@
 <form method="post" action="/config" class="panel">
   <h3>Conta da margem</h3>
   <div class="filters">
-    <label>Imposto sobre a venda (%)<input name="imposto_pct" value="{{ cfg.imposto_pct }}" inputmode="decimal"></label>
-    <label>Frete e outros (% do preço)<input name="frete_pct" value="{{ cfg.frete_pct }}" inputmode="decimal"></label>
+    <label>Imposto (% sobre a venda)<input name="imposto_pct" value="{{ cfg.imposto_pct }}" inputmode="decimal"></label>
+    <label>Outras taxas (% sobre a venda)<input name="taxas_pct" value="{{ cfg.taxas_pct }}" inputmode="decimal" title="plataforma, boleto, cartão..."></label>
+    <label>Frete (% sobre a compra)<input name="frete_pct" value="{{ cfg.frete_pct }}" inputmode="decimal"></label>
     <label>Margem mínima (%)<input name="margem_min_pct" value="{{ cfg.margem_min_pct }}" inputmode="decimal"></label>
+    <label>Desconto quando não há preço vencedor (%)<input name="desconto_sem_historico_pct" value="{{ cfg.desconto_sem_historico_pct }}" inputmode="decimal"></label>
   </div>
   <p class="tiny muted" style="margin:0">{{ cfg.imposto_obs or 'O imposto é uma estimativa; troque pela alíquota real que o contador informar.' }}</p>
 
@@ -33,6 +35,42 @@
     <label>Hora do resumo da manhã<input name="resumo_hora" value="{{ cfg.resumo_hora }}" inputmode="numeric" style="width:70px"></label>
   </div>
   <button class="pri">Salvar</button>
+</form>
+
+{% set e = cfg.empresa or {} %}
+<form method="post" action="/config/empresa" class="panel" id="empresa">
+  <h3>Dados da empresa (vão na proposta e nas declarações)</h3>
+  {% if not cfg.empresa %}<div class="alert small">Preenchi o que já sabíamos. Confira e complete antes de salvar.</div>{% endif %}
+  <div class="filters">
+    <label style="flex:2 1 240px">Razão social<input name="razao_social" value="{{ e.razao_social or 'LK INFORTECH LTDA' }}"></label>
+    <label>CNPJ<input name="cnpj" value="{{ e.cnpj or '35.264.820/0001-75' }}"></label>
+    <label>Porte<select name="porte">{% for x in ['ME','EPP','Demais'] %}<option {{ 'selected' if (e.porte or 'ME') == x }}>{{ x }}</option>{% endfor %}</select></label>
+  </div>
+  <div class="filters">
+    <label style="flex:2 1 280px">Endereço<input name="endereco" value="{{ e.endereco or '' }}" placeholder="rua, número, bairro"></label>
+    <label>Cidade/UF<input name="cidade_uf" value="{{ e.cidade_uf or 'Fortaleza/CE' }}"></label>
+    <label>CEP<input name="cep" value="{{ e.cep or '' }}"></label>
+  </div>
+  <div class="filters">
+    <label>Telefone<input name="telefone" value="{{ e.telefone or '' }}"></label>
+    <label style="flex:1 1 220px">E-mail<input name="email" value="{{ e.email or '' }}"></label>
+  </div>
+  <div class="filters">
+    <label style="flex:2 1 260px">Representante legal<input name="representante" value="{{ e.representante or 'Lucas Cardeal Nogueira dos Santos' }}"></label>
+    <label>Cargo<input name="cargo" value="{{ e.cargo or 'Sócio administrador' }}"></label>
+    <label>CPF (opcional)<input name="cpf_representante" value="{{ e.cpf_representante or '' }}"></label>
+  </div>
+  <div class="filters">
+    <label>Banco<input name="banco" value="{{ e.banco or '' }}"></label>
+    <label>Agência<input name="agencia" value="{{ e.agencia or '' }}"></label>
+    <label>Conta<input name="conta" value="{{ e.conta or '' }}"></label>
+    <label>PIX<input name="pix" value="{{ e.pix or '' }}"></label>
+  </div>
+  <div class="filters">
+    <label style="flex:2 1 260px">Prazo de entrega padrão<input name="prazo_entrega" value="{{ e.prazo_entrega or '' }}" placeholder="vazio = conforme o edital"></label>
+    <label>Validade da proposta (dias)<input name="validade_proposta_dias" value="{{ cfg.validade_proposta_dias }}" inputmode="numeric"></label>
+  </div>
+  <button class="pri">Salvar dados da empresa</button>
 </form>
 
 <section class="panel">

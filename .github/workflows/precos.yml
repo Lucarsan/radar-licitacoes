@@ -1,0 +1,34 @@
+name: Preço vencedor
+
+on:
+  schedule:
+    - cron: "30 5 * * *"   # 02:30 em Fortaleza
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Reler as licitações publicadas nos últimos N dias (vazio = só as atualizadas)"
+        required: false
+  push:
+    branches: [main]
+    paths: ["radar/precos.py"]
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Atualizar preço vencedor
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIAS: ${{ github.event.inputs.dias }}
+        run: python -m radar.precos --limite-min 50

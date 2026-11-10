@@ -1,9 +1,25 @@
-"""Casa itens das licitações com o catálogo e calcula margens."""
+"""Casa itens das licitações com o catálogo e calcula custos e margens.
+
+A conta (por unidade do edital):
+  custo de compra   c  = preço do fornecedor convertido para a embalagem do edital
+  custo entregue       = c × (1 + frete%)                       frete é % sobre a compra
+  preço-alvo        p  = preço que costuma vencer (limitado ao valor do órgão);
+                         sem histórico: valor do órgão − desconto típico de disputa
+  impostos e taxas     = p × (imposto% + taxas%)                 incidem sobre a venda
+  custo final          = custo entregue + impostos e taxas
+  margem no preço vencedor = (p − custo final) ÷ p
+  lance mínimo         = custo entregue ÷ (1 − imposto% − taxas% − margem mínima%)
+"""
 import re
 
 from .normaliza import norm, tem, embalagem, cabeca
 
 _UNIDADE_SIMPLES = re.compile(r"^(UN|UND|UNID|UNIDADE|PECA|PC|AVULSO)\b")
+_PACOTE = re.compile(r"^(PACOTE|PCT|PC?T\.?|CAIXA|CX|FARDO|FD|KIT|POTE|BLOCO|RESMA|ROLO|GALAO|DUZIA)\b")
+
+
+def grupo_modalidade(mod_id):
+    return "dispensa" if mod_id == 8 else "pregao"
 
 
 def carregar_catalogo(conn):
@@ -11,12 +27,26 @@ def carregar_catalogo(conn):
     for r in conn.execute("""SELECT id, nome, termos, excluir, base_qtd, base_un, pack_exato, ref_preco
                              FROM itens_catalogo WHERE ativo""").fetchall():
         itens[r[0]] = dict(id=r[0], nome=r[1], termos=r[2] or [], excluir=r[3] or [], base_qtd=float(r[4] or 1),
-                           base_un=r[5] or "UN", pack_exato=r[6], ref_preco=float(r[7]) if r[7] is not None else None, cot=[])
+                           base_un=r[5] or "UN", pack_exato=r[6], ref_seed=float(r[7]) if r[7] is not None else None,
+                           refs={}, cot=[])
+    for cat, grupo, med, n, fonte in conn.execute("SELECT catalogo_id, grupo, mediana, n, fonte FROM refs").fetchall():
+        if cat in itens and med is not None:
+            itens[cat]["refs"][grupo] = dict(preco=float(med), n=n, fonte=fonte)
     for r in conn.execute("""SELECT id, item_id, custo_unit, atende, fornecedor_nome, obs FROM cotacoes
                              WHERE ativo AND item_id IS NOT NULL AND custo_unit IS NOT NULL AND coalesce(atende,'sim') <> 'nao'""").fetchall():
         if r[1] in itens:
             itens[r[1]]["cot"].append(dict(id=r[0], custo=float(r[2]), atende=r[3] or "sim", forn=r[4], obs=r[5]))
     return itens
+
+
+def referencia(it, grupo):
+    """Preço vencedor (na unidade do catálogo) para o tipo de licitação, com a fonte."""
+    r = it["refs"].get(grupo) or it["refs"].get("todos")
+    if r:
+        return r["preco"], r["n"], r["fonte"]
+    if it["ref_seed"]:
+        return it["ref_seed"], None, "análise de dispensas do CE (jan–out/2026)"
+    return None, None, None
 
 
 def casar(texto_norm, itens, cab=None):
@@ -38,83 +68,112 @@ def casar(texto_norm, itens, cab=None):
     return [it for s, it in achados if s == top]
 
 
-def avaliar(desc, unidade, valor_unit, qtd, it, cfg):
-    """Melhor cotação e margens para um item da licitação. Retorna dict ou None."""
-    if not it["cot"]:
-        return None
+def fator_embalagem(desc, unidade, it):
+    """(fator, confiança, alertas): quantas unidades do catálogo cabem em 1 unidade do edital.
+    fator None = embalagem incompatível (não casa)."""
     t = norm(f"{desc} {unidade or ''}")
     pack = embalagem(t, it["base_un"])
     if pack is None and it["base_un"] == "UN" and it["base_qtd"] == 1 and _UNIDADE_SIMPLES.match(norm(unidade or "")):
         pack = 1.0
     alertas = []
     if pack and it["pack_exato"] and abs(pack - it["base_qtd"]) > 1e-6:
-        return None
+        return None, None, []
     if pack:
         fator = pack / it["base_qtd"]
-        if fator > 60 or fator < 1 / 60:
-            fator, conf = 1.0, "baixa"
-            alertas.append("embalagem do edital estranha; conferir")
-        elif abs(fator - 1) < 1e-6:
-            conf = "alta"
-        else:
-            conf = "media"
-            alertas.append(f"custo convertido ×{fator:g} pela embalagem do edital")
-    else:
-        fator, conf = 1.0, "media"
-        if it["base_qtd"] != 1 or it["base_un"] != "UN":
-            alertas.append("embalagem não identificada no texto; conferir no termo de referência")
+        if fator > 600 or fator < 1 / 600:
+            return 1.0, "baixa", ["embalagem do edital estranha; conferir"]
+        if abs(fator - 1) < 1e-6:
+            return 1.0, "alta", []
+        return fator, "media", [f"custo convertido ×{fator:g} pela embalagem do edital"]
+    if it["base_qtd"] != 1 or it["base_un"] != "UN":
+        alertas.append("embalagem não identificada no texto; conferir no termo de referência")
+    if _PACOTE.match(norm(unidade or "")) and it["base_qtd"] == 1:
+        return 1.0, "baixa", ["o edital vende por pacote/caixa sem dizer quantas unidades vêm; conferir no termo de referência"]
+    return 1.0, "media", alertas
 
+
+def conta(custo, preco, cfg):
+    """Custo final unitário e margem vendendo a 'preco'."""
+    f = cfg["frete_pct"] / 100
+    t = (cfg["imposto_pct"] + cfg.get("taxas_pct", 0)) / 100
+    entregue = custo * (1 + f)
+    final = entregue + t * preco
+    return final, (preco - final) / preco if preco else None
+
+
+def lance_minimo(custo, cfg):
+    f = cfg["frete_pct"] / 100
+    t = (cfg["imposto_pct"] + cfg.get("taxas_pct", 0)) / 100
+    m = cfg["margem_min_pct"] / 100
+    return custo * (1 + f) / (1 - t - m) if 1 - t - m > 0 else None
+
+
+def avaliar(desc, unidade, valor_unit, qtd, it, cfg, grupo="dispensa"):
+    """Melhor cotação, custos e margens para um item da licitação. Retorna dict ou None."""
+    if not it["cot"]:
+        return None
+    fator, conf, alertas = fator_embalagem(desc, unidade, it)
+    if fator is None:
+        return None
     melhor = min(it["cot"], key=lambda c: (c["custo"], c["atende"] != "sim"))
     custo = melhor["custo"] * fator
     if melhor["atende"] == "parcial":
         conf = {"alta": "media", "media": "baixa"}.get(conf, conf)
         alertas.append("cotação atende parcialmente" + (f": {melhor['obs']}" if melhor.get("obs") else ""))
-
-    imp = cfg["imposto_pct"] / 100
-    fre = cfg["frete_pct"] / 100
-    mmin = cfg["margem_min_pct"] / 100
-    liquido = 1 - imp - fre
+    q = float(qtd or 0)
     pv = float(valor_unit) if valor_unit else None
-    margem = lucro = None
-    if pv:
-        margem = (pv * liquido - custo) / pv
-        lucro = (pv * liquido - custo) * float(qtd or 0)
-        if pv < custo * 0.35 or pv > custo * 8:
-            conf = "baixa"
-            alertas.append("preço do órgão muito diferente do custo; pode não ser o mesmo produto")
-    preco_min = custo / (liquido - mmin) if liquido - mmin > 0 else None
-    pref = mref = None
-    if it["ref_preco"]:
-        pref = it["ref_preco"] * fator
-        mref = (pref * liquido - custo) / pref
-    return dict(cotacao_id=melhor["id"], custo=custo, pv=pv, margem=margem, preco_min=preco_min, lucro=lucro,
-                pref=pref, mref=mref, fator=fator, conf=conf, alerta="; ".join(alertas) or None)
+    if pv and (pv < custo * 0.35 or pv > custo * 8):
+        conf = "baixa"
+        alertas.append("preço do órgão muito diferente do custo; pode não ser o mesmo produto")
+
+    ref, ref_n, fonte = referencia(it, grupo)
+    pref = ref * fator if ref else None
+    if pref:
+        alvo = min(pref, pv) if pv else pref
+        ref_fonte = "vencedor" if not pv or pref <= pv else "teto do órgão"
+    elif pv:
+        alvo = pv * (1 - cfg.get("desconto_sem_historico_pct", 20) / 100)
+        ref_fonte = "estimado"
+        alertas.append(f"sem histórico de preço vencedor; usando o valor do órgão −{cfg.get('desconto_sem_historico_pct', 20):g}%")
+    else:
+        alvo, ref_fonte = None, None
+
+    final_alvo, margem_alvo = conta(custo, alvo, cfg) if alvo else (None, None)
+    final_teto, margem_teto = conta(custo, pv, cfg) if pv else (None, None)
+    return dict(cotacao_id=melhor["id"], custo=custo, pv=pv, fator=fator, conf=conf, alerta="; ".join(alertas) or None,
+                pref=pref, alvo=alvo, ref_fonte=ref_fonte, ref_n=ref_n,
+                custo_final=final_alvo, margem_ref=margem_alvo,
+                lucro_ref=(alvo - final_alvo) * q if alvo else None,
+                margem=margem_teto, lucro=(pv - final_teto) * q if pv else None,
+                preco_min=lance_minimo(custo, cfg))
 
 
 def recalcular(conn, cfg, compra_ids=None):
     """Refaz os casamentos das licitações abertas (ou só das indicadas). Retorna nº de matches."""
     itens = carregar_catalogo(conn)
+    base = """SELECT ci.compra_id, ci.numero, ci.descricao, ci.unidade, ci.valor_unit_est, ci.quantidade, c.modalidade_id
+              FROM compra_itens ci JOIN compras c ON c.id = ci.compra_id"""
     if compra_ids is None:
-        rows = conn.execute("""SELECT ci.compra_id, ci.numero, ci.descricao, ci.unidade, ci.valor_unit_est, ci.quantidade
-                               FROM compra_itens ci JOIN compras c ON c.id = ci.compra_id
-                               WHERE c.encerramento IS NULL OR c.encerramento >= (now() AT TIME ZONE 'America/Fortaleza') - interval '1 day'""").fetchall()
+        rows = conn.execute(base + """ WHERE c.encerramento IS NULL
+                               OR c.encerramento >= (now() AT TIME ZONE 'America/Fortaleza') - interval '1 day'""").fetchall()
         conn.execute("""DELETE FROM matches m USING compras c WHERE c.id = m.compra_id
                         AND (c.encerramento IS NULL OR c.encerramento >= (now() AT TIME ZONE 'America/Fortaleza') - interval '1 day')""")
     else:
-        rows = conn.execute("""SELECT compra_id, numero, descricao, unidade, valor_unit_est, quantidade
-                               FROM compra_itens WHERE compra_id = ANY(%s)""", (list(compra_ids),)).fetchall()
+        rows = conn.execute(base + " WHERE ci.compra_id = ANY(%s)", (list(compra_ids),)).fetchall()
         conn.execute("DELETE FROM matches WHERE compra_id = ANY(%s)", (list(compra_ids),))
     novos = []
-    for cid, num, desc, un, vu, qtd in rows:
+    for cid, num, desc, un, vu, qtd, mod in rows:
         t = norm(f"{desc} {un or ''}")
         for it in casar(t, itens, cabeca(norm(desc or ""))):
-            a = avaliar(desc, un, vu, qtd, it, cfg)
+            a = avaliar(desc, un, vu, qtd, it, cfg, grupo_modalidade(mod))
             if a:
                 novos.append((cid, num, it["id"], a["cotacao_id"], a["custo"], a["pv"], a["margem"], a["preco_min"],
-                              a["lucro"], a["conf"], a["alerta"], a["pref"], a["mref"], a["fator"]))
+                              a["lucro"], a["conf"], a["alerta"], a["pref"], a["margem_ref"], a["fator"],
+                              a["alvo"], a["custo_final"], a["lucro_ref"], a["ref_fonte"], a["ref_n"]))
     if novos:
         with conn.cursor() as cur:
             cur.executemany("""INSERT INTO matches(compra_id,item_numero,catalogo_id,cotacao_id,custo_unit,preco_venda,margem,
-                               preco_minimo,lucro_total,confianca,alerta,preco_ref,margem_ref,fator)
-                               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING""", novos)
+                               preco_minimo,lucro_total,confianca,alerta,preco_ref,margem_ref,fator,
+                               preco_alvo,custo_final,lucro_ref,ref_fonte,ref_n)
+                               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING""", novos)
     return len(novos)

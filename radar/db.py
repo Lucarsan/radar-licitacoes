@@ -18,9 +18,32 @@ MIGRACOES = [
     "ALTER TABLE matches ADD COLUMN IF NOT EXISTS preco_ref numeric",
     "ALTER TABLE matches ADD COLUMN IF NOT EXISTS margem_ref numeric",
     "ALTER TABLE matches ADD COLUMN IF NOT EXISTS fator numeric",
+    "ALTER TABLE matches ADD COLUMN IF NOT EXISTS preco_alvo numeric",
+    "ALTER TABLE matches ADD COLUMN IF NOT EXISTS custo_final numeric",
+    "ALTER TABLE matches ADD COLUMN IF NOT EXISTS lucro_ref numeric",
+    "ALTER TABLE matches ADD COLUMN IF NOT EXISTS ref_fonte text",
+    "ALTER TABLE matches ADD COLUMN IF NOT EXISTS ref_n int",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS processo text",
 ]
 
-PADRAO = {"imposto_pct": 7, "frete_pct": 3, "margem_min_pct": 10, "cidade_base_ibge": "2304400",
+DOCS_PADRAO = [
+    ("Habilitação jurídica", "Contrato social (última alteração consolidada)"),
+    ("Habilitação jurídica", "Cartão CNPJ"),
+    ("Habilitação jurídica", "Documento de identidade do sócio administrador"),
+    ("Regularidade fiscal e trabalhista", "Certidão negativa de débitos federais e dívida ativa da União (Receita/PGFN)"),
+    ("Regularidade fiscal e trabalhista", "Certificado de regularidade do FGTS (CRF)"),
+    ("Regularidade fiscal e trabalhista", "Certidão negativa de débitos trabalhistas (CNDT)"),
+    ("Regularidade fiscal e trabalhista", "Certidão negativa de débitos estaduais (SEFAZ-CE)"),
+    ("Regularidade fiscal e trabalhista", "Certidão negativa de débitos municipais (Fortaleza)"),
+    ("Econômico-financeira", "Certidão negativa de falência e recuperação judicial"),
+    ("Econômico-financeira", "Balanço patrimonial do último exercício"),
+    ("Qualificação técnica", "Atestado de capacidade técnica"),
+    ("Outros", "Comprovante de cadastro no SICAF"),
+    ("Outros", "Alvará de funcionamento"),
+]
+
+PADRAO = {"imposto_pct": 7, "frete_pct": 3, "margem_min_pct": 10, "taxas_pct": 0, "desconto_sem_historico_pct": 20,
+          "validade_proposta_dias": 60, "empresa": {}, "cidade_base_ibge": "2304400",
           "raio_km": None, "modalidades": [8, 6, 7], "alertas_ativos": True, "resumo_hora": 7}
 
 
@@ -41,6 +64,9 @@ def preparar(conn):
     conn.execute((RAIZ / "db" / "schema.sql").read_text())
     for m in MIGRACOES:
         conn.execute(m)
+    if conn.execute("SELECT count(*) FROM documentos").fetchone()[0] == 0:
+        for i, (cat, nome) in enumerate(DOCS_PADRAO):
+            conn.execute("INSERT INTO documentos(nome, categoria, ordem) VALUES (%s,%s,%s)", (nome, cat, i))
     if conn.execute("SELECT count(*) FROM itens_catalogo").fetchone()[0] == 0:
         seed = (RAIZ / "db" / "seed.sql").read_text()
         seed = "\n".join(l for l in seed.splitlines() if l.strip() not in ("BEGIN;", "COMMIT;"))
@@ -52,7 +78,7 @@ def cfg(conn):
     c = dict(PADRAO)
     for k, v in conn.execute("SELECT chave, valor FROM config").fetchall():
         c[k] = v
-    for k in ("imposto_pct", "frete_pct", "margem_min_pct"):
+    for k in ("imposto_pct", "frete_pct", "margem_min_pct", "taxas_pct", "desconto_sem_historico_pct"):
         c[k] = float(c[k])
     return c
 

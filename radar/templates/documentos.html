@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Documentos{% endblock %}
+{% block body %}
+<h1>Documentos de habilitação</h1>
+<p class="muted small" style="margin:0">Guarde aqui as certidões e documentos da LK com a data de validade. O pacote .zip de cada licitação junta automaticamente os que estiverem válidos na data da sessão, e o resumo da manhã no Telegram avisa 15 dias antes de vencer. Arquivos de até 8 MB.</p>
+
+{% for g, ds in grupos.items() %}
+<section class="panel">
+  <h3>{{ g }}</h3>
+  {% for d in ds %}
+  {% set dias = (d.validade - hoje).days if d.validade else none %}
+  <form method="post" action="/documentos/{{ d.id }}" enctype="multipart/form-data" id="d{{ d.id }}" class="spread" style="border-top:1px solid var(--line);padding-top:12px;align-items:flex-start">
+    <div style="flex:1 1 260px;min-width:0">
+      <div><b>{{ d.nome }}</b></div>
+      <div class="row small" style="margin-top:4px">
+        {% if not d.arq %}<span class="badge b-warn">sem arquivo</span>
+        {% elif dias is none %}<span class="badge">sem validade</span>
+        {% elif dias < 0 %}<span class="badge b-bad">vencido há {{ -dias }} dias</span>
+        {% elif dias <= 15 %}<span class="badge b-warn">vence em {{ dias }} dias</span>
+        {% else %}<span class="badge b-ok">válido até {{ d.validade.strftime('%d/%m/%Y') }}</span>{% endif %}
+        {% if d.arq %}<a href="/documentos/{{ d.id }}/arquivo" target="_blank" rel="noopener">{{ d.arq }}</a> <span class="tiny muted">{{ (d.tam / 1024)|round|int }} KB</span>{% endif %}
+      </div>
+    </div>
+    <div class="filters" style="flex:2 1 380px">
+      <label>Arquivo<input type="file" name="arquivo" accept=".pdf,.jpg,.jpeg,.png,.zip,.doc,.docx"></label>
+      <label>Validade<input type="date" name="validade" value="{{ d.validade.isoformat() if d.validade else '' }}"></label>
+      <label style="flex:1 1 160px">Obs.<input name="obs" value="{{ d.obs or '' }}"></label>
+      <button class="pri">Salvar</button>
+    </div>
+  </form>
+  {% endfor %}
+</section>
+{% endfor %}
+
+<form method="post" action="/documentos/novo/criar" class="panel filters">
+  <label style="flex:2 1 260px">Outro documento<input name="nome" required placeholder="Ex.: Registro na Anvisa, AFE do fabricante"></label>
+  <label>Grupo<input name="categoria" value="Outros"></label>
+  <button>Adicionar</button>
+</form>
+{% endblock %}

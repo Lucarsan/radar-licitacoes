@@ -1,12 +1,13 @@
 {% extends "base.html" %}
+{% from "_itens.html" import tabela %}
 {% block title %}{{ c.municipio }} · {{ c.orgao }}{% endblock %}
 {% block body %}
 <div class="spread">
   <div>
-    <h1>{{ c.municipio }}{% if c.km is not none %} <span class="muted small">· {{ c.km }} km</span>{% endif %}</h1>
-    <div>{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · <span class="muted">{{ c.unidade }}</span>{% endif %}</div>
+    <h1>{{ c.municipio }}{% if c.km is not none %} <span class="muted small" style="font-weight:400">· {{ c.km }} km</span>{% endif %}</h1>
+    <div class="muted">{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · {{ c.unidade }}{% endif %}</div>
   </div>
-  {% if lucro %}<div style="text-align:right"><div class="lucro" style="font-weight:800;font-size:1.3rem">{{ brl(lucro) }}</div><div class="tiny muted">lucro vendendo pelo valor do órgão (máximo)</div></div>{% endif %}
+  {% if lucro %}<div style="text-align:right"><div class="lucro">{{ brl(lucro, 0) }}</div><div class="tiny muted">lucro no preço vencedor · custo final {{ brl(custo, 0) }}</div></div>{% endif %}
 </div>
 
 <div class="row small">
@@ -15,26 +16,23 @@
   {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
   {% if c.descartada %}<span class="badge b-bad">Marcada como "não me interessa"</span>{% endif %}
   <span>Propostas de {{ dt(c.abertura) }} até <b>{{ dt(c.encerramento) }}</b> ({{ falta(c.encerramento, agora) }})</span>
-  <span class="muted">· {{ c.plataforma }}</span>
+  <span class="muted">· {{ c.plataforma }}{% if c.processo %} · processo {{ c.processo }}{% endif %}</span>
 </div>
 
 <div class="row">
   {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
   <a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>
-  {% if not ac %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button class="pri">Acompanhar esta licitação</button></form>{% endif %}
   <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">{{ 'Voltar a mostrar no radar' if c.descartada else 'Não me interessa' }}</button></form>
 </div>
 
 <section class="panel">
   <h3>Objeto</h3>
   <div>{{ c.objeto }}</div>
-</section>
-
-<section class="panel">
-  <div class="spread"><h3>Arquivos (edital, termo de referência, anexos)</h3><span class="tiny muted">Leia o termo de referência: a descrição do painel nem sempre é igual à do TR.</span></div>
+  <h3 style="margin-top:6px">Arquivos do edital</h3>
   {% for a in arqs %}
     <div><a href="{{ a[3] }}" target="_blank" rel="noopener">{{ a[1] }}</a> <span class="muted small">· {{ a[2] }}</span></div>
   {% else %}<div class="muted small">Nenhum arquivo publicado no PNCP.</div>{% endfor %}
+  <div class="tiny muted">Leia o termo de referência: a descrição do painel nem sempre é igual à do TR (embalagem, medida, marca, amostra).</div>
 </section>
 
 {% if notas %}
@@ -44,59 +42,90 @@
 </section>
 {% endif %}
 
-{% macro linha(n, desc, qtd, un, vu, benef, lst) %}
-      <tr class="{{ 'hit' if lst }}">
-        <td>{{ n }}</td>
-        <td class="desc"><div class="small">{{ desc }}</div>
-          <div class="tiny muted">{{ un }}{% if benef and 'exclusiva' in (benef or '')|lower %} · exclusivo ME/EPP{% endif %}</div>
-          {% for m in lst %}
-            <div class="small" style="margin-top:4px"><b>Casou com:</b> <a href="/catalogo/item/{{ m.cat }}">{{ m.nome }}</a>
-              {% if m.forn %}· melhor cotação {{ m.forn }} ({{ m.produto }}){% endif %}
-              <span class="badge {{ 'b-ok' if m.conf == 'alta' else ('b-warn' if m.conf == 'media' else 'b-bad') }}">confiança {{ m.conf }}</span>
-              {% if m.mref is not none %}<span class="muted">· margem no preço que costuma vencer ({{ brl(m.pref) }}): {{ pct(m.mref) }}</span>{% endif %}
-              {% if m.alerta %}<div class="tiny" style="color:var(--warn)">{{ m.alerta }}</div>{% endif %}
-            </div>
-          {% endfor %}
-        </td>
-        <td class="r">{{ num(qtd) }}</td>
-        <td class="r">{{ brl(vu) }}</td>
-        {% if lst %}{% set m = lst[0] %}
-          <td class="r">{{ brl(m.custo) }}</td>
-          <td class="r"><span class="badge {{ 'b-ok' if m.margem is not none and m.margem >= cfg.margem_min_pct/100 else ('b-warn' if m.margem is not none and m.margem >= 0 else 'b-bad') }}">{{ pct(m.margem) }}</span></td>
-          <td class="r"><b>{{ brl(m.pmin) }}</b></td>
-          <td class="r">{% if m.margem is not none and m.margem >= cfg.margem_min_pct/100 %}{{ brl(((m.pmin or 0)|float) * cfg.margem_min_pct / 100 * ((qtd or 0)|float), 0) }} – {{ brl(m.lucro, 0) }}{% else %}<span class="muted">não compensa</span>{% endif %}</td>
-        {% else %}<td></td><td></td><td></td><td></td>{% endif %}
-      </tr>
-{% endmacro %}
-{% set cab %}<thead><tr><th>#</th><th>Descrição</th><th class="r">Qtd</th><th class="r">Órgão paga</th><th class="r">Custo de compra</th><th class="r">Margem</th><th class="r">Lance mínimo</th><th class="r">Lucro (mín. – máx.)</th></tr></thead>{% endset %}
-<section class="panel">
-  <div class="spread"><h3>Itens que você tem preço ({{ ms|length }} de {{ itens|length }})</h3><span class="tiny muted">Custo de compra = preço do fornecedor (sem imposto, frete ou margem). Lance mínimo = menor preço que ainda deixa a margem mínima depois de imposto e frete.</span></div>
-  {% if ms %}<div class="tbl"><table>{{ cab }}<tbody>
-    {% for n, desc, qtd, un, vu, vt, benef in itens if ms.get(n) %}{{ linha(n, desc, qtd, un, vu, benef, ms.get(n)) }}{% endfor %}
-  </tbody></table></div>{% else %}<div class="muted small">Nenhum item casou com o catálogo.</div>{% endif %}
-  {% if itens|length > ms|length %}
+<form class="panel" method="post" action="/compra/{{ c.id }}/participar" id="escolher">
+  <div class="spread"><h2>1. Escolha os itens para participar</h2>
+    <span class="tiny muted">Margem verde = dá a margem mínima de {{ cfg.margem_min_pct|round|int }}% no preço vencedor.</span></div>
+  {% if lista %}
+    {{ tabela(lista, cfg, mm, selecionavel=true, sel=sel) }}
+  {% else %}<div class="muted small">Nenhum item desta licitação casou com o catálogo.</div>{% endif %}
+  {% set outros = itens|rejectattr(0, 'in', casados)|list %}
+  {% if outros %}
   <details>
-    <summary>Ver os outros {{ itens|length - ms|length }} itens</summary>
-    <div class="tbl"><table>{{ cab }}<tbody>
-      {% for n, desc, qtd, un, vu, vt, benef in itens if not ms.get(n) %}{{ linha(n, desc, qtd, un, vu, benef, []) }}{% endfor %}
+    <summary>Outros {{ outros|length }} itens (sem preço no catálogo)</summary>
+    <div class="tbl"><table><tbody>
+    {% for n, desc, qtd, un, vu, vt, benef in outros %}
+      <tr class="{{ 'hit' if sel.get(n) }}">
+        <td><input type="checkbox" name="item" value="{{ n }}" {{ 'checked' if sel.get(n) }} aria-label="item {{ n }}"></td>
+        <td>{{ n }}</td>
+        <td class="desc small">{{ desc }}<div class="tiny muted">{{ un }}{% if benef and 'exclusiva' in (benef or '')|lower %} · exclusivo ME/EPP{% endif %}</div></td>
+        <td class="r">{{ num(qtd) }}</td><td class="r">{{ brl(vu) }}</td>
+      </tr>
+    {% endfor %}
     </tbody></table></div>
   </details>
   {% endif %}
+  <div class="row"><button class="pri">{{ 'Atualizar itens escolhidos' if part else 'Participar com os itens marcados' }}</button>
+    <span class="tiny muted">Ao confirmar, o sistema prepara a proposta, o checklist, os prazos e as mensagens para os fornecedores.</span></div>
+</form>
+
+{% if part %}
+<section class="panel" id="participacao">
+  <div class="spread"><h2>2. Sua proposta</h2><span class="lucro">{{ brl(total_part) }}</span></div>
+  <div class="note small">
+    {% if fechada %}<b>Esta disputa é fechada ou sem lances:</b> a proposta inicial já é o seu preço final. Ela veio preenchida com o preço que costuma vencer (nunca abaixo do lance mínimo).
+    {% else %}<b>Disputa com lances:</b> a proposta inicial veio no valor do órgão. Na disputa, vá baixando, mas <b>não passe do lance mínimo</b> de cada item. Se ganhar, preencha o preço final antes de gerar a proposta ajustada.{% endif %}
+  </div>
+  <form method="post" action="/compra/{{ c.id }}/participacao">
+    <div class="tbl"><table>
+      <thead><tr><th>Item</th><th class="r">Qtd</th><th class="r hide-m">Órgão paga</th><th class="r">Proposta inicial</th><th class="r">Lance mínimo</th><th class="r">Preço final</th><th>Marca</th><th>Modelo</th><th class="r">Total</th></tr></thead>
+      <tbody>
+      {% for p in part %}
+        {% set preco = p.preco_final if p.preco_final is not none else p.preco_inicial %}
+        <tr>
+          <td class="small" style="min-width:180px">{{ p.numero }}. {{ (p.descricao or '')[:90] }}{% if (p.descricao or '')|length > 90 %}…{% endif %}
+            <div class="tiny muted">{{ (p.un or '')|lower }}{% if p.forn_nome %} · {{ p.forn_nome }}: {{ p.produto or '' }}{% endif %}</div></td>
+          <td class="r">{{ num(p.qtd) }}</td>
+          <td class="r hide-m">{{ brl(p.pv) }}</td>
+          <td class="r"><input name="ini_{{ p.numero }}" value="{{ '%.2f'|format(p.preco_inicial|float) if p.preco_inicial is not none else '' }}" inputmode="decimal" style="width:92px;text-align:right"></td>
+          <td class="r"><input name="min_{{ p.numero }}" value="{{ '%.2f'|format(p.lance_minimo|float) if p.lance_minimo is not none else '' }}" inputmode="decimal" style="width:92px;text-align:right"></td>
+          <td class="r"><input name="fin_{{ p.numero }}" value="{{ '%.2f'|format(p.preco_final|float) if p.preco_final is not none else '' }}" inputmode="decimal" placeholder="após disputa" style="width:100px;text-align:right"></td>
+          <td><input name="marca_{{ p.numero }}" value="{{ p.marca or '' }}" placeholder="marca" style="width:110px"></td>
+          <td><input name="modelo_{{ p.numero }}" value="{{ p.modelo or '' }}" placeholder="modelo" style="width:110px"></td>
+          <td class="r">{{ brl((preco or 0)|float * (p.qtd or 0)|float) }}</td>
+        </tr>
+      {% endfor %}
+      </tbody></table></div>
+    <div class="row" style="margin-top:8px"><button class="pri">Salvar preços e marcas</button></div>
+  </form>
+
+  <h3 style="margin-top:8px">3. Arquivos para enviar</h3>
+  {% if falta_empresa %}<div class="alert small">Faltam dados da empresa na proposta ({{ falta_empresa|join(', ')|replace('_', ' ') }}). <a href="/config#empresa">Preencher em Ajustes</a>. O que faltar sai marcado em amarelo no Word.</div>{% endif %}
+  {% if docs.vencidos or docs.sem %}<div class="alert small">Documentos de habilitação: {{ docs.com_arquivo }} de {{ docs.total }} com arquivo{% if docs.vencidos %}; <b>vencidos na data da sessão:</b> {{ docs.vencidos|join(', ') }}{% endif %}. <a href="/documentos">Abrir o cofre de documentos</a>.</div>{% endif %}
+  <div class="row">
+    <a class="btn pri" href="/gerar/pacote?c={{ c.id|urlencode }}">Baixar pacote completo (.zip)</a>
+    <a class="btn" href="/gerar/proposta?c={{ c.id|urlencode }}">Proposta comercial (Word)</a>
+    <a class="btn" href="/gerar/declaracoes?c={{ c.id|urlencode }}">Declarações (Word)</a>
+  </div>
+  <div class="tiny muted">O pacote traz a proposta, as declarações e os documentos do cofre válidos na data da sessão. Se o edital tiver modelo próprio de proposta ou declaração, use o do edital.</div>
+
+  {% if msgs %}
+  <h3 style="margin-top:8px">4. Confirmar com os fornecedores</h3>
+  {% for m in msgs %}
+    <div class="note small">
+      <div class="spread"><b>{{ m.nome }}</b>
+        <span class="row">
+          <button type="button" onclick="copiar(this)" data-t="{{ m.texto }}">Copiar mensagem</button>
+          {% if m.tel %}{% set dig = m.tel|replace(' ','')|replace('(','')|replace(')','')|replace('-','') %}<a class="btn" target="_blank" rel="noopener" href="https://wa.me/55{{ dig }}?text={{ m.texto|urlencode }}">Abrir no WhatsApp</a>{% endif %}
+        </span></div>
+      <pre style="white-space:pre-wrap;font:inherit;margin:6px 0 0">{{ m.texto }}</pre>
+    </div>
+  {% endfor %}
+  {% endif %}
 </section>
+{% endif %}
 
 {% if ac %}
 <div class="grid2">
-  <section class="panel">
-    <h3>Acompanhamento</h3>
-    <form method="post" action="/compra/{{ c.id }}/salvar" class="filters" style="flex-direction:column;align-items:stretch">
-      <label>Fase
-        <select name="fase">{% for k, v in fases %}<option value="{{ k }}" {{ 'selected' if ac[0] == k }}>{{ v }}</option>{% endfor %}</select></label>
-      <label>Valor da proposta (R$)<input name="valor_proposta" value="{{ ac[3] if ac[3] is not none else '' }}" inputmode="decimal"></label>
-      <label>Anotações<textarea name="notas" placeholder="O que foi feito, o que o pregoeiro pediu, o que falta...">{{ ac[1] or '' }}</textarea></label>
-      <button class="pri">Salvar</button>
-    </form>
-  </section>
-
   <section class="panel" id="checklist">
     <h3>O que falta</h3>
     <ul class="check">
@@ -104,7 +133,7 @@
       <li>
         <form class="inline" method="post" action="/compra/{{ c.id }}/checklist"><input type="hidden" name="i" value="{{ loop.index0 }}">
           <input type="checkbox" {{ 'checked' if x.ok }} onchange="this.form.submit()" aria-label="feito"></form>
-        <span class="{{ 'done' if x.ok }}">{{ x.t }}</span>
+        <span class="{{ 'done' if x.ok }}" style="flex:1">{{ x.t }}</span>
         <form class="inline" method="post" action="/compra/{{ c.id }}/checklist"><input type="hidden" name="remover" value="{{ loop.index0 }}"><button class="link tiny" title="remover">remover</button></form>
       </li>
     {% endfor %}
@@ -112,12 +141,22 @@
     <form method="post" action="/compra/{{ c.id }}/checklist" class="row"><input name="novo" placeholder="Nova tarefa" style="flex:1"><button>Adicionar</button></form>
   </section>
 
+  <section class="panel">
+    <h3>Andamento</h3>
+    <form method="post" action="/compra/{{ c.id }}/salvar" class="filters" style="flex-direction:column;align-items:stretch">
+      <label>Fase
+        <select name="fase">{% for k, v in fases %}<option value="{{ k }}" {{ 'selected' if ac[0] == k }}>{{ v }}</option>{% endfor %}</select></label>
+      <label>Anotações<textarea name="notas" placeholder="O que foi feito, o que o pregoeiro pediu, o que falta...">{{ ac[1] or '' }}</textarea></label>
+      <button class="pri">Salvar</button>
+    </form>
+  </section>
+
   <section class="panel" id="prazos">
     <h3>Prazos (alerta no Telegram 24 h e 2 h antes)</h3>
     {% for pid, t, q, feito in prazos %}
       <div class="row small">
         <form class="inline" method="post" action="/prazo/{{ pid }}/feito"><input type="checkbox" {{ 'checked' if feito }} onchange="this.form.submit()" aria-label="feito"></form>
-        <span class="{{ 'done muted' if feito }}"><b>{{ dt(q) }}</b> {{ t }} <span class="muted">({{ falta(q, agora) }})</span></span>
+        <span class="{{ 'done' if feito }}"><b>{{ dt(q) }}</b> {{ t }} <span class="muted">({{ falta(q, agora) }})</span></span>
       </div>
     {% else %}<div class="muted small">Sem prazos.</div>{% endfor %}
     <form method="post" action="/compra/{{ c.id }}/prazo" class="filters">
@@ -136,4 +175,8 @@
   </section>
 </div>
 {% endif %}
+<script>
+function copiar(b){const t=b.dataset.t;const ok=()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar mensagem',1500)};
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok).catch(()=>{});}else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok();}}
+</script>
 {% endblock %}

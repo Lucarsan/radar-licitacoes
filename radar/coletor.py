@@ -33,17 +33,17 @@ def gravar_compras(conn, lista):
         atual = _ts(c.get("dataAtualizacaoGlobal") or c.get("dataAtualizacao"))
         conn.execute("""
             INSERT INTO compras(id,cnpj,ano,seq,numero,orgao,unidade,municipio,ibge,uf,modalidade_id,modalidade,disputa,srp,
-                                abertura,encerramento,objeto,valor_estimado,link_origem,plataforma,situacao,publicado,atualizado_pncp)
-            VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                                abertura,encerramento,objeto,valor_estimado,link_origem,plataforma,situacao,publicado,atualizado_pncp,processo)
+            VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
             ON CONFLICT (id) DO UPDATE SET encerramento=excluded.encerramento, abertura=excluded.abertura,
                 situacao=excluded.situacao, valor_estimado=excluded.valor_estimado, objeto=excluded.objeto,
-                atualizado_pncp=excluded.atualizado_pncp, link_origem=excluded.link_origem""",
+                atualizado_pncp=excluded.atualizado_pncp, link_origem=excluded.link_origem, processo=excluded.processo""",
             (cid, c["orgaoEntidade"]["cnpj"], c["anoCompra"], c["sequencialCompra"], c.get("numeroCompra"),
              c["orgaoEntidade"].get("razaoSocial"), u.get("nomeUnidade"), u.get("municipioNome"), u.get("codigoIbge"),
              u.get("ufSigla"), c.get("modalidadeId"), c.get("modalidadeNome"), c.get("modoDisputaNome"), c.get("srp"),
              _ts(c.get("dataAberturaProposta")), _ts(c.get("dataEncerramentoProposta")), c.get("objetoCompra"),
              c.get("valorTotalEstimado"), c.get("linkSistemaOrigem"), c.get("usuarioNome"), c.get("situacaoCompraNome"),
-             _ts(c.get("dataPublicacaoPncp")), atual))
+             _ts(c.get("dataPublicacaoPncp")), atual, c.get("processo")))
         if cid not in antes:
             novas.append(cid)
         elif atual and antes[cid] and atual > antes[cid]:
@@ -116,14 +116,14 @@ def oportunidades(conn, cfg, so_nao_notificadas=False):
     rows = conn.execute(f"""
         SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
                c.plataforma, c.cnpj, c.ano, c.seq,
-               sum(m.lucro_total) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') AS lucro,
-               sum(m.preco_minimo * %(mm)s * ci.quantidade) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') AS lucro_min,
-               count(*) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') AS n
+               sum(m.lucro_ref) FILTER (WHERE m.margem_ref >= %(mm)s AND m.confianca <> 'baixa') AS lucro,
+               sum(m.custo_final * ci.quantidade) FILTER (WHERE m.margem_ref >= %(mm)s AND m.confianca <> 'baixa') AS custo,
+               count(*) FILTER (WHERE m.margem_ref >= %(mm)s AND m.confianca <> 'baixa') AS n
         FROM compras c JOIN matches m ON m.compra_id = c.id
         JOIN compra_itens ci ON ci.compra_id = m.compra_id AND ci.numero = m.item_numero
         WHERE c.encerramento > %(agora)s AND NOT c.descartada {"AND NOT c.notificado" if so_nao_notificadas else ""}
           AND c.modalidade_id = ANY(%(mods)s)
-        GROUP BY c.id HAVING count(*) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') > 0
+        GROUP BY c.id HAVING count(*) FILTER (WHERE m.margem_ref >= %(mm)s AND m.confianca <> 'baixa') > 0
         ORDER BY lucro DESC NULLS LAST""",
         dict(mm=cfg["margem_min_pct"] / 100, agora=db.agora(), mods=cfg.get("modalidades") or [8, 6, 7])).fetchall()
     out = []
@@ -133,17 +133,18 @@ def oportunidades(conn, cfg, so_nao_notificadas=False):
             continue
         out.append(dict(id=r[0], orgao=r[1], unidade=r[2], municipio=r[3], km=km, modalidade=r[5], disputa=r[6],
                         encerramento=r[7], link=r[8], plataforma=r[9], cnpj=r[10], ano=r[11], seq=r[12],
-                        lucro=r[13], lucro_min=r[14], n=r[15]))
+                        lucro=r[13], custo=r[14], n=r[15]))
     return out
 
 
 def itens_bons(conn, cfg, cid, limite=6):
     return conn.execute("""
-        SELECT ci.numero, ic.nome, ci.quantidade, ci.unidade, m.preco_venda, m.custo_unit, m.margem, m.preco_minimo, m.lucro_total, m.confianca
+        SELECT ci.numero, ic.nome, ci.quantidade, ci.unidade, m.preco_venda, m.preco_alvo, m.ref_fonte, m.custo_unit,
+               m.custo_final, m.margem_ref, m.preco_minimo, m.lucro_ref, m.confianca
         FROM matches m JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
         JOIN itens_catalogo ic ON ic.id=m.catalogo_id
-        WHERE m.compra_id=%s AND m.margem >= %s AND m.confianca <> 'baixa'
-        ORDER BY m.lucro_total DESC NULLS LAST LIMIT %s""", (cid, cfg["margem_min_pct"] / 100, limite)).fetchall()
+        WHERE m.compra_id=%s AND m.margem_ref >= %s AND m.confianca <> 'baixa'
+        ORDER BY m.lucro_ref DESC NULLS LAST LIMIT %s""", (cid, cfg["margem_min_pct"] / 100, limite)).fetchall()
 
 
 def link_compra(o):
@@ -156,11 +157,13 @@ def msg_oportunidade(conn, cfg, o):
               f"{e(o['orgao'])}" + (f" / {e(o['unidade'])}" if o["unidade"] and o["unidade"] != o["orgao"] else ""),
               f"{e(o['modalidade'])}" + (f", {e(o['disputa'])}" if o["disputa"] else "") + f" | {e(o['plataforma'])}",
               f"Propostas até {dt(o['encerramento'])} ({falta(o['encerramento'], agora)})",
-              f"Lucro: {brl(o['lucro_min'], 0)} (no lance mínimo) a {brl(o['lucro'], 0)} (no valor do órgão), {o['n']} item(ns)", ""]
-    for num_, nome, qtd, un, pv, custo, mg, pmin, lucro, conf in itens_bons(conn, cfg, o["id"]):
+              f"{o['n']} item(ns) com margem no preço vencedor. Custo final {brl(o['custo'], 0)}, lucro estimado {brl(o['lucro'], 0)}", ""]
+    for num_, nome, qtd, un, pv, alvo, fonte, custo, cfinal, mg, pmin, lucro, conf in itens_bons(conn, cfg, o["id"]):
+        q = float(qtd or 0)
         linhas.append(f"Item {num_}: {e(nome)}, {num(qtd)} {e((un or '').lower())}")
-        linhas.append(f"  órgão paga {brl(pv)} | custo de compra {brl(custo)} | lance mínimo {brl(pmin)} | margem máx. {pct(mg)}"
-                      + ("" if conf == "alta" else " | conferir embalagem"))
+        linhas.append(f"  órgão paga {brl(pv)} | costuma vencer {brl(alvo)}" + (" (estimado)" if fonte == "estimado" else ""))
+        linhas.append(f"  custo {brl(custo)} x {num(qtd)} = {brl(float(custo) * q)} | final c/ frete e impostos {brl(float(cfinal) * q)}")
+        linhas.append(f"  margem {pct(mg)} | lucro {brl(lucro)} | lance mínimo {brl(pmin)}" + ("" if conf == "alta" else " | conferir embalagem"))
     linhas += ["", f'<a href="{link_compra(o)}">Abrir no painel</a>']
     return "\n".join(linhas)
 
@@ -172,7 +175,7 @@ def alertar_novas(conn, cfg, primeira):
         total = len(ops)
         lucro = sum(float(o["lucro"] or 0) for o in ops)
         telegram.enviar(conn, f"<b>Radar ativado.</b>\nEncontrei {total} licitações abertas no Ceará com itens que você já tem preço "
-                              f"(lucro somado de até {brl(lucro, 0)}, vendendo no valor do órgão).\n"
+                              f"(lucro somado de {brl(lucro, 0)} vendendo no preço que costuma vencer).\n"
                               f"A partir de agora aviso aqui só quando aparecer uma nova." +
                               (f'\n\n<a href="{PAINEL}">Abrir o painel</a>' if PAINEL else ""))
     elif cfg.get("alertas_ativos", True):
@@ -228,11 +231,15 @@ def resumo_manha(conn, cfg):
     linhas = [f"<b>Bom dia. Radar de {agora.strftime('%d/%m')}</b>",
               f"{len(ops)} licitações abertas com itens que você tem preço.", ""]
     for o in ops[:5]:
-        linhas.append(f"{e(o['municipio'])}: {brl(o['lucro_min'], 0)} a {brl(o['lucro'], 0)} em {o['n']} item(ns), até {dt(o['encerramento'])}")
+        linhas.append(f"{e(o['municipio'])}: lucro {brl(o['lucro'], 0)} em {o['n']} item(ns), até {dt(o['encerramento'])}")
     pr = conn.execute("""SELECT p.titulo, p.quando, c.municipio FROM prazos p JOIN compras c ON c.id=p.compra_id
                          WHERE NOT p.feito AND p.quando::date = %s ORDER BY p.quando""", (agora.date(),)).fetchall()
     if pr:
         linhas += ["", "<b>Prazos de hoje</b>"] + [f"{q.strftime('%H:%M')} {e(t)} ({e(m)})" for t, q, m in pr]
+    docs = conn.execute("""SELECT nome, validade FROM documentos WHERE arquivo IS NOT NULL AND validade IS NOT NULL
+                           AND validade <= %s ORDER BY validade""", (agora.date() + timedelta(days=15),)).fetchall()
+    if docs:
+        linhas += ["", "<b>Documentos vencendo</b>"] + [f"{v.strftime('%d/%m')} {e(n)}" for n, v in docs]
     fases = conn.execute("SELECT fase, count(*) FROM acompanhamento GROUP BY fase").fetchall()
     if fases:
         linhas += ["", "Acompanhando: " + ", ".join(f"{n} em {f}" for f, n in fases)]
