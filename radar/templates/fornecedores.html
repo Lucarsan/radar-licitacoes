@@ -2,6 +2,11 @@
 {% block title %}Fornecedores{% endblock %}
 {% block body %}
 <h1>Fornecedores</h1>
+{% if msg %}<div class="note small">{{ msg }}</div>{% endif %}
+<form method="get" action="/tabelas" class="panel filters">
+  <label style="flex:1 1 280px">Procurar nas tabelas de preço dos fornecedores<input name="q" placeholder="ex.: marcador quadro rec"></label>
+  <button class="pri">Procurar</button>
+</form>
 <div class="alert small">Roteiro: apresente a LK (fornece para órgãos públicos do Ceará), peça preço para CNPJ, pedido mínimo, prazo de boleto e entrega, <b>pergunte se há tabela de preço base para frete</b> e de quem eles compram.</div>
 
 <details class="panel">
@@ -25,6 +30,7 @@
       <div><b>{{ f.nome }}</b>{% if f.ncot %} <a class="small" href="/catalogo">· {{ f.ncot }} cotações</a>{% endif %}</div>
       <div class="small muted">{{ f.local or '' }}</div>
       {% if f.tel %}<div class="small"><a href="tel:{{ f.tel|replace(' ','')|replace('(','')|replace(')','')|replace('-','') }}">{{ f.tel }}</a></div>{% endif %}
+      {% for loja, n, ne, d in tabs.get(f.id, []) %}<div class="tiny muted">Tabela{{ ' ' ~ loja if loja }}: {{ num(n) }} produtos ({{ num(ne) }} com estoque) · {{ d.strftime('%d/%m/%Y') if d else '' }}</div>{% endfor %}
     </div>
     <div class="filters" style="flex:2">
       <label>Status<select name="status" onchange="this.form.submit()">{% for k, v in status %}<option value="{{ k }}" {{ 'selected' if (f.status or '') == k }}>{{ v }}</option>{% endfor %}</select></label>
@@ -33,6 +39,16 @@
       <button>Salvar</button>
     </div>
   </form>
+  <details class="small" style="margin:-4px 0 6px">
+    <summary>{{ 'Atualizar tabela de preços' if tabs.get(f.id) else 'Importar tabela de preços (.xlsx)' }}</summary>
+    <form method="post" action="/fornecedor/{{ f.id }}/tabela" enctype="multipart/form-data" class="filters" style="margin-top:8px">
+      <label>Planilha (.xlsx)<input type="file" name="arquivo" accept=".xlsx" required></label>
+      <label>Loja<input name="loja" placeholder="ex.: matriz, filial 6" list="lojas-{{ f.id }}"></label>
+      <datalist id="lojas-{{ f.id }}">{% for loja, n, ne, d in tabs.get(f.id, []) %}<option value="{{ loja }}">{% endfor %}</datalist>
+      <button>Importar</button>
+    </form>
+    <div class="tiny muted">A planilha precisa ter colunas de código, produto e preço (estoque e marca são opcionais). Substitui a tabela daquela loja e atualiza o preço das cotações ligadas aos códigos.</div>
+  </details>
   {% endfor %}
 </section>
 {% endfor %}

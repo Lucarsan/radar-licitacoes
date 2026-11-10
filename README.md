@@ -27,6 +27,12 @@ Na venda por item, conta só os itens com margem. Por grupo ou global, a conta �
 ### Como o radar reconhece um item
 Cada item do catálogo tem combinações de palavras que precisam aparecer na descrição do edital, palavras que impedem o casamento e a embalagem de referência (ex.: caixa com 12, 5 litros, 500 folhas). Quando o edital pede outra embalagem, o custo é convertido e o item aparece com "conferir". Tudo editável na página do item.
 
+### Tabelas de preço dos fornecedores
+Quando um fornecedor manda a tabela completa (planilha com código, produto, estoque e preço), ela é importada em *Fornecedores → Importar tabela de preços*, uma por loja. A tabela serve para três coisas:
+- **Cotações ligadas**: uma cotação com o código do produto na tabela (e quantas unidades da tabela formam a unidade do item) passa a seguir o preço da tabela sempre que ela é reimportada.
+- **Estoque**: na hora de escolher o fornecedor de um item, o radar prefere quem tem estoque para a quantidade pedida.
+- **Itens fora do catálogo**: na página da licitação, cada item sem preço mostra os produtos parecidos que os fornecedores têm, com preço e estoque. Também dá para procurar livremente em *Fornecedores → Procurar nas tabelas*.
+
 ## Configuração (uma vez)
 
 1. **Segredos do GitHub** (Settings → Secrets and variables → Actions):

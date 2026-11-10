@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Tabelas de preço{% endblock %}
+{% block body %}
+<div class="spread">
+  <h1>Tabelas de preço</h1>
+  <a href="/fornecedores" class="small">voltar aos fornecedores</a>
+</div>
+<form method="get" class="panel filters">
+  <label style="flex:1 1 280px">Palavras do produto (todas precisam aparecer; pode abreviar)<input name="q" value="{{ q }}" autofocus></label>
+  <label class="chk"><input type="checkbox" name="so_estoque" value="1" {{ 'checked' if so_estoque }}> só com estoque</label>
+  <button class="pri">Procurar</button>
+</form>
+{% if q %}
+<section class="panel">
+  <h3>{{ rows|length }}{{ '+' if rows|length >= 150 }} produtos, do mais barato ao mais caro</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Produto</th><th>Fornecedor</th><th class="r">Estoque</th><th class="r">Preço</th></tr></thead>
+    <tbody>{% for forn, cod, prod, marca, loja, est, preco, d in rows %}
+      <tr><td class="small">{{ prod }}<div class="tiny muted">{{ marca or '' }} · cód. {{ cod }}</div></td>
+        <td class="small">{{ forn }}<div class="tiny muted">{{ loja }}{% if d %} · {{ d.strftime('%d/%m') }}{% endif %}</div></td>
+        <td class="r">{{ num(est) }}</td><td class="r"><b>{{ brl(preco) }}</b></td></tr>
+    {% else %}<tr><td colspan="4" class="muted">Nada encontrado.</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <div class="tiny muted">O preço é do produto como descrito no nome (ex.: "C/100UN" é o preço do pacote).</div>
+</section>
+{% endif %}
+{% endblock %}

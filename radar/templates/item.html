@@ -20,11 +20,12 @@
   <div class="tbl"><table>
     <thead><tr><th>Fornecedor</th><th>Produto</th><th class="r">Custo na unidade</th><th>Atende</th><th></th></tr></thead>
     <tbody>
-    {% for id, f, d, prod, txt, custo, at, obs, ativo, link in cots %}
+    {% for id, f, d, prod, txt, custo, at, obs, ativo, link, cod, est in cots %}
       <tr style="{{ '' if ativo else 'opacity:.5' }}">
         <td>{{ f }}<div class="tiny muted">{{ d.strftime('%d/%m/%Y') if d else '' }}</div></td>
         <td class="small">{% if link %}<a href="{{ link }}" target="_blank" rel="noopener">{{ prod }}</a>{% else %}{{ prod }}{% endif %}
-          <div class="tiny muted">{{ txt or '' }}{% if obs %} · {{ obs }}{% endif %}</div></td>
+          <div class="tiny muted">{{ txt or '' }}{% if obs %} · {{ obs }}{% endif %}</div>
+          {% if cod %}<div class="tiny muted">ligada à tabela (cód. {{ cod }}) · estoque {{ num(est) if est is not none else '—' }} na unidade do item</div>{% endif %}</td>
         <td class="r">{{ brl(custo) }}</td>
         <td><span class="badge {{ 'b-ok' if at == 'sim' else ('b-warn' if at == 'parcial' else 'b-bad') }}">{{ at }}</span></td>
         <td><form class="inline" method="post" action="/cotacao/{{ id }}/alternar"><button class="link small">{{ 'desativar' if ativo else 'reativar' }}</button></form></td>
@@ -46,9 +47,11 @@
       <label style="flex:1 1 260px">Tabela de frete (perguntou?)<input name="frete" placeholder="Ex.: grátis em Fortaleza; interior R$ 0,80/kg"></label>
       <label style="flex:1 1 260px">Observações<input name="obs"></label>
       <label>Link<input name="link"></label>
+      <label>Código na tabela do fornecedor<input name="cod_fornecedor" placeholder="opcional"></label>
+      <label>Unid. da tabela por unid. do item<input name="mult_tabela" inputmode="decimal" placeholder="ex.: 12 ou 0,01"></label>
       <button class="pri">Salvar cotação</button>
     </form>
-    <p class="tiny muted">"Custo na unidade do item" é o custo para {{ num(it.base_qtd) }} {{ it.base_un|lower }} ({{ it.unidade or 'unidade do catálogo' }}). Se o fornecedor cotou outra embalagem, faça a conta antes.</p>
+    <p class="tiny muted">"Custo na unidade do item" é o custo para {{ num(it.base_qtd) }} {{ it.base_un|lower }} ({{ it.unidade or 'unidade do catálogo' }}). Se o fornecedor cotou outra embalagem, faça a conta antes. Com o código da tabela, o custo passa a seguir a tabela do fornecedor (preço da tabela × unidades da tabela por unidade do item) e o radar confere o estoque.</p>
   </details>
 </section>
 

@@ -13,6 +13,7 @@ A conta (por unidade do edital):
 import re
 
 from .normaliza import norm, tem, embalagem, cabeca
+from .tabelas import estoques
 
 _UNIDADE_SIMPLES = re.compile(r"^(UN|UND|UNID|UNIDADE|PECA|PC|AVULSO)\b")
 _PACOTE = re.compile(r"^(PACOTE|PCT|PC?T\.?|CAIXA|CX|FARDO|FD|KIT|POTE|BLOCO|RESMA|ROLO|GALAO|DUZIA)\b")
@@ -32,10 +33,13 @@ def carregar_catalogo(conn):
     for cat, grupo, med, n, fonte in conn.execute("SELECT catalogo_id, grupo, mediana, n, fonte FROM refs").fetchall():
         if cat in itens and med is not None:
             itens[cat]["refs"][grupo] = dict(preco=float(med), n=n, fonte=fonte)
+    est = estoques(conn)
     for r in conn.execute("""SELECT id, item_id, custo_unit, atende, fornecedor_nome, obs FROM cotacoes
                              WHERE ativo AND item_id IS NOT NULL AND custo_unit IS NOT NULL AND coalesce(atende,'sim') <> 'nao'""").fetchall():
         if r[1] in itens:
-            itens[r[1]]["cot"].append(dict(id=r[0], custo=float(r[2]), atende=r[3] or "sim", forn=r[4], obs=r[5]))
+            e, mult = est.get(r[0], (None, None))
+            itens[r[1]]["cot"].append(dict(id=r[0], custo=float(r[2]), atende=r[3] or "sim", forn=r[4], obs=r[5],
+                                           estoque=e / mult if e is not None and mult else None))
     return itens
 
 
@@ -115,12 +119,21 @@ def avaliar(desc, unidade, valor_unit, qtd, it, cfg, grupo="dispensa"):
     fator, conf, alertas = fator_embalagem(desc, unidade, it)
     if fator is None:
         return None
-    melhor = min(it["cot"], key=lambda c: (c["custo"], c["atende"] != "sim"))
+    q = float(qtd or 0)
+    precisa = q * fator  # em unidades do catálogo
+
+    def falta_estoque(c):
+        return c.get("estoque") is not None and c["estoque"] < precisa
+
+    # cotação mais barata entre as que têm estoque para a quantidade (estoque desconhecido conta como tendo)
+    melhor = min(it["cot"], key=lambda c: (falta_estoque(c), c["custo"], c["atende"] != "sim"))
     custo = melhor["custo"] * fator
+    if falta_estoque(melhor):
+        alertas.append(f"estoque de {melhor['forn']} cobre só {melhor['estoque']:.0f} de {precisa:.0f} (na embalagem do catálogo); "
+                       f"nenhum fornecedor cotado tem o suficiente")
     if melhor["atende"] == "parcial":
         conf = {"alta": "media", "media": "baixa"}.get(conf, conf)
         alertas.append("cotação atende parcialmente" + (f": {melhor['obs']}" if melhor.get("obs") else ""))
-    q = float(qtd or 0)
     pv = float(valor_unit) if valor_unit else None
     if pv and (pv < custo * 0.35 or pv > custo * 8):
         conf = "baixa"

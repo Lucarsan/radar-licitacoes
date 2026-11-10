@@ -33,6 +33,9 @@ MIGRACOES = [
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento_manual boolean NOT NULL DEFAULT false",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS grupos_manual text",
     "ALTER TABLE compra_itens ADD COLUMN IF NOT EXISTS grupo text",
+    # cotação ligada à tabela de preços do fornecedor: código do produto e unidades da tabela por unidade do catálogo
+    "ALTER TABLE cotacoes ADD COLUMN IF NOT EXISTS cod_fornecedor text",
+    "ALTER TABLE cotacoes ADD COLUMN IF NOT EXISTS mult_tabela numeric",
 ]
 
 DOCS_PADRAO = [

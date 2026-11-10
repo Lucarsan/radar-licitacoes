@@ -83,6 +83,20 @@ CREATE TABLE IF NOT EXISTS cotacoes (
 );
 CREATE INDEX IF NOT EXISTS cotacoes_item ON cotacoes(item_id);
 
+-- Tabela de preços completa de cada fornecedor (uma por loja), importada da planilha que ele manda
+CREATE TABLE IF NOT EXISTS tabela_fornecedor (
+  fornecedor_id text NOT NULL,
+  loja          text NOT NULL DEFAULT '',   -- ex.: 'matriz', 'filial 6'
+  cod           text NOT NULL,              -- código do produto no fornecedor
+  produto       text NOT NULL,
+  produto_norm  text,                       -- produto sem acento e em maiúsculas (para busca)
+  marca         text,
+  estoque       numeric,
+  preco         numeric,                    -- preço do produto como descrito (ex.: "C/100UN" = preço do pacote)
+  data          date,                       -- data da tabela
+  PRIMARY KEY (fornecedor_id, loja, cod)
+);
+
 -- Aprendizados das conversas, chats de pregoeiros, exigências por órgão etc.
 CREATE TABLE IF NOT EXISTS conhecimento (
   id       serial PRIMARY KEY,

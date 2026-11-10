@@ -7,13 +7,13 @@ import secrets
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from fastapi import Depends, FastAPI, Form, HTTPException, Request
+from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, julgamento, match, oportunidade, pncp
+from . import db, documentos, julgamento, match, oportunidade, pncp, tabelas
 from .fmt import brl, dt, falta, num, pct
 
 AQUI = Path(__file__).resolve().parent
@@ -264,12 +264,18 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     empresa = cfg.get("empresa") or {}
     falta_empresa = [k for k in ("razao_social", "cnpj", "endereco", "representante", "banco") if not empresa.get(k)]
     a = oportunidade.analisar(conn, cfg, [cid])[cid]
+    sugestoes = {}
+    for n, desc, *_ in [i for i in itens if i[0] not in casados][:60]:
+        achados = tabelas.buscar(conn, desc)
+        if achados:
+            sugestoes[n] = achados
     lista = sorted(casados.values(), key=lambda m: m["numero"])
     if a["composicao"]:
         soltos = {i["numero"] for i in a["soltos"]}
         lista = [m for m in lista if m["numero"] in soltos]
     return render(req, "compra.html", c=c, a=a, itens=itens, casados=casados, lista=lista,
                   sel=sel, part=part, msgs=msgs, total_part=total_part, arqs=arqs, ac=ac, prazos=prazos, notas=notas,
+                  sugestoes=sugestoes,
                   fases=FASES, fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, mm=mm,
                   lucro=a["lucro"], custo=a["custo"],
                   docs=_situacao_docs(conn, c["encerramento"] or db.agora()), falta_empresa=falta_empresa,
@@ -534,8 +540,11 @@ def item(req: Request, iid: str, u=Depends(usuario), conn=Depends(conexao)):
         raise HTTPException(404)
     it = dict(zip(["id", "nome", "grupo", "spec", "unidade", "ref", "p25", "est", "vol", "termos", "excluir", "base_qtd",
                    "base_un", "pack_exato", "ativo"], r))
-    cots = conn.execute("""SELECT id, fornecedor_nome, data, produto_cotado, preco_cotado_txt, custo_unit, atende, obs, ativo, link
-                           FROM cotacoes WHERE item_id=%s ORDER BY ativo DESC, custo_unit""", (iid,)).fetchall()
+    est = tabelas.estoques(conn)
+    cots = [r + ((est[r[0]][0] / est[r[0]][1]) if r[0] in est and est[r[0]][1] else None,)
+            for r in conn.execute("""SELECT id, fornecedor_nome, data, produto_cotado, preco_cotado_txt, custo_unit, atende, obs, ativo,
+                                     link, cod_fornecedor FROM cotacoes WHERE item_id=%s ORDER BY ativo DESC, custo_unit""",
+                                  (iid,)).fetchall()]
     abertas = conn.execute("""SELECT c.id, c.municipio, c.orgao, c.encerramento, ci.descricao, ci.quantidade, ci.unidade,
                               m.preco_alvo, m.margem_ref, m.confianca FROM matches m
                               JOIN compras c ON c.id=m.compra_id JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
@@ -593,16 +602,20 @@ def item_novo(req: Request, nome: str = Form(...), u=Depends(usuario), conn=Depe
 def cotacao_nova(req: Request, item_id: str = Form(...), fornecedor_id: str = Form(""), fornecedor_nome: str = Form(""),
                  orcamento_id: str = Form(""), produto: str = Form(...), preco_txt: str = Form(""), custo: str = Form(...),
                  atende: str = Form("sim"), obs: str = Form(""), link: str = Form(""), frete: str = Form(""),
+                 cod_fornecedor: str = Form(""), mult_tabela: str = Form(""),
                  u=Depends(usuario), conn=Depends(conexao)):
     if fornecedor_id and not fornecedor_nome:
         r = conn.execute("SELECT nome FROM fornecedores WHERE id=%s", (fornecedor_id,)).fetchone()
         fornecedor_nome = r[0] if r else fornecedor_id
     cid = f"{(fornecedor_id or 'forn')}-{item_id}-{datetime.now().strftime('%Y%m%d%H%M%S')}"
     conn.execute("""INSERT INTO cotacoes(id,item_id,fornecedor_id,fornecedor_nome,orcamento_id,data,produto_cotado,preco_cotado_txt,
-                    custo_unit,atende,obs,link) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    custo_unit,atende,obs,link,cod_fornecedor,mult_tabela) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
                  (cid, item_id, fornecedor_id or None, fornecedor_nome or None, orcamento_id or None, db.agora().date(),
                   produto.strip(), preco_txt.strip() or None, float(custo.replace(",", ".")), atende, obs.strip() or None,
-                  link.strip() or None))
+                  link.strip() or None, cod_fornecedor.strip() or None,
+                  float(mult_tabela.replace(",", ".")) if cod_fornecedor.strip() and mult_tabela.strip() else None))
+    if cod_fornecedor.strip() and fornecedor_id:
+        tabelas.atualizar_cotacoes(conn, fornecedor_id)
     if frete.strip() and fornecedor_id:
         conn.execute("UPDATE fornecedores SET frete=%s, atualizado=now() WHERE id=%s", (frete.strip(), fornecedor_id))
     match.recalcular(conn, db.cfg(conn))
@@ -630,7 +643,41 @@ def fornecedores(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     grupos = {}
     for r in rows:
         grupos.setdefault(r[2] or "Outros", []).append(dict(zip(["id", "nome", "grupo", "local", "tel", "status", "nota", "frete", "atual", "ncot"], r)))
-    return render(req, "fornecedores.html", grupos=grupos, status=STATUS)
+    return render(req, "fornecedores.html", grupos=grupos, status=STATUS, tabs=tabelas.resumo(conn),
+                  msg=req.query_params.get("msg"))
+
+
+@app.post("/fornecedor/{fid}/tabela")
+async def fornecedor_tabela(req: Request, fid: str, arquivo: UploadFile = File(...), loja: str = Form(""),
+                            u=Depends(usuario), conn=Depends(conexao)):
+    """Importa a planilha de preços do fornecedor (substitui a tabela daquela loja) e atualiza as cotações ligadas."""
+    from urllib.parse import quote
+    try:
+        linhas = tabelas.ler_planilha(await arquivo.read())
+    except Exception as ex:  # noqa: BLE001
+        return RedirectResponse(f"/fornecedores?msg={quote('Não consegui ler a planilha: ' + str(ex))}#f-{fid}", status_code=303)
+    n = tabelas.importar(conn, fid, loja, linhas, db.agora().date())
+    k = tabelas.atualizar_cotacoes(conn, fid)
+    match.recalcular(conn, db.cfg(conn))
+    conn.commit()
+    msg = f"{n} produtos importados{(' (' + loja.strip() + ')') if loja.strip() else ''}; {k} cotações ligadas mudaram de preço."
+    return RedirectResponse(f"/fornecedores?msg={quote(msg)}#f-{fid}", status_code=303)
+
+
+@app.get("/tabelas", response_class=HTMLResponse)
+def tabelas_busca(req: Request, q: str = "", so_estoque: int = 1, u=Depends(usuario), conn=Depends(conexao)):
+    """Busca livre nas tabelas de todos os fornecedores (todas as palavras precisam aparecer)."""
+    from .normaliza import norm
+    ws = [w for w in norm(q).split() if w][:6]
+    rows = []
+    if ws:
+        cond = " AND ".join(["t.produto_norm LIKE %s"] * len(ws))
+        rows = conn.execute(f"""
+            SELECT coalesce(f.nome, t.fornecedor_id), t.cod, t.produto, t.marca, t.loja, t.estoque, t.preco, t.data
+            FROM tabela_fornecedor t LEFT JOIN fornecedores f ON f.id = t.fornecedor_id
+            WHERE {cond} AND t.preco > 0 {'AND t.estoque > 0' if so_estoque else ''}
+            ORDER BY t.preco LIMIT 150""", [f"%{w}%" for w in ws]).fetchall()
+    return render(req, "tabelas.html", q=q, rows=rows, so_estoque=so_estoque)
 
 
 @app.post("/fornecedor/{fid}")

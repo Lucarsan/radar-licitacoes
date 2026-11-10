@@ -88,7 +88,8 @@
       <tr class="{{ 'hit' if sel.get(n) }}">
         <td><input type="checkbox" name="item" value="{{ n }}" {{ 'checked' if sel.get(n) }} aria-label="item {{ n }}"></td>
         <td>{{ n }}</td>
-        <td class="desc small">{{ desc }}<div class="tiny muted">{{ un }}{% if benef and 'exclusiva' in (benef or '')|lower %} · exclusivo ME/EPP{% endif %}</div></td>
+        <td class="desc small">{{ desc }}<div class="tiny muted">{{ un }}{% if benef and 'exclusiva' in (benef or '')|lower %} · exclusivo ME/EPP{% endif %}</div>
+          {% for s in sugestoes.get(n, []) %}<div class="tiny">Nas tabelas: {{ s.produto }} — <b>{{ brl(s.preco) }}</b> · {{ s.forn }} · estoque {{ num(s.estoque) }}</div>{% endfor %}</td>
         <td class="r">{{ num(qtd) }}</td><td class="r">{{ brl(vu) }}</td>
       </tr>
     {% endfor %}
