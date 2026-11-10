@@ -9,9 +9,10 @@ BASE = "https://pncp.gov.br/api"
 UA = "radar-licitacoes/1.0 (LK Infortech)"
 
 
-def get(url, tentativas=4):
+def get(url, tentativas=5):
     erro = None
     for i in range(tentativas):
+        espera = min(3 * (i + 1), 15)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
             with urllib.request.urlopen(req, timeout=60) as r:
@@ -21,9 +22,15 @@ def get(url, tentativas=4):
             if e.code in (204, 404):
                 return None
             erro = e
+            if e.code == 429:  # PNCP pediu calma: espera o que ele mandar (ou cada vez mais)
+                try:
+                    espera = max(int(e.headers.get("Retry-After") or 0), 20 * (i + 1))
+                except ValueError:
+                    espera = 20 * (i + 1)
         except Exception as e:  # rede, timeout, JSON truncado
             erro = e
-        time.sleep(min(3 * (i + 1), 15))
+        if i < tentativas - 1:
+            time.sleep(min(espera, 90))
     raise RuntimeError(f"PNCP não respondeu: {url} ({erro})")
 
 

@@ -279,7 +279,11 @@ def rodar():
     cid = conn.execute("INSERT INTO coletas DEFAULT VALUES RETURNING id").fetchone()[0]
     conn.commit()
     try:
-        lista = pncp.abertas("CE", cfg.get("modalidades") or [8, 6, 7])
+        try:
+            lista = pncp.abertas("CE", cfg.get("modalidades") or [8, 6, 7])
+        except RuntimeError as ex:  # PNCP fora do ar ou limitando: segue com o que já está no banco
+            print("lista do PNCP falhou; seguindo com as licitações já salvas:", ex)
+            lista = []
         novas, alteradas = gravar_compras(conn, lista)
         n_itens = baixar_itens(conn)
         n_match = match.recalcular(conn, cfg)
