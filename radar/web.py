@@ -118,7 +118,7 @@ ITEM_SQL = oportunidade.ITEM_SQL
 
 ORDENS = [("lucro", "Maior lucro"), ("perto", "Mais próximas primeiro"), ("prazo", "Prazo mais curto"),
           ("margem", "Maior margem"), ("custo", "Menor custo final"), ("novas", "Publicadas por último")]
-FILTROS = ("ordem", "itens", "tipo", "srp", "raio", "q", "todas", "baixa")
+FILTROS = ("ordem", "itens", "tipo", "srp", "raio", "q", "todas", "baixa")  # o que fica lembrado
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -132,7 +132,8 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
         r.delete_cookie("filtros")
         return r
     if not qp and req.cookies.get("filtros"):
-        return RedirectResponse("/?" + req.cookies["filtros"], status_code=303)
+        extra = f"&sync={req.query_params['sync']}" if req.query_params.get("sync") else ""
+        return RedirectResponse("/?" + req.cookies["filtros"] + extra, status_code=303)
     cfg = db.cfg(conn)
     agora = db.agora()
     dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
@@ -200,7 +201,7 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
     ultima = ult[0].astimezone(db.TZ).replace(tzinfo=None) if ult else None
     resp = render(req, "radar.html", ops=ops, lista=lista, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
                   itens=itens, todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME,
-                  ordem=ordem, ordens=ORDENS)
+                  ordem=ordem, ordens=ORDENS, tarefa=TAREFA, sync=req.query_params.get("sync"))
     if qp:
         resp.set_cookie("filtros", urlencode(qp), max_age=60 * 60 * 24 * 180, samesite="lax")
     return resp
@@ -781,10 +782,12 @@ def config(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     muns = conn.execute("SELECT ibge, nome FROM municipios ORDER BY nome").fetchall()
     coletas = conn.execute("SELECT inicio, fim, novas, com_match, alertas, erro FROM coletas ORDER BY id DESC LIMIT 12").fetchall()
     tg = bool(os.environ.get("TELEGRAM_TOKEN"))
+    base = str(req.base_url).rstrip("/").replace("http://", "https://")
+    robo_url = f"{base}/robo/{cfg.get('robo_token')}" if cfg.get("robo_token") else None
     pv = conn.execute("""SELECT (SELECT count(*) FROM precos_lidos), (SELECT count(*) FROM precos_vencedores),
                          (SELECT count(*) FROM refs WHERE grupo='todos'), (SELECT max(atualizado) FROM refs)""").fetchone()
     return render(req, "config.html", cfg=cfg, muns=muns, coletas=coletas, tg=tg, tg_chat=cfg.get("telegram_chat_id"),
-                  tarefa=TAREFA, pv=pv)
+                  tarefa=TAREFA, pv=pv, robo_url=robo_url)
 
 
 @app.post("/config")
@@ -878,12 +881,29 @@ def documento_baixar(did: int, u=Depends(usuario), conn=Depends(conexao)):
 
 
 
-@app.post("/atualizar")
-def atualizar(req: Request, o_que: str = Form("licitacoes"), dias: str = Form(""), u=Depends(usuario)):
+def _disparar(o_que="licitacoes", dias=None):
     from . import coletor, precos
     if o_que == "precos":
-        d = int(dias) if dias.strip().isdigit() else None
-        ok = _em_segundo_plano("Atualizar preço vencedor", lambda: precos.rodar(d, 40 * 60))
-    else:
-        ok = _em_segundo_plano("Buscar licitações no PNCP", coletor.rodar)
+        return _em_segundo_plano("Atualizar preço vencedor", lambda: precos.rodar(dias, 40 * 60))
+    return _em_segundo_plano("Buscar licitações no PNCP", coletor.rodar)
+
+
+@app.post("/atualizar")
+def atualizar(req: Request, o_que: str = Form("licitacoes"), dias: str = Form(""), voltar: str = Form(""), u=Depends(usuario)):
+    ok = _disparar(o_que, int(dias) if dias.strip().isdigit() else None)
+    if voltar == "radar":
+        return RedirectResponse("/?sync=" + ("1" if ok else "ocupado"), status_code=303)
     return RedirectResponse("/config?tarefa=" + ("1" if ok else "ocupado") + "#robo", status_code=303)
+
+
+@app.get("/robo/{token}", response_class=PlainTextResponse)
+def robo(token: str, o_que: str = "licitacoes", conn=Depends(conexao)):
+    """Endereço para o agendador externo (cron-job.org). Protegido pelo token mostrado em Ajustes."""
+    certo = db.cfg(conn).get("robo_token")
+    if not certo or not secrets.compare_digest(token, str(certo)):
+        raise HTTPException(404)
+    if o_que != "precos":
+        ult = conn.execute("SELECT max(fim) FROM coletas WHERE erro IS NULL").fetchone()[0]
+        if ult and (datetime.now(ult.tzinfo) - ult).total_seconds() < 10 * 60:
+            return "ok: busca recente, nada a fazer"
+    return "ok: iniciado" if _disparar(o_que) else "ok: já está rodando"

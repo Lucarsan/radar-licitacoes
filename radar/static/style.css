@@ -150,3 +150,12 @@ details.grupo[open] > summary > span:first-child::before{transform:rotate(90deg)
 .secao{font-weight:700;font-size:.95rem;padding:4px 2px;border-bottom:2px solid var(--tab);color:var(--tab)}
 .lic-aviso,.lic-grupos{border:1px solid #c9d3e3;border-top:0;padding:8px 12px}
 .lic-aviso + .tbl,.lic-aviso + .vazio{border-top:0}
+
+/* licitação recolhível */
+.lic-barra{cursor:pointer;position:relative;padding-left:40px}
+.lic-barra .seta{position:absolute;left:8px;top:9px;width:24px;height:24px;padding:0;border-radius:6px;background:#e3e9f4;color:var(--fg);font-size:1rem;font-weight:700;line-height:24px;text-align:center}
+.lic-barra .seta::before{content:'\2212'}
+.lic.recolhida .lic-barra .seta::before{content:'+'}
+.lic.recolhida .lic-corpo{display:none}
+.lic.recolhida .lic-barra{border-bottom:1px solid #c9d3e3;border-radius:6px}
+button.sync[disabled]{opacity:.6;cursor:default}

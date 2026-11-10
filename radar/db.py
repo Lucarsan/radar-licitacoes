@@ -84,6 +84,9 @@ def preparar(conn):
         if x and (x.group(1), x.group(2)) in existentes:
             continue
         conn.execute(m)
+    if not conn.execute("SELECT 1 FROM config WHERE chave='robo_token'").fetchone():
+        import secrets
+        set_cfg(conn, "robo_token", secrets.token_urlsafe(18))
     if conn.execute("SELECT count(*) FROM documentos").fetchone()[0] == 0:
         for i, (cat, nome) in enumerate(DOCS_PADRAO):
             conn.execute("INSERT INTO documentos(nome, categoria, ordem) VALUES (%s,%s,%s)", (nome, cat, i))

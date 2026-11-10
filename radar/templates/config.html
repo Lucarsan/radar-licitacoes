@@ -88,6 +88,19 @@
       <button>Atualizar preço vencedor</button>
       <label class="chk" style="padding:0">reler os últimos <input name="dias" value="{{ '' if pv[0] else '120' }}" style="width:60px" inputmode="numeric"> dias</label></form>
   </div>
+  {% if robo_url %}
+  <details>
+    <summary>Agendar pelo cron-job.org (quando o GitHub não roda)</summary>
+    <ol class="small" style="margin:8px 0 0;padding-left:18px">
+      <li>Crie uma conta grátis em cron-job.org e clique em <b>Create cronjob</b>.</li>
+      <li>Em <b>URL</b>, cole o endereço de busca abaixo. Em <b>Execution schedule</b>, escolha "Every 30 minutes" (ou personalize: das 6h às 22h). Fuso: America/Fortaleza.</li>
+      <li>Crie um segundo cronjob com o endereço do preço vencedor, uma vez por dia às 2h30.</li>
+    </ol>
+    <div class="small" style="margin-top:8px">Busca de licitações: <input readonly value="{{ robo_url }}" style="width:100%" onclick="this.select()"></div>
+    <div class="small" style="margin-top:6px">Preço vencedor: <input readonly value="{{ robo_url }}?o_que=precos" style="width:100%" onclick="this.select()"></div>
+    <div class="tiny muted" style="margin-top:6px">Esses endereços funcionam sem senha: não compartilhe. Se vazar, me peça para trocar o código.</div>
+  </details>
+  {% endif %}
   <div class="small muted">Preço vencedor: {{ pv[1] }} resultados lidos de {{ pv[0] }} licitações homologadas; {{ pv[2] }} itens com referência{% if pv[3] %}, atualizado em {{ pv[3].strftime('%d/%m %H:%M') }} UTC{% endif %}.</div>
 </section>
 

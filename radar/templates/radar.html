@@ -34,16 +34,31 @@
   <label class="chk"><input type="checkbox" name="baixa" value="1" {{ 'checked' if baixa }} onchange="this.form.submit()"> casamentos duvidosos</label>
   <a href="/?limpar=1" class="small">limpar</a>
 </form>
+<form method="post" action="/atualizar" class="inline" style="margin-left:auto">
+  <input type="hidden" name="voltar" value="radar">
+  <button class="pri sync" {{ 'disabled' if tarefa.nome and not tarefa.fim }}>{{ 'Sincronizando…' if tarefa.nome and not tarefa.fim else 'Sincronizar agora' }}</button>
+</form>
 {% endblock %}
 
 {% block body %}
+{% set rodando = tarefa.nome and not tarefa.fim %}
+{% if rodando %}<meta http-equiv="refresh" content="12">{% endif %}
+{% if rodando or sync %}
+<div class="note small">
+  {% if rodando %}<b>{{ tarefa.nome }}</b> desde {{ tarefa.inicio.strftime('%H:%M') }}… a página atualiza sozinha quando terminar.
+  {% elif sync == 'ocupado' %}Já tem uma busca rodando. Espere terminar.
+  {% elif tarefa.fim %}<b>{{ tarefa.nome }}</b>: {{ 'erro: ' ~ tarefa.erro if tarefa.erro else 'concluído' }} às {{ tarefa.fim.strftime('%H:%M') }}.
+    {% if tarefa.saida %}<span class="muted">{{ tarefa.saida.strip().splitlines()[-1] }}</span>{% endif %}{% endif %}
+</div>
+{% endif %}
 <div class="resumo">
   {% set conf_ops = ops|selectattr('a.confirmada')|list %}
   <span><b>{{ ops|length }}</b> {{ 'licitações abertas' if todas else ('licitações que valem a pena' if itens == 'margem' else 'licitações com item que você tem preço') }}
     · lucro com a conta confirmada <b>{{ brl(conf_ops|sum(attribute='lucro'), 0) }}</b> ({{ conf_ops|length }})
     {% if ops|length > conf_ops|length %}· possível <b>{{ brl((ops|sum(attribute='lucro')) - (conf_ops|sum(attribute='lucro')), 0) }}</b> ({{ ops|length - conf_ops|length }}, conferir no edital){% endif %}</span>
   <span class="muted">margem mínima {{ cfg.margem_min_pct|round|int }}% · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%
-    · <a href="#" onclick="document.getElementById('legenda').toggleAttribute('open');return false">como ler</a></span>
+    · <a href="#" onclick="document.getElementById('legenda').toggleAttribute('open');return false">como ler</a>
+    · <a href="#" onclick="todas(true);return false">recolher todas</a> · <a href="#" onclick="todas(false);return false">expandir todas</a></span>
 </div>
 
 <details class="panel" id="legenda">
@@ -62,8 +77,9 @@
 {% for o in ops %}
 {% if loop.first and o.a.confirmada %}<div class="secao">Conta confirmada</div>{% endif %}
 {% if not o.a.confirmada and (loop.first or loop.previtem.a.confirmada) %}<div class="secao">Possíveis: conferir no edital como é a disputa</div>{% endif %}
-<section class="lic">
-  <div class="lic-barra">
+<section class="lic" data-id="{{ o.id }}">
+  <div class="lic-barra" onclick="if(!event.target.closest('a,button,form,input'))alternar(this.parentElement)">
+    <button type="button" class="seta" aria-label="Expandir ou recolher" onclick="alternar(this.closest('.lic'))"></button>
     <div>
       <span class="t"><a href="/compra/{{ o.id }}">{{ o.municipio }}</a></span>
       {% if o.km is not none %}<span class="muted small"> · {{ o.km }} km</span>{% endif %}
@@ -82,6 +98,7 @@
       {% if o.lucro %}<div class="lucro">{{ brl(o.lucro, 0) }}</div><div class="tiny muted">{{ 'lucro dos grupos que se pagam' if o.a.composicao else ('lucro no preço histórico' if o.a.confirmada else 'lucro possível, se for por item') }} · custo final {{ brl(o.custo, 0) }}</div>{% endif %}
     </div>
   </div>
+  <div class="lic-corpo">
   {% if o.a.modo != 'item' %}<div class="lic-aviso">{{ gr.aviso(o.a, compacto=true) }}</div>{% endif %}
   {% if o.a.composicao %}
     <div class="lic-grupos">{{ gr.resumo(o.a, mm, limite=6) }}
@@ -95,8 +112,18 @@
     <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
     <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>
   </div>
+  </div>
 </section>
 {% else %}
 <div class="panel muted">Nenhuma licitação com esses filtros. Tente "Todos que tenho preço", "CE todo" ou marque "todas as abertas".</div>
 {% endfor %}
+<script>
+const CH='lic-recolhidas';
+function lerR(){try{return new Set(JSON.parse(localStorage.getItem(CH)||'[]'))}catch(e){return new Set()}}
+function gravarR(s){try{localStorage.setItem(CH,JSON.stringify([...s]))}catch(e){}}
+function aplicar(el,rec){el.classList.toggle('recolhida',rec)}
+function alternar(el){const s=lerR(),id=el.dataset.id,rec=!el.classList.contains('recolhida');aplicar(el,rec);rec?s.add(id):s.delete(id);gravarR(s)}
+function todas(rec){const s=lerR();document.querySelectorAll('.lic').forEach(el=>{aplicar(el,rec);rec?s.add(el.dataset.id):s.delete(el.dataset.id)});gravarR(s)}
+(function(){const s=lerR();document.querySelectorAll('.lic').forEach(el=>aplicar(el,s.has(el.dataset.id)))})();
+</script>
 {% endblock %}
