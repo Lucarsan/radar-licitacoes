@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_itens.html" import tabela %}
+{% import "_grupos.html" as gr %}
 {% block body %}
 <div class="spread">
   <h1>Radar</h1>
@@ -39,8 +40,10 @@
 </form>
 
 <div class="panel stats">
-  <div><b>{{ ops|length }}</b><span class="muted small">{{ 'licitações abertas' if todas else ('licitações com item que dá margem' if itens == 'margem' else 'licitações com item que você tem preço') }}</span></div>
-  <div><b>{{ brl(ops|sum(attribute='lucro'), 0) }}</b><span class="muted small">lucro somado no preço histórico vencedor</span></div>
+  <div><b>{{ ops|length }}</b><span class="muted small">{{ 'licitações abertas' if todas else ('licitações que valem a pena' if itens == 'margem' else 'licitações com item que você tem preço') }}</span></div>
+  {% set conf_ops = ops|selectattr('a.confirmada')|list %}
+  <div><b>{{ brl(conf_ops|sum(attribute='lucro'), 0) }}</b><span class="muted small">lucro somado nas {{ conf_ops|length }} em que a conta está confirmada (por item ou grupo inteiro)</span></div>
+  {% if ops|length > conf_ops|length %}<div><b>{{ brl((ops|sum(attribute='lucro')) - (conf_ops|sum(attribute='lucro')), 0) }}</b><span class="muted small">possível nas outras {{ ops|length - conf_ops|length }}: por lote sem composição ou tipo de disputa não lido. Confira o edital</span></div>{% endif %}
   <div><b>{{ cfg.margem_min_pct|round|int }}%</b><span class="muted small">margem mínima · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%</span></div>
 </div>
 
@@ -52,11 +55,14 @@
     <div><b>Custo final</b>: custo dos itens + frete ({{ cfg.frete_pct|round(1) }}% sobre a compra) + impostos e taxas ({{ (cfg.imposto_pct + cfg.taxas_pct)|round(1) }}% sobre a venda, no preço histórico vencedor).</div>
     <div><b>Preço histórico vencedor</b>: preço unitário que costuma ganhar este item no Ceará (mediana dos resultados homologados no PNCP, atualizada toda noite), limitado ao teto do órgão. <span style="color:var(--warn)">Estimado</span> = ainda sem histórico; usa o valor do órgão −{{ cfg.desconto_sem_historico_pct|round|int }}%.</div>
     <div><b>Lucro no preço histórico</b>: preço histórico vencedor × quantidade − custo final. A cor mostra a margem: <span class="badge b-ok">verde</span> passa de {{ cfg.margem_min_pct|round|int }}%, <span class="badge b-warn">laranja</span> positiva mas abaixo, <span class="badge b-bad">vermelho</span> prejuízo.</div>
+    <div><b>Venda por item / por grupo</b>: na venda por item você escolhe só os itens que quiser. Na disputa por grupo (ou lote, ou preço global), quem entra precisa cotar todos os itens do grupo; por isso a conta é do grupo inteiro: itens com prejuízo descontam, e itens sem preço deixam o grupo <span class="badge b-warn">falta cotar</span>. Só aparecem aqui os grupos que se pagam com a margem mínima.</div>
     <div><b>Lucro no lance mínimo</b>: o lucro se você precisar descer até o menor lance que ainda deixa {{ cfg.margem_min_pct|round|int }}% de margem. Embaixo, o valor desse lance por unidade; não desça abaixo dele.</div>
   </div>
 </details>
 
 {% for o in ops %}
+{% if loop.first and o.a.confirmada %}<h2 style="margin:6px 0 0">Conta confirmada</h2>{% endif %}
+{% if not o.a.confirmada and (loop.first or loop.previtem.a.confirmada) %}<h2 style="margin:6px 0 0">Possíveis: conferir no edital como é a disputa</h2>{% endif %}
 <article class="card">
   <div class="spread">
     <div>
@@ -66,11 +72,12 @@
     {% if o.lucro %}
     <div style="text-align:right">
       <div class="lucro">{{ brl(o.lucro, 0) }}</div>
-      <div class="tiny muted">lucro no preço histórico · custo final {{ brl(o.custo, 0) }}</div>
+      <div class="tiny muted">{{ 'lucro dos grupos que se pagam' if o.a.composicao else ('lucro no preço histórico' if o.a.confirmada else 'lucro possível, se for por item') }} · custo final {{ brl(o.custo, 0) }}</div>
     </div>
     {% endif %}
   </div>
   <div class="row small">
+    {{ gr.selo(o.a) }}
     <span class="badge b-info">{{ o.modalidade }}</span>
     {% if o.disputa %}<span class="badge">{{ o.disputa }}</span>{% endif %}
     {% if o.srp %}<span class="badge b-warn" title="A quantidade é o máximo que o órgão pode comprar">Registro de preços</span>{% endif %}
@@ -78,10 +85,15 @@
     <span class="{{ 'badge b-bad' if (o.encerramento - agora).total_seconds() < 86400 else 'muted' }}">Propostas até {{ dt(o.encerramento) }} ({{ falta(o.encerramento, agora) }})</span>
     <span class="muted">· {{ o.plataforma }}</span>
   </div>
-  {% if lista.get(o.id) %}{{ tabela(lista[o.id], cfg, mm, limite=8) }}
+  {% if o.a.modo != 'item' %}{{ gr.aviso(o.a, compacto=true) }}{% endif %}
+  {% if o.a.composicao %}
+    {{ gr.resumo(o.a, mm, limite=6) }}
+    {% set soltos = (lista.get(o.id) or [])|selectattr('numero', 'in', o.a.soltos|map(attribute='numero')|list)|list %}
+    {% if soltos %}<div class="small muted">Itens fora de grupo (disputados sozinhos):</div>{{ tabela(soltos, cfg, mm, limite=6) }}{% endif %}
+  {% elif lista.get(o.id) %}{{ tabela(lista[o.id], cfg, mm, limite=8) }}
   {% elif todas %}<div class="small muted">{{ (o.objeto or '')[:220] }}</div>{% endif %}
   <div class="row">
-    <a class="btn pri" href="/compra/{{ o.id }}">{{ 'Abrir participação' if o.n_part else 'Abrir e escolher itens' }}</a>
+    <a class="btn pri" href="/compra/{{ o.id }}">{{ 'Abrir participação' if o.n_part else ('Abrir e escolher grupos' if o.a.composicao else 'Abrir e escolher itens') }}</a>
     {% if o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
     <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
     <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>

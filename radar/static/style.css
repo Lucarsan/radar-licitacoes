@@ -94,3 +94,14 @@ details[open] summary::before{transform:rotate(90deg)}
   td,th{padding:7px 5px}
   .panel,.card{padding:16px}
 }
+
+/* tipo de disputa e grupos */
+.modo{padding:10px 14px;border-radius:12px;background:var(--soft);font-size:.9rem}
+.modo.b-ok{background:var(--ok-bg);color:var(--fg)} .modo.b-warn{background:var(--warn-bg);color:var(--fg)} .modo.b-bad{background:var(--bad-bg);color:var(--fg)}
+details.grupo{border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+details.grupo > summary{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;cursor:pointer;list-style:none}
+details.grupo > summary::-webkit-details-marker{display:none}
+details.grupo > summary::before{display:none}
+details.grupo > summary{color:var(--fg);font-weight:400}
+details.grupo > summary > span:first-child::before{content:"›";display:inline-block;margin-right:8px;color:var(--accent);transition:transform .15s}
+details.grupo[open] > summary > span:first-child::before{transform:rotate(90deg)}

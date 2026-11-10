@@ -24,6 +24,15 @@ MIGRACOES = [
     "ALTER TABLE matches ADD COLUMN IF NOT EXISTS ref_fonte text",
     "ALTER TABLE matches ADD COLUMN IF NOT EXISTS ref_n int",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS processo text",
+    # tipo de disputa: item, grupo (lote) ou global; e a que grupo cada item pertence
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento text",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento_fonte text",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento_trecho text",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento_ok boolean NOT NULL DEFAULT false",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento_em timestamptz",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento_manual boolean NOT NULL DEFAULT false",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS grupos_manual text",
+    "ALTER TABLE compra_itens ADD COLUMN IF NOT EXISTS grupo text",
 ]
 
 DOCS_PADRAO = [

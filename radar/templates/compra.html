@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_itens.html" import tabela %}
+{% import "_grupos.html" as gr %}
 {% block title %}{{ c.municipio }} · {{ c.orgao }}{% endblock %}
 {% block body %}
 <div class="spread">
@@ -7,10 +8,11 @@
     <h1>{{ c.municipio }}{% if c.km is not none %} <span class="muted small" style="font-weight:400">· {{ c.km }} km</span>{% endif %}</h1>
     <div class="muted">{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · {{ c.unidade }}{% endif %}</div>
   </div>
-  {% if lucro %}<div style="text-align:right"><div class="lucro">{{ brl(lucro, 0) }}</div><div class="tiny muted">lucro no preço histórico · custo final {{ brl(custo, 0) }}</div></div>{% endif %}
+  {% if lucro %}<div style="text-align:right"><div class="lucro">{{ brl(lucro, 0) }}</div><div class="tiny muted">{{ 'lucro dos grupos que se pagam' if a.composicao else 'lucro no preço histórico' }} · custo final {{ brl(custo, 0) }}</div></div>{% endif %}
 </div>
 
 <div class="row small">
+  {{ gr.selo(a) }}
   <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
   {% if c.disputa %}<span class="badge">{{ c.disputa }}</span>{% endif %}
   {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
@@ -42,13 +44,42 @@
 </section>
 {% endif %}
 
+<section class="panel" id="disputa">
+  <div class="spread"><h2>Como é a disputa</h2></div>
+  {{ gr.aviso(a) }}
+  {% if a.trecho %}<div class="tiny muted">Trecho do edital: “{{ a.trecho|lower }}”</div>{% endif %}
+  {% if a.composicao %}
+    {{ gr.resumo(a, mm, todos=true, limite=99) }}
+    <h3 style="margin-top:4px">1. Escolha os grupos</h3>
+    {% for g in a.grupos %}{{ gr.detalhe(g, c, mm, sel, aberto=(g.tem_match and a.grupos|length <= 6)) }}{% endfor %}
+  {% endif %}
+  <details>
+    <summary class="small">O radar errou? Ajustar o tipo de disputa e os grupos</summary>
+    <form method="post" action="/compra/{{ c.id }}/julgamento" style="margin-top:8px;display:flex;flex-direction:column;gap:10px">
+      <label>Tipo de disputa
+        <select name="modo">
+          <option value="" {{ 'selected' if not a.manual }}>Automático (ler do edital)</option>
+          <option value="item" {{ 'selected' if a.manual and a.modo == 'item' }}>Por item</option>
+          <option value="grupo" {{ 'selected' if a.manual and a.modo == 'grupo' }}>Por grupo / lote</option>
+          <option value="global" {{ 'selected' if a.manual and a.modo == 'global' }}>Global (tudo junto)</option>
+        </select></label>
+      <label>Grupos (só para "por grupo"; um por linha, no formato <i>nome: itens</i>)
+        <textarea name="grupos" placeholder="Lote 1: 1-11&#10;Lote 2: 12-22&#10;Lote 3: 23, 24, 30-35">{{ a.grupos_manual or '' }}</textarea></label>
+      <div class="row"><button class="pri">Salvar</button><span class="tiny muted">Vale até você voltar para "Automático".</span></div>
+    </form>
+  </details>
+</section>
+
+{% if not a.composicao or a.soltos %}
 <form class="panel" method="post" action="/compra/{{ c.id }}/participar" id="escolher">
-  <div class="spread"><h2>1. Escolha os itens para participar</h2>
+  <div class="spread"><h2>{{ '2. Itens fora de grupo' if a.composicao else '1. Escolha os itens para participar' }}</h2>
     <span class="tiny muted">Margem verde = dá a margem mínima de {{ cfg.margem_min_pct|round|int }}% no preço vencedor.</span></div>
   {% if lista %}
     {{ tabela(lista, cfg, mm, selecionavel=true, sel=sel) }}
   {% else %}<div class="muted small">Nenhum item desta licitação casou com o catálogo.</div>{% endif %}
-  {% set outros = itens|rejectattr(0, 'in', casados)|list %}
+  {% set soltos_n = a.soltos|map(attribute='numero')|list %}
+  {% set outros = itens|rejectattr(0, 'in', casados)|selectattr(0, 'in', soltos_n)|list %}
+  {% for n in sel if n not in soltos_n %}<input type="hidden" name="item" value="{{ n }}">{% endfor %}
   {% if outros %}
   <details>
     <summary>Outros {{ outros|length }} itens (sem preço no catálogo)</summary>
@@ -67,6 +98,7 @@
   <div class="row"><button class="pri">{{ 'Atualizar itens escolhidos' if part else 'Participar com os itens marcados' }}</button>
     <span class="tiny muted">Ao confirmar, o sistema prepara a proposta, o checklist, os prazos e as mensagens para os fornecedores.</span></div>
 </form>
+{% endif %}
 
 {% if part %}
 <section class="panel" id="participacao">

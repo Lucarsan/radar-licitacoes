@@ -1,0 +1,87 @@
+{# Como a licitação é disputada e a conta por grupo. #}
+
+{% macro selo(a) %}
+<span class="badge {{ a.classe }}" title="{{ a.explicacao }}">{{ a.rotulo }}</span>
+{% endmacro %}
+
+{% macro aviso(a, compacto=false) %}
+<div class="modo {{ a.classe }}">
+  <b>{{ a.rotulo }}.</b> {{ a.explicacao }}
+  {% if not compacto and a.fonte %}<span class="tiny muted">Fonte: {{ a.fonte }}.</span>{% endif %}
+</div>
+{% endmacro %}
+
+{# Tabela-resumo: uma linha por grupo. #}
+{% macro resumo(a, mm, todos=false, limite=8) %}
+{% set gs = a.grupos if todos else a.grupos_com_match %}
+<div class="tbl"><table>
+  <thead><tr>
+    <th>Grupo</th>
+    <th class="r" title="Itens do grupo que você tem preço confiável">Itens com preço</th>
+    <th class="r" title="Soma do valor estimado de todos os itens do grupo">Órgão paga (grupo)</th>
+    <th class="r" title="Custo final dos itens com preço, com frete e impostos">Custo final</th>
+    <th class="r" title="Soma do lucro dos itens com preço, no preço histórico vencedor. Itens com prejuízo entram descontando">Lucro do grupo</th>
+    <th>Situação</th>
+  </tr></thead>
+  <tbody>
+  {% for g in gs[:limite] %}
+    <tr>
+      <td><b>{{ g.nome }}</b><div class="tiny muted">{{ g.n }} itens</div></td>
+      <td class="r">{{ g.n_preco }} de {{ g.n }}<div class="tiny muted">{{ pct(g.cobertura) }} do valor</div></td>
+      <td class="r">{{ brl(g.valor, 0) }}</td>
+      <td class="r">{{ brl(g.custo, 0) if g.n_preco else '—' }}</td>
+      <td class="r">{% if g.n_preco %}<b style="{{ 'color:var(--bad)' if g.lucro < 0 else '' }}">{{ brl(g.lucro, 0) }}</b>
+          <div><span class="badge {{ 'b-ok' if g.margem is not none and g.margem >= mm else ('b-warn' if g.margem is not none and g.margem >= 0 else 'b-bad') }}">{{ pct(g.margem) }}</span></div>
+        {% else %}—{% endif %}</td>
+      <td><span class="badge {{ g.status_cls }}">{{ g.status_txt }}</span>
+        {% if g.faltam %}<div class="tiny muted">falta cotar {{ g.faltam|length }} ({{ brl(g.valor_faltam, 0) }})</div>{% endif %}
+        {% if g.negativos %}<div class="tiny" style="color:var(--bad)">{{ g.negativos|length }} item(ns) com prejuízo</div>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  {% if gs|length > limite %}<tr><td colspan="6" class="muted small">e mais {{ gs|length - limite }} grupos no detalhe</td></tr>{% endif %}
+  {% if not todos and a.grupos|length > gs|length %}<tr><td colspan="6" class="tiny muted">{{ a.grupos|length - gs|length }} grupo(s) sem nenhum item do seu catálogo</td></tr>{% endif %}
+  </tbody></table></div>
+{% endmacro %}
+
+{# Detalhe de um grupo: todos os itens, com e sem preço, e o botão para participar com o grupo inteiro. #}
+{% macro detalhe(g, c, mm, sel, aberto=false) %}
+<details class="grupo" {{ 'open' if aberto }}>
+  <summary>
+    <span><b>{{ g.nome }}</b> <span class="muted small">· {{ g.n }} itens · você tem preço de {{ g.n_preco }}</span></span>
+    <span class="row small">
+      <span class="badge {{ g.status_cls }}">{{ g.status_txt }}</span>
+      {% if g.n_preco %}<b style="{{ 'color:var(--bad)' if g.lucro < 0 else '' }}">{{ brl(g.lucro, 0) }}</b>{% endif %}
+    </span>
+  </summary>
+  <div class="small muted" style="margin:6px 0 8px">
+    Órgão paga {{ brl(g.valor, 0) }} pelo grupo inteiro.
+    {% if g.n_preco %}Nos {{ g.n_preco }} itens com preço: custo final {{ brl(g.custo, 0) }}, lucro {{ brl(g.lucro, 0) }} ({{ pct(g.margem) }}).{% endif %}
+    {% if g.faltam %}{{ 'Falta 1 item' if g.faltam|length == 1 else 'Faltam ' ~ g.faltam|length ~ ' itens' }} sem preço ({{ brl(g.valor_faltam, 0) }} no valor do órgão): para entrar, é preciso cotar esses também. A conta acima supõe que eles saiam sem lucro nem prejuízo.{% endif %}
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th class="r">Qtd</th><th class="r">Órgão paga</th><th class="r">Seu custo final</th><th class="r">Lucro</th></tr></thead>
+    <tbody>
+    {% for i in g.itens %}
+      {% set m = i.m %}
+      {% set q = (i.qtd or 0)|float %}
+      <tr class="{{ 'hit' if sel and sel.get(i.numero) }}">
+        <td class="small" style="min-width:200px">{{ i.numero }}. {% if m %}<a href="/catalogo/item/{{ m.cat }}">{{ m.nome }}</a>{% else %}{{ (i.descricao or '')[:80] }}{% if (i.descricao or '')|length > 80 %}…{% endif %}{% endif %}
+          {% if m and m.conf == 'baixa' %}<span class="badge b-bad" title="{{ m.alerta or '' }}">casamento duvidoso</span>{% elif m and m.conf != 'alta' %}<span class="badge b-warn" title="{{ m.alerta or '' }}">conferir</span>{% endif %}
+          <div class="tiny muted">{{ (i.un or '')|lower }}{% if m and m.forn %} · {{ m.forn }}{% endif %}</div></td>
+        <td class="r">{{ num(i.qtd) }}</td>
+        <td class="r">{{ brl(i.vu) }}<div class="tiny muted">{{ brl(i.vt, 0) }}</div></td>
+        <td class="r">{% if m and m.conf != 'baixa' and m.cfinal is not none %}{{ brl((m.cfinal|float) * q, 0) }}<div class="tiny muted">{{ brl(m.cfinal) }}/un</div>
+          {% else %}<span class="badge b-warn">sem preço</span>{% endif %}</td>
+        <td class="r">{% if m and m.conf != 'baixa' and m.lucro is not none %}<b style="{{ 'color:var(--bad)' if m.lucro < 0 else '' }}">{{ brl(m.lucro, 0) }}</b>
+          <div><span class="badge {{ 'b-ok' if m.margem >= mm else ('b-warn' if m.margem >= 0 else 'b-bad') }}">{{ pct(m.margem) }}</span></div>{% else %}—{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody></table></div>
+  <form method="post" action="/compra/{{ c.id }}/participar" class="row" style="margin-top:8px">
+    <input type="hidden" name="adicionar" value="1">
+    {% for i in g.itens %}<input type="hidden" name="item" value="{{ i.numero }}">{% endfor %}
+    <button class="{{ 'pri' if g.status in ('viavel', 'cotar') }}">Participar com o {{ g.nome.split(':')[0] }} inteiro</button>
+    <span class="tiny muted">Coloca os {{ g.n }} itens na sua proposta{% if g.faltam %}; os sem preço entram no valor do órgão para você ajustar depois de cotar{% endif %}.</span>
+  </form>
+</details>
+{% endmacro %}

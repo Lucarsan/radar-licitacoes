@@ -13,7 +13,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, match, pncp
+from . import db, documentos, julgamento, match, oportunidade, pncp
 from .fmt import brl, dt, falta, num, pct
 
 AQUI = Path(__file__).resolve().parent
@@ -112,14 +112,8 @@ def saude():
 
 
 # ------------------------------------------------------------------ radar
-ITEM_COLS = ["c", "numero", "nome", "cat", "qtd", "un", "pv", "alvo", "fonte", "ref_n", "custo", "cfinal", "margem",
-             "pmin", "lucro", "conf", "alerta", "forn", "produto", "cotacao_id"]
-ITEM_SQL = """
-    SELECT m.compra_id, ci.numero, ic.nome, ic.id, ci.quantidade, ci.unidade, m.preco_venda, m.preco_alvo, m.ref_fonte, m.ref_n,
-           m.custo_unit, m.custo_final, m.margem_ref, m.preco_minimo, m.lucro_ref, m.confianca, m.alerta,
-           co.fornecedor_nome, co.produto_cotado, m.cotacao_id
-    FROM matches m JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
-    JOIN itens_catalogo ic ON ic.id=m.catalogo_id LEFT JOIN cotacoes co ON co.id=m.cotacao_id"""
+ITEM_COLS = oportunidade.ITEM_COLS
+ITEM_SQL = oportunidade.ITEM_SQL
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -149,7 +143,7 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
           AND (%(srp)s = '' OR (%(srp)s = 'sim' AND c.srp) OR (%(srp)s = 'nao' AND NOT coalesce(c.srp, false)))
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
         GROUP BY c.id, a.fase
-        HAVING %(todas)s = 1 OR count(m.*) FILTER (WHERE {cond}) > 0
+        HAVING %(todas)s = 1 OR count(m.*) FILTER (WHERE m.catalogo_id IS NOT NULL {conf}) > 0
         ORDER BY lucro DESC, c.encerramento LIMIT 300""",
         dict(mm=mm, agora=agora, mods=mods, srp=srp, q=q, ql=f"%{q}%", todas=todas)).fetchall()
     cols = ["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura", "link",
@@ -161,6 +155,15 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
         if raio_km and o["km"] is not None and o["km"] > raio_km:
             continue
         ops.append(o)
+    an = oportunidade.analisar(conn, cfg, [o["id"] for o in ops])
+    filtrados = []
+    for o in ops:
+        a = o["a"] = an[o["id"]]
+        if itens == "margem" and not todas and not a["oportunidade"]:
+            continue
+        o["lucro"], o["custo"] = a["lucro"], a["custo"]
+        filtrados.append(o)
+    ops = sorted(filtrados, key=lambda o: (not o["a"]["confirmada"], -(o["lucro"] or 0), o["encerramento"]))
     ids = [o["id"] for o in ops[:80]]
     lista = {}
     if ids:
@@ -253,7 +256,6 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     notas = conn.execute("SELECT tema, texto, fonte FROM conhecimento WHERE tema = ANY(%s) AND tema <> 'geral' ORDER BY id",
                          (temas,)).fetchall()
     mm = cfg["margem_min_pct"] / 100
-    bons = [m for m in casados.values() if m["margem"] is not None and m["margem"] >= mm and m["conf"] != "baixa"]
     por_forn = {}
     for p in part:
         por_forn.setdefault((p["forn_nome"] or "Sem fornecedor", p["forn_tel"]), []).append(p)
@@ -261,10 +263,15 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     total_part = sum(float(p["preco_final"] or p["preco_inicial"] or 0) * float(p["qtd"] or 0) for p in part)
     empresa = cfg.get("empresa") or {}
     falta_empresa = [k for k in ("razao_social", "cnpj", "endereco", "representante", "banco") if not empresa.get(k)]
-    return render(req, "compra.html", c=c, itens=itens, casados=casados, lista=sorted(casados.values(), key=lambda m: m["numero"]),
+    a = oportunidade.analisar(conn, cfg, [cid])[cid]
+    lista = sorted(casados.values(), key=lambda m: m["numero"])
+    if a["composicao"]:
+        soltos = {i["numero"] for i in a["soltos"]}
+        lista = [m for m in lista if m["numero"] in soltos]
+    return render(req, "compra.html", c=c, a=a, itens=itens, casados=casados, lista=lista,
                   sel=sel, part=part, msgs=msgs, total_part=total_part, arqs=arqs, ac=ac, prazos=prazos, notas=notas,
                   fases=FASES, fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, mm=mm,
-                  lucro=sum(float(m["lucro"] or 0) for m in bons), custo=sum(float(m["cfinal"] or 0) * float(m["qtd"] or 0) for m in bons),
+                  lucro=a["lucro"], custo=a["custo"],
                   docs=_situacao_docs(conn, c["encerramento"] or db.agora()), falta_empresa=falta_empresa,
                   fechada=any(x in (c["disputa"] or "").lower() for x in ("sem disputa", "fechado")))
 
@@ -283,6 +290,22 @@ def _garantir_acompanhamento(conn, c, extra=()):
                      (c["id"], "Fim do envio de propostas", c["encerramento"]))
 
 
+@app.post("/compra/{cid:path}/julgamento")
+def julgamento_salvar(req: Request, cid: str, modo: str = Form(""), grupos: str = Form(""),
+                      u=Depends(usuario), conn=Depends(conexao)):
+    _compra(conn, cid)
+    modo = modo if modo in ("", "item", "grupo", "global") else ""
+    julgamento.aplicar_manual(conn, cid, modo, grupos)
+    if not modo:  # volta para a leitura automática agora mesmo
+        c = conn.execute("SELECT link_origem, plataforma FROM compras WHERE id=%s", (cid,)).fetchone()
+        try:
+            julgamento.classificar(conn, cid, c[0], c[1])
+        except Exception as ex:
+            print("julgamento falhou", cid, ex)
+    conn.commit()
+    return RedirectResponse(f"/compra/{cid}#disputa", status_code=303)
+
+
 @app.post("/compra/{cid:path}/acompanhar")
 def acompanhar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     _garantir_acompanhamento(conn, _compra(conn, cid))
@@ -294,6 +317,9 @@ def acompanhar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)
 async def participar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     form = await req.form()
     escolhidos = sorted({int(x) for x in form.getlist("item") if str(x).isdigit()})
+    if form.get("adicionar"):
+        escolhidos = sorted(set(escolhidos) | {r[0] for r in conn.execute(
+            "SELECT item_numero FROM participacao WHERE compra_id=%s", (cid,)).fetchall()})
     c = _compra(conn, cid)
     casados = _itens_casados(conn, cid)
     fechada = any(x in (c["disputa"] or "").lower() for x in ("sem disputa", "fechado"))

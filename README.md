@@ -16,6 +16,14 @@ Sistema que acompanha sozinho as licitações do Ceará no PNCP, cruza os itens 
 - **Margem no preço típico** = a mesma conta usando o preço que costuma vencer na região (histórico do PNCP)
 - Imposto, frete e margem mínima são ajustados em *Ajustes* (começa com 7%, 3% e 10%)
 
+### Venda por item ou por grupo
+Antes de chamar algo de oportunidade, o radar descobre como a licitação é disputada:
+- **Compras.gov.br**: consulta pública dos itens de cada grupo.
+- **Outras plataformas e Portal de Compras do Ceará**: lê o edital (ou o termo de participação) no PNCP e procura o critério ("menor preço por item", "por lote/grupo", "global"). Nos termos do Portal do Ceará também lê quais itens formam cada grupo.
+- **Ajuste manual** na página da licitação, quando o radar não acertar ou não conseguir ler os lotes.
+
+Na venda por item, conta só os itens com margem. Por grupo ou global, a conta é do **grupo inteiro**: itens com prejuízo descontam e itens sem preço deixam o grupo "a cotar". O radar separa as licitações com a conta confirmada das "possíveis" (lote sem composição ou tipo de disputa não lido), e o alerta do Telegram espera o edital ser lido, a não ser que a licitação feche em menos de 24 h.
+
 ### Como o radar reconhece um item
 Cada item do catálogo tem combinações de palavras que precisam aparecer na descrição do edital, palavras que impedem o casamento e a embalagem de referência (ex.: caixa com 12, 5 litros, 500 folhas). Quando o edital pede outra embalagem, o custo é convertido e o item aparece com "conferir". Tudo editável na página do item.
 
