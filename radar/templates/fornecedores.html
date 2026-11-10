@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Fornecedores{% endblock %}
+{% block body %}
+<h1>Fornecedores</h1>
+<div class="alert small">Roteiro: apresente a LK (fornece para órgãos públicos do Ceará), peça preço para CNPJ, pedido mínimo, prazo de boleto e entrega, <b>pergunte se há tabela de preço base para frete</b> e de quem eles compram.</div>
+
+<details class="panel">
+  <summary>Cadastrar fornecedor</summary>
+  <form method="post" action="/fornecedor/novo" class="filters" style="margin-top:10px">
+    <label>Nome<input name="nome" required></label>
+    <label>Grupo<input name="grupo" list="grupos"></label>
+    <label>Telefone<input name="telefone"></label>
+    <label>Local<input name="local"></label>
+    <button class="pri">Cadastrar</button>
+  </form>
+  <datalist id="grupos">{% for g in grupos %}<option value="{{ g }}">{% endfor %}</datalist>
+</details>
+
+{% for g, fs in grupos.items() %}
+<section class="panel">
+  <h3>{{ g }}</h3>
+  {% for f in fs %}
+  <form method="post" action="/fornecedor/{{ f.id }}" id="f-{{ f.id }}" class="spread" style="border-top:1px solid var(--line);padding-top:10px;align-items:flex-start">
+    <div style="min-width:220px;flex:1">
+      <div><b>{{ f.nome }}</b>{% if f.ncot %} <a class="small" href="/catalogo">· {{ f.ncot }} cotações</a>{% endif %}</div>
+      <div class="small muted">{{ f.local or '' }}</div>
+      {% if f.tel %}<div class="small"><a href="tel:{{ f.tel|replace(' ','')|replace('(','')|replace(')','')|replace('-','') }}">{{ f.tel }}</a></div>{% endif %}
+    </div>
+    <div class="filters" style="flex:2">
+      <label>Status<select name="status" onchange="this.form.submit()">{% for k, v in status %}<option value="{{ k }}" {{ 'selected' if (f.status or '') == k }}>{{ v }}</option>{% endfor %}</select></label>
+      <label style="flex:1 1 200px">Anotação<input name="nota" value="{{ f.nota or '' }}"></label>
+      <label style="flex:1 1 200px">Tabela de frete<input name="frete" value="{{ f.frete or '' }}" placeholder="perguntar"></label>
+      <button>Salvar</button>
+    </div>
+  </form>
+  {% endfor %}
+</section>
+{% endfor %}
+{% endblock %}

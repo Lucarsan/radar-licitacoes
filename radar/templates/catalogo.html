@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Catálogo{% endblock %}
+{% block body %}
+<div class="spread">
+  <h1>Catálogo</h1>
+  <form method="post" action="/catalogo/novo" class="row"><input name="nome" placeholder="Novo item (ex.: Papel A3 75g)" required><button>Criar item</button></form>
+</div>
+<div class="alert small">Ao pedir cotação, pergunte sempre se o fornecedor tem <b>tabela de preço base para frete</b> (por cidade ou região e por volume). A resposta fica no cadastro do fornecedor.</div>
+<p class="muted small" style="margin:0">Margem na referência = vendendo pelo preço que costuma vencer nas licitações da região, com imposto de {{ cfg.imposto_pct|round(1) }}% e frete de {{ cfg.frete_pct|round(1) }}%.</p>
+
+{% for g, its in grupos.items() %}
+<section class="panel">
+  <h3>{{ g }}</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th class="hide-m">Unidade</th><th class="r">Melhor custo</th><th class="r">Preço que vence</th><th class="r">Margem</th><th class="r">Cotações</th><th class="r">Abertas agora</th></tr></thead>
+    <tbody>
+    {% for i in its %}
+      <tr>
+        <td><a href="/catalogo/item/{{ i.id }}">{{ i.nome }}</a>{% if not i.ativo %} <span class="badge">inativo</span>{% endif %}</td>
+        <td class="hide-m small muted">{{ i.unidade or '' }}</td>
+        <td class="r">{{ brl(i.melhor) }}</td>
+        <td class="r">{{ brl(i.ref) }}</td>
+        <td class="r">{% if i.margem is not none %}<span class="badge {{ 'b-ok' if i.margem >= cfg.margem_min_pct/100 else ('b-warn' if i.margem >= 0 else 'b-bad') }}">{{ pct(i.margem) }}</span>{% else %}<span class="muted small">{{ 'a cotar' if not i.ncot else '—' }}</span>{% endif %}</td>
+        <td class="r">{{ i.ncot }}</td>
+        <td class="r">{{ i.abertas or '' }}</td>
+      </tr>
+    {% endfor %}
+    </tbody></table></div>
+</section>
+{% endfor %}
+
+<section class="panel" id="orcamentos">
+  <h3>Orçamentos recebidos</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Fornecedor</th><th>Nº</th><th>Data</th><th>Pagamento</th><th>Frete</th><th class="hide-m">Observações</th></tr></thead>
+    <tbody>
+    {% for id, f, n, d, v, p, o, fr in orcs %}
+      <tr><td>{{ f }}</td><td class="small">{{ n or '' }}</td><td class="small">{{ d.strftime('%d/%m/%Y') if d else '' }}</td><td class="small">{{ p or '' }}</td>
+        <td class="small">{% if fr %}{{ fr }}{% else %}<span class="badge b-warn">perguntar</span>{% endif %}</td><td class="small muted hide-m">{{ o or '' }}</td></tr>
+    {% endfor %}
+    </tbody></table></div>
+</section>
+{% endblock %}

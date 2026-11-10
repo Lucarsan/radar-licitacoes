@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="spread">
+  <h1>Radar</h1>
+  <span class="muted small">
+    {% if ultima %}Última busca no PNCP: {{ dt(ultima) }} · {{ abertas }} licitações abertas no CE{% else %}O robô ainda não rodou.{% endif %}
+  </span>
+</div>
+
+<form class="panel filters" method="get">
+  <label>Distância de {{ 'Fortaleza' if (cfg.cidade_base_ibge or '2304400') == '2304400' else 'base' }}
+    <select name="raio">
+      <option value="" {{ 'selected' if raio == '' }}>Padrão ({{ (cfg.raio_km|int ~ ' km') if cfg.raio_km else 'CE todo' }})</option>
+      <option value="0" {{ 'selected' if raio == '0' }}>CE todo</option>
+      {% for k in [50, 100, 150, 200, 300] %}<option value="{{ k }}" {{ 'selected' if raio == k|string }}>até {{ k }} km</option>{% endfor %}
+    </select></label>
+  <label>Tipo
+    <select name="mod">
+      <option value="" {{ 'selected' if mod == '' }}>Todos</option>
+      <option value="8" {{ 'selected' if mod == '8' }}>Dispensas</option>
+      <option value="6,7" {{ 'selected' if mod == '6,7' }}>Pregões</option>
+    </select></label>
+  <label>Buscar<input name="q" value="{{ q }}" placeholder="município, órgão, objeto"></label>
+  <label class="chk"><input type="checkbox" name="todas" value="1" {{ 'checked' if todas }}> mostrar todas as abertas</label>
+  <label class="chk"><input type="checkbox" name="baixa" value="1" {{ 'checked' if baixa }}> incluir casamentos duvidosos</label>
+  <button class="pri">Filtrar</button>
+</form>
+
+<div class="stats panel">
+  <div><b>{{ ops|length }}</b><span class="muted small">{{ 'licitações' if todas else 'com item que você tem preço' }}</span></div>
+  <div><b>{{ brl(ops|sum(attribute='lucro')) }}</b><span class="muted small">lucro somado no valor do órgão</span></div>
+  <div><b>{{ cfg.margem_min_pct|int }}%</b><span class="muted small">margem mínima · imposto {{ cfg.imposto_pct|round(1) }}% · frete {{ cfg.frete_pct|round(1) }}%</span></div>
+</div>
+
+{% for o in ops %}
+<article class="card">
+  <div class="spread">
+    <div>
+      <div class="t"><a href="/compra/{{ o.id }}">{{ o.municipio }}</a>{% if o.km is not none %} <span class="muted small">· {{ o.km }} km</span>{% endif %}</div>
+      <div class="small">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · <span class="muted">{{ o.unidade }}</span>{% endif %}</div>
+    </div>
+    <div style="text-align:right">
+      {% if o.lucro %}<div class="lucro">{{ brl(o.lucro) }}</div><div class="tiny muted">lucro no valor do órgão</div>{% endif %}
+    </div>
+  </div>
+  <div class="row small">
+    <span class="badge b-info">{{ o.modalidade }}</span>
+    {% if o.disputa %}<span class="badge">{{ o.disputa }}</span>{% endif %}
+    {% if o.srp %}<span class="badge b-warn" title="Registro de preços: a quantidade é o máximo que podem comprar">Registro de preços</span>{% endif %}
+    {% if o.fase %}<span class="badge b-acc">Acompanhando: {{ fase_nome[o.fase] }}</span>{% endif %}
+    <span class="{{ 'badge b-bad' if (o.encerramento - agora).total_seconds() < 86400 else 'muted' }}">Propostas até {{ dt(o.encerramento) }} ({{ falta(o.encerramento, agora) }})</span>
+    <span class="muted">· {{ o.plataforma }}</span>
+  </div>
+  {% if itens.get(o.id) %}
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th class="r">Qtd</th><th class="r">Órgão paga</th><th class="r">Seu custo</th><th class="r">Margem</th><th class="r hide-m" title="Margem se vender pelo preço que costuma vencer nas licitações da região">No preço típico</th><th class="r">Mínimo</th><th class="r hide-m">Lucro</th></tr></thead>
+    <tbody>
+    {% for m in itens[o.id][:8] %}
+      <tr>
+        <td>{{ m.numero }}. {{ m.nome }}
+          {% if m.conf != 'alta' %}<span class="badge {{ 'b-bad' if m.conf == 'baixa' else 'b-warn' }}" title="{{ m.alerta or '' }}">conferir</span>{% endif %}
+          <div class="tiny muted">{{ (m.un or '')|lower }}</div></td>
+        <td class="r">{{ num(m.qtd) }}</td>
+        <td class="r">{{ brl(m.pv) }}</td>
+        <td class="r">{{ brl(m.custo) }}</td>
+        <td class="r"><span class="badge {{ 'b-ok' if m.margem is not none and m.margem >= mm else ('b-warn' if m.margem is not none and m.margem >= 0 else 'b-bad') }}">{{ pct(m.margem) }}</span></td>
+        <td class="r hide-m">{{ pct(m.mref) }}</td>
+        <td class="r">{{ brl(m.pmin) }}</td>
+        <td class="r hide-m">{{ brl(m.lucro) }}</td>
+      </tr>
+    {% endfor %}
+    {% if itens[o.id]|length > 8 %}<tr><td colspan="8" class="muted small">e mais {{ itens[o.id]|length - 8 }} itens no detalhe</td></tr>{% endif %}
+    </tbody></table></div>
+  {% elif todas %}<div class="small muted">{{ (o.objeto or '')[:220] }}</div>{% endif %}
+  <div class="row">
+    <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
+    {% if o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
+    <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
+    {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button>Acompanhar</button></form>{% endif %}
+    <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>
+  </div>
+</article>
+{% else %}
+<div class="panel muted">Nenhuma licitação aberta com esses filtros. Tente "CE todo" ou marque "mostrar todas as abertas".</div>
+{% endfor %}
+{% endblock %}

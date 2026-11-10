@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}{{ it.nome }}{% endblock %}
+{% block body %}
+<div class="spread">
+  <h1>{{ it.nome }}</h1>
+  <a href="/catalogo" class="small">voltar ao catálogo</a>
+</div>
+{% if it.spec %}<div class="small muted">{{ it.spec }}</div>{% endif %}
+<div class="stats panel">
+  <div><b>{{ brl(it.ref) }}</b><span class="muted small">preço que costuma vencer</span></div>
+  <div><b>{{ brl(it.p25) }}</b><span class="muted small">25% mais baratos</span></div>
+  <div><b>{{ brl(it.est) }}</b><span class="muted small">valor estimado típico</span></div>
+  <div><b>{{ num(it.vol) }}</b><span class="muted small">volume/mês na região</span></div>
+</div>
+
+{% for n in notas %}<div class="note small">{{ n[0] }} <span class="tiny muted">· {{ n[1] or '' }}</span></div>{% endfor %}
+
+<section class="panel">
+  <h3>Cotações</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Fornecedor</th><th>Produto</th><th class="r">Custo na unidade</th><th>Atende</th><th></th></tr></thead>
+    <tbody>
+    {% for id, f, d, prod, txt, custo, at, obs, ativo, link in cots %}
+      <tr style="{{ '' if ativo else 'opacity:.5' }}">
+        <td>{{ f }}<div class="tiny muted">{{ d.strftime('%d/%m/%Y') if d else '' }}</div></td>
+        <td class="small">{% if link %}<a href="{{ link }}" target="_blank" rel="noopener">{{ prod }}</a>{% else %}{{ prod }}{% endif %}
+          <div class="tiny muted">{{ txt or '' }}{% if obs %} · {{ obs }}{% endif %}</div></td>
+        <td class="r">{{ brl(custo) }}</td>
+        <td><span class="badge {{ 'b-ok' if at == 'sim' else ('b-warn' if at == 'parcial' else 'b-bad') }}">{{ at }}</span></td>
+        <td><form class="inline" method="post" action="/cotacao/{{ id }}/alternar"><button class="link small">{{ 'desativar' if ativo else 'reativar' }}</button></form></td>
+      </tr>
+    {% else %}<tr><td colspan="5" class="muted">Sem cotação ainda.</td></tr>{% endfor %}
+    </tbody></table></div>
+
+  <details>
+    <summary>Adicionar cotação</summary>
+    <form method="post" action="/cotacao/nova" class="filters" style="margin-top:10px">
+      <input type="hidden" name="item_id" value="{{ it.id }}">
+      <label>Fornecedor<select name="fornecedor_id"><option value="">(outro)</option>{% for fid, fn in forns %}<option value="{{ fid }}">{{ fn }}</option>{% endfor %}</select></label>
+      <label>Ou nome<input name="fornecedor_nome" placeholder="se não está na lista"></label>
+      <label>Orçamento<select name="orcamento_id"><option value="">(nenhum)</option>{% for oid, of, on in orcs %}<option value="{{ oid }}">{{ of }} {{ on or '' }}</option>{% endfor %}</select></label>
+      <label style="flex:1 1 260px">Produto cotado<input name="produto" required placeholder="marca, embalagem, medida"></label>
+      <label>Preço como veio<input name="preco_txt" placeholder="R$ 22,83 a caixa c/12"></label>
+      <label>Custo na unidade do item (R$)<input name="custo" required inputmode="decimal" placeholder="1,90"></label>
+      <label>Atende o edital?<select name="atende"><option value="sim">sim</option><option value="parcial">parcial</option><option value="nao">não</option></select></label>
+      <label style="flex:1 1 260px">Tabela de frete (perguntou?)<input name="frete" placeholder="Ex.: grátis em Fortaleza; interior R$ 0,80/kg"></label>
+      <label style="flex:1 1 260px">Observações<input name="obs"></label>
+      <label>Link<input name="link"></label>
+      <button class="pri">Salvar cotação</button>
+    </form>
+    <p class="tiny muted">"Custo na unidade do item" é o custo para {{ num(it.base_qtd) }} {{ it.base_un|lower }} ({{ it.unidade or 'unidade do catálogo' }}). Se o fornecedor cotou outra embalagem, faça a conta antes.</p>
+  </details>
+</section>
+
+<section class="panel">
+  <h3>Licitações abertas com este item</h3>
+  {% for cid, mun, org, enc, desc, qtd, un, pv, mg, conf in abertas %}
+    <div class="small"><a href="/compra/{{ cid }}">{{ mun }}</a> · {{ org }} · até {{ dt(enc) }} · {{ num(qtd) }} {{ (un or '')|lower }} a {{ brl(pv) }}
+      <span class="badge {{ 'b-ok' if mg is not none and mg >= 0.1 else 'b-warn' }}">{{ pct(mg) }}</span>{% if conf != 'alta' %} <span class="badge {{ 'b-bad' if conf == 'baixa' else 'b-warn' }}">conferir</span>{% endif %}
+      <div class="tiny muted">{{ desc[:160] }}</div></div>
+  {% else %}<div class="muted small">Nenhuma no momento.</div>{% endfor %}
+</section>
+
+<section class="panel">
+  <details>
+    <summary>Como o radar reconhece este item nos editais</summary>
+    <form method="post" action="/catalogo/item/{{ it.id }}/salvar" class="filters" style="flex-direction:column;align-items:stretch;margin-top:10px">
+      <label>Nome<input name="nome" value="{{ it.nome }}" required></label>
+      <div class="row">
+        <label>Grupo<input name="grupo" value="{{ it.grupo or '' }}"></label>
+        <label>Unidade de venda<input name="unidade" value="{{ it.unidade or '' }}"></label>
+        <label>Preço que vence (R$)<input name="ref_preco" value="{{ it.ref if it.ref is not none else '' }}"></label>
+      </div>
+      <label>Especificação<textarea name="spec">{{ it.spec or '' }}</textarea></label>
+      <label>Palavras que precisam aparecer (uma combinação por linha, palavras separadas por vírgula; * no fim = começa com)
+        <textarea name="termos">{{ termos_txt }}</textarea></label>
+      <label>Palavras que impedem (separadas por vírgula)<textarea name="excluir">{{ excluir_txt }}</textarea></label>
+      <div class="row">
+        <label>Quantidade na unidade do catálogo<input name="base_qtd" value="{{ num(it.base_qtd) }}"></label>
+        <label>Medida<select name="base_un">{% for x in ['UN','ML','G','FOLHA','M'] %}<option {{ 'selected' if it.base_un == x }}>{{ x }}</option>{% endfor %}</select></label>
+        <label class="chk"><input type="checkbox" name="pack_exato" value="1" {{ 'checked' if it.pack_exato }}> só casa com a mesma embalagem</label>
+        <label class="chk"><input type="checkbox" name="ativo" value="1" {{ 'checked' if it.ativo }}> ativo</label>
+      </div>
+      <button class="pri">Salvar e recalcular</button>
+    </form>
+  </details>
+</section>
+{% endblock %}

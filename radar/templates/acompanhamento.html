@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Acompanhando{% endblock %}
+{% block body %}
+<h1>Licitações que você está acompanhando</h1>
+
+<section class="panel">
+  <h3>Próximos prazos</h3>
+  {% for pid, t, q, cid, mun in prazos %}
+    <div class="row small"><b style="min-width:92px">{{ dt(q) }}</b> <span>{{ t }}</span> <a href="/compra/{{ cid }}">{{ mun }}</a> <span class="{{ 'badge b-bad' if (q - agora).total_seconds() < 86400 else 'muted' }}">{{ falta(q, agora) }}</span></div>
+  {% else %}<div class="muted small">Nenhum prazo pela frente.</div>{% endfor %}
+</section>
+
+{% if not cards %}
+<div class="panel muted">Você ainda não está acompanhando nenhuma licitação. No Radar, clique em "Acompanhar" nas que quer disputar.</div>
+{% endif %}
+
+<div class="kan">
+{% for k, nome in fases %}{% if cards.get(k) %}
+  <div class="col">
+    <h3>{{ nome }} ({{ cards[k]|length }})</h3>
+    {% for x in cards[k] %}
+    <a class="card" href="/compra/{{ x.id }}" style="text-decoration:none;color:inherit">
+      <div class="t">{{ x.municipio }}</div>
+      <div class="small muted">{{ x.orgao }}</div>
+      <div class="small">{{ x.modalidade }}{% if x.valor %} · proposta {{ brl(x.valor) }}{% endif %}</div>
+      {% if x.prox %}<div class="small"><b>{{ dt(x.prox) }}</b> {{ x.prox_t }}</div>{% endif %}
+      <div class="tiny muted">Tarefas: {{ x.feitos }}/{{ x.total }}</div>
+    </a>
+    {% endfor %}
+  </div>
+{% endif %}{% endfor %}
+</div>
+{% endblock %}

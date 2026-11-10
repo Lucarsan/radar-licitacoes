@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% block title %}{{ c.municipio }} · {{ c.orgao }}{% endblock %}
+{% block body %}
+<div class="spread">
+  <div>
+    <h1>{{ c.municipio }}{% if c.km is not none %} <span class="muted small">· {{ c.km }} km</span>{% endif %}</h1>
+    <div>{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · <span class="muted">{{ c.unidade }}</span>{% endif %}</div>
+  </div>
+  {% if lucro %}<div style="text-align:right"><div class="lucro" style="font-weight:800;font-size:1.3rem">{{ brl(lucro) }}</div><div class="tiny muted">lucro estimado no valor do órgão</div></div>{% endif %}
+</div>
+
+<div class="row small">
+  <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
+  {% if c.disputa %}<span class="badge">{{ c.disputa }}</span>{% endif %}
+  {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
+  {% if c.descartada %}<span class="badge b-bad">Marcada como "não me interessa"</span>{% endif %}
+  <span>Propostas de {{ dt(c.abertura) }} até <b>{{ dt(c.encerramento) }}</b> ({{ falta(c.encerramento, agora) }})</span>
+  <span class="muted">· {{ c.plataforma }}</span>
+</div>
+
+<div class="row">
+  {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
+  <a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>
+  {% if not ac %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button class="pri">Acompanhar esta licitação</button></form>{% endif %}
+  <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">{{ 'Voltar a mostrar no radar' if c.descartada else 'Não me interessa' }}</button></form>
+</div>
+
+<section class="panel">
+  <h3>Objeto</h3>
+  <div>{{ c.objeto }}</div>
+</section>
+
+<section class="panel">
+  <div class="spread"><h3>Arquivos (edital, termo de referência, anexos)</h3><span class="tiny muted">Leia o termo de referência: a descrição do painel nem sempre é igual à do TR.</span></div>
+  {% for a in arqs %}
+    <div><a href="{{ a[3] }}" target="_blank" rel="noopener">{{ a[1] }}</a> <span class="muted small">· {{ a[2] }}</span></div>
+  {% else %}<div class="muted small">Nenhum arquivo publicado no PNCP.</div>{% endfor %}
+</section>
+
+{% if notas %}
+<section class="panel" id="notas">
+  <h3>O que já sabemos</h3>
+  {% for n in notas %}<div class="note small">{{ n[1] }} <span class="muted tiny">· {{ n[2] or '' }}</span></div>{% endfor %}
+</section>
+{% endif %}
+
+{% macro linha(n, desc, qtd, un, vu, benef, lst) %}
+      <tr class="{{ 'hit' if lst }}">
+        <td>{{ n }}</td>
+        <td class="desc"><div class="small">{{ desc }}</div>
+          <div class="tiny muted">{{ un }}{% if benef and 'exclusiva' in (benef or '')|lower %} · exclusivo ME/EPP{% endif %}</div>
+          {% for m in lst %}
+            <div class="small" style="margin-top:4px"><b>Casou com:</b> <a href="/catalogo/item/{{ m.cat }}">{{ m.nome }}</a>
+              {% if m.forn %}· melhor cotação {{ m.forn }} ({{ m.produto }}){% endif %}
+              <span class="badge {{ 'b-ok' if m.conf == 'alta' else ('b-warn' if m.conf == 'media' else 'b-bad') }}">confiança {{ m.conf }}</span>
+              {% if m.mref is not none %}<span class="muted">· margem no preço que costuma vencer ({{ brl(m.pref) }}): {{ pct(m.mref) }}</span>{% endif %}
+              {% if m.alerta %}<div class="tiny" style="color:var(--warn)">{{ m.alerta }}</div>{% endif %}
+            </div>
+          {% endfor %}
+        </td>
+        <td class="r">{{ num(qtd) }}</td>
+        <td class="r">{{ brl(vu) }}</td>
+        {% if lst %}{% set m = lst[0] %}
+          <td class="r">{{ brl(m.custo) }}</td>
+          <td class="r"><span class="badge {{ 'b-ok' if m.margem is not none and m.margem >= cfg.margem_min_pct/100 else ('b-warn' if m.margem is not none and m.margem >= 0 else 'b-bad') }}">{{ pct(m.margem) }}</span></td>
+          <td class="r">{{ brl(m.pmin) }}</td>
+          <td class="r">{{ brl(m.lucro) }}</td>
+        {% else %}<td></td><td></td><td></td><td></td>{% endif %}
+      </tr>
+{% endmacro %}
+{% set cab %}<thead><tr><th>#</th><th>Descrição</th><th class="r">Qtd</th><th class="r">Órgão paga</th><th class="r">Seu custo</th><th class="r">Margem</th><th class="r">Preço mínimo</th><th class="r">Lucro</th></tr></thead>{% endset %}
+<section class="panel">
+  <div class="spread"><h3>Itens que você tem preço ({{ ms|length }} de {{ itens|length }})</h3><span class="tiny muted">Margem = (preço × (1 − imposto − frete) − custo) ÷ preço. Preço mínimo = menor lance que ainda dá a margem mínima.</span></div>
+  {% if ms %}<div class="tbl"><table>{{ cab }}<tbody>
+    {% for n, desc, qtd, un, vu, vt, benef in itens if ms.get(n) %}{{ linha(n, desc, qtd, un, vu, benef, ms.get(n)) }}{% endfor %}
+  </tbody></table></div>{% else %}<div class="muted small">Nenhum item casou com o catálogo.</div>{% endif %}
+  {% if itens|length > ms|length %}
+  <details>
+    <summary>Ver os outros {{ itens|length - ms|length }} itens</summary>
+    <div class="tbl"><table>{{ cab }}<tbody>
+      {% for n, desc, qtd, un, vu, vt, benef in itens if not ms.get(n) %}{{ linha(n, desc, qtd, un, vu, benef, []) }}{% endfor %}
+    </tbody></table></div>
+  </details>
+  {% endif %}
+</section>
+
+{% if ac %}
+<div class="grid2">
+  <section class="panel">
+    <h3>Acompanhamento</h3>
+    <form method="post" action="/compra/{{ c.id }}/salvar" class="filters" style="flex-direction:column;align-items:stretch">
+      <label>Fase
+        <select name="fase">{% for k, v in fases %}<option value="{{ k }}" {{ 'selected' if ac[0] == k }}>{{ v }}</option>{% endfor %}</select></label>
+      <label>Valor da proposta (R$)<input name="valor_proposta" value="{{ ac[3] if ac[3] is not none else '' }}" inputmode="decimal"></label>
+      <label>Anotações<textarea name="notas" placeholder="O que foi feito, o que o pregoeiro pediu, o que falta...">{{ ac[1] or '' }}</textarea></label>
+      <button class="pri">Salvar</button>
+    </form>
+  </section>
+
+  <section class="panel" id="checklist">
+    <h3>O que falta</h3>
+    <ul class="check">
+    {% for x in ac[2] %}
+      <li>
+        <form class="inline" method="post" action="/compra/{{ c.id }}/checklist"><input type="hidden" name="i" value="{{ loop.index0 }}">
+          <input type="checkbox" {{ 'checked' if x.ok }} onchange="this.form.submit()" aria-label="feito"></form>
+        <span class="{{ 'done' if x.ok }}">{{ x.t }}</span>
+        <form class="inline" method="post" action="/compra/{{ c.id }}/checklist"><input type="hidden" name="remover" value="{{ loop.index0 }}"><button class="link tiny" title="remover">remover</button></form>
+      </li>
+    {% endfor %}
+    </ul>
+    <form method="post" action="/compra/{{ c.id }}/checklist" class="row"><input name="novo" placeholder="Nova tarefa" style="flex:1"><button>Adicionar</button></form>
+  </section>
+
+  <section class="panel" id="prazos">
+    <h3>Prazos (alerta no Telegram 24 h e 2 h antes)</h3>
+    {% for pid, t, q, feito in prazos %}
+      <div class="row small">
+        <form class="inline" method="post" action="/prazo/{{ pid }}/feito"><input type="checkbox" {{ 'checked' if feito }} onchange="this.form.submit()" aria-label="feito"></form>
+        <span class="{{ 'done muted' if feito }}"><b>{{ dt(q) }}</b> {{ t }} <span class="muted">({{ falta(q, agora) }})</span></span>
+      </div>
+    {% else %}<div class="muted small">Sem prazos.</div>{% endfor %}
+    <form method="post" action="/compra/{{ c.id }}/prazo" class="filters">
+      <label>O quê<input name="titulo" placeholder="Ex.: enviar documentos de habilitação" required></label>
+      <label>Quando<input type="datetime-local" name="quando" required></label>
+      <button>Adicionar prazo</button>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h3>Registrar algo sobre este órgão</h3>
+    <form method="post" action="/compra/{{ c.id }}/nota">
+      <textarea name="texto" placeholder="Ex.: pregoeiro pede proposta com dados do Banco do Brasil; costuma dar 2 h para anexos" required></textarea>
+      <button>Guardar no conhecimento</button>
+    </form>
+  </section>
+</div>
+{% endif %}
+{% endblock %}

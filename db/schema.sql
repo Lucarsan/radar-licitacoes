@@ -1,0 +1,202 @@
+-- Radar de Licitações — esquema do banco (Postgres / Neon)
+-- Rodar uma vez. Todas as tabelas usam IF NOT EXISTS para poder rodar de novo sem erro.
+
+-- Configurações gerais (imposto, frete, margem mínima, cidade-base, raio, etc.)
+CREATE TABLE IF NOT EXISTS config (
+  chave      text PRIMARY KEY,
+  valor      jsonb NOT NULL,
+  atualizado timestamptz NOT NULL DEFAULT now()
+);
+
+-- Municípios do Ceará com coordenadas (para o filtro de raio)
+CREATE TABLE IF NOT EXISTS municipios (
+  ibge  text PRIMARY KEY,
+  nome  text NOT NULL,
+  lat   double precision NOT NULL,
+  lon   double precision NOT NULL
+);
+
+-- ----------------------------------------------------------------- catálogo
+CREATE TABLE IF NOT EXISTS fornecedores (
+  id         text PRIMARY KEY,
+  nome       text NOT NULL,
+  grupo      text,
+  local      text,
+  telefone   text,
+  status     text DEFAULT '',          -- '', call, wait, ok, no
+  nota       text,
+  frete      text,                     -- resposta sobre tabela de frete
+  atualizado timestamptz DEFAULT now()
+);
+
+-- Itens que vendemos / queremos vender (os 50 itens de referência e os novos)
+CREATE TABLE IF NOT EXISTS itens_catalogo (
+  id             text PRIMARY KEY,
+  nome           text NOT NULL,
+  grupo          text,
+  spec           text,                 -- especificação mais pedida nos editais
+  unidade        text,                 -- unidade de venda mais comum
+  unidade_volume text,
+  volume_mes     numeric,              -- volume mensal estimado na região
+  dispensas_mes  numeric,
+  ref_preco      numeric,              -- mediana homologada (preço que vence)
+  ref_p25        numeric,              -- 25% mais baratos
+  ref_estimado   numeric,              -- mediana do valor estimado pelos órgãos
+  termos         jsonb NOT NULL DEFAULT '[]',  -- [[ "PAPEL","A4" ], [...]]  qualquer grupo casa
+  excluir        jsonb NOT NULL DEFAULT '[]',  -- palavras que impedem o casamento
+  base_qtd       numeric NOT NULL DEFAULT 1,   -- quantidade na unidade do catálogo (ex.: 12 lápis, 5 litros)
+  base_un        text NOT NULL DEFAULT 'UN',   -- UN, L, G, FOLHA, M
+  pack_exato     boolean NOT NULL DEFAULT false, -- true: só casa se a embalagem do edital for a mesma
+  ativo          boolean NOT NULL DEFAULT true,
+  atualizado     timestamptz DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS orcamentos (
+  id              text PRIMARY KEY,
+  fornecedor_id   text,
+  fornecedor_nome text,
+  numero          text,
+  data            date,
+  validade        date,
+  pagamento       text,
+  total           numeric,
+  obs             text,
+  frete_tabela    text,                -- resposta à pergunta da tabela de frete
+  criado          timestamptz DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS cotacoes (
+  id               text PRIMARY KEY,
+  item_id          text REFERENCES itens_catalogo(id) ON DELETE SET NULL,
+  fornecedor_id    text,
+  fornecedor_nome  text,
+  orcamento_id     text,
+  data             date,
+  produto_cotado   text,
+  preco_cotado_txt text,
+  custo_unit       numeric,            -- custo na unidade do item de referência
+  atende           text,               -- sim, parcial, nao
+  obs              text,
+  link             text,
+  ativo            boolean NOT NULL DEFAULT true,
+  criado           timestamptz DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS cotacoes_item ON cotacoes(item_id);
+
+-- Aprendizados das conversas, chats de pregoeiros, exigências por órgão etc.
+CREATE TABLE IF NOT EXISTS conhecimento (
+  id       serial PRIMARY KEY,
+  tema     text NOT NULL,              -- ex.: 'item:papel-a4', 'orgao:IJF', 'fornecedor:duna', 'geral'
+  texto    text NOT NULL,
+  fonte    text,
+  criado   timestamptz DEFAULT now()
+);
+
+-- ----------------------------------------------------------------- licitações (PNCP)
+CREATE TABLE IF NOT EXISTS compras (
+  id              text PRIMARY KEY,    -- numeroControlePNCP
+  cnpj            text NOT NULL,
+  ano             int  NOT NULL,
+  seq             int  NOT NULL,
+  numero          text,
+  orgao           text,
+  unidade         text,
+  municipio       text,
+  ibge            text,
+  uf              text,
+  modalidade_id   int,
+  modalidade      text,
+  disputa         text,
+  srp             boolean,
+  abertura        timestamp,           -- horário de Brasília, como vem do PNCP
+  encerramento    timestamp,
+  objeto          text,
+  valor_estimado  numeric,
+  link_origem     text,
+  plataforma      text,
+  situacao        text,
+  publicado       timestamp,
+  atualizado_pncp timestamp,
+  itens_ok        boolean NOT NULL DEFAULT false,
+  arquivos_ok     boolean NOT NULL DEFAULT false,
+  notificado      boolean NOT NULL DEFAULT false,
+  descartada      boolean NOT NULL DEFAULT false,
+  visto_em        timestamptz DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS compras_enc ON compras(encerramento);
+
+CREATE TABLE IF NOT EXISTS compra_itens (
+  compra_id      text REFERENCES compras(id) ON DELETE CASCADE,
+  numero         int,
+  descricao      text,
+  quantidade     numeric,
+  unidade        text,
+  valor_unit_est numeric,
+  valor_total    numeric,
+  beneficio      text,
+  situacao       text,
+  catmat         text,
+  PRIMARY KEY (compra_id, numero)
+);
+
+CREATE TABLE IF NOT EXISTS compra_arquivos (
+  compra_id text REFERENCES compras(id) ON DELETE CASCADE,
+  seq       int,
+  titulo    text,
+  tipo      text,
+  url       text,
+  PRIMARY KEY (compra_id, seq)
+);
+
+-- Casamento item da licitação × item do catálogo × melhor cotação
+CREATE TABLE IF NOT EXISTS matches (
+  compra_id     text,
+  item_numero   int,
+  catalogo_id   text REFERENCES itens_catalogo(id) ON DELETE CASCADE,
+  cotacao_id    text,
+  custo_unit    numeric,
+  preco_venda   numeric,               -- valor unitário estimado do órgão
+  margem        numeric,               -- margem vendendo no valor estimado
+  preco_minimo  numeric,               -- menor preço que ainda dá a margem mínima
+  preco_ref     numeric,               -- preço que costuma vencer (histórico), já na unidade do edital
+  margem_ref    numeric,               -- margem vendendo no preço que costuma vencer
+  fator         numeric,               -- conversão de embalagem aplicada ao custo
+  lucro_total   numeric,               -- lucro vendendo no estimado × quantidade
+  confianca     text,                  -- alta, media, baixa
+  alerta        text,                  -- ex.: 'conferir unidade (CAIXA x UNIDADE)'
+  calculado     timestamptz DEFAULT now(),
+  PRIMARY KEY (compra_id, item_numero, catalogo_id),
+  FOREIGN KEY (compra_id, item_numero) REFERENCES compra_itens(compra_id, numero) ON DELETE CASCADE
+);
+
+-- ----------------------------------------------------------------- acompanhamento
+CREATE TABLE IF NOT EXISTS acompanhamento (
+  compra_id  text PRIMARY KEY REFERENCES compras(id) ON DELETE CASCADE,
+  fase       text NOT NULL DEFAULT 'interesse',
+  -- interesse, proposta, sessao, habilitacao, homologada, empenho, entregue, pago, perdida, desistiu
+  notas      text,
+  checklist  jsonb NOT NULL DEFAULT '[]',   -- [{"t": "texto", "ok": false}]
+  valor_proposta numeric,
+  criado     timestamptz DEFAULT now(),
+  atualizado timestamptz DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS prazos (
+  id          serial PRIMARY KEY,
+  compra_id   text REFERENCES compras(id) ON DELETE CASCADE,
+  titulo      text NOT NULL,
+  quando      timestamp NOT NULL,        -- horário de Fortaleza
+  feito       boolean NOT NULL DEFAULT false,
+  alertas     jsonb NOT NULL DEFAULT '[]' -- marcas dos alertas já enviados: ["24h","2h"]
+);
+
+-- Registro de cada rodada do coletor
+CREATE TABLE IF NOT EXISTS coletas (
+  id          serial PRIMARY KEY,
+  inicio      timestamptz DEFAULT now(),
+  fim         timestamptz,
+  novas       int DEFAULT 0,
+  com_match   int DEFAULT 0,
+  alertas     int DEFAULT 0,
+  erro        text
+);

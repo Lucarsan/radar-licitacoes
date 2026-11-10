@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Conhecimento{% endblock %}
+{% block body %}
+<h1>Conhecimento</h1>
+<p class="muted small" style="margin:0">Aprendizados das conversas, exigências de órgãos e pregoeiros, observações sobre itens e fornecedores. As notas de um item ou órgão aparecem automaticamente na página de cada licitação em que eles estão.</p>
+
+<form method="post" action="/conhecimento" class="panel filters">
+  <label>Assunto<input name="tema" value="geral" placeholder="geral, item:papel-a4, orgao:..., fornecedor:..."></label>
+  <label style="flex:2 1 300px">O que aprendemos<input name="texto" required></label>
+  <label>Fonte<input name="fonte" placeholder="conversa, chat do pregoeiro..."></label>
+  <button class="pri">Guardar</button>
+</form>
+
+{% set ns = namespace(tema='') %}
+<section class="panel">
+{% for id, tema, texto, fonte, criado in rows %}
+  {% if tema != ns.tema %}<h3 style="margin-top:8px">{{ tema }}</h3>{% set ns.tema = tema %}{% endif %}
+  <div class="note small spread"><span>{{ texto }} <span class="tiny muted">· {{ fonte or '' }}</span></span>
+    <form class="inline" method="post" action="/conhecimento/{{ id }}/apagar"><button class="link tiny">apagar</button></form></div>
+{% else %}<div class="muted">Nada registrado ainda.</div>{% endfor %}
+</section>
+{% endblock %}
