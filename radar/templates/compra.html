@@ -6,7 +6,7 @@
     <h1>{{ c.municipio }}{% if c.km is not none %} <span class="muted small">· {{ c.km }} km</span>{% endif %}</h1>
     <div>{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · <span class="muted">{{ c.unidade }}</span>{% endif %}</div>
   </div>
-  {% if lucro %}<div style="text-align:right"><div class="lucro" style="font-weight:800;font-size:1.3rem">{{ brl(lucro) }}</div><div class="tiny muted">lucro estimado no valor do órgão</div></div>{% endif %}
+  {% if lucro %}<div style="text-align:right"><div class="lucro" style="font-weight:800;font-size:1.3rem">{{ brl(lucro) }}</div><div class="tiny muted">lucro vendendo pelo valor do órgão (máximo)</div></div>{% endif %}
 </div>
 
 <div class="row small">
@@ -63,14 +63,14 @@
         {% if lst %}{% set m = lst[0] %}
           <td class="r">{{ brl(m.custo) }}</td>
           <td class="r"><span class="badge {{ 'b-ok' if m.margem is not none and m.margem >= cfg.margem_min_pct/100 else ('b-warn' if m.margem is not none and m.margem >= 0 else 'b-bad') }}">{{ pct(m.margem) }}</span></td>
-          <td class="r">{{ brl(m.pmin) }}</td>
-          <td class="r">{{ brl(m.lucro) }}</td>
+          <td class="r"><b>{{ brl(m.pmin) }}</b></td>
+          <td class="r">{% if m.margem is not none and m.margem >= cfg.margem_min_pct/100 %}{{ brl(((m.pmin or 0)|float) * cfg.margem_min_pct / 100 * ((qtd or 0)|float), 0) }} – {{ brl(m.lucro, 0) }}{% else %}<span class="muted">não compensa</span>{% endif %}</td>
         {% else %}<td></td><td></td><td></td><td></td>{% endif %}
       </tr>
 {% endmacro %}
-{% set cab %}<thead><tr><th>#</th><th>Descrição</th><th class="r">Qtd</th><th class="r">Órgão paga</th><th class="r">Seu custo</th><th class="r">Margem</th><th class="r">Preço mínimo</th><th class="r">Lucro</th></tr></thead>{% endset %}
+{% set cab %}<thead><tr><th>#</th><th>Descrição</th><th class="r">Qtd</th><th class="r">Órgão paga</th><th class="r">Custo de compra</th><th class="r">Margem</th><th class="r">Lance mínimo</th><th class="r">Lucro (mín. – máx.)</th></tr></thead>{% endset %}
 <section class="panel">
-  <div class="spread"><h3>Itens que você tem preço ({{ ms|length }} de {{ itens|length }})</h3><span class="tiny muted">Margem = (preço × (1 − imposto − frete) − custo) ÷ preço. Preço mínimo = menor lance que ainda dá a margem mínima.</span></div>
+  <div class="spread"><h3>Itens que você tem preço ({{ ms|length }} de {{ itens|length }})</h3><span class="tiny muted">Custo de compra = preço do fornecedor (sem imposto, frete ou margem). Lance mínimo = menor preço que ainda deixa a margem mínima depois de imposto e frete.</span></div>
   {% if ms %}<div class="tbl"><table>{{ cab }}<tbody>
     {% for n, desc, qtd, un, vu, vt, benef in itens if ms.get(n) %}{{ linha(n, desc, qtd, un, vu, benef, ms.get(n)) }}{% endfor %}
   </tbody></table></div>{% else %}<div class="muted small">Nenhum item casou com o catálogo.</div>{% endif %}

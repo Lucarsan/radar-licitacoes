@@ -77,30 +77,34 @@ def saude():
 
 # ------------------------------------------------------------------ radar
 @app.get("/", response_class=HTMLResponse)
-def radar(req: Request, raio: str = "", mod: str = "", q: str = "", todas: int = 0, baixa: int = 0,
+def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = "", todas: int = 0, baixa: int = 0,
           u=Depends(usuario), conn=Depends(conexao)):
     cfg = db.cfg(conn)
     agora = db.agora()
     dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
     raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
-    mods = [int(x) for x in mod.split(",") if x] or cfg.get("modalidades") or [8, 6, 7]
+    mods = {"dispensa": [8], "pregao": [6, 7]}.get(tipo) or cfg.get("modalidades") or [8, 6, 7]
     mm = cfg["margem_min_pct"] / 100
-    filtro_conf = "" if baixa else "AND m.confianca <> 'baixa'"
+    bom = f"m.margem >= %(mm)s {'' if baixa else "AND m.confianca <> 'baixa'"}"
     rows = conn.execute(f"""
         SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.abertura,
                c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.srp,
-               coalesce(sum(m.lucro_total) FILTER (WHERE m.margem >= %(mm)s {filtro_conf}), 0) lucro,
-               count(m.*) FILTER (WHERE m.margem >= %(mm)s {filtro_conf}) n_bons,
-               count(m.*) n_match, a.fase
-        FROM compras c LEFT JOIN matches m ON m.compra_id=c.id LEFT JOIN acompanhamento a ON a.compra_id=c.id
+               coalesce(sum(m.lucro_total) FILTER (WHERE {bom}), 0) lucro_max,
+               coalesce(sum(m.preco_minimo * %(mm)s * ci.quantidade) FILTER (WHERE {bom}), 0) lucro_min,
+               count(m.*) FILTER (WHERE {bom}) n_bons, a.fase
+        FROM compras c
+        LEFT JOIN matches m ON m.compra_id=c.id
+        LEFT JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
+        LEFT JOIN acompanhamento a ON a.compra_id=c.id
         WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.modalidade_id = ANY(%(mods)s)
+          AND (%(srp)s = '' OR (%(srp)s = 'sim' AND c.srp) OR (%(srp)s = 'nao' AND NOT coalesce(c.srp, false)))
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
         GROUP BY c.id, a.fase
-        HAVING %(todas)s = 1 OR count(m.*) FILTER (WHERE m.margem >= %(mm)s {filtro_conf}) > 0
-        ORDER BY lucro DESC, c.encerramento LIMIT 300""",
-        dict(mm=mm, agora=agora, mods=mods, q=q, ql=f"%{q}%", todas=todas)).fetchall()
+        HAVING %(todas)s = 1 OR count(m.*) FILTER (WHERE {bom}) > 0
+        ORDER BY lucro_max DESC, c.encerramento LIMIT 300""",
+        dict(mm=mm, agora=agora, mods=mods, srp=srp, q=q, ql=f"%{q}%", todas=todas)).fetchall()
     cols = ["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura", "link",
-            "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "lucro", "n_bons", "n_match", "fase"]
+            "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "lucro_max", "lucro_min", "n_bons", "fase"]
     ops = []
     for r in rows:
         o = dict(zip(cols, r))
@@ -113,18 +117,19 @@ def radar(req: Request, raio: str = "", mod: str = "", q: str = "", todas: int =
     if ids:
         for r in conn.execute(f"""
             SELECT m.compra_id, ci.numero, ic.nome, ci.quantidade, ci.unidade, m.preco_venda, m.custo_unit, m.margem,
-                   m.preco_minimo, m.lucro_total, m.confianca, m.margem_ref, m.alerta
+                   m.preco_minimo, m.lucro_total, m.confianca, m.margem_ref, m.alerta, m.preco_ref,
+                   m.preco_minimo * %(mm)s * ci.quantidade
             FROM matches m JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
             JOIN itens_catalogo ic ON ic.id=m.catalogo_id
-            WHERE m.compra_id = ANY(%s) {filtro_conf}
-            ORDER BY m.lucro_total DESC NULLS LAST""", (ids,)).fetchall():
+            WHERE m.compra_id = ANY(%(ids)s) {'' if baixa else "AND m.confianca <> 'baixa'"}
+            ORDER BY m.lucro_total DESC NULLS LAST""", dict(mm=mm, ids=ids)).fetchall():
             itens.setdefault(r[0], []).append(dict(zip(["c", "numero", "nome", "qtd", "un", "pv", "custo", "margem", "pmin",
-                                                        "lucro", "conf", "mref", "alerta"], r)))
+                                                        "lucro", "conf", "mref", "alerta", "pref", "lucro_min"], r)))
     ult = conn.execute("SELECT fim, novas, erro FROM coletas WHERE fim IS NOT NULL ORDER BY id DESC LIMIT 1").fetchone()
     abertas = conn.execute("SELECT count(*) FROM compras WHERE encerramento > %s", (agora,)).fetchone()[0]
     ultima = ult[0].astimezone(db.TZ).replace(tzinfo=None) if ult else None
-    return render(req, "radar.html", ops=ops, itens=itens, cfg=cfg, agora=agora, raio=raio, mod=mod, q=q, todas=todas,
-                  baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME)
+    return render(req, "radar.html", ops=ops, itens=itens, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
+                  todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME)
 
 
 # ------------------------------------------------------------------ licitação

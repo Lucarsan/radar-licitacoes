@@ -117,8 +117,10 @@ def oportunidades(conn, cfg, so_nao_notificadas=False):
         SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
                c.plataforma, c.cnpj, c.ano, c.seq,
                sum(m.lucro_total) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') AS lucro,
+               sum(m.preco_minimo * %(mm)s * ci.quantidade) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') AS lucro_min,
                count(*) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') AS n
         FROM compras c JOIN matches m ON m.compra_id = c.id
+        JOIN compra_itens ci ON ci.compra_id = m.compra_id AND ci.numero = m.item_numero
         WHERE c.encerramento > %(agora)s AND NOT c.descartada {"AND NOT c.notificado" if so_nao_notificadas else ""}
           AND c.modalidade_id = ANY(%(mods)s)
         GROUP BY c.id HAVING count(*) FILTER (WHERE m.margem >= %(mm)s AND m.confianca <> 'baixa') > 0
@@ -131,7 +133,7 @@ def oportunidades(conn, cfg, so_nao_notificadas=False):
             continue
         out.append(dict(id=r[0], orgao=r[1], unidade=r[2], municipio=r[3], km=km, modalidade=r[5], disputa=r[6],
                         encerramento=r[7], link=r[8], plataforma=r[9], cnpj=r[10], ano=r[11], seq=r[12],
-                        lucro=r[13], n=r[14]))
+                        lucro=r[13], lucro_min=r[14], n=r[15]))
     return out
 
 
@@ -154,10 +156,10 @@ def msg_oportunidade(conn, cfg, o):
               f"{e(o['orgao'])}" + (f" / {e(o['unidade'])}" if o["unidade"] and o["unidade"] != o["orgao"] else ""),
               f"{e(o['modalidade'])}" + (f", {e(o['disputa'])}" if o["disputa"] else "") + f" | {e(o['plataforma'])}",
               f"Propostas até {dt(o['encerramento'])} ({falta(o['encerramento'], agora)})",
-              f"Lucro estimado no valor do órgão: {brl(o['lucro'])} em {o['n']} item(ns)", ""]
+              f"Lucro: {brl(o['lucro_min'], 0)} (no lance mínimo) a {brl(o['lucro'], 0)} (no valor do órgão), {o['n']} item(ns)", ""]
     for num_, nome, qtd, un, pv, custo, mg, pmin, lucro, conf in itens_bons(conn, cfg, o["id"]):
         linhas.append(f"Item {num_}: {e(nome)}, {num(qtd)} {e((un or '').lower())}")
-        linhas.append(f"  órgão paga {brl(pv)} | seu custo {brl(custo)} | margem {pct(mg)} | mínimo {brl(pmin)}"
+        linhas.append(f"  órgão paga {brl(pv)} | custo de compra {brl(custo)} | lance mínimo {brl(pmin)} | margem máx. {pct(mg)}"
                       + ("" if conf == "alta" else " | conferir embalagem"))
     linhas += ["", f'<a href="{link_compra(o)}">Abrir no painel</a>']
     return "\n".join(linhas)
@@ -170,7 +172,7 @@ def alertar_novas(conn, cfg, primeira):
         total = len(ops)
         lucro = sum(float(o["lucro"] or 0) for o in ops)
         telegram.enviar(conn, f"<b>Radar ativado.</b>\nEncontrei {total} licitações abertas no Ceará com itens que você já tem preço "
-                              f"(lucro estimado somado de {brl(lucro)}, vendendo no valor do órgão).\n"
+                              f"(lucro somado de até {brl(lucro, 0)}, vendendo no valor do órgão).\n"
                               f"A partir de agora aviso aqui só quando aparecer uma nova." +
                               (f'\n\n<a href="{PAINEL}">Abrir o painel</a>' if PAINEL else ""))
     elif cfg.get("alertas_ativos", True):
@@ -226,7 +228,7 @@ def resumo_manha(conn, cfg):
     linhas = [f"<b>Bom dia. Radar de {agora.strftime('%d/%m')}</b>",
               f"{len(ops)} licitações abertas com itens que você tem preço.", ""]
     for o in ops[:5]:
-        linhas.append(f"{e(o['municipio'])}: {brl(o['lucro'])} em {o['n']} item(ns), até {dt(o['encerramento'])}")
+        linhas.append(f"{e(o['municipio'])}: {brl(o['lucro_min'], 0)} a {brl(o['lucro'], 0)} em {o['n']} item(ns), até {dt(o['encerramento'])}")
     pr = conn.execute("""SELECT p.titulo, p.quando, c.municipio FROM prazos p JOIN compras c ON c.id=p.compra_id
                          WHERE NOT p.feito AND p.quando::date = %s ORDER BY p.quando""", (agora.date(),)).fetchall()
     if pr:
