@@ -297,6 +297,12 @@ def rodar():
         else:
             alertas = 0  # sem Telegram ligado: não acumula alertas antigos
             conn.execute("UPDATE compras SET notificado=true WHERE encerramento > %s", (db.agora(),))
+        try:
+            from . import raiox
+            print("raio-x:", raiox.atualizar(conn), "itens com resultado")
+        except Exception as ex:
+            conn.rollback()
+            print("raio-x falhou:", ex)
         com_match = conn.execute("SELECT count(DISTINCT compra_id) FROM matches").fetchone()[0]
         conn.execute("UPDATE coletas SET fim=now(), novas=%s, com_match=%s, alertas=%s WHERE id=%s",
                      (len(novas), com_match, alertas, cid))

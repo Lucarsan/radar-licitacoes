@@ -286,3 +286,58 @@ CREATE TABLE IF NOT EXISTS documentos (
   ordem        int DEFAULT 100,
   atualizado   timestamptz DEFAULT now()
 );
+
+-- ----------------------------------------------------------------- raio-X das disputas
+CREATE TABLE IF NOT EXISTS observadas (
+  compra_id  text PRIMARY KEY,
+  motivo     text,
+  status     text NOT NULL DEFAULT 'aguardando',   -- aguardando | resultado | analisada
+  resumo     text,                                  -- conclusões da análise completa
+  criado     timestamptz DEFAULT now(),
+  atualizado timestamptz DEFAULT now()
+);
+
+-- Resultado oficial por item (PNCP)
+CREATE TABLE IF NOT EXISTS resultados_item (
+  compra_id   text NOT NULL,
+  item_numero int  NOT NULL,
+  fornecedor  text,
+  cnpj        text,
+  porte       text,
+  valor_unit  numeric,
+  quantidade  numeric,
+  data        date,
+  situacao    text,
+  PRIMARY KEY (compra_id, item_numero, cnpj)
+);
+
+-- Quem participou de cada item (plataforma da disputa / ata), preenchido pela leitura completa
+CREATE TABLE IF NOT EXISTS participantes (
+  id            serial PRIMARY KEY,
+  compra_id     text NOT NULL,
+  item_numero   int,
+  cnpj          text,
+  nome          text,
+  uf            text,
+  porte         text,
+  valor_ofertado  numeric,
+  valor_final     numeric,
+  posicao       int,
+  situacao      text,      -- vencedor | desclassificado | inabilitado | não convocado | ...
+  motivo        text,
+  marca         text,
+  modelo        text,
+  fonte         text
+);
+CREATE INDEX IF NOT EXISTS part_compra ON participantes(compra_id, item_numero);
+
+-- Trechos do chat, da ata e observações da disputa
+CREATE TABLE IF NOT EXISTS disputa_notas (
+  id          serial PRIMARY KEY,
+  compra_id   text NOT NULL,
+  item_numero int,
+  quando      timestamp,
+  autor       text,        -- pregoeiro | fornecedor | sistema | análise
+  texto       text NOT NULL,
+  fonte       text
+);

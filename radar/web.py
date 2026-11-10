@@ -308,7 +308,8 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   fases=FASES, fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, mm=mm,
                   lucro=a["lucro"], custo=a["custo"],
                   docs=_situacao_docs(conn, c["encerramento"] or db.agora()), falta_empresa=falta_empresa,
-                  fechada=any(x in (c["disputa"] or "").lower() for x in ("sem disputa", "fechado")))
+                  fechada=any(x in (c["disputa"] or "").lower() for x in ("sem disputa", "fechado")),
+                  observada=bool(conn.execute("SELECT 1 FROM observadas WHERE compra_id=%s", (cid,)).fetchone()))
 
 
 def _garantir_acompanhamento(conn, c, extra=()):
@@ -907,3 +908,78 @@ def robo(token: str, o_que: str = "licitacoes", conn=Depends(conexao)):
         if ult and (datetime.now(ult.tzinfo) - ult).total_seconds() < 10 * 60:
             return "ok: busca recente, nada a fazer"
     return "ok: iniciado" if _disparar(o_que) else "ok: já está rodando"
+
+
+# ------------------------------------------------------------------ raio-X das disputas
+@app.get("/raiox", response_class=HTMLResponse)
+def raiox_lista(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    from . import raiox
+    rows = conn.execute("""
+        SELECT o.compra_id, o.status, o.motivo, o.resumo, c.municipio, c.orgao, c.modalidade, c.plataforma, c.encerramento,
+               (SELECT count(DISTINCT item_numero) FROM resultados_item r WHERE r.compra_id=o.compra_id) n_res,
+               (SELECT count(*) FROM compra_itens i WHERE i.compra_id=o.compra_id) n_itens,
+               (SELECT count(*) FROM participantes p WHERE p.compra_id=o.compra_id) n_part
+        FROM observadas o LEFT JOIN compras c ON c.id=o.compra_id ORDER BY c.encerramento DESC NULLS FIRST""").fetchall()
+    cols = ["id", "status", "motivo", "resumo", "municipio", "orgao", "modalidade", "plataforma", "encerramento", "n_res",
+            "n_itens", "n_part"]
+    return render(req, "raiox_lista.html", obs=[dict(zip(cols, r)) for r in rows], agora=db.agora(), tarefa=TAREFA,
+                  erro=req.query_params.get("erro"))
+
+
+@app.post("/raiox/adicionar")
+def raiox_adicionar(req: Request, texto: str = Form(...), motivo: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    from . import raiox
+    cid = raiox.normalizar_id(texto)
+    if not cid:
+        return RedirectResponse("/raiox?erro=1", status_code=303)
+    conn.execute("INSERT INTO observadas(compra_id, motivo) VALUES (%s,%s) ON CONFLICT DO NOTHING", (cid, motivo.strip() or None))
+    conn.commit()
+    _raiox_rodar([cid])
+    return RedirectResponse("/raiox", status_code=303)
+
+
+def _raiox_rodar(ids=None):
+    from . import raiox
+
+    def fn():
+        c = db.conectar()
+        try:
+            print("itens com resultado:", raiox.atualizar(c, ids))
+        finally:
+            c.close()
+    return _em_segundo_plano("Atualizar raio-X", fn)
+
+
+@app.post("/raiox/atualizar")
+def raiox_atualizar(req: Request, u=Depends(usuario)):
+    _raiox_rodar()
+    return RedirectResponse("/raiox", status_code=303)
+
+
+@app.post("/compra/{cid:path}/observar")
+def observar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    if conn.execute("SELECT 1 FROM observadas WHERE compra_id=%s", (cid,)).fetchone():
+        conn.execute("DELETE FROM observadas WHERE compra_id=%s", (cid,))
+    else:
+        conn.execute("INSERT INTO observadas(compra_id, motivo) VALUES (%s, 'escolhida no radar')", (cid,))
+    conn.commit()
+    return voltar(req)
+
+
+@app.get("/raiox/{cid:path}", response_class=HTMLResponse)
+def raiox_ver(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    from . import raiox
+    c = _compra(conn, cid)
+    cfg = db.cfg(conn)
+    ob = conn.execute("SELECT status, motivo, resumo FROM observadas WHERE compra_id=%s", (cid,)).fetchone()
+    linhas, resumo, notas = raiox.analise(conn, cid, cfg)
+    arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
+    so = req.query_params.get("so", "nossos")
+    if so == "nossos" and any(l["nosso"] for l in linhas):
+        mostrar = [l for l in linhas if l["nosso"]]
+    elif so == "resultado":
+        mostrar = [l for l in linhas if l["vencedor"]]
+    else:
+        so, mostrar = "todos", linhas
+    return render(req, "raiox.html", c=c, ob=ob, linhas=mostrar, total=len(linhas), resumo=resumo, notas=notas, arqs=arqs,
+                  cfg=cfg, so=so, agora=db.agora())

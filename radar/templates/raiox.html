@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% block title %}Raio-X · {{ c.municipio }}{% endblock %}
+{% block body %}
+<div class="lic-barra" style="border-bottom:1px solid #c9d3e3;border-radius:6px;padding-left:12px;cursor:default">
+  <div>
+    <span class="t">{{ c.municipio }}</span> <span class="small muted">· {{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · {{ c.unidade }}{% endif %}</span>
+    <div class="meta" style="margin-top:4px">
+      <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
+      {% if c.disputa %}<span class="badge">{{ c.disputa }}</span>{% endif %}
+      {% if c.srp %}<span class="badge b-warn">Registro de preços</span>{% endif %}
+      <span>Propostas até <b>{{ dt(c.encerramento) }}</b></span><span class="muted">· {{ c.plataforma }}</span>
+    </div>
+  </div>
+  <div class="row">
+    <a class="btn" href="/compra/{{ c.id }}">Página da licitação</a>
+    {% if c.link %}<a class="btn" href="{{ c.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
+    <a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">PNCP</a>
+  </div>
+</div>
+
+<div class="resumo" style="flex-direction:column;align-items:stretch">
+  <div class="stats">
+    <div><b>{{ resumo.n_res }} de {{ resumo.n_itens }}</b><span class="muted small">itens com resultado</span></div>
+    <div><b>{{ pct(resumo.desconto_medio) if resumo.desconto_medio is not none else '—' }}</b><span class="muted small">desconto médio sobre o estimado</span></div>
+    <div><b>{{ resumo.vencedores|length }}</b><span class="muted small">empresas vencedoras</span></div>
+    <div><b>{{ resumo.participantes or '—' }}</b><span class="muted small">participantes registrados</span></div>
+    <div><b>{{ resumo.n_ganhariamos }} de {{ resumo.n_nossos }}</b><span class="muted small">itens nossos (casamento confiável) que teríamos ganhado: lance mínimo ≤ vencedor</span></div>
+    <div><b>{{ brl(resumo.lucro_ganhariamos, 0) }}</b><span class="muted small">lucro que teríamos nesses itens</span></div>
+  </div>
+  {% if ob and ob[2] %}<div class="note small"><b>Conclusões:</b> {{ ob[2] }}</div>{% endif %}
+  {% if not resumo.n_res %}<div class="small muted">{% if c.encerramento and c.encerramento > agora %}A disputa ainda não aconteceu. Depois que fechar, o robô busca o resultado no PNCP sozinho.{% else %}O resultado ainda não foi publicado no PNCP. O robô confere a cada busca.{% endif %}</div>{% endif %}
+</div>
+
+{% if resumo.vencedores %}
+<section>
+  <div class="secao">Quem ganhou</div>
+  <div class="tbl"><table>
+    <thead><tr><th>Empresa</th><th>Porte</th><th class="r">Itens</th><th class="r">Valor ganho</th></tr></thead>
+    <tbody>{% for v in resumo.vencedores %}<tr><td>{{ v.nome }}</td><td class="small">{{ v.porte or '' }}</td><td class="r">{{ v.itens }}</td><td class="r">{{ brl(v.valor, 0) }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+{% endif %}
+
+<section>
+  <div class="spread">
+    <div class="secao" style="flex:1">Itens</div>
+    <span class="small">Mostrar:
+      {% for v, n in [('nossos', 'só os que temos preço'), ('resultado', 'com resultado'), ('todos', 'todos (' ~ total ~ ')')] %}
+        {% if so == v %}<b>{{ n }}</b>{% else %}<a href="?so={{ v }}">{{ n }}</a>{% endif %}{{ ' · ' if not loop.last }}
+      {% endfor %}</span>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th class="r">Qtd</th><th class="r">Estimado</th><th>Vencedor</th><th class="r">Preço vencedor</th><th class="r">Desconto</th><th class="r">Nosso lance mínimo</th><th>Teríamos ganhado?</th></tr></thead>
+    <tbody>
+    {% for l in linhas %}
+      <tr>
+        <td class="desc small"><b>{{ l.numero }}.</b> {{ l.descricao[:140] }}{% if l.descricao|length > 140 %}…{% endif %}
+          <div class="tiny muted">{{ l.un }}{% if l.nosso %} · nosso: <a href="/catalogo/item/{{ l.nosso.cat }}">{{ l.nosso.nome }}</a> ({{ l.nosso.forn or '' }}){% endif %}</div></td>
+        <td class="r">{{ num(l.qtd) }}</td>
+        <td class="r">{{ brl(l.estimado) }}</td>
+        <td class="small">{% if l.vencedor %}{{ l.vencedor.fornecedor }}<div class="tiny muted">{{ l.vencedor.porte or '' }}</div>{% else %}<span class="muted">—</span>{% endif %}</td>
+        <td class="r"><b>{{ brl(l.vencedor.valor) if l.vencedor else '—' }}</b></td>
+        <td class="r">{{ pct(l.desconto) if l.desconto is defined else '—' }}</td>
+        <td class="r">{{ brl(l.nosso.pmin) if l.nosso else '—' }}</td>
+        <td class="small">{% if l.ganhariamos is defined %}
+            {% if l.ganhariamos %}<span class="badge b-ok">sim</span> margem {{ pct(l.nossa_margem) }}, lucro {{ brl(l.nosso_lucro, 0) }}
+            {% elif l.nossa_margem is not none and l.nossa_margem >= 0 %}<span class="badge b-warn">só abaixo da margem</span> margem {{ pct(l.nossa_margem) }}
+            {% else %}<span class="badge b-bad">não</span> vencedor abaixo do nosso custo{% endif %}
+          {% elif l.nosso and l.nosso.conf == 'baixa' %}<span class="badge b-warn" title="{{ l.nosso.alerta or '' }}">conferir</span> embalagem ou produto diferente
+          {% elif l.nosso %}<span class="muted">sem resultado</span>{% else %}<span class="muted">sem preço nosso</span>{% endif %}</td>
+      </tr>
+      {% if l.participantes %}
+      <tr><td colspan="8" style="background:#fff;padding:4px 8px 12px 28px">
+        <div class="tiny muted" style="margin-bottom:4px">Participantes do item {{ l.numero }}</div>
+        <table style="font-size:.8rem">
+          <thead><tr><th>#</th><th>Empresa</th><th>UF</th><th>Porte</th><th class="r">Ofertado</th><th class="r">Final</th><th>Situação</th><th>Motivo</th><th>Marca / modelo</th></tr></thead>
+          <tbody>{% for p in l.participantes %}
+            <tr><td>{{ p.posicao or '' }}</td><td>{{ p.nome }}<div class="tiny muted">{{ p.cnpj or '' }}</div></td><td>{{ p.uf or '' }}</td><td>{{ p.porte or '' }}</td>
+              <td class="r">{{ brl(p.ofertado) }}</td><td class="r">{{ brl(p.final) }}</td>
+              <td><span class="badge {{ 'b-ok' if (p.situacao or '')|lower in ('vencedor','adjudicada','homologada') else ('b-bad' if 'desclass' in (p.situacao or '')|lower or 'inabil' in (p.situacao or '')|lower else '') }}">{{ p.situacao or '' }}</span></td>
+              <td class="tiny">{{ p.motivo or '' }}</td><td class="tiny">{{ [p.marca, p.modelo]|select|join(' / ') }}</td></tr>
+          {% endfor %}</tbody></table>
+      </td></tr>
+      {% endif %}
+    {% else %}<tr><td colspan="8" class="muted">Sem itens.</td></tr>{% endfor %}
+    </tbody></table></div>
+</section>
+
+{% if notas %}
+<section>
+  <div class="secao">Chat, ata e observações</div>
+  {% for n, quando, autor, texto, fonte in notas %}
+    <div class="note small" style="margin-top:6px">{% if n %}<b>Item {{ n }}</b> · {% endif %}{% if quando %}{{ quando.strftime('%d/%m %H:%M') }} · {% endif %}{% if autor %}<b>{{ autor }}</b>: {% endif %}{{ texto }}{% if fonte %} <span class="tiny muted">({{ fonte }})</span>{% endif %}</div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section>
+  <div class="secao">Arquivos publicados</div>
+  {% for a in arqs %}<div class="small"><a href="{{ a[3] }}" target="_blank" rel="noopener">{{ a[1] }}</a> <span class="muted">· {{ a[2] }}</span></div>
+  {% else %}<div class="small muted">Nenhum.</div>{% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Raio-X das disputas{% endblock %}
+{% block body %}
+{% if tarefa.nome == 'Atualizar raio-X' and not tarefa.fim %}<meta http-equiv="refresh" content="10"><div class="note small">Atualizando os resultados no PNCP… a página atualiza sozinha.</div>{% endif %}
+<div class="resumo">
+  <span>Licitações acompanhadas até o fim: quem ganhou, quem participou, quem perdeu e por quê, e se teríamos ganhado com os nossos preços.</span>
+  <form method="post" action="/raiox/atualizar" class="inline"><button class="pri">Atualizar resultados</button></form>
+</div>
+{% if erro %}<div class="alert small">Não reconheci o número. Cole o link do edital no PNCP (pncp.gov.br/app/editais/...) ou o número de controle (ex.: 07954480000179-1-024995/2026).</div>{% endif %}
+<form method="post" action="/raiox/adicionar" class="panel filters">
+  <label style="flex:2 1 320px">Adicionar licitação (link do PNCP ou número de controle)<input name="texto" required placeholder="https://pncp.gov.br/app/editais/..."></label>
+  <label style="flex:1 1 200px">Por que observar<input name="motivo" placeholder="ex.: aprender a plataforma BLL"></label>
+  <button>Adicionar</button>
+</form>
+
+<div class="tbl"><table>
+  <thead><tr><th>Licitação</th><th>Plataforma</th><th>Propostas até</th><th>Situação</th><th class="r">Itens com resultado</th><th class="r">Participantes registrados</th></tr></thead>
+  <tbody>
+  {% for o in obs %}
+    <tr>
+      <td><a href="/raiox/{{ o.id }}"><b>{{ o.municipio or o.id }}</b></a><div class="tiny muted">{{ o.orgao or 'buscando no PNCP…' }}{% if o.motivo %} · {{ o.motivo }}{% endif %}</div></td>
+      <td class="small">{{ o.plataforma or '' }}<div class="tiny muted">{{ o.modalidade or '' }}</div></td>
+      <td class="small">{{ dt(o.encerramento) if o.encerramento else '' }}{% if o.encerramento and o.encerramento > agora %}<div class="tiny muted">{{ falta(o.encerramento, agora) }}</div>{% endif %}</td>
+      <td>{% if o.status == 'analisada' %}<span class="badge b-ok">analisada</span>{% elif o.n_res %}<span class="badge b-acc">com resultado</span>{% elif o.encerramento and o.encerramento > agora %}<span class="badge">em aberto</span>{% else %}<span class="badge b-warn">aguardando resultado</span>{% endif %}</td>
+      <td class="r">{{ o.n_res }} de {{ o.n_itens }}</td>
+      <td class="r">{{ o.n_part or '—' }}</td>
+    </tr>
+  {% else %}<tr><td colspan="6" class="muted">Nenhuma licitação observada ainda. Use "Observar no raio-X" na página de uma licitação ou cole o link acima.</td></tr>{% endfor %}
+  </tbody></table></div>
+{% endblock %}
