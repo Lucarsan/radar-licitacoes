@@ -982,4 +982,23 @@ def raiox_ver(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao))
     else:
         so, mostrar = "todos", linhas
     return render(req, "raiox.html", c=c, ob=ob, linhas=mostrar, total=len(linhas), resumo=resumo, notas=notas, arqs=arqs,
-                  cfg=cfg, so=so, agora=db.agora())
+                  cfg=cfg, so=so, agora=db.agora(), lido=req.query_params.get("lido"))
+
+
+@app.post("/raiox-relatorio")
+async def raiox_relatorio(req: Request, c: str, arquivo: UploadFile = File(...), u=Depends(usuario), conn=Depends(conexao)):
+    """ZIP 'Todos os relatórios e termos' da Compras.gov.br: participantes, lances, marcas, inabilitações e chat."""
+    from urllib.parse import quote
+    from . import relatorio_cnet
+    dados = await arquivo.read()
+    try:
+        rels = relatorio_cnet.ler_zip(dados)
+    except Exception as ex:
+        return RedirectResponse(f"/raiox/{c}?lido=" + quote(f"não consegui ler: {ex}"[:120]), status_code=303)
+    if not rels:
+        return RedirectResponse(f"/raiox/{c}?lido=" + quote("nenhum relatório de julgamento no arquivo"), status_code=303)
+    n = relatorio_cnet.gravar(conn, c, rels)
+    conn.execute("INSERT INTO observadas(compra_id, motivo, status) VALUES (%s,'relatório enviado','resultado') ON CONFLICT DO NOTHING", (c,))
+    conn.commit()
+    msg = f"lidos {len(rels)} relatórios: {n['lotes']} grupos, {n['participantes']} propostas por item, {n['mensagens']} mensagens"
+    return RedirectResponse(f"/raiox/{c}?so=todos&lido=" + quote(msg), status_code=303)

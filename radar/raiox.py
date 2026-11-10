@@ -136,12 +136,22 @@ def analise(conn, cid, cfg):
                                ORDER BY item_numero, posicao NULLS LAST, valor_final NULLS LAST, valor_ofertado""", (cid,)).fetchall():
         parts.setdefault(row[0], []).append(dict(zip(["n", "cnpj", "nome", "uf", "porte", "ofertado", "final", "posicao",
                                                        "situacao", "motivo", "marca", "modelo", "fonte"], row)))
+    # vencedor pelo relatório da plataforma quando o PNCP ainda não publicou o resultado
+    for n, ps in parts.items():
+        if n not in res:
+            v = next((p for p in ps if (p["situacao"] or "").lower() == "vencedor"), None)
+            if v and v["final"] is not None:
+                res[n] = [dict(fornecedor=v["nome"], cnpj=v["cnpj"], porte=v["porte"], valor=float(v["final"]), qtd=None,
+                               data=None, situacao="relatório da plataforma")]
+    grupo_de = {}
+    for n, g in conn.execute("SELECT numero, grupo FROM compra_itens WHERE compra_id=%s AND grupo IS NOT NULL", (cid,)).fetchall():
+        grupo_de[n] = g
     linhas = []
     for n, desc, q, un, ve in itens:
         r = (res.get(n) or [None])[0]
         nosso = nossos.get(n)
         d = dict(numero=n, descricao=desc, qtd=float(q or 0), un=un, estimado=float(ve) if ve is not None else None,
-                 vencedor=r, nosso=nosso, participantes=parts.get(n, []))
+                 vencedor=r, nosso=nosso, participantes=parts.get(n, []), grupo=grupo_de.get(n))
         if r and r["valor"] and d["estimado"]:
             d["desconto"] = 1 - r["valor"] / d["estimado"]
         if r and r["valor"] and nosso and nosso["conf"] != "baixa":
@@ -168,6 +178,51 @@ def analise(conn, cid, cfg):
         vencedores=sorted(venc.values(), key=lambda x: -x["valor"]),
         participantes=len({p["cnpj"] or p["nome"] for ps in parts.values() for p in ps}),
         mm=mm)
-    notas = conn.execute("""SELECT item_numero, quando, autor, texto, fonte FROM disputa_notas WHERE compra_id=%s
+    notas = conn.execute("""SELECT item_numero, quando, autor, texto, fonte, lote FROM disputa_notas WHERE compra_id=%s
                             ORDER BY item_numero NULLS FIRST, quando NULLS LAST, id""", (cid,)).fetchall()
+    notas = [dict(zip(["item", "quando", "autor", "texto", "fonte", "lote"], n)) for n in notas]
+    resumo["lotes"] = lotes(conn, cid, linhas, cfg)
     return linhas, resumo, notas
+
+
+def _curto(desc):
+    d = re.split(r"\s+(?:material|composi|aspecto|caracter|tipo|modelo|cor|capacidade|dimens|formato|finalidade|apresenta)\w*\b|[:,(]",
+                 desc or "", maxsplit=1, flags=re.I)[0]
+    return d.strip()[:28]
+
+
+def _chave_lote(l):
+    m = re.search(r"\d+", l or "")
+    return (int(m.group()) if m else 0, l or "")
+
+
+def lotes(conn, cid, linhas, cfg):
+    """Disputa por grupo: quem levou cada grupo, por quanto, quem ficou de fora e se nós cobriríamos o grupo inteiro."""
+    rows = conn.execute("""SELECT lote, itens, estimado, situacao, vencedor, vencedor_cnpj, melhor_lance, propostas
+                           FROM disputa_lotes WHERE compra_id=%s""", (cid,)).fetchall()
+    por_item = {l["numero"]: l for l in linhas}
+    out = []
+    for lote, its, est, sit, venc, vcnpj, ml, props in sorted(rows, key=lambda r: _chave_lote(r[0])):
+        its = its or [n for n, l in por_item.items() if l.get("grupo") == lote]
+        props = props or []
+        validas = sorted([p for p in props if p.get("ofertado") is not None and p.get("ofertado") < 1e6],
+                         key=lambda p: p["ofertado"])
+        fora = [p for p in props if p.get("situacao") in ("inabilitado", "desclassificada")]
+        ls = [por_item[n] for n in its if n in por_item]
+        com_preco = [l for l in ls if l["nosso"] and l["nosso"]["conf"] != "baixa" and l["nosso"]["pmin"]]
+        nosso_min = sum(l["nosso"]["pmin"] * l["qtd"] for l in com_preco)
+        nosso_custo = sum(l["nosso"]["custo"] * l["qtd"] for l in com_preco)
+        completo = bool(ls) and len(com_preco) == len(ls)
+        d = dict(lote=lote, itens=its, n_itens=len(its), estimado=float(est) if est is not None else None, situacao=sit,
+                 vencedor=venc, vencedor_cnpj=vcnpj, melhor_lance=float(ml) if ml is not None else None,
+                 propostas=validas, fora=fora, n_props=len(props), n_com_preco=len(com_preco), completo=completo,
+                 nosso_min=nosso_min if com_preco else None, nosso_custo=nosso_custo if com_preco else None,
+                 nomes=", ".join(dict.fromkeys(_curto(l["descricao"]) for l in ls)))
+        if d["melhor_lance"] and d["estimado"]:
+            d["desconto"] = 1 - d["melhor_lance"] / d["estimado"]
+        if completo and d["melhor_lance"]:
+            d["ganhariamos"] = nosso_min <= d["melhor_lance"]
+        segundo = next((p for p in validas if p.get("cnpj") != vcnpj and p.get("situacao") not in ("inabilitado", "desclassificada")), None)
+        d["segundo"] = segundo
+        out.append(d)
+    return out

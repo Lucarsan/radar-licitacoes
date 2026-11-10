@@ -339,5 +339,20 @@ CREATE TABLE IF NOT EXISTS disputa_notas (
   quando      timestamp,
   autor       text,        -- pregoeiro | fornecedor | sistema | análise
   texto       text NOT NULL,
-  fonte       text
+  fonte       text,
+  lote        text         -- grupo da disputa (G7), quando a mensagem é do grupo
+);
+
+-- Disputa por grupo/lote: o lance vale para o grupo inteiro
+CREATE TABLE IF NOT EXISTS disputa_lotes (
+  compra_id     text NOT NULL,
+  lote          text NOT NULL,      -- G7
+  itens         int[],
+  estimado      numeric,
+  situacao      text,
+  vencedor      text,
+  vencedor_cnpj text,
+  melhor_lance  numeric,
+  propostas     jsonb NOT NULL DEFAULT '[]',   -- [{cnpj,nome,uf,me,ofertado,proposta,situacao}]
+  PRIMARY KEY (compra_id, lote)
 );

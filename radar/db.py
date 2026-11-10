@@ -37,6 +37,7 @@ MIGRACOES = [
     # cotação ligada à tabela de preços do fornecedor: código do produto e unidades da tabela por unidade do catálogo
     "ALTER TABLE cotacoes ADD COLUMN IF NOT EXISTS cod_fornecedor text",
     "ALTER TABLE cotacoes ADD COLUMN IF NOT EXISTS mult_tabela numeric",
+    "ALTER TABLE disputa_notas ADD COLUMN IF NOT EXISTS lote text",
 ]
 
 DOCS_PADRAO = [
