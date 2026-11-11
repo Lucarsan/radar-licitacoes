@@ -3,8 +3,9 @@
 Fontes, da mais confiável para a menos:
   1. Compras.gov.br: a consulta pública dos itens de cada grupo (grupos têm número negativo: -1, -2, ...).
      Funciona para dispensas e pregões que rodam no Compras.gov.br.
-  2. Texto do edital ou do aviso no PNCP: procura o critério ("menor preço por item", "por lote", "global").
-     Diz o tipo de disputa, mas não monta os grupos; quando é por lote, o painel avisa para conferir a composição.
+  2. Texto do edital ou do aviso no PNCP: procura o critério ("menor preço por item", "por lote", "global") e,
+     quando é por lote, monta os lotes pelas tabelas do edital ("LOTE 01 - ..." e as linhas dos itens).
+     Se as tabelas não conferirem com os itens do PNCP, o painel avisa para conferir a composição.
   3. Ajuste manual na página da licitação (sempre vence).
 """
 import io
@@ -25,7 +26,7 @@ CNET = "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-fase-externa/publi
 UA = "radar-licitacoes/1.0 (LK Infortech)"
 PAUSA = 1.5            # segundos entre chamadas ao Compras.gov.br (o servidor limita a frequência)
 MAX_PDF = int(float(os.environ.get("EDITAL_MAX_MB") or 25) * 1_000_000)   # não baixa editais maiores que isso
-MAX_PAGINAS = 60
+MAX_PAGINAS = 150      # as tabelas dos lotes costumam ficar no meio do edital ou no TR anexo
 OCR_PAGINAS = 6        # páginas lidas por OCR quando o edital é escaneado (o critério costuma estar no começo)
 
 
@@ -279,6 +280,94 @@ def grupos_termo_estado(texto, numeros):
     return grupos
 
 
+_LOTE_CAB = re.compile(r"^\s*(?:LOTE|GRUPO)\s*(?:N\.?\s*[º°O]?\.?\s*)?0*(\d{1,3})\b\s*[-–—:.]?\s*(.*)$", re.I)
+_LOTE_FIM = re.compile(r"^\s*(?:VALOR\s+(?:TOTAL|GLOBAL|ESTIMADO)|SUBTOTAL|TOTAL\s+(?:DO|DE|DA|GERAL))\b", re.I)
+_LINHA_ITEM = re.compile(r"^\s*(\d{1,4})\s+[A-Za-zÀ-ÿ]")
+_QTD = re.compile(r"\s(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?\s+R\$")
+_SECAO_COTA = re.compile(r"^\s*(?:COTA\s+RESERVADA|EXCLUSIV|RESERVAD)", re.I)
+_SECAO_AMPLA = re.compile(r"^\s*AMPLA\s+(?:CONCORR|PARTICIPA)", re.I)
+
+
+def grupos_tabela_edital(texto, itens):
+    """Composição dos lotes nas tabelas do edital/TR ("LOTE 01 - NOME" seguido das linhas dos itens).
+    `itens` = [(numero no PNCP, quantidade)]. Aceita os dois jeitos de numerar:
+      - contínuo (lote 2 começa no 91): usa os números como estão;
+      - recomeçando em cada lote (1, 2, ... de novo): casa pela ordem, lote a lote.
+    Só devolve se a soma bater com os itens do PNCP e as quantidades lidas conferirem."""
+    numeros = sorted(n for n, _ in itens)
+    qtd_pncp = {n: q for n, q in itens}
+    lotes, ordem, atual, secao = {}, [], None, None
+    for linha in (texto or "").split("\n"):
+        if _SECAO_COTA.match(linha):
+            secao = "cota"
+        elif _SECAO_AMPLA.match(linha):
+            secao = "ampla"
+        cab = _LOTE_CAB.match(linha)
+        if cab and "R$" not in linha:
+            n = int(cab.group(1))
+            if n not in lotes:
+                nome = re.sub(r"\s+", " ", cab.group(2)).strip(" -–—:.")
+                lotes[n] = dict(nome=nome, secao=secao, linhas={})
+                ordem.append(n)
+            atual = lotes[n]
+            continue
+        if _LOTE_FIM.match(linha):
+            atual = None
+            continue
+        it = _LINHA_ITEM.match(linha)
+        if atual is not None and it:
+            num = int(it.group(1))
+            ult = max(atual["linhas"], default=0)
+            if ult < num <= ult + 10:          # ordem crescente; descarta números soltos de descrições quebradas
+                q = _QTD.search(linha)
+                atual["linhas"][num] = float(q.group(1).replace(".", "") + "." + (q.group(2) or "0")) if q else None
+    lotes = {n: l for n, l in lotes.items() if l["linhas"]}
+    if not lotes:
+        return None
+
+    def _nome(n, l):
+        rotulo = f"Lote {n}"
+        if l["nome"]:
+            rotulo += f": {l['nome'][:60].capitalize()}"
+        if l["secao"] == "cota":
+            rotulo += " (cota ME/EPP)"
+        return rotulo
+
+    def _confere(mapa):
+        """mapa: {numero no edital do lote n: numero no PNCP}. Quantidades lidas precisam bater (>= 80%)."""
+        testes = acertos = 0
+        for n, l in lotes.items():
+            for num, q in l["linhas"].items():
+                pn = mapa[n].get(num)
+                if q is None or pn is None or qtd_pncp.get(pn) is None:
+                    continue
+                testes += 1
+                acertos += abs(float(qtd_pncp[pn]) - q) < 0.01
+        return testes == 0 or acertos >= 0.8 * testes
+
+    ordem = [n for n in ordem if n in lotes]
+    # 1) numeração contínua: cada lote é a faixa do menor ao maior item lido
+    faixas = {n: range(min(lotes[n]["linhas"]), max(lotes[n]["linhas"]) + 1) for n in ordem}
+    cobertos = [x for f in faixas.values() for x in f]
+    if len(cobertos) == len(set(cobertos)) and sorted(cobertos) == numeros:
+        mapa = {n: {x: x for x in f} for n, f in faixas.items()}
+        if _confere(mapa):
+            return {_nome(n, lotes[n]): list(faixas[n]) for n in ordem}
+    # 2) numeração recomeça em cada lote: tamanho = maior número lido; casa pela ordem dos itens no PNCP
+    if all(min(lotes[n]["linhas"]) <= 3 for n in ordem):
+        tamanhos = [max(lotes[n]["linhas"]) for n in ordem]
+        if sum(tamanhos) == len(numeros):
+            mapa, grupos, i = {}, {}, 0
+            for n, t in zip(ordem, tamanhos):
+                fatia = numeros[i:i + t]
+                mapa[n] = {k + 1: pn for k, pn in enumerate(fatia)}
+                grupos[_nome(n, lotes[n])] = fatia
+                i += t
+            if _confere(mapa):
+                return grupos
+    return None
+
+
 def grupos_manual(txt, numeros):
     """Lê 'Lote 1: 1-11' / '2: 12, 13, 20-25' (uma linha por grupo). Itens fora da lista são ignorados."""
     validos, grupos = set(numeros), {}
@@ -330,7 +419,8 @@ def classificar(conn, cid, link, plataforma):
     manual = conn.execute("SELECT julgamento_manual, julgamento, grupos_manual FROM compras WHERE id=%s", (cid,)).fetchone()
     if manual and manual[0]:  # itens baixados de novo: reaplica o ajuste manual
         return aplicar_manual(conn, cid, manual[1], manual[2])
-    numeros = [r[0] for r in conn.execute("SELECT numero FROM compra_itens WHERE compra_id=%s", (cid,)).fetchall()]
+    itens = conn.execute("SELECT numero, quantidade FROM compra_itens WHERE compra_id=%s", (cid,)).fetchall()
+    numeros = [r[0] for r in itens]
     gov = id_comprasgov(link)
     if gov:
         g = grupos_comprasgov(gov)
@@ -345,7 +435,7 @@ def classificar(conn, cid, link, plataforma):
     tipo, fonte, trecho, texto = criterio_arquivos(arqs)
     grupos = None
     if tipo in ("grupo", "global") and texto:
-        grupos = grupos_termo_estado(texto, numeros)
+        grupos = grupos_termo_estado(texto, numeros) or grupos_tabela_edital(texto, itens)
         if grupos and len(grupos) == 1:
             tipo = "global"
     if tipo == "global" and not grupos and numeros:
@@ -365,7 +455,11 @@ def classificar_pendentes(conn, limite=25, prazo_s=240):
                                   OR (c.julgamento IS NULL AND NOT c.julgamento_manual
                                       AND coalesce(c.julgamento_fonte, 'não lido') LIKE 'não lido%%'
                                       AND (%s OR coalesce(c.julgamento_fonte, '') NOT LIKE '%%escaneado%%')
-                                      AND (c.julgamento_em IS NULL OR c.julgamento_em < now() - interval '6 hours')))
+                                      AND (c.julgamento_em IS NULL OR c.julgamento_em < now() - interval '6 hours'))
+                                  -- por lote sem a composição: relê uma vez por dia (o leitor de tabelas pode ter melhorado)
+                                  OR (c.julgamento = 'grupo' AND NOT c.julgamento_manual
+                                      AND NOT EXISTS (SELECT 1 FROM compra_itens ci WHERE ci.compra_id=c.id AND ci.grupo IS NOT NULL)
+                                      AND (c.julgamento_em IS NULL OR c.julgamento_em < now() - interval '24 hours')))
                            ORDER BY NOT c.julgamento_ok DESC, c.encerramento LIMIT %s""", (db.agora(), ocr, limite)).fetchall()
     inicio, n = time.time(), 0
     for cid, link, plat in pend:
