@@ -114,6 +114,12 @@ def saude():
     return "ok"
 
 
+@app.get("/saude/portal-ce", response_class=PlainTextResponse)
+def saude_portal_ce():
+    """Diagnóstico: o servidor do painel alcança o Licitaweb (portal de compras do Estado)?"""
+    return portal_ce.alcancavel()
+
+
 # ------------------------------------------------------------------ radar
 ITEM_COLS = oportunidade.ITEM_COLS
 ITEM_SQL = oportunidade.ITEM_SQL
