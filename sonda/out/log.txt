@@ -1,11 +1,11 @@
-lista 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam;jsessionid=EDA542BDF6EA973ADA58DFDDC6FED452.s2gpr-paej1023-sefaz-default-02
+lista 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam;jsessionid=94BAD04D4249D5DD2441E29E2DB334CF.s2gpr-paej1032-sefaz-default-02
 pesquisa 200 115799 {'Ajax-Response': 'true', 'Content-Type': 'text/xml;charset=UTF-8'}
 viewstate j_id1
 linhas [('431222', '430', '2026/35695')]
 marcar 200 8424
 botao visualizar: id="formularioDeCrud:visualizarSuperior" name="formularioDeCrud:visualizarSuperior" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:visualizarSuperior','parameters':{'ajaxSingle':'formularioDeCrud:visualizarSuperior','formularioDeCrud:visualizarSuperior':'formularioDeCrud:visualizarSuperior'} ,'containerId':'formularioDeCrud:regionBotoesDeOperacaoSuperior'} );return false;" value="Visualizar" type="button" />
-visualizar 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam;jsessionid=EDA542BDF6EA973ADA58DFDDC6FED452.s2gpr-paej1023-sefaz-default-02 235 None
-seguiu 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/Licitacao.seam?cid=5007 60528
+visualizar 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam;jsessionid=94BAD04D4249D5DD2441E29E2DB334CF.s2gpr-paej1032-sefaz-default-02 235 None
+seguiu 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/Licitacao.seam?cid=6304 60528
   det input button formularioDeCrud:pesquisar formularioDeCrud:pesquisar Retornar para Pesquisa A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:pesquisar','parameters':{'formularioDeCrud:pesquisar':'formularioDeCrud:pesquisar'} } );return false;
   det input button formDoModalDeExclusao:excluir formDoModalDeExclusao:excluir Sim A4J.AJAX.Submit('formDoModalDeExclusao',event,{'similarityGroupingId':'formDoModalDeExclusao:excluir','parameters':{'formDoModalDeExclusao:excluir':'formDoModalDeExclusao:excluir'} } );return false;
   det input button formDoModalDeExclusao:j_id424 formDoModalDeExclusao:j_id424 Não document.getElementById('modalPanelDeExclusao').component.hide();;A4J.AJAX.Submit('formDoModalDeExclusao',event,{'similarityGroupingId':'formDoModalDeExclusao:j_id424','parameters':{'formDoModalDeExclusao:j_id424':'formDoModalDeExclusao:j_id424'} } );return false;
@@ -18,4 +18,6 @@ seguiu 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/Licitacao.sea
   form mensageriaForm /licita-web/paginas/licita/Licitacao.seam
   form j_id448 /licita-web/paginas/licita/Licitacao.seam
 docs ['TermoDeParticipacao_20260028.pdf', '01-ORCAMENTO (2).pdf', '05-CRONOGRAMA.pdf', '02-MEMORIA_DE_CALCULO.pdf', '03-MEMORIAL_DESCRITIVO.pdf', '07-BDI.pdf', '12.TERMO_DE_REFERENCIA_DE_ENGENHARIA_-_COTACAO_ELETRONICA-.pdf', '04-PROJETO.pdf', '06-COMPOSICOES.pdf']
-sem radio/botão Download na página de detalhe
+seletores [('0', '218', '215'), ('2', '218', '215'), ('3', '218', '215')]
+sel 0 200 19631 botao: <input id="formularioDeCrud:downloadButtonInf" type="submit" name="formularioDeCrud:downloadButtonInf" value="Download" />
+download 0 200 application/pdf attachment; filename="TermoDeParticipacao_20260028.pdf" 79300 b'%PDF-1'
