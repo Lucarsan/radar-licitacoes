@@ -291,6 +291,11 @@ def rodar():
         n_match = match.recalcular(conn, cfg)
         conn.commit()
         baixar_arquivos(conn)
+        try:
+            print("portal CE (anexos das cotações do Estado): %s baixadas, %s falharam" % portal_ce.sincronizar(conn))
+        except Exception as ex:
+            conn.rollback()
+            print("portal CE falhou:", ex)
         n_julg = julgamento.classificar_pendentes(conn)
         # a leitura dos editais pode ter levado minutos com esta conexão parada: abre outra para o resto da rodada
         try:

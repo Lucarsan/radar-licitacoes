@@ -13,7 +13,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, julgamento, match, oportunidade, pncp, servicos, tabelas
+from . import db, documentos, julgamento, match, oportunidade, pncp, portal_ce, servicos, tabelas
 from .fmt import brl, dt, falta, num, pct
 
 AQUI = Path(__file__).resolve().parent
@@ -351,6 +351,46 @@ def _mensagem_fornecedor(c, itens, forn):
     return "\n".join(linhas)
 
 
+@app.get("/portal-ce/{seq}")
+def portal_ce_arquivo(seq: int, c: str, u=Depends(usuario), conn=Depends(conexao)):
+    """Anexo de cotação do Estado guardado pelo robô (o Licitaweb não tem link direto para os arquivos)."""
+    r = conn.execute("SELECT nome, dados FROM portal_arquivos WHERE compra_id=%s AND seq=%s", (c, seq)).fetchone()
+    if not r:
+        raise HTTPException(404)
+    nome, dados = r
+    if dados is None:  # grande demais para guardar: tenta baixar agora, direto do portal
+        num_ = conn.execute("SELECT numero FROM compras WHERE id=%s", (c,)).fetchone()
+        try:
+            cot = portal_ce.Cotacao(portal_ce.coep(num_[0]))
+            cot.abrir()
+            nome, dados = cot.baixar(seq)
+        except Exception:
+            dados = None
+        if dados is None:
+            return PlainTextResponse("Este arquivo é grande demais para o painel e o portal do Estado não respondeu agora. "
+                                     "Baixe em s2gpr.sefaz.ce.gov.br/licita-web (Publicações, pesquise a CoEP "
+                                     f"{portal_ce.coep(num_[0]) if num_ else ''}).", status_code=502)
+    mime = "application/pdf" if (nome or "").lower().endswith(".pdf") else "application/octet-stream"
+    nome_seguro = re.sub(r'[^\w.\- ()]+', "_", nome or "anexo")
+    return Response(bytes(dados), media_type=mime, headers={"Content-Disposition": f'inline; filename="{nome_seguro}"'})
+
+
+@app.post("/portal-ce/buscar")
+def portal_ce_buscar(c: str, u=Depends(usuario), conn=Depends(conexao)):
+    """Busca agora os anexos no portal do Estado (sem esperar a rodada do robô)."""
+    num_ = conn.execute("SELECT numero FROM compras WHERE id=%s", (c,)).fetchone()
+    if not num_:
+        raise HTTPException(404)
+    try:
+        portal_ce.buscar(conn, c, num_[0])
+        msg = "ok"
+    except Exception as ex:
+        conn.rollback()
+        print("portal CE (painel):", ex)
+        msg = "falhou"
+    return RedirectResponse(f"/compra/{c}?portal={msg}#arquivos", status_code=303)
+
+
 @app.get("/compra/{cid:path}", response_class=HTMLResponse)
 def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     c = _compra(conn, cid)
@@ -406,7 +446,10 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   observada=bool(conn.execute("SELECT 1 FROM observadas WHERE compra_id=%s", (cid,)).fetchone()),
                   anexos=conn.execute("SELECT nome, criado_em FROM compra_anexos WHERE compra_id=%s ORDER BY id",
                                       (cid,)).fetchall(),
-                  anexo_msg=req.query_params.get("anexo"))
+                  anexo_msg=req.query_params.get("anexo"),
+                  portal_ce=c["plataforma"] == portal_ce.PLATAFORMA,
+                  portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
+                  portal_coep=portal_ce.coep(c["numero"]), portal_msg=req.query_params.get("portal"))
 
 
 def _garantir_acompanhamento(conn, c, extra=()):
