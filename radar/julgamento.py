@@ -822,6 +822,20 @@ def grupos_manual(txt, numeros):
 
 
 # ------------------------------------------------------------------ gravação
+def _viva(conn):
+    """A mesma conexão, ou uma nova se o banco a encerrou durante uma leitura demorada (download + OCR)."""
+    try:
+        conn.execute("SELECT 1").fetchone()
+        return conn
+    except Exception:
+        from . import db
+        try:
+            conn.close()
+        except Exception:
+            pass
+        return db.conectar()
+
+
 def gravar(conn, cid, tipo, fonte, trecho, grupos):
     conn.execute("UPDATE compra_itens SET grupo=NULL WHERE compra_id=%s", (cid,))
     for nome, itens in (grupos or {}).items():
@@ -858,13 +872,13 @@ def classificar(conn, cid, link, plataforma):
     if gov:
         conn.commit()   # a consulta ao Compras.gov.br é lenta (pausas entre as chamadas): sem transação aberta
         g = grupos_comprasgov(gov)
+        conn = _viva(conn)
         if g is not None:
             soltos = set(numeros) - {n for xs in g.values() for n in xs}
-            if not g:
-                return gravar(conn, cid, "item", "Compras.gov.br", None, None)
-            if len(g) == 1 and not soltos:
-                return gravar(conn, cid, "global", "Compras.gov.br", None, g)
-            return gravar(conn, cid, "grupo", "Compras.gov.br", None, g)
+            modo = "item" if not g else ("global" if len(g) == 1 and not soltos else "grupo")
+            gravar(conn, cid, modo, "Compras.gov.br", None, g or None)
+            conn.commit()
+            return conn
     arqs = [(f"anexado: {r[0]}", "anexado", bytes(r[1])) for r in conn.execute(
         "SELECT nome, dados FROM compra_anexos WHERE compra_id=%s ORDER BY id DESC", (cid,)).fetchall()]
     arqs += conn.execute("SELECT titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
@@ -884,7 +898,10 @@ def classificar(conn, cid, link, plataforma):
             tipo = "global"
     if tipo == "global" and not grupos and numeros:
         grupos = {"Lote único": sorted(numeros)}
+    conn = _viva(conn)
     gravar(conn, cid, tipo, fonte, trecho, grupos)
+    conn.commit()
+    return conn
 
 
 def classificar_pendentes(conn, limite=25, prazo_s=240):
@@ -917,8 +934,7 @@ def classificar_pendentes(conn, limite=25, prazo_s=240):
         # conexões paradas; assim uma leitura demorada não derruba a rodada inteira
         c = db.conectar()
         try:
-            classificar(c, cid, link, plat)
-            c.commit()
+            c = classificar(c, cid, link, plat) or c   # devolve a conexão que gravou (pode ser outra, nova)
             n += 1
         except Exception as ex:
             print("julgamento falhou", cid, ex)
