@@ -44,6 +44,11 @@ MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS compra_anexos (
          id serial PRIMARY KEY, compra_id text REFERENCES compras(id) ON DELETE CASCADE,
          nome text, dados bytea, criado_em timestamptz NOT NULL DEFAULT now())""",
+    # anexos das cotações do Estado (Licitaweb/S2GPR), que não vão para o PNCP
+    """CREATE TABLE IF NOT EXISTS portal_arquivos (
+         compra_id text REFERENCES compras(id) ON DELETE CASCADE, seq int, nome text, dados bytea, tamanho int,
+         baixado timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (compra_id, seq))""",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS portal_em timestamptz",
 ]
 
 DOCS_PADRAO = [

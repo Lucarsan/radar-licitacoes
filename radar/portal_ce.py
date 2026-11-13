@@ -1,0 +1,242 @@
+"""Anexos das cotações eletrônicas do Estado do Ceará (Licitaweb / S2GPR, consulta pública, sem login).
+
+O PNCP só recebe o Termo de Participação dessas cotações. O termo de referência, o orçamento, o projeto etc.
+ficam no Licitaweb, que é uma tela JSF/RichFaces: não tem link direto para os arquivos (o "cid" da página é a
+sessão de quem navega). Então o robô faz o mesmo caminho de uma pessoa: pesquisa a CoEP, marca a linha,
+clica em Visualizar e, para cada documento, marca e clica em Download.
+
+O site usa certificado ICP-Brasil, que não vem no pacote padrão de certificados; a cadeia oficial fica em
+radar/certs/icp-brasil.pem e é somada ao pacote padrão (a verificação TLS continua ligada).
+"""
+import os
+import re
+import tempfile
+from pathlib import Path
+
+import certifi
+import requests
+
+BASE = "https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/"
+PLATAFORMA = "Secretaria do Planejamento e Gestão do Ceará"
+MAX_ARQ = int(float(os.environ.get("PORTAL_MAX_MB") or 25) * 1_000_000)  # arquivo maior que isso fica só o nome
+UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
+TIMEOUT = 90
+
+_bundle = None
+
+
+def _verify():
+    global _bundle
+    if _bundle is None:
+        icp = (Path(__file__).parent / "certs" / "icp-brasil.pem").read_text()
+        f = tempfile.NamedTemporaryFile("w", suffix=".pem", delete=False)
+        f.write(Path(certifi.where()).read_text() + "\n" + icp)
+        f.close()
+        _bundle = f.name
+    return _bundle
+
+
+def coep(numero_compra):
+    """numeroCompra do PNCP (ex.: 202635695) -> número da CoEP no portal (2026/35695)."""
+    n = re.sub(r"\D", "", numero_compra or "")
+    return f"{n[:4]}/{n[4:]}" if len(n) > 4 else None
+
+
+def _campos(html, form_id="formularioDeCrud"):
+    """Campos do formulário JSF como o navegador mandaria (sem os botões)."""
+    m = re.search(rf'<form[^>]*id="{re.escape(form_id)}"[^>]*>(.*?)</form>', html, re.S)
+    if not m:
+        raise RuntimeError(f"formulário {form_id} não encontrado")
+    corpo, d = m.group(1), {}
+    for tag in re.finditer(r"<input\b[^>]*>", corpo):
+        t = tag.group(0)
+        nome = re.search(r'name="([^"]+)"', t)
+        if not nome:
+            continue
+        tipo = (re.search(r'type="([^"]+)"', t) or [None, "text"])[1].lower()
+        if tipo in ("submit", "button", "image", "reset"):
+            continue
+        if tipo in ("radio", "checkbox") and "checked" not in t:
+            continue
+        val = re.search(r'value="([^"]*)"', t)
+        d[nome.group(1)] = val.group(1) if val else ""
+    for sel in re.finditer(r'<select\b[^>]*name="([^"]+)"[^>]*>(.*?)</select>', corpo, re.S):
+        ops = re.findall(r"<option\b([^>]*)>", sel.group(2))
+        esc = next((o for o in ops if "selected" in o), ops[0] if ops else "")
+        v = re.search(r'value="([^"]*)"', esc)
+        d[sel.group(1)] = v.group(1) if v else ""
+    for ta in re.finditer(r'<textarea\b[^>]*name="([^"]+)"[^>]*>(.*?)</textarea>', corpo, re.S):
+        d[ta.group(1)] = ta.group(2)
+    acao = re.search(rf'<form[^>]*id="{re.escape(form_id)}"[^>]*action="([^"]+)"', html)
+    return d, acao.group(1) if acao else None
+
+
+def _viewstate(html):
+    m = re.search(r'id="javax.faces.ViewState"[^>]*value="([^"]*)"', html) or \
+        re.search(r'name="javax.faces.ViewState"[^>]*value="([^"]*)"', html)
+    return m.group(1) if m else None
+
+
+def _nome_arquivo(cd):
+    m = re.search(r'filename="?([^";]+)"?', cd or "")
+    return m.group(1) if m else None
+
+
+class Cotacao:
+    """Uma cotação aberta no Licitaweb, numa sessão própria."""
+
+    def __init__(self, numero_coep):
+        self.coep = numero_coep
+        self.s = requests.Session()
+        self.s.headers["User-Agent"] = UA
+        self.v = _verify()
+        self.url = None
+        self.html = None
+        self.docs = []      # [(indice_linha, nome)]
+        self.vs = None      # ViewState mais recente da página da cotação
+
+    def _post(self, url, data, **kw):
+        r = self.s.post(url, data=data, timeout=TIMEOUT, verify=self.v, **kw)
+        r.raise_for_status()
+        return r
+
+    def abrir(self):
+        r = self.s.get(BASE + "PublicacaoList.seam", timeout=TIMEOUT, verify=self.v)
+        r.raise_for_status()
+        d, acao = _campos(r.text)
+        url = requests.compat.urljoin(r.url, acao)
+        d["formularioDeCrud:numeroCoepDecoration:numeroLicitacao"] = self.coep
+        r = self._post(url, dict(d, AJAXREQUEST="_viewRoot", **{"formularioDeCrud:pesquisar": "formularioDeCrud:pesquisar"}))
+        d["javax.faces.ViewState"] = _viewstate(r.text) or d.get("javax.faces.ViewState")
+        linha = None
+        for m in re.finditer(r"pagedDataTable:(\d+):j_id(\d+)'.{0,1500}?>(\d{4}/\d+)<", r.text, re.S):
+            if m.group(3) == self.coep:
+                linha = m
+                break
+        if not linha:
+            raise LookupError(f"CoEP {self.coep} não encontrada no Licitaweb")
+        p = f"formularioDeCrud:pagedDataTable:{linha.group(1)}:j_id{linha.group(2)}"
+        r = self._post(url, dict(d, AJAXREQUEST="formularioDeCrud:regionDeResultadoDaPesquisa", ignoreDupResponses="true",
+                                 **{p: p}))
+        d["javax.faces.ViewState"] = _viewstate(r.text) or d.get("javax.faces.ViewState")
+        r = self._post(url, dict(d, AJAXREQUEST="_viewRoot", ajaxSingle="formularioDeCrud:visualizarSuperior",
+                                 **{"formularioDeCrud:visualizarSuperior": "formularioDeCrud:visualizarSuperior"}))
+        loc = re.search(r'name="Location" content="([^"]+)"', r.text)
+        if not loc:
+            raise RuntimeError("o Licitaweb não abriu a página da cotação")
+        r = self.s.get(requests.compat.urljoin(r.url, loc.group(1)), timeout=TIMEOUT, verify=self.v)
+        r.raise_for_status()
+        self.url, self.html, self.vs = r.url, r.text, _viewstate(r.text)
+        self.docs = [(int(i), nome.strip()) for i, nome in
+                     re.findall(r'docTermoListAction:(\d+):docTermo">([^<]+)<', r.text)]
+        return self.docs
+
+    def baixar(self, indice):
+        """(nome, bytes) do documento da linha `indice`. Bytes = None se passar do limite de tamanho."""
+        d, acao = _campos(self.html)
+        d["javax.faces.ViewState"] = self.vs or d.get("javax.faces.ViewState")
+        url = requests.compat.urljoin(self.url, acao)
+        m = re.search(rf'id="formularioDeCrud:docTermoListAction:{indice}:j_id\d+" onclick="([^"]+)"', self.html)
+        if not m:
+            raise LookupError(f"linha {indice} sem seletor")
+        alvo = re.search(r"'similarityGroupingId':'([^']+)'", m.group(1))
+        cel = re.search(r"'ajaxSingle':'([^']+)'", m.group(1))
+        if not (alvo and cel):
+            raise LookupError(f"linha {indice}: seletor em formato inesperado")
+        alvo, cel = alvo.group(1), cel.group(1)
+        r = self._post(url, dict(d, AJAXREQUEST="_viewRoot", ajaxSingle=cel, eventsQueue="myQueque", **{alvo: alvo}))
+        bt = re.search(r'<input[^>]*name="([^"]+)"[^>]*value="Download"', r.text) or \
+            re.search(r'<input[^>]*value="Download"[^>]*name="([^"]+)"', r.text)
+        if not bt:
+            raise RuntimeError("botão Download não apareceu")
+        self.vs = _viewstate(r.text) or self.vs
+        d["javax.faces.ViewState"] = self.vs
+        r = self.s.post(url, data=dict(d, **{bt.group(1): "Download"}), timeout=TIMEOUT, verify=self.v, stream=True)
+        r.raise_for_status()
+        if "html" in (r.headers.get("content-type") or "") or "xml" in (r.headers.get("content-type") or ""):
+            raise RuntimeError("o portal devolveu uma página em vez do arquivo")
+        nome = _nome_arquivo(r.headers.get("content-disposition"))
+        tam = int(r.headers.get("content-length") or 0)
+        if tam > MAX_ARQ:
+            r.close()
+            return nome, None
+        dados = bytearray()
+        for bloco in r.iter_content(256 * 1024):
+            dados += bloco
+            if len(dados) > MAX_ARQ:
+                r.close()
+                return nome, None
+        return nome, bytes(dados)
+
+
+# ------------------------------------------------------------------ banco
+SEQ0 = 1000   # nos arquivos da compra, os do portal vêm depois dos do PNCP
+
+
+def espelhar(conn, cid):
+    """Põe os anexos do portal na lista de arquivos da licitação (a que o painel já mostra)."""
+    for seq, nome, tem in conn.execute("SELECT seq, nome, dados IS NOT NULL FROM portal_arquivos WHERE compra_id=%s",
+                                       (cid,)).fetchall():
+        tipo = "Portal de Compras CE" if tem else "Portal de Compras CE (grande demais: baixar no portal)"
+        conn.execute("""INSERT INTO compra_arquivos VALUES (%s,%s,%s,%s,%s)
+                        ON CONFLICT (compra_id, seq) DO UPDATE SET titulo=excluded.titulo, tipo=excluded.tipo, url=excluded.url""",
+                     (cid, SEQ0 + seq, nome, tipo, f"/portal-ce/{seq}?c={cid}"))
+
+
+def buscar(conn, cid, numero, baixar=True):
+    """Lista (e baixa) os anexos de uma cotação. Devolve quantos documentos achou."""
+    c = Cotacao(coep(numero))
+    docs = c.abrir()
+    ja = {r[0] for r in conn.execute("SELECT seq FROM portal_arquivos WHERE compra_id=%s AND dados IS NOT NULL",
+                                     (cid,)).fetchall()}
+    for i, nome in docs:
+        dados = None
+        if baixar and i not in ja:
+            try:
+                nome2, dados = c.baixar(i)
+                nome = nome2 or nome
+            except Exception as ex:
+                print(f"portal CE {c.coep}: falhou o documento {nome}: {ex}")
+        if i in ja:
+            conn.execute("UPDATE portal_arquivos SET nome=%s WHERE compra_id=%s AND seq=%s", (nome, cid, i))
+        else:
+            conn.execute("""INSERT INTO portal_arquivos(compra_id, seq, nome, dados, tamanho) VALUES (%s,%s,%s,%s,%s)
+                            ON CONFLICT (compra_id, seq) DO UPDATE SET nome=excluded.nome,
+                              dados=COALESCE(excluded.dados, portal_arquivos.dados),
+                              tamanho=COALESCE(excluded.tamanho, portal_arquivos.tamanho), baixado=now()""",
+                         (cid, i, nome, dados, len(dados) if dados else None))
+    conn.execute("UPDATE compras SET portal_em=now() WHERE id=%s", (cid,))
+    espelhar(conn, cid)
+    conn.commit()
+    return len(docs)
+
+
+def sincronizar(conn, limite=25):
+    """Rodada do coletor: cotações do Estado ainda abertas que não foram buscadas (ou que mudaram no PNCP).
+    Prioriza as que deram match, as acompanhadas e as de serviço; o resto entra quando sobra vez."""
+    pend = conn.execute("""
+        SELECT c.id, c.numero FROM compras c
+        WHERE c.plataforma = %s AND c.encerramento > now() - interval '3 hours' AND NOT c.descartada
+          AND (c.portal_em IS NULL OR c.portal_em < c.atualizado_pncp
+               OR (c.portal_em < now() - interval '1 day'
+                   AND NOT EXISTS (SELECT 1 FROM portal_arquivos p WHERE p.compra_id=c.id)))
+        ORDER BY (EXISTS (SELECT 1 FROM matches m WHERE m.compra_id=c.id)
+                  OR EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)) DESC, c.encerramento
+        LIMIT %s""", (PLATAFORMA, limite)).fetchall()
+    ok = falhas = 0
+    for cid, numero in pend:
+        try:
+            buscar(conn, cid, numero)
+            ok += 1
+        except Exception as ex:
+            conn.rollback()
+            conn.execute("UPDATE compras SET portal_em=now() WHERE id=%s", (cid,))
+            conn.commit()
+            falhas += 1
+            print(f"portal CE {numero}: {ex}")
+    # libera espaço: arquivos de cotações encerradas há mais de 30 dias ficam só com o nome
+    conn.execute("""UPDATE portal_arquivos p SET dados=NULL FROM compras c
+                    WHERE c.id=p.compra_id AND p.dados IS NOT NULL AND c.encerramento < now() - interval '30 days'
+                      AND NOT EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)""")
+    conn.commit()
+    return ok, falhas
