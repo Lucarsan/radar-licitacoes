@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 
 from . import db, match, pncp
-from .normaliza import norm, cabeca
+from .normaliza import norm, cabeca, tem
 
 JANELA_DIAS = 180      # histórico usado na mediana
 MIN_AMOSTRAS = 5       # abaixo disso, não troca a referência
@@ -108,6 +108,7 @@ def _ler_compra(c, itens_cat):
 def coletar(conn, compras, limite_tempo=None):
     itens_cat = match.carregar_catalogo(conn)
     lidos = {r[0]: r[1] for r in conn.execute("SELECT compra_id, lido FROM precos_lidos").fetchall()}
+    conn.commit()  # não deixa transação aberta enquanto espera o PNCP (o Neon derruba a conexão parada)
     pend = []
     for c in compras:
         if not c.get("valorTotalHomologado"):
@@ -134,8 +135,8 @@ def coletar(conn, compras, limite_tempo=None):
                 novos += len(linhas)
             conn.execute("""INSERT INTO precos_lidos(compra_id, lido) VALUES (%s, now())
                             ON CONFLICT (compra_id) DO UPDATE SET lido=now()""", (cid,))
+            conn.commit()  # grava cada licitação: entre uma e outra pode haver minutos esperando o PNCP
             if n % 50 == 0:
-                conn.commit()
                 print(f"  {n}/{len(pend)} lidas, {novos} preços")
             if limite_tempo and time.time() - inicio > limite_tempo:
                 print("limite de tempo; continua na próxima rodada")
@@ -153,10 +154,21 @@ def _quartis(v):
 
 def recalcular_refs(conn):
     desde = date.today() - timedelta(days=JANELA_DIAS)
-    rows = conn.execute("""SELECT catalogo_id, grupo, valor_base FROM precos_vencedores
-                           WHERE (data IS NULL OR data >= %s) AND valor_base > 0""", (desde,)).fetchall()
+    rows = conn.execute("""SELECT p.catalogo_id, p.grupo, p.valor_base, p.valor_unit, p.descricao, i.base_un, i.excluir
+                           FROM precos_vencedores p JOIN itens_catalogo i ON i.id = p.catalogo_id
+                           WHERE (p.data IS NULL OR p.data >= %s) AND p.valor_base > 0""", (desde,)).fetchall()
     amostras = {}
-    for cat, grupo, v in rows:
+    for cat, grupo, v, vu, desc, base_un, excluir in rows:
+        # mesmas regras do casamento de hoje, aplicadas também ao histórico já gravado:
+        # termos excluídos do item (ex.: pistola na cola para isopor) ...
+        d = norm(desc or "")
+        if any(tem(d, x) for x in (excluir or [])):
+            continue
+        # ... e líquidos/pesos/metragens só valem em embalagem parecida com a do catálogo (0,5× a 2×)
+        if base_un in match.MEDIDAS and vu:
+            fator = float(vu) / float(v)
+            if not (0.5 <= fator <= 2):
+                continue
         amostras.setdefault((cat, grupo), []).append(float(v))
         amostras.setdefault((cat, "todos"), []).append(float(v))
     n_ok = 0
@@ -188,6 +200,7 @@ def rodar(dias=None, limite_tempo=None):
     db.preparar(conn)
     hoje = date.today()
     primeira = conn.execute("SELECT count(*) FROM precos_lidos").fetchone()[0] == 0
+    conn.commit()
     inicio = time.time()
     novos = 0
     if dias or primeira:

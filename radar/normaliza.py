@@ -67,11 +67,25 @@ _UN_PATS = [
 _FOLHA_PATS = [r"(\d+(?:[.,]\d+)*)\s*(?:FOLHAS|FLS|FL)\b", r"(?:C/|COM)\s*(\d{1,3}(?:\.\d{3})*|\d+)\s*(?:UNIDADES|UN)\b"]
 
 
+_DILUICAO = re.compile(r"(RENDIMENTO|RENDE|DILUI\w*|DILUICAO)\W+(\S+\W+){0,4}$")
+
+
+def _volumes(t):
+    """Volumes (número, ML|L) do texto, ignorando diluição e rendimento ("1/250 litros", "rende 100 L")."""
+    out = []
+    for m in re.finditer(r"(\d+(?:[.,]\d+)*)\s?(ML|L)\b", t):
+        antes = t[max(0, m.start() - 40):m.start()]
+        if antes.endswith("/") or _DILUICAO.search(antes):
+            continue
+        out.append((m.group(1), m.group(2)))
+    return out
+
+
 def embalagem(texto_norm: str, base_un: str):
     """Quantidade de unidades-base por unidade do edital, ou None se não der para saber."""
     t = texto_norm
     if base_un == "ML":
-        m = re.findall(r"(\d+(?:[.,]\d+)*)(ML|L)\b", t)
+        m = _volumes(t)
         if m:
             v, u = m[-1]
             v = _num(v)
@@ -84,14 +98,14 @@ def embalagem(texto_norm: str, base_un: str):
             v, u = m[-1]
             v = _num(v)
             return v * 1000 if u == "KG" else v
-        m = re.findall(r"(\d+(?:[.,]\d+)*)(ML|L)\b", t)  # cola em litro: ~1 kg por litro
+        m = _volumes(t)  # cola em litro: ~1 kg por litro
         if m:
             v, u = m[-1]
             v = _num(v)
             return v * 1000 if u == "L" else v
         return None
     if base_un == "M":
-        m = re.findall(r"(\d+(?:[.,]\d+)*)M\b", t)
+        m = re.findall(r"(\d+(?:[.,]\d+)*)\s*(?:M|MT|MTS|METROS?)\b", t)
         vals = [_num(v) for v in m if _num(v) and _num(v) >= 5]
         return vals[-1] if vals else None
     if base_un == "FOLHA":

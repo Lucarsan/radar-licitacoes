@@ -288,6 +288,12 @@ def rodar():
             lista = []
         novas, alteradas = gravar_compras(conn, lista)
         n_itens = baixar_itens(conn)
+        try:  # referências com as regras atuais (rápido: só recalcula as medianas do histórico já gravado)
+            from . import precos
+            precos.recalcular_refs(conn)
+        except Exception as ex:
+            conn.rollback()
+            print("referências não recalculadas:", ex)
         n_match = match.recalcular(conn, cfg)
         conn.commit()
         baixar_arquivos(conn)
