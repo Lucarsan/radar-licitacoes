@@ -40,6 +40,10 @@ MIGRACOES = [
     "ALTER TABLE disputa_notas ADD COLUMN IF NOT EXISTS lote text",
     # nome da pessoa de contato do fornecedor (quem atende no WhatsApp)
     "ALTER TABLE fornecedores ADD COLUMN IF NOT EXISTS contato text",
+    # TR/edital que o usuário anexa quando o PNCP não tem a tabela dos lotes
+    """CREATE TABLE IF NOT EXISTS compra_anexos (
+         id serial PRIMARY KEY, compra_id text REFERENCES compras(id) ON DELETE CASCADE,
+         nome text, dados bytea, criado_em timestamptz NOT NULL DEFAULT now())""",
 ]
 
 DOCS_PADRAO = [

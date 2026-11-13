@@ -402,7 +402,10 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   lucro=a["lucro"], custo=a["custo"],
                   docs=_situacao_docs(conn, c["encerramento"] or db.agora()), falta_empresa=falta_empresa,
                   fechada=any(x in (c["disputa"] or "").lower() for x in ("sem disputa", "fechado")),
-                  observada=bool(conn.execute("SELECT 1 FROM observadas WHERE compra_id=%s", (cid,)).fetchone()))
+                  observada=bool(conn.execute("SELECT 1 FROM observadas WHERE compra_id=%s", (cid,)).fetchone()),
+                  anexos=conn.execute("SELECT nome, criado_em FROM compra_anexos WHERE compra_id=%s ORDER BY id",
+                                      (cid,)).fetchall(),
+                  anexo_msg=req.query_params.get("anexo"))
 
 
 def _garantir_acompanhamento(conn, c, extra=()):
@@ -433,6 +436,28 @@ def julgamento_salvar(req: Request, cid: str, modo: str = Form(""), grupos: str 
             print("julgamento falhou", cid, ex)
     conn.commit()
     return RedirectResponse(f"/compra/{cid}#disputa", status_code=303)
+
+
+@app.post("/compra/{cid:path}/anexo")
+async def compra_anexo(req: Request, cid: str, arquivo: UploadFile = File(...), u=Depends(usuario), conn=Depends(conexao)):
+    """O usuário anexa o TR/edital que tem a tabela dos lotes. Lê na hora; se for escaneado, o robô lê por OCR."""
+    c = _compra(conn, cid)
+    dados = await arquivo.read()
+    if not dados or not (dados.startswith(b"%PDF") or dados.startswith(b"PK")):
+        return RedirectResponse(f"/compra/{cid}?anexo=formato#disputa", status_code=303)
+    conn.execute("INSERT INTO compra_anexos(compra_id, nome, dados) VALUES (%s,%s,%s)",
+                 (cid, arquivo.filename or "arquivo.pdf", dados))
+    conn.commit()
+    manual = conn.execute("SELECT julgamento_manual FROM compras WHERE id=%s", (cid,)).fetchone()[0]
+    if not manual:
+        try:
+            julgamento.classificar(conn, cid, c.get("link"), c.get("plataforma"))
+        except Exception as ex:
+            print("julgamento falhou", cid, ex)
+            conn.rollback()
+        conn.commit()
+    lidos = conn.execute("SELECT count(*) FROM compra_itens WHERE compra_id=%s AND grupo IS NOT NULL", (cid,)).fetchone()[0]
+    return RedirectResponse(f"/compra/{cid}?anexo={'ok' if lidos else 'ocr'}#disputa", status_code=303)
 
 
 @app.post("/compra/{cid:path}/acompanhar")

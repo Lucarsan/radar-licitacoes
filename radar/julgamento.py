@@ -98,8 +98,9 @@ _PADROES = [
 _RES = [(t, re.compile(p), w) for t, p, w in _PADROES]
 
 
-def _ocr(dados, paginas=OCR_PAGINAS):
-    """Texto das primeiras páginas de um PDF escaneado (imagem), via pdftoppm + tesseract em português."""
+def _ocr(dados, paginas=OCR_PAGINAS, psm="3"):
+    """Texto das primeiras páginas de um PDF escaneado (imagem), via pdftoppm + tesseract em português.
+    psm 6 lê melhor as tabelas (linha a linha)."""
     with tempfile.TemporaryDirectory() as d:
         pdf = os.path.join(d, "e.pdf")
         with open(pdf, "wb") as f:
@@ -112,7 +113,7 @@ def _ocr(dados, paginas=OCR_PAGINAS):
         partes = []
         for img in sorted(x for x in os.listdir(d) if x.endswith(".png")):
             try:
-                r = subprocess.run(["tesseract", os.path.join(d, img), "-", "-l", "por", "--psm", "3"],
+                r = subprocess.run(["tesseract", os.path.join(d, img), "-", "-l", "por", "--psm", psm],
                                    timeout=120, capture_output=True, text=True)
                 partes.append(r.stdout or "")
             except Exception:
@@ -183,6 +184,8 @@ def criterio_texto(texto):
 
 
 def baixar(url):
+    if isinstance(url, (bytes, bytearray, memoryview)):   # arquivo anexado na página da licitação
+        return bytes(url)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=90) as r:
         tam = int(r.headers.get("Content-Length") or 0)
@@ -192,14 +195,20 @@ def baixar(url):
 
 
 def _ordem_arquivo(titulo, tipo):
-    s = norm(f"{tipo} {titulo}")
+    if tipo == "anexado":
+        return 0
+    o = _ordem_nome(norm(titulo))
+    return o if o < 9 else _ordem_nome(norm(tipo or ""))
+
+
+def _ordem_nome(s):
     if "PARTICIPACAO" in s:            # termo de participação das cotações do Portal de Compras do Ceará
         return 0
-    if "EDITAL" in s and "ANEXO" not in s:
-        return 0
-    if "AVISO" in s:
-        return 1
+    if "EDITAL" in s and not re.match(r"\W*(?:\w+\s+)?ANEXO", s) and "MINUTA" not in s:
+        return 0                        # "Edital", "EDITAL_E_ANEXOS": o edital em si
     if "TERMO DE REFERENCIA" in s or re.search(r"\bTR\b", s):
+        return 1
+    if "AVISO" in s:                    # o aviso às vezes é a página do jornal com avisos de outras licitações
         return 2
     if "EDITAL" in s:
         return 3
@@ -235,6 +244,10 @@ def criterio_arquivos(arquivos, max_arquivos=3):
                 continue
             lidos += 1
             tipo_j, trecho = criterio_texto(texto)
+            if not tipo_j and ocr_disponivel() and _imagem_de_pagina_inteira(pdf):
+                # escaneado com o texto do próprio scanner, que costuma vir ilegível: lê de novo por OCR
+                texto = _ocr(pdf, OCR_PAGINAS + 4)
+                tipo_j, trecho = criterio_texto(texto)
             if tipo_j:
                 return tipo_j, f"edital ({nome})", trecho, texto
     if lidos:
@@ -368,6 +381,326 @@ def grupos_tabela_edital(texto, itens):
     return None
 
 
+_DINHEIRO = re.compile(r"(\d{1,3}(?:\.\d{3})+|\d{1,3}),(\d{2})(?!\d)")
+_ANCORA = re.compile(r"\b(?:LOTE|GRUPO|TOTAL|SUBTOTAL|VALOR ESTIMADO)\b|^\s*0?\d{1,2}\s*[-–—]\s*[A-Z]")
+_LOTE_NUM = re.compile(r"\b(?:LOTE|GRUPO)S?\s*(?:N\s*)?0*(\d{1,2})\b")
+_RETIFICA = re.compile(r"RETIFIC|ERRATA|ADENDO|ALTERAC|REPUBLICAC|ADITAMENTO")
+_NAO_LER = re.compile(r"IMPUGNA|ESCLARECIMENTO|RECURSO|\bATA\b|RESULTADO|HOMOLOG|ADJUDICA|CONTRATO|EMPENHO")
+
+
+def so_leia_se(texto):
+    """Num adendo/errata, tira os trechos "Onde se lê" (o texto antigo) e fica com o "Leia-se" e o resto."""
+    linhas, fora, out = (texto or "").split("\n"), False, []
+    if not any(re.search(r"\bLEIA[- ]SE\b", norm(l)) for l in linhas):
+        return texto or ""
+    for l in linhas:
+        n = norm(l)
+        if re.search(r"\bONDE SE [LI1|]E\b", n):
+            fora = True
+            continue
+        if re.search(r"\bLEIA[- ]SE\b", n):
+            fora = False
+            continue
+        if not fora:
+            out.append(l)
+    return "\n".join(out)
+
+
+def _nome_lote(texto, n):
+    """Nome do lote n quando aparece legível ("LOTE 01 - KIT MATERIAL ESCOLAR" ou "01 - Kit de material escolar R$ ...")."""
+    for l in texto.split("\n"):
+        t = norm(l)
+        m = (re.match(rf"^\W*(?:LOTE|GRUPO)\s*(?:N\s*)?0*{n}\s*[-–—:.]\s*([A-Z][A-Z ,/()]+)", t)
+             or re.match(rf"^\W*0*{n}\s*[-–—]\s*([A-Z][A-Z ,/()]+?)\s+R\s?\$", t))
+        if m:
+            nome = re.sub(r"\s+", " ", m.group(1)).strip(" ,-")
+            palavras = [w for w in nome.split() if len(w) >= 3 and re.search(r"[AEIOU]", w)]
+            if len(nome) >= 4 and len(palavras) >= 1 and sum(c.isalpha() or c == " " for c in nome) >= 0.9 * len(nome):
+                return nome[:60].capitalize()
+    return None
+
+
+def grupos_por_valor(texto, itens):
+    """Monta os lotes pelos valores: procura no texto os valores de cada lote ("TOTAL R$ 401.121,00",
+    "02 - Fardamento escolar R$ 400.486,10", "LOTE 3 ... R$ ...") e divide os itens do PNCP, em ordem, em faixas
+    cujas somas batem com esses valores. Serve para tabelas escaneadas, em que o OCR não lê os números dos itens.
+    `itens` = [(numero, valor total estimado)]. Se o texto cita até o LOTE N, exige exatamente N lotes."""
+    its = sorted((n, float(v)) for n, v in itens if v is not None)
+    if len(its) < 2 or len(its) != len(itens):
+        return None
+    ancoras = set()
+    for l in (texto or "").split("\n"):
+        t = norm(l)
+        if not _ANCORA.search(t):
+            continue
+        for m in _DINHEIRO.finditer(t):
+            v = float(m.group(1).replace(".", "") + "." + m.group(2))
+            if v >= 1:
+                ancoras.add(v)
+    if not ancoras:
+        return None
+    ancoras = sorted(ancoras)
+    total = sum(v for _, v in its)
+
+    def bate(soma):
+        tol = max(0.5, soma * 0.0002)
+        return soma < total - tol and any(abs(a - soma) <= tol for a in ancoras)
+
+    cits = [int(x) for x in _LOTE_NUM.findall(norm(texto)) if 0 < int(x) <= 60]
+    m_lotes = max(cits) if cits else None
+    n = len(its)
+    pre = [0.0]
+    for _, v in its:
+        pre.append(pre[-1] + v)
+    # caminho[k][j]: dá para cobrir os j primeiros itens com k lotes; guarda onde o último lote começa
+    alvos = [m_lotes] if m_lotes and m_lotes >= 2 else range(2, min(n, 20))
+    for k_alvo in alvos:
+        if k_alvo > n:
+            continue
+        caminho = [{0: None}]
+        for k in range(1, k_alvo + 1):
+            atual = {}
+            for j in range(1, n + 1):
+                for i in caminho[k - 1]:
+                    if i < j and bate(pre[j] - pre[i]):
+                        atual[j] = i
+                        break
+            caminho.append(atual)
+        if n in caminho[k_alvo]:
+            faixas, j = [], n
+            for k in range(k_alvo, 0, -1):
+                i = caminho[k][j]
+                faixas.append([x for x, _ in its[i:j]])
+                j = i
+            faixas.reverse()
+            grupos = {}
+            for k, f in enumerate(faixas, 1):
+                nome = _nome_lote(texto, k)
+                grupos[f"Lote {k}" + (f": {nome}" if nome else "")] = f
+            return grupos
+    return None
+
+
+_ROMANOS = {"I": 1, "V": 5, "X": 10, "L": 50}
+_CAB_LOTE = re.compile(r"^\W{0,3}(?:LOTE|GRUPO)\s*(?:N\s*\.?\s*)?(0*\d{1,3}|[IVXL]{1,6})\b\s*[-–—:.]?\s*(.*)$")
+_PARADA = {"COM", "PARA", "DE", "DA", "DO", "DAS", "DOS", "EM", "OU", "POR", "UND", "UNID", "UNIDADE", "PCT", "TIPO",
+           "CAIXA", "PACOTE", "CORES", "COR", "MEDINDO", "APROXIMADAMENTE", "CARACTERISTICAS", "PRODUTO", "QUE", "SEM"}
+
+
+def _num_lote(x):
+    if x.isdigit():
+        return int(x)
+    v, ant = 0, 0
+    for c in reversed(x):
+        n = _ROMANOS.get(c, 0)
+        v, ant = (v - n, ant) if n < ant else (v + n, n)
+    return v if 0 < v <= 60 else None
+
+
+def _qtd_variantes(q):
+    try:
+        q = float(q)
+    except (TypeError, ValueError):
+        return []
+    if q != int(q):
+        return [f"{q:.2f}".replace(".", ",")]
+    i = int(q)
+    return list({str(i), f"{i:,}".replace(",", ".")})
+
+
+_INICIO_ITEM = re.compile(r"^\W{0,2}\d{1,3}\.\d{1,3}\b")
+
+
+def grupos_por_descricao(texto, itens_desc):
+    """Monta os lotes achando cada item do PNCP na tabela do edital/TR pela descrição + quantidade, e vendo debaixo de
+    qual cabeçalho de lote ele está ("LOTE 01 - ...", "LOTE I", "GRUPO 2"). Não depende da numeração dos itens
+    (1, 1.1, 01.001...) nem de valores na tabela. `itens_desc` = [(numero, descricao, quantidade)].
+    Retorna (grupos, nota) ou (None, None). A nota avisa quando o lote do edital tem bem mais linhas que os itens
+    do PNCP (órgão cadastrou no PNCP só o 1º item de cada lote)."""
+    linhas = (texto or "").split("\n")
+    nl = [norm(l) for l in linhas]
+    cabs = []          # (linha, chave, rótulo)
+    for i, t in enumerate(nl):
+        m = _CAB_LOTE.match(t)
+        if m and "R$" not in t and len(t) < 140:
+            n = _num_lote(m.group(1))
+            if n is None:
+                continue
+            resto = re.sub(r"\s+", " ", m.group(2)).strip(" -–—:.")
+            nome = resto if resto and sum(c.isalpha() or c == " " for c in resto) >= 0.85 * len(resto) else ""
+            cabs.append((i, (n, norm(nome)), nome))
+    if len({c[1] for c in cabs}) < 2:
+        return None, None
+    palavras = [set(re.findall(r"[A-Z0-9]+", t)) for t in nl]
+    janela = [palavras[i] | (palavras[i + 1] if i + 1 < len(nl) else set()) | (palavras[i + 2] if i + 2 < len(nl) else set())
+              for i in range(len(nl))]
+    inicio = cabs[0][0]
+
+    def lote_de(i):
+        k = None
+        for c in cabs:
+            if c[0] <= i:
+                k = c
+            else:
+                break
+        return k
+
+    grupos, usados = {}, set()
+    for num, desc, qtd in itens_desc:
+        toks = []
+        for w in re.findall(r"[A-Z][A-Z0-9]+", norm(desc)):
+            if len(w) >= 3 and w not in _PARADA and w not in toks:
+                toks.append(w)
+            if len(toks) >= 6:
+                break
+        if len(toks) < 2:
+            return None, None
+        variantes = _qtd_variantes(qtd)
+        cands = []
+        for i in range(inicio, len(nl)):
+            sc = sum(w in janela[i] for w in toks) / len(toks)
+            if sc < 0.67:
+                continue
+            fim = i + 1
+            while fim < min(len(nl), i + 10) and not _INICIO_ITEM.match(nl[fim]):
+                fim += 1
+            perto = " ".join(nl[max(0, i - 2): fim])
+            tem_q = any(re.search(rf"(?<![\d.,]){re.escape(v)}(?![\d]|,\d)", perto) for v in variantes)
+            cands.append((tem_q, sc, -i, i))
+        if not cands:
+            return None, None
+        cands.sort(reverse=True)
+        com_q = [c for c in cands if c[0] and c[3] not in usados]
+        if com_q:
+            i = com_q[0][3]
+        else:
+            # sem a quantidade, só aceita se todos os candidatos bons caem no mesmo lote
+            melhores = [c for c in cands if c[1] >= cands[0][1] - 0.01]
+            if len({lote_de(c[3])[1] for c in melhores}) != 1:
+                return None, None
+            i = melhores[0][3]
+        usados.add(i)
+        cab = lote_de(i)
+        grupos.setdefault(cab, []).append(num)
+    if len(grupos) < 2:
+        return None, None
+    ordem = sorted(grupos, key=lambda c: c[0])
+    out = {}
+    for c in ordem:
+        n, nome = c[1][0], c[2]
+        rot = f"Lote {n}" + (f": {nome[:60].capitalize()}" if nome else "")
+        while rot in out:
+            rot += " "
+        out[rot] = sorted(grupos[c])
+    # quantas linhas de item cada lote tem no edital (números "1", "1.1", "01.001" no começo da linha)
+    nota = None
+    linhas_lote = []
+    for k, c in enumerate(cabs):
+        fim = cabs[k + 1][0] if k + 1 < len(cabs) else len(nl)
+        if c in grupos:
+            n_linhas = sum(1 for t in nl[c[0] + 1: fim] if re.match(r"^\W{0,2}(?:\d{1,3}\.\d{1,3}\b|\d{1,3}\s+[A-Z]{3})", t))
+            linhas_lote.append((n_linhas, len(grupos[c])))
+    if linhas_lote and all(n >= 3 * m and n >= 3 for n, m in linhas_lote):
+        media = round(sum(n for n, _ in linhas_lote) / len(linhas_lote))
+        nota = (f"atenção: no PNCP cada lote aparece só com {'o 1º item' if all(m == 1 for _, m in linhas_lote) else 'parte dos itens'}; "
+                f"no edital cada lote tem cerca de {media} itens, então o preço do PNCP não é o do lote inteiro")
+    return out, nota
+
+
+def _imagem_de_pagina_inteira(dados):
+    """True se as primeiras páginas são escaneadas (uma imagem grande por página), mesmo com texto do scanner."""
+    from pypdf import PdfReader
+    try:
+        rd = PdfReader(io.BytesIO(dados))
+        paginas = rd.pages[:3]
+        for pg in paginas:
+            xo = (pg.get("/Resources") or {}).get("/XObject") or {}
+            grande = False
+            for k in xo:
+                o = xo[k].get_object()
+                if o.get("/Subtype") == "/Image" and int(o.get("/Width") or 0) * int(o.get("/Height") or 0) >= 1_000_000:
+                    grande = True
+            if not grande:
+                return False
+        return bool(paginas)
+    except Exception:
+        return False
+
+
+def _n_paginas(dados):
+    from pypdf import PdfReader
+    try:
+        return len(PdfReader(io.BytesIO(dados)).pages)
+    except Exception:
+        return 0
+
+
+OCR_TABELAS_MAX = 60   # páginas lidas por OCR quando os lotes estão numa tabela escaneada
+
+
+def _compor(texto, numeros, itens, valores, descs=None):
+    """(grupos, nota) ou (None, None)."""
+    t = so_leia_se(texto)
+    g = grupos_termo_estado(t, numeros) or grupos_tabela_edital(t, itens)
+    if g:
+        return g, None
+    if descs:
+        g, nota = grupos_por_descricao(t, descs)
+        if g:
+            return g, nota
+    g = grupos_por_valor(t, valores)
+    return (g, None) if g else (None, None)
+
+
+def composicao_arquivos(arquivos, numeros, itens, valores, texto_criterio=None, nome_criterio=None, prazo_s=150, descs=None):
+    """Procura quais itens formam cada lote em todos os arquivos da licitação: primeiro as retificações/erratas/
+    adendos (o mais novo vence, porque podem ter mudado os lotes), depois o arquivo onde estava o critério e, por
+    fim, os outros anexos (TR etc.). Quando o PDF é escaneado e a tabela não sai do texto, lê por OCR.
+    Retorna (grupos, nome do arquivo, nota) ou (None, None, None)."""
+    inicio = time.time()
+    validos = [(i, a) for i, a in enumerate(arquivos) if a[2] and not _NAO_LER.search(norm(f"{a[0]} {a[1]}"))]
+    anexados = [a for _, a in validos if a[1] == "anexado"]
+    retif = [a for i, a in sorted(validos, key=lambda x: -x[0])
+             if a not in anexados and _RETIFICA.search(norm(f"{a[0]} {a[1]}"))]
+    outros = sorted([a for _, a in validos if a not in retif and a not in anexados], key=lambda a: _ordem_arquivo(a[0], a[1]))
+    fila = [("arq", a) for a in anexados + retif] + ([("texto", (nome_criterio, texto_criterio))] if texto_criterio else []) \
+        + [("arq", a) for a in outros]
+    lidos = set()
+    for tipo, x in fila[:8]:
+        if time.time() - inicio > prazo_s:
+            break
+        if tipo == "texto":
+            g, nota = _compor(x[1], numeros, itens, valores, descs)
+            if g:
+                return g, x[0], nota
+            continue
+        titulo, _, url = x
+        chave = url if isinstance(url, str) else id(url)
+        if chave in lidos:
+            continue
+        lidos.add(chave)
+        try:
+            dados = baixar(url)
+        except Exception:
+            continue
+        if not dados or len(dados) > MAX_PDF:
+            continue
+        for nome, pdf in _pdfs(dados, titulo):
+            if nome_criterio and nome == nome_criterio and texto_criterio:
+                texto = texto_criterio
+            else:
+                texto = ler_pdf(pdf)
+            g, nota = _compor(texto, numeros, itens, valores, descs)
+            if g:
+                return g, nome, nota
+            if ocr_disponivel() and _imagem_de_pagina_inteira(pdf) and time.time() - inicio < prazo_s:
+                g, nota = _compor(_ocr(pdf, min(_n_paginas(pdf) or OCR_TABELAS_MAX, OCR_TABELAS_MAX), psm="6"),
+                                  numeros, itens, valores, descs)
+                if g:
+                    return g, nome, nota
+    return None, None, None
+
+
 def grupos_manual(txt, numeros):
     """Lê 'Lote 1: 1-11' / '2: 12, 13, 20-25' (uma linha por grupo). Itens fora da lista são ignorados."""
     validos, grupos = set(numeros), {}
@@ -419,7 +752,11 @@ def classificar(conn, cid, link, plataforma):
     manual = conn.execute("SELECT julgamento_manual, julgamento, grupos_manual FROM compras WHERE id=%s", (cid,)).fetchone()
     if manual and manual[0]:  # itens baixados de novo: reaplica o ajuste manual
         return aplicar_manual(conn, cid, manual[1], manual[2])
-    itens = conn.execute("SELECT numero, quantidade FROM compra_itens WHERE compra_id=%s", (cid,)).fetchall()
+    linhas = conn.execute("""SELECT numero, quantidade, coalesce(valor_total, valor_unit_est * quantidade), descricao
+                             FROM compra_itens WHERE compra_id=%s ORDER BY numero""", (cid,)).fetchall()
+    itens = [(r[0], r[1]) for r in linhas]
+    valores = [(r[0], r[2]) for r in linhas]
+    descs = [(r[0], r[3], r[1]) for r in linhas]
     numeros = [r[0] for r in itens]
     gov = id_comprasgov(link)
     if gov:
@@ -431,11 +768,18 @@ def classificar(conn, cid, link, plataforma):
             if len(g) == 1 and not soltos:
                 return gravar(conn, cid, "global", "Compras.gov.br", None, g)
             return gravar(conn, cid, "grupo", "Compras.gov.br", None, g)
-    arqs = conn.execute("SELECT titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
+    arqs = [(f"anexado: {r[0]}", "anexado", bytes(r[1])) for r in conn.execute(
+        "SELECT nome, dados FROM compra_anexos WHERE compra_id=%s ORDER BY id DESC", (cid,)).fetchall()]
+    arqs += conn.execute("SELECT titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
     tipo, fonte, trecho, texto = criterio_arquivos(arqs)
     grupos = None
-    if tipo in ("grupo", "global") and texto:
-        grupos = grupos_termo_estado(texto, numeros) or grupos_tabela_edital(texto, itens)
+    if tipo in ("grupo", "global"):
+        nome_crit = fonte[len("edital ("):-1] if fonte and fonte.startswith("edital (") else None
+        grupos, origem, nota = composicao_arquivos(arqs, numeros, itens, valores, texto, nome_crit, descs=descs)
+        if grupos and origem and origem != nome_crit:
+            fonte = f"{fonte}; lotes: {origem}"
+        if grupos and nota:
+            fonte = f"{fonte}; {nota}"
         if grupos and len(grupos) == 1:
             tipo = "global"
     if tipo == "global" and not grupos and numeros:
@@ -456,6 +800,9 @@ def classificar_pendentes(conn, limite=25, prazo_s=240):
                                       AND coalesce(c.julgamento_fonte, 'não lido') LIKE 'não lido%%'
                                       AND (%s OR coalesce(c.julgamento_fonte, '') NOT LIKE '%%escaneado%%')
                                       AND (c.julgamento_em IS NULL OR c.julgamento_em < now() - interval '6 hours'))
+                                  -- ganhou um arquivo anexado depois da última leitura
+                                  OR (NOT c.julgamento_manual AND EXISTS (SELECT 1 FROM compra_anexos x WHERE x.compra_id=c.id
+                                      AND x.criado_em > coalesce(c.julgamento_em, '-infinity')))
                                   -- por lote sem a composição: relê uma vez por dia (o leitor de tabelas pode ter melhorado)
                                   OR (c.julgamento = 'grupo' AND NOT c.julgamento_manual
                                       AND NOT EXISTS (SELECT 1 FROM compra_itens ci WHERE ci.compra_id=c.id AND ci.grupo IS NOT NULL)

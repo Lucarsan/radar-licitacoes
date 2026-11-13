@@ -57,6 +57,16 @@
     <h3 style="margin-top:4px">1. Escolha os grupos</h3>
     {% for g in a.grupos %}{{ gr.detalhe(g, c, mm, sel, aberto=(g.tem_match and a.grupos|length <= 6)) }}{% endfor %}
   {% endif %}
+  {% if anexo_msg == 'ok' %}<div class="small" style="margin:6px 0"><b>Arquivo lido:</b> os lotes acima vieram dele.</div>
+  {% elif anexo_msg == 'ocr' %}<div class="small" style="margin:6px 0"><b>Arquivo guardado.</b> Não deu para tirar os lotes dele aqui (deve ser escaneado); o robô lê por OCR na próxima rodada, em até 30 min.</div>
+  {% elif anexo_msg == 'formato' %}<div class="small" style="margin:6px 0"><b>Envie o arquivo em PDF ou ZIP.</b></div>{% endif %}
+  {% if a.modo in ('grupo', 'global') and not a.composicao or anexos %}
+  <form method="post" action="/compra/{{ c.id }}/anexo" enctype="multipart/form-data" class="row" style="margin:8px 0;gap:8px;align-items:center">
+    <span class="small">{% if anexos %}Anexado: {{ anexos|map(attribute=0)|join(', ') }}. Anexar outro:{% else %}Os lotes não estão nos arquivos do PNCP? Anexe o TR ou o edital (PDF):{% endif %}</span>
+    <input type="file" name="arquivo" accept=".pdf,.zip" required>
+    <button>Ler lotes</button>
+  </form>
+  {% endif %}
   <details>
     <summary class="small">O radar errou? Ajustar o tipo de disputa e os grupos</summary>
     <form method="post" action="/compra/{{ c.id }}/julgamento" style="margin-top:8px;display:flex;flex-direction:column;gap:10px">

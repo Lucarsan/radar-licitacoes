@@ -76,8 +76,8 @@ def _rotulo(a):
                 "Cada grupo é disputado inteiro: para entrar num grupo, precisa cotar e entregar todos os itens dele.")
     if modo == "grupo":
         return ("Disputa por lote", "b-warn",
-                "É por lote, mas não consegui ler quais itens formam cada lote. Confira no edital ou informe os lotes "
-                "nesta página. Até lá, o lucro mostrado é só dos itens que você tem preço, e pode não se sustentar no lote.")
+                "É por lote, mas não achei a tabela dos lotes nos arquivos do PNCP. Anexe o TR ou o edital aqui embaixo "
+                "(eu leio os lotes dele) ou informe os lotes à mão. Até lá, o lucro mostrado é só dos itens que você tem preço, e pode não se sustentar no lote.")
     if not a["lido"]:
         return ("Lendo o edital", "", "Ainda não li se a disputa é por item ou por lote.")
     motivo = (a.get("fonte") or "").strip()
@@ -121,6 +121,12 @@ def analisar(conn, cfg, ids):
                 por_grupo.setdefault(i["grupo"], []).append(i)
         a["composicao"] = bool(por_grupo) and a["modo"] in ("grupo", "global")
         grupos = [_resumo_grupo(nome, xs, mm) for nome, xs in por_grupo.items()] if a["composicao"] else []
+        if "no PNCP cada lote aparece só" in (a.get("fonte") or ""):
+            # o PNCP só tem o 1º item de cada lote: a conta do lote inteiro não dá para fazer com esses preços
+            for g in grupos:
+                if g["status"] in ("viavel", "cotar"):
+                    g.update(status="poucos", status_txt="O lote no edital tem mais itens que os do PNCP: cote o lote inteiro",
+                             status_cls="b-bad")
         soltos = [i for i in its if not (a["composicao"] and i["grupo"])]
         bons_soltos = [i for i in soltos if _usavel(i["m"]) and (_f(i["m"]["margem"]) or -1) >= mm]
         valem = [g for g in grupos if g["status"] in ("viavel", "cotar")]
