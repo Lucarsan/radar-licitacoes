@@ -83,20 +83,35 @@ try:
         for f in soup.find_all("form"): p("  form", f.get("id"), f.get("action"))
         docs = re.findall(r"([^<>]{3,200}\.(?:pdf|PDF|zip|docx?|xlsx?|rar))<", r4.text)
         p("docs", docs)
-        # tentativa de download do 1º e do TR
-        rad = [i for i in soup.find_all("input", type="radio") if "ocument" in (i.get("name") or "") or "arquivo" in (i.get("name") or "").lower()]
-        if not rad: rad = soup.find_all("input", type="radio")
-        bt = next((i for i in soup.find_all("input") if (i.get("value") or "").strip() == "Download"), None)
-        if rad and bt:
-            fid = bt.find_parent("form").get("id")
-            dd, ac = campos(r4.text, fid); urld = requests.compat.urljoin(r4.url, ac)
-            for idx in (0, 6):
-                if idx >= len(rad): continue
-                q = dict(dd, **{rad[idx]["name"]: rad[idx].get("value", "on"), bt["name"]: "Download"})
-                r5 = s.post(urld, data=q, timeout=120, verify=VERIFY)
-                p("download", idx, r5.status_code, r5.headers.get("content-type"), r5.headers.get("content-disposition"), len(r5.content), r5.content[:6])
-                if "html" in (r5.headers.get("content-type") or ""): salvar(f"5_download{idx}.html", r5.text)
-        else:
-            p("sem radio/botão Download na página de detalhe")
+        dd, ac = campos(r4.text, "formularioDeCrud"); urld = requests.compat.urljoin(r4.url, ac)
+        sel = re.findall(r"docTermoListAction:(\d+):j_id(\d+)','parameters':\{'ajaxSingle':'formularioDeCrud:docTermoListAction:\d+:j_id(\d+)'", r4.text)
+        p("seletores", sel[:3])
+        for idx, (n, a, b) in enumerate(sel):
+            if idx not in (0, 6): continue
+            q = dict(dd, AJAXREQUEST="_viewRoot", ajaxSingle=f"formularioDeCrud:docTermoListAction:{n}:j_id{b}",
+                     **{f"formularioDeCrud:docTermoListAction:{n}:j_id{a}": f"formularioDeCrud:docTermoListAction:{n}:j_id{a}"})
+            q["eventsQueue"] = "myQueque"
+            r5 = s.post(urld, data=q, timeout=60, verify=VERIFY)
+            salvar(f"5_sel{idx}.html", r5.text)
+            m = re.search(r'<input[^>]*value="Download"[^>]*>', r5.text)
+            p("sel", idx, r5.status_code, len(r5.text), "botao:", m.group(0)[:600] if m else None)
+            if not m: continue
+            nm = re.search(r'name="([^"]+)"', m.group(0)).group(1)
+            oc = re.search(r'onclick="([^"]*)"', m.group(0))
+            q = dict(dd, **{nm: "Download"})
+            v = vs(r5.text)
+            if v: q["javax.faces.ViewState"] = v
+            if oc and "A4J" in oc.group(1):
+                q["AJAXREQUEST"] = "_viewRoot"
+                for k2, v2 in re.findall(r"'([^']+)':'([^']+)'", oc.group(1).split("parameters", 1)[-1].split("}", 1)[0]):
+                    q[k2] = v2
+            r6 = s.post(urld, data=q, timeout=120, verify=VERIFY)
+            p("download", idx, r6.status_code, r6.headers.get("content-type"), r6.headers.get("content-disposition"), len(r6.content), r6.content[:6])
+            if "html" in (r6.headers.get("content-type") or "") or "xml" in (r6.headers.get("content-type") or ""):
+                salvar(f"6_down{idx}.html", r6.text)
+                mm = re.search(r'name="Location" content="([^"]+)"', r6.text)
+                if mm:
+                    r7 = s.get(requests.compat.urljoin(r6.url, mm.group(1)), timeout=120, verify=VERIFY)
+                    p("  seguiu", r7.status_code, r7.headers.get("content-type"), r7.headers.get("content-disposition"), len(r7.content), r7.content[:6])
 except Exception:
     p(traceback.format_exc())
