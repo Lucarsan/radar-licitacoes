@@ -12,6 +12,7 @@ import html as _html
 import os
 import re
 import tempfile
+import time
 from pathlib import Path
 
 import certifi
@@ -212,20 +213,28 @@ def buscar(conn, cid, numero, baixar=True):
     return len(docs)
 
 
-def sincronizar(conn, limite=25):
-    """Rodada do coletor: cotações do Estado ainda abertas que não foram buscadas (ou que mudaram no PNCP).
-    Prioriza as que deram match, as acompanhadas e as de serviço; o resto entra quando sobra vez."""
-    pend = conn.execute("""
-        SELECT c.id, c.numero FROM compras c
+def sincronizar(conn, limite=40, tempo_max=300):
+    """Rodada do coletor: baixa os anexos das cotações do Estado que interessam (deram match no catálogo, estão sendo
+    acompanhadas ou são de uma categoria de serviço da LK) e ainda não foram buscadas, ou mudaram no PNCP.
+    As outras ficam para o botão "Buscar anexos agora" do painel, para não lotar o banco."""
+    from . import servicos
+    cand = conn.execute("""
+        SELECT c.id, c.numero, c.objeto,
+               EXISTS (SELECT 1 FROM matches m WHERE m.compra_id=c.id)
+               OR EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)
+               OR EXISTS (SELECT 1 FROM observadas o WHERE o.compra_id=c.id) AS prioridade
+        FROM compras c
         WHERE c.plataforma = %s AND c.encerramento > now() - interval '3 hours' AND NOT c.descartada
           AND (c.portal_em IS NULL OR c.portal_em < c.atualizado_pncp
                OR (c.portal_em < now() - interval '1 day'
                    AND NOT EXISTS (SELECT 1 FROM portal_arquivos p WHERE p.compra_id=c.id)))
-        ORDER BY (EXISTS (SELECT 1 FROM matches m WHERE m.compra_id=c.id)
-                  OR EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)) DESC, c.encerramento
-        LIMIT %s""", (PLATAFORMA, limite)).fetchall()
+        ORDER BY c.encerramento""", (PLATAFORMA,)).fetchall()
+    pend = [r for r in cand if r[3]] + [r for r in cand if not r[3] and servicos.classificar(r[2])]
     ok = falhas = 0
-    for cid, numero in pend:
+    t0 = time.time()
+    for cid, numero, _, _ in pend[:limite]:
+        if time.time() - t0 > tempo_max:
+            break
         try:
             buscar(conn, cid, numero)
             ok += 1

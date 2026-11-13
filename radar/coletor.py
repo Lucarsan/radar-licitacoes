@@ -12,7 +12,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, julgamento, match, oportunidade, pncp, servicos, telegram
+from . import db, julgamento, match, oportunidade, pncp, portal_ce, servicos, telegram
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
