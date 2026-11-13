@@ -40,5 +40,25 @@
     </main>
   </div>
 </div>
+<script>
+/* "Voltar" leva à página de onde você veio (radar, licitação, catálogo...), não a uma página fixa.
+   A origem fica guardada por página, para não se perder depois de salvar um formulário nela. */
+(function () {
+  try {
+    var chave = "voltar:" + location.pathname, ref = document.referrer;
+    if (ref && ref.indexOf(location.origin) === 0) {
+      var u = new URL(ref);
+      if (u.pathname !== location.pathname) sessionStorage.setItem(chave, u.pathname + u.search + u.hash);
+    }
+    var destino = sessionStorage.getItem(chave);
+    var direto = ref && ref.indexOf(location.origin) === 0 && new URL(ref).pathname !== location.pathname;
+    document.querySelectorAll("a.js-voltar").forEach(function (a) {
+      if (destino) a.href = destino;
+      // veio direto daquela página: volta pelo histórico, que mantém a rolagem e os filtros como estavam
+      if (direto) a.addEventListener("click", function (ev) { ev.preventDefault(); history.back(); });
+    });
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>

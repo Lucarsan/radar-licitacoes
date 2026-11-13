@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block title %}Tabelas de preço{% endblock %}
-{% block topo %}<a class="voltar" href="/fornecedores">← Fornecedores</a>{% endblock %}
+{% block topo %}<a class="voltar js-voltar" href="/fornecedores">← Voltar</a>{% endblock %}
 {% block body %}
 <div class="spread">
   <h1>Tabelas de preço</h1>
-  <a href="/fornecedores" class="small">voltar aos fornecedores</a>
+  <a href="/fornecedores" class="small js-voltar">voltar</a>
 </div>
 <form method="get" class="panel filters">
   <label style="flex:1 1 280px">Palavras do produto (todas precisam aparecer; pode abreviar)<input name="q" value="{{ q }}" autofocus></label>

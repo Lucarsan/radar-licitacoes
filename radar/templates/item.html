@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block title %}{{ it.nome }}{% endblock %}
-{% block topo %}<a class="voltar" href="/catalogo">← Catálogo</a>{% endblock %}
+{% block topo %}<a class="voltar js-voltar" href="/catalogo">← Voltar</a>{% endblock %}
 {% block body %}
 <div class="spread">
   <h1>{{ it.nome }}</h1>
-  <a href="/catalogo" class="small">voltar ao catálogo</a>
+  <a href="/catalogo" class="small js-voltar">voltar</a>
 </div>
 {% if it.spec %}<div class="small muted">{{ it.spec }}</div>{% endif %}
 <div class="stats panel">
@@ -61,7 +61,7 @@
   {% if refs %}
   <div class="stats">
     {% for g, med, p25, p75, n, fonte, atual in refs %}
-      <div><b>{{ brl(med) }}</b><span class="muted small">{{ {'dispensa': 'Dispensas', 'pregao': 'Pregões', 'todos': 'Geral'}[g] }} · {{ n }} resultados · faixa {{ brl(p25) }} a {{ brl(p75) }}</span></div>
+      <div><b>{{ brl(med) }}</b><span class="muted small">{{ {'dispensa': 'Dispensas', 'pregao': 'Pregões', 'todos': 'Geral'}[g] }} · {{ n }} resultados · faixa {{ brl(p25) }} a {{ brl(p75) }}{% if g != 'todos' and n < 15 %}<br><i>poucos resultados: nas contas o radar usa o Geral</i>{% endif %}</span></div>
     {% endfor %}
   </div>
   <div class="tiny muted">Mediana dos resultados homologados no Ceará nos últimos 180 dias, atualizada toda noite. Atualizado em {{ dt(refs[0][6]) }}.</div>
