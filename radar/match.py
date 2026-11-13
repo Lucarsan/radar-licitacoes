@@ -91,6 +91,8 @@ def fator_embalagem(desc, unidade, it):
     un = norm(unidade or "")
     pack = embalagem(t, it["base_un"])
     alertas = []
+    if pack is None and it["base_un"] == "FOLHA" and it["base_qtd"] == 1 and (_UNIDADE_SIMPLES.match(un) or un.startswith("FOLHA")):
+        pack = 1.0   # cartolina, papel cartão: vendidos por folha
     if pack is None and it["base_un"] == "UN" and _UNIDADE_SIMPLES.match(un):
         if it["base_qtd"] == 1:
             pack = 1.0
@@ -111,7 +113,7 @@ def fator_embalagem(desc, unidade, it):
         if abs(fator - 1) < 1e-6:
             return 1.0, "alta", []
         return fator, "media", [f"custo convertido ×{fator:g} pela embalagem do edital"]
-    if it["base_un"] in ("M", "FOLHA"):
+    if it["base_un"] == "M" or (it["base_un"] == "FOLHA" and it["base_qtd"] > 1):
         # rolo sem metragem / pacote sem número de folhas: comparar com o pacote do catálogo daria preço errado
         return None, None, []
     if it["base_qtd"] != 1 or it["base_un"] != "UN":
@@ -173,6 +175,10 @@ def avaliar(desc, unidade, valor_unit, qtd, it, cfg, grupo="dispensa"):
         alertas.append("preço do órgão muito diferente do custo; pode não ser o mesmo produto")
 
     ref, ref_n, fonte = referencia(it, grupo)
+    geral = it["refs"].get("todos")
+    if ref and not pv and geral and geral["preco"] < ref:
+        # sem valor do órgão (orçamento sigiloso) não há teto: fica com a referência mais conservadora
+        ref, ref_n, fonte = geral["preco"], geral["n"], geral["fonte"]
     pref = ref * fator if ref else None
     if pref:
         alvo = min(pref, pv) if pv else pref
