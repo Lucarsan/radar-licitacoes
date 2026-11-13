@@ -97,7 +97,7 @@ def _preparar():
         c.close()
         _em_segundo_plano("Recalcular margens", _recalcular)
     # diagnóstico no log: este servidor alcança o portal de compras do Estado?
-    threading.Thread(target=lambda: print("portal CE alcançável a partir do painel:", portal_ce.alcancavel()),
+    threading.Thread(target=lambda: print("portal CE alcançável a partir do painel:", portal_ce.alcancavel(), flush=True),
                      daemon=True).start()
 
 
@@ -399,7 +399,7 @@ def _buscar_portal_fundo(cid, numero):
             conn.rollback()
         except Exception:
             pass
-        print("portal CE (painel):", ex)
+        print("portal CE (painel):", ex, flush=True)
         st["erro"] = str(ex)[:200]
         try:  # o painel não conseguiu: o pedido fica marcado para o robô do GitHub, e ele é chamado agora
             conn.execute("UPDATE compras SET portal_em='epoch' WHERE id=%s", (cid,))
