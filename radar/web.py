@@ -859,6 +859,9 @@ def item(req: Request, iid: str, u=Depends(usuario), conn=Depends(conexao)):
     notas = conn.execute("SELECT texto, fonte FROM conhecimento WHERE tema=%s ORDER BY id", (f"item:{iid}",)).fetchall()
     refs = conn.execute("SELECT grupo, mediana, p25, p75, n, fonte, atualizado FROM refs WHERE catalogo_id=%s ORDER BY grupo",
                         (iid,)).fetchall()
+    geral = next((r for r in refs if r[0] == "todos"), None)
+    if geral:  # o topo mostra a mesma mediana das licitações homologadas (não o valor inicial do catálogo)
+        it["ref"], it["p25"] = geral[1], geral[2]
     venc = conn.execute("""SELECT data, municipio, orgao, descricao, unidade, quantidade, valor_unit, valor_base, valor_estimado, fornecedor
                            FROM precos_vencedores WHERE catalogo_id=%s ORDER BY data DESC NULLS LAST LIMIT 25""", (iid,)).fetchall()
     forns = conn.execute("SELECT id, nome FROM fornecedores ORDER BY nome").fetchall()

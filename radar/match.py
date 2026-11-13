@@ -43,9 +43,17 @@ def carregar_catalogo(conn):
     return itens
 
 
+MIN_AMOSTRA_GRUPO = 15
+
+
 def referencia(it, grupo):
     """Preço vencedor (na unidade do catálogo) para o tipo de licitação, com a fonte."""
-    r = it["refs"].get(grupo) or it["refs"].get("todos")
+    r = it["refs"].get(grupo)
+    todos = it["refs"].get("todos")
+    # amostra pequena do tipo (ex.: 9 pregões) é instável e costuma misturar produtos diferentes:
+    # nesse caso vale a mediana de todas as licitações, que tem mais resultados
+    if not r or (r.get("n") or 0) < MIN_AMOSTRA_GRUPO and todos and (todos.get("n") or 0) > (r.get("n") or 0):
+        r = todos or r
     if r:
         return r["preco"], r["n"], r["fonte"]
     if it["ref_seed"]:
