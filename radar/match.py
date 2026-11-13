@@ -111,7 +111,8 @@ def fator_embalagem(desc, unidade, it):
         if abs(fator - 1) < 1e-6:
             return 1.0, "alta", []
         return fator, "media", [f"custo convertido ×{fator:g} pela embalagem do edital"]
-    if it["base_un"] == "M":  # rolo sem metragem no texto (ex.: pacote de panos): não dá para comparar
+    if it["base_un"] in ("M", "FOLHA"):
+        # rolo sem metragem / pacote sem número de folhas: comparar com o pacote do catálogo daria preço errado
         return None, None, []
     if it["base_qtd"] != 1 or it["base_un"] != "UN":
         alertas.append("embalagem não identificada no texto; conferir no termo de referência")

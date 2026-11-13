@@ -109,7 +109,7 @@ def embalagem(texto_norm: str, base_un: str):
         vals = [_num(v) for v in m if _num(v) and _num(v) >= 5]
         return vals[-1] if vals else None
     if base_un == "FOLHA":
-        m = re.findall(r"(\d+(?:[.,]\d+)*)?\s*RESMAS?\b", t)
+        m = re.findall(r"(?:\b(\d+(?:[.,]\d+)*)\s*)?RESMAS?\b", t)   # \b: o "4" de "A4" não é nº de resmas
         if m:
             n = _num(m[-1]) or 1
             return n * 500
@@ -117,7 +117,12 @@ def embalagem(texto_norm: str, base_un: str):
             m = re.findall(p, t)
             if m:
                 return _num(m[-1])
-        return None
+        m = re.findall(r"\b1\s*/\s*(\d+)\b", t)          # "guardanapo 1/50"
+        if m and _num(m[-1]) >= 10:
+            return _num(m[-1])
+        vals = [_num(v) for p in _UN_PATS[:2] for v in re.findall(p, t)]   # "pacote 50 unidades", "pct com 50 und"
+        vals = [v for v in vals if v and v >= 10]
+        return vals[-1] if vals else None
     # UN
     vals = []
     for p in _UN_PATS:

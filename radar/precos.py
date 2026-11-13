@@ -154,24 +154,27 @@ def _quartis(v):
 
 def recalcular_refs(conn):
     desde = date.today() - timedelta(days=JANELA_DIAS)
-    rows = conn.execute("""SELECT p.catalogo_id, p.grupo, p.valor_base, p.valor_unit, p.descricao, i.base_un, i.excluir
+    rows = conn.execute("""SELECT p.catalogo_id, p.grupo, p.valor_unit, p.descricao, p.unidade,
+                                  i.base_un, i.base_qtd, i.pack_exato, i.excluir
                            FROM precos_vencedores p JOIN itens_catalogo i ON i.id = p.catalogo_id
-                           WHERE (p.data IS NULL OR p.data >= %s) AND p.valor_base > 0""", (desde,)).fetchall()
+                           WHERE (p.data IS NULL OR p.data >= %s) AND p.valor_unit > 0""", (desde,)).fetchall()
+    if not rows:
+        return 0
     amostras = {}
-    for cat, grupo, v, vu, desc, base_un, excluir in rows:
-        # mesmas regras do casamento de hoje, aplicadas também ao histórico já gravado:
-        # termos excluídos do item (ex.: pistola na cola para isopor) ...
-        d = norm(desc or "")
-        if any(tem(d, x) for x in (excluir or [])):
+    for cat, grupo, vu, desc, un, base_un, base_qtd, pack_exato, excluir in rows:
+        # o histórico já gravado passa pelas mesmas regras do casamento de hoje: termos excluídos do item
+        # (ex.: pistola na cola para isopor) e a leitura atual da embalagem (líquidos só em embalagem parecida etc.)
+        if any(tem(norm(desc or ""), x) for x in (excluir or [])):
             continue
-        # ... e líquidos/pesos/metragens só valem em embalagem parecida com a do catálogo (0,5× a 2×)
-        if base_un in match.MEDIDAS and vu:
-            fator = float(vu) / float(v)
-            if not (0.5 <= fator <= 2):
-                continue
+        it = dict(base_un=base_un or "UN", base_qtd=float(base_qtd or 1), pack_exato=pack_exato)
+        fator, conf, _ = match.fator_embalagem(desc or "", un or "", it)
+        if not fator or conf == "baixa":
+            continue
+        v = float(vu) / fator
         amostras.setdefault((cat, grupo), []).append(float(v))
         amostras.setdefault((cat, "todos"), []).append(float(v))
     n_ok = 0
+    validos = set()
     for (cat, grupo), v in amostras.items():
         if len(v) < MIN_AMOSTRAS:
             continue
@@ -188,6 +191,11 @@ def recalcular_refs(conn):
                      (cat, grupo, med, p25, p75, len(filtrado),
                       f"mediana de {len(filtrado)} {nome} homologadas no CE nos últimos {JANELA_DIAS} dias"))
         n_ok += 1
+        validos.add((cat, grupo))
+    # referência que deixou de ter amostra suficiente (ex.: depois de tirar produtos trocados) sai
+    for cat, grupo in conn.execute("SELECT catalogo_id, grupo FROM refs").fetchall():
+        if (cat, grupo) not in validos:
+            conn.execute("DELETE FROM refs WHERE catalogo_id=%s AND grupo=%s", (cat, grupo))
     conn.commit()
     return n_ok
 
