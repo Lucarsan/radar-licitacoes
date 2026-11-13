@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% import "_abas.html" as ab %}
+{% block title %}Serviços{% endblock %}
+{% block status %}{% if ultima %}<span>Última busca no PNCP</span> <b>{{ dt(ultima) }}</b> <span><i>· </i>{{ abertas }} abertas no CE</span>{% else %}O robô ainda não rodou{% endif %}{% endblock %}
+{% block topo %}{{ ab.topo('servicos', none, total, tarefa) }}{% endblock %}
+
+{% block barra %}
+<form class="barra" method="get" id="filtros">
+  {% for c in cats %}<input type="hidden" name="cat" value="{{ c }}">{% endfor %}
+  <input type="hidden" name="filtrar" value="1">
+  <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto"></label>
+  <label>Ordenar
+    <select name="ordem" onchange="this.form.submit()">
+      {% for v, n in ordens %}<option value="{{ v }}" {{ 'selected' if ordem == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
+  <label>Tipo
+    <select name="tipo" onchange="this.form.submit()">
+      {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
+  <label>Raio
+    <select name="raio" onchange="this.form.submit()">
+      <option value="" {{ 'selected' if raio == '' }}>Padrão ({{ (cfg.raio_km|int ~ ' km') if cfg.raio_km else 'CE todo' }})</option>
+      <option value="0" {{ 'selected' if raio == '0' }}>CE todo</option>
+      {% for k in [50, 100, 150, 200, 300] %}<option value="{{ k }}" {{ 'selected' if raio == k|string }}>até {{ k }} km</option>{% endfor %}
+    </select></label>
+</form>
+{% endblock %}
+
+{% block body %}
+{{ ab.aviso_tarefa(tarefa, sync) }}
+<div class="kpis">
+  {{ ab.kpi('Licitações de serviço abertas', total) }}
+  {{ ab.kpi('Fecham em 7 dias', semana, 'urg' if semana else '') }}
+  {{ ab.kpi('Valor estimado somado', brl(valor_total, 0)) }}
+  {{ ab.kpi('Categorias no filtro', (cats|length) if cats else 'todas') }}
+</div>
+
+<details class="filtro-cats" {{ 'open' if aberto }}>
+  <summary>
+    <span class="fc-tit">Filtrar por categoria de serviço</span>
+    <span class="fc-resumo small muted">{% if not cats %}Todas as categorias{% elif cats|length == 1 %}{{ cats[0] }}{% else %}{{ cats|length }} categorias selecionadas{% endif %}</span>
+  </summary>
+  <form method="get" class="fc-corpo">
+    <input type="hidden" name="filtrar" value="1">
+    {% if q %}<input type="hidden" name="q" value="{{ q }}">{% endif %}
+    {% if raio %}<input type="hidden" name="raio" value="{{ raio }}">{% endif %}
+    {% if tipo %}<input type="hidden" name="tipo" value="{{ tipo }}">{% endif %}
+    <input type="hidden" name="ordem" value="{{ ordem }}">
+    <div class="fc-grupos">
+    {% for g, itens in grupos %}
+      <fieldset class="fc-grupo">
+        <legend>{{ g }}</legend>
+        {% for c, _a, _b, _x in itens %}
+        <label class="fc-op"><input type="checkbox" name="cat" value="{{ c }}" {{ 'checked' if c in cats }}>
+          <span>{{ c }}</span><span class="fc-n">{{ contagem.get(c, 0) }}</span></label>
+        {% endfor %}
+      </fieldset>
+    {% endfor %}
+    </div>
+    <div class="row">
+      <button class="pri">Aplicar filtro</button>
+      <a class="btn" href="/servicos?filtrar=1">Limpar (todas)</a>
+      <span class="tiny muted">A escolha fica salva neste navegador. O número ao lado de cada categoria é quantas estão abertas agora.</span>
+    </div>
+  </form>
+</details>
+
+{% if lista %}
+<div class="tabela-lics">
+<table class="lics serv">
+  <thead><tr>
+    <th>Propostas até</th>
+    <th>Município · órgão</th>
+    <th>Objeto</th>
+    <th>Categoria</th>
+    <th>Portal</th>
+    <th class="r">Valor estimado</th>
+    <th><span class="sr">Ações</span></th>
+  </tr></thead>
+  <tbody>
+  {% for o in lista %}
+    {% set seg = (o.encerramento - agora).total_seconds() %}
+    <tr>
+      <td class="nowrap"><b>{{ dt(o.encerramento) }}</b><div class="tiny {{ 'urg' if seg < 7 * 86400 else 'muted' }}">{{ falta(o.encerramento, agora) }}</div></td>
+      <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>{% if o.km is not none %}<span class="muted small"> · {{ o.km }} km</span>{% endif %}
+        <div class="tiny muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
+        <div class="tiny muted">{{ o.modalidade }}{% if o.srp %} · registro de preços{% endif %}</div></td>
+      <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:180] }}{% if (o.objeto or '')|length > 180 %}…{% endif %}</td>
+      <td>{% for c in o.categorias[:2] %}<span class="badge b-serv">{{ c }}</span> {% endfor %}{% if o.categorias|length > 2 %}<span class="tiny muted">+{{ o.categorias|length - 2 }}</span>{% endif %}
+        {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}</td>
+      <td class="small">{{ o.plataforma or '—' }}</td>
+      <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span></td>
+      <td class="nowrap acoes-linha">
+        <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
+        <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
+        {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button>Acompanhar</button></form>{% endif %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% if total > lista|length %}<p class="small muted">Mostrando {{ lista|length }} de {{ total }}. Use a busca ou as categorias para afunilar.</p>{% endif %}
+{% else %}
+<div class="panel muted">Nenhuma licitação de serviço aberta com esses filtros. Tente mais categorias ou "CE todo".</div>
+{% endif %}
+<p class="tiny muted">O radar reconhece a categoria pelo objeto e pela descrição dos itens no PNCP. Sem catálogo, não há conta de margem: o valor é o estimado pelo órgão.</p>
+{% endblock %}

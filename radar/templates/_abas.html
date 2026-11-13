@@ -1,0 +1,34 @@
+{# Cabeçalho das oportunidades: título, abas Produtos/Serviços e o botão de sincronizar. #}
+{% macro topo(ativa, n_prod, n_serv, tarefa) %}
+<div class="topo-linha">
+  <div class="topo-esq">
+    <h1>Oportunidades</h1>
+    <nav class="abas" aria-label="Tipo de licitação">
+      <a href="/" class="{{ 'on' if ativa == 'produtos' }}" {{ 'aria-current=page' if ativa == 'produtos' }}>Produtos{% if n_prod is not none %} <span class="cont">{{ n_prod }}</span>{% endif %}</a>
+      <a href="/servicos" class="{{ 'on' if ativa == 'servicos' }}" {{ 'aria-current=page' if ativa == 'servicos' }}>Serviços{% if n_serv is not none %} <span class="cont">{{ n_serv }}</span>{% endif %}</a>
+    </nav>
+  </div>
+  <form method="post" action="/atualizar" class="inline">
+    <input type="hidden" name="voltar" value="{{ 'servicos' if ativa == 'servicos' else 'radar' }}">
+    {% set rodando = tarefa.nome and not tarefa.fim %}
+    <button class="pri sync" {{ 'disabled' if rodando }}>{{ 'Sincronizando…' if rodando else 'Sincronizar agora' }}</button>
+  </form>
+</div>
+{% endmacro %}
+
+{% macro aviso_tarefa(tarefa, sync) %}
+{% set rodando = tarefa.nome and not tarefa.fim %}
+{% if rodando %}<meta http-equiv="refresh" content="12">{% endif %}
+{% if rodando or sync %}
+<div class="note small">
+  {% if rodando %}<b>{{ tarefa.nome }}</b> desde {{ tarefa.inicio.strftime('%H:%M') }}… a página atualiza sozinha quando terminar.
+  {% elif sync == 'ocupado' %}Já tem uma busca rodando. Espere terminar.
+  {% elif tarefa.fim %}<b>{{ tarefa.nome }}</b>: {{ 'erro: ' ~ tarefa.erro if tarefa.erro else 'concluído' }} às {{ tarefa.fim.strftime('%H:%M') }}.
+    {% if tarefa.saida %}<span class="muted">{{ tarefa.saida.strip().splitlines()[-1] }}</span>{% endif %}{% endif %}
+</div>
+{% endif %}
+{% endmacro %}
+
+{% macro kpi(rotulo, valor, cls='') %}
+<div class="kpi"><span class="kpi-r">{{ rotulo }}</span><span class="kpi-v {{ cls }}">{{ valor }}</span></div>
+{% endmacro %}

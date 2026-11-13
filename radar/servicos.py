@@ -1,0 +1,116 @@
+"""Licitações de serviço: classifica as licitações abertas nas categorias de serviço que a LK atende.
+
+Não há catálogo nem margem: o radar só reconhece a categoria pelo objeto e pela descrição dos itens
+e mostra o valor estimado pelo órgão.
+"""
+import re
+
+from .normaliza import norm
+
+# (grupo, [(categoria, regex obrigatória, regex que também precisa aparecer ou None, regex que exclui ou None)])
+_MANUT = r"MANUTEN|CONSERT|REPARO|RECUPERAC|REVISA|ASSISTENCIA TECNICA|PREVENTIVA|CORRETIVA"
+_AR = r"AR[ -]?CONDICIONADO|CONDICIONADORES? DE AR|SPLIT|CLIMATIZ"
+
+GRUPOS = [
+    ("Climatização e refrigeração", [
+        ("Ar-condicionado – manutenção e limpeza", _AR, _MANUT + r"|LIMPEZA|HIGIENIZ", r"VEICUL|AMBULANC|ONIBUS"),
+        ("Ar-condicionado – instalação/desinstalação", _AR, r"INSTALAC|DESINSTALAC|REMANEJ|REMOCAO", r"VEICUL|AMBULANC|ONIBUS"),
+        ("Refrigeração (geladeira, bebedouro, freezer)", r"GELADEIRA|REFRIGERADOR|BEBEDOURO|FREEZER|CAMARA FRIA|FRIGOBAR",
+         _MANUT, None),
+    ]),
+    ("Manutenção predial", [
+        ("Manutenção predial geral (pequenos reparos)",
+         r"MANUTENCAO PREDIAL|PEQUENOS REPAROS|REPAROS PREDIAIS|MANUTENCAO E CONSERVACAO (DE|DOS|DAS) (PREDIOS|IMOVEIS|ESCOLAS|UNIDADES)"
+         r"|INSTALACOES (ELETRICAS|HIDRAULICAS|PREDIAIS)|ELETRICA E HIDRAULICA|HIDRAULICA E ELETRICA", None, None),
+        ("Portas, portões, grades e serralheria", r"SERRALHERIA|\bPORTOES?\b|GRADES? (DE PROTECAO|METALICA|DE FERRO)|GRADIL|ESQUADRIA|FECHADURA|\bPORTAS? (DE )?(VIDRO|ACO|ENROLAR|MADEIRA)",
+         None, None),
+        ("Pintura e demarcação", r"PINTURA|DEMARCAC|SINALIZACAO HORIZONTAL", None, r"TINTAS? (PARA|ACRILICA|LATEX)"),
+        ("Forro, telhado, piso e alvenaria", r"\bFORRO|TELHADO|\bTELHAS\b|\bCOBERTA\b|ALVENARIA|\bPISOS?\b|REVESTIMENTO CERAMICO|IMPERMEABILIZ",
+         None, r"PISO[ -]TETO|PERSIANA"),
+    ]),
+    ("Limpeza e saneamento", [
+        ("Limpeza de reservatório / caixa d'água", r"RESERVATORIO|CAIXAS? D.?AGUA|CISTERNA", r"LIMPEZA|HIGIENIZ|DESINFEC", None),
+        ("Limpeza de fossa e desobstrução", r"FOSSA|DESOBSTRU|DESENTUP|LIMPA[ -]?FOSSA|ESGOTAMENTO SANITARIO", None, None),
+        ("Limpeza, asseio e conservação predial",
+         r"LIMPEZA,? ASSEIO|ASSEIO E CONSERVACAO|LIMPEZA E CONSERVACAO|CONSERVACAO PREDIAL|LIMPEZA PREDIAL|LIMPEZA (DE|DOS|DAS) (PREDIOS|AMBIENTES|UNIDADES)",
+         None, None),
+    ]),
+    ("Áreas verdes", [
+        ("Capina, roçagem, jardinagem e poda", r"CAPINA|ROCAGEM|ROCADA|ROCO\b|JARDINAGEM|PODA|PAISAGISM|AREAS VERDES", None, None),
+    ]),
+    ("Gráfica e comunicação visual", [
+        ("Impressos gráficos (apostilas, agendas, blocos, folders)",
+         r"\bGRAFIC|IMPRESSOS|APOSTILA|\bAGENDAS?\b|FOLDER|PANFLET|CARTILHA|BLOCOS? DE (ANOTAC|RECEITU|REQUISIC|NOTAS)|CARTAZ|CONFECCAO DE (LIVROS|REVISTAS|CALENDARIOS)",
+         None, None),
+        ("Banners, placas, adesivos e comunicação visual",
+         r"BANNER|ADESIVOS? (PERSONALIZ|VINIL|IMPRESS|DE PAREDE|DE PISO|DE PORTA)|ADESIVAC|ADESIVAGEM|COMUNICACAO VISUAL|\bFAIXAS\b|LETREIRO|OUTDOOR|PLOTAGEM|\bLONAS?\b|PLACAS? (DE )?(IDENTIFICAC|SINALIZAC|INAUGURAC|OBRA|ACRILIC|ACM|PVC|ALUSIVA|INDICATIVA)",
+         None, None),
+        ("Crachás, cordões e carimbos", r"CRACHA|CORDOES|CORDAO|CARIMBO", None, None),
+    ]),
+    ("Tecnologia e segurança eletrônica", [
+        ("Software / sistemas / licenças",
+         r"SOFTWARE|SISTEMAS? (INFORMATIZ|DE GESTAO|WEB|COMPUTACIONA|INTEGRADO)|LICENC(A|IAMENTO|AS) DE (USO|SOFTWARE|SISTEMA)|LOCACAO DE (SISTEMA|SOFTWARE)|PLATAFORMA (WEB|DIGITAL)|\bSAAS\b",
+         None, r"COMBUSTIV|ABASTECIMENTO DE (VEICULOS|FROTA)"),
+        ("Manutenção de impressoras e informática",
+         r"IMPRESSORA|COMPUTADOR|NOTEBOOK|INFORMATICA|EQUIPAMENTOS DE (TI|TIC)|NOBREAK|RECARGA DE (CARTUCHO|TONER)|OUTSOURCING DE IMPRESS",
+         _MANUT + r"|OUTSOURCING|LOCACAO|RECARGA", None),
+        ("Câmeras / CFTV / alarme", r"CFTV|CAMERAS?\b|VIDEOMONITORAMENTO|MONITORAMENTO ELETRONICO|ALARME|CIRCUITO FECHADO", None, None),
+    ]),
+    ("Mão de obra", [
+        ("Terceirização de mão de obra / apoio administrativo",
+         r"MAO DE OBRA|TERCEIRIZ|APOIO ADMINISTRATIVO|POSTOS? DE TRABALHO|DEDICACAO EXCLUSIVA|RECEPCIONISTA|COPEIRA|AUXILIAR DE SERVICOS GERAIS",
+         None, None),
+        ("Vigilância e segurança", r"VIGILANCIA|SEGURANCA PATRIMONIAL|VIGILANTE|\bVIGIAS?\b|PORTARIA",
+         None, r"VIGILANCIA (SANITARIA|EPIDEMIOLOGICA|EM SAUDE|AMBIENTAL|SOCIOASSISTENCIAL|NUTRICIONAL)"),
+    ]),
+    ("Consertos diversos", [
+        ("Manutenção de equipamentos diversos", r"(MANUTENCAO|CONSERTO|REPARO|ASSISTENCIA TECNICA)[A-Z ,]{0,40}(EQUIPAMENTOS|MAQUINAS|APARELHOS)",
+         None, None),
+        ("Instrumentos musicais e equipamentos de som (conserto)",
+         r"INSTRUMENTOS? MUSICA|EQUIPAMENTOS? DE (SOM|AUDIO)|APARELHOS? DE SOM|SONORIZAC|CAIXAS? DE SOM", _MANUT + r"|AFINAC", None),
+    ]),
+]
+
+CATEGORIAS = [c for _, cs in GRUPOS for c, *_ in cs]
+_REGRAS = [(c, re.compile(a), re.compile(b) if b else None, re.compile(x) if x else None) for _, cs in GRUPOS for c, a, b, x in cs]
+# Categorias que contam mesmo quando o objeto diz "aquisição" (são confecção sob encomenda)
+_PRODUZIDOS = {"Impressos gráficos (apostilas, agendas, blocos, folders)",
+               "Banners, placas, adesivos e comunicação visual", "Crachás, cordões e carimbos"}
+_SERVICO = re.compile(r"SERVIC|MANUTEN|PRESTAC|CONTRATACAO DE EMPRESA|EMPRESA ESPECIALIZADA|CONFECC|LICENCIAMENTO|INSTALAC|CONSERTO|LOCACAO DE (SISTEMA|SOFTWARE)|TERCEIRIZ")
+_AQUISICAO = re.compile(r"^(\[[A-Z]+\] - )?(.{0,80}(REGISTRO DE PRECOS?|SELECAO DE (MELHOR )?PROPOSTA).{0,60})?"
+                        r"(AQUISIC|COMPRA|FORNECIMENTO DE (MATERIA|PRODUTO|GENERO|BENS)|MATERIA(L|IS) DE|GENEROS)")
+_FORA = re.compile(r"LOCACAO DE (VEICULO|MAQUINA|CAMINH|TRATOR|AMBULANC|ONIBUS)|FUNERA|TRANSPORTE ESCOLAR")
+_GENERICAS = {"Manutenção de equipamentos diversos", "Manutenção predial geral (pequenos reparos)",
+              "Terceirização de mão de obra / apoio administrativo"}
+
+
+_LINHA_SERVICO = re.compile(r"SERVIC|MANUTEN|CONSERT|REPARO|CONFECC|INSTALACAO DE|PRESTACAO")
+
+
+def _casa(texto, regras):
+    out = []
+    for cat, a, b, x in regras:
+        if a.search(texto) and (not b or b.search(texto)) and not (x and x.search(texto)):
+            out.append(cat)
+    return out
+
+
+def classificar(objeto, itens=""):
+    """Categorias de serviço da licitação (lista vazia = não é serviço que a LK atende).
+
+    O objeto manda. A descrição dos itens só entra quando o objeto é genérico (ex.: "Manutenção e conservação
+    de máquinas e equipamentos") e, mesmo assim, só as linhas que descrevem serviço."""
+    obj = norm(objeto or "")
+    if _FORA.search(obj):
+        return []
+    aquisicao = bool(_AQUISICAO.search(obj)) and not re.search(r"^.{0,60}SERVIC", obj)
+    servico = bool(_SERVICO.search(obj)) and not aquisicao
+    produzidos = [r for r in _REGRAS if r[0] in _PRODUZIDOS]
+    out = _casa(obj, _REGRAS if servico else produzidos)
+    if out and not set(out) <= _GENERICAS:
+        return out
+    linhas = [ln for ln in norm(itens or "").split(" | ") if _LINHA_SERVICO.search(ln)]
+    if aquisicao:  # só serviço gráfico/comunicação visual pedido como item de serviço
+        linhas = [ln for ln in linhas if "SERVIC" in ln]
+    extra = _casa(" | ".join(linhas), _REGRAS if not aquisicao else produzidos) if linhas else []
+    return out + [c for c in extra if c not in out]

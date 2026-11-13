@@ -1,11 +1,14 @@
 {% extends "base.html" %}
 {% from "_itens.html" import tabela %}
 {% import "_grupos.html" as gr %}
+{% import "_abas.html" as ab %}
 {% block title %}Radar{% endblock %}
-{% block status %}{% if ultima %}Última busca no PNCP: {{ dt(ultima) }} · {{ abertas }} abertas no CE{% else %}O robô ainda não rodou{% endif %}{% endblock %}
+{% block status %}{% if ultima %}<span>Última busca no PNCP</span> <b>{{ dt(ultima) }}</b> <span><i>· </i>{{ abertas }} abertas no CE</span>{% else %}O robô ainda não rodou{% endif %}{% endblock %}
+{% block topo %}{{ ab.topo('produtos', ops|length, n_serv, tarefa) }}{% endblock %}
 
 {% block barra %}
 <form class="barra" method="get" id="filtros">
+  <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto"></label>
   <label>Ordenar
     <select name="ordem" onchange="this.form.submit()">
       {% for v, n in ordens %}<option value="{{ v }}" {{ 'selected' if ordem == v }}>{{ n }}</option>{% endfor %}
@@ -19,46 +22,38 @@
     <select name="tipo" onchange="this.form.submit()">
       {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
     </select></label>
-  <label>Registro de preços
+  <label>Registro
     <select name="srp" onchange="this.form.submit()">
       {% for v, n in [('', 'Todos'), ('sim', 'Só registro'), ('nao', 'Sem registro')] %}<option value="{{ v }}" {{ 'selected' if srp == v }}>{{ n }}</option>{% endfor %}
     </select></label>
-  <label>Distância
+  <label>Raio
     <select name="raio" onchange="this.form.submit()">
       <option value="" {{ 'selected' if raio == '' }}>Padrão ({{ (cfg.raio_km|int ~ ' km') if cfg.raio_km else 'CE todo' }})</option>
       <option value="0" {{ 'selected' if raio == '0' }}>CE todo</option>
       {% for k in [50, 100, 150, 200, 300] %}<option value="{{ k }}" {{ 'selected' if raio == k|string }}>até {{ k }} km</option>{% endfor %}
     </select></label>
-  <label><input name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto" aria-label="Buscar"></label>
   <label class="chk"><input type="checkbox" name="todas" value="1" {{ 'checked' if todas }} onchange="this.form.submit()"> todas as abertas</label>
   <label class="chk"><input type="checkbox" name="baixa" value="1" {{ 'checked' if baixa }} onchange="this.form.submit()"> casamentos duvidosos</label>
   <a href="/?limpar=1" class="small">limpar</a>
 </form>
-<form method="post" action="/atualizar" class="inline" style="margin-left:auto">
-  <input type="hidden" name="voltar" value="radar">
-  <button class="pri sync" {{ 'disabled' if tarefa.nome and not tarefa.fim }}>{{ 'Sincronizando…' if tarefa.nome and not tarefa.fim else 'Sincronizar agora' }}</button>
-</form>
 {% endblock %}
 
 {% block body %}
-{% set rodando = tarefa.nome and not tarefa.fim %}
-{% if rodando %}<meta http-equiv="refresh" content="12">{% endif %}
-{% if rodando or sync %}
-<div class="note small">
-  {% if rodando %}<b>{{ tarefa.nome }}</b> desde {{ tarefa.inicio.strftime('%H:%M') }}… a página atualiza sozinha quando terminar.
-  {% elif sync == 'ocupado' %}Já tem uma busca rodando. Espere terminar.
-  {% elif tarefa.fim %}<b>{{ tarefa.nome }}</b>: {{ 'erro: ' ~ tarefa.erro if tarefa.erro else 'concluído' }} às {{ tarefa.fim.strftime('%H:%M') }}.
-    {% if tarefa.saida %}<span class="muted">{{ tarefa.saida.strip().splitlines()[-1] }}</span>{% endif %}{% endif %}
+{{ ab.aviso_tarefa(tarefa, sync) }}
+{% set conf_ops = ops|selectattr('a.confirmada')|list %}
+{% set lucro_conf = conf_ops|sum(attribute='lucro') %}
+{% set lucro_todos = ops|sum(attribute='lucro') %}
+<div class="kpis">
+  {{ ab.kpi('Licitações abertas' if todas else ('Valem a pena' if itens == 'margem' else 'Com item que você tem preço'), ops|length) }}
+  {{ ab.kpi('Lucro confirmado (' ~ conf_ops|length ~ ')', brl(lucro_conf, 0), 'ok') }}
+  {{ ab.kpi('Lucro possível (' ~ (ops|length - conf_ops|length) ~ ', conferir edital)', brl(lucro_todos - lucro_conf, 0)) }}
+  {{ ab.kpi('Fecham em 7 dias', semana, 'urg' if semana else '') }}
 </div>
-{% endif %}
-<div class="resumo">
-  {% set conf_ops = ops|selectattr('a.confirmada')|list %}
-  <span><b>{{ ops|length }}</b> {{ 'licitações abertas' if todas else ('licitações que valem a pena' if itens == 'margem' else 'licitações com item que você tem preço') }}
-    · lucro com a conta confirmada <b>{{ brl(conf_ops|sum(attribute='lucro'), 0) }}</b> ({{ conf_ops|length }})
-    {% if ops|length > conf_ops|length %}· possível <b>{{ brl((ops|sum(attribute='lucro')) - (conf_ops|sum(attribute='lucro')), 0) }}</b> ({{ ops|length - conf_ops|length }}, conferir no edital){% endif %}</span>
-  <span class="muted">margem mínima {{ cfg.margem_min_pct|round|int }}% · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%
-    · <a href="#" onclick="document.getElementById('legenda').toggleAttribute('open');return false">como ler</a>
-    · <a href="#" onclick="todas(true);return false">recolher todas</a> · <a href="#" onclick="todas(false);return false">expandir todas</a></span>
+
+<div class="linha-info small muted">
+  <span>Margem mínima {{ cfg.margem_min_pct|round|int }}% · imposto {{ cfg.imposto_pct|round(1) }}%{% if cfg.taxas_pct %} · taxas {{ cfg.taxas_pct|round(1) }}%{% endif %} · frete {{ cfg.frete_pct|round(1) }}%</span>
+  <span><a href="#" onclick="document.getElementById('legenda').toggleAttribute('open');return false">como ler</a>
+    · <a href="#" onclick="todas(false);return false">expandir todas</a> · <a href="#" onclick="todas(true);return false">recolher todas</a></span>
 </div>
 
 <details class="panel" id="legenda">
@@ -74,57 +69,72 @@
   </div>
 </details>
 
+{% if ops %}
+<div class="tabela-lics">
+<table class="lics">
+  <thead><tr>
+    <th class="col-seta"><span class="sr">Abrir</span></th>
+    <th>Propostas até</th>
+    <th>Município · órgão</th>
+    <th>Disputa</th>
+    <th>Portal</th>
+    <th>Situação</th>
+    <th class="r">Custo final</th>
+    <th class="r">Lucro</th>
+  </tr></thead>
 {% for o in ops %}
-{% if loop.first and o.a.confirmada %}<div class="secao">Conta confirmada</div>{% endif %}
-{% if not o.a.confirmada and (loop.first or loop.previtem.a.confirmada) %}<div class="secao">Possíveis: conferir no edital como é a disputa</div>{% endif %}
-<section class="lic" data-id="{{ o.id }}">
-  <div class="lic-barra" onclick="if(!event.target.closest('a,button,form,input'))alternar(this.parentElement)">
-    <button type="button" class="seta" aria-label="Expandir ou recolher" onclick="alternar(this.closest('.lic'))"></button>
-    <div>
-      <span class="t"><a href="/compra/{{ o.id }}">{{ o.municipio }}</a></span>
-      {% if o.km is not none %}<span class="muted small"> · {{ o.km }} km</span>{% endif %}
-      <span class="small muted"> · {{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</span>
-      <div class="meta" style="margin-top:4px">
-        {{ gr.selo(o.a) }}
-        <span class="badge b-info">{{ o.modalidade }}</span>
-        {% if o.disputa %}<span class="badge">{{ o.disputa }}</span>{% endif %}
-        {% if o.srp %}<span class="badge b-warn" title="A quantidade é o máximo que o órgão pode comprar">Registro de preços</span>{% endif %}
-        {% if o.n_part %}<span class="badge b-ok">Participando com {{ o.n_part }} item(ns)</span>{% elif o.fase %}<span class="badge b-acc">Acompanhando: {{ fase_nome[o.fase] }}</span>{% endif %}
-        <span class="{{ 'badge b-bad' if (o.encerramento - agora).total_seconds() < 86400 else '' }}">Propostas até <b>{{ dt(o.encerramento) }}</b> ({{ falta(o.encerramento, agora) }})</span>
-        <span class="muted">· {{ o.plataforma }}</span>
-      </div>
+  {% if loop.first and o.a.confirmada %}<tbody class="secao-t"><tr><td colspan="8"><span class="secao ok">Conta confirmada</span></td></tr></tbody>{% endif %}
+  {% if not o.a.confirmada and (loop.first or loop.previtem.a.confirmada) %}<tbody class="secao-t"><tr><td colspan="8"><span class="secao">Possíveis — conferir no edital como é a disputa</span></td></tr></tbody>{% endif %}
+  {% set seg = (o.encerramento - agora).total_seconds() %}
+  <tbody class="lic recolhida" data-id="{{ o.id }}">
+  <tr class="lic-linha" onclick="if(!event.target.closest('a,button,form,input'))alternar(this.closest('.lic'))">
+    <td class="col-seta"><button type="button" class="seta" aria-label="Abrir ou fechar os itens de {{ o.municipio }}" onclick="alternar(this.closest('.lic'))"></button></td>
+    <td class="nowrap"><b>{{ dt(o.encerramento) }}</b><div class="tiny {{ 'urg' if seg < 7 * 86400 else 'muted' }}">{{ falta(o.encerramento, agora) }}</div></td>
+    <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>{% if o.km is not none %}<span class="muted small"> · {{ o.km }} km</span>{% endif %}
+      <div class="tiny muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
+      <div class="tiny muted">{{ o.modalidade }}{% if o.disputa %} · {{ o.disputa }}{% endif %}{% if o.srp %} · <span style="color:var(--warn)" title="A quantidade é o máximo que o órgão pode comprar">registro de preços</span>{% endif %}</div></td>
+    <td>{{ gr.selo(o.a) }}</td>
+    <td class="small">{{ o.plataforma or '—' }}</td>
+    <td>{% if o.n_part %}<span class="badge b-ok">Participando · {{ o.n_part }} item(ns)</span>
+        {% elif o.fase %}<span class="badge b-acc">{{ fase_nome[o.fase] }}</span>
+        {% elif o.a.confirmada %}<span class="badge b-ok">Confirmada</span>
+        {% else %}<span class="badge">Conferir edital</span>{% endif %}</td>
+    <td class="r nowrap">{{ brl(o.custo, 0) if o.lucro else '—' }}</td>
+    <td class="r nowrap">{% if o.lucro %}<span class="lucro {{ 'ok' if o.a.confirmada }}">{{ brl(o.lucro, 0) }}</span>
+      <div class="tiny muted">{{ 'grupos que se pagam' if o.a.composicao else ('preço histórico' if o.a.confirmada else 'se for por item') }}</div>{% else %}—{% endif %}</td>
+  </tr>
+  <tr class="lic-detalhe"><td colspan="8">
+    <div class="lic-corpo">
+    {% if o.a.modo != 'item' %}<div class="lic-aviso">{{ gr.aviso(o.a, compacto=true) }}</div>{% endif %}
+    {% if o.a.composicao %}
+      <div class="lic-grupos">{{ gr.resumo(o.a, mm, limite=6) }}
+      {% set soltos = (lista.get(o.id) or [])|selectattr('numero', 'in', o.a.soltos|map(attribute='numero')|list)|list %}
+      {% if soltos %}<div class="small muted" style="margin-top:8px">Itens fora de grupo (disputados sozinhos):</div>{{ tabela(soltos, cfg, mm, limite=6) }}{% endif %}</div>
+    {% elif lista.get(o.id) %}{{ tabela(lista[o.id], cfg, mm, limite=8) }}
+    {% else %}<div class="vazio small muted">{{ (o.objeto or '')[:260] }}</div>{% endif %}
+    <div class="lic-acoes">
+      <a class="btn pri" href="/compra/{{ o.id }}">{{ 'Abrir participação' if o.n_part else ('Abrir e escolher grupos' if o.a.composicao else 'Abrir e escolher itens') }}</a>
+      {% if o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
+      <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
+      {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
+      <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>
     </div>
-    <div style="text-align:right">
-      {% if o.lucro %}<div class="lucro">{{ brl(o.lucro, 0) }}</div><div class="tiny muted">{{ 'lucro dos grupos que se pagam' if o.a.composicao else ('lucro no preço histórico' if o.a.confirmada else 'lucro possível, se for por item') }} · custo final {{ brl(o.custo, 0) }}</div>{% endif %}
     </div>
-  </div>
-  <div class="lic-corpo">
-  {% if o.a.modo != 'item' %}<div class="lic-aviso">{{ gr.aviso(o.a, compacto=true) }}</div>{% endif %}
-  {% if o.a.composicao %}
-    <div class="lic-grupos">{{ gr.resumo(o.a, mm, limite=6) }}
-    {% set soltos = (lista.get(o.id) or [])|selectattr('numero', 'in', o.a.soltos|map(attribute='numero')|list)|list %}
-    {% if soltos %}<div class="small muted" style="margin-top:8px">Itens fora de grupo (disputados sozinhos):</div>{{ tabela(soltos, cfg, mm, limite=6) }}{% endif %}</div>
-  {% elif lista.get(o.id) %}{{ tabela(lista[o.id], cfg, mm, limite=8) }}
-  {% else %}<div class="vazio small muted">{{ (o.objeto or '')[:260] }}</div>{% endif %}
-  <div class="lic-acoes">
-    <a class="btn pri" href="/compra/{{ o.id }}">{{ 'Abrir participação' if o.n_part else ('Abrir e escolher grupos' if o.a.composicao else 'Abrir e escolher itens') }}</a>
-    {% if o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
-    <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
-    {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
-    <form class="inline" method="post" action="/compra/{{ o.id }}/descartar"><button class="link">Não me interessa</button></form>
-  </div>
-  </div>
-</section>
+  </td></tr>
+  </tbody>
+{% endfor %}
+</table>
+</div>
 {% else %}
 <div class="panel muted">Nenhuma licitação com esses filtros. Tente "Todos que tenho preço", "CE todo" ou marque "todas as abertas".</div>
-{% endfor %}
+{% endif %}
 <script>
-const CH='lic-recolhidas';
-function lerR(){try{return new Set(JSON.parse(localStorage.getItem(CH)||'[]'))}catch(e){return new Set()}}
-function gravarR(s){try{localStorage.setItem(CH,JSON.stringify([...s]))}catch(e){}}
-function aplicar(el,rec){el.classList.toggle('recolhida',rec)}
-function alternar(el){const s=lerR(),id=el.dataset.id,rec=!el.classList.contains('recolhida');aplicar(el,rec);rec?s.add(id):s.delete(id);gravarR(s)}
-function todas(rec){const s=lerR();document.querySelectorAll('.lic').forEach(el=>{aplicar(el,rec);rec?s.add(el.dataset.id):s.delete(el.dataset.id)});gravarR(s)}
-(function(){const s=lerR();document.querySelectorAll('.lic').forEach(el=>aplicar(el,s.has(el.dataset.id)))})();
+const CH='lic-abertas';
+function lerA(){try{return new Set(JSON.parse(localStorage.getItem(CH)||'[]'))}catch(e){return new Set()}}
+function gravarA(s){try{localStorage.setItem(CH,JSON.stringify([...s].slice(-200)))}catch(e){}}
+function aplicar(el,rec){el.classList.toggle('recolhida',rec);const b=el.querySelector('.seta');if(b)b.setAttribute('aria-expanded',rec?'false':'true')}
+function alternar(el){const s=lerA(),id=el.dataset.id,rec=!el.classList.contains('recolhida');aplicar(el,rec);rec?s.delete(id):s.add(id);gravarA(s)}
+function todas(rec){const s=lerA();document.querySelectorAll('.lic').forEach(el=>{aplicar(el,rec);rec?s.delete(el.dataset.id):s.add(el.dataset.id)});gravarA(s)}
+(function(){const s=lerA();document.querySelectorAll('.lic').forEach(el=>aplicar(el,!s.has(el.dataset.id)))})();
 </script>
 {% endblock %}

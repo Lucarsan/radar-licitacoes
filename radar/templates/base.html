@@ -4,36 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% block title %}Radar de Licitações{% endblock %}</title>
-<link rel="stylesheet" href="/static/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css?v=2">
 </head>
 <body>
 {% set p = request.url.path %}
-<header class="cab">
-  <div class="cab-in">
-    <a class="logo" href="/" aria-label="Início">LK</a>
-    <div class="cab-linhas">
-      <div class="linha l1">
-        <span><b>Radar de Licitações</b> <span class="muted">· LK Infortech · Ceará</span></span>
-        <span class="muted small">{% block status %}{% endblock %}</span>
-      </div>
-      <nav class="linha l2" aria-label="Menu">
-        <a href="/" class="{{ 'on' if p == '/' or p.startswith('/compra') }}">Radar</a>
-        <a href="/acompanhamento" class="{{ 'on' if p.startswith('/acompanhamento') }}">Acompanhando</a>
-        <a href="/raiox" class="{{ 'on' if p.startswith('/raiox') }}">Raio-X</a>
-        <a href="/catalogo" class="{{ 'on' if p.startswith('/catalogo') }}">Catálogo</a>
-        <a href="/fornecedores" class="{{ 'on' if p.startswith('/fornecedores') }}">Fornecedores</a>
-        <a href="/documentos" class="{{ 'on' if p.startswith('/documentos') }}">Documentos</a>
-        <a href="/conhecimento" class="{{ 'on' if p.startswith('/conhecimento') }}">Conhecimento</a>
-        <a href="/config" class="{{ 'on' if p.startswith('/config') }}">Ajustes</a>
-      </nav>
-      <div class="linha l3">{% block barra %}<span class="titulo-pag">{{ self.title() }}</span>{% endblock %}</div>
+<div class="app">
+  <nav class="lado" aria-label="Menu">
+    <a class="marca" href="/" aria-label="Início">
+      <span class="logo">LK</span>
+      <span class="marca-txt"><b>Radar</b><span>LK Infortech · CE</span></span>
+    </a>
+    <div class="menu">
+      <a href="/" class="{{ 'on' if p == '/' or p.startswith('/compra') or p.startswith('/servicos') }}">Radar</a>
+      <a href="/acompanhamento" class="{{ 'on' if p.startswith('/acompanhamento') }}">Acompanhando</a>
+      <a href="/raiox" class="{{ 'on' if p.startswith('/raiox') }}">Raio-X</a>
+      <a href="/catalogo" class="{{ 'on' if p.startswith('/catalogo') }}">Catálogo</a>
+      <a href="/fornecedores" class="{{ 'on' if p.startswith('/fornecedores') or p.startswith('/tabelas') }}">Fornecedores</a>
+      <a href="/documentos" class="{{ 'on' if p.startswith('/documentos') }}">Documentos</a>
+      <a href="/conhecimento" class="{{ 'on' if p.startswith('/conhecimento') }}">Conhecimento</a>
+      <a href="/config" class="{{ 'on' if p.startswith('/config') }}">Ajustes</a>
     </div>
+    {% if self.status().strip() %}<div class="lado-status">{% block status %}{% endblock %}</div>{% endif %}
+  </nav>
+
+  <div class="conteudo">
+    <header class="topo">
+      {% block topo %}<h1>{{ self.title() }}</h1>{% endblock %}
+    </header>
+    {% if self.barra().strip() %}<div class="barra-filtros">{% block barra %}{% endblock %}</div>{% endif %}
+    <main>
+      {% block body %}{% endblock %}
+    </main>
   </div>
-</header>
-<main>
-  <div class="quadro">
-  {% block body %}{% endblock %}
-  </div>
-</main>
+</div>
 </body>
 </html>

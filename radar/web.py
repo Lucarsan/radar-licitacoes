@@ -13,7 +13,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, julgamento, match, oportunidade, pncp, tabelas
+from . import db, documentos, julgamento, match, oportunidade, pncp, servicos, tabelas
 from .fmt import brl, dt, falta, num, pct
 
 AQUI = Path(__file__).resolve().parent
@@ -196,14 +196,106 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
         for r in conn.execute(ITEM_SQL + f" WHERE m.compra_id = ANY(%(ids)s) {filtro} ORDER BY m.lucro_ref DESC NULLS LAST",
                               dict(mm=mm, ids=ids)).fetchall():
             lista.setdefault(r[0], []).append(dict(zip(ITEM_COLS, r)))
-    ult = conn.execute("SELECT fim, novas, erro FROM coletas WHERE fim IS NOT NULL ORDER BY id DESC LIMIT 1").fetchone()
-    abertas = conn.execute("SELECT count(*) FROM compras WHERE encerramento > %s", (agora,)).fetchone()[0]
-    ultima = ult[0].astimezone(db.TZ).replace(tzinfo=None) if ult else None
+    ultima, abertas = _ultima_busca(conn, agora)
+    semana = sum(1 for o in ops if (o["encerramento"] - agora).total_seconds() < 7 * 86400)
+    n_serv = len(_servicos(conn, cfg, agora, _cats_salvas(req)))
     resp = render(req, "radar.html", ops=ops, lista=lista, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
                   itens=itens, todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME,
-                  ordem=ordem, ordens=ORDENS, tarefa=TAREFA, sync=req.query_params.get("sync"))
+                  ordem=ordem, ordens=ORDENS, tarefa=TAREFA, sync=req.query_params.get("sync"), semana=semana,
+                  n_serv=n_serv)
     if qp:
         resp.set_cookie("filtros", urlencode(qp), max_age=60 * 60 * 24 * 180, samesite="lax")
+    return resp
+
+
+def _ultima_busca(conn, agora):
+    ult = conn.execute("SELECT fim, novas, erro FROM coletas WHERE fim IS NOT NULL ORDER BY id DESC LIMIT 1").fetchone()
+    abertas = conn.execute("SELECT count(*) FROM compras WHERE encerramento > %s", (agora,)).fetchone()[0]
+    return (ult[0].astimezone(db.TZ).replace(tzinfo=None) if ult else None), abertas
+
+
+# ------------------------------------------------------------------ serviços
+_CLASSE = {}  # (id, atualizado_pncp) -> categorias; a classificação só muda quando o edital muda
+
+
+def _cats_salvas(req):
+    v = req.cookies.get("servicos")
+    if not v:
+        return []
+    from urllib.parse import unquote
+    return [c for c in unquote(v).split("|") if c in servicos.CATEGORIAS]
+
+
+def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
+    """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias."""
+    mods = {"dispensa": [8], "pregao": [6, 7]}.get(tipo) or cfg.get("modalidades") or [8, 6, 7]
+    rows = conn.execute("""
+        SELECT c.id, c.atualizado_pncp, c.objeto,
+               (SELECT left(string_agg(ci.descricao, ' | ' ORDER BY ci.numero), 4000) FROM compra_itens ci
+                WHERE ci.compra_id = c.id) itens,
+               c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
+               c.plataforma, c.cnpj, c.ano, c.seq, c.valor_estimado, c.srp, a.fase
+        FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
+        WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.modalidade_id = ANY(%(mods)s)
+          AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)""",
+        dict(agora=agora, mods=mods, q=q, ql=f"%{q}%")).fetchall()
+    dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
+    raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
+    alvo = set(cats)
+    out = []
+    for r in rows:
+        chave = (r[0], r[1])
+        if chave not in _CLASSE:
+            _CLASSE[chave] = servicos.classificar(r[2], r[3])
+        cs = _CLASSE[chave]
+        if not cs or (alvo and not alvo & set(cs)):
+            continue
+        o = dict(zip(["id", "objeto", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento",
+                      "link", "plataforma", "cnpj", "ano", "seq", "valor", "srp", "fase"], (r[0], r[2]) + tuple(r[4:])))
+        o["km"] = dist.get(o["ibge"])
+        if raio_km and o["km"] is not None and o["km"] > raio_km:
+            continue
+        o["categorias"] = [c for c in cs if not alvo or c in alvo] + [c for c in cs if alvo and c not in alvo]
+        out.append(o)
+    return out
+
+
+ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("perto", "Mais próximas primeiro")]
+
+
+@app.get("/servicos", response_class=HTMLResponse)
+def servicos_lista(req: Request, q: str = "", raio: str = "", tipo: str = "", ordem: str = "prazo", aberto: int = 0,
+                   u=Depends(usuario), conn=Depends(conexao)):
+    from urllib.parse import quote
+    cfg = db.cfg(conn)
+    agora = db.agora()
+    if "cat" in req.query_params or req.query_params.get("filtrar"):
+        cats = [c for c in req.query_params.getlist("cat") if c in servicos.CATEGORIAS]
+    else:
+        cats = _cats_salvas(req)
+    todas_serv = _servicos(conn, cfg, agora, [], q=q, raio=raio, tipo=tipo)
+    alvo = set(cats)
+    lista = []
+    for o in todas_serv:
+        if alvo and not alvo & set(o["categorias"]):
+            continue
+        lista.append(dict(o, categorias=[c for c in o["categorias"] if not alvo or c in alvo]
+                          + [c for c in o["categorias"] if alvo and c not in alvo]))
+    chave = {"valor": lambda o: -(float(o["valor"] or 0)),
+             "perto": lambda o: o["km"] if o["km"] is not None else 9999}.get(ordem) or (lambda o: o["encerramento"])
+    lista.sort(key=chave)
+    contagem = {}
+    for o in todas_serv:
+        for c in o["categorias"]:
+            contagem[c] = contagem.get(c, 0) + 1
+    ultima, abertas = _ultima_busca(conn, agora)
+    resp = render(req, "servicos.html", lista=lista[:300], total=len(lista), cats=cats, grupos=servicos.GRUPOS,
+                  contagem=contagem, q=q, raio=raio, tipo=tipo, ordem=ordem, ordens=ORDENS_SERV, cfg=cfg, agora=agora,
+                  ultima=ultima, abertas=abertas, fase_nome=FASE_NOME, aberto=aberto, tarefa=TAREFA, sync=req.query_params.get("sync"),
+                  semana=sum(1 for o in lista if (o["encerramento"] - agora).total_seconds() < 7 * 86400),
+                  valor_total=sum(float(o["valor"] or 0) for o in lista))
+    if "cat" in req.query_params or req.query_params.get("filtrar"):
+        resp.set_cookie("servicos", quote("|".join(cats)), max_age=60 * 60 * 24 * 365, samesite="lax")
     return resp
 
 
@@ -894,8 +986,9 @@ def _disparar(o_que="licitacoes", dias=None):
 @app.post("/atualizar")
 def atualizar(req: Request, o_que: str = Form("licitacoes"), dias: str = Form(""), voltar: str = Form(""), u=Depends(usuario)):
     ok = _disparar(o_que, int(dias) if dias.strip().isdigit() else None)
-    if voltar == "radar":
-        return RedirectResponse("/?sync=" + ("1" if ok else "ocupado"), status_code=303)
+    if voltar in ("radar", "servicos"):
+        base = "/servicos?" if voltar == "servicos" else "/?"
+        return RedirectResponse(base + "sync=" + ("1" if ok else "ocupado"), status_code=303)
     return RedirectResponse("/config?tarefa=" + ("1" if ok else "ocupado") + "#robo", status_code=303)
 
 
