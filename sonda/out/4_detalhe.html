@@ -1,2 +1,415 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<html xmlns="http://www.w3.org/1999/xhtml"><head><meta name="Ajax-Response" content="redirect" /><meta name="Location" content="/licita-web/paginas/licita/Licitacao.seam?cid=5494" /></head></html>
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd" >
+<html xmlns="http://www.w3.org/1999/xhtml">
+      
+<head>  
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Cache-Control" content="no-cache,no-store,private,must-revalidate,max-stale=0,post-check=0,pre-check=0" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Expires" content="0" />
+    <title>S2GPR - Sistema de Gest&atilde;o Governamental por Resultados</title>
+    <script src="/licita-web/a4j/g/3_3_3.Final/org/ajax4jsf/framework.pack.js" type="text/javascript"></script><script src="/licita-web/a4j/g/3_3_3.Final/org/richfaces/ui.pack.js" type="text/javascript"></script><link class="component" href="/licita-web/a4j/s/3_3_3.Finalorg/richfaces/renderkit/html/css/basic_classes.xcss/DATB/eAE70O!5NXT5DGkAFQQEPQ__" rel="stylesheet" type="text/css" /><link class="component" href="/licita-web/a4j/s/3_3_3.Finalorg/richfaces/renderkit/html/css/extended_classes.xcss/DATB/eAE70O!5NXT5DGkAFQQEPQ__" media="rich-extended-skinning" rel="stylesheet" type="text/css" /><link class="component" href="/licita-web/a4j/s/3_3_3.Final/org/richfaces/skin.xcss/DATB/eAE70O!5NXT5DGkAFQQEPQ__" rel="stylesheet" type="text/css" /><script id="org.ajax4jsf.queue_script" type="text/javascript">if (typeof A4J != 'undefined') { if (A4J.AJAX) { with (A4J.AJAX) {if (!EventQueue.getQueue('formularioDeCrud')) { EventQueue.addQueue(new EventQueue('formularioDeCrud',null,{'ignoreDupResponses':true} )) };if (!EventQueue.getQueue('mensageriaForm')) { EventQueue.addQueue(new EventQueue('mensageriaForm',null,{'ignoreDupResponses':true} )) };if (!EventQueue.getQueue('j_id448')) { EventQueue.addQueue(new EventQueue('j_id448',null,{'ignoreDupResponses':true} )) };if (!EventQueue.getQueue('org.richfaces.queue.global')) { EventQueue.addQueue(new EventQueue('org.richfaces.queue.global',null,null)) };}}};</script><script type="text/javascript">window.RICH_FACES_EXTENDED_SKINNING_ON=true;</script><link href="/licita-web/css/sistema.css" rel="stylesheet" type="text/css" media="screen" />
+    <link href="/licita-web/padrao-web/css/mensageria.css" rel="stylesheet" type="text/css" media="screen" />
+	<!--[if IE 7]>
+		<body class="ie7">
+	<![endif]-->
+	<!--[if IE 8]>
+		<body class="ie8">
+	<![endif]-->
+	<link href="/licita-web/css/print.css" rel="stylesheet" type="text/css" media="print" />
+	<script type="text/javascript" src="/licita-web/padrao-web/js/jquery.maskedinput-1.2.2.js"></script>
+	<script type="text/javascript" src="/licita-web/padrao-web/js/jquery.maskMoney.js"></script>
+	<script type="text/javascript" src="/licita-web/padrao-web/js/jquery.s2gpr.limitar-1.0.js"></script>
+    <script type="text/javascript" src="/licita-web/padrao-web/js/linha.js"></script>
+    <script type="text/javascript" src="/licita-web/js/sistema.js"></script>
+	<link rel="icon" href="/licita-web/padrao-web/imagens/favicon.ico" type="image/x-icon" />
+		<link href="../../css/licitacao.css" rel="stylesheet" type="text/css" media="screen" />
+
+</head>
+
+<body onload="history.go(+1)">
+    <!-- HotKey para debug do Facelet: CTRL + SHIFT + V abre uma janela com a árvore de componentes JSF --><script language="javascript" type="text/javascript">
+//<![CDATA[
+function faceletsDebug(URL) { day = new Date(); id = day.getTime(); eval("page" + id + " = window.open(URL, '" + id + "', 'toolbar=0,scrollbars=1,location=0,statusbar=0,menubar=0,resizable=1,width=800,height=600,left = 240,top = 212');"); };var faceletsOrigKeyup = document.onkeyup; document.onkeyup = function(e) { if (window.event) e = window.event; if (String.fromCharCode(e.keyCode) == 'V' & e.shiftKey & e.ctrlKey) faceletsDebug('/licita-web/paginas/licita/Licitacao.seam?facelets.ui.DebugOutput=1794507405581'); else if (faceletsOrigKeyup) faceletsOrigKeyup(e); };
+//]]>
+</script>
+
+	
+	<div id="wrap">
+		<div id="header">
+			<div id="topo">
+				<div id="topoEsq"></div>
+				<div id="topoCentro"><a href="/licita-web/padrao-web/paginas/abertura.seam?cid=5007" id="j_id6" title="Retornar para In&iacute;cio do S2GPR"><img src="/licita-web/padrao-web/imagens/logo_s2gpr_branco.png" /></a> | <a href="/licita-web/padrao-web/paginas/abertura.seam?cid=5007" id="j_id9" title="Retornar para In&iacute;cio do S2GPR">Sistema de Gest&atilde;o Governamental por Resultado</a>
+				</div>
+				<div id="topoDir"></div>
+			</div>
+	
+			<div id="status"><span id="_viewRoot:status"><span id="_viewRoot:status.start" style="display: none"><div id="j_id13" class="processando"><div id="j_id14" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="j_id16" class="clear_block"></div>Processando</div><div id="j_id18" class="processandoTransparente"></div></div></span><span id="_viewRoot:status.stop"></span></span>	
+			</div>
+		</div>
+    
+		<div class="sistema clearfix"><?xml version="1.0" encoding="ISO-8859-1"?>
+<div id="j_id21"><div id="j_id22" class="identificaSistema"><img src="../../padrao-web/imagens/icones/icon_corporativo.png" alt="Licita Web" title="Licita Web" class="iconeSistema" /><span class="nomeSistema">Licitaweb</span></div><div id="j_id25" class="logout"><img src="/licita-web/padrao-web/imagens/icones/sair.png" /><a href="/licita-web/" id="j_id27">Entrar</a></div><div id="j_id29" class="cabecalho"><div id="j_id30" class="clear_block"></div><div id="j_id32" class="clear_block"></div><div id="j_id34" class="clear_block"></div><div id="j_id36" class="clear_block"></div></div><div id="cabecalhoInfoSystem" class="cabecalho"><span style="font-style: italic; color: red; font-size: 12px; font-weight: bold;"></span><div id="j_id38" class="clear_block"></div><span id="lotacao" class="lotacao"></span><div id="j_id40" class="clear_block"></div></div></div>
+			
+			<div class="mainMenu">
+<form id="menu" name="menu" method="post" action="/licita-web/paginas/licita/Licitacao.seam" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="menu" value="menu" />
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" />
+</form>
+			</div>
+			
+			<div class="conteudoCentral">
+				
+				<div class="breadcrumb">Publica&ccedil;&otilde;es &raquo; Gerenciar Publica&ccedil;&otilde;es &raquo; Publica&ccedil;&atilde;o
+				</div>
+					
+				<div class="titulo">
+		<h1>Visualizar
+		</h1>
+		<div class="clear_block"></div>
+				</div>
+				
+				<div class="mensagem"><span id="j_id98"><div id="modalPanelDeErrorModal" style="display: none;"><input autocomplete="off" id="modalPanelDeErrorModalOpenedState" name="modalPanelDeErrorModalOpenedState" type="hidden" /><div class="rich-modalpanel " id="modalPanelDeErrorModalContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="modalPanelDeErrorModalDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="modalPanelDeErrorModalFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="modalPanelDeErrorModalCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="modalPanelDeErrorModalShadowDiv"></div><div class=" rich-mpnl-content" id="modalPanelDeErrorModalContentDiv"><div class="rich-mpnl-text rich-mpnl-controls "><span id="j_id101"><img id="hideLinkDeErrorModal" src="/licita-web/padrao-web/imagens/icones/fechar_small.png" onclick="A4J.AJAX.Submit(null,event,{'similarityGroupingId':'j_id102','parameters':{'j_id102':'j_id102'} ,'actionUrl':'/licita\x2Dweb/paginas/licita/Licitacao.seam'} )" /><script type="text/javascript">Richfaces.componentControl.attachAvailable('#hideLinkDeErrorModal','onclick','#modalPanelDeErrorModal','hide')</script></span></div><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="modalPanelDeErrorModalContentTable" style="width: 1px;height: 1px;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="modalPanelDeErrorModalHeader" style="white-space: nowrap;">Mensagem(ns)</div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><div id="j_id104" style="width: 450px;"><dl id="globalMessages2" class="rich-messages" style="display: none; "><dt></dt></dl></div></td></tr></table></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="modalPanelDeErrorModalCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="modalPanelDeErrorModalLastHref"></button></div><script type="text/javascript">new ModalPanel('modalPanelDeErrorModal',
+				{
+					width: -1,
+					height: -1,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: false,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: '',onbeforehide: '',
+					domElementAttachment: "",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: true,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div></span>
+				</div>
+					
+				<div class="clear_block"></div>
+					
+				<div class="corpo"><form id="formularioDeCrud" name="formularioDeCrud" method="post" action="/licita-web/paginas/licita/Licitacao.seam"><span id="formularioDeCrud:panelDePesquisa"><span id="formularioDeCrud:j_id107:status"><span id="formularioDeCrud:j_id107:status.start" style="display: none"><div id="formularioDeCrud:j_id109" class="processando"><div id="formularioDeCrud:j_id110" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="formularioDeCrud:j_id112" class="clear_block"></div>Processando</div><div id="formularioDeCrud:j_id114" class="processandoTransparente"></div></div></span><span id="formularioDeCrud:j_id107:status.stop"></span></span></span><span id="formularioDeCrud:panelDeEdicao"></span><span id="formularioDeCrud:panelDeVisualizacao">
+
+		<fieldset id="responsavelCotacaoFieldset"><div id="formularioDeCrud:promotorCotacaoDecoration">
+
+    <div class="prop">
+        <div class="name">Promotor da Licita&ccedil;&atilde;o
+        </div>
+        <div class="value"><span class="visual_promotor_cotacao_coep">EEFM PROFESSORA BALBINA JUC&Aacute; DE ALBUQUERQUE</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:gestorComprasDecoration">
+
+    <div class="prop">
+        <div class="name">Gestor de Compras
+        </div>
+        <div class="value"><span class="visual_gestor_compras_coep">MARCELO HENRIQUE ARAUJO DE SOUSA</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div>
+
+		</fieldset><div id="formularioDeCrud:j_id129" class="clear_block"></div><div id="formularioDeCrud:numeroCoepDecoration">
+
+    <div class="prop">
+        <div class="name">N&ordm; da Publica&ccedil;&atilde;o
+        </div>
+        <div class="value"><span class="visual_numero_coep">2026/35695</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:numeroViprocDecoration">
+
+    <div class="prop">
+        <div class="name">N&ordm; Processo:
+        </div>
+        <div class="value"><span class="visual_numero_viproc_coep">22001154724202642</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:numeroTermoParticipacaoDecoration">
+
+    <div class="prop">
+        <div class="name">N&ordm; do Edital:
+        </div>
+        <div class="value"><span class="visual_termo_participacao_coep">20260028</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:moedaDecoration">
+
+    <div class="prop">
+        <div class="name">Moeda:
+        </div>
+        <div class="value"><span class="visual_moeda_coep">Real</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:statusDecoration">
+
+    <div class="prop">
+        <div class="name">Status da Cota&ccedil;&atilde;o
+        </div>
+        <div class="value"><span class="visual_status_coep">Recebendo propostas</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:idPncpDecoration">
+
+    <div class="prop">
+        <div class="name">Id Contrata&ccedil;&atilde;o PNCP
+        </div>
+        <div class="value"><div id="formularioDeCrud:idPncpDecoration:j_id163" class="visual_id_pncp">
+				<a id="link" style="display: flex; justify-content: space-between;" href="https://pncp.gov.br/app/editais?status=todos&amp;pagina=1&amp;q=07954480000179-1-027145/2026" target="_blank">07954480000179-1-027145/2026<img src="/licita-web/padrao-web/imagens/icones/lupa.png" class="lupa" />
+				</a></div>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:j_id172" class="clear_block"></div>
+
+		<fieldset id="tipoAquisicaoFieldset" style="margin-top: 10px; float: left;"><img alt="" class="rich-spacer " height="5px" id="formularioDeCrud:j_id174" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><div id="formularioDeCrud:naturezaAquisicaoDecoration">
+
+    <div class="prop">
+        <div class="name">Natureza da Aquisi&ccedil;&atilde;o:
+        </div>
+        <div class="value"><span class="visual_natureza_aquisicao_coep">OBRAS E INSTALA&Ccedil;&Otilde;ES</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:j_id181" class="clear_block"></div><div id="formularioDeCrud:tipoAquisicaoDecoration">
+
+    <div class="prop">
+        <div class="name">Tipo de Aquisi&ccedil;&atilde;o:
+        </div>
+        <div class="value"><span class="visual_tipo_aquisicao_coep">IN&Iacute;CIO, PROSSEGUIMENTO E CONCLUS&Atilde;O DE OBRAS</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div>
+
+		</fieldset>
+
+		<fieldset id="datasFieldset" style="float: right;"><div id="formularioDeCrud:inicioAcolhimentoDecoration">
+
+    <div class="prop">
+        <div class="name">Acolhimento:
+        </div>
+        <div class="value"><span class="visual_inicio_acolhimento_propostas_coep">10/11/2026 16:00</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:j_id195" class="clear_block"></div><div id="formularioDeCrud:fimAcolhimentoDecoration">
+
+    <div class="prop">
+        <div class="name">Abertura:
+        </div>
+        <div class="value"><span class="visual_fim_acolhimento_propostas_coep">13/11/2026 17:00</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div>
+
+		</fieldset><div id="formularioDeCrud:j_id203" class="clear_block"></div><div id="formularioDeCrud:objetoCotacaoDecoration">
+
+    <div class="prop">
+        <div class="name">Objeto da Contrata&ccedil;&atilde;o
+        </div>
+        <div class="value"><div id="formularioDeCrud:objetoCotacaoDecoration:j_id207" class="visual_objeto_cotacao_coep"><span id="formularioDeCrud:objetoCotacaoDecoration:objetoCoep">REFORMA DE AMBIENTE PARA ESTACIONAMENTO</span></div>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="formularioDeCrud:j_id210" class="clear_block"></div><div id="formularioDeCrud:j_id211" class="clear_block"></div>
+
+		<fieldset id="documentosTermoPartFieldset">
+			<legend><span style="margin-left:3px; margin-right:3px;">Documentos do Edital</span>
+			</legend><div id="formularioDeCrud:docTermoParticipacao" class="tabelas"><table class="rich-table " id="formularioDeCrud:docTermoListAction" border="0" cellpadding="0" cellspacing="0" width="100%"><colgroup span="2"></colgroup><thead class="rich-table-thead"><tr class="rich-table-subheader "><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:docTermoListAction:j_id215header"><div id="formularioDeCrud:docTermoListAction:j_id215header:sortDiv"></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:docTermoListAction:j_id219header"><div id="formularioDeCrud:docTermoListAction:j_id219header:sortDiv">Nome do Documento</div></th></tr></thead><tbody id="formularioDeCrud:docTermoListAction:tb"><tr class="rich-table-row rich-table-firstrow "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:0:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:0:j_id218','parameters':{'ajaxSingle':'formularioDeCrud:docTermoListAction:0:j_id215','formularioDeCrud:docTermoListAction:0:j_id218':'formularioDeCrud:docTermoListAction:0:j_id218'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:0:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:0:j_id219"><span id="formularioDeCrud:docTermoListAction:0:docTermo">TermoDeParticipacao_20260028.pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:1:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:1:j_id218','parameters':{'formularioDeCrud:docTermoListAction:1:j_id218':'formularioDeCrud:docTermoListAction:1:j_id218','ajaxSingle':'formularioDeCrud:docTermoListAction:1:j_id215'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:1:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:1:j_id219"><span id="formularioDeCrud:docTermoListAction:1:docTermo">01-ORCAMENTO (2).pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:2:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:2:j_id218','parameters':{'ajaxSingle':'formularioDeCrud:docTermoListAction:2:j_id215','formularioDeCrud:docTermoListAction:2:j_id218':'formularioDeCrud:docTermoListAction:2:j_id218'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:2:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:2:j_id219"><span id="formularioDeCrud:docTermoListAction:2:docTermo">05-CRONOGRAMA.pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:3:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:3:j_id218','parameters':{'ajaxSingle':'formularioDeCrud:docTermoListAction:3:j_id215','formularioDeCrud:docTermoListAction:3:j_id218':'formularioDeCrud:docTermoListAction:3:j_id218'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:3:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:3:j_id219"><span id="formularioDeCrud:docTermoListAction:3:docTermo">02-MEMORIA_DE_CALCULO.pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:4:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:4:j_id218','parameters':{'ajaxSingle':'formularioDeCrud:docTermoListAction:4:j_id215','formularioDeCrud:docTermoListAction:4:j_id218':'formularioDeCrud:docTermoListAction:4:j_id218'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:4:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:4:j_id219"><span id="formularioDeCrud:docTermoListAction:4:docTermo">03-MEMORIAL_DESCRITIVO.pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:5:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:5:j_id218','parameters':{'formularioDeCrud:docTermoListAction:5:j_id218':'formularioDeCrud:docTermoListAction:5:j_id218','ajaxSingle':'formularioDeCrud:docTermoListAction:5:j_id215'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:5:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:5:j_id219"><span id="formularioDeCrud:docTermoListAction:5:docTermo">07-BDI.pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:6:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:6:j_id218','parameters':{'ajaxSingle':'formularioDeCrud:docTermoListAction:6:j_id215','formularioDeCrud:docTermoListAction:6:j_id218':'formularioDeCrud:docTermoListAction:6:j_id218'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:6:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:6:j_id219"><span id="formularioDeCrud:docTermoListAction:6:docTermo">12.TERMO_DE_REFERENCIA_DE_ENGENHARIA_-_COTACAO_ELETRONICA-.pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:7:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:7:j_id218','parameters':{'formularioDeCrud:docTermoListAction:7:j_id218':'formularioDeCrud:docTermoListAction:7:j_id218','ajaxSingle':'formularioDeCrud:docTermoListAction:7:j_id215'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:7:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:7:j_id219"><span id="formularioDeCrud:docTermoListAction:7:docTermo">04-PROJETO.pdf</span></td></tr><tr class="rich-table-row "><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:8:j_id215" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:docTermoListAction:8:j_id218','parameters':{'ajaxSingle':'formularioDeCrud:docTermoListAction:8:j_id215','formularioDeCrud:docTermoListAction:8:j_id218':'formularioDeCrud:docTermoListAction:8:j_id218'} ,'eventsQueue':'myQueque'} )"><span id="formularioDeCrud:docTermoListAction:8:panelDeCheckSingle"><img src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:docTermoListAction:8:j_id219"><span id="formularioDeCrud:docTermoListAction:8:docTermo">06-COMPOSICOES.pdf</span></td></tr></tbody></table><div id="formularioDeCrud:grupoButtonsInf" class="actionButtons"></div></div>
+
+		</fieldset><div id="formularioDeCrud:j_id222" class="clear_block"></div><img alt="" class="rich-spacer " height="15" id="formularioDeCrud:j_id223" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><div class="rich-stglpanel " id="formularioDeCrud:enderecosInformados"><script type="text/javascript">SimpleTogglePanelManager.add(new SimpleTogglePanel("formularioDeCrud:enderecosInformados", 
+            													"true",{onexpand: '',oncollapse: ''}
+            													
+            							 ));</script><div class="rich-stglpanel-header " id="formularioDeCrud:enderecosInformados_header" onclick="SimpleTogglePanelManager.toggleOnClient(event,'formularioDeCrud:enderecosInformados');"><div class="rich-stglpanel-marker"><div class="rich-stglpnl-marker" id="formularioDeCrud:enderecosInformados_switch_on">&#171;</div><div class="rich-stglpnl-marker" id="formularioDeCrud:enderecosInformados_switch_off" style="display: none">&#187;</div></div>Endere&ccedil;os&#160;</div><div style="display: none;"><input autocomplete="off" id="formularioDeCrud:enderecosInformados_input" name="formularioDeCrud:enderecosInformados" type="hidden" value="true" /></div><div class="rich-stglpanel-body " id="formularioDeCrud:enderecosInformados_body"><span id="formularioDeCrud:j_id224:status"><span id="formularioDeCrud:j_id224:status.start" style="display: none"><div id="formularioDeCrud:j_id226" class="processando"><div id="formularioDeCrud:j_id227" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="formularioDeCrud:j_id229" class="clear_block"></div>Processando</div><div id="formularioDeCrud:j_id231" class="processandoTransparente"></div></div></span><span id="formularioDeCrud:j_id224:status.stop"></span></span><table class="rich-table " id="formularioDeCrud:enderecoDataTable" border="0" cellpadding="0" cellspacing="0" width="930px"><colgroup span="8"><col width="5%" /><col width="35%" /><col width="8%" /><col width="23%" /><col width="11%" /><col width="17%" /><col width="5%" /><col width="6%" /></colgroup><thead class="rich-table-thead"><tr class="rich-table-subheader "><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id232header"><div id="formularioDeCrud:enderecoDataTable:j_id232header:sortDiv">Tipo</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id236header"><div id="formularioDeCrud:enderecoDataTable:j_id236header:sortDiv">Logradouro</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id239header"><div id="formularioDeCrud:enderecoDataTable:j_id239header:sortDiv">N&uacute;mero</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id242header"><div id="formularioDeCrud:enderecoDataTable:j_id242header:sortDiv">Bairro</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id245header"><div id="formularioDeCrud:enderecoDataTable:j_id245header:sortDiv">CEP</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id248header"><div id="formularioDeCrud:enderecoDataTable:j_id248header:sortDiv">Munic&iacute;pio</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id251header"><div id="formularioDeCrud:enderecoDataTable:j_id251header:sortDiv">Microrregi&atilde;o de Entrega</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:enderecoDataTable:j_id254header"><div id="formularioDeCrud:enderecoDataTable:j_id254header:sortDiv">Principal</div></th></tr></thead><tbody id="formularioDeCrud:enderecoDataTable:tb"><tr class="rich-table-row rich-table-firstrow linhaImpar"><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id232">ENTREGA/ENTREGA</td><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id236">Avenida Major Assis</td><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id239">346</td><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id242">Jardim Iracema</td><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id245">60.340-065</td><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id248">Fortaleza</td><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id251">Fortaleza</td><td class="rich-table-cell " id="formularioDeCrud:enderecoDataTable:0:j_id254">SIM</td></tr></tbody></table></div></div><div id="formularioDeCrud:j_id257" class="clear_block"></div><div class="rich-stglpanel " id="formularioDeCrud:meiosContatosInformados"><script type="text/javascript">SimpleTogglePanelManager.add(new SimpleTogglePanel("formularioDeCrud:meiosContatosInformados", 
+            													"true",{onexpand: '',oncollapse: ''}
+            													
+            							 ));</script><div class="rich-stglpanel-header " id="formularioDeCrud:meiosContatosInformados_header" onclick="SimpleTogglePanelManager.toggleOnClient(event,'formularioDeCrud:meiosContatosInformados');"><div class="rich-stglpanel-marker"><div class="rich-stglpnl-marker" id="formularioDeCrud:meiosContatosInformados_switch_on">&#171;</div><div class="rich-stglpnl-marker" id="formularioDeCrud:meiosContatosInformados_switch_off" style="display: none">&#187;</div></div>Meios de Contato&#160;</div><div style="display: none;"><input autocomplete="off" id="formularioDeCrud:meiosContatosInformados_input" name="formularioDeCrud:meiosContatosInformados" type="hidden" value="true" /></div><div class="rich-stglpanel-body " id="formularioDeCrud:meiosContatosInformados_body"><span id="formularioDeCrud:j_id258:status"><span id="formularioDeCrud:j_id258:status.start" style="display: none"><div id="formularioDeCrud:j_id260" class="processando"><div id="formularioDeCrud:j_id261" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="formularioDeCrud:j_id263" class="clear_block"></div>Processando</div><div id="formularioDeCrud:j_id265" class="processandoTransparente"></div></div></span><span id="formularioDeCrud:j_id258:status.stop"></span></span><table class="rich-table " id="formularioDeCrud:meioContatoDataTable" border="0" cellpadding="0" cellspacing="0" width="930px"><colgroup span="5"><col width="5%" /><col width="10%" /><col width="10%" /><col width="20%" /><col width="40%" /></colgroup><thead class="rich-table-thead"><tr class="rich-table-subheader "><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:meioContatoDataTable:j_id266header"><div id="formularioDeCrud:meioContatoDataTable:j_id266header:sortDiv">Principal</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:meioContatoDataTable:j_id269header"><div id="formularioDeCrud:meioContatoDataTable:j_id269header:sortDiv">Tipo</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:meioContatoDataTable:j_id272header"><div id="formularioDeCrud:meioContatoDataTable:j_id272header:sortDiv">Valor</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:meioContatoDataTable:j_id276header"><div id="formularioDeCrud:meioContatoDataTable:j_id276header:sortDiv">Complemento</div></th><th class="rich-table-subheadercell  tituloColuna" scope="col" id="formularioDeCrud:meioContatoDataTable:j_id279header"><div id="formularioDeCrud:meioContatoDataTable:j_id279header:sortDiv">Endere&ccedil;o</div></th></tr></thead><tbody id="formularioDeCrud:meioContatoDataTable:tb"><tr class="rich-table-row rich-table-firstrow linhaImpar"><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:0:j_id266">SIM</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:0:j_id269">Telefone Fixo</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:0:j_id272">8531012697</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:0:j_id276">ESCOLA</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:0:j_id279">Avenida              Major Assis,              N&ordm; 346 </td></tr><tr class="rich-table-row  linhaPar"><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:1:j_id266">SIM</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:1:j_id269">Telefone M&oacute;vel</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:1:j_id272">85988326188</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:1:j_id276">DIRETOR</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:1:j_id279">Avenida              Major Assis,              N&ordm; 346 </td></tr><tr class="rich-table-row linhaImpar"><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:2:j_id266">SIM</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:2:j_id269">Email</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:2:j_id272">BJUCA@ESCOLA.CE.GOV.BR</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:2:j_id276">ESCOLA</td><td class="rich-table-cell " id="formularioDeCrud:meioContatoDataTable:2:j_id279">Avenida              Major Assis,              N&ordm; 346 </td></tr></tbody></table></div></div><img alt="" class="rich-spacer " height="20" id="formularioDeCrud:j_id282" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><div id="formularioDeCrud:j_id283" class="titulo">
+			<h1>Grupos de itens</h1></div>
+		<div class="clear_block"></div><img alt="" class="rich-spacer " height="5" id="formularioDeCrud:j_id286" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><span id="formularioDeCrud:panelDeResultadoDaPesquisaGrupos"><div id="formularioDeCrud:j_id287" class="resultadoPesquisa">Nenhum registro encontrado.</div></span><div id="formularioDeCrud:j_id363" class="titulo">
+			<h1>Itens</h1></div>
+		<div class="clear_block"></div><img alt="" class="rich-spacer " height="5" id="formularioDeCrud:j_id366" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><span id="formularioDeCrud:panelDeResultadoDaPesquisaItem"><table class="rich-table " id="formularioDeCrud:itemCoEPDataTable" border="0" cellpadding="0" cellspacing="0"><colgroup span="6"><col width="5%" /><col width=" 69%" /><col width=" 7%" /><col width=" 7%" /><col width=" 7%" /></colgroup><thead class="rich-table-thead"><tr class="rich-table-subheader "><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:itemCoEPDataTable:j_id370header"><div id="formularioDeCrud:itemCoEPDataTable:j_id370header:sortDiv"><span class="coluna">Item</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:itemCoEPDataTable:j_id373header"><div id="formularioDeCrud:itemCoEPDataTable:j_id373header:sortDiv"><span class="coluna">Descri&ccedil;&atilde;o do Item</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:itemCoEPDataTable:j_id391header"><div id="formularioDeCrud:itemCoEPDataTable:j_id391header:sortDiv"><span class="coluna">Fornecedor</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:itemCoEPDataTable:j_id395header"><div id="formularioDeCrud:itemCoEPDataTable:j_id395header:sortDiv"><span class="coluna">Qtde.</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:itemCoEPDataTable:j_id404header"><div id="formularioDeCrud:itemCoEPDataTable:j_id404header:sortDiv"><span class="coluna">Melhor Lance</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:itemCoEPDataTable:j_id407header"><div id="formularioDeCrud:itemCoEPDataTable:j_id407header:sortDiv"><span class="coluna">Total Melhor Lance</span></div></th></tr></thead><tbody id="formularioDeCrud:itemCoEPDataTable:tb"><tr class="rich-table-row rich-table-firstrow linhaImpar"><td class="rich-table-cell " id="formularioDeCrud:itemCoEPDataTable:0:j_id370" style="text-align: center;">1</td><td class="rich-table-cell " id="formularioDeCrud:itemCoEPDataTable:0:j_id373">MANUTENCAO E REFORMA PREDIAL - SERVICO DE MANUTENCAO PREDIAL<span class="rich-tool-tip " id="formularioDeCrud:itemCoEPDataTable:0:j_id378" style="z-index:99; "><span id="formularioDeCrud:itemCoEPDataTable:0:j_id378content">MANUTENCAO E REFORMA PREDIAL - SERVICO DE MANUTENCAO PREDIAL</span><span id="formularioDeCrud:itemCoEPDataTable:0:j_id378script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:itemCoEPDataTable:0:j_id378">
+new ToolTip("formularioDeCrud:itemCoEPDataTable:0:j_id378","formularioDeCrud:itemCoEPDataTable:0:j_id373",{'showEvent':'mouseover'} );
+</script></span></span>
+						<div class="clear_block"></div><span style="font-weight:bold"> Und. Forn.: </span><span style="font-weight:bold"> Servi&ccedil;o: </span>SIM<span style="font-weight:bold"> Item c/ marca: </span>N&Atilde;O<span style="font-weight:bold"> Cod. Cat.: </span>30759<span style="font-weight:bold"> Obs: </span>REFORMA DE AMBIENTE PARA ESTACIONAMENTO CONFORME MEMORIAL DESCRITIVO, PROJETO, CRONOGRAMA, COMPOSI&Ccedil;&Otilde;ES, BDI, OR&Ccedil;AMENTO, MEMORIA DE CALCULO </td><td class="rich-table-cell " id="formularioDeCrud:itemCoEPDataTable:0:j_id391"></td><td class="rich-table-cell " id="formularioDeCrud:itemCoEPDataTable:0:j_id395" style="text-align: center;">1,0000</td><td class="rich-table-cell " id="formularioDeCrud:itemCoEPDataTable:0:j_id404" style="text-align: center;">0,0000</td><td class="rich-table-cell " id="formularioDeCrud:itemCoEPDataTable:0:j_id407" style="text-align: center;">0,0000</td></tr></tbody></table></span><div id="formularioDeCrud:j_id410" class="clear_block"></div><img alt="" class="rich-spacer " height="25" id="formularioDeCrud:j_id411" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><input class="sec retornarPesquisa" id="formularioDeCrud:pesquisar" name="formularioDeCrud:pesquisar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:pesquisar','parameters':{'formularioDeCrud:pesquisar':'formularioDeCrud:pesquisar'} } );return false;" value="Retornar para Pesquisa" type="button" /><span class="pipe">|</span><a href="/licita-web/../cotacao-web/paginas/proposta/VisualizarResultadoCoep.seam?coepId=431222" id="formularioDeCrud:j_id413" target="_blank">Visualizar Propostas</a></span><input type="hidden" autocomplete="off" name="formularioDeCrud" value="formularioDeCrud" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="formularioDeCrud:j_idcl" value="" /><input type="hidden" autocomplete="off" name="formularioDeCrud:_link_hidden_" value="" /><script type="text/javascript">function clear_formularioDeCrud() {
+_clearJSFFormParameters('formularioDeCrud','',['formularioDeCrud:j_idcl','formularioDeCrud:_link_hidden_']);
+}
+function clearFormHiddenParams_formularioDeCrud(){clear_formularioDeCrud();}
+function clearFormHiddenParams_formularioDeCrud(){clear_formularioDeCrud();}
+clear_formularioDeCrud();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form><div id="modalPanelDeExclusao" style="display: none;"><input autocomplete="off" id="modalPanelDeExclusaoOpenedState" name="modalPanelDeExclusaoOpenedState" type="hidden" /><div class="rich-modalpanel " id="modalPanelDeExclusaoContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="modalPanelDeExclusaoDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="modalPanelDeExclusaoFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="modalPanelDeExclusaoCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="modalPanelDeExclusaoShadowDiv"></div><div class="rich-mpnl-ovf-hd rich-mpnl-trim rich-mpnl-content" id="modalPanelDeExclusaoContentDiv"><div class="rich-mpnl-text rich-mpnl-controls "><img id="hidelink" src="/licita-web/padrao-web/imagens/icones/fechar_small.png" /><script type="text/javascript">Richfaces.componentControl.attachAvailable('#hidelink','onclick','#modalPanelDeExclusao','hide')</script></div><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="modalPanelDeExclusaoContentTable" style="height: 100%; width: 100%;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="modalPanelDeExclusaoHeader" style="white-space: nowrap;">Opera&ccedil;&atilde;o de Exclus&atilde;o</div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><div id="j_id419" class="actionButtons modalPopup"><form id="formDoModalDeExclusao" name="formDoModalDeExclusao" method="post" class="modalPopup" action="/licita-web/paginas/licita/Licitacao.seam">Voc&ecirc; realmente deseja excluir o item selecionado?<div id="formDoModalDeExclusao:j_id421" class="clear_block"></div><img alt="" class="rich-spacer " height="10" id="formDoModalDeExclusao:j_id422" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><div id="formDoModalDeExclusao:j_id423" class="clear_block"></div><input id="formDoModalDeExclusao:excluir" name="formDoModalDeExclusao:excluir" onclick="A4J.AJAX.Submit('formDoModalDeExclusao',event,{'similarityGroupingId':'formDoModalDeExclusao:excluir','parameters':{'formDoModalDeExclusao:excluir':'formDoModalDeExclusao:excluir'} } );return false;" value="Sim" type="button" /><input class="sec nao" id="formDoModalDeExclusao:j_id424" name="formDoModalDeExclusao:j_id424" onclick="document.getElementById('modalPanelDeExclusao').component.hide();;A4J.AJAX.Submit('formDoModalDeExclusao',event,{'similarityGroupingId':'formDoModalDeExclusao:j_id424','parameters':{'formDoModalDeExclusao:j_id424':'formDoModalDeExclusao:j_id424'} } );return false;" value="N&atilde;o" type="button" /><input type="hidden" autocomplete="off" name="formDoModalDeExclusao" value="formDoModalDeExclusao" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="formDoModalDeExclusao:_link_hidden_" value="" /><input type="hidden" autocomplete="off" name="formDoModalDeExclusao:j_idcl" value="" /><script type="text/javascript">function clear_formDoModalDeExclusao() {
+_clearJSFFormParameters('formDoModalDeExclusao','',['formDoModalDeExclusao:_link_hidden_','formDoModalDeExclusao:j_idcl']);
+}
+function clearFormHiddenParams_formDoModalDeExclusao(){clear_formDoModalDeExclusao();}
+function clearFormHiddenParams_formDoModalDeExclusao(){clear_formDoModalDeExclusao();}
+clear_formDoModalDeExclusao();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></div></td></tr></table></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerN" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerE" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerS" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerW" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerNWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerNEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerNEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerSEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerSEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerSWL" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerSWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="modalPanelDeExclusaoResizerNWL" style="height: 40px; width: 4px;"></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="modalPanelDeExclusaoCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="modalPanelDeExclusaoLastHref"></button></div><script type="text/javascript">new ModalPanel('modalPanelDeExclusao',
+				{
+					width: 350,
+					height: 100,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: true,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: '',onbeforehide: '',
+					domElementAttachment: "",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: false,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div>
+				</div><div id="mensageria" style="display: none;"><input autocomplete="off" id="mensageriaOpenedState" name="mensageriaOpenedState" type="hidden" /><div class="rich-modalpanel " id="mensageriaContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="mensageriaDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="mensageriaFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="mensageriaCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="mensageriaShadowDiv"></div><div class="rich-mpnl-ovf-hd rich-mpnl-trim rich-mpnl-content" id="mensageriaContentDiv"><div class="rich-mpnl-text rich-mpnl-controls "><form id="j_id427" name="j_id427" method="post" action="/licita-web/paginas/licita/Licitacao.seam"><img id="j_id427:hidelink" src="/licita-web/padrao-web/imagens/icones/fechar_small.png" onclick="A4J.AJAX.Submit('j_id427',event,{'oncomplete':function(request,event,data){javascript:Richfaces.hideModalPanel('mensageria')},'similarityGroupingId':'j_id427:j_id429','parameters':{'j_id427:j_id429':'j_id427:j_id429'} } )" /><input type="hidden" autocomplete="off" name="j_id427" value="j_id427" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="j_id427:_link_hidden_" value="" /><input type="hidden" autocomplete="off" name="j_id427:j_idcl" value="" /><script type="text/javascript">function clear_j_id427() {
+_clearJSFFormParameters('j_id427','',['j_id427:_link_hidden_','j_id427:j_idcl']);
+}
+function clearFormHiddenParams_j_id427(){clear_j_id427();}
+function clearFormHiddenParams_j_id427(){clear_j_id427();}
+clear_j_id427();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></div><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="mensageriaContentTable" style="height: 100%; width: 100%;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="mensageriaHeader" style="white-space: nowrap;">Sistema de Mensagens - S2GPR</div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><form id="mensageriaForm" name="mensageriaForm" method="post" action="/licita-web/paginas/licita/Licitacao.seam"><div id="mensageriaForm:j_id431" class="mensagem"><dl id="mensageriaForm:globalMessagesModal" class="rich-messages" style="display: none; "><dt></dt></dl></div><div id="mensageriaForm:j_id432" class="tituloTabela">Mensagens do Sistema para voc&ecirc;:</div><table class="rich-table " id="mensageriaForm:mensageriaTable" border="0" cellpadding="0" cellspacing="0" width="580px"><colgroup span="4"><col width="5%" /><col width=" 80%" /><col width=" 10%" /><col width=" 5%" /></colgroup><thead class="rich-table-thead"><tr class="rich-table-subheader "><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id434header"><div id="mensageriaForm:mensageriaTable:j_id434header:sortDiv"></div></th><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id436header" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'similarityGroupingId':'mensageriaForm:mensageriaTable','parameters':{'fsp':'mensageriaForm:mensageriaTable:j_id436','mensageriaForm:mensageriaTable':'fsp'} } )" style="cursor: pointer;"><div id="mensageriaForm:mensageriaTable:j_id436header:sortDiv"><span class="rich-table-sortable-header">Assunto<img src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.DataTableIconSortNone/DATB/eAFjYGD4!!8!AAYAAv4_" alt="" width="15" height="15" class="rich-sort-icon" /></span></div></th><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id439header" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'similarityGroupingId':'mensageriaForm:mensageriaTable','parameters':{'fsp':'mensageriaForm:mensageriaTable:j_id439','mensageriaForm:mensageriaTable':'fsp'} } )" style="cursor: pointer;"><div id="mensageriaForm:mensageriaTable:j_id439header:sortDiv"><span class="rich-table-sortable-header">Data<img src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.DataTableIconSortDesc/DATB/eAFjYGD4!!8!AAYAAv4_" alt="" width="15" height="15" class="rich-sort-icon" /></span></div></th><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id442header" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'similarityGroupingId':'mensageriaForm:mensageriaTable','parameters':{'fsp':'mensageriaForm:mensageriaTable:j_id442','mensageriaForm:mensageriaTable':'fsp'} } )" style="cursor: pointer;"><div id="mensageriaForm:mensageriaTable:j_id442header:sortDiv"><span class="rich-table-sortable-header">Leitura<img src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.DataTableIconSortAsc/DATB/eAFjYGD4!!8!AAYAAv4_" alt="" width="15" height="15" class="rich-sort-icon" /></span></div></th></tr></thead><tbody id="mensageriaForm:mensageriaTable:tb"></tbody></table><div id="mensageriaForm:j_id444"><input id="mensageriaForm:j_id445" name="mensageriaForm:j_id445" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'oncomplete':function(request,event,data){javascript:Richfaces.showModalPanel('mensageriaView')},'similarityGroupingId':'mensageriaForm:j_id445','parameters':{'mensageriaForm:j_id445':'mensageriaForm:j_id445','ajaxSingle':'mensageriaForm:j_id445'} } );return false;" value="Selecionar" type="button" /></div><input type="hidden" autocomplete="off" name="mensageriaForm" value="mensageriaForm" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="mensageriaForm:_link_hidden_" value="" /><input type="hidden" autocomplete="off" name="mensageriaForm:j_idcl" value="" /><script type="text/javascript">function clear_mensageriaForm() {
+_clearJSFFormParameters('mensageriaForm','',['mensageriaForm:_link_hidden_','mensageriaForm:j_idcl']);
+}
+function clearFormHiddenParams_mensageriaForm(){clear_mensageriaForm();}
+function clearFormHiddenParams_mensageriaForm(){clear_mensageriaForm();}
+clear_mensageriaForm();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></td></tr></table></div><div class="rich-mpnl-resizer" id="mensageriaResizerN" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerE" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerS" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerW" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSWL" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNWL" style="height: 40px; width: 4px;"></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="mensageriaCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="mensageriaLastHref"></button></div><script type="text/javascript">new ModalPanel('mensageria',
+				{
+					width: 600,
+					height: 500,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: true,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: '',onbeforehide: '',
+					domElementAttachment: "parent",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: false,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div><span id="j_id446"><div id="mensageriaView" style="display: none;"><input autocomplete="off" id="mensageriaViewOpenedState" name="mensageriaViewOpenedState" type="hidden" /><div class="rich-modalpanel " id="mensageriaViewContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="mensageriaViewDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="mensageriaViewFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="mensageriaViewCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="mensageriaViewShadowDiv"></div><div class="rich-mpnl-ovf-hd rich-mpnl-trim rich-mpnl-content" id="mensageriaViewContentDiv"><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="mensageriaViewContentTable" style="height: 100%; width: 100%;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="mensageriaViewHeader" style="white-space: nowrap;">Mensagem - S2GPR</div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><form id="j_id448" name="j_id448" method="post" action="/licita-web/paginas/licita/Licitacao.seam"><div id="j_id448:codigo">
+
+    <div class="prop">
+        <div class="name">Mensagem
+        </div>
+        <div class="value"><span class="visual_codigo"></span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="j_id448:sistemaAtuacao">
+
+    <div class="prop">
+        <div class="name">Sistema
+        </div>
+        <div class="value"><span class="visual_sistema">TODOS</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="j_id448:sigla">
+
+    <div class="prop">
+        <div class="name">Assunto
+        </div>
+        <div class="value"><span class="visual_assunto"></span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div>
+				
+				<br clear="all" /><div id="j_id448:j_id469">
+
+    <div class="prop" onmouseover=""><div id="j_id448:j_id469:j_id471" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Conte&uacute;do</label></div>
+
+        <div class="value "><div class="rich-editor " id="j_id448:j_id469:j_id482"><textarea id="j_id448:j_id469:j_id482TextArea" name="j_id448:j_id469:j_id482TextArea" style="visibility: hidden"></textarea><script type="text/javascript">var tinyMceParams = {};
+tinyMceParams.theme = 'advanced';
+tinyMceParams.auto_resize = false;
+tinyMceParams.readonly = true;
+tinyMceParams.plugins = 'save,paste';
+tinyMceParams.width = 707;
+tinyMceParams.height = 300;
+tinyMceParams.dialog_type = 'modal';
+if(!tinyMceParams.skin){
+	tinyMceParams.skin = 'richfaces';
+}
+if(tinyMceParams.strict_loading_mode == null){
+	tinyMceParams.strict_loading_mode = true;
+}
+tinyMceParams.theme_advanced_buttons1 = 'bold,italic,underline';
+tinyMceParams.theme_advanced_toolbar_location = 'top';
+tinyMceParams.theme_advanced_toolbar_align = 'left';
+var richParams = {extScriptSuffix : '', extCssSuffix : '/DATB/eAE70O!5NXT5DGkAFQQEPQ__', useSeamText : false};
+       		
+        	new RichEditor('j_id448:j_id469:j_id482', richParams, tinyMceParams);</script></div>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div>
+				
+				<br clear="all" /><div id="j_id448:j_id489" class="actionButtons" style="text-align: center;"><input id="j_id448:mensageriaViewConfirmaleitura" name="j_id448:mensageriaViewConfirmaleitura" onclick="A4J.AJAX.Submit('j_id448',event,{'similarityGroupingId':'j_id448:mensageriaViewConfirmaleitura','parameters':{'ajaxSingle':'j_id448:mensageriaViewConfirmaleitura','j_id448:mensageriaViewConfirmaleitura':'j_id448:mensageriaViewConfirmaleitura'} } );return false;" value="Confirmar leitura?" type="button" /></div><input type="hidden" autocomplete="off" name="j_id448" value="j_id448" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="j_id448:_link_hidden_" value="" /><input type="hidden" autocomplete="off" name="j_id448:j_idcl" value="" /><script type="text/javascript">function clear_j_id448() {
+_clearJSFFormParameters('j_id448','',['j_id448:_link_hidden_','j_id448:j_idcl']);
+}
+function clearFormHiddenParams_j_id448(){clear_j_id448();}
+function clearFormHiddenParams_j_id448(){clear_j_id448();}
+clear_j_id448();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></td></tr></table></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerN" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerE" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerS" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerW" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSWL" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNWL" style="height: 40px; width: 4px;"></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="mensageriaViewCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="mensageriaViewLastHref"></button></div><script type="text/javascript">new ModalPanel('mensageriaView',
+				{
+					width: 750,
+					height: 530,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: true,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: function(event){javascript:Richfaces.showModalPanel('mensageria')},onbeforehide: '',
+					domElementAttachment: "parent",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: false,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div></span>
+				
+			</div>
+				
+		</div>
+
+	</div>
+	
+	<div class="rodape"><span class="versao">S2GPR - Vers&atilde;o: 1.7.69 12/11/2026 18:02:44 - Host: PAEJ1023</span><div id="j_id493" class="clear_block"></div><span class="suporte">Suporte: Telefone (85) 3125.8085 | WhatsApp: (85) 3125.8055 | atendimento@seplag.ce.gov.br</span><div id="j_id495" class="clear_block"></div>
+		<a style="float: right; margin-right: 20px; margin-top:-4px; font-size:12px" href="https://www.portalcompras.ce.gov.br/licenca/" target="_blank">Todos os direitos reservados - Licen&ccedil;a Creative Commons 4.0</a>
+		
+	</div>	
+
+</body>
+</html>
