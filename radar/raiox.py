@@ -46,6 +46,9 @@ def importar(conn, cid):
 
 
 def _itens(conn, cid, its):
+    # o lote de cada item (lido do edital ou informado à mão) não vem do PNCP: guarda antes de regravar os itens
+    lotes = dict(conn.execute("SELECT numero, grupo FROM compra_itens WHERE compra_id=%s AND grupo IS NOT NULL",
+                              (cid,)).fetchall())
     conn.execute("DELETE FROM compra_itens WHERE compra_id=%s", (cid,))
     with conn.cursor() as cur:
         cur.executemany("""INSERT INTO compra_itens(compra_id,numero,descricao,quantidade,unidade,valor_unit_est,
@@ -56,6 +59,9 @@ def _itens(conn, cid, its):
                           i.get("tipoBeneficioNome"), i.get("situacaoCompraItemNome"), i.get("catalogoCodigoItem"))
                          for i in its])
     conn.execute("UPDATE compras SET itens_ok=true WHERE id=%s", (cid,))
+    for grupo in set(lotes.values()):
+        conn.execute("UPDATE compra_itens SET grupo=%s WHERE compra_id=%s AND numero = ANY(%s)",
+                     (grupo, cid, [n for n, g in lotes.items() if g == grupo]))
     # grupos lidos do relatório da plataforma continuam valendo depois de recarregar os itens
     conn.execute("""UPDATE compra_itens ci SET grupo=dl.lote FROM disputa_lotes dl
                     WHERE ci.compra_id=%s AND dl.compra_id=ci.compra_id AND ci.numero = ANY(dl.itens)""", (cid,))
