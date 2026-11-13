@@ -109,9 +109,9 @@
   <div class="tbl"><table>
     <thead><tr><th>Início</th><th class="r">Novas</th><th class="r">Com match</th><th class="r">Alertas</th><th>Erro</th></tr></thead>
     <tbody>
-    {% for ini, fim, novas, cm, al, erro in coletas %}
+    {% for ini, fim, novas, cm, al, erro, parou in coletas %}
       <tr><td class="small">{{ dt(ini) }}</td><td class="r">{{ novas }}</td><td class="r">{{ cm }}</td><td class="r">{{ al }}</td>
-        <td class="tiny">{% if erro %}<details><summary>ver</summary><pre style="white-space:pre-wrap">{{ erro }}</pre></details>{% elif not fim %}rodando{% endif %}</td></tr>
+        <td class="tiny">{% if erro %}<details><summary>ver</summary><pre style="white-space:pre-wrap">{{ erro }}</pre></details>{% elif parou %}interrompida{% elif not fim %}rodando{% endif %}</td></tr>
     {% endfor %}
     </tbody></table></div>
 </section>

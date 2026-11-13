@@ -971,7 +971,8 @@ def conhecimento_apagar(req: Request, nid: int, u=Depends(usuario), conn=Depends
 def config(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     cfg = db.cfg(conn)
     muns = conn.execute("SELECT ibge, nome FROM municipios ORDER BY nome").fetchall()
-    coletas = conn.execute("SELECT inicio, fim, novas, com_match, alertas, erro FROM coletas ORDER BY id DESC LIMIT 12").fetchall()
+    coletas = conn.execute("""SELECT inicio, fim, novas, com_match, alertas, erro, (fim IS NULL AND inicio < now() - interval '1 hour')
+                              FROM coletas ORDER BY id DESC LIMIT 12""").fetchall()
     tg = bool(os.environ.get("TELEGRAM_TOKEN"))
     base = str(req.base_url).rstrip("/").replace("http://", "https://")
     robo_url = f"{base}/robo/{cfg.get('robo_token')}" if cfg.get("robo_token") else None
