@@ -77,6 +77,7 @@
         {% else %}
         <form class="inline" method="post" action="/compra/{{ sel.id }}/fase"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="fase" value="interesse"><button class="link">Voltar a acompanhar</button></form>
         {% endif %}
+        · <form class="inline" method="post" action="/compra/{{ sel.id }}/desacompanhar" onsubmit="return confirm('Remover esta licitação do Acompanhando? A fase, as tarefas e os prazos dela serão apagados.')"><input type="hidden" name="aba" value="{{ aba }}"><button class="link" title="Desfavoritar: tira daqui e ela volta ao radar com o botão Acompanhar">Remover do Acompanhando</button></form>
       </div>
     </div>
 

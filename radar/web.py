@@ -540,6 +540,18 @@ async def participacao_salvar(req: Request, cid: str, u=Depends(usuario), conn=D
     return RedirectResponse(f"/compra/{cid}#participacao", status_code=303)
 
 
+@app.post("/compra/{cid:path}/desacompanhar")
+def desacompanhar(req: Request, cid: str, aba: str = Form("andamento"), u=Depends(usuario), conn=Depends(conexao)):
+    """Tira a licitação do Acompanhando (o contrário da estrela): some a fase, o checklist e os prazos dela,
+    e ela volta a aparecer no radar com o botão Acompanhar."""
+    conn.execute("DELETE FROM prazos WHERE compra_id=%s", (cid,))
+    conn.execute("DELETE FROM acompanhamento WHERE compra_id=%s", (cid,))
+    conn.execute("DELETE FROM observadas WHERE compra_id=%s AND motivo='acompanhando' AND status='aguardando'", (cid,))
+    conn.commit()
+    aba = aba if aba in {k for k, _, _ in ABAS_ACOMP} else "andamento"
+    return RedirectResponse(f"/acompanhamento?aba={aba}", status_code=303)
+
+
 def _de_volta(destino, padrao):
     """Volta para o Acompanhando quando a ação veio de lá; senão, para a página da licitação."""
     return RedirectResponse(destino if destino.startswith("/acompanhamento") else padrao, status_code=303)
