@@ -228,7 +228,8 @@ def _cats_salvas(req):
 
 def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
     """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias."""
-    mods = {"dispensa": [8], "pregao": [6, 7]}.get(tipo) or cfg.get("modalidades") or [8, 6, 7]
+    mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) \
+        or list(cfg.get("modalidades") or [8, 6, 7]) + servicos.MODALIDADES_EXTRAS
     rows = conn.execute("""
         SELECT c.id, c.atualizado_pncp, c.objeto,
                (SELECT left(string_agg(ci.descricao, ' | ' ORDER BY ci.numero), 4000) FROM compra_itens ci

@@ -15,7 +15,7 @@
     </select></label>
   <label>Tipo
     <select name="tipo" onchange="this.form.submit()">
-      {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
+      {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão'), ('concorrencia', 'Concorrência')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
     </select></label>
   <label>Raio
     <select name="raio" onchange="this.form.submit()">

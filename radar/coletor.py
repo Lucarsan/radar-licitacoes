@@ -12,7 +12,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, julgamento, match, oportunidade, pncp, telegram
+from . import db, julgamento, match, oportunidade, pncp, servicos, telegram
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -87,7 +87,7 @@ def baixar_itens(conn, limite=1200):
 
 def baixar_arquivos(conn):
     pend = conn.execute("""SELECT DISTINCT c.id, c.cnpj, c.ano, c.seq FROM compras c JOIN matches m ON m.compra_id=c.id
-                           WHERE NOT c.arquivos_ok LIMIT 200""").fetchall()
+                           WHERE NOT c.arquivos_ok AND c.modalidade_id <> 4 LIMIT 200""").fetchall()
 
     def um(r):
         try:
@@ -280,7 +280,9 @@ def rodar():
     conn.commit()
     try:
         try:
-            lista = pncp.abertas("CE", cfg.get("modalidades") or [8, 6, 7])
+            mods = list(cfg.get("modalidades") or [8, 6, 7])
+            mods += [m for m in servicos.MODALIDADES_EXTRAS if m not in mods]
+            lista = pncp.abertas("CE", mods)
         except RuntimeError as ex:  # PNCP fora do ar ou limitando: segue com o que já está no banco
             print("lista do PNCP falhou; seguindo com as licitações já salvas:", ex)
             lista = []

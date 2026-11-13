@@ -449,7 +449,7 @@ def classificar_pendentes(conn, limite=25, prazo_s=240):
     from . import db
     ocr = ocr_disponivel()
     pend = conn.execute("""SELECT c.id, c.link_origem, c.plataforma FROM compras c
-                           WHERE c.itens_ok AND c.encerramento > %s
+                           WHERE c.itens_ok AND c.encerramento > %s AND c.modalidade_id <> 4
                              AND (c.julgamento_manual OR EXISTS (SELECT 1 FROM matches m WHERE m.compra_id=c.id))
                              AND (NOT c.julgamento_ok
                                   OR (c.julgamento IS NULL AND NOT c.julgamento_manual

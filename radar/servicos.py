@@ -72,6 +72,9 @@ GRUPOS = [
 ]
 
 CATEGORIAS = [c for _, cs in GRUPOS for c, *_ in cs]
+# Modalidades buscadas só para serviços (4 = concorrência eletrônica): reformas e manutenção costumam sair assim.
+# Não entram no radar de produtos nem nos alertas.
+MODALIDADES_EXTRAS = [4]
 _REGRAS = [(c, re.compile(a), re.compile(b) if b else None, re.compile(x) if x else None) for _, cs in GRUPOS for c, a, b, x in cs]
 # Categorias que contam mesmo quando o objeto diz "aquisição" (são confecção sob encomenda)
 _PRODUZIDOS = {"Impressos gráficos (apostilas, agendas, blocos, folders)",
