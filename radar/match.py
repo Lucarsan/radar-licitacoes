@@ -19,6 +19,10 @@ _UNIDADE_SIMPLES = re.compile(r"^(UN|UND|UNID|UNIDADE|PECA|PC|AVULSO)\b")
 _PACOTE = re.compile(r"^(PACOTE|PCT|PC?T\.?|CAIXA|CX|FARDO|FD|KIT|POTE|BLOCO|RESMA|ROLO|GALAO|DUZIA)\b")
 
 
+MEDIDAS = ("ML", "G", "M")
+POR_PECA = "edital vende por peça; custo dividido pelo pacote do catálogo"
+
+
 def grupo_modalidade(mod_id):
     return "dispensa" if mod_id == 8 else "pregao"
 
@@ -43,9 +47,17 @@ def carregar_catalogo(conn):
     return itens
 
 
+MIN_AMOSTRA_GRUPO = 15
+
+
 def referencia(it, grupo):
     """Preço vencedor (na unidade do catálogo) para o tipo de licitação, com a fonte."""
-    r = it["refs"].get(grupo) or it["refs"].get("todos")
+    r = it["refs"].get(grupo)
+    todos = it["refs"].get("todos")
+    # amostra pequena do tipo (ex.: 9 pregões) é instável e costuma misturar produtos diferentes:
+    # nesse caso vale a mediana de todas as licitações, que tem mais resultados
+    if not r or (r.get("n") or 0) < MIN_AMOSTRA_GRUPO and todos and (todos.get("n") or 0) > (r.get("n") or 0):
+        r = todos or r
     if r:
         return r["preco"], r["n"], r["fonte"]
     if it["ref_seed"]:
@@ -76,19 +88,32 @@ def fator_embalagem(desc, unidade, it):
     """(fator, confiança, alertas): quantas unidades do catálogo cabem em 1 unidade do edital.
     fator None = embalagem incompatível (não casa)."""
     t = norm(f"{desc} {unidade or ''}")
+    un = norm(unidade or "")
     pack = embalagem(t, it["base_un"])
-    if pack is None and it["base_un"] == "UN" and it["base_qtd"] == 1 and _UNIDADE_SIMPLES.match(norm(unidade or "")):
-        pack = 1.0
     alertas = []
+    if pack is None and it["base_un"] == "UN" and _UNIDADE_SIMPLES.match(un):
+        if it["base_qtd"] == 1:
+            pack = 1.0
+        else:  # catálogo em pacote (ex.: pano de chão c/3) e o edital vende a unidade: o preço é por peça
+            return 1 / it["base_qtd"], "media", [POR_PECA + f" (catálogo em pacote de {it['base_qtd']:g})"]
+    if pack is None and it["base_un"] == "ML" and re.search(r"(^|\s)(L|LT|LITRO|LITROS)$", un) and "GALAO" not in un:
+        pack = 1000.0    # o edital vende por litro
     if pack and it["pack_exato"] and abs(pack - it["base_qtd"]) > 1e-6:
         return None, None, []
     if pack:
         fator = pack / it["base_qtd"]
+        # líquidos, pesos e metragens: preço não é proporcional ao tamanho (o litro do galão sai bem mais barato que o
+        # do frasco). Fora da faixa de 0,5× a 2× do catálogo, a conversão engana: não casa.
+        if it["base_un"] in MEDIDAS and not (0.5 <= fator <= 2):
+            return None, None, []
         if fator > 600 or fator < 1 / 600:
             return 1.0, "baixa", ["embalagem do edital estranha; conferir"]
         if abs(fator - 1) < 1e-6:
             return 1.0, "alta", []
         return fator, "media", [f"custo convertido ×{fator:g} pela embalagem do edital"]
+    if it["base_un"] in ("M", "FOLHA"):
+        # rolo sem metragem / pacote sem número de folhas: comparar com o pacote do catálogo daria preço errado
+        return None, None, []
     if it["base_qtd"] != 1 or it["base_un"] != "UN":
         alertas.append("embalagem não identificada no texto; conferir no termo de referência")
     if _PACOTE.match(norm(unidade or "")) and it["base_qtd"] == 1:
@@ -126,8 +151,16 @@ def avaliar(desc, unidade, valor_unit, qtd, it, cfg, grupo="dispensa"):
         return c.get("estoque") is not None and c["estoque"] < precisa
 
     # cotação mais barata entre as que têm estoque para a quantidade (estoque desconhecido conta como tendo)
-    melhor = min(it["cot"], key=lambda c: (falta_estoque(c), c["custo"], c["atende"] != "sim"))
+    # prefere a cotação que atende o edital; a parcial (produto parecido) só entra se não houver outra
+    melhor = min(it["cot"], key=lambda c: (falta_estoque(c), c["atende"] != "sim", c["custo"]))
     custo = melhor["custo"] * fator
+    pv0 = float(valor_unit) if valor_unit else None
+    if alertas and alertas[0].startswith(POR_PECA) and pv0:
+        # "unidade" às vezes é o pacote: fica com a leitura cujo custo está mais perto do valor do órgão
+        import math
+        if abs(math.log(pv0 / melhor["custo"])) < abs(math.log(pv0 / custo)):
+            fator, custo = 1.0, melhor["custo"]
+            alertas[0] = "edital diz unidade, mas o valor do órgão é de pacote; conferir no termo de referência"
     if falta_estoque(melhor):
         alertas.append(f"estoque de {melhor['forn']} cobre só {melhor['estoque']:.0f} de {precisa:.0f} (na embalagem do catálogo); "
                        f"nenhum fornecedor cotado tem o suficiente")

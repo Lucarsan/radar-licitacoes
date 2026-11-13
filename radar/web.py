@@ -96,6 +96,9 @@ def _preparar():
         db.preparar(c)
         c.close()
         _em_segundo_plano("Recalcular margens", _recalcular)
+    # diagnóstico no log: este servidor alcança o portal de compras do Estado?
+    threading.Thread(target=lambda: print("portal CE alcançável a partir do painel:", portal_ce.alcancavel(), flush=True),
+                     daemon=True).start()
 
 
 def render(req, nome, **ctx):
@@ -109,6 +112,12 @@ def voltar(req, padrao="/"):
 @app.get("/saude", response_class=PlainTextResponse)
 def saude():
     return "ok"
+
+
+@app.get("/saude/portal-ce", response_class=PlainTextResponse)
+def saude_portal_ce():
+    """Diagnóstico: o servidor do painel alcança o Licitaweb (portal de compras do Estado)?"""
+    return portal_ce.alcancavel()
 
 
 # ------------------------------------------------------------------ radar
@@ -354,10 +363,13 @@ def _mensagem_fornecedor(c, itens, forn):
 @app.get("/portal-ce/{seq}")
 def portal_ce_arquivo(seq: int, c: str, u=Depends(usuario), conn=Depends(conexao)):
     """Anexo de cotação do Estado guardado pelo robô (o Licitaweb não tem link direto para os arquivos)."""
-    r = conn.execute("SELECT nome, dados FROM portal_arquivos WHERE compra_id=%s AND seq=%s", (c, seq)).fetchone()
+    r = conn.execute("SELECT nome, dados, tamanho FROM portal_arquivos WHERE compra_id=%s AND seq=%s", (c, seq)).fetchone()
     if not r:
         raise HTTPException(404)
-    nome, dados = r
+    nome, dados, tam = r
+    if dados is None and tam != -1:
+        return PlainTextResponse("Este arquivo ainda está sendo baixado do portal do Estado. Volte à página da licitação "
+                                 "e tente de novo em alguns segundos.", status_code=202)
     if dados is None:  # grande demais para guardar: tenta baixar agora, direto do portal
         num_ = conn.execute("SELECT numero FROM compras WHERE id=%s", (c,)).fetchone()
         try:
@@ -375,20 +387,47 @@ def portal_ce_arquivo(seq: int, c: str, u=Depends(usuario), conn=Depends(conexao
     return Response(bytes(dados), media_type=mime, headers={"Content-Disposition": f'inline; filename="{nome_seguro}"'})
 
 
+PORTAL_BUSCAS = {}   # cid -> {"status": buscando|ok|robo|falhou, "total": n, "baixados": n, "inicio": datetime}
+
+
+def _buscar_portal_fundo(cid, numero):
+    st = PORTAL_BUSCAS[cid]
+
+    def prog(total, baixados):
+        st.update(total=total, baixados=baixados)
+
+    conn = db.conectar()
+    try:
+        portal_ce.buscar(conn, cid, numero, progresso=prog)
+        st["status"] = "ok"
+    except Exception as ex:
+        try:
+            conn.rollback()
+        except Exception:
+            pass
+        print("portal CE (painel):", ex, flush=True)
+        st["erro"] = str(ex)[:200]
+        try:  # o painel não conseguiu: o pedido fica marcado para o robô do GitHub, e ele é chamado agora
+            conn.execute("UPDATE compras SET portal_em='epoch' WHERE id=%s", (cid,))
+            conn.commit()
+        except Exception:
+            pass
+        st["status"] = "robo" if _disparar_github("coletor") else "falhou"
+    finally:
+        conn.close()
+
+
 @app.post("/portal-ce/buscar")
 def portal_ce_buscar(c: str, u=Depends(usuario), conn=Depends(conexao)):
-    """Busca agora os anexos no portal do Estado (sem esperar a rodada do robô)."""
+    """Busca os anexos no portal do Estado em segundo plano; a página da licitação mostra o andamento."""
     num_ = conn.execute("SELECT numero FROM compras WHERE id=%s", (c,)).fetchone()
     if not num_:
         raise HTTPException(404)
-    try:
-        portal_ce.buscar(conn, c, num_[0])
-        msg = "ok"
-    except Exception as ex:
-        conn.rollback()
-        print("portal CE (painel):", ex)
-        msg = "falhou"
-    return RedirectResponse(f"/compra/{c}?portal={msg}#arquivos", status_code=303)
+    st = PORTAL_BUSCAS.get(c)
+    if not st or st["status"] != "buscando" or (datetime.now() - st["inicio"]).total_seconds() > 600:
+        PORTAL_BUSCAS[c] = dict(status="buscando", total=None, baixados=0, inicio=datetime.now())
+        threading.Thread(target=_buscar_portal_fundo, args=(c, num_[0]), daemon=True).start()
+    return RedirectResponse(f"/compra/{c}#arquivos", status_code=303)
 
 
 @app.get("/compra/{cid:path}", response_class=HTMLResponse)
@@ -447,9 +486,9 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   anexos=conn.execute("SELECT nome, criado_em FROM compra_anexos WHERE compra_id=%s ORDER BY id",
                                       (cid,)).fetchall(),
                   anexo_msg=req.query_params.get("anexo"),
-                  portal_ce=c["plataforma"] == portal_ce.PLATAFORMA,
+                  portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
-                  portal_coep=portal_ce.coep(c["numero"]), portal_msg=req.query_params.get("portal"))
+                  portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid))
 
 
 def _garantir_acompanhamento(conn, c, extra=()):
@@ -820,6 +859,9 @@ def item(req: Request, iid: str, u=Depends(usuario), conn=Depends(conexao)):
     notas = conn.execute("SELECT texto, fonte FROM conhecimento WHERE tema=%s ORDER BY id", (f"item:{iid}",)).fetchall()
     refs = conn.execute("SELECT grupo, mediana, p25, p75, n, fonte, atualizado FROM refs WHERE catalogo_id=%s ORDER BY grupo",
                         (iid,)).fetchall()
+    geral = next((r for r in refs if r[0] == "todos"), None)
+    if geral:  # o topo mostra a mesma mediana das licitações homologadas (não o valor inicial do catálogo)
+        it["ref"], it["p25"] = geral[1], geral[2]
     venc = conn.execute("""SELECT data, municipio, orgao, descricao, unidade, quantidade, valor_unit, valor_base, valor_estimado, fornecedor
                            FROM precos_vencedores WHERE catalogo_id=%s ORDER BY data DESC NULLS LAST LIMIT 25""", (iid,)).fetchall()
     forns = conn.execute("SELECT id, nome FROM fornecedores ORDER BY nome").fetchall()

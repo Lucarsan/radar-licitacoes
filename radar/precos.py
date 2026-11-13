@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 
 from . import db, match, pncp
-from .normaliza import norm, cabeca
+from .normaliza import norm, cabeca, tem
 
 JANELA_DIAS = 180      # histórico usado na mediana
 MIN_AMOSTRAS = 5       # abaixo disso, não troca a referência
@@ -108,6 +108,7 @@ def _ler_compra(c, itens_cat):
 def coletar(conn, compras, limite_tempo=None):
     itens_cat = match.carregar_catalogo(conn)
     lidos = {r[0]: r[1] for r in conn.execute("SELECT compra_id, lido FROM precos_lidos").fetchall()}
+    conn.commit()  # não deixa transação aberta enquanto espera o PNCP (o Neon derruba a conexão parada)
     pend = []
     for c in compras:
         if not c.get("valorTotalHomologado"):
@@ -134,8 +135,8 @@ def coletar(conn, compras, limite_tempo=None):
                 novos += len(linhas)
             conn.execute("""INSERT INTO precos_lidos(compra_id, lido) VALUES (%s, now())
                             ON CONFLICT (compra_id) DO UPDATE SET lido=now()""", (cid,))
+            conn.commit()  # grava cada licitação: entre uma e outra pode haver minutos esperando o PNCP
             if n % 50 == 0:
-                conn.commit()
                 print(f"  {n}/{len(pend)} lidas, {novos} preços")
             if limite_tempo and time.time() - inicio > limite_tempo:
                 print("limite de tempo; continua na próxima rodada")
@@ -153,13 +154,27 @@ def _quartis(v):
 
 def recalcular_refs(conn):
     desde = date.today() - timedelta(days=JANELA_DIAS)
-    rows = conn.execute("""SELECT catalogo_id, grupo, valor_base FROM precos_vencedores
-                           WHERE (data IS NULL OR data >= %s) AND valor_base > 0""", (desde,)).fetchall()
+    rows = conn.execute("""SELECT p.catalogo_id, p.grupo, p.valor_unit, p.descricao, p.unidade,
+                                  i.base_un, i.base_qtd, i.pack_exato, i.excluir
+                           FROM precos_vencedores p JOIN itens_catalogo i ON i.id = p.catalogo_id
+                           WHERE (p.data IS NULL OR p.data >= %s) AND p.valor_unit > 0""", (desde,)).fetchall()
+    if not rows:
+        return 0
     amostras = {}
-    for cat, grupo, v in rows:
+    for cat, grupo, vu, desc, un, base_un, base_qtd, pack_exato, excluir in rows:
+        # o histórico já gravado passa pelas mesmas regras do casamento de hoje: termos excluídos do item
+        # (ex.: pistola na cola para isopor) e a leitura atual da embalagem (líquidos só em embalagem parecida etc.)
+        if any(tem(norm(desc or ""), x) for x in (excluir or [])):
+            continue
+        it = dict(base_un=base_un or "UN", base_qtd=float(base_qtd or 1), pack_exato=pack_exato)
+        fator, conf, _ = match.fator_embalagem(desc or "", un or "", it)
+        if not fator or conf == "baixa":
+            continue
+        v = float(vu) / fator
         amostras.setdefault((cat, grupo), []).append(float(v))
         amostras.setdefault((cat, "todos"), []).append(float(v))
     n_ok = 0
+    validos = set()
     for (cat, grupo), v in amostras.items():
         if len(v) < MIN_AMOSTRAS:
             continue
@@ -176,6 +191,11 @@ def recalcular_refs(conn):
                      (cat, grupo, med, p25, p75, len(filtrado),
                       f"mediana de {len(filtrado)} {nome} homologadas no CE nos últimos {JANELA_DIAS} dias"))
         n_ok += 1
+        validos.add((cat, grupo))
+    # referência que deixou de ter amostra suficiente (ex.: depois de tirar produtos trocados) sai
+    for cat, grupo in conn.execute("SELECT catalogo_id, grupo FROM refs").fetchall():
+        if (cat, grupo) not in validos:
+            conn.execute("DELETE FROM refs WHERE catalogo_id=%s AND grupo=%s", (cat, grupo))
     conn.commit()
     return n_ok
 
@@ -188,6 +208,7 @@ def rodar(dias=None, limite_tempo=None):
     db.preparar(conn)
     hoje = date.today()
     primeira = conn.execute("SELECT count(*) FROM precos_lidos").fetchone()[0] == 0
+    conn.commit()
     inicio = time.time()
     novos = 0
     if dias or primeira:

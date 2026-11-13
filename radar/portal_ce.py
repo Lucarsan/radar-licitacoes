@@ -8,9 +8,11 @@ clica em Visualizar e, para cada documento, marca e clica em Download.
 O site usa certificado ICP-Brasil, que não vem no pacote padrão de certificados; a cadeia oficial fica em
 radar/certs/icp-brasil.pem e é somada ao pacote padrão (a verificação TLS continua ligada).
 """
+import html as _html
 import os
 import re
 import tempfile
+import time
 from pathlib import Path
 
 import certifi
@@ -20,7 +22,7 @@ BASE = "https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/"
 PLATAFORMA = "Secretaria do Planejamento e Gestão do Ceará"
 MAX_ARQ = int(float(os.environ.get("PORTAL_MAX_MB") or 25) * 1_000_000)  # arquivo maior que isso fica só o nome
 UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
-TIMEOUT = 90
+TIMEOUT = (10, 45)   # (conectar, esperar resposta): se o portal não responde, desiste rápido
 
 _bundle = None
 
@@ -127,7 +129,7 @@ class Cotacao:
         r = self.s.get(requests.compat.urljoin(r.url, loc.group(1)), timeout=TIMEOUT, verify=self.v)
         r.raise_for_status()
         self.url, self.html, self.vs = r.url, r.text, _viewstate(r.text)
-        self.docs = [(int(i), nome.strip()) for i, nome in
+        self.docs = [(int(i), _html.unescape(nome).strip()) for i, nome in
                      re.findall(r'docTermoListAction:(\d+):docTermo">([^<]+)<', r.text)]
         return self.docs
 
@@ -175,56 +177,103 @@ SEQ0 = 1000   # nos arquivos da compra, os do portal vêm depois dos do PNCP
 
 def espelhar(conn, cid):
     """Põe os anexos do portal na lista de arquivos da licitação (a que o painel já mostra)."""
-    for seq, nome, tem in conn.execute("SELECT seq, nome, dados IS NOT NULL FROM portal_arquivos WHERE compra_id=%s",
-                                       (cid,)).fetchall():
-        tipo = "Portal de Compras CE" if tem else "Portal de Compras CE (grande demais: baixar no portal)"
+    for seq, nome, tem, tam in conn.execute("SELECT seq, nome, dados IS NOT NULL, tamanho FROM portal_arquivos WHERE compra_id=%s",
+                                            (cid,)).fetchall():
+        tipo = ("Portal de Compras CE" if tem else
+                "Portal de Compras CE (grande demais: o painel busca no portal ao clicar)" if tam == -1 else
+                "Portal de Compras CE (ainda baixando)")
         conn.execute("""INSERT INTO compra_arquivos VALUES (%s,%s,%s,%s,%s)
                         ON CONFLICT (compra_id, seq) DO UPDATE SET titulo=excluded.titulo, tipo=excluded.tipo, url=excluded.url""",
                      (cid, SEQ0 + seq, nome, tipo, f"/portal-ce/{seq}?c={cid}"))
 
 
-def buscar(conn, cid, numero, baixar=True):
-    """Lista (e baixa) os anexos de uma cotação. Devolve quantos documentos achou."""
+def _ordem(doc):
+    """Baixa primeiro o que mais importa: termo de referência, edital, orçamento/planilha; o termo de participação por último
+    (esse já vem no PNCP)."""
+    n = (doc[1] or "").upper()
+    if "REFER" in n or re.search(r"\bTR\b", n):
+        return 0
+    if "EDITAL" in n or "ESPECIFICA" in n:
+        return 1
+    if "ORCAMENT" in n or "ORÇAMENT" in n or "PLANILHA" in n:
+        return 2
+    if "TERMODEPARTICIPACAO" in n.replace(" ", "").replace("_", ""):
+        return 9
+    return 5
+
+
+def buscar(conn, cid, numero, baixar=True, progresso=None):
+    """Lista e baixa os anexos de uma cotação, gravando um por um (cada arquivo aparece no painel assim que chega).
+    Devolve quantos documentos achou."""
     c = Cotacao(coep(numero))
     docs = c.abrir()
     ja = {r[0] for r in conn.execute("SELECT seq FROM portal_arquivos WHERE compra_id=%s AND dados IS NOT NULL",
                                      (cid,)).fetchall()}
+    # primeiro registra os nomes de todos (a lista aparece logo), depois baixa na ordem de importância
     for i, nome in docs:
-        dados = None
-        if baixar and i not in ja:
+        conn.execute("""INSERT INTO portal_arquivos(compra_id, seq, nome) VALUES (%s,%s,%s)
+                        ON CONFLICT (compra_id, seq) DO UPDATE SET nome=excluded.nome""", (cid, i, nome))
+    espelhar(conn, cid)
+    conn.commit()
+    if progresso:
+        progresso(total=len(docs), baixados=len(ja))
+    if baixar:
+        for i, nome in sorted(docs, key=_ordem):
+            if i in ja:
+                continue
             try:
                 nome2, dados = c.baixar(i)
-                nome = nome2 or nome
             except Exception as ex:
                 print(f"portal CE {c.coep}: falhou o documento {nome}: {ex}")
-        if i in ja:
-            conn.execute("UPDATE portal_arquivos SET nome=%s WHERE compra_id=%s AND seq=%s", (nome, cid, i))
-        else:
-            conn.execute("""INSERT INTO portal_arquivos(compra_id, seq, nome, dados, tamanho) VALUES (%s,%s,%s,%s,%s)
-                            ON CONFLICT (compra_id, seq) DO UPDATE SET nome=excluded.nome,
-                              dados=COALESCE(excluded.dados, portal_arquivos.dados),
-                              tamanho=COALESCE(excluded.tamanho, portal_arquivos.tamanho), baixado=now()""",
-                         (cid, i, nome, dados, len(dados) if dados else None))
+                continue
+            conn.execute("""UPDATE portal_arquivos SET nome=%s, dados=%s, tamanho=%s, baixado=now()
+                            WHERE compra_id=%s AND seq=%s""",
+                         (nome2 or nome, dados, len(dados) if dados else -1, cid, i))
+            espelhar(conn, cid)
+            conn.commit()
+            ja.add(i)
+            if progresso:
+                progresso(total=len(docs), baixados=len(ja))
     conn.execute("UPDATE compras SET portal_em=now() WHERE id=%s", (cid,))
-    espelhar(conn, cid)
     conn.commit()
     return len(docs)
 
 
-def sincronizar(conn, limite=25):
-    """Rodada do coletor: cotações do Estado ainda abertas que não foram buscadas (ou que mudaram no PNCP).
-    Prioriza as que deram match, as acompanhadas e as de serviço; o resto entra quando sobra vez."""
-    pend = conn.execute("""
-        SELECT c.id, c.numero FROM compras c
-        WHERE c.plataforma = %s AND c.encerramento > now() - interval '3 hours' AND NOT c.descartada
+def alcancavel():
+    """Teste rápido: este servidor consegue abrir o Licitaweb?"""
+    import time as _t
+    t = _t.time()
+    try:
+        r = requests.get(BASE + "PublicacaoList.seam", timeout=(10, 20), verify=_verify(),
+                         headers={"User-Agent": UA})
+        return f"ok ({r.status_code}, {_t.time() - t:.1f}s)"
+    except Exception as ex:
+        return f"erro ({type(ex).__name__}: {str(ex)[:150]}, {_t.time() - t:.1f}s)"
+
+
+def sincronizar(conn, limite=40, tempo_max=300):
+    """Rodada do coletor: baixa os anexos das cotações do Estado que interessam (deram match no catálogo, estão sendo
+    acompanhadas ou são de uma categoria de serviço da LK) e ainda não foram buscadas, ou mudaram no PNCP.
+    As outras ficam para o botão "Buscar anexos agora" do painel, para não lotar o banco."""
+    from . import servicos
+    cand = conn.execute("""
+        SELECT c.id, c.numero, c.objeto,
+               EXISTS (SELECT 1 FROM matches m WHERE m.compra_id=c.id)
+               OR EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)
+               OR EXISTS (SELECT 1 FROM observadas o WHERE o.compra_id=c.id)
+               OR c.portal_em = 'epoch' AS prioridade
+        FROM compras c
+        WHERE c.plataforma = %s AND c.modalidade_id = 8 AND c.encerramento > now() - interval '3 hours' AND NOT c.descartada
           AND (c.portal_em IS NULL OR c.portal_em < c.atualizado_pncp
                OR (c.portal_em < now() - interval '1 day'
                    AND NOT EXISTS (SELECT 1 FROM portal_arquivos p WHERE p.compra_id=c.id)))
-        ORDER BY (EXISTS (SELECT 1 FROM matches m WHERE m.compra_id=c.id)
-                  OR EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)) DESC, c.encerramento
-        LIMIT %s""", (PLATAFORMA, limite)).fetchall()
+        ORDER BY c.encerramento""", (PLATAFORMA,)).fetchall()
+    pend = [r for r in cand if r[3]] + [r for r in cand if not r[3] and servicos.classificar(r[2])]
     ok = falhas = 0
-    for cid, numero in pend:
+    t0 = time.time()
+    for cid, numero, _, _ in pend[:limite]:
+        if time.time() - t0 > tempo_max:
+            break
         try:
             buscar(conn, cid, numero)
             ok += 1
