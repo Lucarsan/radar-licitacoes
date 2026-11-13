@@ -1,86 +1,9 @@
-CERT subject/issuer: ['Issuer: C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL EV G4', 'Subject: C=BR, O=SECRETARIA DA FAZENDA DO ESTADO DO CEARA, CN=s2gpr.sefaz.ce.gov.br, ST=CE, L=Fortaleza, businessCategory=Government Entity, serialNumber=07954597000152, jurisdictionC=BR']
-  AIA: http://icp-brasil.certisign.com.br/repositorio/certificados/AC_Certisign_Icp_Br_Ssl_EV_G4.p7c
-  baixado 5960
-CERT subject/issuer: ['Issuer: C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v10', 'Subject: C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL EV G4']
-  AIA: http://acraiz.icpbrasil.gov.br/ICP-Brasilv10.crt
-  baixado 2374
-CERT subject/issuer: ['Issuer: C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v10', 'Subject: C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v10']
-TLS com certifi falhou: SSLError HTTPSConnectionPool(host='s2gpr.sefaz.ce.gov.br', port=443): Max retries exceeded with url: /licita-web/paginas/licita/PublicacaoList.seam (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF
-lista 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam 182860
-  campo input hidden None menu menu
-  campo input hidden javax.faces.ViewState javax.faces.ViewState j_id1
-  campo input hidden modalPanelDeErrorModalOpenedState modalPanelDeErrorModalOpenedState 
-  campo input text formularioDeCrud:numeroCoepDecoration:numeroLicitacao formularioDeCrud:numeroCoepDecoration:numeroLicitacao 
-  campo input text formularioDeCrud:numeroViprocDecoration:numeroViproc formularioDeCrud:numeroViprocDecoration:numeroViproc 
-  campo select None formularioDeCrud:numeroEditalDecoration:numeroEditalOption formularioDeCrud:numeroEditalDecoration:numeroEditalOption 
-  campo input text formularioDeCrud:numeroEditalDecoration:sequencialParticipacao formularioDeCrud:numeroEditalDecoration:sequencialParticipacao 
-  campo select None formularioDeCrud:promotorCotacaoDecoration:promotorLicitacao formularioDeCrud:promotorCotacaoDecoration:promotorLicitacao 
-  campo input text formularioDeCrud:numeroEdowebDecoration:numeroEdoweb formularioDeCrud:numeroEdowebDecoration:numeroEdoweb 
-  campo select None formularioDeCrud:naturezaAquisicaoDecoration:naturezaAquisicao formularioDeCrud:naturezaAquisicaoDecoration:naturezaAquisicao 
-  campo select None formularioDeCrud:tipoAquisicaoDecoration:tipoAquisicao formularioDeCrud:tipoAquisicaoDecoration:tipoAquisicao 
-  campo input text formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputDate formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputDate 
-  campo input hidden formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputCurrentDate formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputCurrentDate 11/2026
-  campo input text formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputDate formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputDate 
-  campo input hidden formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputCurrentDate formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputCurrentDate 11/2026
-  campo input radio formularioDeCrud:j_id259:j_id273:0 formularioDeCrud:j_id259:j_id273 1
-  campo input radio formularioDeCrud:j_id259:j_id273:1 formularioDeCrud:j_id259:j_id273 2
-  campo input radio formularioDeCrud:j_id259:j_id273:2 formularioDeCrud:j_id259:j_id273 3
-  campo select None formularioDeCrud:sistematicaAquisicaoDecoration:sistAquisicao formularioDeCrud:sistematicaAquisicaoDecoration:sistAquisicao 
-  campo select None formularioDeCrud:formaAquisicaoDecoration:formaAquisicao formularioDeCrud:formaAquisicaoDecoration:formaAquisicao 
-  campo select None formularioDeCrud:statusDecoration:status formularioDeCrud:statusDecoration:status 
-  campo select None formularioDeCrud:microRegiaoDecoration:microRegiao formularioDeCrud:microRegiaoDecoration:microRegiao 
-  campo input button formularioDeCrud:pesquisar formularioDeCrud:pesquisar Pesquisar
-  campo input button formularioDeCrud:limpar formularioDeCrud:limpar Limpar
-  campo input button formularioDeCrud:visualizarSuperior formularioDeCrud:visualizarSuperior Visualizar
-  campo input button formularioDeCrud:j_id415 formularioDeCrud:j_id415 Exportar
-  campo input button formularioDeCrud:visualizarInferior formularioDeCrud:visualizarInferior Visualizar
-  campo input button formularioDeCrud:j_id518 formularioDeCrud:j_id518 Exportar
-  campo input hidden None formularioDeCrud formularioDeCrud
-  campo input hidden None autoScroll 
-  campo input hidden None formularioDeCrud:j_idcl 
-  campo input hidden None formularioDeCrud:_link_hidden_ 
-  campo input hidden javax.faces.ViewState javax.faces.ViewState j_id1
-  campo input hidden modalPanelAnoOpenedState modalPanelAnoOpenedState 
-  campo select None formularioModalJustificativa:justificativaAlteracaoDecoration:numeroAnoOption formularioModalJustificativa:justificativaAlteracaoDecoration:numeroAnoOption 
-  campo input submit formularioModalJustificativa:editarPopup formularioModalJustificativa:editarPopup Exportar
-  campo input button formularioModalJustificativa:cancelarJustiBt formularioModalJustificativa:cancelarJustiBt Cancelar
-  campo input hidden None formularioModalJustificativa formularioModalJustificativa
-  campo input hidden None autoScroll 
-  campo input hidden None formularioModalJustificativa:j_idcl 
-  campo input hidden None formularioModalJustificativa:_link_hidden_ 
-  campo input hidden javax.faces.ViewState javax.faces.ViewState j_id1
-  campo input hidden mensageriaOpenedState mensageriaOpenedState 
-  campo input hidden None j_id652 j_id652
-  campo input hidden None autoScroll 
-  campo input hidden None j_id652:j_idcl 
-  campo input hidden None j_id652:_link_hidden_ 
-  campo input hidden javax.faces.ViewState javax.faces.ViewState j_id1
-  campo input button mensageriaForm:j_id670 mensageriaForm:j_id670 Selecionar
-  campo input hidden None mensageriaForm mensageriaForm
-  campo input hidden None autoScroll 
-  campo input hidden None mensageriaForm:_link_hidden_ 
-  campo input hidden None mensageriaForm:j_idcl 
-  campo input hidden javax.faces.ViewState javax.faces.ViewState j_id1
-  campo input hidden mensageriaViewOpenedState mensageriaViewOpenedState 
-  campo input button j_id673:mensageriaViewConfirmaleitura j_id673:mensageriaViewConfirmaleitura Confirmar leitura?
-  campo input hidden None j_id673 j_id673
-  campo input hidden None autoScroll 
-  campo input hidden None j_id673:j_idcl 
-  campo input hidden None j_id673:_link_hidden_ 
-  campo input hidden javax.faces.ViewState javax.faces.ViewState j_id1
-campo nº publicação: None
-[pesquisa] botão tag=input id=formularioDeCrud:pesquisar name=formularioDeCrud:pesquisar onclick=A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:pesquisar','parameters':{'formularioDeCrud:pesquisar':'formularioDeCrud:pesquisar'} ,'actionUrl':'/licita\x2Dweb/paginas/licita/PublicacaoList.seam;jsessionid=5FC40075C6B5AFE9925580FAA511C85F.s2gpr\x2Dpaej1032\x2Dsefa
-[pesquisa] POST https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam;jsessionid=5FC40075C6B5AFE9925580FAA511C85F.s2gpr-paej1032-sefaz-default-01 campos={'formularioDeCrud:numeroCoepDecoration:numeroLicitacao': '', 'formularioDeCrud:numeroViprocDecoration:numeroViproc': '', 'formularioDeCrud:numeroEditalDecoration:numeroEditalOption': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:numeroEditalDecoration:sequencialParticipacao': '', 'formularioDeCrud:promotorCotacaoDecoration:promotorLicitacao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:numeroEdowebDecoration:numeroEdoweb': '', 'formularioDeCrud:naturezaAquisicaoDecoration:naturezaAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:tipoAquisicaoDecoration:tipoAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputDate': '', 'formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputCurrentDate': '11/2026', 'formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputDate': '', 'formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputCurrentDate': '11/2026', 'formularioDeCrud:sistematicaAquisicaoDecoration:sistAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:formaAquisicaoDecoration:formaAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:objetoCotacaoDecoration:objetoCoep': '', 'formularioDeCrud:descricaoItemContratadoDecoration:descricaoItemContratado': '', 'formularioDeCrud:statusDecoration:status': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:microRegiaoDecoration:microRegiao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud': 'formularioDeCrud', 'autoScroll': '', 'formularioDeCrud:j_idcl': '', 'formularioDeCrud:_link_hidden_': '', 'formularioDeCrud:pesquisar': 'Pesquisar'}
-pesquisa 200 175959
-  radio formularioDeCrud:j_id259:j_id273:0 formularioDeCrud:j_id259:j_id273 1 
-  radio formularioDeCrud:j_id259:j_id273:1 formularioDeCrud:j_id259:j_id273 2 
-  radio formularioDeCrud:j_id259:j_id273:2 formularioDeCrud:j_id259:j_id273 3 
-[visualizar] botão tag=input id=formularioDeCrud:visualizarSuperior name=formularioDeCrud:visualizarSuperior onclick=return false;
-[visualizar] POST https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam campos={'formularioDeCrud:numeroCoepDecoration:numeroLicitacao': '', 'formularioDeCrud:numeroViprocDecoration:numeroViproc': '', 'formularioDeCrud:numeroEditalDecoration:numeroEditalOption': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:numeroEditalDecoration:sequencialParticipacao': '', 'formularioDeCrud:promotorCotacaoDecoration:promotorLicitacao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:numeroEdowebDecoration:numeroEdoweb': '', 'formularioDeCrud:naturezaAquisicaoDecoration:naturezaAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:tipoAquisicaoDecoration:tipoAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputDate': '', 'formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputCurrentDate': '11/2026', 'formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputDate': '', 'formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputCurrentDate': '11/2026', 'formularioDeCrud:sistematicaAquisicaoDecoration:sistAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:formaAquisicaoDecoration:formaAquisicao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:objetoCotacaoDecoration:objetoCoep': '', 'formularioDeCrud:descricaoItemContratadoDecoration:descricaoItemContratado': '', 'formularioDeCrud:statusDecoration:status': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud:microRegiaoDecoration:microRegiao': 'org.jboss.seam.ui.NoSelectionConverter.n', 'formularioDeCrud': 'formularioDeCrud', 'autoScroll': '', 'formularioDeCrud:j_idcl': '', 'formularioDeCrud:_link_hidden_': '', 'formularioDeCrud:j_id259:j_id273': '1', 'formularioDeCrud:visualizarSuperior': 'Visualizar'}
-visualizar 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam 175977
-  radio doc formularioDeCrud:j_id259:j_id273:0 formularioDeCrud:j_id259:j_id273 1 
-  radio doc formularioDeCrud:j_id259:j_id273:1 formularioDeCrud:j_id259:j_id273 2 
-  radio doc formularioDeCrud:j_id259:j_id273:2 formularioDeCrud:j_id259:j_id273 3 
-  link http://www.portalcompras.ce.gov.br/images/stories/servicos/legislacao%20de%20compras/Port-448-2002.pdf
-  link ../../img/dicionario_de_dados_licitacoes.pdf
-[download] botão Download não achado
+lista 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam;jsessionid=173997EE5681847F8439E2A7D587FE5F.s2gpr-paej1022-sefaz-default-02
+pesquisa 200 115799 {'Ajax-Response': 'true', 'Content-Type': 'text/xml;charset=UTF-8'}
+viewstate j_id1
+linhas [('431222', '430', '2026/35695')]
+marcar 200 8424
+botao visualizar: id="formularioDeCrud:visualizarSuperior" name="formularioDeCrud:visualizarSuperior" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:visualizarSuperior','parameters':{'ajaxSingle':'formularioDeCrud:visualizarSuperior','formularioDeCrud:visualizarSuperior':'formularioDeCrud:visualizarSuperior'} ,'containerId':'formularioDeCrud:regionBotoesDeOperacaoSuperior'} );return false;" value="Visualizar" type="button" />
+visualizar 200 https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/PublicacaoList.seam;jsessionid=173997EE5681847F8439E2A7D587FE5F.s2gpr-paej1022-sefaz-default-02 235 None
+docs []
+sem radio/botão Download na página de detalhe
