@@ -1,15 +1,102 @@
-202635695 2026/35695 docs: 9 7.5s
-   0 TermoDeParticipacao_20260028.pdf -> TermoDeParticipacao_20260028.pdf 79300 b'%PDF-'
-   1 01-ORCAMENTO (2).pdf -> 01-ORCAMENTO (2).pdf 98292 b'%PDF-'
-   2 05-CRONOGRAMA.pdf -> 05-CRONOGRAMA.pdf 1247458 b'%PDF-'
-   3 02-MEMORIA_DE_CALCULO.pdf -> 02-MEMORIA_DE_CALCULO.pdf 55148 b'%PDF-'
-   4 03-MEMORIAL_DESCRITIVO.pdf -> 03-MEMORIAL_DESCRITIVO.pdf 513478 b'%PDF-'
-   5 07-BDI.pdf -> 07-BDI.pdf 335512 b'%PDF-'
-   6 12.TERMO_DE_REFERENCIA_DE_ENGENHARIA_-_COTACAO_ELETRONICA-.pdf -> 12.TERMO_DE_REFERENCIA_DE_ENGENHARIA_-_COTACAO_ELETRONICA-.pdf 430157 b'%PDF-'
-   7 04-PROJETO.pdf -> 04-PROJETO.pdf 175471 b'%PDF-'
-   8 06-COMPOSICOES.pdf -> 06-COMPOSICOES.pdf 63872 b'%PDF-'
-  total 19.6s
-202635963 2026/35963 docs: 2 6.2s
-   0 TermoDeParticipacao_20260142.pdf -> TermoDeParticipacao_20260142.pdf 77391 b'%PDF-'
-   1 TERMO DE REFER&Ecirc;NCIA.pdf -> TERMO DE REFERÊNCIA.pdf 305843 b'%PDF-'
-  total 8.1s
+referências: 173
+referências que mudaram mais de 10%: 28
+  acido-muriatico                               pregao    (6.54, 7) -> (5.83, 6)
+  agua-sanitaria                                dispensa  (1.5, 220) -> (1.8, 125)
+  agua-sanitaria                                pregao    (2.075, 26) -> (3.0, 17)
+  agua-sanitaria                                todos     (1.5, 239) -> (1.78, 133)
+  alcool-gel                                    dispensa  (49.0, 37) -> (34.99, 17)
+  alcool-gel                                    pregao    (53.4166666666667, 32) -> (35.0, 13)
+  alcool-gel                                    todos     (51.7166666666667, 70) -> (34.12, 28)
+  amaciante-5l                                  pregao    (31.375, 12) -> (22.0, 6)
+  caneta-hidrografica                           pregao    (10.1, 24) -> (13.2, 21)
+  cartolina                                     dispensa  (0.8, 159) -> None
+  cartolina                                     pregao    (1.52, 48) -> (1.0511, 9)
+  cartolina                                     todos     (0.85, 197) -> (1.00355, 10)
+  cola-liquida                                  pregao    (1.8333, 13) -> (4.39, 7)
+  cola-para-isopor                              pregao    (7.95, 9) -> None
+  desinfetante-acao-limpadora-prolongada        dispensa  (8.75, 152) -> (6.0, 58)
+  desinfetante-acao-limpadora-prolongada        pregao    (23.625, 31) -> (14.04, 15)
+  desinfetante-acao-limpadora-prolongada        todos     (8.75, 168) -> (6.0, 69)
+  detergente-neutro                             pregao    (3.20625, 24) -> (2.5, 21)
+  guardanapo                                    dispensa  (1.99, 52) -> (66.72, 45)
+  guardanapo                                    pregao    (6.135, 16) -> (168.0, 15)
+  guardanapo                                    todos     (1.99, 62) -> (80.76, 62)
+  hipoclorito-5l                                pregao    (20.55, 12) -> (24.12, 6)
+  hipoclorito-5l                                todos     (20.55, 12) -> (24.12, 6)
+  pano-de-chao                                  pregao    (5.97, 14) -> (11.085, 16)
+  pano-multiuso                                 dispensa  (94.495, 14) -> (79.992, 13)
+  pano-multiuso                                 todos     (88.5, 16) -> (75.596, 14)
+  sabao-liquido-5l                              pregao    (29.0, 14) -> (18.55, 8)
+  sabonete                                      pregao    (28.0, 31) -> (23.41, 20)
+matches antes/depois: 624 379
+  lucro detergente-neutro                                  5,116,758 ->        537,081
+  lucro sabonete                                             608,356 ->       -148,824
+  lucro papel-toalha                                       1,474,381 ->        897,363
+  lucro pano-de-chao                                        -777,737 ->       -300,202
+  lucro hipoclorito-5l                                       647,855 ->        329,021
+  lucro pano-multiuso                                    -19,028,510 ->    -18,900,654
+  lucro sabao-liquido-5l                                     247,950 ->        128,053
+  lucro agua-sanitaria                                       113,050 ->         46,125
+  lucro desinfetante-acao-limpadora-prolongada             1,838,222 ->      1,792,347
+  lucro amaciante-5l                                          61,599 ->         39,730
+  lucro limpador-multiuso                                    -28,660 ->         -8,946
+  lucro tinta-para-pincel                                    -19,886 ->         -2,280
+  lucro pasta-para-documento                                   5,934 ->           -708
+  lucro papel-toalha-bobina                                  236,750 ->        230,968
+  lucro artigos-decorativos                                   34,232 ->         29,050
+  lucro caneta-esferografica                                   9,471 ->          6,000
+  lucro sabao-po                                             100,450 ->         97,390
+  lucro clips                                                  6,915 ->          4,804
+  lucro cartolina                                              9,466 ->          7,623
+  lucro cola-liquida                                           3,255 ->          2,171
+  lucro refil-tinta                                              170 ->           -143
+  lucro cola-para-isopor                                      -2,751 ->         -2,694
+  lucro desinfetante-liquido                                    -435 ->           -384
+  lucro envelope-a4                                           -7,030 ->         -7,067
+  lucro grampo-26-6-cx1000                                      -184 ->           -184
+  lucro pen-drive                                            -10,187 ->        -10,187
+  lucro desodorizador-de-ar                                  -13,228 ->        -13,228
+  lucro tesoura-escolar                                        1,870 ->          1,870
+  lucro detergente-liquido                                   -21,762 ->        -21,762
+  lucro fita-adesiva                                         -43,814 ->        -43,814
+  lucro papel-higienico-rolao                               -147,346 ->       -147,346
+  lucro guardanapo                                           -67,988 ->        -67,988
+  lucro papel-a4                                              -5,070 ->         -5,070
+  lucro caneta-hidrografica                                   20,372 ->         20,372
+  lucro grampo-para-grampeador                                 5,636 ->          5,636
+  lucro caneta-marca-texto                                     5,762 ->          5,762
+  lucro esponja-para-limpeza                                 -18,381 ->        -18,381
+  lucro copo-descartavel                                        -316 ->           -316
+  lucro grampeador                                           -17,608 ->        -17,608
+  lucro saco-lixo-20l                                           -624 ->           -624
+  top ('pano-multiuso', '03.09 - "PANO MULTIUSO DE LIMPEZA. ESPECIFICAÇÃO: PANO MULTIUSO DE LIM', 'Rolo', Decimal('85.74'), Decimal('600.000'), Decimal('46384.80'), Decimal('85.74'), Decimal('-18553980'), 'baixa')
+  top ('desinfetante-acao-limpadora-prolongada', 'DESINFETANTE ELIMINA 99,9% DAS BACTERIAS,GERMES E FUNGOS.GALAO 5L. ()', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('7.00'), Decimal('23.63'), Decimal('597831'), 'media')
+  top ('pano-multiuso', '03.08 - "PANO MULTIUSO 28 X 4OCM. ESPECIFICAÇÃO: PANO MULTIUSO DE LIMP', 'Pacote', Decimal('10.25'), Decimal('5.000'), Decimal('386.54'), Decimal('10.25'), Decimal('-394044'), 'baixa')
+  top ('papel-toalha', 'PAPEL TOALHA INTERFOLHA COM 2000 FLS FOLHA DUPLA, NÃO RECICLADO ALTA A', 'FARDO (FARDO)', Decimal('0'), Decimal('2.000'), Decimal('13.27'), Decimal('18.00'), Decimal('332321'), 'media')
+  top ('desinfetante-acao-limpadora-prolongada', 'DESINFETANTE CONCENTRADO GALÃO DE 5 LITROS ()', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('7.00'), Decimal('23.63'), Decimal('298915'), 'media')
+  top ('desinfetante-acao-limpadora-prolongada', 'DESINFETANTE BACTERICIDA E GERMICIDA 5.000ML. ()', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('7.00'), Decimal('23.63'), Decimal('298915'), 'media')
+  top ('hipoclorito-5l', 'HIPOCLORITO DE SÓDIO. SOLUÇÃO SANEANTE E DESINFETANTE A BASE DE HIPOCL', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('14.00'), Decimal('20.55'), Decimal('235748'), 'alta')
+  top ('saco-lixo-100l', 'SACO PLÁSTICO PARA ACONDICIONAMENTO DE LIXO CLASSE I. CONFECCIONADOS C', 'PACOTE (PCT)', Decimal('0'), Decimal('1.000'), Decimal('16.88'), Decimal('33.83'), Decimal('227956'), 'alta')
+  top ('saco-lixo-100l', 'SACO PLÁSTICO PARA LIXO 100LTS COMUM NA COR AZUL. ESPECIFICAÇÃO: CAPAC', 'PACOTE (PCT)', Decimal('0'), Decimal('1.000'), Decimal('16.88'), Decimal('33.83'), Decimal('227956'), 'alta')
+  top ('papel-toalha', 'PAPEL TOALHA INTERFOLHADO, 2 OU 3 DOBRAS, FOLHA SIMPLES EXTRA BRANCO E', 'FARDO (FARDO)', Decimal('0'), Decimal('2.400'), Decimal('15.92'), Decimal('21.60'), Decimal('199393'), 'media')
+  top ('desinfetante-acao-limpadora-prolongada', 'DESINFETANTE ELIMINA 99,9% DAS BACTERIAS,GERMES E FUNGOS.GALAO 5L. ()', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('7.00'), Decimal('23.63'), Decimal('199277'), 'media')
+  top ('pano-de-chao', 'PANO DE CHÃO FLANELADO. ()', 'UNIDADE (UN)', Decimal('0'), Decimal('0.333'), Decimal('4.23'), Decimal('2.08'), Decimal('-156436'), 'media')
+  top ('detergente-neutro', 'Detergente Saneante aspecto físico: líquido, tipo: neutro, composição:', 'Unidade', Decimal('0'), Decimal('1.000'), Decimal('2.00'), Decimal('3.21'), Decimal('124139'), 'media')
+  top ('detergente-neutro', 'Detergente composição: detergente líquido, cloro ativo, sequestrante e', 'Embalagem L', Decimal('0'), Decimal('2.000'), Decimal('3.99'), Decimal('6.41'), Decimal('124139'), 'media')
+  top ('detergente-neutro', 'DETERGENTE LIQUIDO, NEUTRO, GLICERINADO, BIODEGRADÁVEL E TESTADO DERMA', 'UNIDADE (UN)', Decimal('0'), Decimal('1.000'), Decimal('2.00'), Decimal('3.21'), Decimal('124139'), 'alta')
+  top ('desinfetante-acao-limpadora-prolongada', 'DESINFETANTE 5L. DESINFETANTE, ASPECTO FÍSICO: LÍQUIDO. COMPOSIÇÃO ARO', '  GALÃO', Decimal('17.92'), Decimal('1.000'), Decimal('7.00'), Decimal('17.92'), Decimal('118715'), 'media')
+  top ('papel-toalha', 'PAPEL TOALHA INTERFOLHA COM 2000 FLS FOLHA DUPLA, NÃO RECICLADO ALTA A', 'FARDO (FARDO)', Decimal('0'), Decimal('2.000'), Decimal('13.27'), Decimal('18.00'), Decimal('110774'), 'media')
+  top ('desinfetante-acao-limpadora-prolongada', '10.12 - DESINFETANTE LÍQUIDO 5.000ML. ESPECIFICAÇÃO: DESINFETANTE PALM', 'Galão', Decimal('15.2'), Decimal('1.000'), Decimal('7.00'), Decimal('15.20'), Decimal('105635'), 'media')
+  top ('papel-higienico-rolao', 'PAPEL HIGIENICO, ALTA QUALIDADE , 100% FIBRAS CELULÓSICAS VIRGENS, FOL', 'FARDO (FARDO)', Decimal('0'), Decimal('8.000'), Decimal('25.00'), Decimal('21.00'), Decimal('-100764'), 'media')
+  top ('desinfetante-acao-limpadora-prolongada', 'DESINFETANTE CONCENTRADO GALÃO DE 5 LITROS ()', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('7.00'), Decimal('23.63'), Decimal('99638'), 'media')
+  top ('desinfetante-acao-limpadora-prolongada', 'DESINFETANTE BACTERICIDA E GERMICIDA 5.000ML. ()', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('7.00'), Decimal('23.63'), Decimal('99638'), 'media')
+  top ('sabonete', 'SABONETE LÍQUIDO 5 LITROS ANTISSÉPTICO DERMO-SUAVE, PARA LAVAGEM CONST', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('31.81'), Decimal('28.00'), Decimal('-90750'), 'alta')
+  top ('sabonete', 'Sabonete Líquido aspecto físico: líquido viscoso, acidez: ph 6 a 8, ap', 'Galão L', Decimal('0'), Decimal('1.000'), Decimal('31.81'), Decimal('28.00'), Decimal('-90750'), 'media')
+  top ('sabao-liquido-5l', 'SABÃO LÍQUIDO CONCENTRADO. COMPOSTO POR LINEAR ALQUILBENZENO SULFONATO', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('10.00'), Decimal('12.87'), Decimal('89880'), 'alta')
+  top ('papel-toalha-bobina', 'PAPEL TOALHA BOBINA 200 METROS X 6 ROLOS X 20CM, NA COR BRANCA. FOLHA ', 'FARDO (FARDO)', Decimal('0'), Decimal('1.000'), Decimal('8.17'), Decimal('16.99'), Decimal('88668'), 'alta')
+  top ('desinfetante-acao-limpadora-prolongada', '10.06 - DESINFETANTE CONCENTRADO 5.000ML. ESPECIFICAÇÃO: DESINFETANTE ', 'Galão', Decimal('62.03'), Decimal('10.000'), Decimal('70.00'), Decimal('62.03'), Decimal('-81428'), 'baixa')
+  top ('hipoclorito-5l', 'HIPOCLORITO DE SÓDIO. SOLUÇÃO SANEANTE E DESINFETANTE A BASE DE HIPOCL', 'GALAO (GL)', Decimal('0'), Decimal('1.000'), Decimal('14.00'), Decimal('20.55'), Decimal('78583'), 'alta')
+  top ('saco-lixo-100l', 'SACO PLÁSTICO PARA LIXO 100LTS COMUM NA COR AZUL. ESPECIFICAÇÃO: CAPAC', 'PACOTE (PCT)', Decimal('0'), Decimal('1.000'), Decimal('16.88'), Decimal('33.83'), Decimal('75985'), 'alta')
+  top ('saco-lixo-100l', 'SACO PLÁSTICO PARA ACONDICIONAMENTO DE LIXO CLASSE I. CONFECCIONADOS C', 'PACOTE (PCT)', Decimal('0'), Decimal('1.000'), Decimal('16.88'), Decimal('33.83'), Decimal('75985'), 'alta')
+  top ('saco-lixo-100l', 'SACO PARA LIXO 100 LITROS. SACO PARA LIXO, SACO DE POLIETILENO DE BAIX', '  PACOTE', Decimal('51.4'), Decimal('1.000'), Decimal('16.88'), Decimal('33.83'), Decimal('68809'), 'alta')
+ensaio desfeito (nada gravado)
