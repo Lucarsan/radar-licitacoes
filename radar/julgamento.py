@@ -511,15 +511,72 @@ def _qtd_variantes(q):
 _INICIO_ITEM = re.compile(r"^\W{0,2}\d{1,3}\.\d{1,3}\b")
 
 
+_NUM_EXT = {"UM": "1", "UMA": "1", "DOIS": "2", "DUAS": "2", "TRES": "3", "QUATRO": "4", "CINCO": "5", "SEIS": "6",
+            "SETE": "7", "OITO": "8", "NOVE": "9", "DEZ": "10", "DOZE": "12"}
+
+
+def _radical(w):
+    w = _NUM_EXT.get(w, w)
+    return w[:5] if len(w) >= 5 else w
+
+
+def _qtd_regex(q):
+    """Regex da quantidade como aparece nas tabelas: 1685 / 1.685 / 1.685,0 / 1.685,00."""
+    try:
+        q = float(q)
+    except (TypeError, ValueError):
+        return None
+    if q <= 0:
+        return None
+    if q != int(q):
+        alt = [f"{q:.2f}".replace(".", ","), f"{q:.1f}".replace(".", ",")]
+    else:
+        i = int(q)
+        alt = sorted({str(i), f"{i:,}".replace(",", ".")}, key=len, reverse=True)
+    return re.compile(r"(?<![\d.,/A-Z])(?:" + "|".join(re.escape(x) for x in alt) + r")(?:,0+)?(?![\d%A-Z]|[.,]\d)")
+
+
+_NUM_ITEM = re.compile(r"^\W{0,2}\d{1,4}(?:\.\d{1,3})?\W{0,2}$|^\W{0,2}\d{1,3}\.\d{1,3}\s")
+
+
 def grupos_por_descricao(texto, itens_desc):
-    """Monta os lotes achando cada item do PNCP na tabela do edital/TR pela descrição + quantidade, e vendo debaixo de
-    qual cabeçalho de lote ele está ("LOTE 01 - ...", "LOTE I", "GRUPO 2"). Não depende da numeração dos itens
-    (1, 1.1, 01.001...) nem de valores na tabela. `itens_desc` = [(numero, descricao, quantidade)].
+    """Tenta cada tabela de lotes do texto (uma sequência de cabeçalhos 1, 2, 3... até a numeração recomeçar),
+    na ordem, e depois o texto inteiro. Editais costumam repetir os lotes em outras tabelas (distribuição por
+    secretaria, demanda), e uma quantidade igual numa delas não pode puxar o item para o lote errado."""
+    brutas = (texto or "").split("\n")
+    nl = [norm(l) for l in brutas]
+    secoes, maior, ini = [], 0, None
+    for i, t in enumerate(nl):
+        m = _CAB_LOTE.match(t)
+        if not (m and "R$" not in t and len(t) < 140):
+            continue
+        n = _num_lote(m.group(1))
+        if n is None:
+            continue
+        if ini is None:
+            ini = i
+        elif n < maior and maior >= 2:          # recomeçou: começa outra tabela
+            secoes.append((ini, i))
+            ini, maior = i, 0
+        maior = max(maior, n)
+    if ini is not None:
+        secoes.append((ini, len(nl)))
+    for a, b in secoes[:6]:
+        r = _grupos_por_descricao(nl[a:b], itens_desc, brutas[a:b])
+        if r[0]:
+            return r
+    return _grupos_por_descricao(nl, itens_desc, brutas) if len(secoes) > 1 else (None, None)
+
+
+def _grupos_por_descricao(nl, itens_desc, brutas):
+    """Monta os lotes achando cada item do PNCP na tabela do edital/TR pela quantidade + descrição e vendo debaixo de
+    qual cabeçalho de lote ele está ("LOTE 01 - ...", "GRUPO 2", "LOTE I", ou o lote escrito em cada linha).
+    Não depende da numeração dos itens (1, 1.1, 01.001 ou o número interno do PNCP) nem de valores na tabela.
+    As palavras são comparadas pelo radical (REVERSIVEL = REVERSIVEIS, TRES = 3), porque o PNCP costuma trazer a
+    descrição padronizada do catálogo e o edital, a própria. `itens_desc` = [(numero, descricao, quantidade)].
     Retorna (grupos, nota) ou (None, None). A nota avisa quando o lote do edital tem bem mais linhas que os itens
     do PNCP (órgão cadastrou no PNCP só o 1º item de cada lote)."""
-    linhas = (texto or "").split("\n")
-    nl = [norm(l) for l in linhas]
-    cabs = []          # (linha, chave, rótulo)
+    cabs = []          # (linha, chave, nome)
     for i, t in enumerate(nl):
         m = _CAB_LOTE.match(t)
         if m and "R$" not in t and len(t) < 140:
@@ -529,11 +586,11 @@ def grupos_por_descricao(texto, itens_desc):
             resto = re.sub(r"\s+", " ", m.group(2)).strip(" -–—:.")
             nome = resto if resto and sum(c.isalpha() or c == " " for c in resto) >= 0.85 * len(resto) else ""
             cabs.append((i, (n, norm(nome)), nome))
-    if len({c[1] for c in cabs}) < 2:
+    if len({c[1][0] for c in cabs}) < 2:
         return None, None
-    palavras = [set(re.findall(r"[A-Z0-9]+", t)) for t in nl]
-    janela = [palavras[i] | (palavras[i + 1] if i + 1 < len(nl) else set()) | (palavras[i + 2] if i + 2 < len(nl) else set())
-              for i in range(len(nl))]
+    eh_cab = {c[0] for c in cabs}
+    # prefixos de 3 a 5 letras de cada palavra: "GEL" acha "GELEIA", "REVER" acha "REVERSIVEIS"
+    rad = [{p for w in re.findall(r"[A-Z0-9,]+", t) for p in {_radical(w), w[:3], w[:4], w}} for t in nl]
     inicio = cabs[0][0]
 
     def lote_de(i):
@@ -545,64 +602,103 @@ def grupos_por_descricao(texto, itens_desc):
                 break
         return k
 
-    grupos, usados = {}, set()
+    def bloco(L):
+        """Palavras da linha da quantidade e das linhas logo acima (a descrição), sem passar de um cabeçalho de lote."""
+        w = set(rad[L]) | (rad[L + 1] if L + 1 < len(nl) and L + 1 not in eh_cab else set())
+        for k in range(L - 1, max(inicio, L - 25) - 1, -1):
+            w |= rad[k]
+            if k in eh_cab or _NUM_ITEM.match(nl[k]):   # chegou no começo do item ("92", "1.1") ou no cabeçalho
+                break
+        return w
+
+    blocos = {}
+
+    def bl(L):
+        if L not in blocos:
+            blocos[L] = bloco(L)
+        return blocos[L]
+
+    todos = []          # (num, [(score, L)])
     for num, desc, qtd in itens_desc:
         toks = []
-        for w in re.findall(r"[A-Z][A-Z0-9]+", norm(desc)):
-            if len(w) >= 3 and w not in _PARADA and w not in toks:
-                toks.append(w)
-            if len(toks) >= 6:
+        for w in re.findall(r"[A-Z0-9]+", norm(desc)):
+            if (len(w) >= 3 or w in _NUM_EXT.values()) and w not in _PARADA and not w.isdigit() or w in _NUM_EXT:
+                r = _radical(w)
+                if r not in toks:
+                    toks.append(r)
+            if len(toks) >= 8:
                 break
-        if len(toks) < 2:
+        # medidas ("200L", "5000ML", "40CM") separam produtos quase iguais (saco de 100 L x saco de 200 L)
+        medidas = [m for m in dict.fromkeys(re.findall(r"\b\d+(?:,\d+)?(?:L|ML|KG|G|M|CM|MM)\b", norm(desc)))][:3]
+        rq = _qtd_regex(qtd)
+        if len(toks) < 2 or rq is None:
             return None, None
-        variantes = _qtd_variantes(qtd)
         cands = []
-        for i in range(inicio, len(nl)):
-            sc = sum(w in janela[i] for w in toks) / len(toks)
-            if sc < 0.67:
+        for L in range(inicio, len(nl)):
+            if not rq.search(brutas[L].upper()):   # no texto original: "200mts" não é quantidade, "1.685,0 Litro" é
                 continue
-            fim = i + 1
-            while fim < min(len(nl), i + 10) and not _INICIO_ITEM.match(nl[fim]):
-                fim += 1
-            perto = " ".join(nl[max(0, i - 2): fim])
-            tem_q = any(re.search(rf"(?<![\d.,]){re.escape(v)}(?![\d]|,\d)", perto) for v in variantes)
-            cands.append((tem_q, sc, -i, i))
-        if not cands:
-            return None, None
+            b = bl(L)
+            # o nome do produto (1ª palavra) pesa o dobro: é o que sempre aparece igual no PNCP e no edital
+            sc = (2 * (toks[0] in b) + sum(t in b for t in toks[1:])) / (len(toks) + 1)
+            if medidas:
+                sc += 0.2 * sum(m in b for m in medidas) / len(medidas)
+            if sc >= 0.3 and toks[0] in b:
+                cands.append((sc, -L, L))
         cands.sort(reverse=True)
-        com_q = [c for c in cands if c[0] and c[3] not in usados]
-        if com_q:
-            i = com_q[0][3]
-        else:
-            # sem a quantidade, só aceita se todos os candidatos bons caem no mesmo lote
-            melhores = [c for c in cands if c[1] >= cands[0][1] - 0.01]
-            if len({lote_de(c[3])[1] for c in melhores}) != 1:
+        todos.append((num, cands))
+    # os itens mais inequívocos escolhem primeiro (maior nota e maior folga para o 2º lugar), para um produto não
+    # pegar a linha de outro que tem a mesma quantidade
+    def certeza(x):
+        c = x[1]
+        return (c[0][0], c[0][0] - (c[1][0] if len(c) > 1 else 0))
+    grupos, usados, perdidos = {}, set(), []
+    for num, cands in sorted(todos, key=lambda x: certeza(x) if x[1] else (0, 0), reverse=True):
+        livres = [c for c in cands if c[2] not in usados]
+        if livres and livres[0][0] < 0.5:
+            empatados = [c for c in livres if c[0] > livres[0][0] - 0.15]
+            if len({lote_de(c[2])[1][0] for c in empatados}) > 1:   # empate entre lotes diferentes: não dá para saber
+                livres = []
+        if not livres:
+            perdidos.append(num)
+            # até 10% dos itens (no mínimo 1) podem não ser achados (o PNCP às vezes tem outra quantidade que a do
+            # edital); mais que isso, a leitura não é confiável
+            if len(perdidos) > max(1, len(itens_desc) // 10):
                 return None, None
-            i = melhores[0][3]
-        usados.add(i)
-        cab = lote_de(i)
-        grupos.setdefault(cab, []).append(num)
+            continue
+        L = livres[0][2]
+        usados.add(L)
+        cab = lote_de(L)
+        grupos.setdefault(cab[1], (cab, []))[1].append(num)
+    # "GRUPO 1" sem nome (repetido em outra tabela ou em cada linha) é o mesmo "GRUPO 1 - EXCLUSIVO" quando só há um
+    for k in [k for k in grupos if not k[1]]:
+        nomeados = [x for x in grupos if x[0] == k[0] and x[1]]
+        if len(nomeados) == 1:
+            grupos[nomeados[0]][1].extend(grupos.pop(k)[1])
     if len(grupos) < 2:
         return None, None
-    ordem = sorted(grupos, key=lambda c: c[0])
+    ordem = sorted(grupos.values(), key=lambda x: x[0][0])
     out = {}
-    for c in ordem:
-        n, nome = c[1][0], c[2]
+    for cab, nums in ordem:
+        n, nome = cab[1][0], cab[2]
         rot = f"Lote {n}" + (f": {nome[:60].capitalize()}" if nome else "")
         while rot in out:
             rot += " "
-        out[rot] = sorted(grupos[c])
+        out[rot] = sorted(nums)
     # quantas linhas de item cada lote tem no edital (números "1", "1.1", "01.001" no começo da linha)
     nota = None
     linhas_lote = []
+    chaves = {k for k in grupos}
     for k, c in enumerate(cabs):
         fim = cabs[k + 1][0] if k + 1 < len(cabs) else len(nl)
-        if c in grupos:
+        if c[1] in chaves and c is grupos[c[1]][0]:
             n_linhas = sum(1 for t in nl[c[0] + 1: fim] if re.match(r"^\W{0,2}(?:\d{1,3}\.\d{1,3}\b|\d{1,3}\s+[A-Z]{3})", t))
-            linhas_lote.append((n_linhas, len(grupos[c])))
+            linhas_lote.append((n_linhas, len(grupos[c[1]][1])))
+    if perdidos:
+        nota = (f"{len(perdidos)} {'item não foi achado' if len(perdidos) == 1 else 'itens não foram achados'} na tabela "
+                f"dos lotes com a mesma quantidade do PNCP (item {', '.join(str(x) for x in sorted(perdidos))}); confira no edital")
     if linhas_lote and all(n >= 3 * m and n >= 3 for n, m in linhas_lote):
         media = round(sum(n for n, _ in linhas_lote) / len(linhas_lote))
-        nota = (f"atenção: no PNCP cada lote aparece só com {'o 1º item' if all(m == 1 for _, m in linhas_lote) else 'parte dos itens'}; "
+        nota = (nota + "; " if nota else "") + (f"atenção: no PNCP cada lote aparece só com {'o 1º item' if all(m == 1 for _, m in linhas_lote) else 'parte dos itens'}; "
                 f"no edital cada lote tem cerca de {media} itens, então o preço do PNCP não é o do lote inteiro")
     return out, nota
 
