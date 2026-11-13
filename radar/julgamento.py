@@ -731,7 +731,7 @@ def _n_paginas(dados):
         return 0
 
 
-OCR_TABELAS_MAX = 60   # páginas lidas por OCR quando os lotes estão numa tabela escaneada
+OCR_TABELAS_MAX = 40   # páginas lidas por OCR quando os lotes estão numa tabela escaneada
 
 
 def _compor(texto, numeros, itens, valores, descs=None):
@@ -908,16 +908,30 @@ def classificar_pendentes(conn, limite=25, prazo_s=240):
                                       AND NOT EXISTS (SELECT 1 FROM compra_itens ci WHERE ci.compra_id=c.id AND ci.grupo IS NOT NULL)
                                       AND (c.julgamento_em IS NULL OR c.julgamento_em < now() - interval '24 hours')))
                            ORDER BY NOT c.julgamento_ok DESC, c.encerramento LIMIT %s""", (db.agora(), ocr, limite)).fetchall()
+    conn.commit()
     inicio, n = time.time(), 0
     for cid, link, plat in pend:
         if time.time() - inicio > prazo_s:
             break
+        # conexão própria para cada licitação: a leitura (download + OCR) pode levar minutos e o banco encerra
+        # conexões paradas; assim uma leitura demorada não derruba a rodada inteira
+        c = db.conectar()
         try:
-            classificar(conn, cid, link, plat)
+            classificar(c, cid, link, plat)
+            c.commit()
             n += 1
         except Exception as ex:
             print("julgamento falhou", cid, ex)
-            conn.rollback()
-            conn.execute("UPDATE compras SET julgamento_ok=true, julgamento_em=now() WHERE id=%s", (cid,))
-        conn.commit()
+            try:
+                c.close()
+            except Exception:
+                pass
+            c = db.conectar()
+            c.execute("UPDATE compras SET julgamento_ok=true, julgamento_em=now() WHERE id=%s", (cid,))
+            c.commit()
+        finally:
+            try:
+                c.close()
+            except Exception:
+                pass
     return n

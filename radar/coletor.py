@@ -292,6 +292,12 @@ def rodar():
         conn.commit()
         baixar_arquivos(conn)
         n_julg = julgamento.classificar_pendentes(conn)
+        # a leitura dos editais pode ter levado minutos com esta conexão parada: abre outra para o resto da rodada
+        try:
+            conn.close()
+        except Exception:
+            pass
+        conn = db.conectar()
         if telegram.chat_id(conn):
             alertas = alertar_novas(conn, cfg, primeira)
             alertas += alertar_prazos(conn)
