@@ -87,17 +87,20 @@
 {% if not a.composicao or a.soltos %}
 <form class="panel" method="post" action="/compra/{{ c.id }}/participar" id="escolher">
   <div class="spread"><h2>{{ '2. Itens fora de grupo' if a.composicao else '1. Escolha os itens para participar' }}</h2>
-    <span class="tiny muted">Margem verde = dá a margem mínima de {{ cfg.margem_min_pct|round|int }}% no preço vencedor.</span></div>
+    {% if cats_serv %}<span class="tiny muted">Serviço · {{ cats_serv|join(', ') }}</span>
+    {% else %}<span class="tiny muted">Margem verde = dá a margem mínima de {{ cfg.margem_min_pct|round|int }}% no preço vencedor.</span>{% endif %}</div>
   {% if lista %}
     {{ tabela(lista, cfg, mm, selecionavel=true, sel=sel) }}
-  {% else %}<div class="muted small">Nenhum item desta licitação casou com o catálogo.</div>{% endif %}
+  {% elif not cats_serv %}<div class="muted small">Nenhum item desta licitação casou com o catálogo.</div>{% endif %}
   {% set soltos_n = a.soltos|map(attribute='numero')|list %}
   {% set outros = itens|rejectattr(0, 'in', casados)|selectattr(0, 'in', soltos_n)|list %}
   {% for n in sel if n not in soltos_n %}<input type="hidden" name="item" value="{{ n }}">{% endfor %}
   {% if outros %}
-  <details>
-    <summary>Outros {{ outros|length }} itens (sem preço no catálogo)</summary>
-    <div class="tbl"><table><tbody>
+  {% if not cats_serv %}<details>
+    <summary>Outros {{ outros|length }} itens (sem preço no catálogo)</summary>{% endif %}
+    <div class="tbl"><table>
+    {% if cats_serv %}<thead><tr><th></th><th>Item</th><th>Descrição</th><th class="r">Qtd</th><th class="r">Órgão paga</th></tr></thead>{% endif %}
+    <tbody>
     {% for n, desc, qtd, un, vu, vt, benef in outros %}
       <tr class="{{ 'hit' if sel.get(n) }}">
         <td><input type="checkbox" name="item" value="{{ n }}" {{ 'checked' if sel.get(n) }} aria-label="item {{ n }}"></td>
@@ -108,7 +111,7 @@
       </tr>
     {% endfor %}
     </tbody></table></div>
-  </details>
+  {% if not cats_serv %}</details>{% endif %}
   {% endif %}
   <div class="row"><button class="pri">{{ 'Atualizar itens escolhidos' if part else 'Participar com os itens marcados' }}</button>
     <span class="tiny muted">Ao confirmar, o sistema prepara a proposta, o checklist, os prazos e as mensagens para os fornecedores.</span></div>

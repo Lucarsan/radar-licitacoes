@@ -392,12 +392,13 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
         if achados:
             sugestoes[n] = achados
     lista = sorted(casados.values(), key=lambda m: m["numero"])
+    cats_serv = [] if lista else servicos.classificar(c["objeto"], " | ".join(i[1] or "" for i in itens))
     if a["composicao"]:
         soltos = {i["numero"] for i in a["soltos"]}
         lista = [m for m in lista if m["numero"] in soltos]
     return render(req, "compra.html", c=c, a=a, itens=itens, casados=casados, lista=lista,
                   sel=sel, part=part, msgs=msgs, total_part=total_part, arqs=arqs, ac=ac, prazos=prazos, notas=notas,
-                  sugestoes=sugestoes,
+                  sugestoes=sugestoes, cats_serv=cats_serv,
                   fases=FASES, fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, mm=mm,
                   lucro=a["lucro"], custo=a["custo"],
                   docs=_situacao_docs(conn, c["encerramento"] or db.agora()), falta_empresa=falta_empresa,
