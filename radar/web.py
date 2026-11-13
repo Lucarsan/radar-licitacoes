@@ -387,7 +387,10 @@ def portal_ce_buscar(c: str, u=Depends(usuario), conn=Depends(conexao)):
     except Exception as ex:
         conn.rollback()
         print("portal CE (painel):", ex)
-        msg = "falhou"
+        # o painel não conseguiu: marca como pedida, para o robô baixar na próxima rodada, e chama o robô
+        conn.execute("UPDATE compras SET portal_em='epoch' WHERE id=%s", (c,))
+        conn.commit()
+        msg = "robo" if _disparar_github("coletor") else "falhou"
     return RedirectResponse(f"/compra/{c}?portal={msg}#arquivos", status_code=303)
 
 

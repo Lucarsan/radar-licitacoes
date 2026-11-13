@@ -39,7 +39,8 @@
     <div><a href="{{ a[3] }}" target="_blank" rel="noopener">{{ a[1] }}</a> <span class="muted small">· {{ a[2] }}</span></div>
   {% else %}<div class="muted small">Nenhum arquivo publicado no PNCP.</div>{% endfor %}
   {% if portal_ce %}
-    {% if portal_msg == 'falhou' %}<div class="small" style="margin:6px 0"><b>O portal do Estado não respondeu agora.</b> O robô tenta de novo na próxima rodada (em até 30 min).</div>{% endif %}
+    {% if portal_msg == 'falhou' %}<div class="small" style="margin:6px 0"><b>O painel não conseguiu abrir o portal do Estado agora.</b> O robô baixa os anexos desta cotação na próxima rodada (em até 30 min).</div>
+    {% elif portal_msg == 'robo' %}<div class="small" style="margin:6px 0"><b>Pedido enviado ao robô.</b> Os anexos aparecem aqui em uns 10 minutos (recarregue a página).</div>{% endif %}
     {% if not portal_tem %}
     <form method="post" action="/portal-ce/buscar?c={{ c.id }}" class="row" style="margin:6px 0;gap:8px;align-items:center">
       <span class="small">Cotação do Estado (CoEP {{ portal_coep }}): o TR e os anexos ficam no Portal de Compras CE. O robô busca sozinho; para não esperar:</span>
