@@ -1,33 +1,131 @@
 {% extends "base.html" %}
+{% import "_abas.html" as ab %}
 {% block title %}Acompanhando{% endblock %}
 {% block body %}
-
-
-<section class="panel">
-  <h3>Próximos prazos</h3>
-  {% for pid, t, q, cid, mun in prazos %}
-    <div class="row small"><b style="min-width:92px">{{ dt(q) }}</b> <span>{{ t }}</span> <a href="/compra/{{ cid }}">{{ mun }}</a> <span class="{{ 'badge b-bad' if (q - agora).total_seconds() < 86400 else 'muted' }}">{{ falta(q, agora) }}</span></div>
-  {% else %}<div class="muted small">Nenhum prazo pela frente.</div>{% endfor %}
-</section>
-
-{% if not cards %}
-<div class="panel muted">Você ainda não está acompanhando nenhuma licitação. No Radar, clique em "Acompanhar" nas que quer disputar.</div>
-{% endif %}
-
-<div class="kan">
-{% for k, nome in fases %}{% if cards.get(k) %}
-  <div class="col">
-    <h3>{{ nome }} ({{ cards[k]|length }})</h3>
-    {% for x in cards[k] %}
-    <a class="card" href="/compra/{{ x.id }}" style="text-decoration:none;color:inherit">
-      <div class="t">{{ x.municipio }}</div>
-      <div class="small muted">{{ x.orgao }}</div>
-      <div class="small">{{ x.modalidade }}{% if x.valor %} · proposta {{ brl(x.valor) }}{% endif %}</div>
-      {% if x.prox %}<div class="small"><b>{{ dt(x.prox) }}</b> {{ x.prox_t }}</div>{% endif %}
-      <div class="tiny muted">Tarefas: {{ x.feitos }}/{{ x.total }}</div>
-    </a>
-    {% endfor %}
-  </div>
-{% endif %}{% endfor %}
+{% set volta = '/acompanhamento?aba=' ~ aba ~ ('&id=' ~ sel.id if sel else '') %}
+<div class="kpis">
+  {{ ab.kpi('Em andamento', por_aba.andamento|length) }}
+  {{ ab.kpi('Prazo nas próximas 48 h', n_48h, 'urg' if n_48h else '') }}
+  {{ ab.kpi('Tarefas pendentes', n_tarefas) }}
+  {{ ab.kpi('Valor das propostas em andamento', brl(valor_propostas, 0) if valor_propostas else '—') }}
 </div>
+
+<nav class="abas abas-sub" aria-label="Situação">
+  {% for k, nome, _ in abas %}
+  <a href="/acompanhamento?aba={{ k }}" class="{{ 'on' if aba == k }}">{{ nome }} <span class="cont">{{ por_aba[k]|length }}</span></a>
+  {% endfor %}
+</nav>
+
+{% if not lista %}
+<div class="panel muted">{% if aba == 'andamento' %}Nenhuma licitação em andamento. No Radar, clique em <b>Acompanhar</b> nas que você quer disputar: elas aparecem aqui com fase, tarefas e prazos.{% else %}Nada por aqui ainda.{% endif %}</div>
+{% else %}
+<div class="acomp">
+  <ul class="acomp-lista" aria-label="Licitações">
+  {% for x in lista %}
+    <li><a href="/acompanhamento?aba={{ aba }}&id={{ x.id|urlencode }}" class="ac-item {{ 'on' if sel and sel.id == x.id }}" {{ 'aria-current=true' if sel and sel.id == x.id }}>
+      <span class="ac-l1"><b>{{ x.municipio }}</b><span class="badge {{ 'b-ok' if x.fase in ('homologada','empenho','entregue','pago') else ('b-bad' if x.fase == 'perdida' else 'b-acc') }}">{{ fase_nome[x.fase] }}</span></span>
+      <span class="tiny muted ac-org">{{ x.orgao }}</span>
+      <span class="ac-l3 tiny">
+        {% if x.atrasados %}<span class="urg">{{ x.atrasados|length }} prazo(s) vencido(s)</span>
+        {% elif x.prox %}<span class="{{ 'urg' if (x.prox.quando - agora).total_seconds() < 172800 else 'muted' }}">{{ x.prox.titulo }} · {{ falta(x.prox.quando, agora) }}</span>
+        {% else %}<span class="muted">sem prazo pela frente</span>{% endif %}
+        <span class="muted">{{ x.feitos }}/{{ x.checklist|length }} tarefas</span>
+      </span>
+      <span class="ac-barra" aria-hidden="true"><span style="width:{{ ((x.feitos / x.checklist|length) * 100)|round|int if x.checklist else 0 }}%"></span></span>
+    </a></li>
+  {% endfor %}
+  </ul>
+
+  {% if sel %}
+  <section class="acomp-det" aria-label="Detalhes de {{ sel.municipio }}">
+    <header class="ad-cab">
+      <div>
+        <h2>{{ sel.municipio }}</h2>
+        <div class="small muted">{{ sel.orgao }}{% if sel.unidade and sel.unidade != sel.orgao %} · {{ sel.unidade }}{% endif %}</div>
+        <div class="tiny muted">{{ sel.modalidade }}{% if sel.numero %} nº {{ sel.numero }}{% endif %}{% if sel.plataforma %} · {{ sel.plataforma }}{% endif %}</div>
+      </div>
+      <div class="row">
+        <a class="btn pri" href="/compra/{{ sel.id }}">Abrir licitação</a>
+        {% if sel.link %}<a class="btn" href="{{ sel.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
+        <a class="btn" href="{{ link_pncp(sel.cnpj, sel.ano, sel.seq) }}" target="_blank" rel="noopener">PNCP</a>
+      </div>
+    </header>
+    <p class="small ad-obj">{{ (sel.objeto or '')[:300] }}{% if (sel.objeto or '')|length > 300 %}…{% endif %}</p>
+
+    <div class="ad-num">
+      <div><span class="tiny muted">Propostas até</span><b>{{ dt(sel.encerramento) }}</b><span class="tiny {{ 'urg' if sel.encerramento and (sel.encerramento - agora).total_seconds() < 172800 else 'muted' }}">{{ falta(sel.encerramento, agora) }}</span></div>
+      <div><span class="tiny muted">Valor estimado</span><b>{{ brl(sel.estimado, 0) if sel.estimado else '—' }}</b></div>
+      <div><span class="tiny muted">Sua proposta</span><b>{{ brl(sel.valor, 0) if sel.valor else '—' }}</b>{% if sel.n_part %}<span class="tiny muted">{{ sel.n_part }} item(ns) escolhidos</span>{% endif %}</div>
+    </div>
+
+    <div class="ad-bloco">
+      <h3>Fase</h3>
+      <ol class="etapas">
+      {% for e in etapas %}
+        <li class="{{ 'feita' if loop.index0 < sel.etapa else ('atual' if loop.index0 == sel.etapa else '') }}">
+          <form method="post" action="/compra/{{ sel.id }}/fase"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="fase" value="{{ e }}">
+            <button type="submit" title="Mudar para: {{ fase_nome[e] }}" {{ 'aria-current=step' if loop.index0 == sel.etapa }}><span class="ponto">{{ loop.index }}</span><span class="nome">{{ fase_nome[e] }}</span></button>
+          </form>
+        </li>
+      {% endfor %}
+      </ol>
+      <div class="ad-passo"><b>Próximo passo:</b> {{ sel.proximo_passo }}</div>
+      <div class="row tiny">
+        {% if sel.fase not in ('perdida', 'desistiu') %}
+        <form class="inline" method="post" action="/compra/{{ sel.id }}/fase"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="fase" value="perdida"><button class="link">Marcar como perdida</button></form>
+        · <form class="inline" method="post" action="/compra/{{ sel.id }}/fase"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="fase" value="desistiu"><button class="link">Desistir</button></form>
+        {% else %}
+        <form class="inline" method="post" action="/compra/{{ sel.id }}/fase"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="fase" value="interesse"><button class="link">Voltar a acompanhar</button></form>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="ad-grade">
+      <div class="ad-bloco">
+        <h3>O que já fiz e o que falta <span class="muted">· {{ sel.feitos }}/{{ sel.checklist|length }}</span></h3>
+        <ul class="check">
+        {% for t in sel.checklist %}
+          <li>
+            <form class="inline" method="post" action="/compra/{{ sel.id }}/checklist"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="i" value="{{ loop.index0 }}">
+              <input type="checkbox" {{ 'checked' if t.ok }} onchange="this.form.submit()" aria-label="{{ t.t }}"></form>
+            <span class="{{ 'done' if t.ok }}" style="flex:1">{{ t.t }}</span>
+            <form class="inline" method="post" action="/compra/{{ sel.id }}/checklist"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="remover" value="{{ loop.index0 }}"><button class="x" title="Remover tarefa" aria-label="Remover tarefa: {{ t.t }}">&times;</button></form>
+          </li>
+        {% else %}<li class="muted small">Sem tarefas.</li>{% endfor %}
+        </ul>
+        <form method="post" action="/compra/{{ sel.id }}/checklist" class="row" style="flex-wrap:nowrap"><input type="hidden" name="volta" value="{{ volta }}">
+          <label class="sr" for="nova-tarefa">Nova tarefa</label><input id="nova-tarefa" name="novo" placeholder="Nova tarefa" style="flex:1" required><button>Adicionar</button></form>
+      </div>
+
+      <div class="ad-bloco">
+        <h3>Prazos <span class="muted">· alerta no Telegram 24 h e 2 h antes</span></h3>
+        <ul class="check">
+        {% for p in sel.prazos %}
+          <li>
+            <form class="inline" method="post" action="/prazo/{{ p.id }}/feito"><input type="checkbox" {{ 'checked' if p.feito }} onchange="this.form.submit()" aria-label="Feito: {{ p.titulo }}"></form>
+            <span class="{{ 'done' if p.feito }}" style="flex:1"><b>{{ dt(p.quando) }}</b> {{ p.titulo }}
+              {% if not p.feito %}<span class="tiny {{ 'urg' if (p.quando - agora).total_seconds() < 172800 else 'muted' }}">({{ falta(p.quando, agora) }})</span>{% endif %}</span>
+          </li>
+        {% else %}<li class="muted small">Sem prazos.</li>{% endfor %}
+        </ul>
+        <form method="post" action="/compra/{{ sel.id }}/prazo" class="row"><input type="hidden" name="volta" value="{{ volta }}">
+          <label class="sr" for="prazo-t">O quê</label><input id="prazo-t" name="titulo" placeholder="Ex.: enviar habilitação" style="flex:1 1 160px" required>
+          <label class="sr" for="prazo-q">Quando</label><input id="prazo-q" type="datetime-local" name="quando" required>
+          <button>Adicionar</button></form>
+      </div>
+    </div>
+
+    <form method="post" action="/compra/{{ sel.id }}/salvar" class="ad-bloco ad-notas">
+      <input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="fase" value="{{ sel.fase }}">
+      <h3>Anotações e valor da proposta</h3>
+      <div class="row" style="align-items:flex-start">
+        <label style="flex:1 1 320px">Anotações<textarea name="notas" placeholder="O que foi feito, o que o pregoeiro pediu, o que falta...">{{ sel.notas or '' }}</textarea></label>
+        <label style="flex:0 1 200px">Valor da proposta (R$)<input name="valor_proposta" inputmode="decimal" value="{{ ('%.2f'|format(sel.valor|float))|replace('.', ',') if sel.valor else '' }}" placeholder="0,00"></label>
+      </div>
+      <div><button class="pri">Salvar</button></div>
+    </form>
+  </section>
+  {% endif %}
+</div>
+{% endif %}
 {% endblock %}

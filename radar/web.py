@@ -514,18 +514,32 @@ async def participacao_salvar(req: Request, cid: str, u=Depends(usuario), conn=D
     return RedirectResponse(f"/compra/{cid}#participacao", status_code=303)
 
 
+def _de_volta(destino, padrao):
+    """Volta para o Acompanhando quando a ação veio de lá; senão, para a página da licitação."""
+    return RedirectResponse(destino if destino.startswith("/acompanhamento") else padrao, status_code=303)
+
+
 @app.post("/compra/{cid:path}/salvar")
-def salvar_acomp(req: Request, cid: str, fase: str = Form(...), notas: str = Form(""), valor_proposta: str = Form(""),
-                 u=Depends(usuario), conn=Depends(conexao)):
-    conn.execute("""UPDATE acompanhamento SET fase=%s, notas=%s, valor_proposta=%s, atualizado=now() WHERE compra_id=%s""",
-                 (fase, notas, _valor(valor_proposta), cid))
+def salvar_acomp(req: Request, cid: str, fase: str = Form(...), notas: str = Form(""), valor_proposta: str | None = Form(None),
+                 volta: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    conn.execute("UPDATE acompanhamento SET fase=%s, notas=%s, atualizado=now() WHERE compra_id=%s", (fase, notas, cid))
+    if valor_proposta is not None:
+        conn.execute("UPDATE acompanhamento SET valor_proposta=%s WHERE compra_id=%s", (_valor(valor_proposta), cid))
     conn.commit()
-    return RedirectResponse(f"/compra/{cid}", status_code=303)
+    return _de_volta(volta, f"/compra/{cid}")
+
+
+@app.post("/compra/{cid:path}/fase")
+def mudar_fase(req: Request, cid: str, fase: str = Form(...), volta: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    if fase in FASE_NOME:
+        conn.execute("UPDATE acompanhamento SET fase=%s, atualizado=now() WHERE compra_id=%s", (fase, cid))
+        conn.commit()
+    return _de_volta(volta, f"/compra/{cid}")
 
 
 @app.post("/compra/{cid:path}/checklist")
 def checklist(req: Request, cid: str, i: int = Form(-1), novo: str = Form(""), remover: int = Form(-1),
-              u=Depends(usuario), conn=Depends(conexao)):
+              volta: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
     r = conn.execute("SELECT checklist FROM acompanhamento WHERE compra_id=%s", (cid,)).fetchone()
     lista = list(r[0] or []) if r else []
     if 0 <= i < len(lista):
@@ -537,16 +551,16 @@ def checklist(req: Request, cid: str, i: int = Form(-1), novo: str = Form(""), r
     conn.execute("UPDATE acompanhamento SET checklist=%s::jsonb, atualizado=now() WHERE compra_id=%s",
                  (json.dumps(lista, ensure_ascii=False), cid))
     conn.commit()
-    return RedirectResponse(f"/compra/{cid}#checklist", status_code=303)
+    return _de_volta(volta, f"/compra/{cid}#checklist")
 
 
 @app.post("/compra/{cid:path}/prazo")
-def novo_prazo(req: Request, cid: str, titulo: str = Form(...), quando: str = Form(...),
+def novo_prazo(req: Request, cid: str, titulo: str = Form(...), quando: str = Form(...), volta: str = Form(""),
                u=Depends(usuario), conn=Depends(conexao)):
     conn.execute("INSERT INTO prazos(compra_id, titulo, quando) VALUES (%s,%s,%s)",
                  (cid, titulo.strip(), datetime.fromisoformat(quando)))
     conn.commit()
-    return RedirectResponse(f"/compra/{cid}#prazos", status_code=303)
+    return _de_volta(volta, f"/compra/{cid}#prazos")
 
 
 @app.post("/prazo/{pid}/feito")
@@ -615,28 +629,71 @@ def gerar_pacote(c: str, u=Depends(usuario), conn=Depends(conexao)):
 
 
 # ------------------------------------------------------------------ acompanhamento
+ETAPAS = ["interesse", "proposta", "sessao", "habilitacao", "homologada", "empenho", "entregue", "pago"]
+ABAS_ACOMP = [("andamento", "Em andamento", ("interesse", "proposta", "sessao", "habilitacao")),
+              ("ganhas", "Ganhas / entrega", ("homologada", "empenho", "entregue")),
+              ("encerradas", "Encerradas", ("pago", "perdida", "desistiu"))]
+PROXIMO_PASSO = {
+    "interesse": "Cotar com os fornecedores, escolher os itens e cadastrar a proposta na plataforma.",
+    "proposta": "Proposta enviada. Conferir a data da sessão e deixar os documentos de habilitação prontos.",
+    "sessao": "Acompanhar a disputa e o chat do pregoeiro; anexar o que for pedido no prazo.",
+    "habilitacao": "Enviar a documentação de habilitação e responder às diligências.",
+    "homologada": "Ganhou. Aguardar a ata/contrato e a nota de empenho.",
+    "empenho": "Empenho recebido. Fazer o pedido ao fornecedor e combinar a entrega.",
+    "entregue": "Entregue. Emitir a nota fiscal e acompanhar o pagamento.",
+    "pago": "Concluída.",
+    "perdida": "Perdida. Vale ver no Raio-X quem ganhou e por quanto.",
+    "desistiu": "Você desistiu desta licitação.",
+}
+
+
 @app.get("/acompanhamento", response_class=HTMLResponse)
-def acompanhamento(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+def acompanhamento(req: Request, aba: str = "andamento", id: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    agora = db.agora()
     rows = conn.execute("""
-        SELECT a.compra_id, a.fase, a.checklist, a.valor_proposta, c.municipio, c.orgao, c.modalidade, c.encerramento,
-               (SELECT min(quando) FROM prazos p WHERE p.compra_id=c.id AND NOT p.feito AND p.quando > now() AT TIME ZONE 'America/Fortaleza') prox,
-               (SELECT titulo FROM prazos p WHERE p.compra_id=c.id AND NOT p.feito AND p.quando > now() AT TIME ZONE 'America/Fortaleza' ORDER BY quando LIMIT 1) prox_t
-        FROM acompanhamento a JOIN compras c ON c.id=a.compra_id ORDER BY prox NULLS LAST, a.atualizado DESC""").fetchall()
-    cards = {}
+        SELECT a.compra_id, a.fase, a.checklist, a.valor_proposta, a.notas, a.atualizado,
+               c.municipio, c.orgao, c.unidade, c.modalidade, c.encerramento, c.abertura, c.link_origem, c.plataforma,
+               c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.numero,
+               (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part
+        FROM acompanhamento a JOIN compras c ON c.id=a.compra_id""").fetchall()
+    cols = ["id", "fase", "checklist", "valor", "notas", "atualizado", "municipio", "orgao", "unidade", "modalidade",
+            "encerramento", "abertura", "link", "plataforma", "cnpj", "ano", "seq", "objeto", "estimado", "numero", "n_part"]
+    prazos = {}
+    for pid, cid, t, q, feito in conn.execute("""SELECT p.id, p.compra_id, p.titulo, p.quando, p.feito FROM prazos p
+                                                 JOIN acompanhamento a ON a.compra_id=p.compra_id ORDER BY p.quando""").fetchall():
+        prazos.setdefault(cid, []).append(dict(id=pid, titulo=t, quando=q, feito=feito))
+    todas = []
     for r in rows:
-        lista = r[2] or []
-        cards.setdefault(r[1], []).append(dict(id=r[0], fase=r[1], feitos=sum(1 for x in lista if x.get("ok")), total=len(lista),
-                                               valor=r[3], municipio=r[4], orgao=r[5], modalidade=r[6], enc=r[7], prox=r[8], prox_t=r[9]))
-    prazos = conn.execute("""SELECT p.id, p.titulo, p.quando, c.id, c.municipio FROM prazos p JOIN compras c ON c.id=p.compra_id
-                             JOIN acompanhamento a ON a.compra_id=c.id WHERE NOT p.feito AND p.quando > %s
-                             AND a.fase NOT IN ('perdida','desistiu','pago') ORDER BY p.quando LIMIT 15""", (db.agora(),)).fetchall()
-    return render(req, "acompanhamento.html", cards=cards, fases=FASES, prazos=prazos, agora=db.agora())
+        x = dict(zip(cols, r))
+        x["checklist"] = list(x["checklist"] or [])
+        x["feitos"] = sum(1 for t in x["checklist"] if t.get("ok"))
+        x["prazos"] = prazos.get(x["id"], [])
+        abertos = [p for p in x["prazos"] if not p["feito"] and p["quando"] > agora]
+        x["prox"] = abertos[0] if abertos else None
+        x["atrasados"] = [p for p in x["prazos"] if not p["feito"] and p["quando"] <= agora]
+        x["etapa"] = ETAPAS.index(x["fase"]) if x["fase"] in ETAPAS else -1
+        x["proximo_passo"] = PROXIMO_PASSO.get(x["fase"], "")
+        todas.append(x)
+    todas.sort(key=lambda x: (x["prox"]["quando"] if x["prox"] else datetime.max, -(x["atualizado"].timestamp() if x["atualizado"] else 0)))
+    por_aba = {k: [x for x in todas if x["fase"] in fs] for k, _, fs in ABAS_ACOMP}
+    if aba not in por_aba:
+        aba = "andamento"
+    lista = por_aba[aba]
+    sel = next((x for x in todas if x["id"] == id), None) or (lista[0] if lista else None)
+    ativas = por_aba["andamento"] + por_aba["ganhas"]
+    return render(req, "acompanhamento.html", lista=lista, sel=sel, aba=aba, abas=ABAS_ACOMP, por_aba=por_aba,
+                  fases=FASES, fase_nome=FASE_NOME, etapas=ETAPAS, agora=agora,
+                  n_48h=sum(1 for x in ativas if x["prox"] and (x["prox"]["quando"] - agora).total_seconds() < 48 * 3600),
+                  n_tarefas=sum(len(x["checklist"]) - x["feitos"] for x in ativas),
+                  valor_propostas=sum(float(x["valor"] or 0) for x in por_aba["andamento"]))
 
 
 # ------------------------------------------------------------------ catálogo
 @app.get("/catalogo", response_class=HTMLResponse)
-def catalogo(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+def catalogo(req: Request, q: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    from .normaliza import norm
     cfg = db.cfg(conn)
+    termos = norm(q).split()
     itens = conn.execute("""
         SELECT ic.id, ic.nome, ic.grupo, ic.unidade, ic.ref_preco, ic.volume_mes, ic.ativo,
                (SELECT min(custo_unit) FROM cotacoes co WHERE co.item_id=ic.id AND co.ativo AND coalesce(co.atende,'sim')<>'nao') melhor,
@@ -652,9 +709,13 @@ def catalogo(req: Request, u=Depends(usuario), conn=Depends(conexao)):
         if d["id"] in refs:
             d["ref"], d["ref_n"] = refs[d["id"]]
         d["margem"] = match.conta(float(d["melhor"]), float(d["ref"]), cfg)[1] if d["ref"] and d["melhor"] is not None else None
+        d["busca"] = norm(d["nome"])
+        if termos and not all(t in d["busca"] for t in termos):
+            continue
         grupos.setdefault(d["grupo"] or "Outros", []).append(d)
     orcs = conn.execute("SELECT id, fornecedor_nome, numero, data, validade, pagamento, obs, frete_tabela FROM orcamentos ORDER BY data DESC NULLS LAST").fetchall()
-    return render(req, "catalogo.html", grupos=grupos, orcs=orcs, cfg=cfg)
+    return render(req, "catalogo.html", grupos=grupos, orcs=orcs, cfg=cfg, q=q,
+                  n_itens=sum(len(v) for v in grupos.values()))
 
 
 @app.get("/catalogo/item/{iid}", response_class=HTMLResponse)
@@ -761,14 +822,23 @@ STATUS = [("", "Não liguei"), ("call", "Liguei, sem retorno"), ("wait", "Aguard
 
 
 @app.get("/fornecedores", response_class=HTMLResponse)
-def fornecedores(req: Request, u=Depends(usuario), conn=Depends(conexao)):
-    rows = conn.execute("""SELECT f.id, f.nome, f.grupo, f.local, f.telefone, f.status, f.nota, f.frete, f.atualizado,
+def fornecedores(req: Request, q: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    from .normaliza import norm
+    rows = conn.execute("""SELECT f.id, f.nome, f.grupo, f.local, f.telefone, f.contato,
                            (SELECT count(*) FROM cotacoes c WHERE c.fornecedor_id=f.id AND c.ativo) ncot
-                           FROM fornecedores f ORDER BY f.grupo, f.nome""").fetchall()
-    grupos = {}
+                           FROM fornecedores f ORDER BY f.nome""").fetchall()
+    termos = norm(q).split()
+    lista = []
     for r in rows:
-        grupos.setdefault(r[2] or "Outros", []).append(dict(zip(["id", "nome", "grupo", "local", "tel", "status", "nota", "frete", "atual", "ncot"], r)))
-    return render(req, "fornecedores.html", grupos=grupos, status=STATUS, tabs=tabelas.resumo(conn),
+        f = dict(zip(["id", "nome", "grupo", "local", "tel", "contato", "ncot"], r))
+        f["busca"] = norm(" ".join(str(f[k] or "") for k in ("nome", "grupo", "local", "contato", "tel")))
+        digitos = re.sub(r"\D", "", f["tel"] or "")
+        f["whats"] = ("55" + digitos if len(digitos) in (10, 11) else digitos) if len(digitos) >= 10 else ""
+        if termos and not all(t in f["busca"] for t in termos):
+            continue
+        lista.append(f)
+    nichos = sorted({f["grupo"] for f in lista if f["grupo"]})
+    return render(req, "fornecedores.html", lista=lista, nichos=nichos, q=q, tabs=tabelas.resumo(conn),
                   msg=req.query_params.get("msg"), tarefa=TAREFA if (TAREFA["nome"] or "").startswith("Importar") else None)
 
 
@@ -819,17 +889,17 @@ def tabelas_busca(req: Request, q: str = "", so_estoque: int = 1, u=Depends(usua
 
 
 @app.post("/fornecedor/{fid}")
-def fornecedor_salvar(req: Request, fid: str, status: str = Form(""), nota: str = Form(""), frete: str = Form(""),
-                      nome: str = Form(""), grupo: str = Form(""), telefone: str = Form(""), local: str = Form(""),
-                      u=Depends(usuario), conn=Depends(conexao)):
+def fornecedor_salvar(req: Request, fid: str, nome: str = Form(""), grupo: str = Form(""), telefone: str = Form(""),
+                      local: str = Form(""), contato: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    campos = (grupo.strip() or None, telefone.strip() or None, local.strip() or None, contato.strip() or None)
     if fid == "novo":
         from .normaliza import norm
         fid = re.sub(r"[^a-z0-9]+", "-", norm(nome).lower()).strip("-")[:40] or "fornecedor"
-        conn.execute("INSERT INTO fornecedores(id, nome, grupo, telefone, local) VALUES (%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING",
-                     (fid, nome.strip(), grupo.strip() or None, telefone.strip() or None, local.strip() or None))
-    else:
-        conn.execute("UPDATE fornecedores SET status=%s, nota=%s, frete=%s, atualizado=now() WHERE id=%s",
-                     (status, nota.strip() or None, frete.strip() or None, fid))
+        conn.execute("""INSERT INTO fornecedores(id, nome, grupo, telefone, local, contato) VALUES (%s,%s,%s,%s,%s,%s)
+                        ON CONFLICT DO NOTHING""", (fid, nome.strip()) + campos)
+    elif nome.strip():
+        conn.execute("""UPDATE fornecedores SET nome=%s, grupo=%s, telefone=%s, local=%s, contato=%s, atualizado=now()
+                        WHERE id=%s""", (nome.strip(),) + campos + (fid,))
     conn.commit()
     return RedirectResponse(f"/fornecedores#f-{fid}", status_code=303)
 

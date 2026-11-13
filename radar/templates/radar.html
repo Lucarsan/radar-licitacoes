@@ -98,7 +98,8 @@
     <td>{% if o.n_part %}<span class="badge b-ok">Participando · {{ o.n_part }} item(ns)</span>
         {% elif o.fase %}<span class="badge b-acc">{{ fase_nome[o.fase] }}</span>
         {% elif o.a.confirmada %}<span class="badge b-ok">Confirmada</span>
-        {% else %}<span class="badge">Conferir edital</span>{% endif %}</td>
+        {% else %}<span class="badge">Conferir edital</span>{% endif %}
+        {% if not o.fase and not o.n_part %}<div style="margin-top:6px"><form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button class="estrela" title="Acompanhar: vai para o menu Acompanhando, com fases, tarefas e prazos" aria-label="Acompanhar {{ o.municipio }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg>Acompanhar</button></form></div>{% endif %}</td>
     <td class="r nowrap">{{ brl(o.custo, 0) if o.lucro else '—' }}</td>
     <td class="r nowrap">{% if o.lucro %}<span class="lucro {{ 'ok' if o.a.confirmada }}">{{ brl(o.lucro, 0) }}</span>
       <div class="tiny muted">{{ 'grupos que se pagam' if o.a.composicao else ('preço histórico' if o.a.confirmada else 'se for por item') }}</div>{% else %}—{% endif %}</td>

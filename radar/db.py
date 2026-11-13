@@ -38,6 +38,8 @@ MIGRACOES = [
     "ALTER TABLE cotacoes ADD COLUMN IF NOT EXISTS cod_fornecedor text",
     "ALTER TABLE cotacoes ADD COLUMN IF NOT EXISTS mult_tabela numeric",
     "ALTER TABLE disputa_notas ADD COLUMN IF NOT EXISTS lote text",
+    # nome da pessoa de contato do fornecedor (quem atende no WhatsApp)
+    "ALTER TABLE fornecedores ADD COLUMN IF NOT EXISTS contato text",
 ]
 
 DOCS_PADRAO = [

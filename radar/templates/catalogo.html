@@ -1,21 +1,28 @@
 {% extends "base.html" %}
 {% block title %}Catálogo{% endblock %}
 {% block body %}
-<div class="spread">
-  
-  <form method="post" action="/catalogo/novo" class="row"><input name="nome" placeholder="Novo item (ex.: Papel A3 75g)" required><button>Criar item</button></form>
+<div class="barra-cat">
+  <form method="get" action="/catalogo" class="busca-cat" role="search">
+    <label class="sr" for="busca-item">Pesquisar item do catálogo</label>
+    <input id="busca-item" type="search" name="q" value="{{ q }}" placeholder="Pesquisar item (ex.: papel A4, caneta, detergente)" autocomplete="off">
+    <button class="pri">Pesquisar</button>
+    {% if q %}<a class="btn" href="/catalogo">Limpar</a>{% endif %}
+  </form>
+  <form method="post" action="/catalogo/novo" class="row"><label class="sr" for="novo-item">Novo item</label><input id="novo-item" name="nome" placeholder="Novo item (ex.: Papel A3 75g)" required><button>Criar item</button></form>
 </div>
-<div class="alert small">Ao pedir cotação, pergunte sempre se o fornecedor tem <b>tabela de preço base para frete</b> (por cidade ou região e por volume). A resposta fica no cadastro do fornecedor.</div>
+<p class="small muted" id="cat-res" style="margin:0">{% if q %}{{ n_itens }} item(ns) para "{{ q }}"{% endif %}</p>
+<div class="alert small">Ao pedir cotação, pergunte sempre se o fornecedor tem <b>tabela de preço base para frete</b> (por cidade ou região e por volume).</div>
 <p class="muted small" style="margin:0">Margem na referência = vendendo pelo preço que costuma vencer nas licitações da região, com imposto de {{ cfg.imposto_pct|round(1) }}% e frete de {{ cfg.frete_pct|round(1) }}%.</p>
 
+{% if not grupos %}<div class="panel muted">Nenhum item encontrado{% if q %} para "{{ q }}"{% endif %}. Dá para criar o item no campo ao lado.</div>{% endif %}
 {% for g, its in grupos.items() %}
-<section class="panel">
+<section class="panel grupo-cat">
   <h3>{{ g }}</h3>
   <div class="tbl"><table>
     <thead><tr><th>Item</th><th class="hide-m">Unidade</th><th class="r">Melhor custo</th><th class="r">Preço que vence</th><th class="r">Margem</th><th class="r">Cotações</th><th class="r">Abertas agora</th></tr></thead>
     <tbody>
     {% for i in its %}
-      <tr>
+      <tr data-busca="{{ i.busca }}">
         <td><a href="/catalogo/item/{{ i.id }}">{{ i.nome }}</a>{% if not i.ativo %} <span class="badge">inativo</span>{% endif %}</td>
         <td class="hide-m small muted">{{ i.unidade or '' }}</td>
         <td class="r">{{ brl(i.melhor) }}</td>
@@ -28,6 +35,20 @@
     </tbody></table></div>
 </section>
 {% endfor %}
+
+<script>
+(function(){
+  const inp=document.getElementById('busca-item'),res=document.getElementById('cat-res');
+  const sem=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+  inp.addEventListener('input',()=>{
+    const ts=sem(inp.value).split(/\s+/).filter(Boolean);let n=0;
+    document.querySelectorAll('.grupo-cat').forEach(sec=>{let v=0;
+      sec.querySelectorAll('tr[data-busca]').forEach(tr=>{const ok=ts.every(t=>tr.dataset.busca.includes(t));tr.hidden=!ok;if(ok)v++});
+      sec.hidden=!v;n+=v});
+    res.textContent=ts.length?n+' item(ns) encontrados':'';
+  });
+})();
+</script>
 
 <section class="panel" id="orcamentos">
   <h3>Orçamentos recebidos</h3>
