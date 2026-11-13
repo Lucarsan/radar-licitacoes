@@ -1,0 +1,1832 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd" >
+<html xmlns="http://www.w3.org/1999/xhtml">
+      
+<head>  
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="Cache-Control" content="no-cache,no-store,private,must-revalidate,max-stale=0,post-check=0,pre-check=0" />
+	<meta http-equiv="Pragma" content="no-cache" />
+	<meta http-equiv="Expires" content="0" />
+    <title>S2GPR - Sistema de Gest&atilde;o Governamental por Resultados</title>
+    <script src="/licita-web/a4j/g/3_3_3.Final/org/ajax4jsf/framework.pack.js" type="text/javascript"></script><script src="/licita-web/a4j/g/3_3_3.Final/org/richfaces/ui.pack.js" type="text/javascript"></script><link class="component" href="/licita-web/a4j/s/3_3_3.Finalorg/richfaces/renderkit/html/css/basic_classes.xcss/DATB/eAE70O!5NXT5DGkAFQQEPQ__" rel="stylesheet" type="text/css" /><link class="component" href="/licita-web/a4j/s/3_3_3.Finalorg/richfaces/renderkit/html/css/extended_classes.xcss/DATB/eAE70O!5NXT5DGkAFQQEPQ__" media="rich-extended-skinning" rel="stylesheet" type="text/css" /><link class="component" href="/licita-web/a4j/s/3_3_3.Final/org/richfaces/skin.xcss/DATB/eAE70O!5NXT5DGkAFQQEPQ__" rel="stylesheet" type="text/css" /><script id="org.ajax4jsf.queue_script" type="text/javascript">if (typeof A4J != 'undefined') { if (A4J.AJAX) { with (A4J.AJAX) {if (!EventQueue.getQueue('formularioDeCrud')) { EventQueue.addQueue(new EventQueue('formularioDeCrud',null,{'ignoreDupResponses':true} )) };if (!EventQueue.getQueue('mensageriaForm')) { EventQueue.addQueue(new EventQueue('mensageriaForm',null,{'ignoreDupResponses':true} )) };if (!EventQueue.getQueue('j_id673')) { EventQueue.addQueue(new EventQueue('j_id673',null,{'ignoreDupResponses':true} )) };if (!EventQueue.getQueue('org.richfaces.queue.global')) { EventQueue.addQueue(new EventQueue('org.richfaces.queue.global',null,null)) };}}};</script><script type="text/javascript">window.RICH_FACES_EXTENDED_SKINNING_ON=true;</script><link href="/licita-web/css/sistema.css" rel="stylesheet" type="text/css" media="screen" />
+    <link href="/licita-web/padrao-web/css/mensageria.css" rel="stylesheet" type="text/css" media="screen" />
+	<!--[if IE 7]>
+		<body class="ie7">
+	<![endif]-->
+	<!--[if IE 8]>
+		<body class="ie8">
+	<![endif]-->
+	<link href="/licita-web/css/print.css" rel="stylesheet" type="text/css" media="print" />
+	<script type="text/javascript" src="/licita-web/padrao-web/js/jquery.maskedinput-1.2.2.js"></script>
+	<script type="text/javascript" src="/licita-web/padrao-web/js/jquery.maskMoney.js"></script>
+	<script type="text/javascript" src="/licita-web/padrao-web/js/jquery.s2gpr.limitar-1.0.js"></script>
+    <script type="text/javascript" src="/licita-web/padrao-web/js/linha.js"></script>
+    <script type="text/javascript" src="/licita-web/js/sistema.js"></script>
+	<link rel="icon" href="/licita-web/padrao-web/imagens/favicon.ico" type="image/x-icon" />
+		<script type="text/javascript" src="../../js/corporativo.js"></script>
+		<link href="../../css/licitacao.css" rel="stylesheet" type="text/css" media="screen" />
+
+</head>
+
+<body onload="history.go(+1)">
+    <!-- HotKey para debug do Facelet: CTRL + SHIFT + V abre uma janela com a árvore de componentes JSF --><script language="javascript" type="text/javascript">
+//<![CDATA[
+function faceletsDebug(URL) { day = new Date(); id = day.getTime(); eval("page" + id + " = window.open(URL, '" + id + "', 'toolbar=0,scrollbars=1,location=0,statusbar=0,menubar=0,resizable=1,width=800,height=600,left = 240,top = 212');"); };var faceletsOrigKeyup = document.onkeyup; document.onkeyup = function(e) { if (window.event) e = window.event; if (String.fromCharCode(e.keyCode) == 'V' & e.shiftKey & e.ctrlKey) faceletsDebug('/licita-web/paginas/licita/PublicacaoList.seam?facelets.ui.DebugOutput=1794507450528'); else if (faceletsOrigKeyup) faceletsOrigKeyup(e); };
+//]]>
+</script>
+
+	
+	<div id="wrap">
+		<div id="header">
+			<div id="topo">
+				<div id="topoEsq"></div>
+				<div id="topoCentro"><a href="/licita-web/padrao-web/paginas/abertura.seam?cid=5754" id="j_id6" title="Retornar para In&iacute;cio do S2GPR"><img src="/licita-web/padrao-web/imagens/logo_s2gpr_branco.png" /></a> | <a href="/licita-web/padrao-web/paginas/abertura.seam?cid=5754" id="j_id9" title="Retornar para In&iacute;cio do S2GPR">Sistema de Gest&atilde;o Governamental por Resultado</a>
+				</div>
+				<div id="topoDir"></div>
+			</div>
+	
+			<div id="status"><span id="_viewRoot:status"><span id="_viewRoot:status.start" style="display: none"><div id="j_id13" class="processando"><div id="j_id14" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="j_id16" class="clear_block"></div>Processando</div><div id="j_id18" class="processandoTransparente"></div></div></span><span id="_viewRoot:status.stop"></span></span>	
+			</div>
+		</div>
+    
+		<div class="sistema clearfix"><?xml version="1.0" encoding="ISO-8859-1"?>
+<div id="j_id21"><div id="j_id22" class="identificaSistema"><img src="../../padrao-web/imagens/icones/icon_corporativo.png" alt="Licita Web" title="Licita Web" class="iconeSistema" /><span class="nomeSistema">Licitaweb</span></div><div id="j_id25" class="logout"><img src="/licita-web/padrao-web/imagens/icones/sair.png" /><a href="/licita-web/" id="j_id27">Entrar</a></div><div id="j_id29" class="cabecalho"><div id="j_id30" class="clear_block"></div><div id="j_id32" class="clear_block"></div><div id="j_id34" class="clear_block"></div><div id="j_id36" class="clear_block"></div></div><div id="cabecalhoInfoSystem" class="cabecalho"><span style="font-style: italic; color: red; font-size: 12px; font-weight: bold;"></span><div id="j_id38" class="clear_block"></div><span id="lotacao" class="lotacao"></span><div id="j_id40" class="clear_block"></div></div></div>
+			
+			<div class="mainMenu">
+<form id="menu" name="menu" method="post" action="/licita-web/paginas/licita/PublicacaoList.seam" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="menu" value="menu" />
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" />
+</form>
+			</div>
+			
+			<div class="conteudoCentral">
+				
+				<div class="breadcrumb">Publica&ccedil;&atilde;o &raquo; Visualizar Publica&ccedil;&otilde;es Dispon&iacute;veis
+				</div>
+					
+				<div class="titulo">
+		<h1>Pesquisar</h1><div id="j_id99" class="clear_block"></div>
+				</div>
+				
+				<div class="mensagem"><span id="j_id101"><div id="modalPanelDeErrorModal" style="display: none;"><input autocomplete="off" id="modalPanelDeErrorModalOpenedState" name="modalPanelDeErrorModalOpenedState" type="hidden" /><div class="rich-modalpanel " id="modalPanelDeErrorModalContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="modalPanelDeErrorModalDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="modalPanelDeErrorModalFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="modalPanelDeErrorModalCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="modalPanelDeErrorModalShadowDiv"></div><div class=" rich-mpnl-content" id="modalPanelDeErrorModalContentDiv"><div class="rich-mpnl-text rich-mpnl-controls "><span id="j_id104"><img id="hideLinkDeErrorModal" src="/licita-web/padrao-web/imagens/icones/fechar_small.png" onclick="A4J.AJAX.Submit(null,event,{'similarityGroupingId':'j_id105','parameters':{'j_id105':'j_id105'} ,'actionUrl':'/licita\x2Dweb/paginas/licita/PublicacaoList.seam'} )" /><script type="text/javascript">Richfaces.componentControl.attachAvailable('#hideLinkDeErrorModal','onclick','#modalPanelDeErrorModal','hide')</script></span></div><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="modalPanelDeErrorModalContentTable" style="width: 1px;height: 1px;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="modalPanelDeErrorModalHeader" style="white-space: nowrap;">Mensagem(ns)</div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><div id="j_id107" style="width: 450px;"><dl id="globalMessages2" class="rich-messages" style="display: none; "><dt></dt></dl></div></td></tr></table></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="modalPanelDeErrorModalCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="modalPanelDeErrorModalLastHref"></button></div><script type="text/javascript">new ModalPanel('modalPanelDeErrorModal',
+				{
+					width: -1,
+					height: -1,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: false,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: '',onbeforehide: '',
+					domElementAttachment: "",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: true,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div></span>
+				</div>
+					
+				<div class="clear_block"></div>
+					
+				<div class="corpo"><form id="formularioDeCrud" name="formularioDeCrud" method="post" action="/licita-web/paginas/licita/PublicacaoList.seam"><span id="formularioDeCrud:panelDePesquisa"><span id="formularioDeCrud:panelDeFiltrosDaPesquisa"><div class="rich-panel " id="formularioDeCrud:j_id110"><div class="rich-panel-body " id="formularioDeCrud:j_id110_body"><div id="formularioDeCrud:j_id111" class="clear_block"></div><div id="formularioDeCrud:numeroCoepDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:numeroCoepDecoration:j_id113" class="name ">
+        	<span class="errors">
+			</span>
+            <label>N&ordm; da Publica&ccedil;&atilde;o</label></div>
+
+        <div class="value "><input id="formularioDeCrud:numeroCoepDecoration:numeroLicitacao" type="text" name="formularioDeCrud:numeroCoepDecoration:numeroLicitacao" value="" class="filtro_numero_licitacao" /><script type="text/javascript">//<![CDATA[
+  jQuery(document).ready(function() {
+	var selector = "#formularioDeCrud\\:numeroCoepDecoration\\:numeroLicitacao";
+	try {
+		selector = eval("#formularioDeCrud\\:numeroCoepDecoration\\:numeroLicitacao");
+	} catch (e) {}
+	jQuery(selector).mask('9999/99999?9');
+ });
+//]]></script>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:numeroViprocDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:numeroViprocDecoration:j_id127" class="name ">
+        	<span class="errors">
+			</span>
+            <label>N&ordm; Processo:</label></div>
+
+        <div class="value "><input id="formularioDeCrud:numeroViprocDecoration:numeroViproc" type="text" name="formularioDeCrud:numeroViprocDecoration:numeroViproc" value="" class="filtro_numero_viproc_licitacao" maxlength="20" />
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:numeroEditalDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:numeroEditalDecoration:j_id141" class="name ">
+        	<span class="errors">
+			</span>
+            <label>N&ordm;Edital:</label></div>
+
+        <div class="value "><select id="formularioDeCrud:numeroEditalDecoration:numeroEditalOption" name="formularioDeCrud:numeroEditalDecoration:numeroEditalOption" class="filtro_numero_edital" size="1">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue" selected="selected">Selecione</option>
+	<option value="2021">2021</option>
+	<option value="2022">2022</option>
+	<option value="2023">2023</option>
+	<option value="2024">2024</option>
+	<option value="2025">2025</option>
+	<option value="2026">2026</option>
+	<option value="2027">2027</option>
+</select><img alt="" class="rich-spacer " height="1" id="formularioDeCrud:numeroEditalDecoration:j_id153" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="10px" /><input id="formularioDeCrud:numeroEditalDecoration:sequencialParticipacao" type="text" name="formularioDeCrud:numeroEditalDecoration:sequencialParticipacao" class="filtro_sequencial_termo_participacao_licitacao" maxlength="4" /><script type="text/javascript">//<![CDATA[
+  jQuery(document).ready(function() {
+	var selector = "#formularioDeCrud\\:numeroEditalDecoration\\:sequencialParticipacao";
+	try {
+		selector = eval("#formularioDeCrud\\:numeroEditalDecoration\\:sequencialParticipacao");
+	} catch (e) {}
+	jQuery(selector).mask('9999');
+ });
+//]]></script>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:promotorCotacaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:promotorCotacaoDecoration:j_id157" class="name ">
+        	<span class="errors">
+			</span>
+            <label>&Oacute;rg&atilde;o/Entidade Contratante:</label></div>
+
+        <div class="value "><select id="formularioDeCrud:promotorCotacaoDecoration:promotorLicitacao" name="formularioDeCrud:promotorCotacaoDecoration:promotorLicitacao" class="filtro_promotor_cotacao_licitacao" size="1">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue">Selecione</option>
+	<option value="0"> EEEP GERARDO JOSE DIAS DE LOIOLA</option>
+	<option value="1"> EEF INSTITUTO DOS CEGOS</option>
+	<option value="2"> EEFM F&Eacute;LIX DE AZEVEDO</option>
+	<option value="3"> EEMTI ADELINO CUNHA ALCANTARA</option>
+	<option value="4">11 COORDENADORA REGIONAL DE SAUDE - SOBRAL</option>
+	<option value="5">ACADEMIA ESTADUAL DE SEGURANCA PUBLICA DO CEARA</option>
+	<option value="6">AGENCIA DE DEFESA AGROPECUARIA DO ESTADO DO CEARA</option>
+	<option value="7">AGENCIA DE DESENVOLVIMENTO DO CEARA S/A</option>
+	<option value="8">AGENCIA REGULADORA DE SERVICOS PUBLICOS DELEGADOS DO EST. DO CEARA</option>
+	<option value="9">ASSESSORIA ESPECIAL DA VICE-GOVERNADORIA</option>
+	<option value="10">ASSOCIA&Ccedil;&Atilde;O DE PAIS E MESTRES DE JORD&Atilde;O</option>
+	<option value="11">CAIC DOM ANTONIO CAMPELO DE ARAG&Atilde;O</option>
+	<option value="12">CAIC MARIA ALVES CARIOCA</option>
+	<option value="13">CAIC PROFESSORA FRANCISCA ESTRELA TORQUATO FIRMEZA</option>
+	<option value="14">CAIC RAIMUNDO GOMES DE CARVALHO</option>
+	<option value="15">CAIC SENADOR CARLOS JEREISSATI</option>
+	<option value="16">CASA CIVIL</option>
+	<option value="17">CASA MILITAR</option>
+	<option value="18">CEI CONSELHO ESCOLAR PROFESSORA MARIA JOSE CARNEIRO</option>
+	<option value="19">CEJA ADELINO ALC&Acirc;NTARA FILHO</option>
+	<option value="20">CEJA ANA VIEIRA PINHEIRO</option>
+	<option value="21">CEJA COSME ALVES DE LIMA</option>
+	<option value="22">CEJA C&Iacute;CERA GERMANO CORREIA</option>
+	<option value="23">CEJA DE CAUCAIA CENTRO DE OPORT E APREND P JOV E ADULT</option>
+	<option value="24">CEJA DE PACAJUS</option>
+	<option value="25">CEJA DE SENADOR POMPEU</option>
+	<option value="26">CEJA DONANINHA ARRUDA</option>
+	<option value="27">CEJA DOUTOR GERARDO CAMELO MADEIRA</option>
+	<option value="28">CEJA DOUTOR JOS&Eacute; NILSON OSTERNE OLIVEIRA</option>
+	<option value="29">CEJA FREI JOSE ADEMIR DE ALMEIDA</option>
+	<option value="30">CEJA GOVERNADOR LUIZ GONZAGA DA FONSECA MOTA</option>
+	<option value="31">CEJA GUILHERME GOUVEIA</option>
+	<option value="32">CEJA JOAQUIM GOMES BAS&Iacute;LIO</option>
+	<option value="33">CEJA JOS&Eacute; WALTER</option>
+	<option value="34">CEJA JO&Atilde;O DA SILVA RAMOS</option>
+	<option value="35">CEJA JO&Atilde;O RICARDO DA SILVEIRA</option>
+	<option value="36">CEJA LUZIA ARA&Uacute;JO DE FREITAS</option>
+	<option value="37">CEJA MILTON CUNHA</option>
+	<option value="38">CEJA MONSENHOR H&Eacute;LIO CAMPOS</option>
+	<option value="39">CEJA MONSENHOR PEDRO ROCHA DE OLIVEIRA</option>
+	<option value="40">CEJA PADRE ANT&Ocirc;NIO TOM&Aacute;S</option>
+	<option value="41">CEJA PADRE JOAQUIM ALVES</option>
+	<option value="42">CEJA PADRE LUIZ GONZAGA XAVIER DE LIMA</option>
+	<option value="43">CEJA PAULO FREIRE</option>
+	<option value="44">CEJA PROFESSOR GILMAR MAIA DE SOUSA</option>
+	<option value="45">CEJA PROFESSOR JOS&Eacute; NEUDSON BRAGA</option>
+	<option value="46">CEJA PROFESSOR LUIZ BEZERRA</option>
+	<option value="47">CEJA PROFESSOR MOREIRA CAMPOS</option>
+	<option value="48">CEJA PROFESSORA CECY CIALDINE</option>
+	<option value="49">CEJA PROFESSORA MARIA ANGELINA LEITE TEIXEIRA</option>
+	<option value="50">CEJA PROFESSORA MARIA EUDES VERAS</option>
+	<option value="51">CEJA PROFESSORA OFELIA PORTELA MOITA</option>
+	<option value="52">CEJA-CENTRO DE EDUCA&Ccedil;&Atilde;O DE JOVENS E ADULTOS DE MARACANA&Uacute;</option>
+	<option value="53">CENTRAIS DE ABASTECIMENTO DO CEARA S/A</option>
+	<option value="54">CENTRO CEARENSE DE IDIOMAS - UNIDADE BENFICA</option>
+	<option value="55">CENTRO CEARENSE DE IDIOMAS - UNIDADE CAUCAIA</option>
+	<option value="56">CENTRO CEARENSE DE IDIOMAS - UNIDADE CRATE&Uacute;S</option>
+	<option value="57">CENTRO CEARENSE DE IDIOMAS - UNIDADE IGUATU</option>
+	<option value="58">CENTRO CEARENSE DE IDIOMAS - UNIDADE ITAPIPOCA</option>
+	<option value="59">CENTRO CEARENSE DE IDIOMAS - UNIDADE JOQUEI CLUBE</option>
+	<option value="60">CENTRO CEARENSE DE IDIOMAS - UNIDADE JUAZEIRO DO NORTE</option>
+	<option value="61">CENTRO CEARENSE DE IDIOMAS - UNIDADE MARACANAU</option>
+	<option value="62">CENTRO CEARENSE DE IDIOMAS - UNIDADE MARANGUAPE</option>
+	<option value="63">CENTRO CEARENSE DE IDIOMAS - UNIDADE PAPICU</option>
+	<option value="64">CENTRO CEARENSE DE IDIOMAS - UNIDADE PRESIDENTE KENNEDY</option>
+	<option value="65">CENTRO CEARENSE DE IDIOMAS - UNIDADE SUL</option>
+	<option value="66">CENTRO CEARENSE DE IDIOMAS - UNIDADE TIANGUA</option>
+	<option value="67">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE ARACATI</option>
+	<option value="68">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE BATURIT&Eacute;</option>
+	<option value="69">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE CAMOCIM</option>
+	<option value="70">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE CASCAVEL</option>
+	<option value="71">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE CRATO</option>
+	<option value="72">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE HORIZONTE</option>
+	<option value="73">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE PARACURU</option>
+	<option value="74">CENTRO CEARENSE DE IDIOMAS &#8211; UNIDADE RUSSAS</option>
+	<option value="75">CENTRO CEARENSE DE IDIOMAS-UNIDADE QUIXADA</option>
+	<option value="76">CENTRO DE EDUCACAO A DISTANCIA DO ESTADO DO CEARA</option>
+	<option value="77">CENTRO DE EDUCA&Ccedil;&Atilde;O COMPLEMENTAR</option>
+	<option value="78">CENTRO DE HEMATOLOGIA E HEMOTERAPIA DO CEARA  </option>
+	<option value="79">CENTRO DE REF EM ADUCA&Ccedil;&Atilde;O E ATERND ESPECIAD DO CEAR&Aacute;</option>
+	<option value="80">CENTRO DE REF. EM EDUC. E ATEND. ESP. DO CE. - CREAECE</option>
+	<option value="81">CENTRO DE REFERENCIA NACIONAL EM DERMATOLOGIA SANITARIA DONA LIBANIA</option>
+	<option value="82">CENTRO DE TREINAMENTO PROF ANTONIO DE ALBUQUERQUE S FILHO</option>
+	<option value="83">CENTRO EDUCACIONAL DOM H&Eacute;LIO CAMPOS</option>
+	<option value="84">CENTRO EDUCACIONAL MOEMA T&Aacute;VORA</option>
+	<option value="85">CENTRO INTEGRADO DE DIABETES E HIPERTENSAO</option>
+	<option value="86">CENTRO ODONTOLOGICO  TIPO II - RODOLFO TEOFILO</option>
+	<option value="87">CENTRO ODONTOLOGICO - TIPO I</option>
+	<option value="88">CENTRO ODONTOLOGICO - TIPO II - JOAQUIM TAVORA</option>
+	<option value="89">CENTRO SAUDE ESCOLA - MEIRELES</option>
+	<option value="90">CEPREVCOM - FUNDA&Ccedil;AO DE PREVIDENCIA COMPLEMENTAR DO ESTADO DO CEARA</option>
+	<option value="91">CERE MARIA JOS&Eacute; SANTOS FERREIRA GOMES</option>
+	<option value="92">CERE PADRE JOS&Eacute; ALVES DE MACEDO</option>
+	<option value="93">CERE PREFEITO JOS&Eacute; EUCLIDES FERREIRA GOMES J&Uacute;NIOR</option>
+	<option value="94">COLEGIO DA POLICIA MILITAR DO CE CEL HERVANO </option>
+	<option value="95">COLEGIO ESTADUAL PAULO SARASATE</option>
+	<option value="96">COL&Eacute;GIO DA POL&Iacute;CIA MILITAR DE JUAZEIRO DO NORTE</option>
+	<option value="97">COL&Eacute;GIO DA POL&Iacute;CIA MILITAR DO CEAR&Aacute;</option>
+	<option value="98">COL&Eacute;GIO ESTADUAL ANCHIETA</option>
+	<option value="99">COL&Eacute;GIO ESTADUAL CELSO ARA&Uacute;JO</option>
+	<option value="100">COL&Eacute;GIO ESTADUAL DOM JOS&Eacute; TUPINAMB&Aacute; DA FROTA</option>
+	<option value="101">COL&Eacute;GIO ESTADUAL GOVERNADOR FL&Aacute;VIO MARC&Iacute;LIO</option>
+	<option value="102">COL&Eacute;GIO ESTADUAL JUSTINIANO DE SERPA</option>
+	<option value="103">COL&Eacute;GIO ESTADUAL LICEU DO CEAR&Aacute;</option>
+	<option value="104">COL&Eacute;GIO ESTADUAL MARIA EM&Iacute;LIA RABELO</option>
+	<option value="105">COL&Eacute;GIO ESTADUAL OLEG&Aacute;RIO ABREU MEM&Oacute;RIA</option>
+	<option value="106">COL&Eacute;GIO ESTADUAL OTAC&Iacute;LIO MOTA</option>
+	<option value="107">COL&Eacute;GIO ESTADUAL PRESIDENTE HUMBERTO DE ALENCAR CASTELO BRANCO</option>
+	<option value="108">COL&Eacute;GIO ESTADUAL PROFESSOR IVAN PEREIRA DE CARVALHO</option>
+	<option value="109">COL&Eacute;GIO ESTADUAL REGINA PACIS</option>
+	<option value="110">COL&Eacute;GIO ESTADUAL RUI BARBOSA</option>
+	<option value="111">COL&Eacute;GIO ESTADUAL S&Atilde;O JOS&Eacute;</option>
+	<option value="112">COL&Eacute;GIO JENNY GOMES</option>
+	<option value="113">COL&Eacute;GIO MILITAR DO CORPO DE BOMBEIRO</option>
+	<option value="114">COMPANHIA ADMINISTRADORA DA ZONA DE PROCESSAMENTO DE EXPORTACAO DO CEARA</option>
+	<option value="115">COMPANHIA CEARENSE DE TRANSPORTES METROPOLITANOS</option>
+	<option value="116">COMPANHIA DA GESTAO DE RECURSOS HIDRICOS DO ESTADO DO CEARA</option>
+	<option value="117">COMPANHIA DE AGUA E ESGOTO DO CEARA</option>
+	<option value="118">COMPANHIA DE DESENVOLVIMENTO DO CEARA</option>
+	<option value="119">COMPANHIA DE DESENVOLVIMENTO DO COMPLEXO INDUSTRIAL E PORTUARIO DO PECEM</option>
+	<option value="120">COMPANHIA DE GAS DO CEARA</option>
+	<option value="121">COMPANHIA DE HABITACAO DO CEARA</option>
+	<option value="122">COMPANHIA DE PARTICIPACAO E GESTAO DE ATIVOS DE CEARA S/A</option>
+	<option value="123">CONSELHO DE POLITICAS E GESTAO MEIO AMBIENTE</option>
+	<option value="124">CONSELHO ESCOLAR PROF. ARRY ROCHA</option>
+	<option value="125">CONSELHO ESCOLAR RAIMUNDO NONATO DE SALES,</option>
+	<option value="126">CONSELHO ESTADUAL DE EDUCACAO</option>
+	<option value="127">CONTROLADORIA E OUVIDORIA GERAL DO ESTADO</option>
+	<option value="128">CONTROLADORIA GERAL DE DISCIPLINA DOS ORGAOS DE SEGURANCA PUBLICA E SISTEMA PENITENCIARIO</option>
+	<option value="129">COORD EST DE FORMA&Ccedil;&Atilde;O DOCENTE E EDUCA&Ccedil;&Atilde;O A DISTANCIA</option>
+	<option value="130">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 01 - MARACANAU</option>
+	<option value="131">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 02 - ITAPIPOCA</option>
+	<option value="132">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 03 - ACARAU</option>
+	<option value="133">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 04 - CAMOCIM</option>
+	<option value="134">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 05 - TIANGUA</option>
+	<option value="135">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 06 - SOBRAL</option>
+	<option value="136">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 07 - CANINDE</option>
+	<option value="137">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 08 - BATURITE</option>
+	<option value="138">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 09 - HORIZONTE</option>
+	<option value="139">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 10 - RUSSAS</option>
+	<option value="140">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 11 - JAGUARIBE</option>
+	<option value="141">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 12 - QUIXADA</option>
+	<option value="142">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 13 - CRATEUS</option>
+	<option value="143">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 14 - SENADOR POMPEU</option>
+	<option value="144">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 15 - TAUA</option>
+	<option value="145">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 16 - IGUATU</option>
+	<option value="146">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 17 - ICO</option>
+	<option value="147">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 18 - CRATO</option>
+	<option value="148">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 19 - JUAZEIRO DO NORTE</option>
+	<option value="149">COORDENADORIA REGIONAL DE DESENVOLVIMENTO DA EDUCACAO - CREDE 20 - BREJO SANTO</option>
+	<option value="150">CORPO DE BOMBEIROS MILITAR DO ESTADO DO CEARA</option>
+	<option value="151">Centro de For e Des para os Prof da Edu do Est do Ce Prof&ordf; Ma Neli Sobreira Oliv</option>
+	<option value="152">DEFENSORIA PUBLICA GERAL</option>
+	<option value="153">DEPARTAMENTO DE ARQUITETURA E ENGENHARIA</option>
+	<option value="154">DEPARTAMENTO ESTADUAL DE RODOVIAS</option>
+	<option value="155">DEPARTAMENTO ESTADUAL DE TRANSITO</option>
+	<option value="156">EEEM EDUCACAO DO CAMPO FILHA DA LUTA PATATIVA DO ASSARE</option>
+	<option value="157">EEEP ADERSON BORGES DE CARVALHO</option>
+	<option value="158">EEEP ADOLFO FERREIRA DE SOUSA</option>
+	<option value="159">EEEP ADRIANO NOBRE</option>
+	<option value="160">EEEP ALAN PINHO TABOSA</option>
+	<option value="161">EEEP ALFREDO NUNES DE MELO</option>
+	<option value="162">EEEP AM&Eacute;LIA FIGUEIREDO DE LAVOR</option>
+	<option value="163">EEEP ANALIA MAIA SARAIVA ESMERALDO</option>
+	<option value="164">EEEP ANTONIA NEDINA ONOFRE DE PAIVA</option>
+	<option value="165">EEEP ANTONIO RODRIGUES DE OLIVEIRA</option>
+	<option value="166">EEEP ANTONIO TARC&Iacute;SIO ARAG&Atilde;O</option>
+	<option value="167">EEEP ANTONIO VALMIR RIBEIRO</option>
+	<option value="168">EEEP ANT&Ocirc;NIO MOTA FILHO</option>
+	<option value="169">EEEP AVELINO MAGALH&Atilde;ES</option>
+	<option value="170">EEEP BALBINA VIANA ARRAIS</option>
+	<option value="171">EEEP COMENDADOR MIGUEL GURGEL</option>
+	<option value="172">EEEP DARCY RIBEIRO</option>
+	<option value="173">EEEP DE PACATUBA</option>
+	<option value="174">EEEP DEPUTADO JOS&Eacute; MARIA MELO</option>
+	<option value="175">EEEP DEPUTADO JOS&Eacute; WALFRIDO MONTEIRO</option>
+	<option value="176">EEEP DEPUTADO ROBERTO MESQUITA</option>
+	<option value="177">EEEP DOM WALFRIDO TEIXEIRA VIEIRA</option>
+	<option value="178">EEEP DONA CREUSA DO CARMO ROCHA</option>
+	<option value="179">EEEP DOUTOR JOS&Eacute; IRAN COSTA</option>
+	<option value="180">EEEP DR. JOS&Eacute; ALVES DA SILVEIRA</option>
+	<option value="181">EEEP DR. NAPOLE&Atilde;O NEVES DA LUZ</option>
+	<option value="182">EEEP D&Aacute;RIO CATUNDA FONTENELE</option>
+	<option value="183">EEEP EDSON QUEIROZ</option>
+	<option value="184">EEEP EUS&Eacute;BIO DE QUEIROZ</option>
+	<option value="185">EEEP FL&Aacute;VIO GOMES GRANJEIRO</option>
+	<option value="186">EEEP FRANCISCA CASTRO DE MESQUITA</option>
+	<option value="187">EEEP FRANCISCA DE ALBUQUERQUE MOURA</option>
+	<option value="188">EEEP FRANCISCA MAURA MARTINS</option>
+	<option value="189">EEEP FRANCISCA NEILYTA CARNEIRO ALBUQUERQUE</option>
+	<option value="190">EEEP FRANCISCA ROCHA SILVA</option>
+	<option value="191">EEEP FRANCISCO DAS CHAGAS VASCONCELOS</option>
+	<option value="192">EEEP FRANCISCO LIMA DE AGUIAR</option>
+	<option value="193">EEEP FRANCISCO PAIVA TAVARES</option>
+	<option value="194">EEEP GERARDO CRISTINO DE MENEZES</option>
+	<option value="195">EEEP GOVERNADOR LUIZ GONZAGA DA FONSECA MOTA</option>
+	<option value="196">EEEP GOVERNADOR VIRG&Iacute;LIO T&Aacute;VORA</option>
+	<option value="197">EEEP GOVERNADOR WALDEMAR ALC&Acirc;NTARA</option>
+	<option value="198">EEEP GUILHERME TELES GOUVEIA</option>
+	<option value="199">EEEP GUIOMAR BELCHIOR AGUIAR</option>
+	<option value="200">EEEP IRM&Atilde; ANA Z&Eacute;LIA DA FONSECA</option>
+	<option value="201">EEEP JAIME ALENCAR DE OLIVEIRA</option>
+	<option value="202">EEEP JAIME DA CUNHA REBOUCAS</option>
+	<option value="203">EEEP JEOVA COSTA LIMA</option>
+	<option value="204">EEEP JOAQUIM ANT&Ocirc;NIO ALBANO</option>
+	<option value="205">EEEP JOAQUIM FILOMENO NORANHA</option>
+	<option value="206">EEEP JOAQUIM MOREIRA DE SOUSA</option>
+	<option value="207">EEEP JOAQUIM NOGUEIRA</option>
+	<option value="208">EEEP JOSE VIDAL ALVES</option>
+	<option value="209">EEEP JOS&Eacute; CIRO NOGUEIRA MACHADO</option>
+	<option value="210">EEEP JOS&Eacute; DE BARCELOS</option>
+	<option value="211">EEEP JOS&Eacute; IVANILTON NOCRATO</option>
+	<option value="212">EEEP JOS&Eacute; MARIA FALC&Atilde;O</option>
+	<option value="213">EEEP JOS&Eacute; RIBEIRO DAMASCENO</option>
+	<option value="214">EEEP JOS&Eacute; VICTOR FONTENELLE FILHO</option>
+	<option value="215">EEEP JO&Atilde;O JACKSON LOBO GUERRA</option>
+	<option value="216">EEEP JUAREZ T&Aacute;VORA</option>
+	<option value="217">EEEP J&Uacute;LIA GIFFONI</option>
+	<option value="218">EEEP J&Uacute;LIO FRAN&Ccedil;A</option>
+	<option value="219">EEEP LEONEL DE MOURA BRIZOLA</option>
+	<option value="220">EEEP LEOPOLDINA GON&Ccedil;ALVES QUEZADO</option>
+	<option value="221">EEEP LUCAS EMMANUEL LIMA PINHEIRO</option>
+	<option value="222">EEEP LUCIA HELENA VIANA RIBEIRO</option>
+	<option value="223">EEEP LUIZ GONZAGA FONSECA MOTA</option>
+	<option value="224">EEEP MANOEL MANO</option>
+	<option value="225">EEEP MANUEL ABDIAS EVANGELISTA</option>
+	<option value="226">EEEP MARIA ALTAIR AM&Eacute;RICO SAB&Oacute;IA</option>
+	<option value="227">EEEP MARIA AUDAY VASCONCELOS NERY</option>
+	<option value="228">EEEP MARIA CARMEM VIEIRA MOREIRA</option>
+	<option value="229">EEEP MARIA CAVALCANTE COSTA</option>
+	<option value="230">EEEP MARIA EUDES BEZERRA VERAS</option>
+	<option value="231">EEEP MARIA GISELDA COELHO TEIXEIRA</option>
+	<option value="232">EEEP MARIA JOS&Eacute; MEDEIROS</option>
+	<option value="233">EEEP MARIA MADEIRO DIAS</option>
+	<option value="234">EEEP MARIA MOSA DA SILVA</option>
+	<option value="235">EEEP MARIA VIOLETA ARRAES DE ALENCAR GERVAISEAU</option>
+	<option value="236">EEEP MARIA &Acirc;NGELA DA SILVEIRA BORGES</option>
+	<option value="237">EEEP MARTA MARIA GIFFONI DE SOUSA</option>
+	<option value="238">EEEP MARWIN</option>
+	<option value="239">EEEP MONSENHOR EXPEDITO DA SILVEIRA DE SOUSA</option>
+	<option value="240">EEEP MONSENHOR JOSE ALOYSIO PINTO</option>
+	<option value="241">EEEP MONSENHOR LUIS XIMENES FREIRE</option>
+	<option value="242">EEEP MONSENHOR ODORICO DE ANDRADE</option>
+	<option value="243">EEEP MONSENHOR WALDIR LOPES DE CASTRO</option>
+	<option value="244">EEEP M&Aacute;RIO ALENCAR</option>
+	<option value="245">EEEP OSMIRA EDUARDO DE CASTRO</option>
+	<option value="246">EEEP OT&Iacute;LIA CORREIA SARAIVA</option>
+	<option value="247">EEEP PADRE JO&Atilde;O BOSCO LIMA</option>
+	<option value="248">EEEP PAULO BARBOSA LEITE</option>
+	<option value="249">EEEP PAULO PETROLA</option>
+	<option value="250">EEEP PAULO VI</option>
+	<option value="251">EEEP PEDRO DE QUEIROZ LIMA</option>
+	<option value="252">EEEP POETA SIN&Oacute; PINHEIRO</option>
+	<option value="253">EEEP PRESIDENTE M&Eacute;DICI</option>
+	<option value="254">EEEP PRESIDENTE ROOSEVELT</option>
+	<option value="255">EEEP PROFA ROSANGELA ALBUQUERQUE DE COUTO</option>
+	<option value="256">EEEP PROFESSOR ANTONIO VALMIR DA SILVA</option>
+	<option value="257">EEEP PROFESSOR C&Eacute;SAR CAMPELO</option>
+	<option value="258">EEEP PROFESSOR EMANUEL OLIVEIRA COELHO</option>
+	<option value="259">EEEP PROFESSOR FRANCISCO ARIST&Oacute;TELES DE SOUSA</option>
+	<option value="260">EEEP PROFESSOR GUSTAVO AUGUSTO LIMA</option>
+	<option value="261">EEEP PROFESSOR JOSE OSMAR PLACIDO SILVA</option>
+	<option value="262">EEEP PROFESSOR JOS&Eacute; AUGUSTO TORRES</option>
+	<option value="263">EEEP PROFESSOR MOREIRA DE SOUSA</option>
+	<option value="264">EEEP PROFESSOR ON&Eacute;LIO PORTO</option>
+	<option value="265">EEEP PROFESSOR PL&Aacute;CIDO ADERALDO CASTELO</option>
+	<option value="266">EEEP PROFESSOR SEBASTIAO VASCONCELOS SOBRINHO</option>
+	<option value="267">EEEP PROFESSORA ABIGAIL SAMPAIO</option>
+	<option value="268">EEEP PROFESSORA ALDA FA&Ccedil;ANHA</option>
+	<option value="269">EEEP PROFESSORA ELSA MARIA PORTO COSTA LIMA</option>
+	<option value="270">EEEP PROFESSORA LU&Iacute;ZA DE TEODORO VIEIRA</option>
+	<option value="271">EEEP PROFESSORA LYSIA PIMENTEL GOMES SAMPAIO SALES</option>
+	<option value="272">EEEP PROFESSORA MARIA C&Eacute;LIA PINHEIRO FALC&Atilde;O</option>
+	<option value="273">EEEP PROFESSORA MARIA DE JESUS RODRIGUES ALVES</option>
+	<option value="274">EEEP PROFESSORA MARLY FERREIRA MARTINS</option>
+	<option value="275">EEEP RAIMUNDO SARAIVA COELHO</option>
+	<option value="276">EEEP RITA AGUIAR BARBOSA</option>
+	<option value="277">EEEP RITA MATOS LUNA</option>
+	<option value="278">EEEP SALABERGA TORQUATO GOMES DE MATOS</option>
+	<option value="279">EEEP SALOM&Atilde;O ALVES DE MOURA BRASIL</option>
+	<option value="280">EEEP SANDRA CARVALHO COSTA</option>
+	<option value="281">EEEP VALTER NUNES DE ALENCAR</option>
+	<option value="282">EEEP VENCESLAU VIEIRA BATISTA</option>
+	<option value="283">EEEP VEREADOR JOS&Eacute; BATISTA FILHO &#8211; ZEZINHO BATISTA</option>
+	<option value="284">EEEP WALTER RAMOS DE ARAUJO</option>
+	<option value="285">EEEP WELLINGTON BEL&Eacute;M DE FIGUEIREDO</option>
+	<option value="286">EEEP &Iacute;CARO DE SOUSA MOREIRA</option>
+	<option value="287">EEF CENTRO DOS RETALHISTAS</option>
+	<option value="288">EEF CORONEL ESTEV&Atilde;O ALVES DA ROCHA</option>
+	<option value="289">EEF DOM QUINTINO</option>
+	<option value="290">EEF EDUCAND&Aacute;RIO SANTA CLARA</option>
+	<option value="291">EEF ESTADO DA PARA&Iacute;BA</option>
+	<option value="292">EEF JESUS MARIA JOS&Eacute;</option>
+	<option value="293">EEF S&Atilde;O FRANCISCO DE ASSIS</option>
+	<option value="294">EEF S&Atilde;O JOS&Eacute; DO PICI DAS PEDREIRAS</option>
+	<option value="295">EEF S&Atilde;O VICENTE</option>
+	<option value="296">EEFM ADAHIL BARRETO CAVALCANTE</option>
+	<option value="297">EEFM ADAUTO LEITE</option>
+	<option value="298">EEFM ADELINO ALC&Acirc;NTARA FILHO</option>
+	<option value="299">EEFM ALBANIZA ROCHA SARASATE</option>
+	<option value="300">EEFM ALMIRANTE TAMANDAR&Eacute;</option>
+	<option value="301">EEFM ALO&Iacute;SIO LEO ARLINDO LORSCHEIDER</option>
+	<option value="302">EEFM AM&Aacute;LIA XAVIER</option>
+	<option value="303">EEFM ANAST&Aacute;CIO ALVES BRAGA</option>
+	<option value="304">EEFM ANTONIETA SIQUEIRA</option>
+	<option value="305">EEFM ANTONIO DIAS MAC&Ecirc;DO</option>
+	<option value="306">EEFM ANTONIO MARQUES DE ABREU</option>
+	<option value="307">EEFM ANT&Ocirc;NIO BEZERRA</option>
+	<option value="308">EEFM ANT&Ocirc;NIO MOTA</option>
+	<option value="309">EEFM ANT&Ocirc;NIO SALES</option>
+	<option value="310">EEFM ANT&Ocirc;NIO VIDAL MALVEIRA</option>
+	<option value="311">EEFM AN&Iacute;SIO TEIXEIRA</option>
+	<option value="312">EEFM ARQUITETO ROG&Eacute;RIO FROES</option>
+	<option value="313">EEFM ASSIS BEZERRA</option>
+	<option value="314">EEFM AYRTON SENNA DA SILVA</option>
+	<option value="315">EEFM BELARMINO LINS DE MEDEIROS</option>
+	<option value="316">EEFM B&Aacute;RBARA DE ALENCAR</option>
+	<option value="317">EEFM CARMINHA VASCONCELOS</option>
+	<option value="318">EEFM CASIMIRO LEITE DE OLIVEIRA</option>
+	<option value="319">EEFM CL&Aacute;UDIO MARTINS</option>
+	<option value="320">EEFM CL&Oacute;VIS BEVIL&Aacute;QUA</option>
+	<option value="321">EEFM CONST&Acirc;NCIA T&Aacute;VORA</option>
+	<option value="322">EEFM CORONEL HUMBERTO BEZERRA</option>
+	<option value="323">EEFM CORONEL LUIZ FELIPE</option>
+	<option value="324">EEFM CORONEL OSVALDO STUDART</option>
+	<option value="325">EEFM CUST&Oacute;DIO DA SILVA LEMOS</option>
+	<option value="326">EEFM DEPUTADO ANT&Ocirc;NIO LEITE TAVARES</option>
+	<option value="327">EEFM DEPUTADO CES&Aacute;RIO BARRETO LIMA</option>
+	<option value="328">EEFM DEPUTADO FAUSTO AGUIAR ARRUDA</option>
+	<option value="329">EEFM DEPUTADO FRANCISCO DE ALMEIDA MONTE</option>
+	<option value="330">EEFM DEPUTADO IRAPUAN CAVALCANTE PINHEIRO</option>
+	<option value="331">EEFM DEPUTADO JOACI PEREIRA</option>
+	<option value="332">EEFM DEPUTADO MANOEL RODRIGUES</option>
+	<option value="333">EEFM DEPUTADO PAULINO ROCHA</option>
+	<option value="334">EEFM DEPUTADO TOMAZ BRAND&Atilde;O</option>
+	<option value="335">EEFM DESEMBARGADOR RAIMUNDO CARVALHO LIMA</option>
+	<option value="336">EEFM DOM ALO&Iacute;SIO LORSCHEIDER</option>
+	<option value="337">EEFM DOM ANTONIO DE ALMEIDA LUSTOSA</option>
+	<option value="338">EEFM DOM H&Eacute;LDER C&Acirc;MARA</option>
+	<option value="339">EEFM DONA CARLOTA T&Aacute;VORA</option>
+	<option value="340">EEFM DONA CLOTILDE SARAIVA</option>
+	<option value="341">EEFM DONA HILZA DIOGO DE OLIVEIRA</option>
+	<option value="342">EEFM DONA J&Uacute;LIA ALVES PESSOA</option>
+	<option value="343">EEFM DONA LU&Iacute;ZA T&Aacute;VORA - PIO XXII</option>
+	<option value="344">EEFM DONA LU&Iacute;ZA T&Aacute;VORA - PROMORAR</option>
+	<option value="345">EEFM DONA MARIA AM&Eacute;LIA BEZERRA</option>
+	<option value="346">EEFM DONA MARIA MENEZES DE SERPA</option>
+	<option value="347">EEFM DOUTOR C&Eacute;SAR CALS</option>
+	<option value="348">EEFM DOUTOR GENTIL BARREIRA</option>
+	<option value="349">EEFM DOUTOR UBIRAJARA &Iacute;NDIO DO CEAR&Aacute;</option>
+	<option value="350">EEFM DOUTORA ALDACI BARBOSA</option>
+	<option value="351">EEFM EDITE ALC&Acirc;NTARA MOTA</option>
+	<option value="352">EEFM ELIEZER DE FREITAS GUIMAR&Atilde;ES</option>
+	<option value="353">EEFM ESTADO DA BAHIA</option>
+	<option value="354">EEFM ESTADO DE ALAGOAS</option>
+	<option value="355">EEFM ESTADO DO AMAZONAS</option>
+	<option value="356">EEFM ESTADO DO MARANH&Atilde;O</option>
+	<option value="357">EEFM ESTADO DO PARAN&Aacute;</option>
+	<option value="358">EEFM ESTADO DO PAR&Aacute;</option>
+	<option value="359">EEFM EUNICE WEAVER</option>
+	<option value="360">EEFM FARIAS BRITO</option>
+	<option value="361">EEFM FERNANDO CAVALCANTE MOTA</option>
+	<option value="362">EEFM FIGUEIREDO CORREIA</option>
+	<option value="363">EEFM FURTUNATO SEVERIANO DA COSTA</option>
+	<option value="364">EEFM GENERAL EUDORO CORR&Ecirc;A</option>
+	<option value="365">EEFM GENERAL MURILO BORGES MOREIRA</option>
+	<option value="366">EEFM GET&Uacute;LIO VARGAS</option>
+	<option value="367">EEFM GOVERNADOR ADAUTO BEZERRA</option>
+	<option value="368">EEFM GOVERNADOR ADAUTO BEZERRA</option>
+	<option value="369">EEFM GOVERNADOR FL&Aacute;VIO MARC&Iacute;LIO</option>
+	<option value="370">EEFM GOVERNADOR GONZAGA MOTA</option>
+	<option value="371">EEFM GOVERNADOR LUIZ GONZAGA DA FONSECA MOTA</option>
+	<option value="372">EEFM GOVERNADOR VIRG&Iacute;LIO T&Aacute;VORA</option>
+	<option value="373">EEFM HELENITA MOTA</option>
+	<option value="374">EEFM HERMINO BARROSO</option>
+	<option value="375">EEFM HER&Aacute;CLITO DE CASTRO E SILVA</option>
+	<option value="376">EEFM INTEGRADA 2 DE MAIO</option>
+	<option value="377">EEFM IRACEMA</option>
+	<option value="378">EEFM IRM&Atilde;O URBANO GONZALEZ RODRIGUES</option>
+	<option value="379">EEFM JOAQUIM ALVES</option>
+	<option value="380">EEFM JONHSON</option>
+	<option value="381">EEFM JOSEFA BRAGA BARROSO</option>
+	<option value="382">EEFM JOS&Eacute; ALVES DE FIGUEIREDO</option>
+	<option value="383">EEFM JOS&Eacute; BEZERRA DE MENEZES</option>
+	<option value="384">EEFM JOS&Eacute; BEZERRA MENEZES</option>
+	<option value="385">EEFM JOS&Eacute; DE ALENCAR</option>
+	<option value="386">EEFM JOS&Eacute; DE BORBA VASCONCELOS</option>
+	<option value="387">EEFM JOS&Eacute; LEOPOLDINO DA SILVA FILHO</option>
+	<option value="388">EEFM JOS&Eacute; MATIAS SAMPAIO</option>
+	<option value="389">EEFM JOS&Eacute; TRIST&Atilde;O FILHO</option>
+	<option value="390">EEFM JOS&Eacute; VALDO RIBEIRO RAMOS</option>
+	<option value="391">EEFM JOS&Eacute; WALDEMAR DE ALC&Acirc;NTARA E SILVA</option>
+	<option value="392">EEFM JO&Atilde;O MATTOS</option>
+	<option value="393">EEFM JO&Atilde;O NOGUEIRA JUC&Aacute;</option>
+	<option value="394">EEFM JO&Atilde;O PAULO II</option>
+	<option value="395">EEFM JUV&Ecirc;NCIO BARRETO</option>
+	<option value="396">EEFM LIA SIDOU</option>
+	<option value="397">EEFM LIONS CLUB</option>
+	<option value="398">EEFM LIONS JANGADA</option>
+	<option value="399">EEFM LOUREN&Ccedil;O FILHO</option>
+	<option value="400">EEFM LUIZ GIR&Atilde;O</option>
+	<option value="401">EEFM LUIZA BEZERRA DE FARIAS</option>
+	<option value="402">EEFM L&Iacute;DIA BEZERRA</option>
+	<option value="403">EEFM MANUEL FERREIRA DA SILVA</option>
+	<option value="404">EEFM MARECHAL HUMBERTO DE ALENCAR CASTELO BRANCO</option>
+	<option value="405">EEFM MARIA CONCEI&Ccedil;&Atilde;O DE ARA&Uacute;JO</option>
+	<option value="406">EEFM MARIA THOM&Aacute;SIA</option>
+	<option value="407">EEFM MATIAS BECK</option>
+	<option value="408">EEFM MAURO SAMPAIO</option>
+	<option value="409">EEFM MENEZES PIMENTEL</option>
+	<option value="410">EEFM MICHELSON NOBRE DA SILVA</option>
+	<option value="411">EEFM MINISTRO ANT&Ocirc;NIO COELHO</option>
+	<option value="412">EEFM MINISTRO JARBAS PASSARINHO</option>
+	<option value="413">EEFM MIRIAN PORTO MOTA</option>
+	<option value="414">EEFM MIRIAN PORTO MOTA</option>
+	<option value="415">EEFM MONSENHOR ANTONINO</option>
+	<option value="416">EEFM MONSENHOR DOURADO</option>
+	<option value="417">EEFM MONSENHOR HOR&Aacute;CIO TEIXEIRA</option>
+	<option value="418">EEFM MONSENHOR JOS&Eacute; GERARDO FERREIRA GOMES</option>
+	<option value="419">EEFM MONSENHOR VICENTE BEZERRA</option>
+	<option value="420">EEFM M&Aacute;RIO HUGO CIDRACK DO VALE</option>
+	<option value="421">EEFM NOEL HUGNEN DE OLIVEIRA PAIVA</option>
+	<option value="422">EEFM PADRE AMORIM</option>
+	<option value="423">EEFM PADRE C&Iacute;CERO</option>
+	<option value="424">EEFM PADRE GUILHERME WAESSEN</option>
+	<option value="425">EEFM PADRE LU&Iacute;S FILGUEIRAS</option>
+	<option value="426">EEFM PADRE MARCELINO CHAMPAGNAT</option>
+	<option value="427">EEFM PADRE ROCHA</option>
+	<option value="428">EEFM PARQUE PRESIDENTE VARGAS</option>
+	<option value="429">EEFM PAR&Oacute;QUIA DA PAZ</option>
+	<option value="430">EEFM PATRONATO SAGRADA FAM&Iacute;LIA</option>
+	<option value="431">EEFM PAULO ELP&Iacute;DIO</option>
+	<option value="432">EEFM PERBOAYRE E SILVA</option>
+	<option value="433">EEFM POETA OTAC&Iacute;LIO COLARES</option>
+	<option value="434">EEFM POETA PATATIVA DO ASSAR&Eacute;</option>
+	<option value="435">EEFM POLIVALENTE MODELO DE FORTALEZA</option>
+	<option value="436">EEFM PREFEITO ANT&Ocirc;NIO CONSERVA FEITOSA</option>
+	<option value="437">EEFM PRESIDENTE EURICO GASPAR DUTRA</option>
+	<option value="438">EEFM PRESIDENTE GEISEL</option>
+	<option value="439">EEFM PRESIDENTE JOS&Eacute; SARNEY</option>
+	<option value="440">EEFM PRESIDENTE VARGAS</option>
+	<option value="441">EEFM PROFESSOR ALOYSIO BARROS LEAL</option>
+	<option value="442">EEFM PROFESSOR CORONEL JOS&Eacute; AUR&Eacute;LIO C&Acirc;MARA</option>
+	<option value="443">EEFM PROFESSOR EDMILSON GUIMAR&Atilde;ES DE ALMEIDA</option>
+	<option value="444">EEFM PROFESSOR EDMILSON PINHEIRO</option>
+	<option value="445">EEFM PROFESSOR HERMENEGILDO FIRMEZA</option>
+	<option value="446">EEFM PROFESSOR JOCI&Ecirc; CAMINHA DE MENEZES</option>
+	<option value="447">EEFM PROFESSOR J&Aacute;DER MOREIRA DE CARVALHO</option>
+	<option value="448">EEFM PROFESSOR LUIS FELIPE</option>
+	<option value="449">EEFM PROFESSOR M&Aacute;RIO SCHEMBERG</option>
+	<option value="450">EEFM PROFESSOR PAULO AYRTON DE ARA&Uacute;JO</option>
+	<option value="451">EEFM PROFESSOR PAULO FREIRE</option>
+	<option value="452">EEFM PROFESSOR PL&Aacute;CIDO ADERALDO CASTELO</option>
+	<option value="453">EEFM PROFESSORA ADALGISA BONFIM SOARES</option>
+	<option value="454">EEFM PROFESSORA AD&Eacute;LIA BRASIL FEIJ&Oacute;</option>
+	<option value="455">EEFM PROFESSORA BALBINA JUC&Aacute; DE ALBUQUERQUE</option>
+	<option value="456">EEFM PROFESSORA CARMOSINA FERREIRA GOMES</option>
+	<option value="457">EEFM PROFESSORA DIVA CABRAL</option>
+	<option value="458">EEFM PROFESSORA ESTEF&Acirc;NIA MATOS</option>
+	<option value="459">EEFM PROFESSORA MARIA ANTONIETA NUNES</option>
+	<option value="460">EEFM PROFESSORA MARIA DA CONCEI&Ccedil;&Atilde;O PORF&Iacute;RIO TELES</option>
+	<option value="461">EEFM PROFESSORA MARIA GON&Ccedil;ALVES</option>
+	<option value="462">EEFM PROFESSORA MARIA J&Uacute;LIA FIALHO</option>
+	<option value="463">EEFM PROFESSORA MARIA MARGARIDA DE CASTRO ALMEIDA</option>
+	<option value="464">EEFM PROFESSORA MARIETA SANTOS</option>
+	<option value="465">EEFM PROFESSORA ROSA MARTINS CAMELO MELO</option>
+	<option value="466">EEFM PROFESSORA TELINA BARBOSA DA COSTA</option>
+	<option value="467">EEFM PROFISSIONAL S&Atilde;O JOS&Eacute;</option>
+	<option value="468">EEFM RAIMUNDO MOACIR ALENCAR MOTA</option>
+	<option value="469">EEFM RAIMUNDO TOMAZ</option>
+	<option value="470">EEFM RENATO BRAGA</option>
+	<option value="471">EEFM ROTARY CLUB S&Atilde;O MIGUEL</option>
+	<option value="472">EEFM SALES CAMPOS</option>
+	<option value="473">EEFM SANTA LUZIA</option>
+	<option value="474">EEFM SANTO AFONSO</option>
+	<option value="475">EEFM SANTO AMARO</option>
+	<option value="476">EEFM SENADOR FERNANDES T&Aacute;VORA</option>
+	<option value="477">EEFM SENADOR OSIRES PONTES</option>
+	<option value="478">EEFM SIM&Atilde;O &Acirc;NGELO</option>
+	<option value="479">EEFM S&Atilde;O FRANCISCO DE ASSIS</option>
+	<option value="480">EEFM S&Atilde;O JOS&Eacute;</option>
+	<option value="481">EEFM S&Atilde;O JOS&Eacute; DOS ARPOADORES</option>
+	<option value="482">EEFM S&Atilde;O PEDRO</option>
+	<option value="483">EEFM TABELI&Atilde;O JOS&Eacute; PINTO QUEZADO</option>
+	<option value="484">EEFM TELINA MATOS PIRES</option>
+	<option value="485">EEFM TENENTE M&Aacute;RIO LIMA</option>
+	<option value="486">EEFM TEODORICO TELES DE QUENTAL</option>
+	<option value="487">EEFM TIRADENTES</option>
+	<option value="488">EEFM VICENTE ARRUDA</option>
+	<option value="489">EEFM VICENTE RIBEIRO DO AMARAL</option>
+	<option value="490">EEFM VISCONDE DO RIO BRANCO</option>
+	<option value="491">EEFM WALDEMAR FALC&Atilde;O</option>
+	<option value="492">EEFM WALTER DE S&Aacute; CAVALCANTE</option>
+	<option value="493">EEM ABRA&Atilde;O BAQUIT</option>
+	<option value="494">EEM ADAHIL BARRETO</option>
+	<option value="495">EEM ADAUTO BEZERRA</option>
+	<option value="496">EEM ADRI&Atilde;O DO VALE NUVENS</option>
+	<option value="497">EEM AGOSTINHO NERES PORTELA</option>
+	<option value="498">EEM ALDA F&Eacute;RRER AUGUSTO DUTRA</option>
+	<option value="499">EEM ALFREDO GOMES</option>
+	<option value="500">EEM ALFREDO MACHADO</option>
+	<option value="501">EEM ALICE MOREIRA DE OLIVEIRA</option>
+	<option value="502">EEM ALMIR PINTO</option>
+	<option value="503">EEM ALMIR PINTO</option>
+	<option value="504">EEM ALMIRO DA CRUZ</option>
+	<option value="505">EEM ANA BEZERRA DE S&Aacute;</option>
+	<option value="506">EEM ANA COSTA TEIXEIRA</option>
+	<option value="507">EEM ANA DE SIQUEIRA GONCALVES</option>
+	<option value="508">EEM ANA FAC&Oacute;</option>
+	<option value="509">EEM ANA NORONHA</option>
+	<option value="510">EEM ANDR&Eacute; CARTAXO</option>
+	<option value="511">EEM ANTONIA VIEIRA LIMA</option>
+	<option value="512">EEM ANTONIO ALBUQUERQUE DE SOUZA FILHO</option>
+	<option value="513">EEM ANTONIO GERALDO DE LIMA</option>
+	<option value="514">EEM ANTONIO NEGREIROS BASTOS</option>
+	<option value="515">EEM ANTONIO PEREIRA DE FARIAS</option>
+	<option value="516">EEM ANT&Ocirc;NIO CUST&Oacute;DIO</option>
+	<option value="517">EEM ANT&Ocirc;NIO CUST&Oacute;DIO MESQUITA</option>
+	<option value="518">EEM ANT&Ocirc;NIO LUIS COELHO</option>
+	<option value="519">EEM ANT&Ocirc;NIO RAIMUNDO DE MELO</option>
+	<option value="520">EEM ANT&Ocirc;NIO REGINALDO MAGALH&Atilde;ES ALMEIDA</option>
+	<option value="521">EEM ANT&Ocirc;NIO SABINO GUERRA</option>
+	<option value="522">EEM ARACI MAGALH&Atilde;ES MARTINS</option>
+	<option value="523">EEM ARISTARCO CARDOSO</option>
+	<option value="524">EEM ARS&Ecirc;NIO FERREIRA MAIA</option>
+	<option value="525">EEM AUTON ARAG&Atilde;O</option>
+	<option value="526">EEM AYRES DE SOUSA</option>
+	<option value="527">EEM BAR&Atilde;O DE ARACATI</option>
+	<option value="528">EEM BENI CARVALHO</option>
+	<option value="529">EEM BRANCA CARNEIRO DE MENDON&Ccedil;A</option>
+	<option value="530">EEM CAMILO BRASILIENSE</option>
+	<option value="531">EEM CARNEIRO DE MENDON&Ccedil;A</option>
+	<option value="532">EEM CASEMIRO BEZERRA DE ARA&Uacute;JO</option>
+	<option value="533">EEM COELHO MASCARENHAS</option>
+	<option value="534">EEM CORN&Eacute;LIO DI&Oacute;GENES</option>
+	<option value="535">EEM CORONEL ALFREDO SILVANO</option>
+	<option value="536">EEM CORONEL APOLIANO</option>
+	<option value="537">EEM CORONEL MURILO SERPA</option>
+	<option value="538">EEM CORONEL VIRG&Iacute;LIO T&Aacute;VORA</option>
+	<option value="539">EEM C&Ocirc;NEGO LUIZ BRAGA ROCHA</option>
+	<option value="540">EEM DAN&Iacute;SIO DALTON DA ROCHA CORREIA</option>
+	<option value="541">EEM DE AMONTADA</option>
+	<option value="542">EEM DE ARAP&Aacute;</option>
+	<option value="543">EEM DE CAMPOS SALES</option>
+	<option value="544">EEM DE CROAT&Aacute; FL&Aacute;VIO RODRIGUES</option>
+	<option value="545">EEM DE IRAU&Ccedil;UBA</option>
+	<option value="546">EEM DE MINEIROL&Acirc;NDIA</option>
+	<option value="547">EEM DELMIRO GOUVEIA</option>
+	<option value="548">EEM DEPUTADO FERNANDO MOTA</option>
+	<option value="549">EEM DEPUTADO JOAQUIM DE FIGUEIREDO CORREIA</option>
+	<option value="550">EEM DEPUTADO MANOEL RODRIGUES</option>
+	<option value="551">EEM DEPUTADO PAULO BENEVIDES</option>
+	<option value="552">EEM DEPUTADO UBIRATAN DINIZ AGUIAR</option>
+	<option value="553">EEM DIONE MARIA BEZERRA PESSOA</option>
+	<option value="554">EEM DOM FRANCISCO DE ASSIS PIRES</option>
+	<option value="555">EEM DOM TERCEIRO</option>
+	<option value="556">EEM DONA ANT&Ocirc;NIA LINDALVA DE MORAIS</option>
+	<option value="557">EEM DONA LUIZA TIMB&Oacute;</option>
+	<option value="558">EEM DONA MARIETA CALS</option>
+	<option value="559">EEM DONA THEREZA ODETTE</option>
+	<option value="560">EEM DOUTOR ANDRADE FURTADO II</option>
+	<option value="561">EEM DOUTOR BRUNILO JAC&Oacute;</option>
+	<option value="562">EEM DOUTOR JOS&Eacute; EUCLIDES FERREIRA GOMES J&Uacute;NIOR</option>
+	<option value="563">EEM DOUTOR JO&Atilde;O RIBEIRO RAMOS</option>
+	<option value="564">EEM DOUTOR J&Uacute;LIO DE CARVALHO</option>
+	<option value="565">EEM DRAG&Atilde;O DO MAR</option>
+	<option value="566">EEM EDITE ALC&Acirc;NTARA MOTA</option>
+	<option value="567">EEM EDSON CORREA</option>
+	<option value="568">EEM EG&Iacute;DIA CAVALCANTE CHAGAS</option>
+	<option value="569">EEM ELZA GOERSCH</option>
+	<option value="570">EEM ELZA GOMES MARTINS</option>
+	<option value="571">EEM EMANUEL</option>
+	<option value="572">EEM ENGENHEIRO AGEU ROMERO</option>
+	<option value="573">EEM EN&Eacute;AS OL&Iacute;MPIO DA SILVA</option>
+	<option value="574">EEM EPIT&Aacute;CIO PESSOA</option>
+	<option value="575">EEM ETELVINA GOMES BEZERRA</option>
+	<option value="576">EEM EUCLIDES PINHEIRO DE ANDRADE</option>
+	<option value="577">EEM EUCLIDES PINHEIRO DE ANDRADE </option>
+	<option value="578">EEM FENELON RODRIGUES PINHEIRO</option>
+	<option value="579">EEM FIGUEIREDO CORREIA</option>
+	<option value="580">EEM FILGUEIRAS LIMA</option>
+	<option value="581">EEM FILGUEIRAS LIMA</option>
+	<option value="582">EEM FLORA DE QUEIROZ TELES</option>
+	<option value="583">EEM FLORESTAN FERNANDES</option>
+	<option value="584">EEM FL&Aacute;VIO RIBEIRO LIMA</option>
+	<option value="585">EEM FRANCISCA MOREIRA DE SOUZA</option>
+	<option value="586">EEM FRANCISCA PINTO DOS SANTOS</option>
+	<option value="587">EEM FRANCISCO ARA&Uacute;JO BARROS</option>
+	<option value="588">EEM FRANCISCO ASSIS VIEIRA</option>
+	<option value="589">EEM FRANCISCO DE ALMEIDA MONTE</option>
+	<option value="590">EEM FRANCISCO DE ASSIS FONTENELE</option>
+	<option value="591">EEM FRANCISCO GUERREIRO CHAVES</option>
+	<option value="592">EEM FRANCISCO HOLANDA MONTENEGRO</option>
+	<option value="593">EEM FRANCISCO JAGUARIBE</option>
+	<option value="594">EEM FRANCISCO MOREIRA FILHO</option>
+	<option value="595">EEM FRANCISCO NAILTON CAVALCANTE DE LIMA</option>
+	<option value="596">EEM FRANCISCO NONATO FREIRE</option>
+	<option value="597">EEM FRANCISCO PORCIANO FERREIRA</option>
+	<option value="598">EEM FRANCISCO SOARES DE OLIVEIRA</option>
+	<option value="599">EEM FRANCISCO VIEIRA CAVALCANTE</option>
+	<option value="600">EEM FRANKLIN T&Aacute;VORA</option>
+	<option value="601">EEM FREI POLICARPO</option>
+	<option value="602">EEM GABRIEL BEZERRA DE MORAIS</option>
+	<option value="603">EEM GERALDO BENONI GOMES SILVEIRA</option>
+	<option value="604">EEM GERARDO MAGELLA MELLO MOUR&Atilde;O</option>
+	<option value="605">EEM GOVERNADOR ADAUTO BEZERRA</option>
+	<option value="606">EEM GOVERNADOR ADAUTO BEZERRA</option>
+	<option value="607">EEM GOVERNADOR ADAUTO BEZERRA</option>
+	<option value="608">EEM GOVERNADOR ADAUTO BEZERRA</option>
+	<option value="609">EEM GOVERNADOR C&Eacute;SAR CALS DE OLIVEIRA FILHO</option>
+	<option value="610">EEM GOVERNADOR LUIZ GONZAGA DA FONSECA MOTA</option>
+	<option value="611">EEM GOVERNADOR MANOEL DE CASTRO FILHO</option>
+	<option value="612">EEM GRIJALVA COSTA</option>
+	<option value="613">EEM GUSTAVO BARROSO</option>
+	<option value="614">EEM HELENITA LOPES GURGEL VALENTE</option>
+	<option value="615">EEM HERM&Iacute;NIO BARROSO</option>
+	<option value="616">EEM HILDEBERTO BARROSO</option>
+	<option value="617">EEM HUET ARRUDA</option>
+	<option value="618">EEM INACIO GOMES DE VASCONCELOS</option>
+	<option value="619">EEM INSTITUTO IMACULADA CONCEI&Ccedil;&Atilde;O</option>
+	<option value="620">EEM IRM&Atilde; LINS</option>
+	<option value="621">EEM ISRAEL LEOC&Aacute;DIO DE VASCONCELOS</option>
+	<option value="622">EEM JAIME LAURINDO DA SILVA</option>
+	<option value="623">EEM JER&Ocirc;NIMO ALVES DE ARA&Uacute;JO</option>
+	<option value="624">EEM JOAQUIM BASTOS GON&Ccedil;ALVES</option>
+	<option value="625">EEM JOAQUIM JOSU&Eacute; DA COSTA (NIVEL C)</option>
+	<option value="626">EEM JOAQUIM MAGALH&Atilde;ES</option>
+	<option value="627">EEM JOAQUIM RODRIGUES DE LIMA</option>
+	<option value="628">EEM JOAQUIM VALDEVINO DE BRITO</option>
+	<option value="629">EEM JOSE FIDELES DE MOURA</option>
+	<option value="630">EEM JOSE NILTON SALVINO FRANCO</option>
+	<option value="631">EEM JOSEFA ALVES BEZERRA</option>
+	<option value="632">EEM JOSEFA CLEMENTINO FERREIRA DE OLIVEIRA</option>
+	<option value="633">EEM JOS&Eacute; ALEXANDRE</option>
+	<option value="634">EEM JOS&Eacute; CL&Aacute;UDIO DE ARA&Uacute;JO</option>
+	<option value="635">EEM JOS&Eacute; CORREIA LIMA</option>
+	<option value="636">EEM JOS&Eacute; FERREIRA BARBOSA</option>
+	<option value="637">EEM JOS&Eacute; FRANCISCO DE MOURA</option>
+	<option value="638">EEM JOS&Eacute; JOACY PEREIRA</option>
+	<option value="639">EEM JOS&Eacute; MARTINS RODRIGUES</option>
+	<option value="640">EEM JOS&Eacute; MILTON DE VASCONCELOS DIAS</option>
+	<option value="641">EEM JOS&Eacute; TEIXEIRA DE ALBUQUERQUE</option>
+	<option value="642">EEM JOS&Eacute; WALDEMAR DE ALCANTARA E SILVA</option>
+	<option value="643">EEM JO&Atilde;O ALVES MOREIRA</option>
+	<option value="644">EEM JO&Atilde;O BARBOSA LIMA</option>
+	<option value="645">EEM JO&Atilde;O DOS SANTOS OLIVEIRA</option>
+	<option value="646">EEM J&Aacute;DER DE FIGUEIREDO CORREIA</option>
+	<option value="647">EEM J&Uacute;LIA ALENQUER FONTENELE</option>
+	<option value="648">EEM J&Uacute;LIA CATUNDA</option>
+	<option value="649">EEM LAURO REBOU&Ccedil;AS DE OLIVEIRA</option>
+	<option value="650">EEM LICEU DE ACARA&Uacute; MARIA ALICE RAMOS GOMES</option>
+	<option value="651">EEM LICEU DE ITAREMA VALDO DE VASCONCELOS RIOS</option>
+	<option value="652">EEM LICEU DE S&Atilde;O BENEDITO DR JO&Atilde;O ALMIR DE FREITAS BRAND&Atilde;O</option>
+	<option value="653">EEM LICEU DO CONJUNTO CEAR&Aacute;</option>
+	<option value="654">EEM LUIZ GONZAGA DE ALC&Acirc;NTARA</option>
+	<option value="655">EEM LUIZA T&Aacute;VORA</option>
+	<option value="656">EEM LUIZETE ALBANO DE FREITAS MENEZES</option>
+	<option value="657">EEM LUZIA ARA&Uacute;JO BARROS</option>
+	<option value="658">EEM MANOEL BARBOZA MACIEL</option>
+	<option value="659">EEM MANOEL SENHOR DE MELO FILHO</option>
+	<option value="660">EEM MANUEL MATOSO FILHO</option>
+	<option value="661">EEM MANUEL S&Aacute;TIRO</option>
+	<option value="662">EEM MARECHAL HUMBERTO DE ALENCAR CASTELO BRANCO</option>
+	<option value="663">EEM MARIA AM&Eacute;LIA PERDIG&Atilde;O SAMPAIO</option>
+	<option value="664">EEM MARIA CELESTE DE AZEVEDO</option>
+	<option value="665">EEM MARIA DAS DORES CIDR&Atilde;O ALEXANDRINO</option>
+	<option value="666">EEM MARIA DAUREA LOPES</option>
+	<option value="667">EEM MARIA DE CASTRO BERNARDO</option>
+	<option value="668">EEM MARIA DE LOURDES OLIVEIRA</option>
+	<option value="669">EEM MARIA DO CARMO BEZERRA</option>
+	<option value="670">EEM MARIA DOLORES PETROLA</option>
+	<option value="671">EEM MARIA IRACEMA UCHOA SALES</option>
+	<option value="672">EEM MARIA JOS&Eacute; COUTINHO</option>
+	<option value="673">EEM MARIA JOS&Eacute; MAGALH&Atilde;ES</option>
+	<option value="674">EEM MARIA MARINA SOARES</option>
+	<option value="675">EEM MARIA MENEZES CRISTINO</option>
+	<option value="676">EEM MARIA NAZAR&Eacute; DE SOUSA</option>
+	<option value="677">EEM MARIA NEUSA ARAUJO MOURA</option>
+	<option value="678">EEM MARIA STELA ROCHA AGUIAR</option>
+	<option value="679">EEM MARIA VIEIRA DE PINHO</option>
+	<option value="680">EEM MARIA ZENOBIA RODRIGUES BRAGA</option>
+	<option value="681">EEM MARIANO MARTINS</option>
+	<option value="682">EEM MATILDE RODRIGUES VASCONCELOS</option>
+	<option value="683">EEM MENEZES PIMENTEL</option>
+	<option value="684">EEM MIGUEL CARNEIRO DA CUNHA</option>
+	<option value="685">EEM MIGUEL SARAIVA PINHEIRO</option>
+	<option value="686">EEM MOIS&Eacute;S BENTO DA SILVA</option>
+	<option value="687">EEM MONSENHOR AGUIAR</option>
+	<option value="688">EEM MONSENHOR AGUIAR </option>
+	<option value="689">EEM MONSENHOR ANTERO JOS&Eacute; DE LIMA</option>
+	<option value="690">EEM MONSENHOR ANT&Ocirc;NIO FEITOSA</option>
+	<option value="691">EEM MONSENHOR CAT&Atilde;O PORF&Iacute;RIO SAMPAIO</option>
+	<option value="692">EEM MONSENHOR FURTADO</option>
+	<option value="693">EEM MONSENHOR JOS&Eacute; AUGUSTO DA SILVA</option>
+	<option value="694">EEM MONSENHOR JOS&Eacute; CARNEIRO DA CUNHA</option>
+	<option value="695">EEM MONSENHOR LINHARES</option>
+	<option value="696">EEM MONSENHOR MANOEL CARLOS DE MORAIS</option>
+	<option value="697">EEM MONSENHOR MELO</option>
+	<option value="698">EEM MONSENHOR XIMENES</option>
+	<option value="699">EEM MURILO BRAGA</option>
+	<option value="700">EEM NAZAR&Eacute; GUERRA</option>
+	<option value="701">EEM NAZAR&Eacute; SEVERIANO</option>
+	<option value="702">EEM NOSSA SENHORA DA ASSUN&Ccedil;&Atilde;O</option>
+	<option value="703">EEM OL&Iacute;MPIO SAMPAIO DA SILVA</option>
+	<option value="704">EEM PADRE ARIMAT&Eacute;IA DINIZ</option>
+	<option value="705">EEM PADRE CORIOLANO</option>
+	<option value="706">EEM PADRE JOS&Eacute; AUGUSTO REGIS ALVES</option>
+	<option value="707">EEM PADRE RODOLFO FERREIRA DA CUNHA</option>
+	<option value="708">EEM PADRE SARAIVA LE&Atilde;O</option>
+	<option value="709">EEM PATATIVA DO ASSARE</option>
+	<option value="710">EEM PEDRO JORGE MOTA</option>
+	<option value="711">EEM PL&Aacute;CIDO ADERALDO CASTELO</option>
+	<option value="712">EEM PL&Aacute;CIDO ADERALDO CASTELO</option>
+	<option value="713">EEM PREFEITO DARIO CAMPOS FEIJO</option>
+	<option value="714">EEM PREFEITO JOS&Eacute; MARIA MONTEIRO</option>
+	<option value="715">EEM PRISCILA MACIEL DE FRAN&Ccedil;A</option>
+	<option value="716">EEM PROFESSOR ANANIAS DO AMARAL VIEIRA</option>
+	<option value="717">EEM PROFESSOR ANT&Ocirc;NIO MARTINS FILHO</option>
+	<option value="718">EEM PROFESSOR ARRUDA</option>
+	<option value="719">EEM PROFESSOR CLODOALDO PINTO</option>
+	<option value="720">EEM PROFESSOR FL&Aacute;VIO PONTES</option>
+	<option value="721">EEM PROFESSOR GABRIEL EPIF&Acirc;NIO DOS REIS</option>
+	<option value="722">EEM PROFESSOR JOS&Eacute; MARIA CAMPOS DE OLIVEIRA</option>
+	<option value="723">EEM PROFESSOR LUIZ GONZADA DA FONSECA MOTA</option>
+	<option value="724">EEM PROFESSOR MIGUEL PORF&Iacute;RIO DE LIMA</option>
+	<option value="725">EEM PROFESSOR MILTON FA&Ccedil;ANHA ABREU</option>
+	<option value="726">EEM PROFESSOR OT&Aacute;VIO TERCEIRO DE FARIAS</option>
+	<option value="727">EEM PROFESSOR PEDRO JAIME</option>
+	<option value="728">EEM PROFESSORA EUDES VERAS</option>
+	<option value="729">EEM PROFESSORA EUNICE MARIA DE SOUSA</option>
+	<option value="730">EEM PROFESSORA FRANCISCA LINHARES DE SOUSA</option>
+	<option value="731">EEM PROFESSORA LIDIA CARNEIRO DE BARROS</option>
+	<option value="732">EEM PROFESSORA MARIA AFONSINA DINIZ MAC&Ecirc;DO</option>
+	<option value="733">EEM PROFESSORA MARIA EDILCE DIAS FERNANDES</option>
+	<option value="734">EEM PROFESSORA MARIA LU&Iacute;ZA SAB&Oacute;IA RIBEIRO</option>
+	<option value="735">EEM PROFESSORA TECLA FERREIRA</option>
+	<option value="736">EEM PROFESSORA THEOLINA DE MURYLLO ZACAS</option>
+	<option value="737">EEM PRUD&Ecirc;NCIO DE PINHO</option>
+	<option value="738">EEM RAIMUNDA SILVEIRA DE SOUZA CARNEIRO</option>
+	<option value="739">EEM RAIMUNDO ADJACIR CIDRAO DE OLIVEIRA</option>
+	<option value="740">EEM RAIMUNDO DA CUNHA BRITO</option>
+	<option value="741">EEM RAIMUNDO NOGUEIRA</option>
+	<option value="742">EEM RAIMUNDO NONATO CARLOS DOS SANTOS</option>
+	<option value="743">EEM RAIMUNDO NONATO RIBEIRO</option>
+	<option value="744">EEM RAUL BARBOSA</option>
+	<option value="745">EEM RAUL TAVARES CAVALCANTE</option>
+	<option value="746">EEM RICARDO DE SOUSA NEVES</option>
+	<option value="747">EEM ROMEU DE CASTRO MENEZES</option>
+	<option value="748">EEM RONALDO CAMINHA BARBOSA</option>
+	<option value="749">EEM SABINO NUNES DA SILVA</option>
+	<option value="750">EEM SANTA TEREZA</option>
+	<option value="751">EEM SENADOR FERNANDES T&Aacute;VORA</option>
+	<option value="752">EEM SINH&Aacute; SAB&Oacute;IA</option>
+	<option value="753">EEM S&Acirc;O JO&Acirc;O PIAMARTA</option>
+	<option value="754">EEM S&Atilde;O FRANCISCO DA CRUZ</option>
+	<option value="755">EEM S&Atilde;O SEBASTI&Atilde;O</option>
+	<option value="756">EEM TABELI&Atilde;O JOS&Eacute; RIBEIRO GUIMAR&Atilde;ES</option>
+	<option value="757">EEM TANCREDO NUNES DE MENEZES</option>
+	<option value="758">EEM TOMAZ POMPEU DE SOUSA BRASIL</option>
+	<option value="759">EEM TOM&Eacute; GOMES DOS SANTOS</option>
+	<option value="760">EEM VEREADORA EDIMAR MARTINS DA CUNHA</option>
+	<option value="761">EEM VICENTE ANTENOR FERREIRA GOMES</option>
+	<option value="762">EEM VICENTE DE PAULO DA COSTA</option>
+	<option value="763">EEM VILEBALDO AGUIAR</option>
+	<option value="764">EEM VIRG&Iacute;LIO CORREIA LIMA</option>
+	<option value="765">EEM VIVINA MONTEIRO</option>
+	<option value="766">EEM V&Iacute;RGILIO T&Aacute;VORA</option>
+	<option value="767">EEM WALDEMAR ALC&Acirc;NTARA</option>
+	<option value="768">EEM WALDERI MACHADO DE ALMEIDA</option>
+	<option value="769">EEM WALDIR LEOP&Eacute;RCIO</option>
+	<option value="770">EEM WILEBALDO AGUIAR</option>
+	<option value="771">EEM WILSON DIAS CABRAL</option>
+	<option value="772">EEM WLADIMIR RORIZ</option>
+	<option value="773">EEM ZUMIRA AGASSIS</option>
+	<option value="774">EEM Z&Eacute;LIA DE MATOS BRITO</option>
+	<option value="775">EEMTI ALAIDE SILVA SANTOS</option>
+	<option value="776">EEMTI ANTONIO SILVA MATOS</option>
+	<option value="777">EEMTI CAPELAO FREI ORLANDO</option>
+	<option value="778">EEMTI DE PAJU&Ccedil;ARA</option>
+	<option value="779">EEMTI DEPUTADO MURILO AGUIAR</option>
+	<option value="780">EEMTI FRANCISCO MIZAEL CAVALCANTE</option>
+	<option value="781">EEMTI GOVERNADOR ADAUTO BEZERRA</option>
+	<option value="782">EEMTI JOSE MARIA PONTES DA ROCHA</option>
+	<option value="783">EEMTI MARCONI COELHO REIS</option>
+	<option value="784">EEMTI MARIA DOLORES ALCANTARA E SILVA</option>
+	<option value="785">EEMTI PREFEITO RAIMUNDO COELHO BEZERRA DE FARIAS</option>
+	<option value="786">EEMTI PROFESSOR WALQUER CAVALCANTE MAIA</option>
+	<option value="787">EEMTI PROFESSORA FERNANDA MARIA GOMES DE AMORIM</option>
+	<option value="788">EEMTI S&Atilde;O JOS&Eacute;</option>
+	<option value="789">EEMTI VEREADOR FRANCISCO AIRTON MAIA</option>
+	<option value="790">EEMTI WILSON GONCALVES</option>
+	<option value="791">EEPPL DE ITAITINGA</option>
+	<option value="792">EMPRESA DE ASSISTENCIA TECNICA E EXTENSAO RURAL DO CEARA</option>
+	<option value="793">EMPRESA DE TECNOLOGIA DA INFORMACAO DO CEARA</option>
+	<option value="794">ESCOLA AGRICOLA PADRE ELIESIO DOS SANTOS</option>
+	<option value="795">ESCOLA DE ENS M&Eacute;DIO EM TEMPO INTEGRAL DE S&Atilde;O BENEDITO</option>
+	<option value="796">ESCOLA DE ENSINO MEDIO ASSENTAMENTO CONCEICAO SALITRE</option>
+	<option value="797">ESCOLA DE ENSINO MEDIO DA BARRA</option>
+	<option value="798">ESCOLA DE ENSINO MEDIO DE CUMBUCO</option>
+	<option value="799">ESCOLA DE ENSINO MEDIO DE CURIMAT&Atilde;</option>
+	<option value="800">ESCOLA DE ENSINO MEDIO DE IGUATU</option>
+	<option value="801">ESCOLA DE ENSINO MEDIO DO CAMPO IRMA TEREZA CRISTINA</option>
+	<option value="802">ESCOLA DE ENSINO MEDIO EM TEMPO INTEGRAL</option>
+	<option value="803">ESCOLA DE ENSINO MEDIO EM TEMPO INTEGRAL DE BATURITE</option>
+	<option value="804">ESCOLA DE ENSINO MEDIO EM TEMPO INTEGRAL DE CARIUS</option>
+	<option value="805">ESCOLA DE ENSINO MEDIO EM TEMPO INTEGRAL DE IPIRANGA</option>
+	<option value="806">ESCOLA DE ENSINO MEDIO FRANCISCO MIGUEL DE ANDRADE</option>
+	<option value="807">ESCOLA DE ENSINO MEDIO GUILHERME CORREIA LIMA</option>
+	<option value="808">ESCOLA DE ENSINO MEDIO JOAO DE ARAUJO CARNEIRO</option>
+	<option value="809">ESCOLA DE ENSINO MEDIO JOAO DE MESQUITA BRAGA</option>
+	<option value="810">ESCOLA DE ENSINO MEDIO LAURA DIAS CAVALCANTE</option>
+	<option value="811">ESCOLA DE ENSINO MEDIO NOSSA SENHORA DO LIVRAMENTO</option>
+	<option value="812">ESCOLA DE ENSINO MEDIO PAULO FREIRE</option>
+	<option value="813">ESCOLA DE GESTAO PUBLICA DO ESTADO DO CEARA</option>
+	<option value="814">ESCOLA DE SAUDE PUBLICA</option>
+	<option value="815">ESCOLA EST DO CAMPO DE ENS MEDIO ANTONIO TAVARES ALVES</option>
+	<option value="816">ESCOLA ESTADUAL DE EDUC PROF. LUCIA BALTAZAR COSTA</option>
+	<option value="817">ESCOLA ESTADUAL DE EDUCACAO PROFISSIONAL DE BATURITE</option>
+	<option value="818">ESCOLA ESTADUAL DE EDUCA&Ccedil;&Atilde;O PROFISSIONAL DE ARACATI</option>
+	<option value="819">ESCOLA ESTADUAL DE ENSINO MEDIO JAIME TOMAZ DE AQUINO</option>
+	<option value="820">ESCOLA ESTADUAL DE ENSINO MEDIO MARIA LEAL TEIXEIRA</option>
+	<option value="821">ESCOLA INDIGENA ABA KATU</option>
+	<option value="822">ESCOLA INDIGENA ANACE JOAQUIM DA ROCHA FRANCO</option>
+	<option value="823">ESCOLA INDIGENA EXPEDITO OLIVEIRA ROCHA</option>
+	<option value="824">ESCOLA INDIGENA POTYGUARA DE JUCAS</option>
+	<option value="825">ESCOLA INDIGENA YBI PIRANG</option>
+	<option value="826">ESCOLA IND&Iacute;GENA ALTO DA CATINGUEIRA</option>
+	<option value="827">ESCOLA IND&Iacute;GENA ANAMA TAPEBA</option>
+	<option value="828">ESCOLA IND&Iacute;GENA ANT&Ocirc;NIO GOMES</option>
+	<option value="829">ESCOLA IND&Iacute;GENA BROLHOS DA TERRA</option>
+	<option value="830">ESCOLA IND&Iacute;GENA CARIRI TABAJARA</option>
+	<option value="831">ESCOLA IND&Iacute;GENA CHU&Iacute;</option>
+	<option value="832">ESCOLA IND&Iacute;GENA CULTURA VIVA</option>
+	<option value="833">ESCOLA IND&Iacute;GENA DA ALDEIA CAJUEIRO DE PORANGA</option>
+	<option value="834">ESCOLA IND&Iacute;GENA DA ALDEIA MERRU&Aacute;</option>
+	<option value="835">ESCOLA IND&Iacute;GENA DA PONTE</option>
+	<option value="836">ESCOLA IND&Iacute;GENA DE MONSENHOR TABOSA</option>
+	<option value="837">ESCOLA IND&Iacute;GENA DIREITO DE APRENDER DO POVO ANAC&Eacute;</option>
+	<option value="838">ESCOLA IND&Iacute;GENA FRANCISCO GON&Ccedil;ALVES DE SOUSA</option>
+	<option value="839">ESCOLA IND&Iacute;GENA ITA</option>
+	<option value="840">ESCOLA IND&Iacute;GENA JARDIM DAS OLIVEIRAS</option>
+	<option value="841">ESCOLA IND&Iacute;GENA JENIPAPO KANIND&Eacute;</option>
+	<option value="842">ESCOLA IND&Iacute;GENA JOAQUIM UGENA</option>
+	<option value="843">ESCOLA IND&Iacute;GENA MANOEL FRANCISCO DOS SANTOS</option>
+	<option value="844">ESCOLA IND&Iacute;GENA MARCELINO ALVES DE MATOS</option>
+	<option value="845">ESCOLA IND&Iacute;GENA NARC&Iacute;SIO FERREIRA MATOS</option>
+	<option value="846">ESCOLA IND&Iacute;GENA POVO CACETEIRO</option>
+	<option value="847">ESCOLA IND&Iacute;GENA RA&Iacute;ZES DE CRATE&Uacute;S</option>
+	<option value="848">ESCOLA IND&Iacute;GENA TABAJARA</option>
+	<option value="849">ESCOLA IND&Iacute;GENA TABAJARA CARLOS LEVY</option>
+	<option value="850">ESCOLA IND&Iacute;GENA TAPEBA AM&Eacute;LIA DOMINGOS</option>
+	<option value="851">ESCOLA IND&Iacute;GENA TAPEBA CAPOEIRA</option>
+	<option value="852">ESCOLA IND&Iacute;GENA TAPEBA DE CAPUAN</option>
+	<option value="853">ESCOLA IND&Iacute;GENA TAPEBA DO TRILHO</option>
+	<option value="854">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; DE PASSAGEM RASA</option>
+	<option value="855">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; DE QUEIMADA</option>
+	<option value="856">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; DE TAPERA</option>
+	<option value="857">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; FRANCISCO SALES NASCIMENTO</option>
+	<option value="858">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; JOS&Eacute; CABRAL DE SOUSA</option>
+	<option value="859">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; JOVENTINO GABRIEL F&Eacute;LIX</option>
+	<option value="860">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; MANGUE ALTO</option>
+	<option value="861">ESCOLA IND&Iacute;GENA TREMEMB&Eacute; MARIA VEN&Acirc;NCIA</option>
+	<option value="862">ESCOLA IND&Iacute;GENA TREMEMB&Eacute;ROSA SUZANA DA ROCHA</option>
+	<option value="863">ESCOLA IND&Iacute;GENA VILA DOS CACOS</option>
+	<option value="864">ESCOLA IND&Iacute;GENA &Iacute;NDIOS TAPEBA</option>
+	<option value="865">ESCOLA QUILOMBOLA ANTONIA RAMALHO DA SILVA</option>
+	<option value="866">ESCOLA QUILOMBOLA LUZIA MARIA DA CONCEI&Ccedil;&Atilde;O</option>
+	<option value="867">FDS CORPO DE BOMBEIROS</option>
+	<option value="868">FDS POLICIA CIVIL</option>
+	<option value="869">FDS POLICIA MILITAR</option>
+	<option value="870">FSPDS - ACADEMIA ESTADUAL DE SEGURAN&Ccedil;A P&Uacute;BLICA</option>
+	<option value="871">FSPDS - PERICIA FORENSE</option>
+	<option value="872">FSPDS - SUPERINTEND&Ecirc;NCIA DE PESQ E ESTRAT&Eacute;GIA DE SEGURAN&Ccedil;A P&Uacute;BLICA</option>
+	<option value="873">FSPDS COLEGIO CORPO DE BOMBEIROS</option>
+	<option value="874">FSPDS COLEGIO POLICIA MILITAR</option>
+	<option value="875">FUNDACAO CEARENSE DE APOIO AO DESENVOLVIMENTO CIENTIFICO E TECNOLOGICO</option>
+	<option value="876">FUNDACAO CEARENSE DE METEOROLOGIA E RECURSOS HIDRICOS</option>
+	<option value="877">FUNDACAO DE TELEDUCACAO DO CEARA</option>
+	<option value="878">FUNDACAO NUCLEO DE TECNOLOGIA INDUSTRIAL DO CEARA</option>
+	<option value="879">FUNDACAO REGIONAL DE SAUDE</option>
+	<option value="880">FUNDACAO UNIVERSIDADE ESTADUAL DO CEARA</option>
+	<option value="881">FUNDACAO UNIVERSIDADE ESTADUAL VALE DO ACARAU</option>
+	<option value="882">FUNDACAO UNIVERSIDADE REGIONAL DO CARIRI</option>
+	<option value="883">FUNDA&Ccedil;&Atilde;O DE PREVID&Ecirc;NCIA SOCIAL DO ESTADO DO CEAR&Aacute;</option>
+	<option value="884">FUNDA&Ccedil;&Atilde;O REGIONAL DE SAUDE - GESTAO HGF</option>
+	<option value="885">FUNDA&Ccedil;&Atilde;O REGIONAL DE SAUDE - GESTAO SAMU</option>
+	<option value="886">FUNDO DE DEFESA CIVIL DO ESTADO DO CEARA</option>
+	<option value="887">FUNDO DE DEFESA SOCIAL</option>
+	<option value="888">FUNDO DE INCENTIVO &Agrave; EFICI&Ecirc;NCIA ENERG&Eacute;TICA</option>
+	<option value="889">FUNDO DE INVESTIMENTOS DE MICROCREDITO PRODUTIVO DO CEARA</option>
+	<option value="890">FUNDO DE MODERNIZACAO E REAPARELHAMENTO DA PGE</option>
+	<option value="891">FUNDO DE SEGURAN&Ccedil;A P&Uacute;BLICA E DEFESA SOCIAL DO ESTADO DO CEAR&Aacute;</option>
+	<option value="892">FUNDO ESTADUAL DE SAUDE</option>
+	<option value="893">FUNDO ESTADUAL DO MEIO AMBIENTE</option>
+	<option value="894">FUNDO ROTATIVO DO SISTEMA PENITENCI&Aacute;RIO DO ESTADO DO CEAR&Aacute;</option>
+	<option value="895">Fundo Estadual de Fortalecimento ao Controle Administrativo</option>
+	<option value="896">GABINETE DO GOVERNADOR</option>
+	<option value="897">GABINETE DO VICE-GOVERNADOR</option>
+	<option value="898">HOSP.GERAL POLICIA MILITAR JOSE MARTINIANO DE ALENCAR-HGPM </option>
+	<option value="899">HOSPITAL DE SAUDE MENTAL DE MESSEJANA</option>
+	<option value="900">HOSPITAL DR CARLOS ALBERTO STUDART GOMES - MESSEJANA</option>
+	<option value="901">HOSPITAL E MATERNIDADE DA POL&Iacute;CIA MILITAR DO CEAR&Aacute; JOS&Eacute; MARTINIANO DE ALENCAR</option>
+	<option value="902">HOSPITAL GERAL DE FORTALEZA</option>
+	<option value="903">HOSPITAL GERAL DR. CESAR CALS DE OLIVEIRA</option>
+	<option value="904">HOSPITAL INFANTIL DR. ALBERT SABIN</option>
+	<option value="905">HOSPITAL SAO JOSE DE DOENCAS INFECCIOSAS</option>
+	<option value="906">INSTITUTO CEARENSE DE EDUCA&Ccedil;&Atilde;O DOS SURDOS</option>
+	<option value="907">INSTITUTO DE DESENVOLVIMENTO AGRARIO DO CEARA</option>
+	<option value="908">INSTITUTO DE DESENVOLVIMENTO INSTITUCIONAL DAS CIDADES DO CEARA</option>
+	<option value="909">INSTITUTO DE EDUCA&Ccedil;&Atilde;O DO CEAR&Aacute;</option>
+	<option value="910">INSTITUTO DE PESOS E MEDIDAS DO ESTADO DO CEARA</option>
+	<option value="911">INSTITUTO DE PESQUISA E ESTRATEGIA ECONOMICA DO CEARA</option>
+	<option value="912">INSTITUTO DE PREVENCAO DO CANCER</option>
+	<option value="913">INSTITUTO DE SAUDE DOS SERVIDORES DO ESTADO DO CEARA</option>
+	<option value="914">JUNTA COMERCIAL DO ESTADO DO CEARA</option>
+	<option value="915">LABORATORIO CENTRAL DE SAUDE PUBLICA</option>
+	<option value="916">LICEU DA VILA VELHA</option>
+	<option value="917">LICEU DE ACOPIARA DEPUTADO FRANCISCO ALVES SOBRINHO</option>
+	<option value="918">LICEU DE ARAREND&Aacute; JOS&Eacute; WILSON VERAS MOUR&Atilde;O</option>
+	<option value="919">LICEU DE BANABUI&Uacute; JACOB NOBRE DE OLIVEIRA BENEVIDES</option>
+	<option value="920">LICEU DE BATURIT&Eacute; DOMINGOS S&Aacute;VIO</option>
+	<option value="921">LICEU DE CAUCAIA</option>
+	<option value="922">LICEU DE IGUATU DOUTOR JOS&Eacute; GONDIM</option>
+	<option value="923">LICEU DE MESSEJANA</option>
+	<option value="924">LICEU DE QUIXERAMOBIM ALFREDO ALMEIDA MACHADO</option>
+	<option value="925">LICEU DE SENADOR POMPEU MARCION&Iacute;LIO GOMES DE FREITAS</option>
+	<option value="926">LICEU DE TIANGU&Aacute; JOS&Eacute; NI MOREIRA</option>
+	<option value="927">LICEU ESTADUAL PROFESSOR DOMINGOS BRASILEIRO</option>
+	<option value="928">LICEU JOS&Eacute; FURTADO DE MACEDO</option>
+	<option value="929">LICEU LILI FEITOSA</option>
+	<option value="930">LICEU PROFESSOR FRANCISCO OSCAR RODRIGUES</option>
+	<option value="931">LICEU PROFESSOR JOS&Eacute; TELES DE CARVALHO</option>
+	<option value="932">NUCLEO DE TECNOLOGIA E QUALIDADE INDUSTRIAL DO CEARA </option>
+	<option value="933">PERICIA FORENSE DO ESTADO DO CEARA</option>
+	<option value="934">PMC - PREFEITURA MUNICIPAL DE CRATO</option>
+	<option value="935">PMF - AG&Ecirc;NCIA DE FISCALIZA&Ccedil;&Atilde;O DE FORTALEZA</option>
+	<option value="936">PMF - AG&Ecirc;NCIA DE REG, FISC E CONTROLE DE SERV P&Uacute;BLICOS DE SANEAMENTO AMB</option>
+	<option value="937">PMF - AUTARQUIA DE URBANISMO E PAISAGISMO DE FORTALEZA</option>
+	<option value="938">PMF - AUTARQUIA MUNICIPAL DE TRANSITO E CIDADANIA</option>
+	<option value="939">PMF - CENTRAL DE LICITA&Ccedil;&Otilde;ES DA PREFEITURA DE FORTALEZA</option>
+	<option value="940">PMF - CONTROLADORIA E OUVIDORIA GERAL DO MUNICIPIO</option>
+	<option value="941">PMF - COORDENADORIA ESPECIAL DE APOIO A GOVERNANCIA DAS REGIONAIS</option>
+	<option value="942">PMF - DEPARTAMENTO MUNICIPAL DE PROTE&Ccedil;&Atilde;O DOS DIREITOS DO CONSUMIDOR</option>
+	<option value="943">PMF - EMPRESA DE TRANSPORTE URBANO DE FORTALEZA</option>
+	<option value="944">PMF - FUNDACAO DE CIENCIA, TECNOLOGIA E INOVACAO DE FORTALEZA</option>
+	<option value="945">PMF - FUNDA&Ccedil;&Atilde;O DA CRIAN&Ccedil;A E DA FAM&Iacute;LIA CIDAD&Atilde;</option>
+	<option value="946">PMF - FUNDO MUNICIPAL DE DIREITOS DIFUSOS</option>
+	<option value="947">PMF - GUARDA MUNICIPAL DE FORTALEZA</option>
+	<option value="948">PMF - H.D. EVANDRO AYRES DE MOURA</option>
+	<option value="949">PMF - H.D. JOS&Eacute; BARROS DE OLIVEIRA</option>
+	<option value="950">PMF - H.D. JOS&Eacute; BARROS DE OLIVEIRA</option>
+	<option value="951">PMF - HOSPITAL DISTRITAL GONZAGA MOTA BARRA DO CEAR&Aacute;</option>
+	<option value="952">PMF - HOSPITAL DISTRITAL GONZAGA MOTA JOS&Eacute; WALTER</option>
+	<option value="953">PMF - HOSPITAL E MATERNIDADE DRA. ZILDA ARNS NEUMANN</option>
+	<option value="954">PMF - IMPARH INST MUN PESQ ADM REC HUMANOS</option>
+	<option value="955">PMF - INSTITUTO DR JOSE FROTA</option>
+	<option value="956">PMF - Instituto de Planejamento de Fortaleza</option>
+	<option value="957">PMF - PREFEITURA MUNICIPAL DE FORTALEZA/CE</option>
+	<option value="958">PMF - PROCURADORIA GERAL DO MUNIC&Iacute;PIO</option>
+	<option value="959">PMF - SECRETARIA DE CULTURA DE FORTALEZA</option>
+	<option value="960">PMF - SECRETARIA DE DESENVOLVIMENTO ECON&Ocirc;MICO</option>
+	<option value="961">PMF - SECRETARIA DE ESPORTE E LAZER DE FORTALEZA</option>
+	<option value="962">PMF - SECRETARIA DE TURISMO DE FORTALEZA </option>
+	<option value="963">PMF - SECRETARIA EXEC REG II PREF MUNIC DE FOR</option>
+	<option value="964">PMF - SECRETARIA EXECUTIVA REGIONAL DO CENTRO</option>
+	<option value="965">PMF - SECRETARIA MUNICIPAL DA GEST&Atilde;O REGIONAL - SEGER</option>
+	<option value="966">PMF - SECRETARIA MUNICIPAL DE CONSERVACAO E SERVICOS PUBLICOS</option>
+	<option value="967">PMF - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONOMICO</option>
+	<option value="968">PMF - SECRETARIA MUNICIPAL DE EDUCACAO</option>
+	<option value="969">PMF - SECRETARIA MUNICIPAL DE FINAN&Ccedil;AS</option>
+	<option value="970">PMF - SECRETARIA MUNICIPAL DE GOVERNO</option>
+	<option value="971">PMF - SECRETARIA MUNICIPAL DE INFRAESTRUTURA</option>
+	<option value="972">PMF - SECRETARIA MUNICIPAL DE PLANEJAMENTO OR&Ccedil;AMENTO E GEST&Atilde;O</option>
+	<option value="973">PMF - SECRETARIA MUNICIPAL DE SAUDE</option>
+	<option value="974">PMF - SECRETARIA MUNICIPAL DE SEGURANCA CIDADA</option>
+	<option value="975">PMF - SECRETARIA MUNICIPAL DO DESENVOLVIMENTO HABITACIONAL DE FORTALEZA</option>
+	<option value="976">PMS - ACE OSMAR DE SA PONTE</option>
+	<option value="977">PMS - AGENCIA MUNICIPAL DO MEIO AMBIENTE AMA</option>
+	<option value="978">PMS - ASSOCIACAO ESCOLAR ANTENOR NASPOLINI</option>
+	<option value="979">PMS - CEI CONSELHO ESCOLAR DOMINGOS OLIMPIO</option>
+	<option value="980">PMS - CEI CONSELHO ESCOLAR IRM&Atilde; AN&Iacute;SIA ROCHA</option>
+	<option value="981">PMS - CEI CONSELHO ESCOLAR IRM&Atilde; AN&Iacute;SIA ROCHA</option>
+	<option value="982">PMS - CEI CONSELHO ESCOLAR JEAN TORREZ</option>
+	<option value="983">PMS - CEI CONSELHO ESCOLAR PROFESSORA TEREZINHA DE JESUS PONTE ARAG&Atilde;O</option>
+	<option value="984">PMS - CEI CONSELHO ESCOLAR TEREZA RODRIGUES DOS SANTOS</option>
+	<option value="985">PMS - CEI DINORA GONDIM LINS ARAG&Atilde;O</option>
+	<option value="986">PMS - CEI DOLORES LUSTOSA</option>
+	<option value="987">PMS - CEI IRACEMA RODRIGUES SAMPAIO DE SOUZA</option>
+	<option value="988">PMS - CEI JACYRA PIMENTEL GOMES</option>
+	<option value="989">PMS - CEI JOS&Eacute; LOUREN&Ccedil;O DA SILVA</option>
+	<option value="990">PMS - CEI MARIA MENEZES CRISTINO</option>
+	<option value="991">PMS - CEI MIGUEL JOCELIO ALVES DA SILVA</option>
+	<option value="992">PMS - CEI TEREZINHA RODRIGUES DA SILVA</option>
+	<option value="993">PMS - CENTRO EDUCACIONAL INFANTIL RAIMUNDA OLGA MONTE BARROSO</option>
+	<option value="994">PMS - CONCELHO ESCOLAR CEI MARIA LAIS SOUZA DE PAULA PESSOA</option>
+	<option value="995">PMS - CONCELHO ESCOLAR CEI SERGIO BARBOSA</option>
+	<option value="996">PMS - CONS ESC DEP FRANCISCO MONTE</option>
+	<option value="997">PMS - CONS. DE PAIS DA ESCOLA CEL FCO AGUIAR</option>
+	<option value="998">PMS - CONS. ESC. MASSILON SABOIA DE ALBUQUEQUE</option>
+	<option value="999">PMS - CONS.DE PAIS DA ESC.EMILIO SENDIM E.F.EDUC.INFANTIL</option>
+	<option value="1000">PMS - CONSELHO COMUNIDADE ESCOLA RAUL MONTE</option>
+	<option value="1001">PMS - CONSELHO DE PAIS COMUNIT&Aacute;RIO DE BILHEIRA</option>
+	<option value="1002">PMS - CONSELHO DE PAIS DA ESCOLA ALZIRA PAULO BRAGA</option>
+	<option value="1003">PMS - CONSELHO DE PAIS DA ESCOLA CEL JOSE LEONCIO</option>
+	<option value="1004">PMS - CONSELHO DE PAIS DA ESCOLA LEONILIA G PARENTE</option>
+	<option value="1005">PMS - CONSELHO ESCOLAR 1&ordm; DE MAIO</option>
+	<option value="1006">PMS - CONSELHO ESCOLAR ANTONIO MENDES CARNEIRO</option>
+	<option value="1007">PMS - CONSELHO ESCOLAR ARMANDO FREITAS PEREIRA</option>
+	<option value="1008">PMS - CONSELHO ESCOLAR CEI DARCYR RIBEIRO</option>
+	<option value="1009">PMS - CONSELHO ESCOLAR CEI DONAONEIDE PESSOA DIAS</option>
+	<option value="1010">PMS - CONSELHO ESCOLAR CEI FRANSQUINHA OLIVEIRA</option>
+	<option value="1011">PMS - CONSELHO ESCOLAR CEI IVONIR AGUIAR</option>
+	<option value="1012">PMS - CONSELHO ESCOLAR CEI JOAQUIM ELIAS</option>
+	<option value="1013">PMS - CONSELHO ESCOLAR CEI MARIA HELENA</option>
+	<option value="1014">PMS - CONSELHO ESCOLAR CEI TERESINHA MARINHA VIANA</option>
+	<option value="1015">PMS - CONSELHO ESCOLAR CSTI FRANCISCO DAS CHAGAS COSTA</option>
+	<option value="1016">PMS - CONSELHO ESCOLAR DE PATRIARCA</option>
+	<option value="1017">PMS - CONSELHO ESCOLAR DELIZA LOPES</option>
+	<option value="1018">PMS - CONSELHO ESCOLAR DO CAIC</option>
+	<option value="1019">PMS - CONSELHO ESCOLAR DO PALACIO DE CIENCIAS E L&Iacute;NGUAS ESTRANGEIRAS</option>
+	<option value="1020">PMS - CONSELHO ESCOLAR DR. ANTONIO CUSTODIO</option>
+	<option value="1021">PMS - CONSELHO ESCOLAR ELPIDIO RIBEIRO DA SILVA</option>
+	<option value="1022">PMS - CONSELHO ESCOLAR ESC DINORAH T RAMOS</option>
+	<option value="1023">PMS - CONSELHO ESCOLAR ETI JO&Atilde;O DE DEUS DO NASCIMENTO</option>
+	<option value="1024">PMS - CONSELHO ESCOLAR GUARACY PARENTE</option>
+	<option value="1025">PMS - CONSELHO ESCOLAR JACIRA MENDES OLIVEIRA</option>
+	<option value="1026">PMS - CONSELHO ESCOLAR JOSE ARIMATEIA ALVES</option>
+	<option value="1027">PMS - CONSELHO ESCOLAR JOSE ERMIRIO DE MORAES</option>
+	<option value="1028">PMS - CONSELHO ESCOLAR NETINHA CASTELO</option>
+	<option value="1029">PMS - CONSELHO ESCOLAR PADRE JOAO MENDES LIRA</option>
+	<option value="1030">PMS - CONSELHO ESCOLAR PADRE PALHANO</option>
+	<option value="1031">PMS - CONSELHO ESCOLAR PAULO ARAGAO</option>
+	<option value="1032">PMS - CONSELHO ESCOLAR PROFESSOR GERARDO RODRIGUES</option>
+	<option value="1033">PMS - CONSELHO ESCOLAR PROFESSORA MARIA DAS GRA&Ccedil;AS TEIXEIRA PONTES</option>
+	<option value="1034">PMS - CONSELHO ESCOLAR PROFESSORA MARIA LUCIANA LOPES LIMA</option>
+	<option value="1035">PMS - CONSELHO ESCOLAR RAIMUNDO NONATO LINHARES</option>
+	<option value="1036">PMS - CONSELHO ESCOLAR RAIMUNDO SANTANA DE JAIBARAS</option>
+	<option value="1037">PMS - CONSELHO ESCOLAR YEDDA FROTA</option>
+	<option value="1038">PMS - CONSELHO P.E.1&ordm;GRAU MARIA DO CARMO ANDRADE</option>
+	<option value="1039">PMS - CPC DA ESCOLA ODETE BARROSO</option>
+	<option value="1040">PMS - CPE JOSE PARENTE PRADO</option>
+	<option value="1041">PMS - CPEE 1&ordm; GRAU FRED. AUTO CORREIA VASSOURAS</option>
+	<option value="1042">PMS - CPPC DA ESCOLA DONA MOCINHA RODRIGUES</option>
+	<option value="1043">PMS - CSTI ELDA CAVALCANTE LIMA</option>
+	<option value="1044">PMS - EEF CONSELHO DE PAIS DA ESCOLA DE 1 GRAU TRAJANO DE MEDEIROS</option>
+	<option value="1045">PMS - EEF CONSELHO DE PAIS DA ESCOLA MARIA DE FATIMA SOUZA SILVA</option>
+	<option value="1046">PMS - EEF CONSELHO ESCOLAR MARIA DIAS IBIAPINA</option>
+	<option value="1047">PMS - EEF CONSELHO ESCOLAR MARIANO ROCHA</option>
+	<option value="1048">PMS - EEF CONSELHO MARIA DE LOURDES VASCONCELOS</option>
+	<option value="1049">PMS - EEF CONSELHO MARIA DORILENE</option>
+	<option value="1050">PMS - EEF CONSELHO MARIA JOS&Eacute; SANTOS FERREIRA GOMES</option>
+	<option value="1051">PMS - EEIEF CONSELHO DE PAIS VICENTE ANTENOR F GOMES</option>
+	<option value="1052">PMS - EEIEF CONSELHO ESC. AYRES DE SOUZA SETOR I JAIBARAS</option>
+	<option value="1053">PMS - EEIEF CONSELHO ESCOLAR MANOEL MARINHO</option>
+	<option value="1054">PMS - EF APME SEN CARLOS JEREISSATI</option>
+	<option value="1055">PMS - ETI ANTONIO LUZARDO DE AZEVEDO</option>
+	<option value="1056">PMS - ETI Jos&eacute; Peregrino de Vasconcelos</option>
+	<option value="1057">PMS - ETI PROFESSOR EDGAR LINHARES LIMA</option>
+	<option value="1058">PMS - ETI VEREADOR JOS&Eacute; MARIA FELIX</option>
+	<option value="1059">PMS - SERVI&Ccedil;O AUT&Ocirc;NOMO DE &Aacute;GUA E ESGOTO DE SOBRAL</option>
+	<option value="1060">POLICIA MILITAR DO CEARA</option>
+	<option value="1061">PREFEITURA MUNICIPAL DE MARACANA&Uacute;</option>
+	<option value="1062">PROCURADORIA GERAL DO ESTADO</option>
+	<option value="1063">Prefeitura Municipal de Sobral</option>
+	<option value="1064">SECRETARIA DA ADMINISTRA&Ccedil;&Atilde;O PENITENCI&Aacute;RIA</option>
+	<option value="1065">SECRETARIA DA AGRICULTURA,  PESCA E AQUICULTURA</option>
+	<option value="1066">SECRETARIA DA CIENCIA, TECNOLOGIA E EDUCACAO SUPERIOR</option>
+	<option value="1067">SECRETARIA DA CULTURA</option>
+	<option value="1068">SECRETARIA DA DIVERSIDADE</option>
+	<option value="1069">SECRETARIA DA EDUCACAO</option>
+	<option value="1070">SECRETARIA DA FAZENDA</option>
+	<option value="1071">SECRETARIA DA IGUALDADE RACIAL</option>
+	<option value="1072">SECRETARIA DA INFRAESTRUTURA</option>
+	<option value="1073">SECRETARIA DA JUSTICA E CIDADANIA</option>
+	<option value="1074">SECRETARIA DA PESCA E AQUICULTURA </option>
+	<option value="1075">SECRETARIA DA PROTECAO ANIMAL</option>
+	<option value="1076">SECRETARIA DA PROTE&Ccedil;&Atilde;O SOCIAL, JUSTI&Ccedil;A, CIDADANIA, MULHERES E DH</option>
+	<option value="1077">SECRETARIA DA SAUDE</option>
+	<option value="1078">SECRETARIA DA SEGURANCA PUBLICA E DEFESA SOCIAL</option>
+	<option value="1079">SECRETARIA DAS CIDADES</option>
+	<option value="1080">SECRETARIA DAS MULHERES</option>
+	<option value="1081">SECRETARIA DE PROTE&Ccedil;&Atilde;O SOCIAL</option>
+	<option value="1082">SECRETARIA DE RELA&Ccedil;&Otilde;ES INSTITUCIONAIS</option>
+	<option value="1083">SECRETARIA DO DESENVOLVIMENTO AGRARIO</option>
+	<option value="1084">SECRETARIA DO DESENVOLVIMENTO ECONOMICO</option>
+	<option value="1085">SECRETARIA DO DESENVOLVIMENTO ECONOMICO</option>
+	<option value="1086">SECRETARIA DO DESENVOLVIMENTO ECON&Ocirc;MICO E TRABALHO</option>
+	<option value="1087">SECRETARIA DO ESPORTE</option>
+	<option value="1088">SECRETARIA DO ESPORTE DO ESTADO DO CEAR&Aacute;</option>
+	<option value="1089">SECRETARIA DO ESPORTE E JUVENTUDE DO ESTADO DO CEAR&Aacute;</option>
+	<option value="1090">SECRETARIA DO MEIO AMBIENTE</option>
+	<option value="1091">SECRETARIA DO PLANEJAMENTO E GEST&Atilde;O</option>
+	<option value="1092">SECRETARIA DO TRABALHO</option>
+	<option value="1093">SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL</option>
+	<option value="1094">SECRETARIA DO TURISMO</option>
+	<option value="1095">SECRETARIA DOS DIREITOS HUMANOS </option>
+	<option value="1096">SECRETARIA DOS POVOS INDIGENAS</option>
+	<option value="1097">SECRETARIA DOS RECURSOS HIDRICOS</option>
+	<option value="1098">SECRETARIA ESPECIAL DE GRANDES EVENTOS ESPORTIVOS</option>
+	<option value="1099">SECRETARIA ESPECIAL DE POL&Iacute;TICAS SOBRE DROGAS</option>
+	<option value="1100">SUP DE PESQUISA E ESTRATEGIA DE SEGURANCA PUBLICA DO ESTADO DO CEARA</option>
+	<option value="1101">SUPERINTENDENCIA DA POLICIA CIVIL</option>
+	<option value="1102">SUPERINTENDENCIA DAS ESCOLAS ESTADUAIS DE FORTALEZA - SEFOR1</option>
+	<option value="1103">SUPERINTENDENCIA DAS ESCOLAS ESTADUAIS DE FORTALEZA - SEFOR2</option>
+	<option value="1104">SUPERINTENDENCIA DAS ESCOLAS ESTADUAIS DE FORTALEZA - SEFOR3</option>
+	<option value="1105">SUPERINTENDENCIA DE OBRAS HIDRAULICAS</option>
+	<option value="1106">SUPERINTENDENCIA DO SISTEMA ESTADUAL DE ATENDIMENTO SOCIOEDUCATIVO</option>
+	<option value="1107">SUPERINTENDENCIA ESTADUAL DE DEFESA DO CONSUMIDOR</option>
+	<option value="1108">SUPERINTENDENCIA ESTADUAL DE DEFESA DO CONSUMIDOR</option>
+	<option value="1109">SUPERINTENDENCIA ESTADUAL DO MEIO AMBIENTE</option>
+	<option value="1110">SUPERINTEND&Ecirc;NCIA DE OBRAS P&Uacute;BLICAS </option>
+	<option value="1111">TRIBUNAL DE CONTAS DO ESTADO</option>
+</select>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:numeroEdowebDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:numeroEdowebDecoration:j_id172" class="name ">
+        	<span class="errors">
+			</span>
+            <label>N&ordm; EDOWEB</label></div>
+
+        <div class="value "><input id="formularioDeCrud:numeroEdowebDecoration:numeroEdoweb" type="text" name="formularioDeCrud:numeroEdowebDecoration:numeroEdoweb" value="" class="filtro_numero_licitacao" />
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:j_id185" class="clear_block"></div>
+		
+		<fieldset id="tipoAquisicaoFieldset" style="margin-top: 10px; float: left;"><img alt="" class="rich-spacer " height="5px" id="formularioDeCrud:j_id187" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><div id="formularioDeCrud:naturezaAquisicaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:naturezaAquisicaoDecoration:j_id189" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Natureza da Aquisi&ccedil;&atilde;o:</label></div>
+
+        <div class="value "><span id="formularioDeCrud:naturezaAquisicaoDecoration:j_id200"><select id="formularioDeCrud:naturezaAquisicaoDecoration:naturezaAquisicao" name="formularioDeCrud:naturezaAquisicaoDecoration:naturezaAquisicao" class="filtro_natureza_aquisicao_licitacao" size="1" onchange="A4J.AJAX.Submit('formularioDeCrud',event,{'control':this,'similarityGroupingId':'formularioDeCrud:naturezaAquisicaoDecoration:j_id202','parameters':{'ajaxSingle':'formularioDeCrud:naturezaAquisicaoDecoration:naturezaAquisicao','formularioDeCrud:naturezaAquisicaoDecoration:j_id202':'formularioDeCrud:naturezaAquisicaoDecoration:j_id202'} ,'eventsQueue':'myQueque'} )">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue" selected="selected">Selecione</option>
+	<option value="1112">ALIENA&Ccedil;&Atilde;O</option>
+	<option value="1113">AQUISI&Ccedil;&Atilde;O DE IM&Oacute;VEIS</option>
+	<option value="1114">AQUISI&Ccedil;&Atilde;O DE T&Iacute;TULOS DE CR&Eacute;DITO</option>
+	<option value="1115">CONCESS&Atilde;O</option>
+	<option value="1116">DESPESAS DE CONTRATOS DE TERCEIRIZA&Ccedil;&Atilde;O</option>
+	<option value="1117">EQUIPAMENTOS E MATERIAL PERMANENTE</option>
+	<option value="1118">LOCA&Ccedil;&Atilde;O DE M&Atilde;O-DE-OBRA</option>
+	<option value="1119">MATERIAL DE CONSUMO</option>
+	<option value="1120">MATERIAL DE DISTRIBUI&Ccedil;&Atilde;O GRATUITA</option>
+	<option value="1121">OBRAS E INSTALA&Ccedil;&Otilde;ES</option>
+	<option value="1122">PASSAGENS E DESPESAS COM LOCOMO&Ccedil;&Atilde;O</option>
+	<option value="1123">PREMIA&Ccedil;&Otilde;ES CULTURAIS, ART&Iacute;STICAS E OUTRAS</option>
+	<option value="1124">SERVI&Ccedil;OS DE CONSULTORIA</option>
+	<option value="1125">SERVI&Ccedil;OS DE TECNOLOGIA DA INFORMA&Ccedil;&Atilde;O E COMUNICA&Ccedil;&Atilde;O - PESSOA JUR&Iacute;DICA</option>
+	<option value="1126">SERVI&Ccedil;OS DE TERCEIROS</option>
+</select></span>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:j_id205" class="clear_block"></div><div id="formularioDeCrud:tipoAquisicaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:tipoAquisicaoDecoration:j_id207" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Tipo de Aquisi&ccedil;&atilde;o:</label></div>
+
+        <div class="value "><span id="formularioDeCrud:tipoAquisicaoDecoration:j_id218"><select id="formularioDeCrud:tipoAquisicaoDecoration:tipoAquisicao" name="formularioDeCrud:tipoAquisicaoDecoration:tipoAquisicao" class="filtro_tipo_aquisicao_licitacao" size="1">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue" selected="selected">Selecione</option>
+</select><div class="rich-tool-tip " id="formularioDeCrud:tipoAquisicaoDecoration:j_id220" style="position: absolute; display : none;z-index:99; "><div id="formularioDeCrud:tipoAquisicaoDecoration:j_id220content">Em caso de d&uacute;vida, consulte os &quot;Tipos&quot; em: <div id="formularioDeCrud:tipoAquisicaoDecoration:j_id222" class="clear_block"></div><div id="formularioDeCrud:tipoAquisicaoDecoration:j_id223" class="clear_block"></div><a href="http://www.portalcompras.ce.gov.br/images/stories/servicos/legislacao%20de%20compras/Port-448-2002.pdf" target="_blank">
+		            		http://www.portalcompras.ce.gov.br/images/stories/servicos/legislacao%20de%20compras/Port-448-2002.pdf</a></div><span id="formularioDeCrud:tipoAquisicaoDecoration:j_id220script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:tipoAquisicaoDecoration:j_id220">
+new ToolTip("formularioDeCrud:tipoAquisicaoDecoration:j_id220","formularioDeCrud:tipoAquisicaoDecoration:j_id218",{'showEvent':'mouseover','horizontalOffset':0,'hideDelay':1000,'verticalOffset':0,'direction':'top\x2Dright','delay':200} );
+</script></span></div></span>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div>
+		</fieldset>
+		
+		<fieldset id="datasFieldset" class="informativo_datas"><div id="formularioDeCrud:inicioAcolhimentoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:inicioAcolhimentoDecoration:j_id230" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Inicio Esperando Realiza&ccedil;&atilde;o:</label></div>
+
+        <div class="value "><span id="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasPopup"><input class="rich-calendar-input " id="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputDate" name="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputDate" style="vertical-align: middle; " type="text" readonly="readonly" /><img alt="" class="rich-calendar-button " id="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasPopupButton" style="vertical-align: middle" src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.CalendarIcon/DATB/eAF7-vSpQvwJAA9XA!c_" /><input autocomplete="off" id="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputCurrentDate" name="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasInputCurrentDate" style="display:none" type="hidden" value="11/2026" /></span><div id="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasIFrame" style="display: none;"></div><div id="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostas" style="display: none;"></div><div id="formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostasScript" style="display: none;"><script type="text/javascript">Richfaces.Calendar.addLocale('pt', {'weekDayLabels':['Domingo','Segunda\x2Dfeira','Terça\x2Dfeira','Quarta\x2Dfeira','Quinta\x2Dfeira','Sexta\x2Dfeira','Sábado'] ,'weekDayLabelsShort':['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'] ,'monthLabels':['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'] ,'monthLabelsShort':['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'] ,'minDaysInFirstWeek':1,'firstWeekDay':1} );
+new Calendar('formularioDeCrud:inicioAcolhimentoDecoration:inicioAcolhimentoPropostas', 
+			"pt",{'showApplyButton':true,'currentDate':new Date(2026,10,1),'datePattern':'dd/MM/yyyy HH:mm'} ,{} ).load();</script></div>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:j_id243" class="clear_block"></div><div id="formularioDeCrud:fimAcolhimentoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:fimAcolhimentoDecoration:j_id245" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Abertura Propostas:</label></div>
+
+        <div class="value "><span id="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasPopup"><input class="rich-calendar-input " id="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputDate" name="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputDate" style="vertical-align: middle; " type="text" readonly="readonly" /><img alt="" class="rich-calendar-button " id="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasPopupButton" style="vertical-align: middle" src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.CalendarIcon/DATB/eAF7-vSpQvwJAA9XA!c_" /><input autocomplete="off" id="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputCurrentDate" name="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasInputCurrentDate" style="display:none" type="hidden" value="11/2026" /></span><div id="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasIFrame" style="display: none;"></div><div id="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostas" style="display: none;"></div><div id="formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostasScript" style="display: none;"><script type="text/javascript">new Calendar('formularioDeCrud:fimAcolhimentoDecoration:aberturaPropostas', 
+			"pt",{'currentDate':new Date(2026,10,1),'datePattern':'dd/MM/yyyy HH:mm'} ,{} ).load();</script></div>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div>
+		</fieldset><span id="formularioDeCrud:newlei"><div id="formularioDeCrud:novaLei" style="margin-right: '20px'"><div id="formularioDeCrud:j_id259">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:j_id259:j_id261" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Regime:</label></div>
+
+        <div class="value "><div id="formularioDeCrud:j_id259:j_id272" class="radioButtonSpace"><table class="myradio">
+	<tr>
+<td>
+<input type="radio" name="formularioDeCrud:j_id259:j_id273" id="formularioDeCrud:j_id259:j_id273:0" value="1" onchange="A4J.AJAX.Submit('formularioDeCrud',event,{'control':this,'similarityGroupingId':'formularioDeCrud:j_id259:j_id277','parameters':{'ajaxSingle':'formularioDeCrud:j_id259:j_id273','formularioDeCrud:j_id259:j_id277':'formularioDeCrud:j_id259:j_id277'} ,'eventsQueue':'myQueue'} )" /><label for="formularioDeCrud:j_id259:j_id273:0"> Lei 8.666/93 &nbsp; &nbsp; </label></td>
+<td>
+<input type="radio" name="formularioDeCrud:j_id259:j_id273" id="formularioDeCrud:j_id259:j_id273:1" value="2" onchange="A4J.AJAX.Submit('formularioDeCrud',event,{'control':this,'similarityGroupingId':'formularioDeCrud:j_id259:j_id277','parameters':{'ajaxSingle':'formularioDeCrud:j_id259:j_id273','formularioDeCrud:j_id259:j_id277':'formularioDeCrud:j_id259:j_id277'} ,'eventsQueue':'myQueue'} )" /><label for="formularioDeCrud:j_id259:j_id273:1"> Lei 14.133/21 &nbsp; &nbsp;</label></td>
+<td>
+<input type="radio" name="formularioDeCrud:j_id259:j_id273" id="formularioDeCrud:j_id259:j_id273:2" value="3" onchange="A4J.AJAX.Submit('formularioDeCrud',event,{'control':this,'similarityGroupingId':'formularioDeCrud:j_id259:j_id277','parameters':{'ajaxSingle':'formularioDeCrud:j_id259:j_id273','formularioDeCrud:j_id259:j_id277':'formularioDeCrud:j_id259:j_id277'} ,'eventsQueue':'myQueue'} )" /><label for="formularioDeCrud:j_id259:j_id273:2"> Lei 13.303/16</label></td>
+	</tr>
+</table></div>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div></div></span><div id="formularioDeCrud:j_id280" class="clear_block"></div>
+		<br />
+		
+		<fieldset id="sistematicaFieldset"><span id="formularioDeCrud:j_id282"><div id="formularioDeCrud:sistematicaAquisicaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:sistematicaAquisicaoDecoration:j_id284" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Sistem&aacute;tica de aquisi&ccedil;&atilde;o:</label></div>
+
+        <div class="value "><select id="formularioDeCrud:sistematicaAquisicaoDecoration:sistAquisicao" name="formularioDeCrud:sistematicaAquisicaoDecoration:sistAquisicao" class="campo_sistematicaFormaAquisicao_licita" size="1" onchange="A4J.AJAX.Submit('formularioDeCrud',event,{'control':this,'similarityGroupingId':'formularioDeCrud:sistematicaAquisicaoDecoration:j_id296','parameters':{'formularioDeCrud:sistematicaAquisicaoDecoration:j_id296':'formularioDeCrud:sistematicaAquisicaoDecoration:j_id296','ajaxSingle':'formularioDeCrud:sistematicaAquisicaoDecoration:sistAquisicao'} ,'eventsQueue':'myQueque'} )">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue" selected="selected">Selecione</option>
+	<option value="1127">ADES&Atilde;O &Agrave; ATA DE RP EXTERNA</option>
+	<option value="1128">ADES&Atilde;O &Agrave; ATA DE RP EXTERNA</option>
+	<option value="1129">CHAMADA P&Uacute;BLICA COMPRA INSTITUCIONAL</option>
+	<option value="1130">CHAMADA P&Uacute;BLICA PNAE</option>
+	<option value="1131">CONCORR&Ecirc;NCIA</option>
+	<option value="1132">CONCORR&Ecirc;NCIA</option>
+	<option value="1133">CONCURSO</option>
+	<option value="1134">CONCURSO</option>
+	<option value="1135">CONVITE</option>
+	<option value="1136">COOPERA&Ccedil;&Atilde;O PARA CUMPRIMENTO DE METAS</option>
+	<option value="1137">CREDENCIAMENTO</option>
+	<option value="1138">DEFINIDO POR ORGANISMO FINANCIADOR</option>
+	<option value="1139">DISPENSA</option>
+	<option value="1140">DISPENSA (LEI 13.303/2016, ART. 29)</option>
+	<option value="1141">DISPENSA (LEI 8.666/1993, ART. 24, EXCETO INCISO II)</option>
+	<option value="1142">DISPENSA (LEI 8.666/1993, ART. 24, Inciso II)</option>
+	<option value="1143">DI&Aacute;LOGO COMPETITIVO</option>
+	<option value="1144">INEXIGIBILIDADE</option>
+	<option value="1145">INEXIGIBILIDADE (LEI 8.666/1993, ART. 25)</option>
+	<option value="1146">INEXIGIBILIDADE ART. 30</option>
+	<option value="1147">LEIL&Atilde;O</option>
+	<option value="1148">LEIL&Atilde;O</option>
+	<option value="1149">LICITA&Ccedil;&Atilde;O REGIDA PELA LEI N&ordm; 13.303/2016</option>
+	<option value="1150">MANIFESTA&Ccedil;&Atilde;O DE INTERESSE</option>
+	<option value="1151">ORGANISMO FINANCIADOR SEM PER&Iacute;ODO</option>
+	<option value="1152">OUTRA</option>
+	<option value="1153">PREG&Atilde;O</option>
+	<option value="1154">PREG&Atilde;O</option>
+	<option value="1155">PR&Eacute;-QUALIFICA&Ccedil;&Atilde;O</option>
+	<option value="1156">REGIME DIFERENCIADO DE CONTRA&Ccedil;&Atilde;O (RDC)</option>
+	<option value="1157">TOMADA DE PRE&Ccedil;OS</option>
+</select>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:formaAquisicaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:formaAquisicaoDecoration:j_id316" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Forma de aquisi&ccedil;&atilde;o:</label></div>
+
+        <div class="value "><select id="formularioDeCrud:formaAquisicaoDecoration:formaAquisicao" name="formularioDeCrud:formaAquisicaoDecoration:formaAquisicao" class="campo_sistematicaFormaAquisicao_licita" size="1" disabled="disabled">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue" selected="selected">Selecione</option>
+</select>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div></span>
+		</fieldset><div id="formularioDeCrud:j_id331" class="clear_block"></div><div id="formularioDeCrud:objetoCotacaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:objetoCotacaoDecoration:j_id333" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Objeto da Contrata&ccedil;&atilde;o:</label></div>
+
+        <div class="value "><textarea id="formularioDeCrud:objetoCotacaoDecoration:objetoCoep" name="formularioDeCrud:objetoCotacaoDecoration:objetoCoep" class="filtro_objeto_cotacao_licitacao"></textarea>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:descricaoItemContratadoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:descricaoItemContratadoDecoration:j_id347" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Descri&ccedil;&atilde;o do item:</label></div>
+
+        <div class="value "><textarea id="formularioDeCrud:descricaoItemContratadoDecoration:descricaoItemContratado" name="formularioDeCrud:descricaoItemContratadoDecoration:descricaoItemContratado" class="filtro_objeto_cotacao_licitacao"></textarea>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:statusDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:statusDecoration:j_id361" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Status:</label></div>
+
+        <div class="value "><select id="formularioDeCrud:statusDecoration:status" name="formularioDeCrud:statusDecoration:status" class="filtro_status_licitacao" size="1">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue" selected="selected">Selecione</option>
+	<option value="PUBLICADA">Publicada</option>
+	<option value="AGUARDANDO_AUTORIZACAO">Aguardando autoriza&ccedil;&atilde;o</option>
+	<option value="RECEBENDO_PROPOSTAS">Recebendo propostas</option>
+	<option value="ESPERANDO_REALIZACAO">Esperando realiza&ccedil;&atilde;o</option>
+	<option value="EM_REALIZACAO">Em realiza&ccedil;&atilde;o</option>
+	<option value="FINALIZADA_ELETRONICA">Finalizada</option>
+	<option value="DESERTA">Deserta</option>
+	<option value="FRACASSADA">Fracassada</option>
+	<option value="CANCELADA">Revogada</option>
+	<option value="ANULADA">Anulada</option>
+	<option value="SUSPENSA">Suspensa</option>
+</select>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:microRegiaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioDeCrud:microRegiaoDecoration:j_id376" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Microrregi&atilde;o de Entrega:</label></div>
+
+        <div class="value "><select id="formularioDeCrud:microRegiaoDecoration:microRegiao" name="formularioDeCrud:microRegiaoDecoration:microRegiao" class="filtro_status_licitacao" size="1">	<option value="org.jboss.seam.ui.NoSelectionConverter.noSelectionValue" selected="selected">Selecione</option>
+	<option value="1158">Baixo Curu</option>
+	<option value="1159">Baixo Jaguaribe</option>
+	<option value="1160">Barro</option>
+	<option value="1161">Baturit&eacute;</option>
+	<option value="1162">Brejo Santo</option>
+	<option value="1163">Canind&eacute;</option>
+	<option value="1164">Cariri</option>
+	<option value="1165">Cariria&ccedil;u</option>
+	<option value="1166">Cascavel</option>
+	<option value="1167">Chapada do Araripe</option>
+	<option value="1168">Chorozinho</option>
+	<option value="1169">Corea&uacute;</option>
+	<option value="1170">Fortaleza</option>
+	<option value="1171">Ibiapaba</option>
+	<option value="1172">Iguatu</option>
+	<option value="1173">Ipu</option>
+	<option value="1174">Itapipoca</option>
+	<option value="1175">Lavras da Mangabeira</option>
+	<option value="1176">Litoral de Aracati</option>
+	<option value="1177">Litoral de Camocim e Acara&uacute;</option>
+	<option value="1178">Meruoca</option>
+	<option value="1179">M&eacute;dio Curu</option>
+	<option value="1180">M&eacute;dio Jaguaribe</option>
+	<option value="1181">Pacajus</option>
+	<option value="1182">Santa Quit&eacute;ria</option>
+	<option value="1183">Serra do Pereiro</option>
+	<option value="1184">Sert&atilde;o de Crat&eacute;us</option>
+	<option value="1185">Sert&atilde;o de Inhamuns</option>
+	<option value="1186">Sert&atilde;o de Quixeramobim</option>
+	<option value="1187">Sert&atilde;o de Senador Pompeu</option>
+	<option value="1188">Sobral</option>
+	<option value="1189">Uruburetama</option>
+	<option value="1190">V&aacute;rzea Alegre</option>
+</select>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioDeCrud:j_id390" class="clear_block"></div></div></div></span><div id="formularioDeCrud:panelDeBotoesDaPesquisa" class="actionButtons"><input id="formularioDeCrud:pesquisar" name="formularioDeCrud:pesquisar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:pesquisar','parameters':{'formularioDeCrud:pesquisar':'formularioDeCrud:pesquisar'} } );return false;" value="Pesquisar" type="button" /><span id="formularioDeCrud:j_id391" style="display:none"><script type="text/javascript">new Richfaces.hotKey('formularioDeCrud:j_id391','return','', {timing:'immediate'}, function(event) { document.getElementById('formularioDeCrud:pesquisar').onclick();return false; });</script></span><span class="pipe">|</span><input class="sec limpar" id="formularioDeCrud:limpar" name="formularioDeCrud:limpar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'similarityGroupingId':'formularioDeCrud:limpar','parameters':{'ajaxSingle':'formularioDeCrud:limpar','formularioDeCrud:limpar':'formularioDeCrud:limpar'} } );return false;" value="Limpar" type="button" /></div><span id="formularioDeCrud:j_id393:status"><span id="formularioDeCrud:j_id393:status.start" style="display: none"><div id="formularioDeCrud:j_id395" class="processando"><div id="formularioDeCrud:j_id396" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="formularioDeCrud:j_id398" class="clear_block"></div>Processando</div><div id="formularioDeCrud:j_id400" class="processandoTransparente"></div></div></span><span id="formularioDeCrud:j_id393:status.stop"></span></span><img alt="" class="rich-spacer " height="20" id="formularioDeCrud:j_id401" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><span id="formularioDeCrud:panelDeResultadoDaPesquisa"><div id="formularioDeCrud:panelDePaginacaoSuperior" class="actionButtons"><div id="formularioDeCrud:j_id407" class="botoes"><span id="formularioDeCrud:regionBotoesDeOperacaoSuperior:status"><span id="formularioDeCrud:regionBotoesDeOperacaoSuperior:status.start" style="display: none"><div id="formularioDeCrud:j_id409" class="processando"><div id="formularioDeCrud:j_id410" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="formularioDeCrud:j_id412" class="clear_block"></div>Processando</div><div id="formularioDeCrud:j_id414" class="processandoTransparente"></div></div></span><span id="formularioDeCrud:regionBotoesDeOperacaoSuperior:status.stop"></span></span><span id="formularioDeCrud:panelDeBotoesDeAcaoSuperior"><input id="formularioDeCrud:visualizarSuperior" name="formularioDeCrud:visualizarSuperior" onclick="return false;" value="Visualizar" disabled="disabled" type="button" /><input id="formularioDeCrud:j_id415" name="formularioDeCrud:j_id415" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'oncomplete':function(request,event,data){document.getElementById('modalPanelAno').component.show()},'similarityGroupingId':'formularioDeCrud:j_id415','parameters':{'formularioDeCrud:j_id415':'formularioDeCrud:j_id415','ajaxSingle':'formularioDeCrud:j_id415'} ,'eventsQueue':'myQueque','containerId':'formularioDeCrud:regionBotoesDeOperacaoSuperior'} );return false;" value="Exportar" type="button" />
+        	<a href="../../img/dicionario_de_dados_licitacoes.pdf" target="_blank">Dicion&aacute;rio de Dados</a></span></div><div id="formularioDeCrud:j_id417" class="paginacao"><div class="rich-datascr " id="formularioDeCrud:datascrollerSuperior" style=" " align="center"><table border="0" cellpadding="0" cellspacing="1" class="rich-dtascroller-table " id="formularioDeCrud:datascrollerSuperior_table" style="text-align:center"><tbody><tr><td class="rich-datascr-button-dsbld rich-datascr-button">&#171;&#171;</td><td class="rich-datascr-button-dsbld rich-datascr-button">&#171;</td><td class="rich-datascr-act ">1</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '2'});">2</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '3'});">3</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '4'});">4</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '5'});">5</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '6'});">6</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '7'});">7</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '8'});">8</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '9'});">9</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '10'});">10</td><td class=" rich-datascr-button" onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': 'fastforward'});">&#187;</td><td class=" rich-datascr-button" onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': 'last'});">&#187;&#187;</td></tr></tbody></table><script type="text/javascript">new Richfaces.Datascroller('formularioDeCrud:datascrollerSuperior', function(event){A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:datascrollerSuperior','similarityGroupingId':'formularioDeCrud:datascrollerSuperior','parameters':{'ajaxSingle':'formularioDeCrud:datascrollerSuperior','formularioDeCrud:datascrollerSuperior':event.memo.page} ,'containerId':'formularioDeCrud:j_id393'} ); return false;});</script></div></div>
+						
+						<!-- Comentado temporariamente para resolver o problema na integração e para que seja substituido por 
+						uma solução melhor do o poll  -->
+									
+						<!--<s:div styleClass="numeracaoPagina">
+							<h:outputText id="outputNumeracao" value="1 a 10 de 365329" />
+							<h:outputText value="|" styleClass="pipe"/>
+							 <a:region>
+								<a:poll id="poll" interval="0" enabled="false" action="" reRender="outputNumeracao" 
+										ignoreDupResponses="true" immediate="true">
+									<a:actionparam name="flagPoll" value="true" />
+								</a:poll>
+							</a:region>
+						</s:div>--></div><span id="formularioDeCrud:regionDeResultadoDaPesquisa:status"><span id="formularioDeCrud:regionDeResultadoDaPesquisa:status.start" style="display: none"><div id="formularioDeCrud:j_id420" class="processando"><div id="formularioDeCrud:j_id421" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="formularioDeCrud:j_id423" class="clear_block"></div>Processando</div><div id="formularioDeCrud:j_id425" class="processandoTransparente"></div></div></span><span id="formularioDeCrud:regionDeResultadoDaPesquisa:status.stop"></span></span>
+		<!-- Data Table de Selecao Unica --><div id="formularioDeCrud:j_id427" class="tabela"><table class="rich-table " id="formularioDeCrud:pagedDataTable" border="0" cellpadding="0" cellspacing="0" width="956px"><colgroup span="8"><col width="2%" /><col width=" 6%" /><col width=" 6%" /><col width=" 7%" /><col width=" 25%" /><col width=" 21%" /><col width=" 20%" /><col width=" 13%" /></colgroup><thead class="rich-table-thead"><tr class="rich-table-subheader "><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id428header"><div id="formularioDeCrud:pagedDataTable:j_id428header:sortDiv"></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id431header"><div id="formularioDeCrud:pagedDataTable:j_id431header:sortDiv"><span class="coluna" style="white-space: pre-line;">Publica&ccedil;&atilde;o
+Sequencial</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id434header"><div id="formularioDeCrud:pagedDataTable:j_id434header:sortDiv"><span class="coluna">Status</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id437header"><div id="formularioDeCrud:pagedDataTable:j_id437header:sortDiv"><span class="coluna">N&ordm; Processo</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id440header"><div id="formularioDeCrud:pagedDataTable:j_id440header:sortDiv"><span class="coluna">Objeto da Contrata&ccedil;&atilde;o</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id447header"><div id="formularioDeCrud:pagedDataTable:j_id447header:sortDiv"><span class="coluna">N&ordm; Edital - Contratante - Entrega</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id454header"><div id="formularioDeCrud:pagedDataTable:j_id454header:sortDiv"><span class="coluna">Sistem&aacute;tica - Forma de Aquisi&ccedil;&atilde;o</span></div></th><th class="rich-table-subheadercell  " scope="col" id="formularioDeCrud:pagedDataTable:j_id461header"><div id="formularioDeCrud:pagedDataTable:j_id461header:sortDiv"><span class="coluna">Acolhimento - Abertura</span></div></th></tr></thead><tbody id="formularioDeCrud:pagedDataTable:tb"><tr class="rich-table-row rich-table-firstrow linhaImpar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431435:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431435:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431435:j_id430':'formularioDeCrud:pagedDataTable:431435:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431435:j_id428"><span id="formularioDeCrud:pagedDataTable:431435:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431435:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431435:j_id431">2026/36367</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431435:j_id434">Recebendo propostas</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431435:j_id437" style="width:10px;">24001100787202612</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431435:j_id440">Aquisi&ccedil;&atilde;o de MATERIAL DE CONSUMO - &Aacute;GUA MINERAL, GARRAF&Atilde;O DE 20 LITROS, para suprir o HEMOCE pelo pe ...<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431435:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431435:j_id445content">Aquisi&ccedil;&atilde;o de MATERIAL DE CONSUMO - &Aacute;GUA MINERAL, GARRAF&Atilde;O DE 20 LITROS, para suprir o HEMOCE pelo per&iacute;odo de 4 (quatro) meses.</span><span id="formularioDeCrud:pagedDataTable:431435:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431435:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431435:j_id445","formularioDeCrud:pagedDataTable:431435:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431435:j_id447">20260026 - CENTRO DE HEMATOLOGIA E HEMOTERAPIA DO CEARA   - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431435:j_id454">DISPENSA -  COTA&Ccedil;&Atilde;O ELETR&Ocirc;NICA<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431435:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431435:j_id459content">DISPENSA -  COTA&Ccedil;&Atilde;O ELETR&Ocirc;NICA</span><span id="formularioDeCrud:pagedDataTable:431435:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431435:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431435:j_id459","formularioDeCrud:pagedDataTable:431435:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431435:j_id461">13/11/2026 13:00 - 18/11/2026 13:00</td></tr><tr class="rich-table-row  linhaPar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431433:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431433:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431433:j_id430':'formularioDeCrud:pagedDataTable:431433:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431433:j_id428"><span id="formularioDeCrud:pagedDataTable:431433:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431433:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431433:j_id431">2026/36349</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431433:j_id434">Finalizada</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431433:j_id437" style="width:10px;">47001022734202641</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431433:j_id440">AQUISI&Ccedil;&Atilde;O DE PE&Ccedil;AS ARTESANAIS<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431433:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431433:j_id445content">AQUISI&Ccedil;&Atilde;O DE PE&Ccedil;AS ARTESANAIS</span><span id="formularioDeCrud:pagedDataTable:431433:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431433:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431433:j_id445","formularioDeCrud:pagedDataTable:431433:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431433:j_id447">20250094 - SECRETARIA DE PROTE&Ccedil;&Atilde;O SOCIAL - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431433:j_id454">INEXIGIBILIDADE -  <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431433:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431433:j_id459content">INEXIGIBILIDADE -  </span><span id="formularioDeCrud:pagedDataTable:431433:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431433:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431433:j_id459","formularioDeCrud:pagedDataTable:431433:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431433:j_id461"> - 13/11/2026 11:10</td></tr><tr class="rich-table-row linhaImpar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431431:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431431:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431431:j_id430':'formularioDeCrud:pagedDataTable:431431:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431431:j_id428"><span id="formularioDeCrud:pagedDataTable:431431:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431431:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431431:j_id431">2026/34470</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431431:j_id434">Recebendo propostas</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431431:j_id437" style="width:10px;">10011007759202695</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431431:j_id440">AQUISI&Ccedil;&Atilde;O DE NOBREAK PARA ATENDER AS NECESSIDADES DA PER&Iacute;CIA FORENSE DO ESTADO DO CEAR&Aacute; . <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431431:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431431:j_id445content">AQUISI&Ccedil;&Atilde;O DE NOBREAK PARA ATENDER AS NECESSIDADES DA PER&Iacute;CIA FORENSE DO ESTADO DO CEAR&Aacute; . </span><span id="formularioDeCrud:pagedDataTable:431431:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431431:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431431:j_id445","formularioDeCrud:pagedDataTable:431431:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431431:j_id447">20260053 - PERICIA FORENSE DO ESTADO DO CEARA - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431431:j_id454">DISPENSA -  COTA&Ccedil;&Atilde;O ELETR&Ocirc;NICA<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431431:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431431:j_id459content">DISPENSA -  COTA&Ccedil;&Atilde;O ELETR&Ocirc;NICA</span><span id="formularioDeCrud:pagedDataTable:431431:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431431:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431431:j_id459","formularioDeCrud:pagedDataTable:431431:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431431:j_id461">13/11/2026 12:00 - 18/11/2026 12:00</td></tr><tr class="rich-table-row  linhaPar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431430:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431430:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431430:j_id430':'formularioDeCrud:pagedDataTable:431430:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431430:j_id428"><span id="formularioDeCrud:pagedDataTable:431430:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431430:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431430:j_id431">2026/36355</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431430:j_id434">Finalizada</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431430:j_id437" style="width:10px;">47001022816202695</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431430:j_id440">AQUISI&Ccedil;&Atilde;O DE PE&Ccedil;AS ARTESANAIS<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431430:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431430:j_id445content">AQUISI&Ccedil;&Atilde;O DE PE&Ccedil;AS ARTESANAIS</span><span id="formularioDeCrud:pagedDataTable:431430:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431430:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431430:j_id445","formularioDeCrud:pagedDataTable:431430:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431430:j_id447">20250094 - SECRETARIA DE PROTE&Ccedil;&Atilde;O SOCIAL - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431430:j_id454">INEXIGIBILIDADE -  <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431430:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431430:j_id459content">INEXIGIBILIDADE -  </span><span id="formularioDeCrud:pagedDataTable:431430:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431430:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431430:j_id459","formularioDeCrud:pagedDataTable:431430:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431430:j_id461"> - 13/11/2026 11:00</td></tr><tr class="rich-table-row linhaImpar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431428:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431428:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431428:j_id430':'formularioDeCrud:pagedDataTable:431428:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431428:j_id428"><span id="formularioDeCrud:pagedDataTable:431428:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431428:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431428:j_id431">2026/36209</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431428:j_id434">Finalizada</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431428:j_id437" style="width:10px;">46001008116202625</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431428:j_id440">Contrata&ccedil;&atilde;o da empresa Companhia de Comunica&ccedil;&atilde;o e Informa&ccedil;&atilde;o, com fundamento no art. 74, inciso I, d ...<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431428:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431428:j_id445content">Contrata&ccedil;&atilde;o da empresa Companhia de Comunica&ccedil;&atilde;o e Informa&ccedil;&atilde;o, com fundamento no art. 74, inciso I, da Lei n&ordm; 14.133/2021, para presta&ccedil;&atilde;o de servi&ccedil;os de 04 (quatro) assinaturas anual digital do Jornal O Povo, abrangendo a coleta, an&aacute;lise e disponibiliza&ccedil;&atilde;o em tempo real de not&iacute;cias e
+conte&uacute;dos jornal&iacute;sticos de interesse institucional, visando atender &agrave;s demandas da Secretaria do Planejamento e Gest&atilde;o &#8211; SEPLAG.</span><span id="formularioDeCrud:pagedDataTable:431428:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431428:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431428:j_id445","formularioDeCrud:pagedDataTable:431428:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431428:j_id447">20260019 - SECRETARIA DO PLANEJAMENTO E GEST&Atilde;O - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431428:j_id454">INEXIGIBILIDADE -  <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431428:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431428:j_id459content">INEXIGIBILIDADE -  </span><span id="formularioDeCrud:pagedDataTable:431428:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431428:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431428:j_id459","formularioDeCrud:pagedDataTable:431428:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431428:j_id461"> - 13/11/2026 09:59</td></tr><tr class="rich-table-row  linhaPar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431427:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431427:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431427:j_id430':'formularioDeCrud:pagedDataTable:431427:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431427:j_id428"><span id="formularioDeCrud:pagedDataTable:431427:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431427:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431427:j_id431">2026/36081</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431427:j_id434">Recebendo propostas</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431427:j_id437" style="width:10px;">22001152825202689</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431427:j_id440">INSTALA&Ccedil;&Otilde;ES HIDR&Aacute;ULICAS,DRENAGEM PLUVIAL INCLUINDO, CORTES, ATERROS, CAIXA INSPE&Ccedil;&Atilde;O E PO&Ccedil;O DE VISITA ...<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431427:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431427:j_id445content">INSTALA&Ccedil;&Otilde;ES HIDR&Aacute;ULICAS,DRENAGEM PLUVIAL INCLUINDO, CORTES, ATERROS, CAIXA INSPE&Ccedil;&Atilde;O E PO&Ccedil;O DE VISITAESCAVA&Ccedil;&Atilde;O MANUAL SOLO DE 1A.CAT. PROF.
+AT&Eacute; 1.50MATERRO C/COMPACTA&Ccedil;&Atilde;O MEC&Acirc;NICA E
+CONTROLE, MAT. DE AQUISI&Ccedil;&Atilde;O,SERVI&Ccedil;OS OPERACIONAIS
+INST. EL&Eacute;TRICAS, TELEFONIA, L&Oacute;GICA, SOM E SISTEMAS DE CONTROLEREVESTIMENTOS.PAREDES E PAIN&Eacute;IS</span><span id="formularioDeCrud:pagedDataTable:431427:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431427:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431427:j_id445","formularioDeCrud:pagedDataTable:431427:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431427:j_id447">20260014 - CEJA PROFESSOR JOS&Eacute; NEUDSON BRAGA - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431427:j_id454">DISPENSA -  COTA&Ccedil;&Atilde;O ELETR&Ocirc;NICA<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431427:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431427:j_id459content">DISPENSA -  COTA&Ccedil;&Atilde;O ELETR&Ocirc;NICA</span><span id="formularioDeCrud:pagedDataTable:431427:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431427:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431427:j_id459","formularioDeCrud:pagedDataTable:431427:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431427:j_id461">13/11/2026 12:00 - 19/11/2026 08:00</td></tr><tr class="rich-table-row linhaImpar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431426:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431426:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431426:j_id430':'formularioDeCrud:pagedDataTable:431426:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431426:j_id428"><span id="formularioDeCrud:pagedDataTable:431426:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431426:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431426:j_id431">2026/36220</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431426:j_id434">Finalizada</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431426:j_id437" style="width:10px;">36001002336202691</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431426:j_id440">Contrata&ccedil;&atilde;o direta de presta&ccedil;&atilde;o de servi&ccedil;o art&iacute;stico (show) do cantor DIEGO FAC&Oacute;, consagrado regiona ...<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431426:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431426:j_id445content">Contrata&ccedil;&atilde;o direta de presta&ccedil;&atilde;o de servi&ccedil;o art&iacute;stico (show) do cantor DIEGO FAC&Oacute;, consagrado regionalmente no cen&aacute;rio musical, para compor a programa&ccedil;&atilde;o do IX Festival de Gastronomia e Cultura de Aracati 2026, no Munic&iacute;pio de Aracati/CE, promovido pela Secretaria do Turismo do Estado do Cear&aacute; &#8211; SETUR/CE, em parceria com o Minist&eacute;rio do Turismo do Governo Federal, por meio do Conv&ecirc;nio Transferegov.br n&ordm; 7AAIEU/2026.</span><span id="formularioDeCrud:pagedDataTable:431426:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431426:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431426:j_id445","formularioDeCrud:pagedDataTable:431426:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431426:j_id447">20260036 - SECRETARIA DO TURISMO - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431426:j_id454">INEXIGIBILIDADE -  <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431426:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431426:j_id459content">INEXIGIBILIDADE -  </span><span id="formularioDeCrud:pagedDataTable:431426:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431426:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431426:j_id459","formularioDeCrud:pagedDataTable:431426:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431426:j_id461"> - 12/11/2026 10:00</td></tr><tr class="rich-table-row  linhaPar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431424:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431424:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431424:j_id430':'formularioDeCrud:pagedDataTable:431424:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431424:j_id428"><span id="formularioDeCrud:pagedDataTable:431424:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431424:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431424:j_id431">2026/35899</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431424:j_id434">Finalizada</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431424:j_id437" style="width:10px;">57022021006202627</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431424:j_id440">Inscri&ccedil;&atilde;o para a participa&ccedil;&atilde;o de 1 (um) servidor no 2&ordm; Encontro da Reforma Tribut&aacute;ria.<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431424:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431424:j_id445content">Inscri&ccedil;&atilde;o para a participa&ccedil;&atilde;o de 1 (um) servidor no 2&ordm; Encontro da Reforma Tribut&aacute;ria.</span><span id="formularioDeCrud:pagedDataTable:431424:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431424:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431424:j_id445","formularioDeCrud:pagedDataTable:431424:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431424:j_id447">20260016 - SUPERINTENDENCIA ESTADUAL DO MEIO AMBIENTE - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431424:j_id454">INEXIGIBILIDADE -  <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431424:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431424:j_id459content">INEXIGIBILIDADE -  </span><span id="formularioDeCrud:pagedDataTable:431424:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431424:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431424:j_id459","formularioDeCrud:pagedDataTable:431424:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431424:j_id461"> - 13/11/2026 08:00</td></tr><tr class="rich-table-row linhaImpar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431423:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431423:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431423:j_id430':'formularioDeCrud:pagedDataTable:431423:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431423:j_id428"><span id="formularioDeCrud:pagedDataTable:431423:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431423:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431423:j_id431">2026/36253</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431423:j_id434">Finalizada</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431423:j_id437" style="width:10px;">36001002334202601</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431423:j_id440">Contrata&ccedil;&atilde;o direta de presta&ccedil;&atilde;o de servi&ccedil;o art&iacute;stico (show) da banda OS PARALAMAS DO SUCESSO, consag ...<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431423:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431423:j_id445content">Contrata&ccedil;&atilde;o direta de presta&ccedil;&atilde;o de servi&ccedil;o art&iacute;stico (show) da banda OS PARALAMAS DO SUCESSO, consagrada nacionalmente no cen&aacute;rio musical, para compor a programa&ccedil;&atilde;o do IX Festival de Gastronomia e Cultura de Aracati 2026, no Munic&iacute;pio de Aracati/CE, promovido pela Secretaria do Turismo do Estado do Cear&aacute; &#8211; SETUR/CE, em parceria com o Minist&eacute;rio do Turismo do Governo Federal, por meio do Conv&ecirc;nio Transferegov.br n&ordm; 7AAIEU/2026.
+A apresenta&ccedil;&atilde;o ocorrer&aacute; no dia 14 de novembro de 2026, no Munic&iacute;pio de Aracati/CE, com dura&ccedil;&atilde;o aproximada de 1h30min (uma hora e trinta minutos), integrando a programa&ccedil;&atilde;o do evento tur&iacute;stico e cultural.
+O objeto compreende a realiza&ccedil;&atilde;o de 01 (um) espet&aacute;culo musical da banda OS PARALAMAS DO SUCESSO, observadas as condi&ccedil;&otilde;es de execu&ccedil;&atilde;o estabelecidas pela contratante e pela produ&ccedil;&atilde;o art&iacute;stica, incluindo as responsabilidades relativas &agrave; infraestrutura e aos demais servi&ccedil;os necess&aacute;rios &agrave; apresenta&ccedil;&atilde;o, conforme previsto na proposta comercial e na minuta do Termo de Refer&ecirc;ncia.
+A contrata&ccedil;&atilde;o ser&aacute; realizada por inexigibilidade de licita&ccedil;&atilde;o, com fundamento no art. 74, inciso II, da Lei Federal n&ordm; 14.133/2021, conforme enquadramento apresentado pela unidade requisitante na minuta do Termo de Refer&ecirc;ncia
+</span><span id="formularioDeCrud:pagedDataTable:431423:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431423:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431423:j_id445","formularioDeCrud:pagedDataTable:431423:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431423:j_id447">20260032 - SECRETARIA DO TURISMO - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431423:j_id454">INEXIGIBILIDADE -  <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431423:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431423:j_id459content">INEXIGIBILIDADE -  </span><span id="formularioDeCrud:pagedDataTable:431423:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431423:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431423:j_id459","formularioDeCrud:pagedDataTable:431423:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431423:j_id461"> - 12/11/2026 09:10</td></tr><tr class="rich-table-row  linhaPar" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:pagedDataTable:431413:j_id430','similarityGroupingId':'formularioDeCrud:pagedDataTable:431413:j_id430','parameters':{'formularioDeCrud:pagedDataTable:431413:j_id430':'formularioDeCrud:pagedDataTable:431413:j_id430'} ,'containerId':'formularioDeCrud:regionDeResultadoDaPesquisa'} )"><td class="rich-table-cell primeiraColuna" id="formularioDeCrud:pagedDataTable:431413:j_id428"><span id="formularioDeCrud:pagedDataTable:431413:panelDeCheckSingle"><img id="formularioDeCrud:pagedDataTable:431413:uncheckRadio" src="/licita-web/padrao-web/imagens/uncheck_radio.png" style="cursor:pointer;" /></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431413:j_id431">2026/36366</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431413:j_id434">Finalizada</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431413:j_id437" style="width:10px;">46062000348202611</td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431413:j_id440">Servi&ccedil;o de elabora&ccedil;&atilde;o de plantas georreferenciadas geriais e indiciduais por lote, memoriais descrit ...<span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431413:j_id445" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431413:j_id445content">Servi&ccedil;o de elabora&ccedil;&atilde;o de plantas georreferenciadas geriais e indiciduais por lote, memoriais descritivos das glebas contidas no Conjunto Distrito Industrial e Conjunto Tancredo Neves.</span><span id="formularioDeCrud:pagedDataTable:431413:j_id445script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431413:j_id445">
+new ToolTip("formularioDeCrud:pagedDataTable:431413:j_id445","formularioDeCrud:pagedDataTable:431413:j_id440",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431413:j_id447">20260020 - COMPANHIA DE HABITACAO DO CEARA - </td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431413:j_id454">DISPENSA (LEI 13.303/2016, ART. 29) -  <span class="rich-tool-tip " id="formularioDeCrud:pagedDataTable:431413:j_id459" style="z-index:99; "><span id="formularioDeCrud:pagedDataTable:431413:j_id459content">DISPENSA (LEI 13.303/2016, ART. 29) -  </span><span id="formularioDeCrud:pagedDataTable:431413:j_id459script" style="display:none"><script type="text/javascript" id ="scriptformularioDeCrud:pagedDataTable:431413:j_id459">
+new ToolTip("formularioDeCrud:pagedDataTable:431413:j_id459","formularioDeCrud:pagedDataTable:431413:j_id454",{'showEvent':'mouseover'} );
+</script></span></span></td><td class="rich-table-cell " id="formularioDeCrud:pagedDataTable:431413:j_id461"> - 13/11/2026 12:00</td></tr></tbody></table></div>
+		
+		<!-- Data Table de Selecao Multipla --><div id="formularioDeCrud:panelDePaginacaoInferior" class="actionButtons"><div id="formularioDeCrud:j_id510" class="botoes"><span id="formularioDeCrud:regionBotoesDeOperacaoInferior:status"><span id="formularioDeCrud:regionBotoesDeOperacaoInferior:status.start" style="display: none"><div id="formularioDeCrud:j_id512" class="processando"><div id="formularioDeCrud:j_id513" class="processandoTexto"><img src="/licita-web/padrao-web/imagens/icones/indicator_medium.gif" /><div id="formularioDeCrud:j_id515" class="clear_block"></div>Processando</div><div id="formularioDeCrud:j_id517" class="processandoTransparente"></div></div></span><span id="formularioDeCrud:regionBotoesDeOperacaoInferior:status.stop"></span></span><span id="formularioDeCrud:panelDeBotoesDeAcaoInferior"><input id="formularioDeCrud:visualizarInferior" name="formularioDeCrud:visualizarInferior" onclick="return false;" value="Visualizar" disabled="disabled" type="button" /><input id="formularioDeCrud:j_id518" name="formularioDeCrud:j_id518" onclick="A4J.AJAX.Submit('formularioDeCrud',event,{'oncomplete':function(request,event,data){document.getElementById('modalPanelAno').component.show()},'similarityGroupingId':'formularioDeCrud:j_id518','parameters':{'formularioDeCrud:j_id518':'formularioDeCrud:j_id518','ajaxSingle':'formularioDeCrud:j_id518'} ,'eventsQueue':'myQueque','containerId':'formularioDeCrud:regionBotoesDeOperacaoInferior'} );return false;" value="Exportar" type="button" /></span></div><div id="formularioDeCrud:j_id519" class="paginacao"><div class="rich-datascr " id="formularioDeCrud:datascrollerInferior" style=" " align="right"><table border="0" cellpadding="0" cellspacing="1" class="rich-dtascroller-table " id="formularioDeCrud:datascrollerInferior_table" style="text-align:right"><tbody><tr><td class="rich-datascr-button-dsbld rich-datascr-button">&#171;&#171;</td><td class="rich-datascr-button-dsbld rich-datascr-button">&#171;</td><td class="rich-datascr-act ">1</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '2'});">2</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '3'});">3</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '4'});">4</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '5'});">5</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '6'});">6</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '7'});">7</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '8'});">8</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '9'});">9</td><td class="rich-datascr-inact " onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': '10'});">10</td><td class=" rich-datascr-button" onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': 'fastforward'});">&#187;</td><td class=" rich-datascr-button" onclick="Event.fire(this, 'rich:datascroller:onscroll', {'page': 'last'});">&#187;&#187;</td></tr></tbody></table><script type="text/javascript">new Richfaces.Datascroller('formularioDeCrud:datascrollerInferior', function(event){A4J.AJAX.Submit('formularioDeCrud',event,{'ignoreDupResponses':true,'implicitEventsQueue':'formularioDeCrud:datascrollerInferior','similarityGroupingId':'formularioDeCrud:datascrollerInferior','parameters':{'ajaxSingle':'formularioDeCrud:datascrollerInferior','formularioDeCrud:datascrollerInferior':event.memo.page} ,'containerId':'formularioDeCrud:j_id393'} ); return false;});</script></div></div><div id="formularioDeCrud:j_id520" class="numeracaoPagina"><span id="formularioDeCrud:outputNumeracaoInferior">1 a 10 de 365329</span><span class="pipe">|</span></div></div></span><img alt="" class="rich-spacer " height="40" id="formularioDeCrud:j_id522" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><span id="formularioDeCrud:panelDeResultadoDaPesquisaSecondLevel"></span><img alt="" class="rich-spacer " height="40" id="formularioDeCrud:j_id575" src="/licita-web/a4j/g/3_3_3.Finalimages/spacer.gif" width="1" /><span id="formularioDeCrud:panelDeResultadoDaPesquisaThirdLevel"></span></span><span id="formularioDeCrud:panelDeEdicao"></span><span id="formularioDeCrud:panelDeVisualizacao"></span><input type="hidden" autocomplete="off" name="formularioDeCrud" value="formularioDeCrud" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="formularioDeCrud:j_idcl" value="" /><input type="hidden" autocomplete="off" name="formularioDeCrud:_link_hidden_" value="" /><script type="text/javascript">function clear_formularioDeCrud() {
+_clearJSFFormParameters('formularioDeCrud','',['formularioDeCrud:j_idcl','formularioDeCrud:_link_hidden_']);
+}
+function clearFormHiddenParams_formularioDeCrud(){clear_formularioDeCrud();}
+function clearFormHiddenParams_formularioDeCrud(){clear_formularioDeCrud();}
+clear_formularioDeCrud();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form><div id="modalPanelAno" style="display: none;"><input autocomplete="off" id="modalPanelAnoOpenedState" name="modalPanelAnoOpenedState" type="hidden" /><div class="rich-modalpanel " id="modalPanelAnoContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="modalPanelAnoDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="modalPanelAnoFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="modalPanelAnoCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="modalPanelAnoShadowDiv"></div><div class=" rich-mpnl-content" id="modalPanelAnoContentDiv"><div class="rich-mpnl-text rich-mpnl-controls "><span id="j_id632"><img id="hideLinkDeJustificativa" src="/licita-web/padrao-web/imagens/icones/fechar_small.png" /><script type="text/javascript">Richfaces.componentControl.attachAvailable('#hideLinkDeJustificativa','onclick','#modalPanelAno','hide')</script></span></div><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="modalPanelAnoContentTable" style="width: 200px;height: 50px;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="modalPanelAnoHeader" style="white-space: nowrap;">Ano de Exporta&ccedil;&atilde;o<div id="j_id630" class="clear_block"></div></div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><form id="formularioModalJustificativa" name="formularioModalJustificativa" method="post" action="/licita-web/paginas/licita/PublicacaoList.seam"><div id="formularioModalJustificativa:justificativaAlteracaoDecoration">
+
+    <div class="prop" onmouseover=""><div id="formularioModalJustificativa:justificativaAlteracaoDecoration:j_id635" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Ano:</label></div>
+
+        <div class="value "><select id="formularioModalJustificativa:justificativaAlteracaoDecoration:numeroAnoOption" name="formularioModalJustificativa:justificativaAlteracaoDecoration:numeroAnoOption" class="filtro_numero_edital" size="1">	<option value="2026">2026</option>
+	<option value="2025">2025</option>
+	<option value="2024">2024</option>
+	<option value="2023">2023</option>
+	<option value="2022">2022</option>
+</select>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div><div id="formularioModalJustificativa:j_id649" class="clear_block"></div><input id="formularioModalJustificativa:editarPopup" type="submit" name="formularioModalJustificativa:editarPopup" value="Exportar" /><input id="formularioModalJustificativa:cancelarJustiBt" name="formularioModalJustificativa:cancelarJustiBt" onclick="A4J.AJAX.Submit('formularioModalJustificativa',event,{'oncomplete':function(request,event,data){document.getElementById('modalPanelAno').component.hide()},'similarityGroupingId':'formularioModalJustificativa:cancelarJustiBt','parameters':{'formularioModalJustificativa:cancelarJustiBt':'formularioModalJustificativa:cancelarJustiBt'} } );return false;" value="Cancelar" type="button" /><input type="hidden" autocomplete="off" name="formularioModalJustificativa" value="formularioModalJustificativa" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="formularioModalJustificativa:j_idcl" value="" /><input type="hidden" autocomplete="off" name="formularioModalJustificativa:_link_hidden_" value="" /><script type="text/javascript">function clear_formularioModalJustificativa() {
+_clearJSFFormParameters('formularioModalJustificativa','',['formularioModalJustificativa:j_idcl','formularioModalJustificativa:_link_hidden_']);
+}
+function clearFormHiddenParams_formularioModalJustificativa(){clear_formularioModalJustificativa();}
+function clearFormHiddenParams_formularioModalJustificativa(){clear_formularioModalJustificativa();}
+clear_formularioModalJustificativa();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></td></tr></table></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="modalPanelAnoCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="modalPanelAnoLastHref"></button></div><script type="text/javascript">new ModalPanel('modalPanelAno',
+				{
+					width: 200,
+					height: 50,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: false,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: '',onbeforehide: '',
+					domElementAttachment: "",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: true,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div>
+				</div><div id="mensageria" style="display: none;"><input autocomplete="off" id="mensageriaOpenedState" name="mensageriaOpenedState" type="hidden" /><div class="rich-modalpanel " id="mensageriaContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="mensageriaDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="mensageriaFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="mensageriaCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="mensageriaShadowDiv"></div><div class="rich-mpnl-ovf-hd rich-mpnl-trim rich-mpnl-content" id="mensageriaContentDiv"><div class="rich-mpnl-text rich-mpnl-controls "><form id="j_id652" name="j_id652" method="post" action="/licita-web/paginas/licita/PublicacaoList.seam"><img id="j_id652:hidelink" src="/licita-web/padrao-web/imagens/icones/fechar_small.png" onclick="A4J.AJAX.Submit('j_id652',event,{'oncomplete':function(request,event,data){javascript:Richfaces.hideModalPanel('mensageria')},'similarityGroupingId':'j_id652:j_id654','parameters':{'j_id652:j_id654':'j_id652:j_id654'} } )" /><input type="hidden" autocomplete="off" name="j_id652" value="j_id652" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="j_id652:j_idcl" value="" /><input type="hidden" autocomplete="off" name="j_id652:_link_hidden_" value="" /><script type="text/javascript">function clear_j_id652() {
+_clearJSFFormParameters('j_id652','',['j_id652:j_idcl','j_id652:_link_hidden_']);
+}
+function clearFormHiddenParams_j_id652(){clear_j_id652();}
+function clearFormHiddenParams_j_id652(){clear_j_id652();}
+clear_j_id652();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></div><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="mensageriaContentTable" style="height: 100%; width: 100%;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="mensageriaHeader" style="white-space: nowrap;">Sistema de Mensagens - S2GPR</div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><form id="mensageriaForm" name="mensageriaForm" method="post" action="/licita-web/paginas/licita/PublicacaoList.seam"><div id="mensageriaForm:j_id656" class="mensagem"><dl id="mensageriaForm:globalMessagesModal" class="rich-messages" style="display: none; "><dt></dt></dl></div><div id="mensageriaForm:j_id657" class="tituloTabela">Mensagens do Sistema para voc&ecirc;:</div><table class="rich-table " id="mensageriaForm:mensageriaTable" border="0" cellpadding="0" cellspacing="0" width="580px"><colgroup span="4"><col width="5%" /><col width=" 80%" /><col width=" 10%" /><col width=" 5%" /></colgroup><thead class="rich-table-thead"><tr class="rich-table-subheader "><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id659header"><div id="mensageriaForm:mensageriaTable:j_id659header:sortDiv"></div></th><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id661header" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'similarityGroupingId':'mensageriaForm:mensageriaTable','parameters':{'fsp':'mensageriaForm:mensageriaTable:j_id661','mensageriaForm:mensageriaTable':'fsp'} } )" style="cursor: pointer;"><div id="mensageriaForm:mensageriaTable:j_id661header:sortDiv"><span class="rich-table-sortable-header">Assunto<img src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.DataTableIconSortNone/DATB/eAFjYGD4!!8!AAYAAv4_" alt="" width="15" height="15" class="rich-sort-icon" /></span></div></th><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id664header" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'similarityGroupingId':'mensageriaForm:mensageriaTable','parameters':{'fsp':'mensageriaForm:mensageriaTable:j_id664','mensageriaForm:mensageriaTable':'fsp'} } )" style="cursor: pointer;"><div id="mensageriaForm:mensageriaTable:j_id664header:sortDiv"><span class="rich-table-sortable-header">Data<img src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.DataTableIconSortDesc/DATB/eAFjYGD4!!8!AAYAAv4_" alt="" width="15" height="15" class="rich-sort-icon" /></span></div></th><th class="rich-table-subheadercell  " scope="col" id="mensageriaForm:mensageriaTable:j_id667header" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'similarityGroupingId':'mensageriaForm:mensageriaTable','parameters':{'fsp':'mensageriaForm:mensageriaTable:j_id667','mensageriaForm:mensageriaTable':'fsp'} } )" style="cursor: pointer;"><div id="mensageriaForm:mensageriaTable:j_id667header:sortDiv"><span class="rich-table-sortable-header">Leitura<img src="/licita-web/a4j/g/3_3_3.Finalorg.richfaces.renderkit.html.iconimages.DataTableIconSortAsc/DATB/eAFjYGD4!!8!AAYAAv4_" alt="" width="15" height="15" class="rich-sort-icon" /></span></div></th></tr></thead><tbody id="mensageriaForm:mensageriaTable:tb"></tbody></table><div id="mensageriaForm:j_id669"><input id="mensageriaForm:j_id670" name="mensageriaForm:j_id670" onclick="A4J.AJAX.Submit('mensageriaForm',event,{'oncomplete':function(request,event,data){javascript:Richfaces.showModalPanel('mensageriaView')},'similarityGroupingId':'mensageriaForm:j_id670','parameters':{'mensageriaForm:j_id670':'mensageriaForm:j_id670','ajaxSingle':'mensageriaForm:j_id670'} } );return false;" value="Selecionar" type="button" /></div><input type="hidden" autocomplete="off" name="mensageriaForm" value="mensageriaForm" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="mensageriaForm:_link_hidden_" value="" /><input type="hidden" autocomplete="off" name="mensageriaForm:j_idcl" value="" /><script type="text/javascript">function clear_mensageriaForm() {
+_clearJSFFormParameters('mensageriaForm','',['mensageriaForm:_link_hidden_','mensageriaForm:j_idcl']);
+}
+function clearFormHiddenParams_mensageriaForm(){clear_mensageriaForm();}
+function clearFormHiddenParams_mensageriaForm(){clear_mensageriaForm();}
+clear_mensageriaForm();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></td></tr></table></div><div class="rich-mpnl-resizer" id="mensageriaResizerN" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerE" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerS" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerW" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSWL" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerSWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaResizerNWL" style="height: 40px; width: 4px;"></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="mensageriaCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="mensageriaLastHref"></button></div><script type="text/javascript">new ModalPanel('mensageria',
+				{
+					width: 600,
+					height: 500,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: true,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: '',onbeforehide: '',
+					domElementAttachment: "parent",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: false,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div><span id="j_id671"><div id="mensageriaView" style="display: none;"><input autocomplete="off" id="mensageriaViewOpenedState" name="mensageriaViewOpenedState" type="hidden" /><div class="rich-modalpanel " id="mensageriaViewContainer" style="position: absolute; display: none; z-index: 100; background-color: inherit;"><div class="rich-mpnl-mask-div-opaque rich-mpnl-mask-div" id="mensageriaViewDiv" style="z-index: -1;"><button class="rich-mpnl-button" id="mensageriaViewFirstHref"></button></div><div class="rich-mpnl-panel"><div class="rich-mp-container" id="mensageriaViewCDiv" style="position: absolute; left: 0px; top: 0px; z-index: 9;"><div class="rich-mpnl-shadow" id="mensageriaViewShadowDiv"></div><div class="rich-mpnl-ovf-hd rich-mpnl-trim rich-mpnl-content" id="mensageriaViewContentDiv"><table border="0" cellpadding="0" cellspacing="0" class="rich-mp-content-table" id="mensageriaViewContentTable" style="height: 100%; width: 100%;"><tr style="height: 1%;"><td class="rich-mpnl-header-cell"><div class="rich-mpnl-text rich-mpnl-header " id="mensageriaViewHeader" style="white-space: nowrap;">Mensagem - S2GPR</div></td></tr><tr style="height: 99%"><td class="rich-mpnl-body" valign="top"><form id="j_id673" name="j_id673" method="post" action="/licita-web/paginas/licita/PublicacaoList.seam"><div id="j_id673:codigo">
+
+    <div class="prop">
+        <div class="name">Mensagem
+        </div>
+        <div class="value"><span class="visual_codigo"></span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="j_id673:sistemaAtuacao">
+
+    <div class="prop">
+        <div class="name">Sistema
+        </div>
+        <div class="value"><span class="visual_sistema">TODOS</span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div><div id="j_id673:sigla">
+
+    <div class="prop">
+        <div class="name">Assunto
+        </div>
+        <div class="value"><span class="visual_assunto"></span>
+        </div>
+        <div class="helpField">
+        </div>
+    </div></div>
+				
+				<br clear="all" /><div id="j_id673:j_id694">
+
+    <div class="prop" onmouseover=""><div id="j_id673:j_id694:j_id696" class="name ">
+        	<span class="errors">
+			</span>
+            <label>Conte&uacute;do</label></div>
+
+        <div class="value "><div class="rich-editor " id="j_id673:j_id694:j_id707"><textarea id="j_id673:j_id694:j_id707TextArea" name="j_id673:j_id694:j_id707TextArea" style="visibility: hidden"></textarea><script type="text/javascript">var tinyMceParams = {};
+tinyMceParams.theme = 'advanced';
+tinyMceParams.auto_resize = false;
+tinyMceParams.readonly = true;
+tinyMceParams.plugins = 'save,paste';
+tinyMceParams.width = 707;
+tinyMceParams.height = 300;
+tinyMceParams.dialog_type = 'modal';
+if(!tinyMceParams.skin){
+	tinyMceParams.skin = 'richfaces';
+}
+if(tinyMceParams.strict_loading_mode == null){
+	tinyMceParams.strict_loading_mode = true;
+}
+tinyMceParams.theme_advanced_buttons1 = 'bold,italic,underline';
+tinyMceParams.theme_advanced_toolbar_location = 'top';
+tinyMceParams.theme_advanced_toolbar_align = 'left';
+var richParams = {extScriptSuffix : '', extCssSuffix : '/DATB/eAE70O!5NXT5DGkAFQQEPQ__', useSeamText : false};
+       		
+        	new RichEditor('j_id673:j_id694:j_id707', richParams, tinyMceParams);</script></div>
+        </div>
+        
+        <div class="helpField">
+        </div>
+            
+
+    </div></div>
+				
+				<br clear="all" /><div id="j_id673:j_id714" class="actionButtons" style="text-align: center;"><input id="j_id673:mensageriaViewConfirmaleitura" name="j_id673:mensageriaViewConfirmaleitura" onclick="A4J.AJAX.Submit('j_id673',event,{'similarityGroupingId':'j_id673:mensageriaViewConfirmaleitura','parameters':{'j_id673:mensageriaViewConfirmaleitura':'j_id673:mensageriaViewConfirmaleitura','ajaxSingle':'j_id673:mensageriaViewConfirmaleitura'} } );return false;" value="Confirmar leitura?" type="button" /></div><input type="hidden" autocomplete="off" name="j_id673" value="j_id673" /><input type="hidden" autocomplete="off" name="autoScroll" value="" /><input type="hidden" autocomplete="off" name="j_id673:j_idcl" value="" /><input type="hidden" autocomplete="off" name="j_id673:_link_hidden_" value="" /><script type="text/javascript">function clear_j_id673() {
+_clearJSFFormParameters('j_id673','',['j_id673:j_idcl','j_id673:_link_hidden_']);
+}
+function clearFormHiddenParams_j_id673(){clear_j_id673();}
+function clearFormHiddenParams_j_id673(){clear_j_id673();}
+clear_j_id673();</script><input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id2" autocomplete="off" /></form></td></tr></table></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerN" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerE" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerS" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerW" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSEU" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSEL" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSWL" style="height: 40px; width: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerSWU" style="width: 40px; height: 4px;"></div><div class="rich-mpnl-resizer" id="mensageriaViewResizerNWL" style="height: 40px; width: 4px;"></div></div></div><div class="rich-mpnl-mask-div rich-mpnl-mask-div-transparent" id="mensageriaViewCursorDiv" style="z-index: -200;"><button class="rich-mpnl-button" id="mensageriaViewLastHref"></button></div><script type="text/javascript">new ModalPanel('mensageriaView',
+				{
+					width: 750,
+					height: 530,
+
+					minWidth: -1,
+					minHeight: -1,
+
+					resizeable: true,
+					moveable: true,
+
+					left: "auto",
+					top: "auto",
+
+					zindex: 100,onresize: '',onmove: '',onshow: '',onhide: '',onbeforeshow: function(event){javascript:Richfaces.showModalPanel('mensageria')},onbeforehide: '',
+					domElementAttachment: "parent",				
+					keepVisualState: false,
+					showWhenRendered: false,
+					selectBehavior: "disable",
+
+					autosized: false,
+					overlapEmbedObjects: false});</script></div><script type="text/javascript"></script></div></span>
+				
+			</div>
+				
+		</div>
+
+	</div>
+	
+	<div class="rodape"><span class="versao">S2GPR - Vers&atilde;o: 1.7.69 12/11/2026 18:02:44 - Host: PAEJ1032</span><div id="j_id718" class="clear_block"></div><span class="suporte">Suporte: Telefone (85) 3125.8085 | WhatsApp: (85) 3125.8055 | atendimento@seplag.ce.gov.br</span><div id="j_id720" class="clear_block"></div>
+		<a style="float: right; margin-right: 20px; margin-top:-4px; font-size:12px" href="https://www.portalcompras.ce.gov.br/licenca/" target="_blank">Todos os direitos reservados - Licen&ccedil;a Creative Commons 4.0</a>
+		
+	</div>	
+
+</body>
+</html>
