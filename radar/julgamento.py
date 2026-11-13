@@ -856,6 +856,7 @@ def classificar(conn, cid, link, plataforma):
     numeros = [r[0] for r in itens]
     gov = id_comprasgov(link)
     if gov:
+        conn.commit()   # a consulta ao Compras.gov.br é lenta (pausas entre as chamadas): sem transação aberta
         g = grupos_comprasgov(gov)
         if g is not None:
             soltos = set(numeros) - {n for xs in g.values() for n in xs}
@@ -867,6 +868,9 @@ def classificar(conn, cid, link, plataforma):
     arqs = [(f"anexado: {r[0]}", "anexado", bytes(r[1])) for r in conn.execute(
         "SELECT nome, dados FROM compra_anexos WHERE compra_id=%s ORDER BY id DESC", (cid,)).fetchall()]
     arqs += conn.execute("SELECT titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
+    # a leitura dos arquivos (download + OCR) pode levar minutos: não deixa transação aberta enquanto isso, senão o
+    # banco derruba a conexão por "idle in transaction" e a rodada inteira do robô cai
+    conn.commit()
     tipo, fonte, trecho, texto = criterio_arquivos(arqs)
     grupos = None
     if tipo in ("grupo", "global"):
