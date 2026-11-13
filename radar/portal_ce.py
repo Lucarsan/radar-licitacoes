@@ -224,7 +224,7 @@ def sincronizar(conn, limite=40, tempo_max=300):
                OR EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)
                OR EXISTS (SELECT 1 FROM observadas o WHERE o.compra_id=c.id) AS prioridade
         FROM compras c
-        WHERE c.plataforma = %s AND c.encerramento > now() - interval '3 hours' AND NOT c.descartada
+        WHERE c.plataforma = %s AND c.modalidade_id = 8 AND c.encerramento > now() - interval '3 hours' AND NOT c.descartada
           AND (c.portal_em IS NULL OR c.portal_em < c.atualizado_pncp
                OR (c.portal_em < now() - interval '1 day'
                    AND NOT EXISTS (SELECT 1 FROM portal_arquivos p WHERE p.compra_id=c.id)))

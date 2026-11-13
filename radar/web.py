@@ -447,7 +447,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   anexos=conn.execute("SELECT nome, criado_em FROM compra_anexos WHERE compra_id=%s ORDER BY id",
                                       (cid,)).fetchall(),
                   anexo_msg=req.query_params.get("anexo"),
-                  portal_ce=c["plataforma"] == portal_ce.PLATAFORMA,
+                  portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_msg=req.query_params.get("portal"))
 
