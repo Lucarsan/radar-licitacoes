@@ -1,0 +1,28 @@
+name: Sonda S2GPR (teste temporario)
+
+on:
+  push:
+    branches: [sonda-s2gpr]
+    paths-ignore: ["sonda/out/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests beautifulsoup4 certifi
+      - run: python sonda/sonda.py || true
+      - name: Guardar resultado no ramo
+        run: |
+          git config user.name "sonda"
+          git config user.email "sonda@users.noreply.github.com"
+          git add -f sonda/out
+          git commit -qm "sonda: resultado" || true
+          git push -q
