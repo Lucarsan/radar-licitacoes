@@ -1073,8 +1073,38 @@ def documento_baixar(did: int, u=Depends(usuario), conn=Depends(conexao)):
 
 
 
+def _disparar_github(o_que, dias=None):
+    """Manda o GitHub Actions rodar a busca (o servidor do painel é fraco e dorme no meio do serviço).
+    Precisa da variável GITHUB_TOKEN no Render (token com permissão de Actions neste repositório)."""
+    import urllib.request
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        return None
+    repo = os.environ.get("GITHUB_REPO", "Lucarsan/radar-licitacoes")
+    wf = "precos.yml" if o_que == "precos" else "coletor.yml"
+    corpo = {"ref": "main"}
+    if o_que == "precos" and dias:
+        corpo["inputs"] = {"dias": str(dias)}
+    r = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/workflows/{wf}/dispatches",
+                               data=json.dumps(corpo).encode(), method="POST",
+                               headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                                        "X-GitHub-Api-Version": "2022-11-28"})
+    try:
+        urllib.request.urlopen(r, timeout=20).close()
+    except Exception as ex:  # noqa: BLE001
+        print("GitHub não aceitou o disparo; rodando aqui mesmo:", ex)
+        return None
+    nome = "Atualizar preço vencedor" if o_que == "precos" else "Buscar licitações no PNCP"
+    agora = db.agora()
+    TAREFA.update(nome=nome, inicio=agora, fim=agora, erro=None,
+                  saida="Enviado ao robô do GitHub; o resultado aparece em Últimas buscas em uns 10 minutos.")
+    return True
+
+
 def _disparar(o_que="licitacoes", dias=None):
     from . import coletor, precos
+    if _disparar_github(o_que, dias):
+        return True
     if o_que == "precos":
         return _em_segundo_plano("Atualizar preço vencedor", lambda: precos.rodar(dias, 40 * 60))
     return _em_segundo_plano("Buscar licitações no PNCP", coletor.rodar)
