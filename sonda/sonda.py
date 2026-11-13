@@ -70,6 +70,8 @@ try:
         r4 = s.post(url, data=q, timeout=60, verify=VERIFY, allow_redirects=True)
         p("visualizar", r4.status_code, r4.url, len(r4.text), r4.headers.get("Ajax-Location"))
         loc = r4.headers.get("Ajax-Location")
+        mm = re.search(r'name="Location" content="([^"]+)"', r4.text)
+        if mm: loc = mm.group(1)
         if loc:
             r4 = s.get(requests.compat.urljoin(r4.url, loc), timeout=60, verify=VERIFY)
             p("seguiu", r4.status_code, r4.url, len(r4.text))
