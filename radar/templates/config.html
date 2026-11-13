@@ -101,7 +101,7 @@
     <div class="tiny muted" style="margin-top:6px">Esses endereços funcionam sem senha: não compartilhe. Se vazar, me peça para trocar o código.</div>
   </details>
   {% endif %}
-  <div class="small muted">Preço vencedor: {{ pv[1] }} resultados lidos de {{ pv[0] }} licitações homologadas; {{ pv[2] }} itens com referência{% if pv[3] %}, atualizado em {{ pv[3].strftime('%d/%m %H:%M') }} UTC{% endif %}.</div>
+  <div class="small muted">Preço vencedor: {{ pv[1] }} resultados lidos de {{ pv[0] }} licitações homologadas; {{ pv[2] }} itens com referência{% if pv[3] %}, atualizado em {{ dt(pv[3]) }}{% endif %}.</div>
 </section>
 
 <section class="panel">
@@ -110,7 +110,7 @@
     <thead><tr><th>Início</th><th class="r">Novas</th><th class="r">Com match</th><th class="r">Alertas</th><th>Erro</th></tr></thead>
     <tbody>
     {% for ini, fim, novas, cm, al, erro in coletas %}
-      <tr><td class="small">{{ ini.strftime('%d/%m %H:%M') }} UTC</td><td class="r">{{ novas }}</td><td class="r">{{ cm }}</td><td class="r">{{ al }}</td>
+      <tr><td class="small">{{ dt(ini) }}</td><td class="r">{{ novas }}</td><td class="r">{{ cm }}</td><td class="r">{{ al }}</td>
         <td class="tiny">{% if erro %}<details><summary>ver</summary><pre style="white-space:pre-wrap">{{ erro }}</pre></details>{% elif not fim %}rodando{% endif %}</td></tr>
     {% endfor %}
     </tbody></table></div>

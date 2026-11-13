@@ -64,7 +64,7 @@
       <div><b>{{ brl(med) }}</b><span class="muted small">{{ {'dispensa': 'Dispensas', 'pregao': 'Pregões', 'todos': 'Geral'}[g] }} · {{ n }} resultados · faixa {{ brl(p25) }} a {{ brl(p75) }}</span></div>
     {% endfor %}
   </div>
-  <div class="tiny muted">Mediana dos resultados homologados no Ceará nos últimos 180 dias, atualizada toda noite. Atualizado em {{ refs[0][6].strftime('%d/%m %H:%M') }} UTC.</div>
+  <div class="tiny muted">Mediana dos resultados homologados no Ceará nos últimos 180 dias, atualizada toda noite. Atualizado em {{ dt(refs[0][6]) }}.</div>
   {% else %}<div class="muted small">Ainda sem histórico suficiente (mínimo de 5 resultados). {% if it.ref %}Usando a referência da análise anterior: {{ brl(it.ref) }}.{% endif %}</div>{% endif %}
   {% if venc %}
   <details><summary>Últimos {{ venc|length }} resultados</summary>

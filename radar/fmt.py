@@ -1,4 +1,7 @@
 from datetime import datetime
+from zoneinfo import ZoneInfo
+
+TZ = ZoneInfo("America/Fortaleza")
 
 
 def brl(v, casas=2):
@@ -27,6 +30,8 @@ def dt(v):
         return "—"
     if isinstance(v, str):
         v = datetime.fromisoformat(v)
+    if v.tzinfo is not None:  # datas gravadas pelo banco (UTC) viram horário de Brasília
+        v = v.astimezone(TZ)
     return v.strftime("%d/%m %H:%M")
 
 
