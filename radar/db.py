@@ -59,6 +59,11 @@ MIGRACOES = [
          compra_id text REFERENCES compras(id) ON DELETE CASCADE, seq int, nome text, dados bytea, tamanho int,
          baixado timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (compra_id, seq))""",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS portal_em timestamptz",
+    # itens do termo de referência quando o PNCP tem só um item genérico (ex.: "serviço gráfico", qtd 1)
+    """CREATE TABLE IF NOT EXISTS compra_subitens (
+         compra_id text REFERENCES compras(id) ON DELETE CASCADE, numero int, descricao text, unidade text,
+         quantidade numeric, fonte text, PRIMARY KEY (compra_id, numero))""",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS subitens_ok boolean NOT NULL DEFAULT false",
 ]
 
 DOCS_PADRAO = [

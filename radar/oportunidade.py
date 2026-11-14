@@ -78,6 +78,11 @@ def _rotulo(a):
         return ("Disputa por lote", "b-warn",
                 "É por lote, mas não achei a tabela dos lotes nos arquivos do PNCP. Anexe o TR ou o edital aqui embaixo "
                 "(eu leio os lotes dele) ou informe os lotes à mão. Até lá, o lucro mostrado é só dos itens que você tem preço, e pode não se sustentar no lote.")
+    if a["n_itens"] == 1 and not a.get("manual"):
+        sub = a.get("n_sub") or 0
+        extra = (f" No edital, esse item reúne {sub} produtos (lista abaixo): o lance é um preço só e precisa cotar todos."
+                 if sub else "")
+        return ("Item único", "b-warn", "A licitação tem um item só: não há divisão em itens ou lotes." + extra)
     if not a["lido"]:
         return ("Lendo o edital", "", "Ainda não li se a disputa é por item ou por lote.")
     motivo = (a.get("fonte") or "").strip()
@@ -104,6 +109,8 @@ def analisar(conn, cfg, ids):
     for r in conn.execute(ITEM_SQL + " WHERE m.compra_id = ANY(%s) ORDER BY m.lucro_ref DESC NULLS LAST", (ids,)).fetchall():
         d = dict(zip(ITEM_COLS, r))
         melhores.setdefault((d["c"], d["numero"]), d)
+    n_sub = dict(conn.execute("SELECT compra_id, count(*) FROM compra_subitens WHERE compra_id = ANY(%s) GROUP BY 1",
+                              (ids,)).fetchall())
     itens = {}
     for cid, n, desc, qtd, un, vu, vt, grupo, benef in conn.execute(
             """SELECT compra_id, numero, descricao, quantidade, unidade, valor_unit_est, valor_total, grupo, beneficio
@@ -115,6 +122,7 @@ def analisar(conn, cfg, ids):
         a = dict(info.get(cid) or dict(modo=None, fonte=None, trecho=None, lido=False, manual=False, grupos_manual=None))
         its = itens.get(cid, [])
         a["n_itens"] = len(its)
+        a["n_sub"] = n_sub.get(cid, 0)
         por_grupo = OrderedDict()
         for i in its:
             if i["grupo"]:
@@ -137,7 +145,7 @@ def analisar(conn, cfg, ids):
         a["n"] = len(valem) + len(bons_soltos)
         a["oportunidade"] = a["n"] > 0
         # confirmada = sabemos como é a disputa e a conta já está na forma certa (item a item, ou grupo inteiro)
-        a["confirmada"] = a["modo"] == "item" or a["composicao"]
+        a["confirmada"] = a["modo"] == "item" or a["composicao"] or (a["n_itens"] == 1 and not a["manual"])
         a["rotulo"], a["classe"], a["explicacao"] = _rotulo(a)
         out[cid] = a
     return out

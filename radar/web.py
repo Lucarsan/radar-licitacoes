@@ -1,5 +1,6 @@
 """Painel web do radar (FastAPI)."""
 import json
+import mimetypes
 import os
 import threading
 import re
@@ -8,13 +9,14 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
-from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response
+from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response, StreamingResponse
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
 from . import db, documentos, duplicadas, julgamento, match, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
+from .normaliza import cabeca, norm
 
 AQUI = Path(__file__).resolve().parent
 app = FastAPI(title="Radar de Licitações", docs_url=None, redoc_url=None)
@@ -323,14 +325,14 @@ def _compra(conn, cid):
     r = conn.execute("""SELECT id, orgao, unidade, municipio, ibge, modalidade, disputa, encerramento, abertura, link_origem,
                         plataforma, cnpj, ano, seq, objeto, valor_estimado, srp, numero, situacao, descartada, processo, modalidade_id,
                         valor_edital, valor_edital_tipo, valor_edital_meses, valor_edital_trecho, valor_edital_fonte,
-                        valor_edital_ok, duplicata_de
+                        valor_edital_ok, duplicata_de, subitens_ok
                         FROM compras WHERE id=%s""", (cid,)).fetchone()
     if not r:
         raise HTTPException(404, "Licitação não encontrada")
     return dict(zip(["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura",
                      "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
                      "descartada", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
-                     "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de"], r))
+                     "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de", "subitens_ok"], r))
 
 
 def _itens_casados(conn, cid):
@@ -399,6 +401,50 @@ def portal_ce_arquivo(seq: int, c: str, u=Depends(usuario), conn=Depends(conexao
     return Response(bytes(dados), media_type=mime, headers={"Content-Disposition": f'inline; filename="{nome_seguro}"'})
 
 
+@app.get("/arquivo/{seq}")
+def arquivo_pncp(seq: int, c: str, u=Depends(usuario), conn=Depends(conexao)):
+    """Arquivo do edital baixado pelo painel e entregue com nome e tipo certos (o link direto da API do PNCP
+    às vezes não abre no navegador: vem como 'octet-stream', com nome estranho, ou a API demora e o navegador desiste)."""
+    r = conn.execute("SELECT titulo, url FROM compra_arquivos WHERE compra_id=%s AND seq=%s", (c, seq)).fetchone()
+    if not r or not r[1]:
+        raise HTTPException(404)
+    titulo, url = r
+    if not url.startswith("http"):
+        return RedirectResponse(url, status_code=303)
+    conn.commit()
+    import requests
+    try:
+        resp = requests.get(url, headers={"User-Agent": pncp.UA}, stream=True, timeout=(15, 120))
+        resp.raise_for_status()
+    except Exception:
+        return RedirectResponse(url, status_code=303)   # o painel não alcançou o PNCP: tenta o link direto
+    nome = ""
+    m = re.search(r'filename\*?=(?:UTF-8\'\')?"?([^";]+)"?', resp.headers.get("Content-Disposition") or "")
+    if m:
+        from urllib.parse import unquote_plus
+        nome = unquote_plus(m.group(1))
+    pedacos = resp.iter_content(65536)
+    primeiro = next(pedacos, b"")
+    ext = ("pdf" if primeiro.startswith(b"%PDF") else "zip" if primeiro.startswith(b"PK")
+           else (nome.rsplit(".", 1)[-1].lower() if "." in nome else "pdf"))
+    base = re.sub(r"[^\w.\- ()]+", "_", titulo or nome or f"arquivo_{seq}").strip("_ ")[:120]
+    if not base.lower().endswith("." + ext):
+        base = f"{base}.{ext}"
+    mime = {"pdf": "application/pdf", "zip": "application/zip"}.get(ext) or mimetypes.guess_type(base)[0] or "application/octet-stream"
+    disp = "inline" if ext == "pdf" else "attachment"
+
+    def corpo():
+        try:
+            yield primeiro
+            yield from pedacos
+        finally:
+            resp.close()
+
+    from urllib.parse import quote
+    return StreamingResponse(corpo(), media_type=mime, headers={
+        "Content-Disposition": f"{disp}; filename=\"{base.encode('ascii', 'replace').decode()}\"; filename*=UTF-8''{quote(base)}"})
+
+
 PORTAL_BUSCAS = {}   # cid -> {"status": buscando|ok|robo|falhou, "total": n, "baixados": n, "inicio": datetime}
 
 
@@ -463,8 +509,9 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
             arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
         except Exception:
             arqs = []
-    if not c["valor_edital_ok"] and arqs:
+    if arqs and (not c["valor_edital_ok"] or (not c["subitens_ok"] and len(itens) <= 5)):
         _ler_valor_fundo(cid)
+    subs = _subitens(conn, cid, cfg, c["modalidade_id"])
     ac = conn.execute("SELECT fase, notas, checklist, valor_proposta FROM acompanhamento WHERE compra_id=%s", (cid,)).fetchone()
     prazos = conn.execute("SELECT id, titulo, quando, feito FROM prazos WHERE compra_id=%s ORDER BY quando", (cid,)).fetchall()
     temas = ["geral"] + [f"item:{m['cat']}" for m in casados.values()] + [f"orgao:{c['orgao']}"]
@@ -503,10 +550,39 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  lendo_valor=cid in VALOR_LENDO)
+                  lendo_valor=cid in VALOR_LENDO, subs=subs,
+                  lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
 
 
 VALOR_LENDO = set()
+
+
+def _subitens(conn, cid, cfg, modalidade_id):
+    """Itens do termo de referência (quando o PNCP tem só um item genérico), com o custo do catálogo quando casa
+    e, sem catálogo, o produto parecido das tabelas dos fornecedores."""
+    rows = conn.execute("""SELECT numero, descricao, unidade, quantidade, fonte FROM compra_subitens
+                           WHERE compra_id=%s ORDER BY numero""", (cid,)).fetchall()
+    if not rows:
+        return None
+    cat = match.carregar_catalogo(conn)
+    grupo = match.grupo_modalidade(modalidade_id)
+    linhas, custo_total, n_custo = [], 0.0, 0
+    for n, desc, un, q, _ in rows:
+        d = dict(numero=n, descricao=desc, un=un, qtd=q, cat=None, custo=None, alvo=None, sug=[])
+        for it in match.casar(norm(f"{desc} {un or ''}"), cat, cabeca(norm(desc or ""))):
+            a = match.avaliar(desc, un, None, q, it, cfg, grupo)
+            if a and (d["custo"] is None or a["custo"] < d["custo"]):
+                d.update(cat=it["nome"], custo=a["custo"], alvo=a["alvo"], cfinal=a["custo_final"])
+        if d["custo"] is None:
+            try:
+                d["sug"] = tabelas.buscar(conn, desc, limite=1)
+            except Exception:
+                conn.rollback()
+        else:
+            custo_total += d["custo"] * float(q or 0)
+            n_custo += 1
+        linhas.append(d)
+    return dict(linhas=linhas, fonte=rows[0][4], n=len(rows), n_custo=n_custo, custo_total=custo_total)
 
 
 def _ler_valor_fundo(cid):
@@ -533,7 +609,7 @@ def _ler_valor_fundo(cid):
 
 @app.post("/compra/{cid:path}/valor-edital")
 def valor_edital_reler(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
-    conn.execute("UPDATE compras SET valor_edital_ok=false WHERE id=%s", (cid,))
+    conn.execute("UPDATE compras SET valor_edital_ok=false, subitens_ok=false WHERE id=%s", (cid,))
     conn.commit()
     _ler_valor_fundo(cid)
     return RedirectResponse(f"/compra/{cid}#valor", status_code=303)

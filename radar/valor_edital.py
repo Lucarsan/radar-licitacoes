@@ -129,8 +129,9 @@ def _ordem(titulo, tipo):
     return 5
 
 
-def ler_arquivos(arquivos, pncp, max_arquivos=4, prazo_s=60):
-    """(tipo, valor, meses, trecho, fonte). arquivos = [(titulo, tipo, url ou bytes)]."""
+def ler_arquivos(arquivos, pncp, max_arquivos=4, prazo_s=60, ao_ler=None):
+    """(tipo, valor, meses, trecho, fonte). arquivos = [(titulo, tipo, url ou bytes)].
+    ao_ler(texto, nome): chamado com o texto de cada PDF lido (para ler outras coisas do mesmo download)."""
     inicio = time.time()
     fila = sorted([a for a in arquivos if a[2] and _ordem(a[0], a[1]) < 9], key=lambda a: _ordem(a[0], a[1]))
     melhor, lidos, escaneados = None, 0, 0
@@ -149,6 +150,11 @@ def ler_arquivos(arquivos, pncp, max_arquivos=4, prazo_s=60):
                 escaneados += 1
                 continue
             lidos += 1
+            if ao_ler:
+                try:
+                    ao_ler(texto, nome)
+                except Exception as ex:  # noqa: BLE001
+                    print("leitura extra do edital falhou", nome, ex, flush=True)
             tipo, v, n, tr = analisar(texto, pncp)
             if tipo in ("meses", "igual"):
                 return tipo, v, n, tr, nome
@@ -197,18 +203,36 @@ def _arquivos(conn, cid, cnpj, ano, seq):
 
 def ler(conn, cid):
     """Lê e grava o valor do edital de uma licitação. Devolve a conexão (pode ser nova, se o banco derrubou a antiga)."""
+    from . import subitens
     r = conn.execute("SELECT cnpj, ano, seq, valor_estimado FROM compras WHERE id=%s", (cid,)).fetchone()
     if not r:
         return conn
+    n_pncp = conn.execute("SELECT count(*) FROM compra_itens WHERE compra_id=%s", (cid,)).fetchone()[0]
     arqs = _arquivos(conn, cid, r[0], r[1], r[2])
     conn.commit()   # download dos PDFs pode demorar: sem transação aberta
+    sub = {}
+
+    def ao_ler(texto, nome):
+        # PNCP com um item genérico ("serviço gráfico", qtd 1): os produtos e quantidades estão na tabela do TR
+        if n_pncp <= 5:
+            linhas = subitens.detalhamento(texto)
+            if subitens.vale_a_pena(n_pncp, linhas) and len(linhas) > len(sub.get("linhas", [])):
+                sub.update(linhas=linhas, fonte=nome)
+
     if arqs is None:
         tipo, v, n, tr, fonte = None, None, None, None, "não lido: o PNCP não respondeu"
     elif not arqs:
         tipo, v, n, tr, fonte = None, None, None, None, "nenhum arquivo publicado"
     else:
-        tipo, v, n, tr, fonte = ler_arquivos(arqs, r[3])
+        tipo, v, n, tr, fonte = ler_arquivos(arqs, r[3], ao_ler=ao_ler)
+        if n_pncp <= 5 and not sub and tipo in ("meses", "igual"):
+            # o valor saiu do 1º arquivo, mas a tabela pode estar no TR ou em outro anexo: lê os demais
+            ler_arquivos(arqs, None, ao_ler=ao_ler)
     conn = J._viva(conn)
+    if arqs is not None:
+        if sub:
+            subitens.gravar(conn, cid, sub["linhas"], sub["fonte"])
+        conn.execute("UPDATE compras SET subitens_ok=true WHERE id=%s", (cid,))
     conn.execute("""UPDATE compras SET valor_edital=%s, valor_edital_tipo=%s, valor_edital_meses=%s,
                     valor_edital_trecho=%s, valor_edital_fonte=%s, valor_edital_ok=true, valor_edital_em=now()
                     WHERE id=%s""", (v, tipo, n, (tr or "")[:300] or None, (fonte or "")[:300] or None, cid))
@@ -226,6 +250,7 @@ def pendentes(conn, limite=400):
         FROM compras c
         WHERE c.encerramento > %s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.itens_ok
           AND (NOT c.valor_edital_ok
+               OR (NOT c.subitens_ok AND (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id=c.id) <= 5)
                OR (c.valor_edital_tipo IS NULL AND coalesce(c.valor_edital_fonte, '') LIKE 'não lido%%'
                    AND c.valor_edital_em < now() - interval '6 hours')
                OR EXISTS (SELECT 1 FROM compra_anexos x WHERE x.compra_id=c.id

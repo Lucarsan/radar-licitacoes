@@ -50,7 +50,7 @@ def gravar_compras(conn, lista):
             alteradas.append(cid)
     if alteradas:  # edital mudou: baixa os itens de novo
         conn.execute("""UPDATE compras SET itens_ok=false, arquivos_ok=false,
-                        julgamento_ok=false, valor_edital_ok=false WHERE id = ANY(%s)""", (alteradas,))
+                        julgamento_ok=false, valor_edital_ok=false, subitens_ok=false WHERE id = ANY(%s)""", (alteradas,))
     conn.commit()
     return novas, alteradas
 
