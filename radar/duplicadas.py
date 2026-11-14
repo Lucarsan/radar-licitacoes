@@ -8,7 +8,8 @@ Cada uma tem um número de controle próprio no PNCP, então o radar via duas. A
 
 Mesma licitação = mesmo CNPJ do órgão, mesmo valor estimado (sigiloso: mesmo nº de itens) e
   (mesmo número de processo, ignorando pontos/barras/espaços — o prazo pode ter mudado na republicação)
-  ou (mesmo link da plataforma e mesmo prazo de proposta).
+  ou (mesmo link da plataforma e mesmo prazo de proposta)
+  ou (mesmo número da licitação na mesma modalidade e mesmo prazo de proposta).
 """
 import re
 
@@ -25,6 +26,13 @@ def _link(u):
     return u if len(re.sub(r"^https?://[^/]+", "", u)) > 8 else ""
 
 
+def _numero(numero, ano):
+    m = re.match(r"^\D*0*(\d{1,15})(?:\s*/\s*(\d{4}))?\D*$", (numero or "").strip())
+    if not m or (m.group(2) and ano and int(m.group(2)) != int(ano)):
+        return None
+    return (int(m.group(1)), int(ano or m.group(2) or 0))
+
+
 def _chaves(r):
     cid, cnpj, proc, link, enc, valor = r[:6]
     v = round(float(valor or 0), 2)
@@ -35,6 +43,11 @@ def _chaves(r):
         # mesmo processo não depende do prazo: o órgão costuma republicar corrigindo o texto e mudando o
         # horário (Crato, agenda permanente: 13:30 e depois 14:00, mesmo processo e mesmo valor)
         out.append(base[:1] + base[2:] + ("p", _proc(proc)))
+    num = _numero(r[12], r[13])
+    if num:
+        # mesmo número de pregão/dispensa: a Prefeitura de Fortaleza publica pelo sistema dela ("114/2026", processo
+        # "114/2026") e pelo Compras.gov.br ("114", processo "P284355/2026")
+        out.append(base + ("n", r[14], num))
     if _link(link):
         out.append(base + ("l", _link(link)))
     return out
@@ -48,7 +61,7 @@ def marcar(conn):
                EXISTS (SELECT 1 FROM participacao p WHERE p.compra_id=c.id) part,
                c.link_origem ILIKE '%%cnetmobile%%' OR c.plataforma = 'Compras.gov.br' gov,
                (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id=c.id) n_itens,
-               c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido
+               c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido, c.numero, c.ano, c.modalidade_id
         FROM compras c WHERE c.encerramento > %s AND c.encerramento IS NOT NULL""", (db.agora(),)).fetchall()
     # união das licitações que compartilham alguma chave
     pai = {r[0]: r[0] for r in rows}
