@@ -98,9 +98,22 @@ _PADROES = [
 _RES = [(t, re.compile(p), w) for t, p, w in _PADROES]
 
 
-def _ocr(dados, paginas=OCR_PAGINAS, psm="3"):
+def _limpar_imagem(caminho):
+    """Tira o fundo cinza (retícula) das faixas sombreadas das tabelas escaneadas ("LOTE 01 - ...", "VALOR GLOBAL DO
+    LOTE"), que o tesseract lê como lixo: desfoca um pouco e passa para preto e branco. Sem o Pillow, não mexe."""
+    try:
+        from PIL import Image, ImageFilter
+        im = Image.open(caminho).convert("L").filter(ImageFilter.GaussianBlur(1.0))
+        im.point(lambda v: 0 if v < 140 else 255).save(caminho)
+    except Exception:
+        pass
+
+
+def _ocr(dados, paginas=OCR_PAGINAS, psm="3", limpar=False):
     """Texto das primeiras páginas de um PDF escaneado (imagem), via pdftoppm + tesseract em português.
-    psm 6 lê melhor as tabelas (linha a linha)."""
+    psm 6 lê melhor as tabelas (linha a linha). `limpar` tira o fundo cinza das faixas sombreadas antes de ler.
+    As páginas são lidas em paralelo (um tesseract por núcleo)."""
+    from concurrent.futures import ThreadPoolExecutor
     with tempfile.TemporaryDirectory() as d:
         pdf = os.path.join(d, "e.pdf")
         with open(pdf, "wb") as f:
@@ -110,15 +123,21 @@ def _ocr(dados, paginas=OCR_PAGINAS, psm="3"):
                            check=True, timeout=180, capture_output=True)
         except Exception:
             return ""
-        partes = []
-        for img in sorted(x for x in os.listdir(d) if x.endswith(".png")):
+
+        def ler(img):
+            caminho = os.path.join(d, img)
+            if limpar:
+                _limpar_imagem(caminho)
             try:
-                r = subprocess.run(["tesseract", os.path.join(d, img), "-", "-l", "por", "--psm", psm],
-                                   timeout=120, capture_output=True, text=True)
-                partes.append(r.stdout or "")
+                r = subprocess.run(["tesseract", caminho, "-", "-l", "por", "--psm", psm],
+                                   timeout=120, capture_output=True, text=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+                return r.stdout or ""
             except Exception:
-                continue
-        return "\n".join(partes)
+                return ""
+
+        imagens = sorted(x for x in os.listdir(d) if x.endswith(".png"))
+        with ThreadPoolExecutor(max(1, min(4, os.cpu_count() or 1))) as ex:
+            return "\n".join(ex.map(ler, imagens))
 
 
 def ler_pdf(dados):
@@ -410,10 +429,12 @@ def _nome_lote(texto, n):
     """Nome do lote n quando aparece legível ("LOTE 01 - KIT MATERIAL ESCOLAR" ou "01 - Kit de material escolar R$ ...")."""
     for l in texto.split("\n"):
         t = norm(l)
-        m = (re.match(rf"^\W*(?:LOTE|GRUPO)\s*(?:N\s*)?0*{n}\s*[-–—:.]\s*([A-Z][A-Z ,/()]+)", t)
+        # até ~10 caracteres de lixo antes (borda da faixa sombreada lida pelo OCR: "CO TT LOTE 03 - ...")
+        m = (re.match(rf"^.{{0,10}}?\b(?:LOTE|GRUPO)\s*(?:N\s*)?0*{n}\s*[-–—:.]\s*([A-Z][A-Z ,/():]+)", t)
              or re.match(rf"^\W*0*{n}\s*[-–—]\s*([A-Z][A-Z ,/()]+?)\s+R\s?\$", t))
         if m:
-            nome = re.sub(r"\s+", " ", m.group(1)).strip(" ,-")
+            nome = re.sub(r"\s+", " ", m.group(1)).strip(" ,-:")
+            nome = re.sub(r"(?:\s+\S{1,2})+$", "", nome)   # sobras do OCR no fim ("... EVENTOS O")
             palavras = [w for w in nome.split() if len(w) >= 3 and re.search(r"[AEIOU]", w)]
             if len(nome) >= 4 and len(palavras) >= 1 and sum(c.isalpha() or c == " " for c in nome) >= 0.9 * len(nome):
                 return nome[:60].capitalize()
@@ -731,7 +752,7 @@ def _n_paginas(dados):
         return 0
 
 
-OCR_TABELAS_MAX = 40   # páginas lidas por OCR quando os lotes estão numa tabela escaneada
+OCR_TABELAS_MAX = 90   # páginas lidas por OCR quando os lotes estão numa tabela escaneada (a do TR pode ir longe)
 
 
 def _compor(texto, numeros, itens, valores, descs=None):
@@ -789,11 +810,16 @@ def composicao_arquivos(arquivos, numeros, itens, valores, texto_criterio=None, 
             g, nota = _compor(texto, numeros, itens, valores, descs)
             if g:
                 return g, nome, nota
-            if ocr_disponivel() and _imagem_de_pagina_inteira(pdf) and time.time() - inicio < prazo_s:
-                g, nota = _compor(_ocr(pdf, min(_n_paginas(pdf) or OCR_TABELAS_MAX, OCR_TABELAS_MAX), psm="6"),
-                                  numeros, itens, valores, descs)
-                if g:
-                    return g, nome, nota
+            if ocr_disponivel() and _imagem_de_pagina_inteira(pdf):
+                pags = min(_n_paginas(pdf) or OCR_TABELAS_MAX, OCR_TABELAS_MAX)
+                # primeiro sem o fundo cinza das faixas sombreadas (onde ficam "LOTE 01 - ..." e o valor de cada
+                # lote); se não sair, a leitura crua, que às vezes pega melhor as linhas dos itens
+                for limpar in (True, False):
+                    if time.time() - inicio >= prazo_s:
+                        break
+                    g, nota = _compor(_ocr(pdf, pags, psm="6", limpar=limpar), numeros, itens, valores, descs)
+                    if g:
+                        return g, nome, nota
     return None, None, None
 
 
