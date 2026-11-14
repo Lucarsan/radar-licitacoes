@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% from "_itens.html" import tabela %}
 {% import "_grupos.html" as gr %}
-{% block title %}{{ c.municipio }} · {{ c.orgao }}{% if lendo_valor %}<script>setTimeout(function(){ location.reload(); }, 8000);</script>{% endif %}
+{% block title %}{{ c.municipio }} · {{ c.orgao }}
 {% endblock %}
-{% block topo %}<a class="voltar js-voltar" href="/">← Voltar</a>{% if lendo_valor %}<script>setTimeout(function(){ location.reload(); }, 8000);</script>{% endif %}
+{% block topo %}<a class="voltar js-voltar" href="/">← Voltar</a>
 {% endblock %}
 {% block body %}
 <div class="spread">
