@@ -13,7 +13,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, julgamento, match, oportunidade, pncp, portal_ce, servicos, tabelas
+from . import db, documentos, duplicadas, julgamento, match, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 
 AQUI = Path(__file__).resolve().parent
@@ -94,6 +94,11 @@ def _preparar():
     if os.environ.get("DATABASE_URL"):
         c = db.conectar()
         db.preparar(c)
+        try:
+            duplicadas.marcar(c)
+        except Exception as ex:  # noqa: BLE001
+            c.rollback()
+            print("duplicadas falhou:", ex, flush=True)
         c.close()
         _em_segundo_plano("Recalcular margens", _recalcular)
     # diagnóstico no log: este servidor alcança o portal de compras do Estado?
@@ -164,7 +169,7 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
         LEFT JOIN matches m ON m.compra_id=c.id
         LEFT JOIN compra_itens ci ON ci.compra_id=m.compra_id AND ci.numero=m.item_numero
         LEFT JOIN acompanhamento a ON a.compra_id=c.id
-        WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.modalidade_id = ANY(%(mods)s)
+        WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
           AND (%(srp)s = '' OR (%(srp)s = 'sim' AND c.srp) OR (%(srp)s = 'nao' AND NOT coalesce(c.srp, false)))
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
         GROUP BY c.id, a.fase
@@ -244,9 +249,10 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
                (SELECT left(string_agg(ci.descricao, ' | ' ORDER BY ci.numero), 4000) FROM compra_itens ci
                 WHERE ci.compra_id = c.id) itens,
                c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
-               c.plataforma, c.cnpj, c.ano, c.seq, c.valor_estimado, c.srp, a.fase
+               c.plataforma, c.cnpj, c.ano, c.seq, c.valor_estimado, c.srp, a.fase,
+               c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
-        WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.modalidade_id = ANY(%(mods)s)
+        WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)""",
         dict(agora=agora, mods=mods, q=q, ql=f"%{q}%")).fetchall()
     dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
@@ -261,7 +267,10 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
         if not cs or (alvo and not alvo & set(cs)):
             continue
         o = dict(zip(["id", "objeto", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento",
-                      "link", "plataforma", "cnpj", "ano", "seq", "valor", "srp", "fase"], (r[0], r[2]) + tuple(r[4:])))
+                      "link", "plataforma", "cnpj", "ano", "seq", "valor", "srp", "fase", "valor_edital", "valor_edital_tipo",
+                      "valor_edital_meses"], (r[0], r[2]) + tuple(r[4:])))
+        o["valor_pncp"] = o["valor"]
+        o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
         o["km"] = dist.get(o["ibge"])
         if raio_km and o["km"] is not None and o["km"] > raio_km:
             continue
@@ -312,13 +321,16 @@ def servicos_lista(req: Request, q: str = "", raio: str = "", tipo: str = "", or
 # ------------------------------------------------------------------ licitação
 def _compra(conn, cid):
     r = conn.execute("""SELECT id, orgao, unidade, municipio, ibge, modalidade, disputa, encerramento, abertura, link_origem,
-                        plataforma, cnpj, ano, seq, objeto, valor_estimado, srp, numero, situacao, descartada, processo, modalidade_id
+                        plataforma, cnpj, ano, seq, objeto, valor_estimado, srp, numero, situacao, descartada, processo, modalidade_id,
+                        valor_edital, valor_edital_tipo, valor_edital_meses, valor_edital_trecho, valor_edital_fonte,
+                        valor_edital_ok, duplicata_de
                         FROM compras WHERE id=%s""", (cid,)).fetchone()
     if not r:
         raise HTTPException(404, "Licitação não encontrada")
     return dict(zip(["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura",
                      "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
-                     "descartada", "processo", "modalidade_id"], r))
+                     "descartada", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
+                     "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de"], r))
 
 
 def _itens_casados(conn, cid):
@@ -451,6 +463,8 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
             arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
         except Exception:
             arqs = []
+    if not c["valor_edital_ok"] and arqs:
+        _ler_valor_fundo(cid)
     ac = conn.execute("SELECT fase, notas, checklist, valor_proposta FROM acompanhamento WHERE compra_id=%s", (cid,)).fetchone()
     prazos = conn.execute("SELECT id, titulo, quando, feito FROM prazos WHERE compra_id=%s ORDER BY quando", (cid,)).fetchall()
     temas = ["geral"] + [f"item:{m['cat']}" for m in casados.values()] + [f"orgao:{c['orgao']}"]
@@ -488,7 +502,41 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   anexo_msg=req.query_params.get("anexo"),
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
-                  portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid))
+                  portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
+                  lendo_valor=cid in VALOR_LENDO)
+
+
+VALOR_LENDO = set()
+
+
+def _ler_valor_fundo(cid):
+    """Lê o valor total no edital/TR sem segurar a página (o robô também lê, mas pode demorar uma rodada)."""
+    if cid in VALOR_LENDO:
+        return
+    VALOR_LENDO.add(cid)
+
+    def fn():
+        c = db.conectar()
+        try:
+            c = valor_edital.ler(c, cid) or c
+        except Exception as ex:  # noqa: BLE001
+            print("valor do edital falhou", cid, ex, flush=True)
+        finally:
+            VALOR_LENDO.discard(cid)
+            try:
+                c.close()
+            except Exception:
+                pass
+
+    threading.Thread(target=fn, daemon=True).start()
+
+
+@app.post("/compra/{cid:path}/valor-edital")
+def valor_edital_reler(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    conn.execute("UPDATE compras SET valor_edital_ok=false WHERE id=%s", (cid,))
+    conn.commit()
+    _ler_valor_fundo(cid)
+    return RedirectResponse(f"/compra/{cid}#valor", status_code=303)
 
 
 def _garantir_acompanhamento(conn, c, extra=()):
@@ -773,7 +821,8 @@ def acompanhamento(req: Request, aba: str = "andamento", id: str = "", u=Depends
     rows = conn.execute("""
         SELECT a.compra_id, a.fase, a.checklist, a.valor_proposta, a.notas, a.atualizado,
                c.municipio, c.orgao, c.unidade, c.modalidade, c.encerramento, c.abertura, c.link_origem, c.plataforma,
-               c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.numero,
+               c.cnpj, c.ano, c.seq, c.objeto,
+               CASE WHEN c.valor_edital_tipo = 'meses' THEN c.valor_edital ELSE c.valor_estimado END, c.numero,
                (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part
         FROM acompanhamento a JOIN compras c ON c.id=a.compra_id""").fetchall()
     cols = ["id", "fase", "checklist", "valor", "notas", "atualizado", "municipio", "orgao", "unidade", "modalidade",

@@ -12,6 +12,7 @@
   {% if lucro %}<div style="text-align:right"><div class="lucro">{{ brl(lucro, 0) }}</div><div class="tiny muted">{{ 'lucro dos grupos que se pagam' if a.composicao else 'lucro no preço histórico' }} · custo final {{ brl(custo, 0) }}</div></div>{% endif %}
 </div>
 
+{% if c.duplicata_de %}<div class="panel small" style="border-left:3px solid var(--warn)"><b>Publicação repetida no PNCP.</b> O órgão publicou esta mesma licitação duas vezes (mesmo processo, prazo e valor). O radar mostra só a outra: <a href="/compra/{{ c.duplicata_de }}">abrir a principal</a>.</div>{% endif %}
 <div class="row small">
   {{ gr.selo(a) }}
   <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
@@ -34,6 +35,20 @@
 <section class="panel">
   <h3>Objeto</h3>
   <div>{{ c.objeto }}</div>
+  <h3 style="margin-top:6px" id="valor">Valor estimado</h3>
+  {% if c.valor_edital_tipo == 'meses' %}
+    <div><b class="lucro">{{ brl(c.valor_edital) }}</b> <span class="small">para {{ c.valor_edital_meses }} meses, lido no edital</span></div>
+    <div class="small"><span class="badge b-warn">O PNCP mostra só um mês</span> {{ brl(c.valor) }} no PNCP × {{ c.valor_edital_meses }} meses = {{ brl(c.valor_edital) }}.</div>
+  {% elif c.valor_edital_tipo == 'diferente' %}
+    <div><b class="lucro">{{ brl(c.valor) if c.valor else '—' }}</b> <span class="small muted">no PNCP</span></div>
+    <div class="small"><span class="badge b-warn">Conferir</span> o edital fala em <b>{{ brl(c.valor_edital) }}</b>, que não fecha com o PNCP.</div>
+  {% else %}
+    <div><b class="lucro">{{ brl(c.valor) if c.valor else '—' }}</b> <span class="small muted">no PNCP{% if c.valor_edital_tipo == 'igual' %}; o edital confirma{% endif %}</span></div>
+  {% endif %}
+  {% if c.valor_edital_trecho %}<div class="tiny muted">Trecho: “…{{ c.valor_edital_trecho }}…” ({{ c.valor_edital_fonte }})</div>
+  {% elif lendo_valor or (not c.valor_edital_ok and arqs) %}<div class="tiny muted">Lendo o valor no edital/TR… recarregue a página em alguns segundos.</div>
+  {% elif c.valor_edital_ok and c.valor_edital_fonte %}<div class="tiny muted">Edital: {{ c.valor_edital_fonte }}.</div>{% endif %}
+  {% if c.valor_edital_ok and arqs %}<form class="inline" method="post" action="/compra/{{ c.id }}/valor-edital"><button class="link tiny">Ler o valor no edital de novo</button></form>{% endif %}
   <h3 style="margin-top:6px" id="arquivos">Arquivos do edital</h3>
   {% for a in arqs %}
     <div><a href="{{ a[3] }}" target="_blank" rel="noopener">{{ a[1] }}</a> <span class="muted small">· {{ a[2] }}</span></div>

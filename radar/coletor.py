@@ -12,7 +12,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, julgamento, match, oportunidade, pncp, portal_ce, servicos, telegram
+from . import db, duplicadas, julgamento, match, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -50,7 +50,7 @@ def gravar_compras(conn, lista):
             alteradas.append(cid)
     if alteradas:  # edital mudou: baixa os itens de novo
         conn.execute("""UPDATE compras SET itens_ok=false, arquivos_ok=false,
-                        julgamento_ok=false WHERE id = ANY(%s)""", (alteradas,))
+                        julgamento_ok=false, valor_edital_ok=false WHERE id = ANY(%s)""", (alteradas,))
     conn.commit()
     return novas, alteradas
 
@@ -120,7 +120,7 @@ def oportunidades(conn, cfg, so_nao_notificadas=False):
         SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
                c.plataforma, c.cnpj, c.ano, c.seq, c.julgamento_ok
         FROM compras c
-        WHERE c.encerramento > %(agora)s AND NOT c.descartada {"AND NOT c.notificado" if so_nao_notificadas else ""}
+        WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.duplicata_de IS NULL {"AND NOT c.notificado" if so_nao_notificadas else ""}
           AND c.modalidade_id = ANY(%(mods)s) AND EXISTS (SELECT 1 FROM matches m WHERE m.compra_id = c.id)""",
         dict(agora=agora, mods=cfg.get("modalidades") or [8, 6, 7])).fetchall()
     cand = []
@@ -288,6 +288,11 @@ def rodar():
             lista = []
         novas, alteradas = gravar_compras(conn, lista)
         n_itens = baixar_itens(conn)
+        try:
+            print("duplicadas escondidas:", duplicadas.marcar(conn))
+        except Exception as ex:
+            conn.rollback()
+            print("duplicadas falhou:", ex)
         try:  # referências com as regras atuais (rápido: só recalcula as medianas do histórico já gravado)
             from . import precos
             precos.recalcular_refs(conn)
@@ -303,6 +308,11 @@ def rodar():
             conn.rollback()
             print("portal CE falhou:", ex)
         n_julg = julgamento.classificar_pendentes(conn)
+        try:  # valor total escrito no edital/TR (serviço contínuo: o PNCP às vezes tem só o valor mensal)
+            conn = julgamento._viva(conn)
+            print("valor do edital lido em", valor_edital.ler_pendentes(conn), "licitações")
+        except Exception as ex:
+            print("valor do edital falhou:", ex)
         # a leitura dos editais pode ter levado minutos com esta conexão parada: abre outra para o resto da rodada
         try:
             conn.close()

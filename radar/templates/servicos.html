@@ -89,7 +89,9 @@
       <td>{% for c in o.categorias[:2] %}<span class="badge b-serv">{{ c }}</span> {% endfor %}{% if o.categorias|length > 2 %}<span class="tiny muted">+{{ o.categorias|length - 2 }}</span>{% endif %}
         {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}</td>
       <td class="small">{{ o.plataforma or '—' }}</td>
-      <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span></td>
+      <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span>
+        {% if o.valor_edital_tipo == 'meses' %}<div class="tiny muted" title="O PNCP tem só o valor de um mês ({{ brl(o.valor_pncp) }}); o total de {{ o.valor_edital_meses }} meses foi lido no edital/TR">edital · {{ o.valor_edital_meses }} meses<br>PNCP: {{ brl(o.valor_pncp, 0) }}/mês</div>
+        {% elif o.valor_edital_tipo == 'diferente' %}<div class="tiny" style="color:var(--warn)" title="O edital/TR fala em outro valor total. Confira na página da licitação.">edital: {{ brl(o.valor_edital, 0) }}?</div>{% endif %}</td>
       <td class="nowrap acoes-linha">
         <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
         <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
@@ -104,5 +106,5 @@
 {% else %}
 <div class="panel muted">Nenhuma licitação de serviço aberta com esses filtros. Tente mais categorias ou "CE todo".</div>
 {% endif %}
-<p class="tiny muted">O radar reconhece a categoria pelo objeto e pela descrição dos itens no PNCP. Sem catálogo, não há conta de margem: o valor é o estimado pelo órgão.</p>
+<p class="tiny muted">O radar reconhece a categoria pelo objeto e pela descrição dos itens no PNCP. Sem catálogo, não há conta de margem: o valor é o estimado pelo órgão. Quando o PNCP traz só o valor de um mês (serviço contínuo), o radar mostra o total lido no edital/TR.</p>
 {% endblock %}

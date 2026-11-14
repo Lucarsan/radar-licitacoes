@@ -25,6 +25,16 @@ MIGRACOES = [
     "ALTER TABLE matches ADD COLUMN IF NOT EXISTS ref_fonte text",
     "ALTER TABLE matches ADD COLUMN IF NOT EXISTS ref_n int",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS processo text",
+    # valor total lido no edital/TR (o PNCP às vezes tem só o valor de um mês em serviço contínuo)
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_edital numeric",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_edital_tipo text",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_edital_meses int",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_edital_trecho text",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_edital_fonte text",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_edital_ok boolean NOT NULL DEFAULT false",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_edital_em timestamptz",
+    # licitação publicada duas vezes no PNCP: aponta para a principal (só a principal aparece nas listas)
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS duplicata_de text",
     # tipo de disputa: item, grupo (lote) ou global; e a que grupo cada item pertence
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento text",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS julgamento_fonte text",

@@ -1,0 +1,89 @@
+"""Licitações publicadas duas vezes no PNCP.
+
+Acontece de dois jeitos:
+  - o órgão publica de novo por engano (Caucaia: 196/2026 e 197/2026, mesmo processo, mesmo link, mesmos itens);
+  - o Estado lança pelo sistema dele e também pelo Compras.gov.br (mesmo processo, um com pontos e outro sem).
+Cada uma tem um número de controle próprio no PNCP, então o radar via duas. Aqui elas são agrupadas e só uma
+(a principal) aparece nas listas e nos alertas; as outras ficam com `duplicata_de` apontando para a principal.
+
+Mesma licitação = mesmo CNPJ do órgão, mesmo prazo de proposta, mesmo valor estimado (sigiloso: mesmo nº de itens) e
+  (mesmo número de processo, ignorando pontos/barras/espaços) ou (mesmo link da plataforma).
+"""
+import re
+
+from . import db
+
+
+def _proc(p):
+    return re.sub(r"[^0-9A-Z]", "", (p or "").upper())
+
+
+def _link(u):
+    u = (u or "").strip().rstrip("/")
+    # link genérico (só o domínio ou a página inicial do portal) não identifica a licitação
+    return u if len(re.sub(r"^https?://[^/]+", "", u)) > 8 else ""
+
+
+def _chaves(r):
+    cid, cnpj, proc, link, enc, valor = r[:6]
+    v = round(float(valor or 0), 2)
+    # orçamento sigiloso (valor 0): o valor não diferencia; exige também o mesmo número de itens
+    base = (cnpj, enc, v) if v else (cnpj, enc, 0, "itens", r[9] or 0)
+    out = []
+    if _proc(proc) and len(_proc(proc)) >= 5:
+        out.append(base + ("p", _proc(proc)))
+    if _link(link):
+        out.append(base + ("l", _link(link)))
+    return out
+
+
+def marcar(conn):
+    """Recalcula as duplicatas das licitações abertas. Devolve quantas ficaram escondidas."""
+    rows = conn.execute("""
+        SELECT c.id, c.cnpj, c.processo, c.link_origem, c.encerramento, c.valor_estimado,
+               EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id) acomp,
+               EXISTS (SELECT 1 FROM participacao p WHERE p.compra_id=c.id) part,
+               c.link_origem ILIKE '%%cnetmobile%%' OR c.plataforma = 'Compras.gov.br' gov,
+               (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id=c.id) n_itens,
+               c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido
+        FROM compras c WHERE c.encerramento > %s AND c.encerramento IS NOT NULL""", (db.agora(),)).fetchall()
+    # união das licitações que compartilham alguma chave
+    pai = {r[0]: r[0] for r in rows}
+
+    def raiz(x):
+        while pai[x] != x:
+            pai[x] = pai[pai[x]]
+            x = pai[x]
+        return x
+
+    dono = {}
+    for r in rows:
+        for k in _chaves(r):
+            if k in dono:
+                pai[raiz(r[0])] = raiz(dono[k])
+            else:
+                dono[k] = r[0]
+    grupos = {}
+    for r in rows:
+        grupos.setdefault(raiz(r[0]), []).append(r)
+    marcas = {}
+    for g in grupos.values():
+        if len(g) == 1:
+            marcas[g[0][0]] = None
+            continue
+        # principal: a que você já acompanha ou cotou; depois a do Compras.gov.br (onde roda a disputa),
+        # a com mais itens, a com valor do edital lido e a publicada por último (costuma ser a corrigida)
+        g.sort(key=lambda r: (r[6], r[7], bool(r[8]), r[9] or 0, r[11], r[10] or db.agora()), reverse=True)
+        marcas[g[0][0]] = None
+        for r in g[1:]:
+            marcas[r[0]] = g[0][0]
+    conn.execute("CREATE TEMP TABLE IF NOT EXISTS _dup (id text, de text) ON COMMIT DROP")
+    with conn.cursor() as cur:
+        cur.executemany("INSERT INTO _dup VALUES (%s,%s)", list(marcas.items()))
+    conn.execute("""UPDATE compras c SET duplicata_de = d.de FROM _dup d
+                    WHERE c.id = d.id AND c.duplicata_de IS DISTINCT FROM d.de""")
+    # alerta já mandado por uma cópia vale para a principal (não avisa duas vezes no Telegram)
+    conn.execute("""UPDATE compras p SET notificado = true FROM compras d
+                    WHERE d.duplicata_de = p.id AND d.notificado AND NOT p.notificado""")
+    conn.commit()
+    return sum(1 for v in marcas.values() if v)
