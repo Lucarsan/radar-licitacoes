@@ -1,8 +1,10 @@
 {% extends "base.html" %}
 {% from "_itens.html" import tabela %}
 {% import "_grupos.html" as gr %}
-{% block title %}{{ c.municipio }} · {{ c.orgao }}{% endblock %}
-{% block topo %}<a class="voltar js-voltar" href="/">← Voltar</a>{% endblock %}
+{% block title %}{{ c.municipio }} · {{ c.orgao }}{% if lendo_valor %}<script>setTimeout(function(){ location.reload(); }, 8000);</script>{% endif %}
+{% endblock %}
+{% block topo %}<a class="voltar js-voltar" href="/">← Voltar</a>{% if lendo_valor %}<script>setTimeout(function(){ location.reload(); }, 8000);</script>{% endif %}
+{% endblock %}
 {% block body %}
 <div class="spread">
   <div>
@@ -46,7 +48,7 @@
     <div><b class="lucro">{{ brl(c.valor) if c.valor else '—' }}</b> <span class="small muted">no PNCP{% if c.valor_edital_tipo == 'igual' %}; o edital confirma{% endif %}</span></div>
   {% endif %}
   {% if c.valor_edital_trecho %}<div class="tiny muted">Trecho: “…{{ c.valor_edital_trecho }}…” ({{ c.valor_edital_fonte }})</div>
-  {% elif lendo_valor or (not c.valor_edital_ok and arqs) %}<div class="tiny muted">Lendo o valor no edital/TR… recarregue a página em alguns segundos.</div>
+  {% elif lendo_valor or (not c.valor_edital_ok and arqs) %}<div class="tiny muted">Lendo o edital/TR (valor{{ ' e lista de itens' if lendo_subitens }})… em editais grandes leva até 1 minuto; a página se atualiza sozinha.</div>
   {% elif c.valor_edital_ok and c.valor_edital_fonte %}<div class="tiny muted">Edital: {{ c.valor_edital_fonte }}.</div>{% endif %}
   {% if c.valor_edital_ok and arqs %}<form class="inline" method="post" action="/compra/{{ c.id }}/valor-edital"><button class="link tiny">Ler o valor no edital de novo</button></form>{% endif %}
   <h3 style="margin-top:6px" id="arquivos">Arquivos do edital</h3>
@@ -145,7 +147,7 @@
     </tbody></table></div>
 </section>
 {% elif lendo_subitens %}
-<section class="panel small muted" id="subitens">O PNCP tem {{ 'um item só' if itens|length == 1 else 'poucos itens' }}; procurando no edital/TR a lista de produtos e quantidades… recarregue em alguns segundos.</section>
+<section class="panel small muted" id="subitens">O PNCP tem {{ 'um item só' if itens|length == 1 else 'poucos itens' }}; procurando no edital/TR a lista de produtos e quantidades… a página se atualiza sozinha.</section>
 {% endif %}
 
 {% if not a.composicao or a.soltos %}
@@ -293,4 +295,5 @@
 function copiar(b){const t=b.dataset.t;const ok=()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar mensagem',1500)};
   if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok).catch(()=>{});}else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok();}}
 </script>
+{% if lendo_valor %}<script>setTimeout(function(){ location.reload(); }, 8000);</script>{% endif %}
 {% endblock %}
