@@ -91,6 +91,14 @@ def _recalcular():
         c.close()
 
 
+
+# Valor da licitação para as listas. O PNCP às vezes manda o valor total zerado e o preço de cada item preenchido
+# (ex.: persianas do órgão 00394429000100, 002972/2026): aí o valor é a soma dos itens. A coluna valor_estimado fica
+# como veio (0 = sigiloso para as duplicatas).
+VALOR_SQL = """CASE WHEN coalesce(c.valor_estimado, 0) = 0 THEN coalesce((SELECT nullif(sum(coalesce(nullif(x.valor_total, 0),
+                    x.quantidade * x.valor_unit_est)), 0) FROM compra_itens x WHERE x.compra_id = c.id), c.valor_estimado)
+               ELSE c.valor_estimado END"""
+
 @app.on_event("startup")
 def _preparar():
     if os.environ.get("DATABASE_URL"):
@@ -160,7 +168,7 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
     cond = f"m.margem_ref >= %(mm)s {conf}" if itens == "margem" else f"m.catalogo_id IS NOT NULL {conf}"
     rows = conn.execute(f"""
         SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.abertura,
-               c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.srp,
+               c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, {VALOR_SQL} valor_estimado, c.srp,
                coalesce(sum(m.lucro_ref) FILTER (WHERE m.margem_ref >= %(mm)s {conf}), 0) lucro,
                coalesce(sum(m.custo_final * ci.quantidade) FILTER (WHERE m.margem_ref >= %(mm)s {conf}), 0) custo,
                count(m.*) FILTER (WHERE m.margem_ref >= %(mm)s {conf}) n_bons,
@@ -251,7 +259,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
                (SELECT left(string_agg(ci.descricao, ' | ' ORDER BY ci.numero), 4000) FROM compra_itens ci
                 WHERE ci.compra_id = c.id) itens,
                c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
-               c.plataforma, c.cnpj, c.ano, c.seq, c.valor_estimado, c.srp, a.fase,
+               c.plataforma, c.cnpj, c.ano, c.seq, """ + VALOR_SQL + """ valor_estimado, c.srp, a.fase,
                c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
         WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
@@ -898,7 +906,7 @@ def acompanhamento(req: Request, aba: str = "andamento", id: str = "", u=Depends
         SELECT a.compra_id, a.fase, a.checklist, a.valor_proposta, a.notas, a.atualizado,
                c.municipio, c.orgao, c.unidade, c.modalidade, c.encerramento, c.abertura, c.link_origem, c.plataforma,
                c.cnpj, c.ano, c.seq, c.objeto,
-               CASE WHEN c.valor_edital_tipo = 'meses' THEN c.valor_edital ELSE c.valor_estimado END, c.numero,
+               CASE WHEN c.valor_edital_tipo = 'meses' THEN c.valor_edital ELSE """ + VALOR_SQL + """ END, c.numero,
                (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part
         FROM acompanhamento a JOIN compras c ON c.id=a.compra_id""").fetchall()
     cols = ["id", "fase", "checklist", "valor", "notas", "atualizado", "municipio", "orgao", "unidade", "modalidade",
