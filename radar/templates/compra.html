@@ -126,7 +126,7 @@
     {% if itens|length == 1 %}<b>O lance é um preço só para tudo:</b> para entrar, precisa cotar e entregar os {{ subs.n }} itens.{% endif %}
     {% if c.srp %} Registro de preços: as quantidades são o máximo que o órgão pode pedir.{% endif %}</div>
   {% if subs.n_custo %}<div class="small" style="margin:4px 0">Você tem custo de {{ subs.n_custo }} de {{ subs.n }} itens (catálogo): <b>{{ brl(subs.custo_total, 0) }}</b> nas quantidades máximas. Os outros precisam de orçamento.</div>
-  {% else %}<div class="small muted" style="margin:4px 0">Nenhum destes itens está no catálogo: peça orçamento da lista inteira a uma gráfica.</div>{% endif %}
+  {% else %}<div class="small muted" style="margin:4px 0">Nenhum destes itens está no catálogo: peça orçamento da lista inteira aos fornecedores.</div>{% endif %}
   <div class="tbl"><table>
     <thead><tr><th>Item</th><th>Descrição</th><th>Unid.</th><th class="r">Quantidade</th><th class="r">Seu custo unit.</th><th class="r">Custo total</th></tr></thead>
     <tbody>

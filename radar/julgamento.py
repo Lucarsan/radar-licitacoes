@@ -137,7 +137,7 @@ def _ocr(dados, paginas=OCR_PAGINAS, psm="3", limpar=False):
 
         imagens = sorted(x for x in os.listdir(d) if x.endswith(".png"))
         with ThreadPoolExecutor(max(1, min(4, os.cpu_count() or 1))) as ex:
-            return "\n".join(ex.map(ler, imagens))
+            return "\n\f\n".join(ex.map(ler, imagens))   # \f separa as páginas (subitens tira cabeçalho/rodapé por página)
 
 
 def ler_pdf(dados):

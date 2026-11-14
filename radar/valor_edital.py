@@ -129,10 +129,16 @@ def _ordem(titulo, tipo):
     return 5
 
 
-def ler_arquivos(arquivos, pncp, max_arquivos=4, prazo_s=60, ao_ler=None):
+OCR_MAX_PAGINAS = 100   # edital escaneado: o TR com a tabela de itens costuma ficar no meio (Brejo Santo: pág. 26 de 72)
+
+
+def ler_arquivos(arquivos, pncp, max_arquivos=4, prazo_s=60, ao_ler=None, ocr=False):
     """(tipo, valor, meses, trecho, fonte). arquivos = [(titulo, tipo, url ou bytes)].
-    ao_ler(texto, nome): chamado com o texto de cada PDF lido (para ler outras coisas do mesmo download)."""
+    ao_ler(texto, nome): chamado com o texto de cada PDF lido (para ler outras coisas do mesmo download).
+    ocr: lê por OCR os PDFs escaneados (só no robô do GitHub, que tem o tesseract; leva ~1 min por edital)."""
     inicio = time.time()
+    ocr = ocr and J.ocr_disponivel()
+    por_ocr = 0
     fila = sorted([a for a in arquivos if a[2] and _ordem(a[0], a[1]) < 9], key=lambda a: _ordem(a[0], a[1]))
     melhor, lidos, escaneados = None, 0, 0
     for titulo, _, url in fila[:max_arquivos]:
@@ -146,6 +152,10 @@ def ler_arquivos(arquivos, pncp, max_arquivos=4, prazo_s=60, ao_ler=None):
             continue
         for nome, pdf in J._pdfs(dados, titulo):
             texto = _texto(pdf)
+            if J._escaneado(texto) and ocr:
+                # as páginas do OCR vêm separadas por \f (o leitor de itens usa isso para tirar cabeçalho/rodapé)
+                texto = J._ocr(pdf, OCR_MAX_PAGINAS, psm="6")
+                por_ocr += 1
             if J._escaneado(texto):
                 escaneados += 1
                 continue
@@ -165,7 +175,7 @@ def ler_arquivos(arquivos, pncp, max_arquivos=4, prazo_s=60, ao_ler=None):
     if lidos:
         return None, None, None, None, "edital lido; nenhum valor total escrito"
     if escaneados:
-        return None, None, None, None, "edital escaneado (imagem)"
+        return None, None, None, None, "edital escaneado (imagem; OCR não leu)" if por_ocr else "edital escaneado (imagem)"
     return None, None, None, None, "não lido"
 
 
@@ -201,8 +211,9 @@ def _arquivos(conn, cid, cnpj, ano, seq):
     return anex + list(arqs)
 
 
-def ler(conn, cid):
-    """Lê e grava o valor do edital de uma licitação. Devolve a conexão (pode ser nova, se o banco derrubou a antiga)."""
+def ler(conn, cid, ocr=False):
+    """Lê e grava o valor do edital de uma licitação. Devolve a conexão (pode ser nova, se o banco derrubou a antiga).
+    ocr=True (robô do GitHub): os PDFs escaneados também são lidos, por OCR."""
     from . import subitens
     r = conn.execute("SELECT cnpj, ano, seq, valor_estimado FROM compras WHERE id=%s", (cid,)).fetchone()
     if not r:
@@ -215,7 +226,7 @@ def ler(conn, cid):
     def ao_ler(texto, nome):
         # PNCP com um item genérico ("serviço gráfico", qtd 1): os produtos e quantidades estão na tabela do TR
         if n_pncp <= 5:
-            linhas = subitens.detalhamento(texto)
+            linhas = subitens.detalhamento_ocr(texto) if "\f" in texto else subitens.detalhamento(texto)
             if subitens.vale_a_pena(n_pncp, linhas) and len(linhas) > len(sub.get("linhas", [])):
                 sub.update(linhas=linhas, fonte=nome)
 
@@ -224,10 +235,10 @@ def ler(conn, cid):
     elif not arqs:
         tipo, v, n, tr, fonte = None, None, None, None, "nenhum arquivo publicado"
     else:
-        tipo, v, n, tr, fonte = ler_arquivos(arqs, r[3], ao_ler=ao_ler)
+        tipo, v, n, tr, fonte = ler_arquivos(arqs, r[3], ao_ler=ao_ler, ocr=ocr, prazo_s=240 if ocr else 60)
         if n_pncp <= 5 and not sub and tipo in ("meses", "igual"):
             # o valor saiu do 1º arquivo, mas a tabela pode estar no TR ou em outro anexo: lê os demais
-            ler_arquivos(arqs, None, ao_ler=ao_ler)
+            ler_arquivos(arqs, None, ao_ler=ao_ler, ocr=ocr)
     conn = J._viva(conn)
     if arqs is not None:
         if sub:
@@ -240,7 +251,7 @@ def ler(conn, cid):
     return conn
 
 
-def pendentes(conn, limite=400):
+def pendentes(conn, limite=400, ocr=False):
     """Licitações abertas ainda sem leitura do valor: as que deram match no catálogo e as de serviço."""
     from . import db, servicos
     rows = conn.execute("""
@@ -254,17 +265,19 @@ def pendentes(conn, limite=400):
                OR (c.valor_edital_tipo IS NULL AND coalesce(c.valor_edital_fonte, '') LIKE 'não lido%%'
                    AND c.valor_edital_em < now() - interval '6 hours')
                OR EXISTS (SELECT 1 FROM compra_anexos x WHERE x.compra_id=c.id
-                          AND x.criado_em > coalesce(c.valor_edital_em, '-infinity')))
-        ORDER BY c.encerramento LIMIT %s""", (db.agora(), limite)).fetchall()
+                          AND x.criado_em > coalesce(c.valor_edital_em, '-infinity'))
+               -- escaneado lido no painel (sem OCR): o robô lê de novo por OCR
+               OR (%s AND c.valor_edital_fonte = 'edital escaneado (imagem)'))
+        ORDER BY c.encerramento LIMIT %s""", (db.agora(), ocr, limite)).fetchall()
     conn.commit()
     return [r[0] for r in rows if r[3] or servicos.classificar(r[1], r[2])]
 
 
-def _ler_uma(cid):
+def _ler_uma(cid, ocr=False):
     from . import db
     c = db.conectar()
     try:
-        c = ler(c, cid) or c
+        c = ler(c, cid, ocr=ocr) or c
         return 1
     except Exception as ex:
         print("valor do edital falhou", cid, ex)
@@ -287,12 +300,13 @@ def ler_pendentes(conn, prazo_s=180, paralelo=4):
     """Lê as pendentes (as que fecham antes primeiro), 4 por vez, até o prazo. O resto fica para a próxima rodada."""
     from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
     inicio, n = time.time(), 0
-    fila = pendentes(conn)
+    ocr = J.ocr_disponivel()
+    fila = pendentes(conn, ocr=ocr)
     with ThreadPoolExecutor(paralelo) as ex:
         rodando = set()
         while fila or rodando:
             while fila and len(rodando) < paralelo and time.time() - inicio < prazo_s:
-                rodando.add(ex.submit(_ler_uma, fila.pop(0)))
+                rodando.add(ex.submit(_ler_uma, fila.pop(0), ocr))
             if not rodando:
                 break
             feitos, rodando = wait(rodando, return_when=FIRST_COMPLETED)

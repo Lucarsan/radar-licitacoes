@@ -117,3 +117,136 @@ def gravar(conn, cid, linhas, fonte):
     for n, desc, un, q in linhas:
         conn.execute("INSERT INTO compra_subitens (compra_id, numero, descricao, unidade, quantidade, fonte) "
                      "VALUES (%s,%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING", (cid, n, desc[:1500], un, q, fonte[:200]))
+
+
+# ------------------------------------------------------------------ tabela escaneada (texto vindo do OCR)
+# No OCR de uma tabela, a descrição de cada item ocupa várias linhas e o número, a unidade e a quantidade saem numa
+# linha só, no meio dela (a célula é centralizada na vertical):
+#     Decoração de 07 Palmeiras,
+#     2 | com 100 leds cada, parado, SERVIÇO 1 R$C) R$)
+#     fêmea, na cor branco frio,
+# O OCR também perde números de item. Por isso a âncora de cada item é a linha com unidade + quantidade (+ preço em
+# branco "R$ ( )" ou preenchido); o texto entre duas âncoras é dividido onde uma frase termina com ponto e a
+# seguinte começa com maiúscula, o mais perto do meio da célula.
+_ANCORA = re.compile(r"(?:^|[\s|(\[])(" + UNIDADES + r")\s*[)\]|:.]*\s*\|?\s*(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,3}))?"
+                     r"\s*(?:\|?\s*R\s*\$.*)?\s*\|?\s*$", re.I)
+_NUM_ITEM = re.compile(r"^(\d{1,3})\s*[|\[\]I]?\s*(?=\S)")
+_ROTULO = re.compile(r"^\W*[A-ZÀ-Ú][a-zà-ú]+(?:\s\w+)?\s*:")
+_CAB_TABELA = re.compile(r"\bITEM\b|ESPECIFICA|DESCRI[CÇ]", re.I)
+_PALAVRA = re.compile(r"(?<![A-Za-zÀ-ú])[a-zà-ú]{3,}(?![A-Za-zÀ-ú])")
+
+
+def _vocab(paginas, topo):
+    """Palavras que aparecem no cabeçalho (topo=True) ou rodapé de pelo menos 40% das páginas."""
+    cont = Counter()
+    for ls in paginas:
+        zona = ls[:7] if topo else ls[-6:]
+        cont.update({w.lower() for x in zona for w in re.findall(r"[A-Za-zÀ-ú]{3,}", x)})
+    return {w for w, n in cont.items() if n >= max(2, 0.4 * len(paginas))}
+
+
+def _lixo_ocr(x, vocab):
+    ws = [w.lower() for w in re.findall(r"[A-Za-zÀ-ú]{3,}", x)]
+    if len(_PALAVRA.findall(x)) < 2 and not re.search(r"\.\s*$", x) and (
+            any(w in vocab for w in ws) or not re.search(r"[A-Za-zÀ-ú]?[a-zà-ú]{3,}", x)):
+        return True       # quase sem palavra minúscula: logotipo, borda de tabela ("IEEE", "[[———", "Cidade de todos")
+    return bool(ws) and sum(w in vocab for w in ws) >= len(ws) / 2 or bool(re.search(r"P[áa]gina \d+ de \d+", x))
+
+
+def _paginas_limpas(texto):
+    """Linhas do texto do OCR sem cabeçalho e rodapé de cada página (as páginas vêm separadas por \\f)."""
+    paginas = [[re.sub(r"\s+", " ", x).strip() for x in p.splitlines()] for p in (texto or "").split("\f")]
+    paginas = [[x for x in p if x] for p in paginas]
+    paginas = [p for p in paginas if p]
+    cab, rod = _vocab(paginas, True), _vocab(paginas, False)
+    out = []
+    for ls in paginas:
+        i = 0
+        while i < min(8, len(ls)) and _lixo_ocr(ls[i], cab) and not _ANCORA.search(ls[i]):
+            i += 1
+        j = len(ls)
+        while j > i and len(ls) - j < 7 and _lixo_ocr(ls[j - 1], rod) and not _ANCORA.search(ls[j - 1]):
+            j -= 1
+        out += ls[i:j]
+    return out
+
+
+def _limpar_linha(x, ancora=False):
+    """Tira da linha do OCR as colunas que não são descrição (local em maiúsculas, barras da tabela)."""
+    x = re.sub(r"[|\[\]]", " ", x)
+    if _PALAVRA.search(x):
+        # palavras em maiúsculas no fim da linha são a coluna ao lado (ex.: "PRAÇA", "CHICO LEITE")
+        x = re.sub(r"(?:\s+[A-ZÀ-Ú]{2,}[,.]?)+\s*$", "", x)
+    return re.sub(r"\s+", " ", x).strip(" ,;'\"-–")
+
+
+def _fim_de_frase(a, b):
+    return bool(re.search(r"\.\s*[,:'\"-]?$", a.strip())) and bool(re.match(r"^[^a-záéíóúâêôãõç]*[A-ZÀ-Ú]", b))
+
+
+def detalhamento_ocr(texto, minimo=3):
+    """Itens de uma tabela escaneada: [(n, descrição, unidade, qtd)]. Lista vazia se não achar."""
+    ls = _paginas_limpas(texto)
+    ancoras = [i for i, x in enumerate(ls) if _ANCORA.search(x) and _PALAVRA.search(x[:_ANCORA.search(x).start()] or "x")]
+    ancoras = [i for i, x in zip(ancoras, [ls[i] for i in ancoras]) if not re.search(r"R\s*\$\s*\(?\s*[\d.,]+\s*\)?\s*$", x)
+               or _ANCORA.search(x)]
+    if len(ancoras) < minimo:
+        return []
+    # a tabela é o maior bloco de âncoras próximas (o edital pode repetir a tabela no modelo de proposta)
+    blocos, atual = [], [ancoras[0]]
+    for a in ancoras[1:]:
+        if a - atual[-1] <= 2 * MAX_LINHAS_ITEM + MAX_PULO:
+            atual.append(a)
+        else:
+            blocos.append(atual)
+            atual = [a]
+    blocos.append(atual)
+    bloco = max(blocos, key=len)
+    if len(bloco) < minimo:
+        return []
+    # início da 1ª descrição: logo depois do cabeçalho da tabela (ITEM / ESPECIFICAÇÃO / DESCRIÇÃO)
+    ini = bloco[0]
+    for k in range(bloco[0] - 1, max(-1, bloco[0] - MAX_LINHAS_ITEM - 3), -1):
+        if _CAB_TABELA.search(ls[k]):
+            ini = k + 1
+            break
+    else:
+        ini = max(0, bloco[0] - 6)
+    antes = [list(range(ini, bloco[0]))]
+    depois = []
+    for a, b in zip(bloco, bloco[1:]):
+        gap = list(range(a + 1, b))
+        meio = len(antes[-1])          # célula centralizada: tantas linhas depois quanto antes
+        candidatos = [s for s in range(len(gap) + 1)
+                 if s == 0 and gap and re.match(r"^[^a-záéíóúâêôãõç]*[A-ZÀ-Ú]", ls[gap[0]]) and _fim_de_frase(ls[a], ls[gap[0]])
+                 or 0 < s < len(gap) and _fim_de_frase(ls[gap[s - 1]], ls[gap[s]])
+                 or s == len(gap) and gap and re.search(r"\.\s*$", ls[gap[-1]])]
+        # "Materiais: ..." / "Altura: ..." depois de um ponto final continua o mesmo item, não começa outro
+        candidatos = [s for s in candidatos if s == len(gap) or not _ROTULO.match(ls[gap[s]])]
+        s = min(candidatos, key=lambda s: abs(s - meio)) if candidatos else min(len(gap), meio)
+        depois.append(gap[:s])
+        antes.append(gap[s:])
+    # depois da última âncora: até o ponto final mais perto do meio da célula
+    ult, fim = bloco[-1], []
+    alvo = len(antes[-1])
+    for k in range(ult + 1, min(len(ls), ult + MAX_LINHAS_ITEM)):
+        fim.append(k)
+        if re.search(r"\.\s*$", ls[k]) and len(fim) >= alvo - 2:
+            break
+    else:
+        fim = fim[:alvo]
+    depois.append(fim)
+    out, esperado = [], 1
+    for n, (a, pre, pos) in enumerate(zip(bloco, antes, depois), 1):
+        m = _ANCORA.search(ls[a])
+        meio = ls[a][:m.start()]
+        mn = _NUM_ITEM.match(meio)
+        if mn and int(mn.group(1)) == esperado:
+            meio = meio[mn.end():]
+        partes = [_limpar_linha(ls[k]) for k in pre if re.search(r"[a-zà-ú]", ls[k])] + [_limpar_linha(meio, True)] + [_limpar_linha(ls[k]) for k in pos]
+        desc = re.sub(r"\s+", " ", " ".join(p for p in partes if p)).strip(" -–:.,")
+        if len(desc) < 3:
+            return []
+        out.append((n, desc, m.group(1).upper(), _qtd(m.group(2), m.group(3))))
+        esperado = n + 1
+    return out
