@@ -6,8 +6,9 @@ Acontece de dois jeitos:
 Cada uma tem um número de controle próprio no PNCP, então o radar via duas. Aqui elas são agrupadas e só uma
 (a principal) aparece nas listas e nos alertas; as outras ficam com `duplicata_de` apontando para a principal.
 
-Mesma licitação = mesmo CNPJ do órgão, mesmo prazo de proposta, mesmo valor estimado (sigiloso: mesmo nº de itens) e
-  (mesmo número de processo, ignorando pontos/barras/espaços) ou (mesmo link da plataforma).
+Mesma licitação = mesmo CNPJ do órgão, mesmo valor estimado (sigiloso: mesmo nº de itens) e
+  (mesmo número de processo, ignorando pontos/barras/espaços — o prazo pode ter mudado na republicação)
+  ou (mesmo link da plataforma e mesmo prazo de proposta).
 """
 import re
 
@@ -31,7 +32,9 @@ def _chaves(r):
     base = (cnpj, enc, v) if v else (cnpj, enc, 0, "itens", r[9] or 0)
     out = []
     if _proc(proc) and len(_proc(proc)) >= 5:
-        out.append(base + ("p", _proc(proc)))
+        # mesmo processo não depende do prazo: o órgão costuma republicar corrigindo o texto e mudando o
+        # horário (Crato, agenda permanente: 13:30 e depois 14:00, mesmo processo e mesmo valor)
+        out.append(base[:1] + base[2:] + ("p", _proc(proc)))
     if _link(link):
         out.append(base + ("l", _link(link)))
     return out
