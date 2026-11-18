@@ -1139,7 +1139,7 @@ def tabelas_busca(req: Request, q: str = "", so_estoque: int = 1, u=Depends(usua
         rows = conn.execute(f"""
             SELECT coalesce(f.nome, t.fornecedor_id), t.cod, t.produto, t.marca, t.loja, t.estoque, t.preco, t.data
             FROM tabela_fornecedor t LEFT JOIN fornecedores f ON f.id = t.fornecedor_id
-            WHERE {cond} AND t.preco > 0 {'AND t.estoque > 0' if so_estoque else ''}
+            WHERE {cond} AND t.preco > 0 {'AND (t.estoque IS NULL OR t.estoque > 0)' if so_estoque else ''}
             ORDER BY t.preco LIMIT 150""", [f"%{w}%" for w in ws]).fetchall()
     return render(req, "tabelas.html", q=q, rows=rows, so_estoque=so_estoque)
 

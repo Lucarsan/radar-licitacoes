@@ -140,7 +140,8 @@ def _palavras(desc):
 def buscar(conn, desc, limite=3):
     """Produtos das tabelas que lembram a descrição do edital.
     Pontos: nome do produto (1ª palavra) inteiro = 3, começando o nome = +1, cada outra palavra (4 primeiras letras) = 1.
-    Precisa de 4 pontos (o nome + uma característica) ou de 3 características. Ordena por pontos, estoque e preço."""
+    Precisa de 4 pontos (o nome + uma característica) ou de 3 características. Ordena por pontos, estoque e preço.
+    Estoque vazio (NULL) = fornecedor sem controle de estoque no catálogo: conta como disponível."""
     ws = _palavras(desc)
     if not ws or (len(ws) == 1 and len(ws[0]) < 6):
         return []
@@ -154,7 +155,7 @@ def buscar(conn, desc, limite=3):
     rows = conn.execute(f"""
         WITH c AS (
           SELECT t.*, 3 * (produto_norm ~ %s)::int + (produto_norm ~ %s)::int AS pn, ({soma}) AS pe
-          FROM tabela_fornecedor t WHERE t.preco > 0 AND coalesce(t.estoque, 0) > 0)
+          FROM tabela_fornecedor t WHERE t.preco > 0 AND (t.estoque IS NULL OR t.estoque > 0))
         SELECT c.fornecedor_id, coalesce(f.nome, c.fornecedor_id), c.cod, c.produto, c.marca, c.preco,
                sum(c.estoque) OVER (PARTITION BY c.fornecedor_id, c.cod) AS est, c.pn + c.pe AS pontos
         FROM c LEFT JOIN fornecedores f ON f.id = c.fornecedor_id
@@ -165,7 +166,7 @@ def buscar(conn, desc, limite=3):
         if (fid, cod) in vistos:
             continue
         vistos.add((fid, cod))
-        out.append(dict(forn=fnome, cod=cod, produto=prod, marca=marca, preco=float(preco), estoque=float(est), pontos=pontos))
+        out.append(dict(forn=fnome, cod=cod, produto=prod, marca=marca, preco=float(preco), estoque=float(est) if est is not None else None, pontos=pontos))
         if len(out) >= limite:
             break
     return out
