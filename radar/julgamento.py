@@ -316,6 +316,8 @@ _LOTE_CAB = re.compile(r"^\s*(?:LOTE|GRUPO)\s*(?:N\.?\s*[º°O]?\.?\s*)?0*(\d{1,
 _LOTE_FIM = re.compile(r"^\s*(?:VALOR\s+(?:TOTAL|GLOBAL|ESTIMADO)|SUBTOTAL|TOTAL\s+(?:DO|DE|DA|GERAL))\b", re.I)
 _LINHA_ITEM = re.compile(r"^\s*(\d{1,4})\s+[A-Za-zÀ-ÿ]")
 _QTD = re.compile(r"\s(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?\s+R\$")
+# "12.0 Frasco R$ 11,82": quantidade com ponto decimal e a unidade entre ela e o preço
+_QTD_UND = re.compile(r"\s(\d{1,3}(?:\.\d{3})+|\d+)(?:[.,](\d{1,2}))?\s+(?:[A-Za-zÀ-ÿ/.]+\s+){1,3}R\$")
 _SECAO_COTA = re.compile(r"^\s*(?:COTA\s+RESERVADA|EXCLUSIV|RESERVAD)", re.I)
 _SECAO_AMPLA = re.compile(r"^\s*AMPLA\s+(?:CONCORR|PARTICIPA)", re.I)
 
@@ -328,8 +330,9 @@ def grupos_tabela_edital(texto, itens):
     Só devolve se a soma bater com os itens do PNCP e as quantidades lidas conferirem."""
     numeros = sorted(n for n, _ in itens)
     qtd_pncp = {n: q for n, q in itens}
-    lotes, ordem, atual, secao = {}, [], None, None
-    for linha in (texto or "").split("\n"):
+    lotes, ordem, atual, secao, vistos = {}, [], None, None, set()
+    todas = (texto or "").split("\n")
+    for i_l, linha in enumerate(todas):
         if _SECAO_COTA.match(linha):
             secao = "cota"
         elif _SECAO_AMPLA.match(linha):
@@ -350,10 +353,25 @@ def grupos_tabela_edital(texto, itens):
         if atual is not None and it:
             num = int(it.group(1))
             ult = max(atual["linhas"], default=0)
+            q = _QTD_UND.search(linha) or _QTD.search(linha)
+            qtd = float(q.group(1).replace(".", "") + "." + (q.group(2) or "0")) if q else None
             if ult < num <= ult + 10:          # ordem crescente; descarta números soltos de descrições quebradas
-                q = _QTD.search(linha)
-                atual["linhas"][num] = float(q.group(1).replace(".", "") + "." + (q.group(2) or "0")) if q else None
-    lotes = {n: l for n, l in lotes.items() if l["linhas"]}
+                atual["linhas"][num] = qtd
+            # lote com itens fora de sequência (lote 1 = itens 1 a 37 + 122 e 123; lote 2 começando no 38): guarda a
+            # lista exata. Linha de item quebrada em duas ("8 CANETA ... 0.7" / "(AZUL) 5.0 Caixa R$ ..."): junta
+            # com a de baixo. Aceita o número se ainda não apareceu em nenhum lote e a linha tem preço (ou segue
+            # a sequência do lote).
+            if "R$" not in linha and i_l + 1 < len(todas) and "R$" in todas[i_l + 1] \
+                    and not _LOTE_FIM.match(todas[i_l + 1]) \
+                    and not (_LINHA_ITEM.match(todas[i_l + 1]) and int(_LINHA_ITEM.match(todas[i_l + 1]).group(1)) == num + 1):
+                linha = linha + " " + todas[i_l + 1]
+                q = _QTD_UND.search(linha) or _QTD.search(linha)
+                qtd = float(q.group(1).replace(".", "") + "." + (q.group(2) or "0")) if q else qtd
+            ult_s = max(atual.get("soltos", {}), default=0)
+            if num not in vistos and ("R$" in linha or ult_s < num <= ult_s + 10):
+                vistos.add(num)
+                atual.setdefault("soltos", {})[num] = qtd
+    lotes = {n: l for n, l in lotes.items() if l["linhas"] or l.get("soltos")}
     if not lotes:
         return None
 
@@ -379,14 +397,25 @@ def grupos_tabela_edital(texto, itens):
 
     ordem = [n for n in ordem if n in lotes]
     # 1) numeração contínua: cada lote é a faixa do menor ao maior item lido
-    faixas = {n: range(min(lotes[n]["linhas"]), max(lotes[n]["linhas"]) + 1) for n in ordem}
+    faixas = {n: range(min(lotes[n]["linhas"]), max(lotes[n]["linhas"]) + 1) if lotes[n]["linhas"] else range(0) for n in ordem}
     cobertos = [x for f in faixas.values() for x in f]
     if len(cobertos) == len(set(cobertos)) and sorted(cobertos) == numeros:
         mapa = {n: {x: x for x in f} for n, f in faixas.items()}
         if _confere(mapa):
             return {_nome(n, lotes[n]): list(faixas[n]) for n in ordem}
+    # 1b) itens fora de sequência: cada lote é exatamente a lista de itens lida debaixo dele
+    soltos = {n: lotes[n].get("soltos", {}) for n in ordem}
+    todos = [x for d in soltos.values() for x in d]
+    if todos and len(todos) == len(set(todos)) and sorted(todos) == numeros:
+        lin = {n: lotes[n]["linhas"] for n in ordem}
+        for n in ordem:
+            lotes[n]["linhas"] = soltos[n]
+        if _confere({n: {x: x for x in soltos[n]} for n in ordem}):
+            return {_nome(n, lotes[n]): sorted(soltos[n]) for n in ordem}
+        for n in ordem:
+            lotes[n]["linhas"] = lin[n]
     # 2) numeração recomeça em cada lote: tamanho = maior número lido; casa pela ordem dos itens no PNCP
-    if all(min(lotes[n]["linhas"]) <= 3 for n in ordem):
+    if all(lotes[n]["linhas"] and min(lotes[n]["linhas"]) <= 3 for n in ordem):
         tamanhos = [max(lotes[n]["linhas"]) for n in ordem]
         if sum(tamanhos) == len(numeros):
             mapa, grupos, i = {}, {}, 0
