@@ -150,6 +150,8 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
           baixa: int = 0, ordem: str = "lucro", limpar: int = 0, u=Depends(usuario), conn=Depends(conexao)):
     # Lembra os últimos filtros: sem filtros na URL, reaplica os salvos no navegador.
     from urllib.parse import urlencode
+    if _foco(db.cfg(conn)):  # portal em "Só sistemas": não mostra produtos
+        return RedirectResponse("/servicos", status_code=303)
     qp = {k: v for k, v in req.query_params.items() if k in FILTROS}
     if limpar:
         r = RedirectResponse("/?ordem=lucro", status_code=303)
@@ -242,6 +244,11 @@ def _ultima_busca(conn, agora):
 _CLASSE = {}  # (id, atualizado_pncp) -> categorias; a classificação só muda quando o edital muda
 
 
+def _foco(cfg):
+    """Categorias do foco do portal (Ajustes → Foco do portal). Vazio = portal completo, com produtos e todos os serviços."""
+    return [c for c in (cfg.get("foco") or []) if c in servicos.CATEGORIAS]
+
+
 def _cats_salvas(req):
     v = req.cookies.get("servicos")
     if not v:
@@ -268,12 +275,13 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
     dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
     raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
     alvo = set(cats)
+    foco = set(_foco(cfg))
     out = []
     for r in rows:
         chave = (r[0], r[1])
         if chave not in _CLASSE:
             _CLASSE[chave] = servicos.classificar(r[2], r[3])
-        cs = _CLASSE[chave]
+        cs = [c for c in _CLASSE[chave] if not foco or c in foco]
         if not cs or (alvo and not alvo & set(cs)):
             continue
         o = dict(zip(["id", "objeto", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento",
@@ -302,6 +310,11 @@ def servicos_lista(req: Request, q: str = "", raio: str = "", tipo: str = "", or
         cats = [c for c in req.query_params.getlist("cat") if c in servicos.CATEGORIAS]
     else:
         cats = _cats_salvas(req)
+    foco = _foco(cfg)
+    if foco:
+        cats = [c for c in cats if c in foco]
+    grupos = [(g, [r for r in rs if not foco or r[0] in foco]) for g, rs in servicos.GRUPOS]
+    grupos = [(g, rs) for g, rs in grupos if rs]
     todas_serv = _servicos(conn, cfg, agora, [], q=q, raio=raio, tipo=tipo)
     alvo = set(cats)
     lista = []
@@ -318,7 +331,7 @@ def servicos_lista(req: Request, q: str = "", raio: str = "", tipo: str = "", or
         for c in o["categorias"]:
             contagem[c] = contagem.get(c, 0) + 1
     ultima, abertas = _ultima_busca(conn, agora)
-    resp = render(req, "servicos.html", lista=lista[:300], total=len(lista), cats=cats, grupos=servicos.GRUPOS,
+    resp = render(req, "servicos.html", lista=lista[:300], total=len(lista), cats=cats, grupos=grupos, foco=foco,
                   contagem=contagem, q=q, raio=raio, tipo=tipo, ordem=ordem, ordens=ORDENS_SERV, cfg=cfg, agora=agora,
                   ultima=ultima, abertas=abertas, fase_nome=FASE_NOME, aberto=aberto, tarefa=TAREFA, sync=req.query_params.get("sync"),
                   semana=sum(1 for o in lista if (o["encerramento"] - agora).total_seconds() < 7 * 86400),
@@ -1209,7 +1222,7 @@ def config(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     robo_url = f"{base}/robo/{cfg.get('robo_token')}" if cfg.get("robo_token") else None
     pv = conn.execute("""SELECT (SELECT count(*) FROM precos_lidos), (SELECT count(*) FROM precos_vencedores),
                          (SELECT count(*) FROM refs WHERE grupo='todos'), (SELECT max(atualizado) FROM refs)""").fetchone()
-    return render(req, "config.html", cfg=cfg, muns=muns, coletas=coletas, tg=tg, tg_chat=cfg.get("telegram_chat_id"),
+    return render(req, "config.html", cfg=cfg, foco=_foco(cfg), grupos=servicos.GRUPOS, foco_padrao=servicos.FOCO_SISTEMAS, muns=muns, coletas=coletas, tg=tg, tg_chat=cfg.get("telegram_chat_id"),
                   tarefa=TAREFA, pv=pv, robo_url=robo_url)
 
 
@@ -1233,6 +1246,17 @@ def config_salvar(req: Request, imposto_pct: str = Form(...), frete_pct: str = F
     match.recalcular(conn, db.cfg(conn))
     conn.commit()
     return RedirectResponse("/config?ok=1", status_code=303)
+
+
+@app.post("/config/foco")
+async def config_foco(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    cats = [c for c in form.getlist("foco_cat") if c in servicos.CATEGORIAS] if form.get("foco_ligado") else []
+    if form.get("foco_ligado") and not cats:
+        cats = list(servicos.FOCO_SISTEMAS)
+    db.set_cfg(conn, "foco", cats)
+    conn.commit()
+    return RedirectResponse("/config?ok=foco#foco", status_code=303)
 
 
 @app.post("/config/empresa")

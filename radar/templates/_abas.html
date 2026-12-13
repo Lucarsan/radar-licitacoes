@@ -1,11 +1,11 @@
 {# Cabeçalho das oportunidades: título, abas Produtos/Serviços e o botão de sincronizar. #}
-{% macro topo(ativa, n_prod, n_serv, tarefa) %}
+{% macro topo(ativa, n_prod, n_serv, tarefa, foco=none) %}
 <div class="topo-linha">
   <div class="topo-esq">
     <h1>Oportunidades</h1>
     <nav class="abas" aria-label="Tipo de licitação">
-      <a href="/" class="{{ 'on' if ativa == 'produtos' }}" {{ 'aria-current=page' if ativa == 'produtos' }}>Produtos{% if n_prod is not none %} <span class="cont">{{ n_prod }}</span>{% endif %}</a>
-      <a href="/servicos" class="{{ 'on' if ativa == 'servicos' }}" {{ 'aria-current=page' if ativa == 'servicos' }}>Serviços{% if n_serv is not none %} <span class="cont">{{ n_serv }}</span>{% endif %}</a>
+      {% if not foco %}<a href="/" class="{{ 'on' if ativa == 'produtos' }}" {{ 'aria-current=page' if ativa == 'produtos' }}>Produtos{% if n_prod is not none %} <span class="cont">{{ n_prod }}</span>{% endif %}</a>{% endif %}
+      <a href="/servicos" class="{{ 'on' if ativa == 'servicos' }}" {{ 'aria-current=page' if ativa == 'servicos' }}>{{ ('Sistemas' if foco == ['Software / sistemas / licenças'] else 'Foco') if foco else 'Serviços' }}{% if n_serv is not none %} <span class="cont">{{ n_serv }}</span>{% endif %}</a>
     </nav>
   </div>
   <form method="post" action="/atualizar" class="inline">
