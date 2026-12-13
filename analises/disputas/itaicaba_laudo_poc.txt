@@ -1,0 +1,72 @@
+                                                     PREFEITURA DE
+
+
+
+                                                     ITAIÇABА
+                                                     SECRETARIA DE ADMINISTRAÇÃO,
+                                                     FINANÇAS E PLANEJAMENTO
+
+
+
+
+    LAUDO TÉCNICO DE AVALIAÇÃO E APROVAÇÃO DA PROVA DE CONCEITO                                          –   POCС
+
+
+PROCESSO LICITATÓRIO N°: 023/2026-PE
+MODALIDADE: PREGÃO ELETRÔNICO
+ОВЈЕТО: Contratação de empresa especializada para fornecimento contínuo de subscrição de direitos
+de uso de software de solução integrada em contratações públicas, contendo módulos de folha de
+pagamento, nota fiscal de serviços eletrônica (nfs-e) e gestão tributária, para atender às necessidades
+da Secretaria de Administração, Finanças e Planejamento do município de Itaiçaba, Estado do Ceará.
+
+LICITANTE AVALIADA: ASP AUTOMACAO SERVICOS E PRODUTOS DE INFORMATICA
+LTDA
+DATA DA PROVA DE CONCEITO: 19/11/2026
+COMISSÃO AVALIADORA:
+Mauro Fernandes de Sousa;
+Dilmária de Moura Batista Rocha;
+Neiliane Sousa de Freitas
+
+1. OBJETO DO LAUDO
+
+
+
+O presente Laudo Técnico tem por objeto registrar os procedimentos de avaliação,            verificação e
+validação das funcionalidades e especificações técnicas dos sistemas informatizados apresentados pela
+empresa [razão social], destinados à gestão administrativa, financeira, tributária e fiscal do Município
+de [nome do município].
+
+A avaliação compreende os seguintes sistemas:
+
+I   -   Software de Folha de Pagamento     -   Web;
+II   -   Software de Gestão de Tributos Municipais;
+III     -   Software de Nota Fiscal Eletrônica   -   NFS-e.
+
+
+
+A análise será realizada mediante demonstrações práticas, execução de testes funcionais, verificação
+de configurações, apresentação de relatórios, análise de arquivos gerados, validação das integrações e
+demais procedimentos necessários à comprovação do atendimento aos requisitos técnicos
+estabelecidos no instrumento convocatório e seus anexos.
+
+
+
+As  especificações técnicas que integram o processo administrativo constituem referência para a
+avaliação individualizada de cada funcionalidade, observando-se os critérios de aceitação definidos
+neste laudo.
+
+
+
+
+2. OBJETIVO
+
+
+
+O presente laudo tem como objetivo verificar se os sistemas apresentados atendem aos requisitos
+funcionais, operacionais, tecnológicos, de segurança, integração, processamento e disponibilização de
+informações exigidos pela Administração Pública Municipal.
+
+
+                      Av. Coronel João Correia, 298 - Centro    -   Itaiçaba/CE   -   CСEР: 62.820-000
+                        CNPJ: 07.403.769/0001-08 | CGF: 06.920.231-1 | Fone: (88) 3410.1112
+

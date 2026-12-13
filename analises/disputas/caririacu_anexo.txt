@@ -1,0 +1,597 @@
+                                 TERMO DE REFERÊNCIA
+                          PREGÃO ELETRÔNICO Nº 2026.10.19.01
+                   PROCESSO ADMINISTRATIVO Nº 00002.20260924/0001-06
+
+
+1. DAS CONDIÇÕES GERAIS DA CONTRATAÇÃO
+1.1. Contratação de empresa especializada para fornecimento de licença de uso,
+implantação, configuração, manutenção, atualização e suporte técnico de sistema
+integrado de administração tributária municipal, gestão da dívida ativa, nota fiscal de
+serviço eletrônica e portal do contribuinte, em ambiente web, incluindo os serviços
+necessários à disponibilização e funcionamento da solução, visando atender às
+necessidades da administração municipal da Prefeitura Municipal de Caririaçu-CE.,
+conforme condições e exigências estabelecidas neste instrumento.
+
+
+
+
+                                                         LOTE UNICO
+  ITEM                     DESCRIÇÃO                           QTD             UND              V. UNIT             V. TOTAL
+              licença     de       uso,     implantação,
+              configuração, manutenção, atualização e
+              suporte técnico de sistema integrado de
+              administração      tributária    municipal,
+     1                                                              12.0       Serviço           R$ 3.512,50          R$ 42.150,00
+              gestão da dívida ativa, nota fiscal de
+              serviço    eletrônica     e    portal   do
+              contribuinte, em ambiente web, incluindo
+              os serviços necessários à disponibilização
+ Especificação: O Sistema deverá ser acessível através da web, por meio de navegadores e sem o uso de plugins ou
+ complementos e utilizar bancos de dados e tecnologias multiplataforma, que possam ser executadas em servidores Linux e/ou
+ Windows. SISTEMA DE ADMINISTRAÇÃO TRIBUTÁRIA •Permitir o Controle do Cadastro Econômico; •Permitir o Cálculo de todos
+ os Impostos e Taxas conforme Código Tributário; •Permitir o Cálculo e Controle de Emissão Antecipada de IPTU, ISS e outros;
+ •Permitir que informada a coordenada geográfica do imóvel, este possa ser visualizado através de serviço de mapas na
+ mesma janela de consulta, sem necessidade de sair da interface do sistema; •Permitir o Parcelamento de Pagamento
+ conforme definições do usuário; •Permitir a emissão de Documento de Arrecadação com Código de Barras; •Permitir a emissão
+ de QRCode PIX automático na Guia de Arrecadação para clientes com convênio de arrecadação com Banco do Brasil; •Permitir
+ a baixa automática em tempo real de pagamentos realizados através de PIX com conciliação de data de crédito em conta
+ através de arquivo de retorno no padrão arrecadação FEBRABAN; •Permitir o Controle de Arrecadação Própria ou Convênios
+ com Bancos, Casas Lotéricas e outros, com baixa automática; •Permitir a geração de arquivos digitais para impressão de DAMs
+ (Documento de Arrecadação Municipal) em gráficas de grande porte; •Permitir o controle dos permissionários públicos;
+ •Permitir a parametrização do boletim de cadastro imobiliário com a possibilidade de adicionar atributos relativos às
+ informações do terreno e edificação, de modo que o cadastro técnico possa ser alterado sem a necessidade de mudança no
+ código da aplicação; •Permitir registrar informações ordenadas contendo dados físicos e jurídicos dos imóveis sujeitos à
+ cobrança dos tributos imobiliários (IPTU, ITBI, Taxas de Serviços Públicos e Contribuição de Melhoria) para os cálculos
+ necessários; •Permitir o cadastro das pessoas físicas e jurídicas, seus documentos e endereços para envio de
+ correspondências, estabelecendo vínculos necessários; •Permitir o registro do código, nome logradouros, bem como nome
+ anterior, lei que criou a denominação e indicador de que o nome atual é ou não oficial; •Permitir a segmentação dos
+ logradouros ou cadastramento de seções para as faces de quadra, permitindo associar a estas entidades informações relativas
+ à infraestrutura de serviços públicos e de equipamentos urbanos os quais poderão ser utilizados para a composição da planta
+ de valores (IPTU e ITBI) ou o fornecimento de informações para as áreas de planejamento urbano e controle ambiental;
+ •Permitir a geração da planta de valores por segmento de logradouro e/ou por face de quadra guardando a memória das
+ plantas por exercício financeiro; •Permitir o cadastro da unidade imobiliária e do terreno, identificada por setor, quadra, lote e
+ unidade que compõe a inscrição imobiliária; •Permitir o cadastro da divisão de um lote em sublotes ou terrenos; •Permitir a
+ emissão de Certidões Negativas e Positivas com efeitos de Negativa de Débito em relação ao imóvel; •Permitir efetuar cálculos
+ e lançamentos de IPTU e Taxas, assim como definir os parâmetros para os cálculos e consultas de todas as bases da época de
+ lançamento; •Permitir o lançamento e emissão de Notas Fiscais Avulsas, com a respectiva geração do crédito tributário e
+ emissão de boleto de pagamento, permitindo consultar notas emitidas e emitir boleto gerado referente a uma determinada
+ nota; •Permitir a emissão de relatórios gerenciais. GESTÃO DA DÍVIDA ATIVA •Permitir o Controle Automático da Dívida Ativa;
+ •Permitir parametrizar os cálculos de atualização (encargos) de valor inscrito em dívida ativa dos contribuintes para
+ pagamento, contendo Exercício, Índice de atualização, Taxa de juros e percentuais de multa; •Permitir a consulta da Dívida
+ Ativa do contribuinte referente ao cadastro imobiliário e mobiliário; •Permitir cancelar a dívida do contribuinte; •Permitir
+ consulta de parcelamentos, emissão de Certidão Positiva ou Negativa e visualização de débitos; •Permitir a listagem de
+ contribuintes a serem executados; •Permitir o cadastro e gerenciamento de Parcelamentos da Dívida Ativa; •Permitir a
+ Emissão do Livro Anual; •Permitir a Emissão de Carta Cobrança; •Permitir a Reemissão da Dívida Ativa; •Permitir a emissão de
+ notificação de débitos; •Permitir a emissão de Certidão de Dívida Ativa (CDA); •Permitir a emissão de relatório de Débitos
+ Inscritos em Dívida Ativa; NOTA FISCAL ELETRÔNICA E INTEGRAÇÃO COM AMBIENTE DE DADOS NACIONAL - ADN •Permitir o
+ uso do Emissor Nacional de Nota Fiscal de Serviço Eletrônica mantido pela Receita Federal do Brasil – RFB; •Possibilidade de
+ emissão e compartilhamento de Nota Fiscal de Serviço Avulsa Eletrônica -NFSA-e enquanto permitido nos ambientes mantidos
+ pela RFB; •Impressão da Declaração de Prestação de Serviço referente a NFSA-e contendo Chave de Acesso do documento no
+ ADN; •Captura e consolidação dos eventos compartilhados pelo ADN; •Possibilidade de inclusão de modelos de relatórios
+ gerenciais por solicitação da Administração Municipal. PORTAL DO CONTRIBUINTE •Permitir a validação e emissão das
+ seguintes certidões: oCertidão Negativa de débitos; oCertidão Negativa de débitos imobiliários; oCertidão Positiva com efeitos
+ de Negativa; •Permitir a validação dos seguintes documentos, com impressão e recibo de validação: oNota fiscal avulsa; oNota
+ fiscal de serviço; oAlvará de Construção; oHabite-se; oRegistro Sanitário; oAlvará de Funcionamento; oAlvará de Transportes;
+ •Disponibilizar, na validação de todos os documentos citados, a possibilidade de reimpressão do documento e do recibo de
+ validação.
+
+                                        Valor total do lote R$ 42.150,00 (quarenta e dois mil, cento e cinquenta reais)
+
+
+
+
+             Valor total R$ 42.150,00 (quarenta e dois mil, cento e cinquenta reais)
+
+
+1.2. Os serviços objeto desta contratação são caracterizados como comuns, conforme
+justificativa constante do Estudo Técnico Preliminar.
+1.3. O prazo de vigência da contratação é de 12 meses, na forma do artigo 105 da Lei n°
+14.133, de 2021.
+1.4. O contrato oferece maior detalhamento das regras que serão aplicadas em relação à
+vigência da contratação.
+
+2. DA FUNDAMENTAÇÃO E DA DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+2.1. A fundamentação da contratação e de seus quantitativos encontra-se pormenorizada
+em tópico específico dos Estudos Técnicos Preliminares, apêndice deste Termo de
+Referência.
+2.2. A presente contratação é classificada como de natureza contínua, com fundamento
+no artigo 6º, inciso XV, da Lei nº 14.133/2021, representando uma deliberação estratégica
+para atender a uma necessidade pública de caráter permanente, cuja interrupção
+comprometeria a missão institucional deste órgão.
+O regime de vigência e suas eventuais prorrogações são regidos pelos artigos 106 e 107
+da mesma Lei, estabelecendo um modelo de gestão contratual flexível, seguro e alinhado
+ao interesse público. Desta forma, o contrato vigorará pelo prazo inicial de 12 meses, a
+contar da data de sua assinatura, submetendo-se o seu ciclo de vida (manutenção,
+governança, prerrogativas de extinção e prorrogações sucessivas) integralmente ao
+disposto nos referidos artigos, sempre respeitado o limite máximo de 10 (dez) anos para a
+duração total do ajuste.
+
+3. DA DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA
+DO OBJETO E DA ESPECIFICAÇÃO DO PRODUTO
+3.1. A descrição da solução como um todo encontra-se pormenorizada em tópico
+específico dos Estudos Técnicos Preliminares, apêndice deste Termo de Referência.
+
+4. DOS REQUISITOS DA CONTRATAÇÃO
+4.1. A descrição dos requisitos da contratação encontra-se pormenorizada em tópico
+específico dos Estudos Técnicos Preliminares, apêndice deste Termo de Referência.
+4.2. Não será admitida a subcontratação do objeto contratual.
+
+5. DO MODELO DE EXECUÇÃO CONTRATUAL
+5.1. O prazo de execução dos serviços será de 12 meses, contado da emissão da
+assinatura do contrato .
+5.2. Caso não seja possível a execução dos serviços no prazo avençado, o contratado
+deverá comunicar as razões respectivas com pelo menos 30 (trinta) dias de antecedência
+para que o pleito de prorrogação de prazo seja analisado pela contratante, ressalvadas
+situações de caso fortuito e força maior.
+
+6. DO MODELO DE GESTÃO DO CONTRATO
+6.1. O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas
+avençadas e as normas da Lei nº 14.133, de 2021, e cada parte responderá pelas
+consequências de sua inexecução total ou parcial (caput do art. 115 da Lei nº 14.133, de
+2021).
+6.2. Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o
+cronograma de execução será prorrogado automaticamente pelo tempo correspondente,
+anotadas tais circunstâncias mediante simples apostila (§5°do art. 115 da Lei nº 14.133,
+de 2021).
+6.3. As comunicações entre o órgão ou entidade e o contratado devem ser realizadas por
+escrito sempre que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de
+mensagem eletrônica para esse fim .
+6.4. O órgão ou entidade poderá convocar representante do Contratado para adoção de
+providências que devam ser cumpridas de imediato.
+6.5. Após a assinatura do termo de contrato ou instrumento equivalente, o órgão ou
+entidade convocará o representante do contratado para reunião inicial para apresentação
+do plano de fiscalização, que conterá informações acerca das obrigações contratuais, dos
+mecanismos de fiscalização, das estratégias para execução do objeto, do plano
+complementar de execução do contratado, quando houver, do método de aferição dos
+resultados e das sanções aplicáveis, dentre outros.
+6.6. A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do
+contrato, ou pelos respectivos substitutos (caput do art. 117 da Lei nº 14.133, de 2021).
+6.7. O fiscal técnico do contrato acompanhará a execução do contrato, para que sejam
+cumpridas todas as condições estabelecidas no contrato, de modo a assegurar os
+melhores resultados para a Administração.
+6.7.1. O fiscal técnico do contrato anotará no histórico de gerenciamento do contrato
+todas as ocorrências relacionadas à execução do contrato, com a descrição do que for
+necessário para a regularização das faltas ou dos defeitos observados;
+6.7.2. Identificada qualquer inexatidão ou irregularidade, o fiscal técnico do contrato
+emitirá notificações para a correção da execução do contrato, determinando prazo para a
+correção;
+6.7.3. O fiscal técnico do contrato informará ao gestor do contato, em tempo hábil, a
+situação que demandar decisão ou adoção de medidas que ultrapassem sua competência,
+para que adote as medidas necessárias e saneadoras, se for o caso.
+6.7.4. No caso de ocorrências que possam inviabilizar a execução do contrato nas datas
+aprazadas, o fiscal técnico do contrato comunicará o fato imediatamente ao gestor do
+contrato (inciso V do art. 22 do Decreto nº 11.246, de 2022).
+6.7.5. O fiscal técnico do contrato comunicar ao gestor do contrato, em tempo hábil, o
+término do contrato sob sua responsabilidade, com vistas à renovação tempestiva ou à
+prorrogação contratual.
+6.8. O fiscal administrativo do contrato verificará a manutenção das condições de
+habilitação da contratada, acompanhará o empenho, o pagamento, as garantias, as glosas
+e a formalização de apostilamento e termos aditivos, solicitando quaisquer documentos
+comprobatórios pertinentes, caso necessário.
+6.8.1. Caso ocorram descumprimento das obrigações contratuais, o fiscal administrativo
+do contrato atuará tempestivamente na solução do problema, reportando ao gestor do
+contrato para que tome as providências cabíveis, quando ultrapassar a sua competência.
+6.9. O gestor do contrato coordenará a atualização do processo de acompanhamento e
+fiscalização do contrato contendo todos os registros formais da execução no histórico de
+gerenciamento do contrato, a exemplo da ordem de serviço, do registro de ocorrências,
+das alterações e das prorrogações contratuais, elaborando relatório com vistas à
+verificação da necessidade de adequações do contrato para fins de atendimento da
+finalidade da administração.
+6.9.1. O gestor do contrato acompanhará a manutenção das condições de habilitação da
+contratada, para fins de empenho de despesa e pagamento, e anotará os problemas que
+obstem o fluxo normal da liquidação e do pagamento da despesa no relatório de riscos
+eventuais.
+6.9.2. O gestor do contrato acompanhará os registros realizados pelos fiscais do contrato,
+de todas as ocorrências relacionadas à execução do contrato e as medidas adotadas,
+informando, se for o caso, à autoridade superior àquelas que ultrapassarem a sua
+competência.
+6.9.3. O gestor do contrato emitirá documento comprobatório da avaliação realizada pelos
+fiscais técnico, administrativo e setorial quanto ao cumprimento de obrigações assumidas
+pelo contratado, com menção ao seu desempenho na execução contratual, baseado nos
+indicadores objetivamente definidos e aferidos, e a eventuais penalidades aplicadas,
+devendo constar do cadastro de atesto de cumprimento de obrigações.
+6.9.4. O gestor do contrato tomará providências para a formalização de processo
+administrativo de responsabilização para fins de aplicação de sanções, a ser conduzido
+pela comissão de que trata o art. 158 da Lei nº 14.133, de 2021, ou pelo agente ou pelo
+setor com competência para tal, conforme o caso.
+6.10. O fiscal administrativo do contrato comunicará ao gestor do contrato, em tempo
+hábil, o término do contrato sob sua responsabilidade, com vistas à tempestiva renovação
+ou prorrogação contratual.
+6.11. O gestor do contrato deverá elaborará relatório final com informações sobre a
+consecução dos objetivos que tenham justificado a contratação e eventuais condutas a
+serem adotadas para o aprimoramento das atividades da Administração.
+
+7. DOS CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+7.1. Os serviços serão recebidos provisoriamente, de forma sumária, no ato da entrega,
+juntamente com a nota fiscal ou instrumento de cobrança equivalente, pelo(a)
+responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior
+verificação de sua conformidade com as especificações constantes neste Termo de
+Referência e na proposta.
+7.2. Os serviços poderão ser rejeitados, no todo ou em parte, quando em desacordo com
+as especificações constantes neste Termo de Referência e na proposta, devendo ser
+substituídos no prazo de 03 (três) dias, a contar da notificação do contratado, às suas
+custas, sem prejuízo da aplicação das penalidades.
+7.3. O recebimento definitivo ocorrerá no prazo de 15 (quinze) dias, a contar do
+recebimento da nota fiscal ou instrumento de cobrança equivalente pela Administração,
+após a verificação da qualidade e quantidade do material e consequente aceitação
+mediante termo detalhado.
+7.4. O prazo para recebimento definitivo poderá ser excepcionalmente prorrogado, de
+forma justificada, por igual período, quando houver necessidade de diligências para a
+aferição do atendimento das exigências contratuais.
+7.5. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e
+quantidade, deverá ser observado o teor do art. 143 da Lei nº 14.133, de 2021,
+comunicando-se à empresa para emissão de Nota Fiscal no que pertine à parcela
+incontroversa da execução do objeto, para efeito de liquidação e pagamento.
+7.6. O prazo para a solução, pelo contratado, de inconsistências na execução do objeto ou
+de saneamento da nota fiscal ou instrumento de cobrança equivalente, verificadas pela
+Administração durante a análise prévia à liquidação de despesa, não será computado para
+os fins do recebimento definitivo.
+7.7. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela
+solidez e pela segurança do serviço nem a responsabilidade ético-profissional pela
+perfeita execução do contrato.
+7.8. Recebida a nota fiscal ou instrumento de cobrança equivalente, correrá o prazo de
+dez dias úteis para fins de liquidação, na forma desta seção, prorrogáveis por igual
+período.
+7.8.1. O prazo de que trata o item anterior será reduzido à metade, mantendo-se a
+possibilidade de prorrogação, no caso de contratações decorrentes de despesas cujos
+valores não ultrapassem o limite de que trata o inciso II do art. 75 da Lei nº 14.133, de
+2021.
+7.9. Para fins de liquidação, quando cabível, o setor competente deverá verificar se a nota
+fiscal ou instrumento de cobrança equivalente apresentado expressa os elementos
+necessários e essenciais do documento, tais como:
+a) o prazo de validade;
+b) a data da emissão;
+c) os dados do contrato e do órgão contratante;
+d) o período respectivo de execução do contrato;
+e) o valor a pagar; e
+f) eventual destaque do valor de retenções tributárias cabíveis.
+7.10. Havendo erro na apresentação da nota fiscal ou instrumento de cobrança
+equivalente, ou circunstância que impeça a liquidação da despesa, esta ficará sobrestada
+até que o contratado providencie as medidas saneadoras, reiniciando-se o prazo após a
+comprovação da regularização da situação, sem ônus ao contratante;
+7.11. A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente
+acompanhado da comprovação da regularidade fiscal, constatada por meio de consulta
+junto ao cadastro de fornecedores ou no registro cadastral unificado disponível no Portal
+Nacional de Contratações Públicas (PNCP) ou, na impossibilidade de acesso ao referido
+Sistema, mediante consulta aos sítios eletrônicos oficiais ou à documentação mencionada
+no art. 68 da Lei nº 14.133, de 2021.
+7.12. A Administração deverá realizar consulta ao o cadastro de fornecedores ou no
+registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP)
+para:
+a) verificar a manutenção das condições de habilitação exigidas no edital;
+b) identificar possível razão que impeça a participação em licitação, no âmbito do órgão
+ou entidade, que implique proibição de contratar com o Poder Público, bem como
+ocorrências impeditivas indiretas.
+7.13. Constatando-se, junto o cadastro de fornecedores ou no registro cadastral unificado
+disponível no Portal Nacional de Contratações Públicas (PNCP), a situação de
+irregularidade do contratado, será providenciada sua notificação, por escrito, para que, no
+prazo de 5 (cinco) dias úteis, regularize sua situação ou, no mesmo prazo, apresente sua
+defesa. O prazo poderá ser prorrogado uma vez, por igual período, a critério do
+contratante.
+7.14. Não havendo regularização ou sendo a defesa considerada improcedente, o
+contratante deverá comunicar aos órgãos responsáveis pela fiscalização da regularidade
+fiscal quanto à inadimplência do contratado, bem como quanto à existência de
+pagamento a ser efetuado, para que sejam acionados os meios pertinentes e necessários
+para garantir o recebimento de seus créditos.
+7.15. Persistindo a irregularidade, o contratante deverá adotar as medidas necessárias à
+rescisão contratual nos autos do processo administrativo correspondente, assegurada ao
+contratado a ampla defesa.
+7.16. Havendo a efetiva execução do objeto, os pagamentos serão realizados
+normalmente, até que se decida pela rescisão do contrato, caso o contratado não
+regularize sua situação junto ao o cadastro de fornecedores ou no registro cadastral
+unificado disponível no Portal Nacional de Contratações Públicas (PNCP).
+
+7.17. Em atendimento ao inciso VI do art. 92 da Lei Federal nº 14.133 de 1º de abril de
+2021, o pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da
+finalização da liquidação da despesa.
+7.18. No caso de atraso pelo Contratante, os valores devidos ao contratado serão
+atualizados monetariamente entre o termo final do prazo de pagamento até a data de sua
+efetiva realização, mediante aplicação do Índice Nacional de Preços ao Consumidor Amplo
+(IPCA) de correção monetária.
+7.19. O pagamento será realizado por meio de ordem bancária, para crédito em banco,
+agência e conta corrente indicados pelo contratado.
+7.20. Será considerada data do pagamento o dia em que constar como emitida a ordem
+bancária para pagamento.
+7.21. Quando do pagamento, será efetuada a retenção tributária prevista na legislação
+aplicável.
+7.21.1. Independentemente do percentual de tributo inserido na planilha, quando houver,
+serão retidos na fonte, quando da realização do pagamento, os percentuais estabelecidos
+na legislação vigente.
+7.22. O contratado regularmente optante pelo Simples Nacional, nos termos da Lei
+Complementar nº 123, de 2006, não sofrerá a retenção tributária quanto aos impostos e
+contribuições abrangidos por aquele regime. No entanto, o pagamento ficará
+condicionado à apresentação de comprovação, por meio de documento oficial, de que faz
+jus ao tratamento tributário favorecido previsto na referida Lei Complementar.
+7.23.A antecipação de pagamento somente será permitida se propiciar sensível economia
+de recursos ou se representar condição indispensável para a obtenção do bem ou para a
+prestação do serviço, conforme determina o § 1º do art. 145 da lei Federal nº 14.133/21.
+
+8. DA FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+8.1. O fornecedor será selecionado por meio da realização de procedimento de licitação,
+na modalidade pregão, sob a forma eletrônica, com adoção do critério de julgamento pelo
+Menor Preço
+8.2. Para fins de habilitação, deverá o licitante comprovar os seguintes requisitos:
+
+                                 Habilitação Jurídica
+
+8.3. Pessoa física: cédula de identidade (RG) ou documento equivalente que, por força de
+lei, tenha validade para fins de identificação em todo o território nacional;
+8.4. Empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo
+da Junta Comercial da respectiva sede;
+8.5. Microempreendedor Individual - MEI: Certificado da Condição de Microempreendedor
+Individual - CCMEI, cuja aceitação ficará condicionada à verificação da autenticidade no
+sítio https://www.gov.br/empresas-e-negocios/pt-br/empreendedor;
+8.6. Sociedade empresária, sociedade limitada unipessoal - SLU ou sociedade identificada
+como empresa individual de responsabilidade limitada - EIRELI: inscrição do ato
+constitutivo, estatuto ou contrato social no Registro Público de Empresas Mercantis, a
+cargo da Junta Comercial da respectiva sede, acompanhada de documento comprobatório
+de seus administradores;
+8.7. Sociedade empresária estrangeira: portaria de autorização de funcionamento no
+Brasil, publicada no Diário Oficial da União e arquivada na Junta Comercial da unidade
+federativa onde se localizar a filial, agência, sucursal ou estabelecimento, a qual será
+considerada como sua sede, conforme Instrução Normativa DREI/ME nº 77, de 18 de
+março de 2020.
+8.8. Sociedade simples: inscrição do ato constitutivo no Registro Civil de Pessoas Jurídicas
+do local de sua sede, acompanhada de documento comprobatório de seus
+administradores;
+8.9. Filial, sucursal ou agência de sociedade simples ou empresária: inscrição do ato
+constitutivo da filial, sucursal ou agência da sociedade simples ou empresária,
+respectivamente, no Registro Civil das Pessoas Jurídicas ou no Registro Público de
+Empresas Mercantis onde opera, com averbação no Registro onde tem sede a matriz
+8.10. Sociedade cooperativa: ata de fundação e estatuto social, com a ata da assembleia
+que o aprovou, devidamente arquivado na Junta Comercial ou inscrito no Registro Civil
+das Pessoas Jurídicas da respectiva sede, além do registro de que trata o art. 107 da Lei
+nº 5.764, de 16 de dezembro 1971.
+8.11. Agricultor familiar: Declaração de Aptidão ao Pronaf - DAP ou DAP-P válida, ou,
+ainda, outros documentos definidos pela Secretaria Especial de Agricultura Familiar e do
+Desenvolvimento Agrário, nos termos do §2º do art. 4º do Decreto nº 10.880, de 2 de
+dezembro de 2021.
+8.12. Produtor Rural: matrícula no Cadastro Específico do INSS - CEI, que comprove a
+qualificação como produtor rural pessoa física, nos termos dos arts. 17 a 19 e 165 da
+Instrução Normativa RFB nº 971, de 13 de novembro de 2009.
+8.13. Os documentos apresentados deverão estar acompanhados de todas as alterações
+ou da consolidação respectiva.
+
+                        Habilitação Fiscal, Social e Trabalhista
+
+8.14. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ) ou no Cadastro
+de Pessoas Físicas (CPF), conforme o caso;
+8.15. Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de
+certidão expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e pela
+Procuradoria-Geral da Fazenda Nacional (PGFN), referente a todos os créditos tributários
+federais e à Dívida Ativa da União (DAU) por elas administrados, inclusive aqueles
+relativos à Seguridade Social, nos termos da Portaria Conjunta nº 1.751, de 02 de outubro
+de 2014, do Secretário da Receita Federal do Brasil e da Procuradora-Geral da Fazenda
+Nacional.
+8.16. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS);
+8.17. Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho,
+mediante a apresentação de certidão negativa ou positiva com efeito de negativa, nos
+termos do Título VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº
+5.452, de 1º de maio de 1943;
+8.18. Prova de inscrição no cadastro de contribuintes Estadual/Municipal/Distrital relativo
+ao domicílio ou sede do fornecedor, pertinente ao seu ramo de atividade e compatível
+com o objeto contratual;
+8.19. Prova de regularidade com a Fazenda Estadual/Municipal/Distrital do domicílio ou
+sede do fornecedor, relativa à atividade em cujo exercício contrata ou concorre;
+8.20. Caso o fornecedor seja considerado isento dos tributos estaduais/municipais ou
+distritais relacionados ao objeto contratual, deverá comprovar tal condição mediante a
+apresentação de declaração da Fazenda respectiva do seu domicílio ou sede, ou outra
+equivalente, na forma da lei.
+8.21. O licitante enquadrado como microempreendedor individual que pretenda auferir os
+benefícios do tratamento diferenciado previstos na Lei Complementar nº 123, de 2006,
+estará dispensado da prova de inscrição nos cadastros de contribuintes estadual e
+municipal.
+
+                            Qualificação Econômico-Financeira
+8.22. Certidão negativa de insolvência civil expedida pelo distribuidor do domicílio ou sede
+do licitante, caso se trate de pessoa física (alínea "c" do inciso II do art. 5º da IN Seges/ME
+nº 116, de 2021) ou de sociedade simples;
+
+8.23. Certidão negativa de falência expedida pelo distribuidor da sede do licitante (inciso II
+do art. 69 da Lei nº 14.133, de 2021);
+8.24. Índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente (LC),
+superiores a 1 (um), comprovados mediante a apresentação pelo licitante de balanço
+patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis
+dos 2 (dois) últimos exercícios sociais e obtidos pela aplicação das seguintes fórmulas:
+I - Liquidez Geral (LG) = (Ativo Circulante + Realizável a Longo Prazo) ÷ (Passivo
+Circulante + Passivo Não Circulante);
+II - Solvência Geral (SG) = (Ativo Total) ÷ (Passivo Circulante +Passivo não Circulante); e
+III - Liquidez Corrente (LC) = (Ativo Circulante) ÷ (Passivo Circulante).
+8.25. Caso o licitante apresente resultado inferior ou igual a 1 (um) em qualquer dos
+índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente (LC), será exigido
+para fins de habilitação capital mínimo OU patrimônio líquido mínimo de 5% (cinco por
+cento) do valor total estimado da contratação.
+8.26. As empresas criadas no exercício financeiro da licitação deverão atender a todas as
+exigências da habilitação e poderão substituir os demonstrativos contábeis pelo balanço
+de abertura (§1º do art. 65 da Lei nº 14.133, de 2021).
+8.27. O balanço patrimonial, demonstração de resultado de exercício e demais
+demonstrações contábeis limitar-se-ão ao último exercício no caso de a pessoa jurídica ter
+sido constituída há menos de 2 (dois) anos (§6º do art. 69 da Lei nº 14.133, de 2021).
+8.27.1. No caso de fornecimento de bens para pronta entrega, não será exigida da
+microempresa ou da empresa de pequeno porte a apresentação de balanço patrimonial
+do último exercício social, conforme dispõe o art. 3º do Decreto nº 8.538, de 2015.
+8.28. O atendimento dos índices econômicos previstos neste item deverá ser atestado
+mediante declaração assinada por profissional habilitado da área contábil, apresentada
+pelo licitante.
+
+                                   Qualificação Técnica
+
+8.29. Comprovação de aptidão para execução dos serviços similares de complexidade
+tecnológica e operacional equivalente ou superior com o objeto desta contratação, ou com
+o item pertinente, por meio da apresentação de certidões ou atestados, por pessoas
+jurídicas de direito público ou privado , ou regularmente emitido(s) pelo conselho
+profissional competente, quando for o caso.
+8.30. Os atestados de capacidade técnica poderão ser apresentados em nome da matriz
+ou da filial do fornecedor .
+8.31. O licitante disponibilizará todas as informações necessárias à comprovação da
+legitimidade dos atestados, apresentando, quando solicitado pela Administração, cópia do
+contrato que deu suporte à contratação, endereço atual da contratante e local em que foi
+executado o objeto contratado, dentre outros documentos.
+
+9. PROVA DE CONCEITO
+A Prefeitura Municipal de Caririaçu-CE poderá adotar o procedimento de Prova de
+Conceito, com a finalidade de verificar, na prática, a conformidade técnica e funcional da
+solução ofertada pela licitante provisoriamente classificada em primeiro lugar com os
+requisitos estabelecidos neste Termo de Referência.
+A Prova de Conceito tem por objetivo aferir se o sistema integrado de administração
+tributária municipal, gestão da Dívida Ativa, Nota Fiscal de Serviço Eletrônica e Portal do
+Contribuinte atende às necessidades da Administração Municipal, permitindo verificar a
+funcionalidade, a integração, a usabilidade e a compatibilidade da solução com as
+especificações técnicas exigidas.
+O procedimento será conduzido com observância dos princípios da isonomia, da
+transparência, do julgamento objetivo e da vinculação ao instrumento convocatório,
+devendo os requisitos, os critérios de avaliação, as condições de aprovação e as
+consequências do eventual não atendimento estar previamente definidos neste Termo de
+Referência e nos demais documentos da contratação.
+9.1. CONVOCAÇÃO, FISCALIZAÇÃO E JULGAMENTO
+9.1.1. Convocação
+Após a fase de lances e a análise preliminar da proposta, o Pregoeiro poderá convocar a
+licitante provisoriamente classificada em primeiro lugar para realizar a Prova de Conceito,
+conforme as condições estabelecidas no edital e neste Termo de Referência.
+A convocação indicará a data, o horário, o local ou ambiente de realização da
+demonstração e as demais orientações necessárias à execução dos testes. O prazo para
+realização será de até 03 (três) dias úteis, contados da convocação, salvo disposição
+diversa expressamente prevista no instrumento convocatório.
+A Prova de Conceito deverá observar os requisitos funcionais e técnicos estabelecidos
+neste Termo de Referência, sendo vedada a utilização de critérios de avaliação não
+previamente divulgados às licitantes.
+9.1.2. Fiscalização e acompanhamento
+Os demais licitantes poderão acompanhar a sessão de demonstração por meio de
+representantes previamente credenciados, observadas as regras de identificação,
+organização e participação estabelecidas pela Administração Municipal.
+Os representantes das demais licitantes atuarão como observadores, não podendo
+interferir na execução dos testes ou prejudicar o andamento dos trabalhos, sem prejuízo
+da possibilidade de registro de ocorrências e manifestações nos termos definidos pela
+condução da sessão.
+A Administração Municipal deverá assegurar condições adequadas para a realização da
+demonstração, observadas a disponibilidade de infraestrutura, as regras de acesso ao
+ambiente e os requisitos de segurança da informação.
+9.1.3. Comissão Técnica de Avaliação
+A avaliação da Prova de Conceito será realizada por comissão técnica designada pela
+Prefeitura Municipal de Caririaçu-CE, composta por servidores ou profissionais
+formalmente indicados, com conhecimentos compatíveis com as funcionalidades e os
+requisitos técnicos a serem avaliados.
+Compete à comissão técnica conduzir os testes, verificar o atendimento aos requisitos
+previamente estabelecidos, registrar os resultados obtidos e emitir manifestação técnica
+fundamentada quanto à conformidade ou não conformidade da solução apresentada.
+9.2. SESSÃO PÚBLICA DE DEMONSTRAÇÃO
+9.2.1. Credenciamento e abertura
+No início da sessão, a licitante convocada deverá realizar seu credenciamento perante a
+Comissão Técnica de Avaliação, identificando os representantes responsáveis pela
+apresentação e pela operação da solução.
+Os representantes das demais licitantes deverão observar as orientações da condução da
+sessão, mantendo comportamento compatível com a realização dos testes e abstendo-se
+de interferir na apresentação.
+9.2.2. Preparação do ambiente
+A licitante convocada disporá de até 30 (trinta) minutos para preparar e configurar o
+ambiente de demonstração, incluindo os acessos necessários à apresentação das
+funcionalidades, observadas as condições estabelecidas pela Administração Municipal.
+A licitante será responsável por disponibilizar a solução em condições de funcionamento e
+por providenciar os acessos, dados de demonstração e recursos específicos necessários à
+apresentação, conforme as exigências previamente definidas.
+A Administração Municipal disponibilizará, na medida de sua disponibilidade e conforme
+informado na convocação, a infraestrutura básica necessária à sessão, incluindo acesso à
+internet e equipamentos compatíveis, quando aplicável.
+9.2.3. Execução da demonstração
+A demonstração será conduzida conforme a sequência de testes e os critérios de
+avaliação definidos neste Termo de Referência, podendo a Comissão Técnica solicitar
+esclarecimentos relacionados às funcionalidades apresentadas, desde que pertinentes ao
+objeto e sem alteração dos critérios previamente estabelecidos.
+A licitante deverá demonstrar, no mínimo, as seguintes funcionalidades:
+I – Administração Tributária Municipal: acesso ao sistema e demonstração dos
+recursos de gestão dos cadastros econômicos e imobiliários, gerenciamento dos tributos
+municipais, lançamento tributário, parcelamentos, emissão de documentos de
+arrecadação, certidões e relatórios gerenciais;
+II – Gestão da Arrecadação: demonstração dos recursos disponíveis para controle de
+pagamentos, emissão de documentos de arrecadação e tratamento das informações
+financeiras, incluindo as funcionalidades de baixa e conciliação previstas nas
+especificações técnicas;
+III – Gestão da Dívida Ativa: demonstração dos recursos de controle dos créditos
+vencidos e inscritos, atualização de valores, parcelamentos, notificações, emissão de
+Certidões de Dívida Ativa (CDA), cartas de cobrança e relatórios de acompanhamento;
+IV – Nota Fiscal de Serviço Eletrônica (NFS-e): demonstração das funcionalidades
+previstas para o módulo, observados os padrões nacionais aplicáveis, os ambientes
+disponibilizados pelos órgãos competentes e as integrações tecnicamente disponíveis;
+V – Portal do Contribuinte: demonstração dos recursos de acesso aos serviços digitais,
+emissão e validação de certidões, consulta e validação de documentos e demais
+funcionalidades previstas nas especificações da contratação;
+VI – Controle de acesso e segurança: demonstração dos mecanismos de autenticação,
+perfis de usuários e restrições de acesso às funcionalidades, conforme os requisitos
+técnicos estabelecidos;
+VII – Relatórios e consultas: demonstração da geração e consulta de informações
+gerenciais relacionadas à administração tributária, à arrecadação e à Dívida Ativa;
+VIII – Acesso em ambiente web: demonstração do funcionamento da solução por meio
+de navegador de internet, conforme os requisitos de compatibilidade definidos neste
+Termo de Referência.
+A avaliação ficará restrita às funcionalidades e aos requisitos expressamente previstos
+neste Termo de Referência, devendo os resultados ser registrados de forma objetiva e
+fundamentada.
+9.2.4. Registro da sessão
+Ao término da demonstração, será elaborada ata circunstanciada contendo, no mínimo, a
+identificação dos participantes, a descrição dos testes realizados, os requisitos avaliados,
+os resultados obtidos, as eventuais não conformidades identificadas e a conclusão da
+Comissão Técnica de Avaliação.
+A ata será assinada pelos responsáveis pela condução da sessão e pelos membros da
+comissão técnica, registrando-se a presença dos representantes das licitantes que
+acompanharem o procedimento.
+9.3. CRITÉRIOS DE AVALIAÇÃO E RESULTADO
+9.3.1. A avaliação da Prova de Conceito será realizada com base nos requisitos funcionais
+e técnicos previamente estabelecidos neste Termo de Referência, considerando a
+demonstração efetiva das funcionalidades, a compatibilidade com as especificações e a
+capacidade de operação da solução apresentada.
+9.3.2. Os critérios de aprovação deverão indicar objetivamente quais funcionalidades são
+obrigatórias, quais requisitos serão submetidos a teste e quais condições caracterizam o
+atendimento ou o não atendimento às exigências da contratação.
+9.3.3. A solução será considerada aprovada quando atender aos critérios objetivos de
+conformidade definidos neste Termo de Referência. Eventual reprovação deverá ser
+motivada em relatório técnico, com a identificação dos requisitos não atendidos e dos
+resultados verificados durante a demonstração.
+9.3.4. Caso a solução apresentada não atenda aos critérios de aprovação, a Administração
+poderá desclassificar a proposta da licitante, desde que a decisão esteja fundamentada no
+descumprimento de requisito previamente estabelecido e sejam observados os
+procedimentos e as garantias previstos na legislação e no edital, convocando-se a
+licitante subsequente, quando cabível.
+9.3.5. Os resultados da Prova de Conceito integrarão o processo administrativo da
+contratação, assegurando-se a transparência, a rastreabilidade e a motivação dos atos
+praticados.
+9.4. DISPOSIÇÕES FINAIS
+9.4.1. A Prova de Conceito destina-se exclusivamente à verificação da conformidade da
+solução ofertada com os requisitos definidos pela Administração Municipal, não podendo
+ser utilizada para exigir funcionalidades estranhas ao objeto ou para modificar as
+condições de disputa após a apresentação das propostas.
+9.4.2. A realização da Prova de Conceito, quando adotada, deverá observar as disposições
+da Lei nº 14.133/2021 e as regras previstas no edital e neste Termo de Referência,
+especialmente quanto à objetividade dos critérios de avaliação, à isonomia entre os
+participantes e à motivação das decisões administrativas.
+
+10. DA ADEQUAÇÃO ORÇAMENTÁRIA
+10.1. As despesas decorrentes da presente contratação correrão à conta de recursos
+específicos consignados no Orçamento, na(s) dotação(ções) 0204.04.122.0002.2.007 -
+Manutencao das Atividades da Secretaria de Administracao, no(s) elemento(s) de
+despesa(s): 33904000 - Serviços de Tecnologia da Informação e Comunicação – Pessoa
+Jurídica;
+10.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após
+aprovação da Lei Orçamentária respectiva e liberação dos créditos correspondentes,
+mediante apostilamento.
+11. DA PARTICIPAÇÃO DE EMPRESAS REUNIDAS SOB A FORMA DE CONSÓRCIO
+11.1. Tendo em vista que, é prerrogativa do Poder Público, na condição de contratante, a
+escolha da participação, ou não, de empresas constituídas sob a forma de consórcio, com
+as devidas justificativas, conforme se depreende da literalidade do texto da Lei Federal nº
+14.133/2021, art. 18, inciso IX e, ainda, o entendimento do Acórdão TCU nº 1316/2010,
+que atribui à Administração a prerrogativa de admissão de consórcios em licitações por
+ela promovidas, fica vedada a participação de empresas reunidas sob a forma de
+consórcio, sendo que, neste caso o objeto a ser licitado não envolve questões de alta
+complexidade técnica, ao ponto de haver necessidade de parcelamento do objeto, através
+da união de esforços.
+
+                    Caririaçu-CE, Em _____ de _______________ de 2026.
+
+
+                                  Ricardo Santos Barros
+                                 ORDENADOR(A) DE DESPESAS
+
+
+
+                                 Bernardino Bezerra Neto
+                   RESPONSÁVEL PELA ELABORAÇÃO DO TERMO DE REFERÊNCIA
+

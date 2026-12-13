@@ -1,0 +1,334 @@
+SECRETARIA DE FINANÇAS E PLANEJAMENTO
+COMISSÃO DE AVALIAÇÃO TÉCNICA E ACOMPANHAMENTO DA PoC
+CHECKLIST DE REQUISITOS TECNICOS DO SISTEMA — PROVA DE CONCEITO (PoC)
+
+Processo Administrativo: 00009.20260914/0001-60 |
+Pregão Eletrônico nº 2026.09.30.001
+
+Objeto: Licenciamento de uso, manutenção, implantação e treinamento para Sistema de Gestão Publica 100% WEB
+Licitante Avaliada:  CPECP GOV
+
+Datae Horada PoC: 22 / Il /2026âs 09 “JU h
+Modalidade: [ ] Presencial Remota
+
+Representante / Comissão: Empresa:
+
+Comissão:
+
+MÓDULO 1: ARQUITETURA, CONECTIVIDADE E SEGURANÇA (100% WEB)
+
+Item 1.1 — Operação 100% WEB NATIVA SITUAÇÃO DO ITEM:
+Operação nativa em 3 camadas, sem necessidade de instalação de plugins/softwares clientes, SIM / ATENDE
+totalmente acessível via navegadores padrão (Chrome, Firefox, Edge, Safari) e navegadores de [ INÃO ATENDE
+dispositivos móveis. [ RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 1.2 — Segurança da Informação e Criptografia SITUAÇÃO DO ITEM:
+Tráfego de dados encriptado por canal SSL de 128 bits, transmissão segura de URLs/parâmeiros [3] SIM / ATENDE
+e suporte nativo a Certificação Digital. TINÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO"):
+
+Item 1.3 — Auditoria Geral e Logs de Operações SITUAÇÃO DO ITEM:
+Registro auditável completo e inalterável de todas as inclusões, alterações e exclusões, contendo SIM / ATENDE
+usuário, data, hora, endereço IP e dados anteriores/atuais. [ 1 NÃO ATENDE
+
+LI RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE ou 'RESTRIÇÃO'):
+
+Item 1.4 — Banco de Dados e Rotinas de Backup SIFUAÇÃO DO ITEM:
+Uso de SGBD relacional com regras de integridade executadas no próprio banco e ferramenta de SIM / ATENDE
+execução/validação de backups da base de dados municipal. LINAO ATENDE
+
+[ IRESTRIÇÃO
+
+Rua José Carlos Freire Machado, 304 - Semeão Machado - Solonópole - CE
+CEP: 63620-000 | CNPJ: 07.733.256/0001-57 | www solonopole ce.gov.br
+
+E cavisesaea
+E solonópole |
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE" ou 'RESTRIÇÃO):
+
+ÃO E BALCÃO DE ATENDIMENTO
+
+Item 2.1 — Visão Unificada do Contribuinte SITYAÇÃO DO ITEM:
+Consulta consolidada da situação fiscal do contribuinte, imóvel ou empresa em tela única, LSIM / ATENDE
+abrangendo tributos, débitos, certidões, processos e histórico. [ NÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE ou 'RESTRIÇÃO”):
+
+Item 2.2 — Bloqueio Automático por Ação Fiscal SITUAÇÃO DO ITEM:
+Trava e alerta automático para emissão de certidões, guias ou licenças para contribuintes com [LYSIM / ATENDE
+processo de fiscalização ativo. [ ] NÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 2.3 — Georeferenciamento no Balcão SITUAÇÃO DO ITEM:
+Exibição da localização exata do imóvel ou estabelecimento comercial via Google Maps SIM / ATENDE
+diretamente na janela de consulta de arrecadação. [ | NÃO ATENDE
+
+L IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 2.4 — Rotinas Operacionais de Atendimento SITUAÇÃO DO ITEM:
+Recálculo automatizado de tributos, emissão de 2º via de DAM, lançamento de Nota Fiscal Avulsa SIM / ATENDE
+(NFA) e celebração de parcelamentos com contrato editável. [ ] NÃO ATENDE
+
+LI RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 2.5 — Licenciamento e Certidões SITUAÇÃO DO ITEM:
+Emissão e controle de Certidões (CND/CPEN), alvarás de funcionamento/obras, habite-se e [M SIM / ATENDE
+cadastro de feirantes/ambulantes. [ ] NÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE" ou 'RESTRIÇÃO'):
+
+MÓDULO 3: CADASTROS IMOBILIÁRIO E MOBILIÁRIO (IPTU /ITBI)
+
+Rua José Carios Freire Machado, 304 — Semeão Machado - Solonópole — CE
+CEP: 63620-000 | CNPJ: 07.733.256/0001-57 | www.solonopole.ce.gov.br
+
+É PREFEITURA
+
+E Solonópole |
+
+Item 3.1 — Parametrização Flexível do BCI SITUAÇÃO DO ITEM:
+Inclusão e alteração de atributos e campos do Boletim de Cadastro Imobiliário (BCI) diretamente LÃ'SIM/ ATENDE
+pelo usuário sem modificação de código. [ ]NÃO ATENDE
+
+[ JRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 3.2 — Planta Genérica de Valores (PGV) SITUAÇÃO DO ITEM:
+Lançamento de valores por face de quadra/segmento de logradouro com reajuste flexibilizado [OYSIM / ATENDE
+(crescente, decrescente, por região) e histórico por exercício. [ | NÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 3.3 — Operações de Loteamento e Condomínios SITUAÇÃO DO ITEM:
+Registro de desmembramento, remembramento, incorporação de lotes e divisão de condomínios [SIM / ATENDE
+horizontais e verticais. [ ] NÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 3.4 — Relatórios de Gestão Territorial SITUAÇÃO DO ITEM:
+Geração direta de relatórios combinados por características específicas do BCI (ex: imóveis sem IM / ATENDE
+instalação sanitária ou tipo de estrutura). [ INÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO"):
+
+MÓDULO 4: GEOPROCESSAMENTO E FERRAMENTA GIS INTEGRADA
+
+Item 4.1 — Integração Cartográfica e Alfanumérica SITUAÇÃO DO ITEM:
+Vínculo direto por chaves únicas entre o banco de dados tributário e a base cartográfica digital do IM / ATENDE
+Município. [ I NÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 4.2 — Suporte aos Padrões OGC e Formatos GIS SITUAÇÃO DO ITEM:
+Compatibilidade com padrões OGC (WMS, WFS, WC, WCS) e leitura de arquivos Shapefile, IM / ATENDE
+GeoTiff, TIFF, PostGIS e Geopackage. [ ] NÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Rua José Carlos Freire Machado, 304 — Semeão Machado - Solonópole — CE
+CEP: 63620-000 | CNPJ: 07.733.256/0001-57 | www .solonopole.ce.gov.br
+
+DE
+E Solonópole
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 4.3 — Análise Espacial e Mapas Temáticos SIFUAÇÃO DO ITEM:
+Ferramentas de medição de área/distância, zoom/pan e geração de mapas temáticos SIM / ATENDE
+parametrizados por expressões lógicas. [ ] NÃO ATENDE
+
+[ RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+MÓDULO 5: GESTÃO DO ISSQN, NFS-e E WEB SERVICES
+
+Item 5.1 — Emissão e Escrituração de NFS-e Pê copa DO ITEM:
+Padrão ABRASF, escrituração fiscal eletrônica e perfis de acesso diferenciados para prestadores, SIM / ATENDE
+tomadores e escritórios de contabilidade. [ INÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 5.2 — Integração de RPS via Web Service SITUAÇÃO DO ITEM:
+Recepção, validação de leiaute e conversão automatizada em tempo real de Recibos Provisórios [/Ã SIM / ATENDE
+de Serviços (RPS) em NFS-e. [ INÃO ATENDE
+
+[ RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 5.3 — Livro Eletrônico de ISSQN SITUAÇÃO DO ITEM:
+Formação e fechamento automático do Livro de Registro e Apuração de ISSQN com base nas LWSIM / ATENDE
+declarações e notas emitidas/tomadas. [ | NÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+MÓDULO 6: MÓDULO DESIF (INSTITUIÇÕES FINANCEIRAS)
+
+Item 6.1 — Padrão ABRASF 3.1 para Bancos SITUAÇÃO DO ITEM:
+Recepção e validação de arquivos da DESIF abrangendo Plano de Contas COSIF, balancetes SIM / ATENDE
+mensais, tabela de tarifas e PGCC. [ | NÃO ATENDE
+
+[ RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Rua José Carlos Freire Machado, 304 — Semeão Machado - Solonópole - CE
+CEP: 63620-000 | CNPJ: 07.733.256/0001-57 | www.solonopole.ce gov.br
+
+, ! PREFEITURA
+
+o
+
++;
+
++
+
+Item 6.2 — Validação e Cobrança do ISS Bancário SITUAÇÃO DO ITEM:
+
+Geração automatizada de críticas de inconsistência e emissão de guia de recolhimento de ISSQN SIM / ATENDE
+
+com cálculo de juros/multa por atraso. [ NÃO ATENDE
+LIRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+MÓDULO 7: FISCALIZAÇÃO TRIBUTÁRIA E URBANA (OBRAS/POSTURAS)
+
+Item 7.1 — Fiscalização Tributária SITUAÇÃO DO ITEM:
+Emissão de Ordem de Serviço, Termo de Início de Fiscalização, Intimação, Termo de LASIM / ATENDE
+Encerramento e Auto de Infração Fiscal. [ ] NÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE ou 'RESTRIÇÃO'):
+
+Item 7.2 — Fiscalização Urbana e Posturas SITUAÇÃO DO ITEM:
+Cadastramento de posturas, emissão de Notificação, Auto de Infração, Auto de Interdição e Auto [ASIM / ATENDE
+de Embargo com acompanhamento de prazos. VINÃO ATENDE
+
+[ ] RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+MÓDULO 8: DÍVIDA ATIVA E PROCURADORIA JURÍDICA/FISCAL
+
+Item 8.1 — Inscrição e Gestão de CDAs SITUAÇÃO DO ITEM:
+Inscrição automática em Dívida Ativa, parametrização de acréscimos legais, emissão de CDAs e L/4SIM / ATENDE
+formação de processo administrativo de cobrança. [ ] NÃO ATENDE
+
+[ ]JRESTRIÇÃO
+
+inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO"):
+
+Item 8.2 — Ajuizamento e Execução Fiscal SITUAÇÃO DO ITEM:
+Geração de Petição Inicial, controle de varas/advogados, gestão de campanhas de anistia/REFIS SIM / ATENDE
+e controle de honorários de sucumbência. [ ]NÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+MÓDULO 9: PORTAL TRIBUTÁRIO E DOMICÍLIO FISCAL ELETRÔNICO
+
+Rua José Carlos Freire Machado, 304 — Semeão Machado - Solonópole - CE
+CEP: 63620-000 | CNPJ: 07.733.256/0001-57 | www.solonopole.ce.gov.br
+
+PREFEITURA
+
+3 Solonópole !
+
+Item 9,1 — Portal Público do Cidadão SITUAÇÃO DO ITEM:
+Emissão de 2º via de débitos, certidões, alvarás, guias de ITBI e validação pública de SIM / ATENDE
+autoria/autenticidade de documentos. LI NÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO"):
+
+Item 9.2 — Ambiente Restrito do Contribuinte SITUAÇÃO DO ITEM:
+Extrato consolidado de débitos, Domicílio Eletrônico e Requisição Eletrônica de Serviços com SIM / ATENDE
+anexação de documentos e abertura de processo administrativo. LI NÃO ATENDE
+
+LI RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO”):
+
+MÓDULO 10: INTEGRAÇÕES OBRIGATÓRIAS, SIMPLES NACIONAL E PAGAMENTOS
+
+Item 10.1 — Web Services JUCEC e IEPTB SITUAÇÃO DO ITEM:
+Integração via Web Service para consulta/abertura na Junta Comercial (JUCEC) e IM / ATENDE
+envio/cancelamento de lotes de CDAs para Protesto no Cartório (IEP TB). [ NÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO):
+
+Item 10.2 — Cruzamento do Simples Nacional SITUAÇÃO DO ITEM:
+Importação dos arquivos PGDAS, DASSENDAS e DAF607 com motor de cruzamento de bÍSIM / ATENDE
+divergências entre faturamento declarado x notas emitidas. [ INÃO ATENDE
+
+[ ]RESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Item 10.3 — Meios de Pagamento PIX e Cartão SITUAÇÃO DO ITEM:
+Geração de QR Code PIX dinâmico integrado a banco com baixa automática e redirecionamento LÁSIM 1 ATENDE
+para pagamento via Cartão de Crédito/Débito. [ ]NÃO ATENDE
+
+[ IRESTRIÇÃO
+
+Inconformidade / Justificativa (OBRIGATÓRIO descrever em caso de 'NÃO ATENDE' ou 'RESTRIÇÃO'):
+
+Rua José Carlos Freire Machado, 304 - Semeão Machado - Solonópole - CE
+CEP: 63620-000 | CNPJ: 07.733.256/0001-57 | www .solonopole.ce.gov.br
+
+PARECER FINAL E ASSINATURAS DA SESSÃO DA PoC
+
+1. CONCLUSÃO TÉCNICA DA COMISSÃO DE AVALIAÇÃO:
+[ ] APROVADA — A solução demonstrou aderência de 100% dos requisitos técnicos obrigatórios do sistema.
+[ | REPROVADA — A solução NÃO atendeu integralmente aos requisitos técnicos obrigatórios do sistema.
+
+2. OBSERVAÇÕES FINAIS E SÍNTESE DAS INCONFORMIDADES REGISTRADAS:
+
+Adoio Seres 3 lo Las ” fo da Ses
+Y* Membro da Comissão de Avaliação Técnica Membro da Comissão de Avaliação Técnica
+údi dA 9) E! Y N A Md. lmss Lagueiro fus
+Membro da Comissão de Avaliação Técnica Membro da Comissão de Avaliação Técnica
+2% 1Lpoze
+Representante Legal da Licitante Data do Encerramento da PoC
+
+Rua José Carlos Freire Machado, 304 - Semeão Machado - Solonópole - CE
+CEP: 63620-000 | CNPJ: 07.733.256/0001-57 | www.solonopole.ce.gov.br

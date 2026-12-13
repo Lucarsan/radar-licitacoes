@@ -1,0 +1,945 @@
+                                                         TERMO DE REFERÊNCIA
+
+                                             PREGÃO ELETRÔNICO Nº 023/2026-PE
+
+                             PROCESSO ADMINISTRATIVO Nº 00006.20261016/0001-66
+
+
+
+
+1. DAS CONDIÇÕES GERAIS DA CONTRATAÇÃO
+
+1. DAS CONDIÇÕES GERAIS DA CONTRATAÇÃO
+
+1.1. Contratação de empresa especializada para fornecimento contínuo de subscrição de direitos de uso de
+software de solução integrada em contratações públicas, contendo módulos de folha de pagamento, nota
+fiscal de serviços eletrônica (nfs-e) e gestão tributária, para atender às necessidades da Secretaria de
+Administração, Finanças e Planejamento do município de Itaiçaba, Estado do Ceará., conforme condições
+e exigências estabelecidas neste instrumento.
+
+
+
+
+                                                                    LOTE 01 (ÚNICO)
+      ITEM                          DESCRIÇÃO                                QTD                    UND                  V. UNIT               V. TOTAL
+                         SOFTWARE          SAAS         SOLUÇÃO
+           1             INTEGRADA                 FOLHA         DE                    12.0            Mês                   R$ 4.113,33            R$ 49.359,96
+                         PAGAMENTO.
+ Especificação: SOFTWARE SAAS SOLUÇÃO INTEGRADA FOLHA DE PAGAMENTO. Descrição complementar: Subscrição de direitos de uso de software,
+ na modalidade SaaS (Software as a Service), em ambiente de nuvem, para gestão de folha de pagamento de pessoal, com cadastros funcionais, cálculo e
+ processamento da folha, remessas bancárias, geração de obrigações legais e de prestação de contas, e portal do servidor. Inclui implantação, migração de dados,
+ treinamento, suporte técnico, manutenção e atualizações legais durante a vigência contratual
+                         SOFTWARE          SAAS         SOLUÇÃO
+           2             INTEGRADA          NOTA FISCAL DE                             12.0            Mês                   R$ 2.298,33            R$ 27.579,96
+                         SERVIÇOS ELETRÔNICA (NFS-E).
+ Especificação: SOFTWARE SAAS SOLUÇÃO INTEGRADA NOTA FISCAL DE SERVIÇOS ELETRÔNICA (NFS-E). Descrição complementar: Subscrição
+ de direitos de uso de software, na modalidade SaaS (Software as a Service), em ambiente de nuvem, para emissão, escrituração e fiscalização de nota fiscal de
+ serviços eletrônica (NFS-e), com declaração e apuração do ISS, controle do Simples Nacional e integração com o sistema de gestão tributária. Inclui implantação,
+ migração de dados, treinamento, suporte técnico, manutenção e atualizações legais durante a vigência contratual
+                         SOFTWARE          SAAS         SOLUÇÃO
+           3                                                                           12.0            Mês                   R$ 2.506,67            R$ 30.080,04
+                         INTEGRADA GESTÃO TRIBUTÁRIA.
+ Especificação: SOFTWARE SAAS SOLUÇÃO INTEGRADA GESTÃO TRIBUTÁRIA. Descrição complementar: Subscrição de direitos de uso de software, na
+ modalidade SaaS (Software as a Service), em ambiente de nuvem, para administração tributária municipal, com cadastros imobiliário e mobiliário, lançamento,
+ arrecadação e cobrança de tributos e demais receitas, dívida ativa, parcelamentos, fiscalização, licenças e certidões. Inclui implantação, migração de dados,
+ treinamento, suporte técnico, manutenção e atualizações legais durante a vigência contratual
+
+                                                                Valor total do lote R$ 107.019,96 (cento e sete mil e dezenove reais e noventa e seis centavos)
+
+
+
+
+                        Valor total R$ 107.019,96 (cento e sete mil e dezenove reais e noventa e seis centavos)
+
+
+
+
+1.2. Os serviços objeto desta contratação são caracterizados como comuns, conforme justificativa constante
+do Estudo Técnico Preliminar.
+1.3. O prazo de vigência da contratação é de de 12 meses, na forma do artigo 105 da Lei n° 14.133, de
+2021.
+
+1.4. O contrato oferece maior detalhamento das regras que serão aplicadas em relação à vigência da
+contratação.
+
+
+
+2. DA FUNDAMENTAÇÃO E DA DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+
+2.1. A fundamentação da contratação e de seus quantitativos encontra-se pormenorizada em tópico
+específico dos Estudos Técnicos Preliminares, apêndice deste Termo de Referência.
+
+2.2. A presente contratação é classificada como de natureza contínua, com fundamento no artigo 6º, inciso
+XV, da Lei nº 14.133/2021, representando uma deliberação estratégica para atender a uma necessidade
+pública de caráter permanente, cuja interrupção comprometeria a missão institucional deste órgão.
+
+O regime de vigência e suas eventuais prorrogações são regidos pelos artigos 106 e 107 da mesma Lei,
+estabelecendo um modelo de gestão contratual flexível, seguro e alinhado ao interesse público. Desta forma,
+o contrato vigorará pelo prazo inicial de 12 meses, a contar da data de sua assinatura, submetendo-se o seu
+ciclo de vida (manutenção, governança, prerrogativas de extinção e prorrogações sucessivas) integralmente
+ao disposto nos referidos artigos, sempre respeitado o limite máximo de 10 (dez) anos para a duração total
+do ajuste.
+
+
+
+3. DA DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA DO
+OBJETO E DA ESPECIFICAÇÃO DO PRODUTO
+
+3.1. A descrição da solução como um todo encontra-se pormenorizada em tópico específico dos Estudos
+Técnicos Preliminares, apêndice deste Termo de Referência.
+
+3.2. Dos softwares e especificações técnicas:
+
+
+
+                              SOFTWARE DE FOLHA DE PAGAMENTO - WEB
+
+  1.    Deverá ser totalmente online (pela internet) com todas as suas funcionalidades;
+
+  2.    Deverá ser usado de forma nativa, sem o uso de um emulador de Sistema Operacional, em computadores
+        com Sistema Windows ou Linux;
+
+  3.    Deverá ser acessível pelo menos via 2 navegadores de internet (ex: Google Chrome e Firefox) através de
+        protocolo HTTP (Protocolo de transferência de Hipertexto);
+
+  4.    Deverá possuir cadastro único de dados pessoais, podendo o servidor cadastrado possuir mais de um vínculo
+        funcional, usando os mesmos dados pessoais;
+5.    Deverá possuir a possibilidade de cadastrar prestadores de serviço (Autônomos) na Folha de Pagamento, a
+      fim de gerar de forma mais consistente a declaração da SEFIP;
+
+6.    Deverá possuir a geração de arquivos do Sistema de Informação Municipal exigidos pelo Tribunal de Contas
+      competente de acordo com a legislação vigente;
+
+7.    Deverá possuir organizar as faixas salariais por referência para se facilitar operações abrangentes (Como
+      exemplo: um reajuste salarial para determinada faixa salarial);
+
+8.    Deverá permitir o controle dos períodos aquisitivos de férias e dos afastamentos de forma a prever gastos e
+      impedir o fechamento da folha em caso de inconsistência;
+
+9.    Deverá permitir geração de relatórios de prévia de folha antes do fechamento;
+
+10.   Deverá ter capacidade de leitura de dados externos (consignações em folha, por exemplo), de diversas
+
+
+11.   Deverá permitir a geração de remessa de pagamento para servidores com conta bancária e/ou cpf (servidores
+      sem conta bancária);
+
+12.   Deverá permitir a geração de arquivos de remessa para solicitação de cadastramento de PASEP;
+
+13.   Deverá permitir a geração de arquivos de remessa para solicitação de abertura de contas e contracheque;
+
+14.   Deverá possuir o suporte dos seguintes tipos de folha: Normal, complementar, décimo terceiro e PASEP;
+
+15.   Deverá exportar dados para as obrigações mensais e/ou anuais (SEFIP, RAIS, DIRF, CAGED, MANAD e
+      outros);
+
+16.   Deverá permitir gerar relatório gerencial para processamento e análise da Folha de Pagamento;
+
+17.   Deverá permitir o cadastro automatizado das pensões alimentícias;
+
+18.   Deverá permitir o controle dos cargos de provimento em comissão;
+
+19.   Deverá permitir a adequação para o envio de remessa de pagamento no padrão CNAB 240 e outros,
+      permitindo validação entre CPF e conta corrente;
+
+20.   Deverá permitir o processamento de duas folhas de pagamento em paralelo;
+
+21.   Deverá possuir ferramentas de geração de relatórios gerenciais em tempo real e de qualquer natureza (por
+      vínculos, contribuições, cargos, etc.);
+
+22.   Deverá possuir ferramentas de geração de relatórios customizáveis, onde os operadores da folha possam
+      criar seus próprios relatórios;
+
+23.   Deverá permitir a geração de arquivos csv para confecção de documentos como portarias, contratos,
+      exonerações entre outros;
+
+24.   Deverá permitir a geração de informações em mala direta, para criação de documentos como portarias e
+      contratos;
+
+25.   Deverá permitir a atualização, em tempo real, das grades funcionais de cada secretaria ou setor, conforme
+      inserção no sistema de alterações;
+26.   Deverá permitir o controle do teto financeiro de gasto da folha de pagamento, respeitando os limites legais
+      definidos pelas leis vigentes;
+
+27.   Deverá permitir o controle de proventos permitidos para os diversos cargos dos funcionários da folha.
+      Relacionando que proventos cada cargo pode ter;
+
+28.   Deverá possuir módulo online onde o servidor pode acessar o sistema e emitir seu contracheque,
+      comprovante de rendimentos e ficha financeira.
+
+29.   Deverá permitir a possibilidade de disponibilizar os dados da Folha de Pagamento exigidos pela legislação
+      vigente da Lei de Acesso à Informação online e em tempo real;
+
+30.   Deverá permitir a possibilidade de customização e adequação do sistema para atender às necessidades do
+      Setor de Recursos Humanos;
+
+31.   Deverá permitir o módulo de manutenção da folha online em tempo real. Nele é possível solicitar a inclusão,
+      alteração e exclusão de eventos de um funcionário. Nele pode-se autorizar ou negar as alterações solicitadas
+      e as mesmas, quando autorizadas, vão direto para folha de pagamento;
+
+32.   Deverá possuir módulo para registrar e autorizar as solicitações de fechamento/reabertura de uma folha de
+      pagamento online. Através de uma área exclusiva, é possível autorizar ou negar estas solicitações;
+
+33.   Deverá possuir módulo de Notificações via mensagem de texto (SMS), onde é possível enviar mensagens
+      de textos (SMS) para solicitar a abertura/fechamento de uma folha, bastando responder o SMS com o código
+      de autorização;
+
+34.   Deverá permitir o envio de relatórios por e-mail. Neste caso é possível, depois de gerar um relatório, enviá-
+      lo para e-mail das pessoas autorizadas a recebê-lo através do próprio sistema;
+
+35.   Deverá permitir a geração de arquivo para fazer consulta da qualificação cadastral dos funcionários em lote
+                                                                     https://esociallote.dataprev.gov.br ou outro
+      que        venha       a       o     substituir,     seguindo       o      leiaute      disponível      no
+      linkhttp://portal.esocial.gov.br/manuais/leiaute_cqc_em_lote.pdf, afim de não comprometer o
+      cadastramento inicial ou admissões de trabalhadores no eSocial;
+
+36.   Deverá possuir módulo de conexão ao Tribunal de Contas do Estado, através de acesso a API, consultando
+      dados das tabelas de agentes públicos e desligamentos para saber o status de ativo ou desligado do
+      funcionário;
+
+
+
+
+                                         SOFTWARE TRIBUTOS
+1.    Deverá permitir o lançamento de geração dos créditos tributários bem como os documentos de arrecadação
+      municipal DAM do Imposto sobre a Propriedade Territorial Urbana IPTU, em lotes para fins de
+      agilidade da cobrança, rotinas de recálculo do tributo e cálculo individual por contribuinte;
+2.    Deverá permitir cadastro cartográfico do município, subdividido por distrito, setor, quadra, lotes e unidades
+      imobiliárias.
+3.    Deverá permitir cadastro geográfico do município, subdivididos por distrito, bairros e logradouros.
+4.    Deverá possibilitar o cadastro de fatores corretivos para edificações e terrenos para fins de cálculo do valor
+      venal do IPTU e cálculo por face de quadra visando a aplicação da justiça fiscal;
+5.    Deverá possuir cadastro técnico dos imóveis com as respectivas informações técnicas legais para fins
+      apuração do IPTU de cada contribuinte inscrito no cadastro municipal, por meio de boletim técnico
+      informatizado;
+6.    Deverá ter gerenciamento bem como cadastro das informações da Planta Genérica de Valores inerente aos
+      terrenos e as edificações, assim como rotinas de atualização da mesma de acordo com a legislação do
+      Município;
+7.    Deverá apresentar o cálculo individualizado por contribuinte para fins de conferência e transparência fiscal;
+8.    Deverá configurar informações inerentes às alíquotas que serão usadas no cálculo do Imposto sobre
+      Propriedade Territorial e Urbana IPTU por período, conforme legislação.
+9.    Deverá permitir o lançamento de geração dos créditos tributários bem como os documentos de arrecadação
+      municipal DAM de todos os Tributos Municipais, tais como: impostos, taxas e contribuição de melhoria.
+10.   Deverá possuir rotinas de lançamento dos créditos tributários e não tributários, processamento dos
+      documentos de arrecadação municipal, calcular multa, juros e correção monetária, permitir a baixa destes
+      de acordo com as regras gerais pertinentes.
+11.   Deverá possuir rotina de envio das informações dos créditos tributários e não tributários na forma do Plano
+      de Contas Aplicado ao Setor Público PCASP, bem como das receitas arrecadadas para o devido registro
+      na contabilidade em conformidade com o regime de competência e a Lei Federal 4.320/64 respectivamente;
+12.   Deverá possibilitar a inscrição em dívida ativa do município os créditos vencidos e não pagos em seus
+      prazos legais, assim como a administração destes créditos inscritos e o registro nos livros de dívida ativa
+      tributária e não tributária (nº do livro, folha e data de inscrição), e emissão do termo e da certidão da dívida
+      ativa;
+13.   Deverá emitir a petição para a execução de créditos inscritos em dívida ativa e controle dos prazos destes;
+14.   Deverá possibilitar a baixa dos créditos inscritos em dívida por cancelamento, remissão e demais requisitos
+      legais de baixa, conforme dispostos no Código Tributário Nacional - CTN;
+15.   Deverá emitir notificações de lançamento, de débitos, de intimação, extrajudicial e de auto de infração, bem
+      como a ordem de serviço de fiscalização e controle destas;
+16.   Deverá emitir relatórios que possibilitem verificar a situação fiscal do contribuinte e faturamento;
+17.   Deverá emitir relatórios gerenciais sobre arrecadação e contribuintes inadimplentes;
+18.   Deverá gerenciar os créditos inadimplentes vencidos, a vencer e parcelados;
+19.   Deverá disponibilizar módulo de mensagem eletrônica (Central de Notificação) onde os usuários
+      administradores do Município possam enviar mensagens a um contribuinte, um grupo de contribuintes ou
+      todos os contribuintes simultaneamente, para fins de informação e/ou advertência;
+20.   Deverá permitir cálculo de juros, multas e correção de débitos correntes podendo variar de ano para ano e
+      de receita para receita;
+21.   Deverá permitir operar com várias atualizações monetárias como forma de cálculo das receitas, com
+      possibilidade de indexadores com intervalo de datas;
+22.   Deverá emitir de 2ª via de licenças pela web, com solução de autenticidade do documento pelo portal do
+      município;
+23.   Deverá permitir a emissão de Certidão Negativa de Débito, Certidão Positiva com Efeitos de Negativa para
+      os contribuintes adimplentes com o erário municipal;
+24.   Deverá fornecer treinamento para os funcionários da Prefeitura;
+25.   Deverá conter aplicação desenvolvida em Java ou PHP, ou outra que possa ser acessada pelos diversos
+      browsers disponíveis pelo mercado sem a necessidade de uma instalação para cada usuário;
+26.   Deverá permitir a hospedagem de banco de dados em Data Center, com serviço Firewall de segurança
+      compartilhado e redundante da respectiva área e serviço de backup dos dados, tudo de responsabilidade pela
+      empresa contratada;
+27.   Deverá permitir acesso compartilhado a um único banco de dados, pelos servidores e contribuintes através
+      da rede mundial de computadores por meio de senhas acesso de uso restrito;
+28.   Deverá possuir solução para recuperação de senhas dos usuários sempre que solicitado, via e-mail;
+29.   Deverá recepcionar os arquivos de pagamento dos contribuintes de forma eletrônica, por meio de rotina
+      específica na qual enseja na baixa da pendência fiscal do contribuinte;
+30.   Deverá manter a integridade da base de dados em todas as transações em situações de quedas de energia e
+      falhas de software/ hardware;
+31.   Deverá garantir a integridade referencial de arquivos e tabelas durante qualquer procedimento realizado
+      dentro do sistema e não permitir a baixa de informações que tenham vínculo com quaisquer outros registros
+      ativos;
+32.   Deverá manter registros de movimentações dos usuários através do código do operador, data/hora da
+      operação;
+33.   Deverá contemplar escrituração fiscal periódica e específica para as instituições financeiras ora denominada
+      Declaração Eletrônica de Serviços de Instituições Financeiras - DES-IF, com base no Plano de Contas Geral
+      estabelecido pelo Banco Central COSIF na conformidade dos padrões ABRASF - ASSOCIAÇÃO
+      BRASILEIRA DOS SECRETÁRIOS DE FINANÇAS, sendo permitindo sua transmissão e recepção de
+      forma manual ou via arquivo digital a partir da versão 3.1 ou posteriores, assim como a geração dos
+      respectivos documentos de arrecadação do ISS;
+34.   Deverá possuir controle de acessos de grupos de usuários em nível de telas, campos, operações e relatórios;
+35.   Deverá permitir controle de acessos dos usuários em nível de telas, campos, operações e relatórios;
+36.   Deverá permitir o cadastro de Lei de Parcelamento de créditos municipais, possibilitando o parcelamento
+      de todos os débitos inscritos ou não em dívida ativa;
+37.   Deverá permitir cadastro de feriados municipais a fim de evitar que o vencimento dos débitos sejam em
+      dias não úteis;
+38.   Deverá possibilitar o cadastramento de permissionários, seja através de concessões, permissões ou
+      autorizações com o devido preenchimento do número de Contrato/Ato;
+39.   Deverá possibilitar a geração do documento de arrecadação do ITBI - IMPOSTO SOBRE A
+      TRANSMISSÃO DE BENS IMÓVEIS, realizar a declaração do valor por parte contribuinte via sistema, a
+      avaliação e os documentos necessários para o cartório, bem como o acompanhamento das fases do processo;
+40.   Deverá conter tela para consulta e emissão das solicitações de diversas Licenças Municipais, possuindo
+      filtros para pesquisa por: CPF/CNPJ, Nome/Razão Social, situação da solicitação, período de tempo,
+      endereço dos imóveis vinculados, CNAE da atividade realizada e tipo de Alvará;
+41.   Deverá permitir a criação de condições extras para emissão da Licença, que deverão ser cadastradas
+      previamente pela administração, onde os servidores responsáveis poderão elencar diversas condições, que
+      deverão ser marcadas como realizadas para o mesmo ser liberado;
+42.   Deverá contemplar consulta inteligente para inserção do CNAE da atividade principal que será exercida
+      para a licença solicitada, de acordo com a tabela oficial atualizada da classificação da natureza jurídica
+      fornecida pelo Instituto Brasileiro de Geografia e Estatística (IBGE) por meio da Comissão Nacional de
+      Classificação (CONCLA), versão 2.3 ou versões posteriores, conforme atualizações;
+43.   Deverá apresentar opção para inserção do imóvel onde funciona o estabelecimento, podendo escolher entre
+      os imóveis do titular do alvará, de outro proprietário ou criar um novo imóvel diretamente na tela de
+      solicitação;
+44.   Deverá permitir o credenciamento dos prestadores de serviços pessoas físicas que desejam emitir Nota
+      Fiscal de Serviço Eletrônica Avulsa assim como o deferimento dos pedidos de credenciamentos solicitados
+      pelo portal do município pelas pessoas jurídicas emissoras de Nota Fiscal de Serviço Eletrônica;
+45.   Deverá permitir o processamento de arquivos de retorno bancários e do arquivo DAF607 relativo ao
+      pagamentos de ISS das empresas optantes do Simples Nacional;
+46.   Deverá possibilitar o processamento dos arquivos PGDAS-D e PGDAS-D 2018, extraídos através de
+      ambiente de acesso exclusivo pela fiscalização municipal, relativo às receitas declaradas pelas empresas
+      optantes do Simples Nacional para apuração dos tributos, enviadas à Secretaria da Receita Federal do Brasil
+      através do Programa Gerador do Documento de Arrecadação do Simples Nacional - PGDAS.
+47.   Deverá possuir consulta e emissão da Declaração PGDAS-D, relativo às informações extraídas do
+      processamento dos arquivos PGDAS-D e PGDAS-D 2018
+48.   Deverá permitir o gerenciamento dos créditos a serem recolhidos pelos contribuintes optantes pelo Simples
+      Nacional;
+49.   Deverá possibilitar a abertura de processo fiscal, disponibilizando todos os documentos necessários para
+      sua execução, desde a Ordem de Serviço e Termo de Início de Fiscalização até o Termo de Encerramento
+      de Fiscalização, Relatório Final e Auto de Infração;
+50.   Deverá permitir o cadastramento de Taxas, com a possibilidade de informar o seu tipo, sua descrição e criar
+      diversos itens da Taxa, com a forma de cálculo conforme disposto na legislação municipal;
+51.   Deverá permitir o cadastramento de receitas de natureza não tributária como, receita de aluguéis,
+      penalidades e preços públicos, dentre outras, a fim de melhor gerenciar evitando confundir com as receitas
+      tributárias, possibilitando informar sua descrição e criar diversos fundamentos, com a forma de cálculo
+      conforme disposto na legislação municipal;
+52.   Deverá possibilitar a emissão de solicitação de licenças em lote, gerando lançamento para todos os
+      contribuintes passíveis de cobrança de forma segura e controlada;
+53.   Deverá contemplar menu para cadastro de fundamentações legais, isto é, as legislações, a fim de
+      fundamentar as isenções, imunidades e/ou benefícios tributários que venham a ser solicitados ou
+      disponibilizados aos contribuintes;
+54.   Deverá possuir rotina para eliminação de duplicidade de cadastro de pessoas e endereços de forma segura,
+      resguardando todos os dados vinculados aos mesmos;
+55.   Deverá conter validação de CPF e CNPJ inválidos, a fim de evitar cadastros indevidos de pessoas
+      desconhecidas;
+56.   Deverá permitir a emissão de Nota Fiscal de Serviço Eletrônica Avulsa para as pessoas físicas e ou jurídicas
+      estabelecidas em outras localidades da diferentes do Município;
+57.   Deverá permitir integração com o programa Empresa Mais Simples da Junta Comercial do Estado do Ceará
+      - JUCEC, a fim de receber e enviar informações acerca da constituição, alterações e baixa das empresas que
+      exercem atividades de baixo risco no município;
+58.   Deverá permitir a cobrança em massa e/ou individual dos permissionários do município, sendo possível
+      configurar e gerenciar as cobranças por exercício e as dividir em períodos mensais, bimestrais, trimestrais
+      ou conforme a administração entender ser mais eficiente.
+59.   Deverá possuir módulo para cobrança de Tarifa de Água de forma autônoma, possibilitando o cadastro das
+      unidades consumidoras e o gerenciamento e parametrização da cobrança por exercício e a dividir em
+      períodos mensais, bimestrais, trimestrais ou conforme a administração entender ser mais eficiente.
+60.   Deverá permitir o gerenciamento dos parcelamentos de débitos (REFIS) realizados pelos contribuintes,
+      podendo realizar consultas individuais ou por períodos, disponibilizando relatórios para a inteligência fiscal.
+61.   Deverá possibilitar o pagamento das receitas via PIX, permitindo ao contribuinte realizar o recolhimento
+      por qualquer instituição financeira. O valor é creditado diretamente na conta conveniada da prefeitura. O
+      DAM é gerado com um QR Code para facilitar o pagamento.
+62.   Deverá permitir o cadastro e gerenciamento de substitutos tributários para a retenção de tributos diretamente
+      na fonte.
+63.   Deverá possuir aplicação responsiva que permite o acesso ao sistema através de qualquer dispositivo
+      tecnológico com acesso à internet, se adaptando ao tamanho da tela utilizada.
+
+
+
+
+                                SOFTWARE NOTA FISCAL ELETRÔNICA
+1.    Deverá permitir o gerenciamento de usuários administradores O sistema deverá permitir o controle de
+      usuários do Município pelo administrador e a guarda dos históricos dos registros realizados por usuário,
+      bem como a configuração das permissões de acesso;
+2.    Deverá conter Integração instantânea com os demais módulos tributários sendo inaceitável intervalo para
+      importação de dados entre esses ou execução de rotinas complementares;
+3.    Deverá permitir a emissão de Nota Fiscal Eletrônica pelo contribuinte, cancelamento e substituição no
+      formato e regras estabelecidas pelo padrão ABRASF              ASSOCIAÇÃO BRASILEIRA DAS
+      SECRETARIAS DE FINANÇAS DAS CAPITAIS;
+4.    Deverá possibilitar o encerramento mensal de escrituração Fiscal Eletrônica com opção de impressão,
+      contemplando o encerramento das obrigações para contribuintes e substitutos/responsáveis;
+5.    Deverá conter livro digital da escrituração fiscal com a opção de download e exportação de arquivos;
+6.    Deverá permitir a emissão de Declaração de Retenção do ISS para empresas tomadoras de serviços que
+      realizam retenção na fonte;
+7.    Deverá permitir que o contribuinte realize todas as suas rotinas de emissão de documentos fiscais,
+      cancelamento, encerramento e emissão do documento de arrecadação através da rede mundial de
+      computadores;
+8.    Deverá conter rotina de envio de informações periódicas inerentes à receita arrecadada para contabilidade
+      por meio de solução integrada;
+9.    Deverá realizar as alterações necessárias para fins de adaptação às regras estabelecidas pelo CTN Código
+      Tributário Nacional, legislação do Simples Nacional e Lei Complementar nº 116/2003 e suas possíveis
+      alterações;
+10.   Deverá possuir recurso de recepção de RECIBO PROVISÓRIO DE SERVIÇOS - RPS, através de
+      webservices, permitindo a integração do sistema com integração de empresas;
+11.   Deverá emitir relatórios gerenciais específicos inerentes a faturamento periódico;
+12.   Deverá disponibilizar módulo de mensagem eletrônica (Central de Notificação) onde os usuários
+      administradores do Município possam enviar mensagens a um contribuinte, um grupo de contribuintes ou
+      todos os contribuintes simultaneamente, para fins de informação e/ou advertência;
+13.   Deverá possuir funcionalidade de autenticação verificação via web das notas fiscais eletrônicas através de
+      código específico e ainda por meio de ferramenta QR code (quick response), a fim de evitar a emissão de
+      documentos fiscais fraudulentos;
+14.   Deverá possuir funcionalidade envio de declaração mensal de serviços prestados e tomados, contendo
+      protocolo, documento impresso e opção de retificação;
+15.
+      financeiros e ou contábeis;
+16.   Deverá permitir a emissão de declaração de retenção de ISS na fonte, contendo os dados de todas as
+      retenções realizadas na competência;
+17.   Deverá permitir a emissão de notas fiscais para pessoas jurídicas imunes e sem incidência de imposto sobre
+      serviços como instituições sem fins lucrativos por exemplo;
+18.   Deverá conter ferramenta auxiliar que realize o cálculo dos tributos e contribuições federais de acordo com
+      as alíquotas vigentes no momento da emissão da nota fiscal de serviços eletrônica;
+19.   Deverá permitir emissão de notas fiscais para a pessoa jurídica do exterior, nos moldes definidos pela
+      ABRASF e em obediência a normas gerais de tributação do ISS, Lei Complementar 116/2003 e suas
+      alterações;
+20.   Deverá permitir controle das alíquotas do ISS de acordo com os subitens da lista de serviços;
+21.   Deverá adaptar a metodologia de emissão e preenchimento de alíquota na conformidade da Legislação
+      Municipal e Legislação do Simples Nacional a fim de manter -se sempre atualizados às Leis Federais;
+22.   Deverá conter escrituração fiscal periódica e específica para as instituições financeiras ora denominada
+      Declaração Eletrônica de Serviços de Instituições Financeiras - DES-IF, com base no Plano de Contas Geral
+      estabelecido pelo Banco Central COSIF na conformidade dos padrões ABRASF - ASSOCIAÇÃO
+      BRASILEIRA DOS SECRETÁRIOS DE FINANÇAS, sendo permitindo sua transmissão e recepção de
+      forma manual ou via arquivo digital a partir da versão 3.1 ou posteriores, assim como a geração dos
+      respectivos documentos de arrecadação do ISS;
+23.   Deverá permitir o gerenciamento das deduções da base de cálculo do ISS nas notas fiscais na conformidade
+      da Legislação Municipal, inclusive referente a dedução de materiais pelas construtoras a fim de inibir a
+      evasão fiscal;
+24.   Deverá permitir acesso público a nota fiscal pela internet desde que digitado os dados da nota e prestador
+      de serviços, sem a necessidade de cadastros de senha do interessado;
+25.   Deverá permitir incluir a descriminação do serviço das notas fiscais, tanto em texto livre com até 2.000
+      caractéres quanto em discriminação de itens, contendo descriminação, quantidade e valor unitário;
+26.   Deverá permitir o processamento de arquivos de retorno bancários e do arquivo DAF607 relativo ao
+      pagamentos de ISS das empresas optantes do Simples Nacional;
+27.   Deverá permitir o processamento dos arquivos PGDAS-D e PGDAS-D 2018, extraídos através de ambiente
+      de acesso exclusivo pela fiscalização municipal, relativo às receitas declaradas pelas empresas optantes do
+      Simples Nacional para apuração dos tributos, enviadas à Secretaria da Receita Federal do Brasil através do
+      Programa Gerador do Documento de Arrecadação do Simples Nacional - PGDAS.
+28.   Deverá permitir o cruzamento do faturamento das notas fiscais emitidas no sistema com as informações
+      oficiais extraídas do Simples Nacional.
+29.   Deverá conter gerenciamento dos créditos a serem recolhidos pelos contribuintes optantes pelo Simples
+      Nacional;
+30.   Deverá permitir o controle das alíquotas de acordo com a receita bruta dos últimos 12 meses;
+31.   Deverá permitir o cruzamento dos valores recolhidos no DAF 607 com os créditos oriundos da escrituração
+      fiscal do sistema a fim de apurar possíveis diferenças;
+32.   Deverá permitir o acompanhamento do faturamento anual das empresas para fins de subsidiar processo de
+      desenquadramento de empresas e microempreendedores - MEI;
+33.   Deverá possibilitar a leitura dos arquivos disponibilizados pela RFB - Receita Federal do Brasil referente a
+      toda movimentação dos contribuintes no que se refere a entrada, saída, ingresso, enquadramento e
+      desenquadramento e etc.
+34.   Deverá fornecer treinamento para os funcionários da Prefeitura;
+35.   Deverá conter aplicação desenvolvida em Java ou PHP, ou outra que possa ser acessada pelos diversos
+      browsers disponíveis pelo mercado sem a necessidade de uma instalação para cada usuário;
+36.   Deverá permitir a hospedagem de banco de dados em Data Center, com serviço Firewall de segurança
+      compartilhado e redundante da respectiva área e serviço de backup dos dados, tudo de responsabilidade pela
+      empresa contratada;
+37.   Deverá permitir acesso compartilhado a um único banco de dados, pelos servidores e contribuintes através
+      da rede mundial de computadores por meio de senhas acesso de uso restrito;
+38.   Deverá possuir solução para recuperação de senhas dos usuários sempre que solicitado, via e-mail;
+39.   Deverá recepcionar os arquivos de pagamento dos contribuintes de forma eletrônica, por meio de rotina
+      específica na qual enseja na baixa da pendência fiscal do contribuinte;
+40.   Deverá manter a integridade da base de dados em todas as transações em situações de quedas de energia e
+      falhas de software/ hardware;
+41.   Deverá garantir a integridade referencial de arquivos e tabelas durante qualquer procedimento realizado
+      dentro do sistema e não permitir a baixa de informações que tenham vínculo com quaisquer outros registros
+      ativos;
+42.   Deverá manter registros de movimentações dos usuários através do código do operador, data/hora da
+      operação;
+43.   Deverá possibilitar o pagamento do ISS via PIX, permitindo ao contribuinte realizar o recolhimento por
+      qualquer instituição financeira. O valor é creditado diretamente na conta conveniada da prefeitura. O DAM
+      é gerado com um QR Code para facilitar o pagamento.
+    44.   Deverá permitir o cadastro e gerenciamento de substitutos tributários para a retenção de tributos diretamente
+          na fonte.
+    45.   Deverá possuir aplicação responsiva que permite o acesso ao sistema através de qualquer dispositivo
+          tecnológico com acesso à internet, se adaptando ao tamanho da tela utilizada.
+
+
+
+4. DOS REQUISITOS DA CONTRATAÇÃO
+
+4.1. A descrição dos requisitos da contratação encontra-se pormenorizada em tópico específico dos Estudos
+Técnicos Preliminares, apêndice deste Termo de Referência.
+
+4.2. Não será admitida a subcontratação do objeto contratual.
+
+
+
+5. DO MODELO DE EXECUÇÃO CONTRATUAL
+
+5.1. O prazo de execução dos serviços será de de 12 meses, contado da emissão da assinatura do contrato .
+
+5.2. Caso não seja possível a execução dos serviços no prazo avençado, o contratado deverá comunicar as
+razões respectivas com pelo menos 30 (trinta) dias de antecedência para que o pleito de prorrogação de
+prazo seja analisado pela contratante, ressalvadas situações de caso fortuito e força maior.
+
+
+
+6. DO MODELO DE GESTÃO DO CONTRATO
+
+6.1. O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as
+normas da Lei nº 14.133, de 2021, e cada parte responderá pelas consequências de sua inexecução total ou
+parcial (caput do art. 115 da Lei nº 14.133, de 2021).
+
+6.2. Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma de execução
+será prorrogado automaticamente pelo tempo correspondente, anotadas tais circunstâncias mediante
+simples apostila (§5°do art. 115 da Lei nº 14.133, de 2021).
+
+6.3. As comunicações entre o órgão ou entidade e o contratado devem ser realizadas por escrito sempre que
+o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de mensagem eletrônica para esse fim
+.
+
+6.4. O órgão ou entidade poderá convocar representante do Contratado para adoção de providências que
+devam ser cumpridas de imediato.
+
+6.5. Após a assinatura do termo de contrato ou instrumento equivalente, o órgão ou entidade convocará o
+representante do contratado para reunião inicial para apresentação do plano de fiscalização, que conterá
+informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para
+execução do objeto, do plano complementar de execução do contratado, quando houver, do método de
+aferição dos resultados e das sanções aplicáveis, dentre outros.
+6.6. A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do contrato, ou pelos
+respectivos substitutos (caput do art. 117 da Lei nº 14.133, de 2021).
+
+6.7. O fiscal técnico do contrato acompanhará a execução do contrato, para que sejam cumpridas todas as
+condições estabelecidas no contrato, de modo a assegurar os melhores resultados para a Administração.
+
+        6.7.1. O fiscal técnico do contrato anotará no histórico de gerenciamento do contrato todas as
+ocorrências relacionadas à execução do contrato, com a descrição do que for necessário para a regularização
+das faltas ou dos defeitos observados;
+
+        6.7.2. Identificada qualquer inexatidão ou irregularidade, o fiscal técnico do contrato emitirá
+notificações para a correção da execução do contrato, determinando prazo para a correção;
+
+        6.7.3. O fiscal técnico do contrato informará ao gestor do contato, em tempo hábil, a situação que
+demandar decisão ou adoção de medidas que ultrapassem sua competência, para que adote as medidas
+necessárias e saneadoras, se for o caso.
+
+        6.7.4. No caso de ocorrências que possam inviabilizar a execução do contrato nas datas aprazadas,
+o fiscal técnico do contrato comunicará o fato imediatamente ao gestor do contrato (inciso V do art. 22 do
+Decreto nº 11.246, de 2022).
+
+        6.7.5. O fiscal técnico do contrato comunicar ao gestor do contrato, em tempo hábil, o término do
+contrato sob sua responsabilidade, com vistas à renovação tempestiva ou à prorrogação contratual.
+
+6.8. O fiscal administrativo do contrato verificará a manutenção das condições de habilitação da contratada,
+acompanhará o empenho, o pagamento, as garantias, as glosas e a formalização de apostilamento e termos
+aditivos, solicitando quaisquer documentos comprobatórios pertinentes, caso necessário.
+
+        6.8.1. Caso ocorram descumprimento das obrigações contratuais, o fiscal administrativo do
+contrato atuará tempestivamente na solução do problema, reportando ao gestor do contrato para que tome
+as providências cabíveis, quando ultrapassar a sua competência.
+
+6.9. O gestor do contrato coordenará a atualização do processo de acompanhamento e fiscalização do
+contrato contendo todos os registros formais da execução no histórico de gerenciamento do contrato, a
+exemplo da ordem de serviço, do registro de ocorrências, das alterações e das prorrogações contratuais,
+elaborando relatório com vistas à verificação da necessidade de adequações do contrato para fins de
+atendimento da finalidade da administração.
+
+        6.9.1. O gestor do contrato acompanhará a manutenção das condições de habilitação da contratada,
+para fins de empenho de despesa e pagamento, e anotará os problemas que obstem o fluxo normal da
+liquidação e do pagamento da despesa no relatório de riscos eventuais.
+
+        6.9.2. O gestor do contrato acompanhará os registros realizados pelos fiscais do contrato, de todas
+as ocorrências relacionadas à execução do contrato e as medidas adotadas, informando, se for o caso, à
+autoridade superior àquelas que ultrapassarem a sua competência.
+        6.9.3. O gestor do contrato emitirá documento comprobatório da avaliação realizada pelos fiscais
+técnico, administrativo e setorial quanto ao cumprimento de obrigações assumidas pelo contratado, com
+menção ao seu desempenho na execução contratual, baseado nos indicadores objetivamente definidos e
+aferidos, e a eventuais penalidades aplicadas, devendo constar do cadastro de atesto de cumprimento de
+obrigações.
+
+        6.9.4. O gestor do contrato tomará providências para a formalização de processo administrativo de
+responsabilização para fins de aplicação de sanções, a ser conduzido pela comissão de que trata o art. 158
+da Lei nº 14.133, de 2021, ou pelo agente ou pelo setor com competência para tal, conforme o caso.
+
+6.10. O fiscal administrativo do contrato comunicará ao gestor do contrato, em tempo hábil, o término do
+contrato sob sua responsabilidade, com vistas à tempestiva renovação ou prorrogação contratual.
+
+6.11. O gestor do contrato deverá elaborará relatório final com informações sobre a consecução dos
+objetivos que tenham justificado a contratação e eventuais condutas a serem adotadas para o aprimoramento
+das atividades da Administração.
+
+
+
+7. DOS CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+
+7.1. Os serviços serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com a
+nota fiscal ou instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e
+fiscalização do contrato, para efeito de posterior verificação de sua conformidade com as especificações
+constantes neste Termo de Referência e na proposta.
+
+7.2. Os serviços poderão ser rejeitados, no todo ou em parte, quando em desacordo com as especificações
+constantes neste Termo de Referência e na proposta, devendo ser substituídos no prazo de 03 (três) dias, a
+contar da notificação do contratado, às suas custas, sem prejuízo da aplicação das penalidades.
+
+7.3. O recebimento definitivo ocorrerá no prazo de 15 (quinze) dias, a contar do recebimento da nota fiscal
+ou instrumento de cobrança equivalente pela Administração, após a verificação da qualidade e quantidade
+do material e consequente aceitação mediante termo detalhado.
+
+7.4. O prazo para recebimento definitivo poderá ser excepcionalmente prorrogado, de forma justificada,
+por igual período, quando houver necessidade de diligências para a aferição do atendimento das exigências
+contratuais.
+
+7.5. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e quantidade, deverá
+ser observado o teor do art. 143 da Lei nº 14.133, de 2021, comunicando-se à empresa para emissão de
+Nota Fiscal no que pertine à parcela incontroversa da execução do objeto, para efeito de liquidação e
+pagamento.
+
+7.6. O prazo para a solução, pelo contratado, de inconsistências na execução do objeto ou de saneamento
+da nota fiscal ou instrumento de cobrança equivalente, verificadas pela Administração durante a análise
+prévia à liquidação de despesa, não será computado para os fins do recebimento definitivo.
+7.7. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela
+segurança do serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato.
+
+7.8. Recebida a nota fiscal ou instrumento de cobrança equivalente, correrá o prazo de dez dias úteis para
+fins de liquidação, na forma desta seção, prorrogáveis por igual período.
+
+        7.8.1. O prazo de que trata o item anterior será reduzido à metade, mantendo-se a possibilidade de
+prorrogação, no caso de contratações decorrentes de despesas cujos valores não ultrapassem o limite de que
+trata o inciso II do art. 75 da Lei nº 14.133, de 2021.
+
+7.9. Para fins de liquidação, quando cabível, o setor competente deverá verificar se a nota fiscal ou
+instrumento de cobrança equivalente apresentado expressa os elementos necessários e essenciais do
+documento, tais como:
+
+        a) o prazo de validade;
+
+        b) a data da emissão;
+
+        c) os dados do contrato e do órgão contratante;
+
+        d) o período respectivo de execução do contrato;
+
+        e) o valor a pagar; e
+
+        f) eventual destaque do valor de retenções tributárias cabíveis.
+
+7.10. Havendo erro na apresentação da nota fiscal ou instrumento de cobrança equivalente, ou circunstância
+que impeça a liquidação da despesa, esta ficará sobrestada até que o contratado providencie as medidas
+saneadoras, reiniciando-se o prazo após a comprovação da regularização da situação, sem ônus ao
+contratante;
+
+7.11. A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhado da
+comprovação da regularidade fiscal, constatada por meio de consulta junto ao cadastro de fornecedores ou
+no registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP) ou, na
+impossibilidade de acesso ao referido Sistema, mediante consulta aos sítios eletrônicos oficiais ou à
+documentação mencionada no art. 68 da Lei nº 14.133, de 2021.
+
+7.12. A Administração deverá realizar consulta ao o cadastro de fornecedores ou no registro cadastral
+unificado disponível no Portal Nacional de Contratações Públicas (PNCP) para:
+
+        a) verificar a manutenção das condições de habilitação exigidas no edital;
+
+        b) identificar possível razão que impeça a participação em licitação, no âmbito do órgão ou
+entidade, que implique proibição de contratar com o Poder Público, bem como ocorrências impeditivas
+indiretas.
+
+7.13. Constatando-se, junto o cadastro de fornecedores ou no registro cadastral unificado disponível no
+Portal Nacional de Contratações Públicas (PNCP), a situação de irregularidade do contratado, será
+providenciada sua notificação, por escrito, para que, no prazo de 5 (cinco) dias úteis, regularize sua situação
+ou, no mesmo prazo, apresente sua defesa. O prazo poderá ser prorrogado uma vez, por igual período, a
+critério do contratante.
+
+7.14. Não havendo regularização ou sendo a defesa considerada improcedente, o contratante deverá
+comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal quanto à inadimplência do
+contratado, bem como quanto à existência de pagamento a ser efetuado, para que sejam acionados os meios
+pertinentes e necessários para garantir o recebimento de seus créditos.
+
+7.15. Persistindo a irregularidade, o contratante deverá adotar as medidas necessárias à rescisão contratual
+nos autos do processo administrativo correspondente, assegurada ao contratado a ampla defesa.
+
+7.16. Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até que se decida
+pela rescisão do contrato, caso o contratado não regularize sua situação junto ao o cadastro de fornecedores
+ou no registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP).
+
+
+
+7.17. Em atendimento ao inciso VI do art. 92 da Lei Federal nº 14.133 de 1º de abril de 2021, o pagamento
+será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa.
+
+7.18. No caso de atraso pelo Contratante, os valores devidos ao contratado serão atualizados
+monetariamente entre o termo final do prazo de pagamento até a data de sua efetiva realização, mediante
+aplicação do Índice Nacional de Preços ao Consumidor Amplo (IPCA) de correção monetária.
+
+7.19. O pagamento será realizado por meio de ordem bancária, para crédito em banco, agência e conta
+corrente indicados pelo contratado.
+
+7.20. Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para
+pagamento.
+
+7.21. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+
+        7.21.1. Independentemente do percentual de tributo inserido na planilha, quando houver, serão
+retidos na fonte, quando da realização do pagamento, os percentuais estabelecidos na legislação vigente.
+
+7.22. O contratado regularmente optante pelo Simples Nacional, nos termos da Lei Complementar nº 123,
+de 2006, não sofrerá a retenção tributária quanto aos impostos e contribuições abrangidos por aquele
+regime. No entanto, o pagamento ficará condicionado à apresentação de comprovação, por meio de
+documento oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei
+Complementar.
+
+7.23.A antecipação de pagamento somente será permitida se propiciar sensível economia de recursos ou se
+representar condição indispensável para a obtenção do bem ou para a prestação do serviço, conforme
+determina o § 1º do art. 145 da lei Federal nº 14.133/21.
+8. DA FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+
+8.1. O fornecedor será selecionado por meio da realização de procedimento de licitação, na modalidade
+pregão, sob a forma eletrônica, com adoção do critério de julgamento pelo Menor Preço
+
+8.2. Para fins de habilitação, deverá o licitante comprovar os seguintes requisitos:
+
+
+                                           Habilitação Jurídica
+
+8.3. Empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo da Junta
+Comercial da respectiva sede, comprovando possuir atividade econômica similar ao objeto licitado;
+
+8.4. Microempreendedor Individual - MEI: Certificado da Condição de Microempreendedor Individual -
+CCMEI, comprovando possuir atividade econômica similar ao objeto licitado, cuja aceitação ficará
+condicionada à verificação da autenticidade no sítio https://www.gov.br/empresas-e-negocios/pt-
+br/empreendedor;
+
+8.5. Sociedade empresária, sociedade limitada unipessoal - SLU ou sociedade identificada como empresa
+individual de responsabilidade limitada - EIRELI: inscrição do ato constitutivo, estatuto ou contrato social
+no Registro Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva sede, comprovando
+possuir atividade econômica similar ao objeto licitado, acompanhada de documento comprobatório de seus
+administradores;
+
+8.6. Sociedade empresária estrangeira: portaria de autorização de funcionamento no Brasil, publicada no
+Diário Oficial da União e arquivada na Junta Comercial da unidade federativa onde se localizar a filial,
+agência, sucursal ou estabelecimento, a qual será considerada como sua sede, conforme Instrução
+Normativa DREI/ME nº 77, de 18 de março de 2020, comprovando possuir atividade econômica similar ao
+objeto licitado.
+
+8.7. Sociedade simples: inscrição do ato constitutivo no Registro Civil de Pessoas Jurídicas do local de sua
+sede, comprovando possuir atividade econômica similar ao objeto licitado, acompanhada de documento
+comprobatório de seus administradores;
+
+8.8. Filial, sucursal ou agência de sociedade simples ou empresária: inscrição do ato constitutivo da filial,
+sucursal ou agência da sociedade simples ou empresária, respectivamente, no Registro Civil das Pessoas
+Jurídicas ou no Registro Público de Empresas Mercantis onde opera, com averbação no Registro onde tem
+sede a matriz, comprovando possuir atividade econômica similar ao objeto licitado.
+
+8.9. Sociedade cooperativa: ata de fundação e estatuto social, com a ata da assembleia que o aprovou,
+devidamente arquivado na Junta Comercial ou inscrito no Registro Civil das Pessoas Jurídicas da respectiva
+sede, comprovando possuir atividade econômica similar ao objeto licitado, além do registro de que trata o
+art. 107 da Lei nº 5.764, de 16 de dezembro 1971.
+
+8.10. Os documentos apresentados deverão estar acompanhados de todas as alterações ou da consolidação
+respectiva.
+
+
+                                 Habilitação Fiscal, Social e Trabalhista
+8.11. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ);
+
+8.12. Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de certidão expedida
+conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da Fazenda
+Nacional (PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União (DAU) por
+elas administrados, inclusive aqueles relativos à Seguridade Social, nos termos da Portaria Conjunta nº
+1.751, de 02 de outubro de 2014, do Secretário da Receita Federal do Brasil e da Procuradora-Geral da
+Fazenda Nacional;
+
+8.13. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS);
+
+8.14. Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante a apresentação
+de certidão negativa ou positiva com efeito de negativa, nos termos do Título VII-A da Consolidação das
+Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+
+8.15. Prova de inscrição no cadastro de contribuintes Estadual/Municipal/Distrital relativo ao domicílio ou
+sede do fornecedor, pertinente ao seu ramo de atividade e compatível com o objeto contratual.
+
+8.16. Prova de regularidade com a Fazenda Estadual/Municipal/Distrital do domicílio ou sede do
+fornecedor, relativa à atividade em cujo exercício contrata ou concorre;
+
+8.17. Caso o fornecedor seja considerado isento dos tributos estaduais/municipais ou distritais relacionados
+ao objeto contratual, deverá comprovar tal condição mediante a apresentação de declaração da Fazenda
+respectiva do seu domicílio ou sede, ou outra equivalente, na forma da lei.
+
+8.18. O licitante enquadrado como microempreendedor individual que pretenda auferir os benefícios do
+tratamento diferenciado previstos na Lei Complementar nº 123, de 2006, estará dispensado da prova de
+inscrição nos cadastros de contribuintes estadual e municipal.
+
+
+                                  Qualificação Econômico-Financeira
+
+8.19. Certidão negativa de insolvência civil expedida pelo distribuidor do domicílio ou sede do licitante,
+caso se trate de pessoa física (alínea "c" do inciso II do art. 5º da IN Seges/ME nº 116, de 2021) ou de
+sociedade simples;
+
+8.20. Certidão negativa de falência expedida pelo distribuidor da sede do licitante (inciso II do art. 69 da
+Lei nº 14.133, de 2021);
+
+8.21. Balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis dos
+2 (dois) últimos exercícios sociais, quais sejam 2024 e 2025, comprovando;
+
+        8.21.1. índices de Liquidez Geral (LG), Liquidez Corrente (LC), e Solvência Geral (SG) superiores
+a 1 (um, obtidos pela aplicação das seguintes fórmulas:
+                 I - Liquidez Geral (LG) = (Ativo Circulante + Realizável a Longo Prazo) ÷ (Passivo
+        Circulante + Passivo Não Circulante);
+                II - Solvência Geral (SG) = (Ativo Total) ÷ (Passivo Circulante +Passivo não Circulante);
+        e
+                III - Liquidez Corrente (LC) = (Ativo Circulante) ÷ (Passivo Circulante).;
+
+
+        8.21.2. As empresas criadas no exercício financeiro da licitação deverão atender a todas as
+exigências da habilitação e poderão substituir os demonstrativos contábeis pelo balanço de abertura, exceto
+para os índices exigidos no item 8.21.1. (Lei nº 14.133, de 2021, art. 65, §1º).
+
+
+         8.21.3. Os documentos referidos acima limitar-se-ão ao último exercício no caso de a pessoa
+jurídica ter sido constituída há menos de 2 (dois) anos;
+
+
+        8.21.4. Os documentos referidos acima deverão ser exigidos com base no limite definido pela
+Receita Federal do Brasil para transmissão da Escrituração Contábil Digital - ECD ao Sped.
+
+
+8.22. Caso o licitante apresente resultado inferior ou igual a 1 (um) em qualquer dos índices de Liquidez
+Geral (LG), Solvência Geral (SG) e Liquidez Corrente (LC), será exigido para fins de habilitação capital
+mínimo OU patrimônio líquido mínimo de 10% (dez por cento) do valor total estimado da contratação.
+
+
+8.23. A empresa licitante deverá comprovar possuir patrimônio líquido mínimo de 10% (dez por cento) do
+valor estimado da contratação, para os quais esteja participando, objeto do edital, nos termos do § 4º, do
+caput do art. 69, da lei 14.133/2021, devendo ser informado o valor do capital mínimo ou patrimônio líquido
+da empresa licitante
+
+
+8.24. O balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis
+limitar-se-ão ao último exercício no caso de a pessoa jurídica ter sido constituída há menos de 2 (dois) anos
+(§ 6º do art. 69 da Lei nº 14.133, de 2021).
+         8.24.1. No caso de fornecimento de bens para pronta entrega, não será exigida da microempresa ou
+da empresa de pequeno porte a apresentação de balanço patrimonial do último exercício social.
+
+8.25. O balanço patrimonial, as demonstrações contábeis e os índices, dos 02(dois) últimos anos, deverão
+ser credenciados por profissional habilitado da área contábil, demonstrando para isso, a seguinte
+documentação complementar:
+    a. Certidão de Habilitação Profissional do Contador emitida pelo Conselho Regional de Contabilidade
+        em plena validade.
+
+
+                                           Qualificação Técnica
+
+8.26. Para fins de comprovação da capacidade técnico-operacional da licitante, comprovação de aptidão
+para execução dos serviços similares de complexidade tecnológica e operacional equivalente ou superior
+com o objeto desta contratação, ou com o item pertinente, por meio da apresentação de certidão(ões) ou
+atestado(s) demonstrando experiência de no mínimo 03 (três) anos, emitido(s)por pessoas jurídicas de
+direito público ou privado, ou regularmente emitido(s) pelo conselho profissional competente, quando for
+o caso.
+8.27. Os atestados de capacidade técnica poderão ser apresentados em nome da matriz ou da filial do
+fornecedor.
+
+8.28. Para fins de comprovação da capacidade técnico-profissional da licitante, possuir no mínimo 1 (um)
+profissional (is) de nível superior da área de T.l. (tecnologia da informação) reconhecido(s) pelo Conselho
+Regional de Administração - CRA. A comprovação de vínculo profissional será feita através de, no mínimo,
+um dos seguintes documentos:
+        a) Cópia autenticada da Carteira de trabalho (CTPS) em que conste a licitante omo contratante;
+        b) Em se tratando de sócio ou diretor, através do estatuto ou contrato social atual e onsolidado;
+ou
+        c) Contrato de trabalho/prestação de serviços em que conste a licitante como contratante com
+firma reconhecida.
+
+
+8.29. O licitante disponibilizará todas as informações necessárias à comprovação da legitimidade dos
+atestados, apresentando, quando solicitado pela Administração, cópia do contrato que deu suporte à
+contratação, endereço atual da contratante e local em que foi executado o objeto contratado, dentre outros
+documentos.
+
+
+9. DA ADEQUAÇÃO ORÇAMENTÁRIA
+
+9.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados
+no Orçamento, na(s) dotação(ções) 0601.04.122.0021.2.088 - GESTÃO ADMINISTRATIVA DO
+GOVERNO MUNICIPAL, no(s) elemento(s) de despesa(s): 33904000 - Serviços de Tecnologia da
+Informação e Comunicação      Pessoa Jurídica; na seguinte fonte de recursos 1.500.0000.00 Recursos não
+vinculados de Impostos.
+
+9.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após aprovação da Lei
+Orçamentária respectiva e liberação dos créditos correspondentes, mediante apostilamento.
+
+
+10. DA EXIGÊNCIA DE APRESENTAÇÃO DE PROVA DE CONCEITO (POC) PARA
+ACEITAÇÃO DO OBJETO PARA FINS DE CONTRATAÇÃO
+
+10.1. Como os sistemas objeto do presente processo caracterizam-se por plataformas de uso contínuo,
+devendo ser implantados imediatamente após a contratação, é fundamental que a Licitante que irá ser
+contratada comprove já ter uma solução com funcionalidades nativas para atendimento às necessidades da
+Prefeitura Municipal de Itaiçaba. A comprovação do cumprimento das especificações exigidas pelo sistema
+deverá ser feita pela demonstração do mesmo à equipe técnica da Contratante.
+
+10.2. Para a apresentação de Prova de Conceito (POC) para aceitação para fins de contratação, serão
+observados os seguintes pontos:
+10.2.1. Após a fase de lances, antecedente à aceitação da proposta quanto ao valor, o interessado
+classificado provisoriamente em primeiro lugar deverá apresentar a Prova de Conceito (POC) para
+aceitação para fins de contratação, que terá data, local e horário de sua realização divulgados por mensagem
+no sistema pelo(a) Pregoeiro(a), cuja presença será facultada a todos os interessados, incluindo os demais
+fornecedores interessados.
+
+10.2.2. É facultada prorrogação do prazo estabelecido, a partir de solicitação fundamentada no chat pelo
+interessado, antes de findo o prazo.
+
+10.2.3. A apresentação de Prova de Conceito (POC) poderá ser realizada no prédio da Secretaria Municipal
+de Administração, Finanças e Planejamento, no endereço Rua Cel. João Correia, nº 298, Centro, Itaiçaba-
+Ce, no prazo limite de 02 (dois) dias úteis no horário de funcionamento, após mensagem no sistema pelo(a)
+Pregoeiro(a), sendo que o licitante assume total responsabilidade pela realização da apresentação e por
+eventual atraso na realização da apresentação.
+
+10.2.4. A empresa assume total responsabilidade pela realização da apresentação da POC e por eventual
+atraso em sua realização.
+
+10.2.5. No caso de não haver a realização da apresentação da POC ou ocorrer atraso para a sua realização,
+sem justificativa aceita, ou em havendo reprovação da apresentação da POC, a proposta será recusada e
+consequentemente desclassificada.
+
+10.2.6. Se a realização da apresentação da POC pelo primeiro classificado não for aprovada, será analisada
+a aceitabilidade da proposta ou lance ofertado pelo segundo classificado. Seguir-se-á com a realização da
+apresentação da POC subsequente e, assim, sucessivamente, até a aprovação de uma que atenda às
+especificações constantes neste Termo de Referência.
+
+10.2.7. Ocorrendo a sequência estabelecida nos itens 10.2.5 e 10.2.6, é facultado ao Pregoeiro realizar
+negociação do valor do lote com o segundo colocado e, assim, sucessivamente.
+
+10.2.8. Os interessados deverão colocar à disposição da Administração todas as condições indispensáveis
+à realização de testes e fornecer, sem ônus, os manuais impressos em língua portuguesa, necessários ao seu
+perfeito manuseio, quando for o caso.
+
+10.2.9. Serão avaliados os seguintes aspectos e padrões mínimos de aceitabilidade:
+
+10.2.9.1. A Prova de Conceito (POC) avaliará, os itens relacionados no subitem 3.2 deste Termo de
+Referência, com os critérios Satisfatório ou Não Satisfatório, sendo ao final da Prova de Conceito, emitido
+Laudo Avaliativo pela equipe técnica da Contratante, com o Resultado Aprovado ou Reprovado,
+devidamente justificado, para os requisitos elencados.
+
+10.2.9.2. A Prova de Conceito (POC) consistirá da apresentação dos softwares/sistemas objeto desta
+licitação;
+10.2.9.3. A POC permitirá a averiguação prática das funcionalidades e características do sistema/software
+e sua real compatibilidade com os requisitos deste termo de referência;
+
+10.2.9.4. Não será permitido, durante a realização da Prova de Conceito (POC), uso de apresentações em
+slides ou vídeos quando tratarem da confirmação dos requisitos constantes neste Termo de Referência;
+
+10.2.9.5. A infração de quaisquer das regras estabelecidas neste capítulo desclassificará a licitante;
+
+10.2.9. O Laudo Avaliativo pela equipe técnica da Contratante, com o Resultado Aprovado ou
+Reprovadoserá divulgado em data e horário a serem estabelecidos por meio de mensagem do(a)
+Pregoeiro(a) no sistema.
+
+
+
+11. DA PARTICIPAÇÃO DE EMPRESAS REUNIDAS SOB A FORMA DE CONSÓRCIO
+
+11.1. Tendo em vista que, é prerrogativa do Poder Público, na condição de contratante, a escolha da
+participação, ou não, de empresas constituídas sob a forma de consórcio, com as devidas justificativas,
+conforme se depreende da literalidade do texto da Lei Federal nº 14.133/2021, art. 18, inciso IX e, ainda, o
+entendimento do Acórdão TCU nº 1316/2010, que atribui à Administração a prerrogativa de admissão de
+consórcios em licitações por ela promovidas, fica vedada a participação de empresas reunidas sob a forma
+de consórcio, sendo que, neste caso o objeto a ser licitado não envolve questões de alta complexidade
+técnica, ao ponto de haver necessidade de parcelamento do objeto, através da união de esforços.
+
+
+
+
+                                 ITAIÇABA/(CE), 23 de outubro de 2026
+

@@ -1,0 +1,753 @@
+ ATA DE REALIZAÇÃO DO PREGÃO ELETRÔNICO Nº 2026.10.19.01
+
+Aos 06 (seis) dias do mês de Novembro de 2026, às 08 (oito) horas, reuniram-se o
+Pregoeiro da Prefeitura Municipal de Caririaçu-Ceará e respectivos membros da
+Equipe de Apoio, designados pela Portaria nº 01, a fim de realizar os
+procedimentos da Sessão de Pregão acima mencionada, de acordo com o edital
+e seus respectivos anexos, publicados em vinte dias do mês de outubro de dois
+mil e vinte e seis, em atendimento às disposições contidas na Lei nº 14.133 de 1º
+de    abril    de    2021,  referente   ao    Processo    Administrativo      Nº
+00002.20260924/0001-06, para realizar os procedimentos relativos ao Pregão
+Eletrônico Nº 2026.10.19.01.
+
+Modo de disputa: Aberto e fechado
+Objeto: Contratação de empresa especializada para fornecimento de licença de
+uso, implantação, configuração, manutenção, atualização e suporte técnico de
+sistema integrado de administração tributária municipal, gestão da dívida ativa,
+nota fiscal de serviço eletrônica e portal do contribuinte, em ambiente web,
+incluindo os serviços necessários à disponibilização e funcionamento da solução,
+visando atender às necessidades da administração municipal da Prefeitura
+Municipal de Caririaçu-CE.
+
+O Pregoeiro abriu a Sessão Pública em atendimento às disposições contidas no
+edital, divulgando as propostas recebidas.
+
+                                        PROPOSTAS RECEBIDAS
+    CNPJ/CPF                  FORNECEDOR            ME/EPP        VALOR (R$)      DATA/HORA
+ 69.045.042/0001-     SORTEN SOLUCOES EM              SIM             42.150,00     25/10/2026
+        45            SOFTWARE LIMITADA                                              03:46:36
+ 64.142.075/0001-     RN ASSESSORIA LTDA              SIM             42.149,64     30/10/2026
+        90                                                                           17:45:05
+
+
+Abriu-se em seguida a fase de lances para classificação dos licitantes
+relativamente aos lances ofertados.
+
+LOTE UNICO
+
+Proposta: Participaram deste item as empresas abaixo relacionadas, com suas
+respectivas propostas.
+                                           PORTE    DECLARAÇÃO
+   CNPJ/CPF            FORNECEDOR                                  V. LOTE (R$)      DATA/HORA
+                                           ME/EPP   ME/EPP/COOP
+64.142.075/0001-
+                   RN ASSESSORIA LTDA       NÃO         SIM         42.149,64     30/10/2026 17:45:05
+90
+69.045.042/0001-   SORTEN SOLUCOES EM
+                                            SIM         SIM         42.150,00     25/10/2026 03:46:36
+45                 SOFTWARE LIMITADA
+                                                           LANCES
+         EVENTO                 OBSERVAÇÕES                             CNPJ/CPF              VALOR               DATA/HORA
+
+                                                                                                                   06/11/2026
+Início                          Iniciada a etapa de lance aberto com duração de 15 minutos
+                                                                                                                    08:03:27
+
+Lance registrado   Lance registrado                                 64.142.075/0001-90         42.049,0000     06/11/2026 08:15:10
+
+Encerramento                             Encerrada a disputa da etapa de lance aberto                          06/11/2026 08:18:27
+
+                   Iniciada a fase com fechamento iminente de até 10 minutos (Tempo sorteado pelo
+Início                                                                                                         06/11/2026 08:18:27
+                                                   sistema: 00:08)
+
+Encerramento                        Encerrada a disputa da fase de fechamento iminente                         06/11/2026 08:18:35
+
+Início                          Iniciada a etapa de lance fechado com duração de 5 minutos                     06/11/2026 08:18:35
+
+
+Classificado       Participante(s) classificado(s)                 64.142.075/0001-90          42.049,0000              -
+
+                                                                   69.045.042/0001-45           42.150,0000          0,24%
+
+Lance              Lance registrado na etapa fechada               69.045.042/0001-45          37.800,0000     06/11/2026 08:18:56
+
+Lance              Lance registrado na etapa fechada                64.142.075/0001-90         39.500,0000     06/11/2026 08:22:15
+
+Encerramento                            Encerrada a disputa da etapa de lance fechado                          06/11/2026 08:23:35
+
+                                                                                                                   06/11/2026
+Encerramento                                         Encerrada a fase de lances
+                                                                                                                    08:25:47
+                   O participante SORTEN SOLUCOES EM SOFTWARE LIMITADA inscrito no CNPJ/MF Nº
+                   69.045.042/0001-45, R$ 37.800,00 foi desclassificada. Motivo: O agente de contratação,
+                   no uso de suas atribuições legais conferidas pela Portaria n.º 02/2026 e pelo Decreto n.º
+                    019/2024, registra na presente ATA a análise de conformidade da proposta de preços
+                       apresentada pela empresa SORTEN SOLUCOES EM SOFTWARE LIMITADA. Após
+                      minuciosa verificação quanto ao atendimento das exigências fixadas no Edital de
+                     Concorrência Eletrônica, constatou-se que a referida empresa incorreu na seguinte
+                        desconformidade: Ausência de Garantia da Proposta: Verificou-se, ainda, que a
+Desclassificação                                                                                               06/11/2026 08:38:37
+                     empresa não apresentou a garantia da proposta, em desacordo com o item 3.13 do
+                   Edital, que exige a comprovação do recolhimento da garantia correspondente a 1% do
+                     valor estimado da contratação, condição indispensável para aceitação da proposta.
+                    Diante do exposto, com fundamento no item 6.7 e seus subitens, bem como na Lei nº
+                      14.133/2021, decido pela DESCLASSIFICAÇÃO da empresa SORTEN SOLUCOES EM
+                          SOFTWARE LIMITADA, uma vez que as falhas apontadas comprometem a
+                     aceitabilidade da proposta por descumprimento de cláusulas editalícias de caráter
+                                                          insanável.
+                   Participante RN ASSESSORIA LTDA inscrito no CNPJ/MF Nº 64.142.075/0001-90, foi
+Convocação                                                                                                     06/11/2026 08:39:14
+                                                   convocada.
+
+                                Anulação                     da
+                   desclassificação     do(a)      participante
+                   69.045.042/0001-45          /       SORTEN
+                   SOLUCOES EM SOFTWARE LIMITADA
+                   para                                     o(a)
+                                1, Motivo: O Pregoeiro Oficial
+                   e membros da equipe de apoio, no uso
+                   de suas atribuições legais conferidas
+                   pela Portaria n.º 03/2026 e pelo Decreto
+                   n.º    019/2024,     em       atenção     às
+                   manifestações       apresentadas        pela
+Desclassificação
+                   empresa SORTEN SOLUCOES EM                      69.045.042/0001-45          37.800,0000     06/11/2026 08:50:24
+anulada
+                   SOFTWARE LIMITADA, informam que
+                   será restabelecido o acesso da referida
+                   empresa ao sistema, a fim de possibilitar
+                   que, em momento oportuno, seja
+                   encaminhado       o    comprovante        de
+                   recolhimento da garantia inicial da
+                   proposta, para fins de conferência e
+                   análise pela Administração. Ressalta-se
+                   que a documentação apresentada será
+                   submetida à devida verificação, inclusive
+                   quanto     à    efetiva    realização     do
+                   recolhimento, à data do pagamento e à
+                   observância         das       exigências
+                   estabelecidas no Edital, para posterior
+                   deliberação do Pregoeiro e da equipe de
+                   apoio acerca da situação da empresa no
+                   certame. A presente medida visa
+                   assegurar    a    adequada     instrução
+                   processual, a transparência dos atos
+                   administrativos e a observância dos
+                   princípios do contraditório, da ampla
+                   defesa, da razoabilidade e da busca pela
+                   proposta mais vantajosa para a
+                   Administração                    Pública.
+
+
+Negociação         Aberta negociação com participante SORTEN SOLUCOES EM SOFTWARE LIMITADA                           06/11/2026
+iniciado                             inscrito no CNPJ/MF Nº 69.045.042/0001-45                                        08:50:57
+Negociação           Finalizando negociação com participante SORTEN SOLUCOES EM SOFTWARE
+                                                                                                                 06/11/2026 08:56:31
+encerrada            LIMITADA inscrito no CNPJ/MF Nº 69.045.042/0001-45, sem registro de lances.
+Negociação         Aberta negociação com participante SORTEN SOLUCOES EM SOFTWARE LIMITADA
+                                                                                                                 06/11/2026 09:01:37
+iniciado                             inscrito no CNPJ/MF Nº 69.045.042/0001-45
+                   Lance registrado na negociação pelo
+Lance registrado                                                 69.045.042/0001-45              37.500,0000     06/11/2026 09:02:11
+                   participante
+                        Finalizando negociação com participante SORTEN SOLUCOES EM SOFTWARE
+Negociação
+                     LIMITADA inscrito no CNPJ/MF Nº 69.045.042/0001-45, com o valor negociado de                06/11/2026 09:11:05
+encerrada
+                                        R$ 37.500,00 (trinta e sete mil, quinhentos reais)
+                    Proposta aceita para a participante SORTEN SOLUCOES EM SOFTWARE LIMITADA
+Proposta aceita     inscrito no CNPJ/MF Nº 69.045.042/0001-45, no valor de R$ 37.500,00 (trinta e sete           06/11/2026 13:35:00
+                                                      mil, quinhentos reais)
+                    A participante SORTEN SOLUCOES EM SOFTWARE LIMITADA inscrito no CNPJ/MF Nº
+                     69.045.042/0001-45, R$ 37.500,00 foi inabilitado. Motivo: O Pregoeiro, no uso de suas
+                        atribuições legais conferidas pela Portaria nº 03/2026 e pelo Decreto nº 019/2024,
+                          registra na presente ATA que, após a análise dos documentos de habilitação
+                         apresentados pela participante SORTEN SOLUCOES EM SOFTWARE LIMITADA,
+                       constatou o descumprimento da exigência estabelecida no item 8.23 do Termo de
+                     Referência, referente à apresentação de Certidão Negativa de Falência expedida pelo
+                       distribuidor da sede do licitante, nos termos do inciso II do art. 69 da Lei Federal nº
+                   14.133/2021. Verificou-se que a certidão apresentada pela empresa foi emitida em 14 de
+Inabilitado                setembro de 2026, possuindo prazo de validade de 30 (trinta) dias corridos,            09/11/2026 13:13:02
+                    encontrando-se, portanto, vencida na data da análise dos documentos de habilitação,
+                   não atendendo à exigência editalícia de apresentação de documento válido. Diante do
+                    exposto, considerando que a participante não comprovou o atendimento integral aos
+                   requisitos de qualificação econômico-financeira exigidos no instrumento convocatório,
+                      o Pregoeiro DECLARA INABILITADA a empresa SORTEN SOLUCOES EM SOFTWARE
+                   LIMITADA, por descumprimento do item 8.23 do Termo de Referência, em consonância
+                   com o art. 69, inciso II, da Lei Federal nº 14.133/2021. Por fim, será dado prosseguimento
+                        ao certame, com a convocação da próxima participante classificada, observada a
+                                 ordem de classificação e as disposições estabelecidas no edital.
+                    Participante RN ASSESSORIA LTDA inscrito no CNPJ/MF Nº 64.142.075/0001-90, foi
+Convocação                                                                                                       09/11/2026 13:13:42
+                                                            convocada.
+Negociação         Aberta negociação com participante RN ASSESSORIA LTDA inscrito no CNPJ/MF Nº
+                                                                                                                 09/11/2026 13:42:06
+iniciado                                         64.142.075/0001-90
+                   Lance registrado na negociação pelo
+Lance registrado                                               64.142.075/0001-90           27.600,0000          09/11/2026 13:44:31
+                   participante
+                       Finalizando negociação com participante RN ASSESSORIA LTDA inscrito no
+Negociação
+                     CNPJ/MF Nº 64.142.075/0001-90, com o valor negociado de R$ 27.600,00 (vinte e               09/11/2026 13:50:14
+encerrada
+                                                sete mil, seiscentos reais)
+                    Proposta aceita para a participante RN ASSESSORIA LTDA inscrito no CNPJ/MF Nº
+Proposta aceita                                                                                                  09/11/2026 14:09:34
+                     64.142.075/0001-90, no valor de R$ 27.600,00 (vinte e sete mil, seiscentos reais)
+                         Habilitada a participante RN ASSESSORIA LTDA inscrito no CNPJ/MF Nº
+Habilitado                                                                                                       09/11/2026 16:15:43
+                                                    64.142.075/0001-90
+Declarado           Declarado vencedor a participante RN ASSESSORIA LTDA inscrito no CNPJ/MF Nº
+                                                                                                                 09/11/2026 16:15:51
+vencedor             64.142.075/0001-90, no valor de R$ 27.600,00 (vinte e sete mil, seiscentos reais)
+
+
+                   DO(S) LICITANTE(S) DECLARADO(S) VENCEDOR(ES)
+
+
+Evento                        Observação                                                            Data/Hora
+                     Declarado vencedor a participante RN ASSESSORIA LTDA
+Declarado vencedor                                                                 09/11/2026 16:15:51
+                     inscrito no CNPJ/MF Nº 64.142.075/0001-90
+
+
+                             DEMAIS MENSAGENS - CHAT
+
+
+                     Data                        Mensagem
+
+                                                 PREZADOS PARTICIPANTES, estamos iniciando nosso certame
+                                                 referente ao Pregão Eletrônico nº. 2026.10.19.01. Gostaria de
+Pregoeiro(a)         06/11/2026 08:02:04
+                                                 agradecer a todos pela participação. Dentro de instantes, o
+                                                 Sistema estará aberto para lances.
+                                                 Em instante, iniciaremos a fase de lance da presente Pregão
+Pregoeiro(a)         06/11/2026 08:02:21
+                                                 Eletrônico em questão.
+                                                 ATENÇÃO!! Peço a todos os participantes deste processo
+                                                 seriedade em todas as fases deste, desde do seu início até o seu
+Pregoeiro(a)         06/11/2026 08:02:32
+                                                 termino. Não será admitida qualquer conduta que venha contra
+                                                 as regras deste Edital de Licitação.
+                                                 Destaco ainda que, a leitura integral deste Edital era de suma
+                                                 importância para todos os participantes deste processo, pois não
+Pregoeiro(a)         06/11/2026 08:02:41
+                                                 será admitido nenhum questionamento fora do prazo do pedido
+                                                 de esclarecimento ou impugnação.
+                                                 O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                                 suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                                 Decreto n.º 019/2024, registra na presente ATA que se
+                                                 responsabilizaram apenas pelos atos de condução deste
+Pregoeiro(a)         06/11/2026 08:02:49         certame, conforme previsto no preambulo deste edital de
+                                                 licitação, se eximindo esta douta comissão de contratação da
+                                                 responsabilidade de qualquer ato que tenha sido praticado
+                                                 anteriormente ou que venha a ser praticado posteriormente a
+                                                 este julgamento, que fuja das suas atribuições legais previstas.
+                                                 Atenção ao formularem seus lances na hora da disputa, para
+Pregoeiro(a)         06/11/2026 08:02:56
+                                                 evitar atrasos no processo.
+                                                 Iniciaremos pontualmente agora a fase de lance do referido
+Pregoeiro(a)         06/11/2026 08:03:04
+                                                 Pregão Eletrônico em questão.
+Pregoeiro(a)         06/11/2026 08:03:12         Boa sorte a todos!
+Sistema              06/11/2026 08:03:27         O lote 1 - LOTE UNICO foi iniciada.
+                                                 O Pregoeiro Oficial, no uso de suas atribuições legais, e
+                                                 considerando o que determina os exatos termos do art. 23, § 3º da
+                                                 Instrução Normativa SEGES/ME nº 73, decide pelo não reinicio da
+Pregoeiro(a)         06/11/2026 08:25:16
+                                                 fase de lances, pois a oferta já obtida é vantajosa em relação ao
+                                                 valor estimado e a reabertura pode não resultar em lances
+                                                 melhores.
+                                                 O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                                 suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                                 Decreto n.º 019/2024, informam que será realizada, neste
+Pregoeiro(a)         06/11/2026 08:25:36
+                                                 momento, a análise da aceitabilidade da proposta cadastrada no
+                                                 Sistema, com a verificação do atendimento às exigências
+                                                 estabelecidas no instrumento convocatório.
+Sistema              06/11/2026 08:25:48         O lote 1 - LOTE UNICO foi finalizada.
+                                                 O agente de contratação, no uso de suas atribuições legais
+                                                 conferidas pela Portaria n.º 02/2026 e pelo Decreto n.º 019/2024, e
+                                                 considerando a desclassificação da participante SORTEN
+Pregoeiro(a)         06/11/2026 08:39:07
+                                                 SOLUCOES EM SOFTWARE LIMITADA pelo(s) motivo(s)
+                                                 registrado(s) na presente ATA, convoca o segundo colocado na
+                                                 sua ordem de classificação.
+Fornecedor           06/11/2026 08:39:11         Bom dia Sr. pregoeiro
+                                                 A Sorten vem confirmar que realizou o pagamento da gaantia de
+Fornecedor           06/11/2026 08:39:38         proposta, o comprovante está na aba de Outro Documentos do
+                                                 cadastro da M2A
+                                                 a SORTEN informa que recolheu a garantia de proposta em
+                                                 04/11/2026, antes da abertura da sessão, por TED de R$ 421,50 (1%
+                                                 do valor estimado) para a conta indicada no item 3.15.1 do edital
+                                                 (Banco do Brasil, Ag. 1747-7, C/C 10.192-3, Arrecadação Municipal,
+                                                 Município de Caririaçu), e anexou o comprovante no sistema. O
+Fornecedor           06/11/2026 08:40:06
+                                                 valor pode ser conferido no extrato da própria conta do
+                                                 Município. O item 3.13, §§ 1º e 3º, do edital prevê diligência antes
+                                                 da desclassificação, que só ocorre se a ausência da garantia
+                                                 persistir após ela, e o art. 64 da Lei 14.133/2021 permite comprovar
+                                                 fato preexistente à abertura. Solicitamos a reconsideração da
+                                     decisão, ou a abertura de diligência para o envio do comprovante,
+                                     que podemos fazer imediatamente.
+                                     O comprovante foi anexado no sistema antes da abertura, na aba
+Fornecedor     06/11/2026 08:42:53   “Complementares” dos documentos da empresa (arquivo
+                                     “Comprovante Garantia de Proposta”)
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, em atenção às manifestações apresentadas
+                                     pela empresa SORTEN SOLUCOES EM SOFTWARE LIMITADA,
+                                     informam que será restabelecido o acesso da referida empresa
+                                     ao sistema, a fim de possibilitar que, em momento oportuno, seja
+                                     encaminhado o comprovante de recolhimento da garantia inicial
+                                     da proposta, para fins de conferência e análise pela
+                                     Administração. Ressalta-se que a documentação apresentada
+Pregoeiro(a)   06/11/2026 08:50:10
+                                     será submetida à devida verificação, inclusive quanto à efetiva
+                                     realização do recolhimento, à data do pagamento e à
+                                     observância das exigências estabelecidas no Edital, para
+                                     posterior deliberação do Pregoeiro e da equipe de apoio acerca
+                                     da situação da empresa no certame. A presente medida visa
+                                     assegurar a adequada instrução processual, a transparência dos
+                                     atos administrativos e a observância dos princípios do
+                                     contraditório, da ampla defesa, da razoabilidade e da busca pela
+                                     proposta mais vantajosa para a Administração Pública.
+                                     Fase de negociação do(s) lote 1 - LOTE UNICO com a participante
+Sistema        06/11/2026 08:50:57
+                                     SORTEN SOLUCOES EM SOFTWARE LIMITADA foi iniciada.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, abre neste momento a fase de negociação
+Pregoeiro(a)   06/11/2026 08:51:06
+                                     com o licitante convocado e provisoriamente vencedor da
+                                     mencionada disputa para que o mesmo venha realizar novas
+                                     ofertas sobre o seu último lance ofertado, no prazo de 10min.
+                                     Prezada participante SORTEN SOLUCOES EM SOFTWARE
+                                     LIMITADA, inscrita no CNPJ 69.045.042/0001-45, vencedora do
+Pregoeiro(a)   06/11/2026 08:51:28   lote 1 - LOTE UNICO, Sr. Licitante, considerando o seu último lance
+                                     ofertado, convido-o a realizar novas ofertas para objeto/lote.
+                                     Certo de que o convite será aceito, aguardo nova oferta?
+                                     Senhor Pregoeiro, agradecemos o convite. Nosso lance já foi
+                                     formulado no limite da exequibilidade, considerando
+                                     implantação, migração de dados, treinamento, suporte e a
+                                     integração com o Ambiente de Dados Nacional da NFS-e. Em
+Fornecedor     06/11/2026 08:52:04
+                                     atenção à busca da proposta mais vantajosa, reduzimos o valor
+                                     para R$ 37.500,00 (trinta e sete mil e quinhentos reais),
+                                     correspondente a 12 parcelas mensais de R$ 3.125,00, que é o
+                                     nosso valor final.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, registra na presente ATA que não logrou
+                                     êxito na negociação com o participante, uma vez que o
+                                     participante se manifestou nos exatos termos: “Senhor Pregoeiro,
+                                     agradecemos o convite. Nosso lance já foi formulado no limite da
+Pregoeiro(a)   06/11/2026 08:55:40
+                                     exequibilidade, considerando implantação, migração de dados,
+                                     treinamento, suporte e a integração com o Ambiente de Dados
+                                     Nacional da NFS-e. Em atenção à busca da proposta mais
+                                     vantajosa, reduzimos o valor para R$ 37.500,00 (trinta e sete mil e
+                                     quinhentos reais), correspondente a 12 parcelas mensais de R$
+                                     3.125,00, que é o nosso valor final.”, fato devidamente registrado.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, registra na presente ATA que a oferta
+Pregoeiro(a)   06/11/2026 08:56:00
+                                     registrada e ofertada pelo participante está abaixo do valor
+                                     estimado pela Prefeitura Municipal de Caririaçu/Ceará, sendo,
+                                     portanto, a oferta aceita pelo O Pregoeiro, provisoriamente.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+Pregoeiro(a)   06/11/2026 08:56:07
+                                     Decreto n.º 019/2024, declara encerrada a fase de negociação
+                                     com o participante.
+                                     Fase de negociação do(s) lote 1 - LOTE UNICO com a participante
+Sistema        06/11/2026 08:56:31
+                                     SORTEN SOLUCOES EM SOFTWARE LIMITADA foi finalizada.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, informam que será reaberta a fase de
+Pregoeiro(a)   06/11/2026 09:01:29
+                                     negociação com a empresa SORTEN SOLUÇÕES, a fim de
+                                     possibilitar o registro, diretamente no sistema eletrônico, do valor
+                                     final ofertado em sua manifestação, correspondente a R$
+                                     37.500,00 (trinta e sete mil e quinhentos reais), equivalente a 12
+                                     (doze) parcelas mensais de R$ 3.125,00 (três mil, cento e vinte e
+                                     cinco reais). Solicita-se à participante que, durante a reabertura
+                                     da negociação, proceda ao lançamento do referido valor no
+                                     campo apropriado do sistema, visando à formalização da oferta e
+                                     ao regular prosseguimento do certame, em observância aos
+                                     princípios da transparência, da economicidade e da busca pela
+                                     proposta mais vantajosa para a Administração Pública.
+                                     Fase de negociação do(s) lote 1 - LOTE UNICO com a participante
+Sistema        06/11/2026 09:01:37
+                                     SORTEN SOLUCOES EM SOFTWARE LIMITADA foi iniciada.
+                                     Valor de R$ 37.500,00 registrado no sistema, conforme
+Fornecedor     06/11/2026 09:02:37
+                                     negociado.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, informam que a negociação com a
+                                     empresa SORTEN SOLUÇÕES foi concluída com êxito, tendo a
+                                     participante registrado no sistema eletrônico o valor final de R$
+Pregoeiro(a)   06/11/2026 09:10:38   37.500,00 (trinta e sete mil e quinhentos reais), correspondente a
+                                     12 (doze) parcelas mensais de R$ 3.125,00 (três mil, cento e vinte e
+                                     cinco reais). Dessa forma, registra-se o êxito da negociação,
+                                     considerando o valor final ofertado pela participante, dando-se
+                                     prosseguimento às demais etapas do certame, conforme as
+                                     disposições do Edital e da Lei Federal n.º 14.133/2021.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, registra na presente ATA que a oferta
+Pregoeiro(a)   06/11/2026 09:10:47
+                                     registrada e ofertada pelo participante está abaixo do valor
+                                     estimado pela Prefeitura Municipal de Caririaçu/Ceará, sendo,
+                                     portanto, a oferta aceita pelo O Pregoeiro, provisoriamente.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+Pregoeiro(a)   06/11/2026 09:10:56
+                                     Decreto n.º 019/2024, declara encerrada a fase de negociação
+                                     com o participante.
+                                     Fase de negociação do(s) lote 1 - LOTE UNICO com a participante
+Sistema        06/11/2026 09:11:05
+                                     SORTEN SOLUCOES EM SOFTWARE LIMITADA foi finalizada.
+                                     O Pregoeiro, no uso de suas atribuições legais, conferidas pela
+                                     Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, vem, por meio
+                                     deste, solicitar à empresa SORTEN SOLUCOES EM SOFTWARE
+                                     LIMITADA, provisoriamente vencedora do presente processo
+                                     licitatório, que encaminhe, via sistema eletrônico, no prazo
+                                     máximo de 02 (duas) horas, os seguintes documentos: 1. Proposta
+                                     de Preços Consolidada, em conformidade com o disposto no
+                                     item 5.21.4 do Edital de Licitação; 2. Comprovante de pagamento
+                                     da garantia da proposta inicial, nos termos do item 3.13 do Edital,
+                                     tendo em vista a impossibilidade de consulta e verificação da
+                                     autenticidade da garantia junto à Superintendência de Seguros
+Pregoeiro(a)   06/11/2026 09:12:01
+                                     Privados (SUSEP). Ressalta-se que, conforme os §§ 1º e 2º do item
+                                     3.13 do Edital, a Administração poderá promover diligência para
+                                     verificar a regularidade da garantia, devendo o comprovante de
+                                     pagamento demonstrar que o recolhimento foi efetuado até a
+                                     data e o horário de abertura da sessão pública, não sendo aceitos
+                                     comprovantes que registrem pagamento posterior a esse marco
+                                     temporal. O não atendimento à presente solicitação no prazo
+                                     estabelecido, bem como a ausência de comprovação da
+                                     regularidade da garantia da proposta, acarretará a
+                                     desclassificação da proposta, nos termos do § 3º do item 3.13 do
+                                     Edital, sem prejuízo das demais disposições editalícias aplicáveis.
+                                     Senhor Pregoeiro, para atender à solicitação no prazo, a SORTEN
+                                     pergunta qual formato Vossa Senhoria prefere: (a) um único PDF
+                                     com a proposta consolidada, a carta de encaminhamento e o
+Fornecedor     06/11/2026 09:17:12
+                                     comprovante da garantia; ou (b) os documentos em arquivos
+                                     separados, reunidos em um arquivo ZIP. Ficamos no aguardo
+                                     para enviar imediatamente.
+                                     Em conformidade com as atribuições legais conferidas pela
+                                     Portaria nº 03/2026 e pelo Decreto nº 019/2024, o Pregoeiro Oficial
+                                     registra, nesta ATA, que a proposta de preços consolidada,
+                                     apresentada pela participante SORTEN SOLUCOES EM
+Pregoeiro(a)   06/11/2026 10:04:09
+                                     SOFTWARE LIMITADA foi enviada dentro do prazo estabelecido.
+                                     Ademais, a referida proposta, juntamente com as demais peças
+                                     que a acompanham, será submetida à análise e, ao final, o
+                                     resultado será divulgado.
+                                     Em conformidade com as atribuições legais conferidas pela
+Pregoeiro(a)   06/11/2026 10:14:29   Portaria nº 03/2026 e pelo Decreto nº 019/2024, o Pregoeiro Oficial
+                                     informa que, considerando a necessidade de análise da proposta
+                                     de preços consolidada apresentada pela participante SORTEN
+                                     SOLUCOES EM SOFTWARE LIMITADA, fica suspensa a presente
+                                     sessão, com previsão de retomada dos trabalhos às 13h30min do
+                                     dia 06 de novembro de 2026. Na ocasião, será dado
+                                     prosseguimento à análise da documentação apresentada, com
+                                     posterior divulgação do resultado e adoção das providências
+                                     cabíveis para continuidade do certame. Solicita-se aos
+                                     participantes que acompanhem as informações e comunicados
+                                     registrados na presente plataforma.
+                                     O Pregoeiro Oficial, no uso de suas atribuições legais, conferidas
+                                     pela Portaria nº 03/2026 e pelo Decreto nº 019/2024, registra,
+                                     nesta ATA, que, após análise da Proposta de Preços Consolidada
+                                     apresentada pela empresa SORTEN SOLUCOES EM SOFTWARE
+                                     LIMITADA, bem como a Garantia da Proposta Inicial, verificou-se
+                                     o atendimento às exigências estabelecidas nos itens 5.21.4 e 3.13
+                                     do Edital, respectivamente. Verificou-se, ainda, que a proposta
+                                     atende às especificações, aos quantitativos e aos demais
+Pregoeiro(a)   06/11/2026 13:34:45
+                                     requisitos estabelecidos no Edital e em seus anexos, tendo sido
+                                     constatada a conformidade da documentação apresentada.
+                                     Dessa forma, o Pregoeiro declara a proposta ACEITA E
+                                     CLASSIFICADA, pelo valor final ofertado, reconhecendo o
+                                     atendimento às exigências relativas à proposta de preços e à
+                                     garantia da proposta inicial, dando prosseguimento ao certame
+                                     para as etapas subsequentes, nos termos da Lei nº 14.133/2021 e
+                                     demais normas aplicáveis.
+                                     O Pregoeiro, no uso das atribuições legais conferidas pela
+                                     Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, solicita que a
+                                     empresa SORTEN SOLUCOES EM SOFTWARE LIMITADA,
+Pregoeiro(a)   06/11/2026 13:36:30   vencedora da presente disputa, encaminhe, via sistema, os
+                                     documentos de habilitação exigidos no item 7 do Edital de
+                                     Licitação, no prazo máximo de 02 (duas) horas, caso ainda não
+                                     tenham sido enviados.
+                                     Prezado(a) Pregoeiro(a), a SORTEN SOLUÇÕES EM SOFTWARE
+                                     LTDA informa que concluiu o envio da documentação de
+Fornecedor     06/11/2026 13:52:51   habilitação     na    aba     Documentos       (Habilitatórios    e
+                                     Complementares) e permanece à disposição para quaisquer
+                                     esclarecimentos.
+                                     O Pregoeiro, no uso das atribuições legais conferidas pela
+                                     Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, informa que os
+                                     documentos de habilitação da participante SORTEN SOLUCOES
+Pregoeiro(a)   06/11/2026 15:39:15   EM SOFTWARE LIMITADA – já registrados na plataforma – serão
+                                     analisados conforme os requisitos estabelecidos no edital de
+                                     licitação. O julgamento dos documentos será concluído e o
+                                     resultado prolatado ao término da análise.
+                                     O Pregoeiro Oficial, no uso das atribuições legais conferidas pela
+                                     Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, informa que,
+                                     considerando a necessidade da análise dos documentos de
+                                     habilitação apresentados pela participante SORTEN SOLUCOES
+                                     EM SOFTWARE LIMITADA, bem como a proximidade do
+                                     encerramento do expediente administrativo, fica suspensa a
+                                     presente sessão. Informa, ainda, que os trabalhos serão
+Pregoeiro(a)   06/11/2026 15:42:42
+                                     retomados no dia 09 de novembro de 2026, às 13h00min, ocasião
+                                     em que será dada continuidade à análise da documentação de
+                                     habilitação, com posterior divulgação do resultado do
+                                     julgamento e adoção das providências necessárias ao regular
+                                     prosseguimento do certame. Solicita-se aos participantes que
+                                     acompanhem os comunicados e registros realizados na
+                                     plataforma eletrônica.
+Pregoeiro(a)   09/11/2026 13:08:12   Bom dia Srs. Licitantes!!
+                                     O Pregoeiro Oficial, no uso de suas atribuições legais, comunica
+Pregoeiro(a)   09/11/2026 13:08:23   aos licitantes que neste momento dará continuidade aos atos do
+                                     presente processo em questão.
+                                     O agente de contratação, no uso de suas atribuições legais
+                                     conferidas pela Portaria n.º 02/2026 e pelo Decreto n.º 019/2024, e
+                                     considerando a inabilitação da participante SORTEN SOLUCOES
+Pregoeiro(a)   09/11/2026 13:13:38
+                                     EM SOFTWARE LIMITADA pelo(s) motivo(s) registrado(s) na
+                                     presente ATA, convoca o segundo colocado na sua ordem de
+                                     classificação.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, informam que será realizada, neste
+Pregoeiro(a)   09/11/2026 13:40:26
+                                     momento, a análise da aceitabilidade da proposta cadastrada no
+                                     Sistema, com a verificação do atendimento às exigências
+                                     estabelecidas no instrumento convocatório.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, informam que será realizada, neste
+Pregoeiro(a)   09/11/2026 13:40:26
+                                     momento, a análise da aceitabilidade da proposta cadastrada no
+                                     Sistema, com a verificação do atendimento às exigências
+                                     estabelecidas no instrumento convocatório.
+                                     O Pregoeiro Oficial, no uso de suas atribuições legais conferidas
+                                     pela Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, informa que,
+                                     após consulta realizada diretamente no sistema de consulta de
+                                     seguros da Superintendência de Seguros Privados – SUSEP, foi
+                                     possível confirmar a autenticidade e a regularidade da garantia
+Pregoeiro(a)   09/11/2026 13:41:39   de proposta apresentada pela empresa RN ASSESSORIA LTDA.
+                                     Dessa forma, considerando a confirmação da validade das
+                                     respectivas apólices e o atendimento à exigência estabelecida no
+                                     item 3.13 do edital. Dessa forma, a exigência editalícia foi
+                                     considerada regularmente cumprida, não sendo necessária a
+                                     realização de diligência.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, abre neste momento a fase de negociação
+Pregoeiro(a)   09/11/2026 13:41:59
+                                     com o licitante convocado e provisoriamente vencedor da
+                                     mencionada disputa para que o mesmo venha realizar novas
+                                     ofertas sobre o seu último lance ofertado, no prazo de 10min.
+                                     Fase de negociação do(s) lote 1 - LOTE UNICO com a participante
+Sistema        09/11/2026 13:42:06
+                                     RN ASSESSORIA LTDA foi iniciada.
+                                     A SORTEN SOLUÇÕES EM SOFTWARE LTDA manifesta intenção
+                                     de recorrer da decisão que a inabilitou. A certidão negativa de
+                                     falência do TJCE incluída na documentação de habilitação foi
+                                     emitida em 28/10/2026, válida por 30 dias, portanto vigente na
+                                     data da sessão e da análise. Ainda que fosse considerado
+Fornecedor     09/11/2026 13:42:12
+                                     documento anterior, a inexistência de falência é condição
+                                     preexistente à abertura do certame. Por isso cabia diligência para
+                                     a atualização do documento, nos termos dos itens 7.13, 7.14 e 7.18,
+                                     III do edital, do art. 64 da Lei 14.133/2021 e do Acórdão TCU
+                                     1.211/2021-Plenário, e não a inabilitação.
+                                     Prezada participante RN ASSESSORIA LTDA, inscrita no CNPJ
+                                     64.142.075/0001-90, vencedora do lote 1 - LOTE UNICO, Sr.
+Pregoeiro(a)   09/11/2026 13:42:20   Licitante, considerando o seu último lance ofertado, convido-o a
+                                     realizar novas ofertas para objeto/lote. Certo de que o convite será
+                                     aceito, aguardo nova oferta?
+                                     Boa tarde Sr. agente de contratação. Sim temos uma melhor
+Fornecedor     09/11/2026 13:43:34
+                                     oferta
+                                     O Pregoeiro, no uso de suas atribuições legais, em resposta à
+                                     manifestação apresentada pela participante SORTEN SOLUCOES
+                                     EM SOFTWARE LIMITADA, esclarece que, após nova conferência
+                                     dos documentos de habilitação efetivamente anexados e
+                                     disponibilizados na plataforma eletrônica, não foi localizada a
+                                     certidão negativa de falência supostamente emitida em
+                                     28/10/2026, conforme alegado pela empresa. Ressalta-se que,
+                                     entre os documentos disponibilizados no sistema, consta apenas
+                                     a certidão emitida pelo Tribunal de Justiça do Estado do Ceará
+                                     em 14/09/2026, cuja própria documentação estabelece prazo de
+                                     validade de 30 (trinta) dias corridos, encontrando-se, portanto,
+                                     vencida na data da análise da habilitação. Dessa forma, a
+                                     alegação de que teria sido apresentada certidão válida, emitida
+Pregoeiro(a)   09/11/2026 13:48:59   em 28/10/2026, não encontra correspondência nos documentos
+                                     efetivamente registrados na plataforma, não sendo possível
+                                     considerar documento cuja apresentação não foi identificada
+                                     nos autos do certame. Assim, diante da ausência de
+                                     comprovação do atendimento à exigência estabelecida no item
+                                     8.23 do Termo de Referência, o Pregoeiro MANTÉM A DECISÃO
+                                     DE INABILITAÇÃO da empresa SORTEN SOLUCOES EM
+                                     SOFTWARE LIMITADA, por descumprimento das condições de
+                                     habilitação previstas no instrumento convocatório, com
+                                     fundamento no art. 69, inciso II, da Lei Federal nº 14.133/2021. Por
+                                     fim, fica registrada a intenção de recurso manifestada pela
+                                     participante, assegurando-se o regular processamento da fase
+                                     recursal, nos prazos e condições estabelecidos no edital e na
+                                     legislação vigente.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+Pregoeiro(a)   09/11/2026 13:49:48   Decreto n.º 019/2024, registra na presente ATA que não logrou
+                                     êxito na negociação com o participante, uma vez que o
+                                     participante se manifestou nos exatos termos: “Boa tarde Sr.
+                                     agente de contratação. Sim temos uma melhor oferta”, fato
+                                     devidamente registrado.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+                                     Decreto n.º 019/2024, registra na presente ATA que a oferta
+Pregoeiro(a)   09/11/2026 13:49:59
+                                     registrada e ofertada pelo participante está abaixo do valor
+                                     estimado pela Prefeitura Municipal de Caririaçu/Ceará, sendo,
+                                     portanto, a oferta aceita pelo O Pregoeiro, provisoriamente.
+                                     O Pregoeiro Oficial e membros da equipe de apoio, no uso de
+                                     suas atribuições legais conferidas pela Portaria n.º 03/2026 e pelo
+Pregoeiro(a)   09/11/2026 13:50:06
+                                     Decreto n.º 019/2024, declara encerrada a fase de negociação
+                                     com o participante.
+                                     Fase de negociação do(s) lote 1 - LOTE UNICO com a participante
+Sistema        09/11/2026 13:50:14
+                                     RN ASSESSORIA LTDA foi finalizada.
+                                     O Pregoeiro, no uso de suas atribuições legais, conferidas pela
+                                     Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, vem, por meio
+                                     deste,    solicitar   à   empresa      RN    ASSESSORIA      LTDA,
+                                     provisoriamente vencedora do presente processo licitatório, que
+Pregoeiro(a)   09/11/2026 13:52:13
+                                     encaminhe, via sistema eletrônico, no prazo máximo de 02 (duas)
+                                     horas, os seguintes documentos: 1. Proposta de Preços
+                                     Consolidada, em conformidade com o disposto no item 5.21.4 do
+                                     Edital de Licitação.
+                                     RETIFICAÇÃO: O Pregoeiro, no uso de suas atribuições legais,
+                                     conferidas pela Portaria n.º 03/2026 e pelo Decreto n.º 019/2024,
+                                     vem, por meio deste, RETIFICAR a solicitação anteriormente
+                                     encaminhada à empresa RN ASSESSORIA LTDA, provisoriamente
+                                     vencedora do presente processo licitatório, para informar que
+                                     deverá encaminhar, via sistema eletrônico, no prazo máximo de
+Pregoeiro(a)   09/11/2026 13:57:34
+                                     02 (duas) horas, a seguinte documentação: 1. Proposta de Preços
+                                     Consolidada, em conformidade com o disposto no item 6.20.4 do
+                                     Edital de Licitação. Esclarece-se que a presente retificação tem
+                                     por finalidade corrigir a referência ao item do Edital,
+                                     permanecendo inalteradas as demais condições e exigências da
+                                     solicitação anteriormente realizada.
+                                     Em conformidade com as atribuições legais conferidas pela
+                                     Portaria nº 03/2026 e pelo Decreto nº 019/2024, o Pregoeiro Oficial
+                                     registra, nesta ATA, que a proposta de preços consolidada,
+Pregoeiro(a)   09/11/2026 13:59:40   apresentada pela participante RN ASSESSORIA LTDA foi enviada
+                                     dentro do prazo estabelecido. Ademais, a referida proposta,
+                                     juntamente com as demais peças que a acompanham, será
+                                     submetida à análise e, ao final, o resultado será divulgado.
+                                     O Pregoeiro Oficial, no uso de suas atribuições legais, conferidas
+                                     pela Portaria nº 03/2026 e pelo Decreto nº 019/2024, registra,
+                                     nesta ATA, que, após análise da Proposta de Preços Consolidada
+                                     apresentada pela empresa RN ASSESSORIA LTDA, verificou-se o
+                                     atendimento às exigências estabelecidas nos itens 5.21.4.
+                                     Verificou-se, ainda, que a proposta atende às especificações, aos
+                                     quantitativos e aos demais requisitos estabelecidos no Edital e
+Pregoeiro(a)   09/11/2026 14:07:04
+                                     em seus anexos, tendo sido constatada a conformidade da
+                                     documentação apresentada. Dessa forma, o Pregoeiro declara a
+                                     proposta ACEITA E CLASSIFICADA, pelo valor final ofertado,
+                                     reconhecendo o atendimento às exigências relativas à proposta
+                                     de preços e à garantia da proposta inicial, dando prosseguimento
+                                     ao certame para as etapas subsequentes, nos termos da Lei nº
+                                     14.133/2021 e demais normas aplicáveis.
+                                     O Pregoeiro, no uso das atribuições legais conferidas pela
+                                     Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, solicita que a
+                                     empresa RN ASSESSORIA LTDA, vencedora da presente disputa,
+Pregoeiro(a)   09/11/2026 14:09:17
+                                     encaminhe, via sistema, os documentos de habilitação exigidos
+                                     no item 7 do Edital de Licitação, no prazo máximo de 02 (duas)
+                                     horas, caso ainda não tenham sido enviados.
+                                     Sr(a) pregoeiro(a), informo que a documentação solicitada
+Fornecedor     09/11/2026 15:04:47
+                                     encontra-se anexada
+                                     O Pregoeiro, no uso das atribuições legais conferidas pela
+                                     Portaria n.º 03/2026 e pelo Decreto n.º 019/2024, informa que os
+                                     documentos de habilitação da participante RN ASSESSORIA
+Pregoeiro(a)   09/11/2026 15:48:02   LTDA – já registrados na plataforma – serão analisados conforme
+                                     os requisitos estabelecidos no edital de licitação. O julgamento
+                                     dos documentos será concluído e o resultado prolatado ao
+                                     término da análise.
+                                     O Pregoeiro, no uso de suas atribuições legais conferidas pela
+                                     Portaria nº 03/2026 e pelo Decreto nº 019/2024, registra na
+Pregoeiro(a)   09/11/2026 16:14:59
+                                     presente ATA que, após a análise dos documentos de habilitação
+                                     já cadastrados na plataforma eletrônica, referentes à participante
+                                           RN ASSESSORIA LTDA, declara vencedora do certame,
+                                           constatou-se que a empresa atende integralmente às exigências
+                                           estabelecidas no edital de licitação, encontrando-se, portanto,
+                                           devidamente HABILITADA.
+                                           Em conformidade com as atribuições legais conferidas pela
+                                           Portaria nº 03/2026 e pelo Decreto nº 019/2024, o Pregoeiro
+                                           Oficial, seguindo o que determina os exatos termos do Art. 40 da
+Pregoeiro(a)         09/11/2026 16:15:22   Instrução Normativa SEGES/ME nº 73, registra na presente ATA
+                                           que o(s) licitante(s) que se sentiram prejudicados no presente
+                                           certame poderão apresentar manifestação de recurso, dentro do
+                                           prazo de 10 (dez) minutos, sob pena de preclusão.
+                                           Em conformidade com as atribuições legais conferidas pela
+                                           Portaria nº 03/2026 e pelo Decreto nº 019/2024, o Pregoeiro
+                                           Oficial, seguindo o que determina os exatos termos do Art. 40 da
+Pregoeiro(a)         09/11/2026 16:15:59   Instrução Normativa SEGES/ME nº 73, registra na presente ATA
+                                           que o(s) licitante(s) que se sentiram prejudicados no presente
+                                           certame poderão apresentar manifestação de recurso, dentro do
+                                           prazo de 10 (dez) minutos, sob pena de preclusão.
+                                           Considerando a falta de manifestação imediata e motivada do(s)
+                                           demais      representante(s)    devidamente      credenciado(s),
+                                           registramos a preclusão temporal do direito de recurso. Por
+Pregoeiro(a)         09/11/2026 16:26:07
+                                           oportuno, lembro que o processo administrativo referente a esse
+                                           certame licitatório está a disposição de todos na sede desta
+                                           entidade.
+                                           O Pregoeiro oficial, no exercício de suas atribuições legais
+                                           conferidas pela Portaria nº 03/2026 e pelo Decreto nº 019/2024,
+Pregoeiro(a)         09/11/2026 16:27:56   encaminha este despacho à autoridade competente para a
+                                           execução dos atos subsequentes. Declaro encerrados os
+                                           presentes trabalhos nesta data.
+
+
+Após encerramento da Sessão Pública, o licitante melhor classificado foi
+declarado vencedor do respectivo processo. Foi divulgado o resultado da Sessão
+Pública e foi concedido o prazo recursal nos termos da legislação vigente. Nada
+mais havendo a declarar, foi encerrada a sessão aos 09 (nove) dias do mês de
+Novembro de 2026, cuja ata foi lavrada e assinada pelo Pregoeiro e Equipe de
+Apoio.
+
+
+                  _____________________________________________
+                           José Lenos Bessa Batista
+                                Pregoeiro Oficial
+                               Matrícula Nº 12326
+
+
+                  _____________________________________________
+                                 Vitória Gomes
+                                Equipe de Apoio
+                               Matrícula Nº 12500
+
+
+               ___________________________________________________
+                         Ana Claudia Bezerra de Souza
+                                Equipe de Apoio
+                               Matrícula Nº 12499
+

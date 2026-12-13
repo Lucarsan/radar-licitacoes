@@ -1,0 +1,1570 @@
+                             ANEXO I - TERMO DE REFERÊNCIA ALTERADO
+                      PROCESSO ADMINISTRATIVO Nº 00009.20260914/0001-60
+
+
+
+1. DAS CONDIÇÕES GERAIS DA CONTRATAÇÃO
+1.1. CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DA LICENÇA DE USO E
+MANUTENÇÃO DE UM SISTEMA DE GESTÃO PÚBLICA MUNICIPAL COM MÓDULOS INTEGRADOS E
+OPERACIONALIZAÇÃO TOTALMENTE WEB, INCLUINDO OS SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO,
+CUSTOMIZAÇÃO E TREINAMENTO TÉCNICO OPERACIONAL DE RESPONSABILIDADE DA SECRETARIA DE
+FINANÇAS E PLANEJAMENTO DO MUNICIPIO DE SOLONÓPOLE-CE., conforme condições e exigências
+estabelecidas neste instrumento.
+
+
+    ITEM                DESCRIÇÃO                   QTD           UND           V. UNIT       V. TOTAL
+                 FORNECIMENTO DA LICENÇA DE
+                USO E MANUTENÇÃO DE UM
+                SISTEMA DE GESTÃO PÚBLICA
+       1        MUNICIPAL    COM    MÓDULOS              12.0     Mês             7.261,53       87.138,36
+                INTEGRADOS                  E
+                OPERACIONALIZAÇÃO
+                TOTALMENTE WEB
+ CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DA LICENÇA DE USO E MANUTENÇÃO DE UM SISTEMA DE
+ GESTÃO PÚBLICA MUNICIPAL COM MÓDULOS INTEGRADOS E OPERACIONALIZAÇÃO TOTALMENTE WEB, INCLUINDO OS
+ SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO, CUSTOMIZAÇÃO E TREINAMENTO TÉCNICO OPERACIONAL.
+
+
+
+   •   ATIVIDADES A SEREM DESENVOLVIDAS
+          o Fornecimento, instalação, configuração, customização e implementação do sistema de
+              informação para área tributária;
+          o Operação do sistema em ambiente WEB (online), possibilitando o acesso e envio de dados
+              e utilização das funcionalidades através da Internet, com opção de utilização da tecnologia
+              de certificação digital;
+          o Hospedagem do sistema em “Datacenter” da licitante ou terceirizado, com alta
+              disponibilidade, tolerância a falhas, balanceamento de carga, contingência operacional e
+              estrutura de rede, segurança, recuperação de dados, gerenciamento e monitoração, para
+              atender à administração tributária;
+          o Disponibilização de módulo para emissão de Notas Fiscais Eletrônicas de Serviços – NFS-e,
+              conforme padrão estabelecido pela ABRASF (Associação Brasileiras de Secretarias de
+              Finanças de Capitais);
+          o O sistema oferecido deve fornecer tecnologia de certificação digital, para emissão de
+              documentos fiscais eletrônicas;
+          o Assessoria e elaboração legislativa necessária, pertinente à implantação do Sistema
+              Tributário;
+          o Disponibilização de pessoal técnico para dar suporte online ao sistema, e suporte presencial
+              nas dependências da Secretaria de Administração, Finanças e Planejamento, quando
+              necessário;
+          o Acesso diário e automático ao sistema para busca de dados, acompanhamento, controle e
+              auditoria de informações por órgãos e servidores do Município por intermédio da
+                      Secretaria de Administração Finanças e Planejamento, desde que devidamente
+                      autorizados;
+                o     Treinamento do sistema na sede da Contratante, dos processos e metodologia, para os
+                      servidores municipais e fiscais envolvidos no processo, totalizando até 40 (quarenta)
+                      servidores;
+                o     Treinamento dos contabilistas, contribuintes e pessoas indicadas pela Administração
+                      Tributária, em número ilimitado;
+                o     O software oferecido deverá poder realizar integração com os sistemas de gestão do
+                      Município, os arquivos eletrônicos dos pagamentos referentes aos impostos, taxas, multas,
+                      juros, autuações, penalidades e outros, serão disponibilizados diariamente à empresa
+                      vencedora da presente licitação, por via eletrônica, para as devidas baixas bancárias e/ou
+                      lançamentos que se fizerem necessários.
+                o     Disponibilização de módulo para dinamização das ações da Procuradoria Jurídica no
+                      gerenciamento da dívida ativa visando para incrementar a arrecadação tributária
+                      municipal.
+                o     Disponibilização de módulo fornecimento e informações gerenciais aos Gestores
+                      Municipais, proporcionando a estes o acompanhamento de forma ágil e integral do perfil
+                      da arrecadação própria municipal.
+
+    •     SEGURANÇA DO SISTEMA
+             o O sistema deverá ter procedimentos de segurança que protejam as informações e os seus
+                acessos. As tarefas executadas deverão ser controladas e preservados quanto ao uso
+                indevido e da prática de atos contrários aos interesses do Município e dos contribuintes.
+             o O sistema deverá contar com uma estrutura de supervisão que mantenha permanente
+                vigilância e controle sobre todos os atos praticados pelos seus empregados e pelos
+                servidores do fisco municipal designados para atuar na operação do sistema, com acesso
+                através de certificado digital, no âmbito do projeto e suas implicações e repercussões legais.
+             o O sistema deverá permitir auditoria de todas as operações efetuadas por usuários
+                (alterações, inclusões e exclusões).
+             o O sistema deverá permitir a integridade do banco de dados em todas as transações em
+                situações de queda de energia e falhas de software e hardware.
+
+    •   TREINAMENTO E CAPACITAÇÃO
+              a) A empresa contratada deverá apresentar o Plano de Treinamento ao Departamento de
+Informática, que deverá ser realizado dentro do prazo de implantação, compreendendo o uso das funções
+do sistema pertencente a sua área de responsabilidade, conhecimento sobre as parametrizações a serem
+usadas, uso das rotinas de segurança, de back-up e restores, rotinas de simulação e de processamento,
+conforme tabela abaixo:
+
+                                       SISTEMA                        NºDE USUÁRIOS           CARGAHORÁRIA
+ Arrecadação Municipal                                                  SEMLIMITE                  16
+ Emissão de NF-Eviainternet                                             SEMLIMITE                  12
+ Atendimento ao Cidadão via Internet                                    SEMLIMITE                  08
+ Escrituração Fiscal do      ISS via internet                            SEMLIMITE                 12
+
+
+
+
+     •     CARACTERÍSTICAS TÉCNICAS OBRIGATÓRIASDO                 SISTEMA TRIBUTÁRIO
+
+               a) O sistema tributário ofertado deverá ser totalmente web, em ambiente seguro,
+parametrizável, com funcionalidades que atendam as necessidades do Município e dos contribuintes.
+               b) O sistema deverá contar com funcionalidades para o gerenciamento dos tributos
+municipais, próprias para os Tributos Mobiliários (ISSQN) e Imobiliários (IPTU – ITBI) e Taxas além de
+receitas não tributárias representadas por tarifas ou preços públicos e gerencia a dívida ativa municipal.
+    • Com o intuito de auxiliar a administração tributária no controle e apuração dos tributos devidos, o
+         sistema deverá contar com módulo de fiscalização que auxilie na cobrança dos débitos em atraso
+         bem como possuir ferramentas gerenciais que gere gráficos, tabelas e relatórios a partir dos dados
+         gerados e armazenadas.
+    • O sistema deverá contar ainda com um módulo para Dívida Ativa, com finalidade de fornecer as
+         informações e registros relativos à inadimplência de obrigações de natureza tributária ou não,
+         devidamente inscritos em dívida ativa das Autarquias e Fundações Públicas, bem como outros entes
+         da Administração Indireta prestadores de serviço público, além de conter relação de todos que
+         tenham sido impedidos de contratar com a Administração Pública Municipal e um módulo para a
+         Procuradoria Jurídica do município, responsável por gerenciar campanhas de incentivo ao
+         pagamento de tributos municipais com desconto ou geração de créditos para abatimento ou
+         quitação de impostos (REFIS) e em última instância fazer o ajuizamento dos débitos não pagos junto
+         ao Poder Judiciário.
+    • O sistema ofertado deverá permitir a consulta via web dos débitos tributários, emissão de
+         guias/boletos, alvarás, certidões, extratos de dívidas, entre outras facilidades. O sistema deverá
+         contar ainda com um módulo específico para os contribuintes do ISSQN, com tecnologia de emissão
+         de notas fiscais eletrônicas de serviços, declaração eletrônica, entre outras funcionalidades
+         fundamentais para o controle e apuração desse imposto.
+    • O sistema ofertado deverá possuir as seguintes características técnicas obrigatórias:
+              o Operar, processar e disponibilizar dados e informações em ambiente Web;
+                 o        Ter sido desenvolvido para suportar o protocolo web em três camadas;
+                 o        Ser acessado através dos principais browsers do mercado, livres ou licenciados além de
+                          navegadores utilizados em dispositivos móveis sejam smartphones, tablets e similares;
+                 o        Possuir base de dados centralizada e utilizar sistema gerenciador de banco de dados
+                          relacional padrão SQL proprietário ou free;
+                 o        Possuir forma de conexão do usuário através de um canal criptografado tipo SECURE
+                          SOCKETS LAYER (SSL) com chave de tamanho de 128 bits segura;
+                 o        Possuir regras de integridade de dados realizadas pelo sistema gerenciador de banco de
+                          dados;
+                 o        Permitir a integração a outros sistemas através de Web Service;
+
+
+     •     CONTEÚDO TÉCNICO REQUERIDO AOS MÓDULOS DO SISTEMA TRIBUTÁRIO:
+
+ESPECIFICAÇÕES TÉCNICAS OBRIGATÓRIAS QUE TODOS OS MÓDULOS DO SISTEMA INTEGRADO DE
+GESTÃO FAZENDÁRIA DEVEM ATENDER PARA SER FORNECIDOS À SECRETARIA DE FINANÇAS DA
+PREFEITURA MUNICIPAL DE SOLONÓPOLE.
+   •   Módulo de Gestão da Arrecadação (Balcão de atendimento ao contribuinte)
+
+Nesta área deve ser disponibilizada de forma prática e abrangente todas as rotinas de atendimento ao
+contribuinte a serem realizadas no balcão do Departamento de Arrecadação da Prefeitura Municipal pelos
+servidores da SEFIN, possibilitando um atendimento rápido e personalizado e gerando informações para
+os demais módulos do Sistema. Para esta área o fornecedor deve demonstrar que sua aplicação realiza as
+seguintes tarefas:
+
+           o   Realiza a revisão de cálculo dos tributos, geração de novos boletos para pagamento;
+           o   Emite de dos documentos fiscais de interesses do contribuinte, boletos, certidões,
+               declarações, guias, termos e outros documentos;
+            o Realiza consulta de débitos por inscrição do contribuinte, do imóvel ou do cadastro
+               econômico ou de todos de forma consolidada, gerando extratos e outros documentos tais
+               como boletos e certidões. Permitir que nesta mesma consulta seja alterado a data de
+               vencimento, aplicado encargos e gerado boleto de pagamento;
+            o Realiza o lançamento e emissão de Notas Fiscais Avulsas, com a respectiva
+         geração do crédito tributário e emissão opcional de boleto de pagamento, permitindo consultar
+         as notas emitidas, editá-las, copiá-las para geração de novas notas, emitir boleto gerado
+         referente a uma determinada nota;
+            o Permitir que a partir da inscrição de um imóvel se acesse uma página onde possam ser
+               realizadas todas as tarefas de atendimento ao contribuinte tais como: calculo ou recalculo
+               do IPTU, emissão de 2ª via do IPTU, alteração de dados do cadastro, verificação de créditos
+               abertos, pagos, emissão de alvará de licença de obra e habite-se, emissão de ficha cadastral
+               do imóvel, realização de desmembramento ou incorporação de lotes, geração de ITBI etc.
+            o Demonstrar que os eventos realizados em relação a um imóvel pelo sistema ficam gravados
+               e visíveis para o usuário.
+            o Permitir que informada a coordenada geográfica de um imóvel o mesmo possa ser
+               visualizado através do “Google Map” na mesma janela de consulta, sem necessidade de sair
+               da interface do sistema.
+           o   Permitir que realizada uma consulta de imóveis por localização cartográfica, a quadra
+               informada possa ser visualizada no “Google Map” sem necessidade de sair da interface do
+               sistema.
+           o   Possibilitar o cálculo, lançamento e a emissão de guias de recolhimento, referentes a taxas
+               diversas e tarifas cobráveis pela Prefeitura, em seus diversos pontos de atendimento,
+               sempre que estas não façam parte dos DAM de IPTU ou ISSQN;
+           o   Possibilitar o registro de parcelamento de débitos tributários, com emissão do termo de
+               acordo de parcelamento e o Documento de Arrecadação com as parcelas. Demonstrar que
+               o sistema guarda todas as informações relativas ao parcelamento e que o texto do contrato
+               de parcelamento pode ser mudado a critério do usuário;
+           o   Emitir todas as certidões relativas a contribuintes, ou a atividades econômicas relativas
+               a tributos e dívida ativa municipal;
+           o   Permitir a emissão de Alvarás;
+           o   Permitir a emissão de Cartão de Inscrição de Feirantes e Ambulantes, Motoristas e outros
+               ocupantes de vias e logradouros públicos;
+           o   Realizar o Cadastro de Obras e o lançamento do Alvará de Licença de Obras, com todas as
+               informações relativas à obra e seus responsáveis técnicos. Esta função deve ser integrada
+                com o Cadastro Técnico permitindo receber as informações dos imóveis quando se tratar
+                de obra relativa em prédios ou terrenos urbanos.
+            o   Permitir a consulta à situação do contribuinte em uma única página em que conste todas
+                as informações relativas ao mesmo em relação a todos os tributos já gerados, imóveis e
+                empresas de sua propriedade, pagamentos realizados, créditos abertos, notas fiscais
+                avulsas emitidas, etc;
+            o   Permitir a inscrição de débitos da dívida ativa tributária e não tributária decorrente de
+                eventos não realizados no sistema;
+            o   Propiciar que ao atender um contribuinte atendido que esteja sob ação fiscal, o sistema
+                informe esta circunstância ao usuário e bloqueie a realização de determinadas tarefas tais
+                como emissão de documentos inclusive, certidões.
+            o   Permitir o gerenciamento de usuários e permissionários de áreas, logradouros e bens
+                públicos, através de um módulo específico que integre todas as tarefas relativas a esses
+                contribuintes.
+
+   •    Módulo de geração e manutenção dos Cadastros Imobiliário e Mobiliário
+
+
+Deverá conter informações de todo o cadastro imobiliário e mobiliário do município e das rotinas de
+cálculos do IPTU com emissão de carnês. Este módulo deve permitir que a prefeitura crie as tabelas de
+características dos imóveis, de acordo com a realidade do município. O programa de cálculo do IPTU seja
+confeccionado com as especificidades da prefeitura atendendo o Código Tributário Municipal.
+
+            o   O sistema deverá permitir a parametrização do boletim de cadastro imobiliário permitindo
+                adicionar atributos relativos às informações do terreno e da edificação de modo a
+                possibilitar que o cadastro técnico seja alterado sem a necessidade de mudança no código
+                da aplicação.
+            o   O sistema deverá permitir registrar informações ordenadas contendo dados físicos e
+                jurídicos dos imóveis sujeitos à cobrança dos tributos imobiliários (IPTU, ITBI, Taxas de
+                Serviços Públicos, Contribuição de Melhoria) para os cálculos necessários.
+            o   O sistema deverá permitir cadastrar as pessoas físicas e jurídicas, seus documentos, e
+                endereços para envio de correspondências, estabelecendo vínculos de responsabilidade.
+            o   O sistema deverá permitir registrar o código, nome os logradouros bem como nome
+                anterior, lei que criou a denominação e indicador de que o nome atual é ou não oficial.
+            o   O sistema deverá permitir a segmentação dos logradouros ou cadastramento de seções
+                para as faces de quadra, permitindo associar a estas entidades informações relativas a
+                infraestrutura de serviços públicos e de equipamentos urbanos os quais poderão ser
+                utilizados para a composição da planta de valores (IPTU e ITBI) ou o fornecimento de
+                informações para as áreas de planejamento urbano e controle ambiental.
+            o   O sistema deverá permitir a geração de planta de valores por segmento de logradouro e/ou
+                por face de quadra, guardando a memória das plantas por exercício.
+            o   O sistema deverá permitir o reajuste a planta de valores de forma flexibilizada (crescente,
+                decrescente, por quadra, por logradouro, por região, etc).
+            o   O sistema deverá permitir o cadastro detalhado dos loteamentos, com informações sobre
+                sua infraestrutura, quadras e lotes e dados do seu licenciamento, cartório onde foi
+                registrado e responsável técnico.
+            o   O sistema deverá permitir a emissão da ficha completa dos loteamentos com os itens de
+                infraestrutura além das quadras e lotes e dados do licenciamento.
+O sistema deverá possuir relatórios que contenham as seguintes informações:
+
+    •   Segmentos/Face de Logradouros
+    •   Logradouros por Bairros
+    •   Relação de Logradouros por Código e Nome
+    •   Relação de Logradouros/Segmentos
+    •   Inscrições por Logradouro
+    •   Planta Genérica de valores por Face de Quadra
+    •   Planta genérica de valores por bairro
+    •   Relação de Loteamentos
+    •   Preço por m2 do Terreno
+    •   Imóveis por Categoria onde se possa verificar, por exemplo, quais imóveis não tem instalação
+        sanitária, ou quais imóveis tem estrutura de taipa.
+    •   Relação de Faces da Quadra
+    •   Benfeitorias por Face de quadra
+
+
+Obs: Essas informações devem ser apresentadas em relatórios específicos para cada item, não será aceita
+a apresentação ou a necessidade de emissão de diversos relatórios, ou o mesmo relatório diversas vezes
+para compor a informação solicitada.
+
+            o   O sistema deverá permitir o registro da Planta Genérica de Valores, indicando os preços
+                básicos unitários de terrenos e construções.
+            o   O sistema deverá permitir a obtenção de dados para orientar a política de desenvolvimento
+                do município, como por exemplo verificar todos os imóveis sem instalação sanitária.
+            o   O sistema deverá permitir o cadastro da unidade imobiliária e do terreno, identificada por
+                setor, quadra, lote e unidade que compõe a inscrição imobiliária.
+            o   O sistema deverá permitir o parcelamento de um lote em um ou vários lotes.
+            o   O sistema deverá permitir a incorporação de um terreno ou sublote a uma unidade
+                imobiliária.
+            o   O sistema deverá permitir emissão de Certidões Negativas, Positivas, e Positiva com efeito
+                Negativo de Débito em relação a um imóvel.
+            o   O sistema deverá permitir efetuar cálculos e lançamentos de IPTU e Taxas, assim como
+                definir os parâmetros para os cálculos e consultas de todas as bases da época de
+                lançamento.
+            o   O sistema deverá permitir o cadastramento de coproprietários.
+
+O sistema deverá possuir os seguintes relatórios de lançamento:
+
+    •   Relação de Parâmetros de Lançamento
+    •   Estatística de Arrecadação de IPTU
+    •   Emissão de Carnê de IPTU
+    •   Relação de Imóveis por valor venal
+    •   Relação dos Maiores contribuintes do IPTU
+    •   Relatório demonstrando quanto imóveis existe em cada bairro
+    •   Relatório demonstrando quantidade de imóveis por e por tipo
+
+            o   O sistema deverá permitir registrar mais de um endereço de correspondência para uma
+                pessoa.
+            o   O sistema deverá permitir cadastrar zoneamento da cidade.
+            o   O sistema deverá possuir relatório de zoneamentos da cidade.
+            o   O sistema deverá permitir cadastrar condomínios, sejam eles abertos, fechados, horizontais
+                ou verticais e edifícios.
+            o   O sistema deverá permitir atribuir o preço por m2 de construção para cada ano e de acordo
+                com o tipo de construção, mantendo-se histórico desse cadastro.
+            o   O sistema deverá permitir configurar todos os dados (datas, vencimento de parcelas, tipo
+                de moeda, se as parcelas serão cobradas após o vencimento, valor de desconto, valor
+                mínimo cobrado por parcela) de vários tipos de tributos e exercícios, tais como: ISS, IPTU
+                etc.
+
+O sistema deverá emitir relatórios com as seguintes informações:
+
+    •   Ficha do Cadastro Econômico
+    •   Inscrições não Encerradas sem Lançamento
+    •   Relação do Cadastro Econômico por Atividade
+    •   Arrecadação de ISS por Serviço
+    •   Relação de empresas que estejam sob ação fiscal
+    •   Relação de Atividades Econômicas por Bairro
+
+
+Obs. Essas informações devem ser apresentadas em relatórios específicos para cada item, não sendo
+aceita a apresentação ou a necessidade de emissão de diversos relatórios, ou o mesmo relatório diversas
+vezes para compor a informação solicitada.
+
+    •   Ferramenta de Gerenciamento de Informações Geográficas (GIS)
+
+
+            o  O sistema deverá permitir a integração entre as informações tributárias e a cartografia
+               municipal por meio de ferramenta de manipulação de informações geográficas (GIS).
+           o A integração deverá ser realizada por meio de chaves de identificação inequívocas.
+           o A ferramenta deverá permitir a inclusão, exclusão, edição, individual ou em massa, dos
+               dados geográficos.
+           o A ferramenta deverá funcionar com arquivos em ambiente local e virtual (arquivos em
+               nuvem).
+           o A ferramenta de manipulação dos dados poderá ser de código aberto ou licenciado, de
+               funcionamento gratuito ou licença vitalícia permanente,
+         adquirida pela contratada, que não gere ônus a qualquer tempo para o município.
+           o Ferramentas de desenvolvimento próprio deverão utilizar arquivos de formato comercial,
+               ou facilmente conversíveis para tal.
+           o A ferramenta deverá apresentar bom desempenho na manipulação dos diversos arquivos
+               simultaneamente
+            o   A ferramenta deverá ser compatível com a extensão dos arquivos da cartografia
+                municipal, e atender aos seguintes formatos:
+            o   Suporte aos padrões OGC ( WMS, WFS,WMC, WCS)
+
+Suporte a dados matriciais e vetoriais como:
+
+            o   TIFF
+            o   GeoTiff
+            o   ECW
+            o   Shapefile
+            o   PostGIS
+            o   Geopackage
+
+            o  Eventual alteração, conversão ou edição de arquivos para pleno funcionamento da
+               ferramenta são de responsabilidade da empresa contratada.
+           o A integração entre as informações do sistema tributário e a ferramenta de informações
+               geográficas deverá permitir a criação de mapas temáticos e análises espaciais do território
+               municipal por meio de expressões lógicas.
+A ferramenta deverá ser compatível com dados vetoriais, matriciais e imagens simultaneamente.
+
+A ferramenta deverá:
+
+            a. Possuir acesso controlado por usuários e senhas individuais. Permitir a realização de
+               medições de distâncias e áreas.
+            b. Possuir funções de zoom-in, zoom-out e exibição panorâmica. Permitir a atualização digital
+               das feições.
+            c. Permitir o uso simultâneo sem limitação de usuários.
+
+            o   A empresa contratada deverá realizar capacitação dos servidores autorizados pela gestão
+                municipal.
+
+    •   Módulo de Parametrização e Geração de Relatórios Operacionais
+
+
+O sistema deve agregar em uma área, módulo ou subsistema atividades próprias da gestão tributária.
+Preconizamos a necessidade de realizar as tarefas de gerenciamento abaixo relacionadas às quais devem
+existir nesta área do sistema e serem demonstradas:
+
+            o   O sistema deve permitir parametrização de tabelas de valores e a preparação do
+                lançamento em massa de tributos (IPTU);
+            o   Permitir a geração em massa de boletos referente a lançamento de impostos e taxas;
+            o   Permitir a exportação de arquivos para gráficas e bancos
+            o   Permitir o processamento de arquivos de retornos de pagamentos gerados por instituições
+                financeiras e agentes bancários;
+            o   Permitir o processamento de arquivos gerados pela Receita Federal relativos a pagamento
+                de DAFs de empresas optantes pelo SUPERSIMPLES, possibilitando recepcionar estes
+                pagamentos para controle do sistema;
+            o   O sistema deve emitir relatório que permita visualizar o lançamento do IPTU de cada imóvel
+                com as informações relativas a cálculo demonstrando alíquotas, valores de m2 de terreno
+                 e edificação, área do lote e construída, valor venal do terreno e da edificação e valor final
+                 do tributo.
+             o   O sistema deve emitir relatório com a previsão do lançamento estratificado por faixa de
+                 valores;
+             o   O sistema emitir relatório com os maiores contribuintes, sendo que estes contribuintes
+                 serão definidos pelo usuário a partir de um valor por ele informado. Ex. relacione os
+                 contribuintes com valores acima de R$ 5.000,00.
+
+Em relação à arrecadação esta área, subsistema ou módulo deve emitir os seguintes relatórios:
+
+    a.   Relação de valores pagos por período;
+    b.   Relação de valores pagos por tributo e por período;
+    c.   Relação de valores pagos por agente arrecadador;
+    d.   Relação de Títulos baixados por tipo de baixa (pagos, isentos, imunes, cancelados)
+    e.   Relatório contendo o resumo da arrecadação por período;
+    f.   Relação de inadimplentes;
+    g.   Relação de inadimplentes por tributo;
+
+
+O sistema deve gerar gráfico demonstrando o seguinte:
+
+                     ▪   Gráfico da arrecadação mensal demonstrando os valores arrecadados em cada
+                         mês;
+                     ▪   Gráfico da arrecadação por tributo
+                     ▪   Gráfico demonstrando mês a mês a arrecadação de uma empresa
+                     ▪   Resumo da       arrecadação por tributo dentro de um determinado período
+
+    • Módulo de gerenciamento do ISSQN e das informações geradas pela Nota Fiscal Eletrônica (NF-e)
+
+Este módulo deverá permitir que as empresas e os contribuintes do ISS, realizem on-line a geração e
+emissão da NOTA FISCAL DE SERVIÇOS ELETRÔNICA- NFS-e, NOTA FISCAL ELETRONICA AVULSA, a
+Declaração Mensal de Serviços - DMS, atendendo todas as regras da Legislação Tributária Municipal,
+apurando automaticamente o valor a ser recolhido à Prefeitura, bem como a realização de atividades em
+cumprimento a outras obrigações tributárias acessórias.
+
+Também deverá permitir aos contribuintes não emitentes de notas fiscais e os substitutos tributários
+realizarem a sua Declaração Mensal de Serviços - DMS com a consequente emissão do documento de
+arrecadação padrão FEBRABAN. O Sistema deve:
+
+             o   Permitir o acesso das empresas, dos substitutos tributários e dos contadores, através senha
+                 previamente cadastrada e controlada pelo administrador do sistema;
+             o   Permitir que para o Contador o sistema possa relacionar as empresas para as quais este
+                 trabalha onde o mesmo possa realizar a escrituração fiscal dos seus clientes;
+             o   Permitir que o Contador acesse somente a empresa para a qual está cadastrado e
+                 autorizado;
+             o   Possibilitar o lançamento dos serviços realizados por empresas não emitentes de notas
+                 fiscais através de contas das receitas padronizadas por tipo de atividade e no caso dos
+    bancos através das contas definidas no plano de contas oficial (COSIF) e suas respectivas
+    subcontas;
+o   No caso dos bancos, permitir que a declaração seja enviada através de arquivo digital o qual
+    será processado pelo usuário através do sistema, eliminando a necessidade de lançar
+    individualmente cada receita.
+o   Permitir às empresas não emitentes de notas fiscais e os substitutos tributários possam
+    realizar o lançamento ao longo do período de competência ficando o fechamento da
+    declaração a critério do usuário;
+o   Ser configurado para atender a vários tipos de declaração com tela de entrada de dados
+    previamente definida para receber de forma personalizada as várias modalidades de
+    empresas (bancos, construtoras, cartórios, escolas, etc);
+o   Permitir a alteração de dados da declaração desde que a mesma não esteja fechada;
+o   Não permitir a alteração de declaração caso a mesma já se encontre fechada;
+o   Permitir o lançamento de Declaração de Retificação, para os casos de correção de
+    declaração já fechada;
+o   Permitir o acompanhamento do faturamento da empresa pelo usuário, inclusive com
+    emissão de relatórios;
+o   Permitir a empresa verificar a sua situação Fiscal, com emissão de Certidão Negativa de
+    Débitos;
+o   Permitir que a empresa possa solicitar alteração ou recuperar sua senha de acesso;
+o   Permitir que a empresa possa consultar a legislação tributária municipal inclusive o
+    regulamento do ISS eletrônico;
+o   Possibilitar que a Nota Fiscal de Serviços Eletrônica tenha seu histórico discriminado por
+    itens com os respectivos valores unitários ou possa ter um histórico textual e que a
+    utilização de um ou de outro tipo de histórico possa ser escolhido pelo usuário na hora de
+    gerar a nota;
+o   Permitir todas as situações relativas a tributação dentro e fora do município de
+    contribuintes optantes ou não pelo supersimples, além de situações relativas a dedução de
+    valores decorrentes de previsão legal.
+o   Propiciar que um contribuinte substituto possa realizar a declaração das notas reunindo as
+    notas emitidas por empresas através do sistema de modo a evitar que o mesmo tenha que
+    redigitar informações que já consta da base de dados.
+o   Propiciar os contribuintes substitutos possam emitir Comprovante de Retenção para seus
+    prestadores de serviço;
+o   Formar o livro de Registro e de Apuração de ISSQN com base nas declarações realizadas
+    (livro eletrônico).
+o   Permitir a exportação de Notas Fiscais Eletrônicas para que as empresas usuárias do sistema
+    possam utilizá-las em suas aplicações próprias;
+o   Permitir a impressão de formulários de RECIBO PROVISÓRIO DE SERVIÇOS–RPS, com
+    numeração controlada os quais poderão ser utilizados pelas empresas;
+o   Permitir recepcionar arquivos de RECIBO PROVISÓRIO DE SERVIÇOS enviados pelas
+    empresas e processados pelo sistema para serem convertidos em NOTAS FISCAIS
+    ELETRONICAS.
+o   Possuir recurso de recepção de RECIBO PROVISÓRIO DE SERVIÇOS–RPS, através de
+    webservices, permitindo a integração do sistema com as aplicações das empresas;
+o   Possibilitar que a prefeitura possa cruzar informações dos documentos fiscais declarados
+    pelos      prestadores     e     tomadores       de     serviços    assim     como       ter
+    abertura para, no futuro, poder integrar informações cadastrais de contribuintes com
+                outros cadastros de serviços públicos (água, luz etc.) em rotinas de apoio à inteligência
+                fiscal.
+            o   Permitir implantação de método de administração tributária diferenciado para as
+                microempresas, EPP e empresas vinculadas ao Simples Nacional.
+            o   Permitir o a geração e lançamento do ISS de Profissionais Autônomos disponibilizando na
+                página de serviços tributários link para o que mesmo possa emitir o carnê de pagamento
+                ou boleto bancário;
+            o   Permitir a geração e lançamento do ISS das Sociedades de Profissionais, deixando acessível
+                para a mesma a possibilidade de emitir o boleto de pagamento;
+            o   O sistema deve conter funcionalidades que realizem de forma integrada o gerenciamento
+                de todas as atividades realizadas pelas empresas emitentes de notas fiscais eletrônicas de
+                serviço, das empresas declarantes de receitas (bancos, cartórios, escolas, etc) e dos
+                substitutos tributários, com o qual o administrador do sistema possa gerenciar a emissão,
+                o faturamento e o fechamento da declarações, verificar o cumprimento das obrigações
+                fiscais dos contribuintes, notificá-los online sobre mudança de legislação, novos
+                procedimentos, pendências existentes, abertura de ação fiscal e outras informações de
+                interesse da fazenda municipal (Serviços de Inteligência Fiscal).
+            o   O sistema deve permitir que seja realizado o encerramento em massa de declarações de
+                forma automática (por agendamento) ou por ação de usuário.
+
+O sistema deve permitir a realização das seguintes consultas em tabelas de dados ou relatórios:
+
+            o   Consulta empresas que não declararam na competência permitindo a notificação das
+                mesmas através do portal da Nota Fiscal ou de e-mail.
+            o   Consulta empresas que realizaram declaração e não fizeram o fechamento, permitindo a
+                notificação das mesmas através do portal da Nota Fiscal ou de e-mail.
+            o   Consulta empresas que realizaram declarações, fecharam e não quitaram
+            o   Relação de empresas com notas fiscais em aberto para substitutos tributários
+            o   Quadro geral de declarações geradas por empresas que utilizam nfs-e
+            o   Quadro geral de DMS geradas por declarantes ou substitutos tributários
+            o   Relação de declaração quitadas
+            o   Resumo geral das declarações
+            o   Relação de empresa tomadoras de serviço de fora do município
+            o   Declarações por data de encerramento
+            o   Relatório de declarações do prestador da competência
+            o   Relatório de empresas que declararam uma determinada competência
+            o   Relatório de empresas que não declararam
+            o   Relatório empresas que quitaram a declaração
+            o   Relatório de empresas que não quitaram a declaração
+            o   Relatório dos recolhimentos gerados por serviços prestados e tomados
+            o   Relatório empresas de tributação normal que não pagaram o iss próprio e/ou retido
+            o   Relatório de empresas do simples que não pagaram o iss próprio
+            o   Relatório empresas que estão escriturando sem movimento
+    •   Módulo da DESIF - Declaração das Instituições Financeiras
+
+
+A Declaração de Serviços das Instituições Financeiras deverá ser operacionalizado em módulo próprio
+pelos bancos, instituições e assemelhados com as seguintes características:
+
+            o   Este módulo deve permitir que os bancos e as instituições financeiras autorizadas pelo
+                Banco Central do Brasil, e que utilizem o Plano de Contas Cosif possam realizar a sua
+                Declaração de acordo com a documentação constante do Modelo Conceitual definido pela
+                ASBRASF no Manual da Declaração das Instituições Financeiras versão 3.1.
+            o   A Aplicativo deve permitir que a instituição financeira envie mensalmente a sua declaração
+                e todos os demais documentos no manual: Plano de Contas, tabela de tarifas, Tabela de
+                Identificação de outros produtos e serviços, Balancetes Mensais, Tabela de Serviços de
+                Remuneração Variável, Demonstrativo das Partidas dos Lançamentos Contábeis, Plano
+                Geral de Contas Comentado.
+            o   Após o envio o sistema deve permitir a verificação pelo banco do recebimento pelo sistema
+                dos arquivos enviados ou gerar protocolo de entrega.
+            o   O sistema deverá validar os arquivos recebidos e retornar para o usuário resultado da crítica
+                realizada sobre os dados enviados, notificando o usuário de eventuais erros existentes nos
+                arquivos, a forma de correção ou de reprocessamento.
+            o   Havendo recebido os arquivos sem erro o sistema deverá gerar o boleto referente ao valor
+                do ISSQN Declarado, com o prazo regulamentar para pagamento e se o processamento for
+                realizado após o prazo regular, o boleto deverá ser gerado com os encargos moratórios
+                definidos no regulamento.
+            o   Todos os da aplicação serviços devem ser executados totalmente em ambiente WEB, e
+                serem integrados às demais áreas da aplicação.
+            o   A aplicação deve preservar a segurança das informações garantindo o acesso seguro dos
+                servidores municipais e funcionários das instituições bancárias através de senha própria e
+                intransferível.
+
+O aplicativo abrangerá duas áreas especificas:
+
+
+            o   A primeira área é destinada aos bancos e instituições financeiras e será utilizado para o
+                envio dos arquivos de dados das declarações e demais peças indicadas no Manual da Desif.
+                Nesta área deverá constar também as funcionalidades para que estas instituições possam
+                fazer a declaração de serviços tomados quando a legislação as definir como substitutos
+                tributários;
+            o   A segunda área destina-se aos servidores da Prefeitura (fiscais, auditores e outras
+                autoridades tributárias) e deverá todas as funcionalidades necessárias à gestão das
+                informações prestadas pelos bancos e instituições financeiras tais como: listas de arquivos
+                enviados, acesso aos dados dos arquivos enviados, geração de relatórios, tabelas e gráficos
+                além cruzamentos e dados visando estabelecer auditorias, gerar indicadores sonegação,
+                elisão e outras irregularidades fiscais.
+            o   Também na área de gerenciamento deverá ser possível gerar notificações e envio e
+                recebimento de mensagens visando estabelecer o relacionamento entre o fisco e as
+                instituições financeiras no âmbito do gerenciamento das obrigações fiscais.
+
+    •   Módulo de Administração da Dívida Ativa
+O sistema deve permitir o controle e manutenção de todos os registros de dívida ativa do município, seja
+qual for o tributo ou receita. Permitir a inscrição automática dos tributos no final de cada exercício. Possa
+trocar informações com a Procuradoria Jurídica controlando as dívidas que estão na prefeitura e em
+cobrança.
+
+    •    O sistema deverá efetuar inscrição dos débitos vencidos em Dívida Ativa.
+    •    O sistema deverá ter aplicativo para parametrização dos cálculos de atualização (encargos) de valor
+         inscrito em dívida ativa dos contribuintes para pagamento, contendo:
+    a.   Exercício
+    b.   Índice de atualização
+    c.   Taxa de juros
+    d.   Percentuais de multa
+
+    •    O sistema deverá demonstrar a parametrização da Dívida Ativa, inscrição no Livro dos contribuintes
+         em débito, a implantação de lançamentos de tributos e como consultar a Dívida Ativa.
+    •    O sistema deverá permitir formas de pesquisa no banco de dados para consulta da Dívida Ativa do
+         contribuinte referente ao cadastro imobiliário e mobiliário.
+    •    Deverá ter aplicativo para cancelar a dívida do contribuinte com o município.
+    •    Deverá ter aplicativo para Isenção de Débito do Município.
+    •    Deverá ter aplicativo para consulta de parcelamentos, rubricas, emissão de Certidão Positiva ou
+         Negativa, taxa de serviço a ser cobrado, visualização de débitos.
+    •    Deverá fornecer todos os dados para emissão das Petições Judiciais e o Ajuizamento para execução
+         fiscal.
+    •    O sistema deverá ter aplicativo para gerar petição para abertura do processo de execução.
+    •    O sistema deverá permitir a criação de uma listagem de contribuintes a serem executados.
+    •    Deverá emitir carta de cobrança com especificação da dívida para o contribuinte em débito.
+    •    Deverá emitir relatório de Débitos Anistiados.
+    •    Deverá emitir relatório de Débitos Inscritos em Dívida Ativa
+    •    Deverá emitir relatório de Débitos por Valor. Este aplicativo deverá emitir relatório com débitos
+         em relação à Mobiliário e Imobiliário.
+    •    Deverá emitir relatório de Parcelamento
+    •    Deverá emitir relatório de processos selecionados para de Execução Fiscal
+    •    Deverá emitir relatório de Petições para Execução Fiscal
+    •    Deverá emitir Relatório de Notificação de Débitos.
+    •    Deverá emitir a Certidão de Inscrição em Dívida Ativa.
+    •    Aplicativo para emissão de carta cobrança amigável contendo descritivo da composição da dívida,
+         boleto bancário no valor agregado da dívida, incluindo multa e juros para pagamento.
+    •    Maiores créditos em Dívida Ativa
+    •    Maiores devedores inscritos em Dívida Ativa
+    •    Relação de inadimplentes
+    •    Dívida por Tipo de Tributo
+    •    Relação da dívida por classificação
+    •    Relação de petições enviadas à procuradoria
+    •    Relação de débitos por valor
+    •    Relação de execuções
+    • Relação de lançamento não executados
+    • Relação de notificações realizadas
+    • Dívida inscrita por tributo
+    • Dívida cancelada
+    • Relação da dívida paga
+    • Extrato da Dívida Ativa por localização cartográfica (referente a IPTU)
+O sistema deverá gerar estatísticas relativas a:
+    • Dívida ativa consolidada por faixa de valores
+    • Dívida consolidada por exercício
+    • Estatísticas dos parcelamentos
+    • Relação de inscrições inativas devedoras
+
+    •   Módulo dos Serviços da Procuradoria Jurídica/Fiscal
+
+
+    •   A solução apresentada dever conter uma área especifica para ser utilizada pela Procuradoria Fiscal
+        do Município. Nesta área deverão ser disponibilizadas a seguintes funcionalidades:
+
+    •   Possibilitar a geração de processos administrativos de cobrança da Dívida Ativa a partir das
+        Certidões de Inscrição geradas na área de administração da dívida ativa;
+    •   Permitir que o processo possa tramitar através do protocolo pelas várias instancias da
+        administração tributária, registrando os despachos em cada unidade por onde passar;
+    •   Permitir a geração da Petição Inicial para processos a serem enviados para a justiça;
+    •   Permitir o cadastramento de advogados, cartórios e juízes para composição do documento
+        peticional;
+    •   Permitir geração de Notificação para o contribuinte;
+    •   Permitir carta de cobrança para os contribuintes com texto formatado a critério do suário.
+    •   O sistema deverá gerar pelo menos os seguintes relatórios:
+    •   Relatório de valores de sucumbência
+    •   Relação de processos despachados pela procuradoria
+    •   Relatório de pagamentos em processos de cobrança
+    •   Relação de processos consolidados
+    •   Estatísticas de processos demonstrando valores por tributo e por situação (ajuizados, cancelados,
+        etc.)
+
+    •   Módulo de Segurança e Controles de Acessos
+
+
+A aplicação dever ter uma área reservada gerenciamento da política de segurança. Os requisitos a serem
+avaliados são os seguintes:
+
+            o   Cadastro de Usuários do sistema;
+            o   Possibilidade de ativação e desativação do usuário a critério do administrador;
+            o   Controle de acesso, permitindo ou restringindo o acesso do usuário por área ou funções
+                específicas do sistema;
+            o   Log de operações que permita verificar o que o usuário realizou no sistema, fornecendo
+                data, hora tarefa executada e dados modificados;
+            o   Deve ser demonstrada que os parâmetros repassados para a urldo sistema estejam sempre
+                criptografados;
+            o   Todas as aplicações devem utilizar “SSL” (protocolo de segurança que criptografa todos os
+                dados trafegados entre o computador do usuário e o da solução a ser utilizada) através da
+                internet, com o objetivo de acesso às informações de forma segura, seja por parte das
+                empresas ou pela Administração municipal.
+
+A geração de logs de atividades no Sistema deverá permitir a geração de relatórios de controle de
+atividades tanto das atividades internas quanto das atividades do atendimento online pelo portal de
+serviços tributários.
+
+Deve o Sistema gerar pelo menos os seguintes relatórios:
+
+
+    1. Quantidade de atendimentos online realizados por atendente de cada órgão
+    2. Quantidade de atendimento online em andamento
+    3. Quantidade de atendimento online pendentes cujo atendimento não foi iniciado
+    4.   Tempo decorrido entre a abertura de uma requisição e o inicio do atendimento
+    5.   Atendimentos internos realizados por usuário e por período
+    6.   Atendimento interno realizados em cada órgão de pôr usuário
+    7.   Usuários logados no sistema
+
+
+    •    Módulo dos Serviços de Fiscalização:
+
+
+Quanto às atividades de fiscalização o sistema deve executar funções que realize as seguintes
+operações/tarefas:
+
+            o   Deve ser demonstrado que todas as funções são acessadas somente através de browsers
+                de forma que os fiscais ou o pessoal de apoio à fiscalização possam realizar seus serviços
+                conectados com a base de dados integrada do município realizando assim suas atividades
+                fins;
+            o   A aplicação deve permitir cadastrar os fiscais com suas respectivas funções, matriculas e
+                outros dados de identificação institucional;
+            o   A aplicação deve permitir o cadastramento das irregularidades previstas na legislação bem
+                como as penalidades aplicáveis a cada uma de forma parametrizada, de modo a permitir
+                que penalidades pecuniárias possam ser calculadas pelo sistema;
+            o   A aplicação deve permitir o cadastramento de uma lista de atividades que os fiscais deverão
+                realizar durante a execução dos procedimentos fiscalizatórios;
+            o   A aplicação deve permitir o cadastramento de documentos requeridos no ato da
+                fiscalização;
+            o   Possibilitar gerar a ordem de serviço de fiscalização ou outro documento de finalidade
+                similar;
+            o   Executar a geração do termo de início de fiscalização com todos os elementos necessários
+                à notificação do contribuinte sobre a abertura do processo fiscalizatório;
+            o   O aplicativo deve gerar o lavramento do Termo de Encerramento de Fiscalização;
+            o   O aplicativo deve permitir a geração do auto de infração ao fim da fiscalização;
+            o   O aplicativo deve possibilitar gerar intimação fiscal;
+            o   Possibilitar a abertura de processos para as ações fiscais nos termos da legislação municipal;
+            o   Informar/notificar os contribuintes em fiscalização ou fiscalizados;
+            o   Possibilitar buscar os valores em aberto e não fiscalizados relativamente a impostos, taxas
+                e outras receitas gerenciadas pelo sistema;
+            o   Possibilitar emissão de relatórios gerenciais por atividade, endereço, valor do ISSQN pago
+                para indicação dos contribuintes a serem fiscalizados;
+            o   Permitir o controle dos Livros fiscais ou dos registros de contribuintes por meio magnético;
+            o   Possibilitar a programação de ações fiscais gerando a agenda dos fiscais;
+FISCALIZAÇÃOURBANA:
+Em relação as atividades de Fiscalização Urbana o sistema deverá permitir a realização das seguintes ações:
+
+            o   Cadastramento de fiscais
+            o   Cadastramento do zoneamento
+            o   Cadastramento do Sistema Viário
+            o   Notificação por irregularidade da legislação de posturas urbanas
+            o   Geração de Auto de Infração
+            o   Relatório de Andamento
+            o   Geração de Auto de Interdição
+            o   Geração de Auto de Embargo
+            o   Encerramento de Notificação
+            o   Cancelamento de Notificação
+
+Devem ser gerados pelo menos os seguintes relatórios:
+
+
+            o   Relatório das notificações.
+            o   Relatório dos autos de infrações.
+            o   Relatório dos autos de interdições ou embargo.
+            o   Relatório das notificações encerradas.
+            o   Relatório das notificações canceladas.
+
+    •   Módulo do Portal Tributário (website de serviços)
+
+
+O fornecedor deve demonstrar que a aplicação disponibiliza serviços tributários para cidadão e empresas.
+A concepção desta página é que as consultas sejam realizadas no banco de dados de forma integrada.
+Deve ser mostrada uma página que contenha pelo menos os seguintes serviços:
+
+            o   Permitir a emissão de 2ª. Vias de documentos de arrecadação municipal relativo ao IPTU,
+                ISS, ITBI ou a qualquer outro tributo a critério da Prefeitura;
+            o   Permitir a emissão de boletos relativos a parcelamento de débitos;
+            o   Permitir o cadastramento de empresas e cadastramento de senha para acesso às áreas de
+                nota fiscal eletrônica e declaração mensal de serviços;
+            o   O cadastramento a empresa na área de serviços deve ser recepcionado na área de
+                atendimento ao contribuinte ou área de gerenciamento do ISS em tempo real;
+            o   Gerar Certidão Negativa de Débito de Tributos Municipais, Certidão de Regularidade Fiscal
+                ou Certidão Positiva com Efeito de Negativa para imóveis, pessoas físicas e jurídicas;
+            o   Possibilitar a emissão e a consulta da autenticação de todas as Certidões geradas;
+            o   Gerar a Guia de ITBI a partir da consulta de código de validação desde que o tributo já tenha
+                sido recolhido;
+            o   Possibilitar a emissão de Alvará Sanitário e de Localização e Funcionamento;
+            o   Permitir a validação de Notas Fiscais Avulsas, Notas Fiscais;
+            o   Permitir a consulta sobre a situação cadastral de uma empresa;
+            o   Permitir o acesso a manuais técnicos e legislação sobre o sistema e obrigações tributarias;
+            o   Permitir que profissionais autônomos possam emitir o boleto para pagamento do ISS anual;
+            o   Permitir a validação de RECIBO PROVISÓRIO DE SERVIÇOS - RPS
+
+    •   Serviços de Governo Eletrônico com acesso controlado por senha (Domicílio Fiscal Eletrônico)
+
+O sistema deve permitir que o contribuinte possa se cadastrar de forma segura em uma área que
+doravante será o seu Domicílio Fiscal Eletrônico, com acesso através de senha nos quais deverá constar as
+seguintes características:
+            o O cadastro possa ser feito de forma autônoma pelo interessado;
+            o Que ao se cadastrar o mesmo receba uma senha de acesso pelo e-mail por ele informado;
+            o Que no primeiro acesso realizado seja enviado um código através de SMS para o telefone
+                informado no cadastro o qual deverá ser informado nesse primeiro acesso com o fim de
+                validar a informação prestada;
+
+A área acessada com senha deverá permitir pelo menos a realização das seguintes tarefas:
+
+            o   Obtenção de extrato de débitos do contribuinte, podendo este gerar boletos desses débitos
+                de forma individualizada ou consolidada;
+            o   Geração de parcelamento de acordo com o regulamento estabelecido pelo Município;
+            o   Acesso a dados de imóveis e impressão da ficha individual com todas as informações
+                cadastradas;
+            o   Obtenção de todos os documentos gerados no acesso livre: 2ª vias, certidões, guias de ITBI,
+                Alvarás, etc.;
+            o   Acesso a consultas da Dívida Ativa e processos de cobrança administrativa ou judicial;
+            o   Acesso aos processos administrativos da auditoria fiscal inclusive a possibilidade de tomar
+                ciência de notificações realizadas no âmbito do processo;
+            o   Acesso a notificações, comunicações e outras informações enviadas pelo fisco Municipal
+            o   Outros serviços que o Município desejar
+
+A área acessada por senha deve permitir a realização do Serviço Especial de Requisição Eletrônica de
+Atendimento. Este serviço deverá realizar da seguinte forma:
+
+            o   Os serviços disponíveis para ser realizados eletronicamente devem ser cadastrados e estar
+                disponíveis na área da requisição;
+            o   A aplicação deve permitir parametrizar o serviço, definindo a forma como será realizado,
+                documentos a serem anexados, pré-requisitos e instruções a serem seguidas pelo cidadão;
+            o   No formulário da Requisição de serviço o cidadão poderá digitar livremente o texto do seu
+                requerimento;
+            o   A aplicação deverá permitir anexar documentos digitalizados à requisição;
+            o   A aplicação deverá remeter automaticamente a requisição para o órgão e funcionário
+                responsável por realizar o atendimento;
+            o   A aplicação deverá permitir imprimir o formulário de requisição onde constará o seu
+                número;
+            o   A aplicação deverá permitir a transformação da requisição em processo administrativo a
+                ser tramitado pelo sistema de protocolo, devolvendo ao cidadão o número do referido
+                protocolo;
+            o   A aplicação deverá disponibilizar para o contribuinte: listas de requisições realizadas e
+                consultas de requisições
+            o   Internamente, a aplicação deverá ter uma área destinada à administração das requisições
+                o qual deverá ser utilizado por cada órgão responsável pelos atendimentos;
+
+    •   Módulo Gestão de Protestos integrado ao padrão do IEPTB
+
+
+Este módulo dever permitir a integração do Sistema com os cartórios de protesto de títulos para geração
+de protesto eletrônico conforme especificações do INSTITUTO DE ESTUDOS DE PROTESTOS DE TÍTUOS DO
+BRASIL - IEPTB.
+
+A tecnologia a ser utilizada para integrar o sistema municipal de gerenciamento tributário com o sistema
+de cobrança é o WEB SERVICE, o qual deverá ser construído utilizando a documentação e especificação
+fornecida pelo IEPTB, permitindo fazer o envio das cobranças e receber as notificações de retorno geradas
+pelo cartório.
+
+O Sistema deverá permitir os seguintes controles:
+
+
+    •   Possuir área específica para a geração dos lotes de cobrança;
+    •   Permitir a seleção dos títulos (CDAs) a serem protestadas definindo a definir data limite para a
+        remessa através do webservice;
+    •   Realizar automaticamente a remessas dos lotes de cobrança na data agendada sem a necessidade
+        de intervenção dos usuários;
+    •   Receber as notificações enviadas pelos cartórios quanto a recebimento, validação, cancelamento,
+        pagamento e outros;
+    •   Realizar o controle dos créditos enviados para cobrança, impedindo que durante o período de
+        processamento das cobranças os mesmos sejam alterados, cancelados, negociados, pagos
+        inadvertidamente pelos usuários;
+    •   Permitir a geração de relatórios e demonstrativos para o controle interno;
+
+    •   Integração com a Junta Comercial
+
+O sistema deverá integrar-se ao Sistema da Junta Comercial do Ceará – JUCEC para receber de forma
+automática os processos de abertura, alteração e cancelamento de empresas. O Sistema deverá permitir
+pelos menos as seguintes atividades:
+
+            o   Integrar-se ao sistema da JUCEC através de Webservice;
+            o    Receber através do Webservice os dados das novas empresas e inserir esses dados como
+                 um novo cadastro na base de dados do Cadastro Econômico, tomando as informações das
+                 empresas, dos sócios, das atividades (CNAES) e outros que esteja definido no protocolo de
+                 comunicação do webservice;
+            o    Realizar a atualização de dados de empresas existentes quando se tratar de alteração
+                 contratual enviada pela JUCEC.
+
+    • Módulo de Administração do Simples Nacional
+
+
+Para cumprir o objetivo de recepcionar, tratar e processar os dados enviados pela Secretaria da Fazenda
+Nacional este módulo deve dispor de conteúdo operacional com as seguintes características:
+
+Recepção de Arquivos
+
+
+Em interface própria os arquivos devem ser recebidos e gravados na base de dados do Município,
+permitindo-se que possa ser consultado por ordem cronológica de recepção e de processamento e que o
+status de processado possa ser também visualizado bem como o usuário que processou. Deve ser
+recepcionados os seguintes arquivos:
+
+    •   DAF607
+    •   ARQUIVO DE PERÍODOS
+    •   ARQUIVO DE PER E PERMEI
+    •   ARQUIVO DE EVE E EVEMEI
+    •   PGDAS
+    •   PGDAS-D
+    •   DASSENDAS
+    •   DASCOBRANÇA
+    •   ARQUIVO DE PARCELAMENTO
+    •   ARQUIVO DE COMPENSAÇÃO
+    •   ARQUIVO DE INSCRIÇÃO EM DÍVIDA ATIVA
+
+
+Em relação aos arquivos do PGDAS, PGDAS-D, DASSENDAS E DASCOBRANÇA o fornecedor tem que
+demonstrar que disponibiliza para o Município a base de dados nacional desses arquivos relativo a pelo
+menos os últimos 5 (cinco) exercícios.
+
+O sistema deverá ser capaz de gerar Arquivo de Indeferimento para ser enviado à Receita Federal para a
+baixa do Simples Nacional de empresas com pendências no Município e, também o arquivo de Mensagem
+em Lote, para notificação automática de empresas pela Receita Federal.
+
+Processamento da Inscrição em Dívida Ativa dos registros enviados pela Receita Federal
+
+O Aplicativo deve processar o ARQUIVO DE INSCRIÇÃO EM DÍVIDA ATIVA analisar as informações, realizar
+a inscrição dos créditos no Livro da Dívida Ativa do exercício gerando todas as informações relativas
+formalização da inscrição. Os encargos moratórios devem ser configurados para atendimento à legislação
+federal em relação a esses créditos.
+
+Análise de inconsistências entre as informações prestadas à Receita Federal e à Prefeitura:
+
+O sistema deverá ser capaz de analisar e identificar inconsistências entre as informações prestadas à
+Receita Federal RFB e à Prefeitura nos seguintes aspectos:
+
+    •   Falta de declaração de competências à RFB havendo emitido notas no sistema da prefeitura;
+    •   Falta de pagamento de competências havendo declarado à RFB;
+    •   Faturamento acima do limite e sublimite para enquadramento como empresa do Simples Nacional
+        e nesse caso lançando o crédito da diferença em favor da Prefeitura;
+    •   Divergência entre o valor faturado de notas e o valor declarado á RFB;
+
+Geração de restrições a partir da leitura e processamento dos arquivos
+
+
+O sistema deverá ser capaz de, a partir da leitura e processamentos dos arquivos da Receita Federal, gerar
+restrições ou notificar as empresas das seguintes inconsistências:
+
+    •   Empresa ultrapassou o sublimite;
+    •   Recolhimento de competência com valor diferente do valor de notas emitidas na competência;
+    •   Empresa desenquadrada do Simples Nacional;
+    •   Empresa cadastrada na Prefeitura como do simples e não pertencente ao simples na RFB;
+    •   Empresas inadimplentes na Receita Federal e sem parcelamento de débito ativo.
+
+Relatórios e Consultas
+
+
+O Sistema deverá possibilitar a geração de relatórios analíticos e sintéticos com posições sobre os as
+diversas situações com os quais a prefeitura possa realizar o planejamento das auditorias, realizar
+campanhas de regularização e melhorar o perfil de arrecadação.
+
+    •   Módulo Serviços de Recepção da Nota Fiscal Eletrônica Através de “Web Service”:
+
+A empresa deve comprovar através de demonstração prática que o seu sistema permite integrar-se com
+os sistemas das empresas prestadoras ou tomadoras de serviço através da tecnologia de Web Services
+realizando os processos de geração, consulta, cancelamento e substituição de Notas Fiscais Eletrônicas
+com a utilização desta tecnologia.
+
+O Sistema deve estar rigorosamente de acordo com os padrões da Associação Brasileira de Secretários e
+Dirigentes das Finanças dos Municípios das Capitais (ABRASF), atendendo ao “Protocolo de Cooperação
+ENAT Nº 01/2006/ III ENAT”, que instituiu a Nota Fiscal de Serviços Eletrônica (NFS-e).
+
+Arquitetura da Solução Web Services
+O SISTEMA deverá ter ferramentas que permita gerenciar o fluxo de dados utilizando a tecnologias de
+webservice para a troca de informações entre este e o sistema e outros sistemas a exemplo da Nota Fiscal
+Eletrônicas cujo webservice deve permitir que as empresas possam enviar pacotes de RPS (Recibo
+Provisório de Serviço) para serem convertidos em notas em tempo real.
+
+Deverá ser demonstrado que a aplicação possui API para as seguintes finalidades:
+
+
+    •   API de integração com sistemas que requisitam consulta de dados de contribuintes API de
+        integração com sistemas de Cadastro Técnico
+    •   API de integração com Aplicativos que imprimem boletos de IPTU
+    •   API de integração com Sistemas que gera abertura de empresa no município e libera
+    •   API que gera integração com Sistema Contábil para disponibilidade de mapa de diário de
+        arrecadação
+
+Também deve ser demonstrado a integração com via webservice para as seguintes instituições:
+
+    •   Integração com o sistema de Junta Comercial do Estado do Ceará
+    •   Integração com o sistema do Instituto de Estutos de Protestos de Títulos do Brasil
+    •   Integração com o sistema PIX de pagamento de tributos e de Cartões de Crédito
+
+O SISTEMA deverá estar integrado a pelo menos uma API de um banco da rede bancário e permitindo a
+geração de QRCOD PIX de arrecadação.
+
+A empresa deve demonstrar que o sistema opera com essa API, utilizando os certificados de segurança,
+chaves de autenticação e outros meios de homologação exigidos pela instituição bancária para garantir o
+acesso seguro do sistema tributário ao ambiente de desenvolvimento e ambiente de produção da
+instituição bancária.
+
+Deve ser demonstrado também que o sistema, além da geração de boletos com QRCOD PIX, opera as
+funções de consulta para verificação de pagamento e realização de baixas e permite a alteração do QRCOD
+gerado no caso de atualização de data e de valor ou outro dado permitido pela instituição bancária.
+
+O Sistema deverá estar integrado a pelo menos uma subadquirente do mercado do Sistema de pagamento
+por cartão de crédito/débito devidamente habilitada e autorizada a operar no mercado pelo Banco Central
+do Brasil. Deverá ser demonstrado a integração com a aplicação da subadquirente em um processo em
+que a impressão, pelo contribuinte, de um boleto de qualquer tributo no portal de serviços tributários do
+município possar dar a este contribuinte a opção de pagar por cartão de crédito e quando aceito remetê-
+lo para a aplicação do cartão de crédito onde a operação vai ser finalizada.
+
+1.2. IMPLANTAÇÃO DO SISTEMA E CESSÃO DE USO
+A contratada tem o prazo de 30 (trinta) dias para a implantação completa do sistema com a
+disponibilização de técnicos durante toda a implantação do sistema e em regime integral, na Prefeitura de
+Solonópole.
+
+1.3. DEMONSTRAÇÃO TÉCNICA DA APLICAÇÃO (SISTEMA) - PROVA DE CONCEITO
+
+A demonstração técnica (Prova de Conceito) da solução tecnológica ofertada destina-se a verificar
+objetivamente a conformidade do software com todas as especificações e características técnicas
+obrigatórias estabelecidas neste Termo de Referência, nos termos do art. 17, § 3º, da Lei nº 14.133/2021,
+garantindo à Administração a comprovação da plena aderência do sistema antes da homologação da
+proposta.
+
+O licitante provisoriamente vencedor será convocado pela Pregoeira, durante a sessão pública,
+imediatamente após a declaração de vencedor provisório, para que, no prazo de até 15 (quinze) minutos,
+contados a partir do momento da declaração de vencedor na sessão pública, manifeste expressamente
+sua opção quanto à modalidade de realização da demonstração técnica, podendo escolher entre a
+modalidade presencial ou remota, por meio de videoconferência. A manifestação deverá ocorrer por meio
+do sistema eletrônico utilizado para a realização do certame, ficando registrada nos autos do processo
+licitatório.
+
+O prazo para manifestação quanto à modalidade de realização da prova de conceito poderá ser
+prorrogado pela Pregoeira, mediante justificativa fundamentada e registro no sistema eletrônico,
+especialmente na ocorrência de falhas técnicas ou dificuldades de comunicação. Na hipótese de
+indisponibilidade do sistema que impeça a manifestação, a contagem do prazo será suspensa até o
+restabelecimento das condições de acesso. Decorrido o prazo, inclusive eventual prorrogação, sem
+manifestação da licitante e inexistindo impedimento técnico comprovado, será adotada a modalidade
+remota, por videoconferência, sem que a ausência de manifestação implique, por si só, a desclassificação
+da proposta.
+
+Após a escolha da modalidade de apresentação, será concedido ao licitante o prazo de até 03 (três) dias
+úteis, contado a partir do encerramento da sessão pública em que ocorrer a declaração de vencedor
+provisório, para realizar a demonstração técnica do conteúdo e das funcionalidades do software ofertado
+perante a equipe técnica avaliadora designada pela Secretaria Municipal de Finanças e Planejamento,
+observados os requisitos, as condições e os critérios de avaliação estabelecidos neste Termo de Referência.
+
+A demonstração técnica do sistema poderá ser realizada nas modalidades presencial ou remota, por meio
+de videoconferência, observadas as condições estabelecidas neste Termo de Referência, conforme
+disposto a seguir:
+
+
+a) Modalidade Presencial: A demonstração técnica será realizada nas dependências da Secretaria de
+Finanças e Planejamento do Município de Solonópole/CE, com a participação dos representantes técnicos
+da licitante e dos membros da Comissão Avaliadora, para fins de verificação e avaliação das
+funcionalidades e dos requisitos técnicos exigidos neste Termo de Referência.
+b) Modalidade Remota (Videoconferência): A demonstração técnica será realizada de forma síncrona, por
+meio de plataforma de videoconferência, mediante disponibilização de ambiente de testes em nuvem e
+fornecimento de credenciais de acesso simultâneo aos membros da Comissão Avaliadora, de modo a
+permitir a verificação, em tempo real, das funcionalidades, dos relatórios, das integrações e dos demais
+requisitos técnicos exigidos neste Termo de Referência.
+
+c) Definição da Modalidade: No ato da convocação para a realização da demonstração técnica, a licitante
+convocada deverá optar expressamente pela modalidade de apresentação, presencial ou remota por
+videoconferência, comunicando formalmente sua escolha à Administração Pública, observadas as
+condições e os prazos estabelecidos neste Termo de Referência. A modalidade escolhida deverá assegurar
+a plena verificação dos requisitos técnicos e das funcionalidades exigidas, garantindo-se a observância dos
+princípios da isonomia, da razoabilidade, da competitividade e da eficiência, bem como condições
+adequadas e equivalentes para a avaliação técnica do sistema, independentemente da modalidade
+adotada.
+
+Independente da modalidade adotada (presencial ou remota por videoconferência), toda a sessão pública
+de demonstração técnica será obrigatoriamente gravada em áudio e vídeo de forma integral e continuada.
+
+a) Registro nos Autos: O arquivo digital contendo a gravação da prova de conceito será juntado aos autos
+do processo administrativo licitatório após o seu encerramento, ficando disponível para consulta técnica
+e instrução de eventuais recursos;
+
+b) Proteção de Informações Sigilosas e LGPD: A publicidade da gravação e o acesso aos autos observarão
+as cautelas necessárias à proteção de dados pessoais (Lei Geral de Proteção de Dados - Lei nº
+13.709/2018), credenciais de acesso, senhas e informações sigilosas da aplicação, resguardando a
+segurança dos ambientes computacionais da Administração e dos licitantes.
+
+Ao final da demonstração técnica, a equipe técnica avaliadora lavrará Ata Circunstanciada, na qual
+constará a identificação dos participantes, data e horário, lista detalhada de requisitos e módulos
+avaliados, resultados individualizados por funcionalidade, registro de intercorrências operacionais e a
+conclusão técnica fundamentada quanto à aprovação ou reprovação da solução ofertada.
+
+
+Durante a realização da demonstração técnica (prova de conceito), poderão ser sanadas, exclusivamente
+no decorrer da própria sessão, intercorrências operacionais pontuais e transitórias, tais como instabilidade
+momentânea da conexão à internet ou inconsistências pontuais na massa de dados de teste, desde que
+não comprometam a isonomia entre os licitantes nem impliquem alteração das características ou
+funcionalidades do sistema originalmente ofertado.
+
+A possibilidade de saneamento prevista no parágrafo anterior ficará condicionada à avaliação da equipe
+técnica responsável, devendo a ocorrência, as providências adotadas e as respectivas justificativas ser
+registradas em ata.
+
+O saneamento de intercorrências operacionais não autoriza:
+I – a concessão de prazo adicional após o encerramento da sessão para conclusão dos testes, tampouco a
+remarcação da demonstração técnica em razão de falhas ou insuficiências do sistema apresentado;
+II – a concessão de prazo para desenvolvimento, customização, correção ou implementação posterior de
+funcionalidades ou requisitos técnicos obrigatórios não disponíveis no momento da avaliação;
+III – a alteração das características, especificações ou condições do sistema originalmente ofertado; e
+IV – a aceitação de sistema que não comprove o atendimento integral dos requisitos técnicos obrigatórios
+estabelecidos neste Termo de Referência.
+
+O sistema ofertado deverá comprovar, durante a demonstração técnica, o atendimento a 100% (cem por
+cento) dos requisitos e das funcionalidades classificados como obrigatórios neste Termo de Referência e
+em seus anexos.
+
+O não atendimento ou a não comprovação de qualquer requisito técnico obrigatório implicará a
+reprovação na demonstração técnica e as consequências cabíveis quanto à proposta do licitante, inclusive
+sua desclassificação, conforme as disposições do edital e da Lei nº 14.133/2021, especialmente o art. 59,
+inciso II, quando aplicável.
+
+A sessão de demonstração técnica será pública, assegurando-se aos demais licitantes e interessados o
+direito de acompanhamento, sem interferência na condução dos trabalhos. Para tanto, a Administração
+divulgará, por meio do sistema eletrônico da licitação, com antecedência mínima de 1 (um) dia útil, a data,
+o horário e o local de realização da prova de conceito ou, na modalidade remota, o respectivo link de
+acesso à videoconferência, observando-se o prazo máximo de 3 (três) dias úteis estabelecido para a
+realização da demonstração técnica. Excepcionalmente, quando circunstâncias devidamente justificadas
+e não imputáveis ao licitante impedirem o cumprimento dos prazos estabelecidos, a sessão poderá ser
+reagendada, mediante decisão fundamentada e comunicação aos interessados, asseguradas a
+publicidade, a isonomia e a razoabilidade dos prazos.
+
+O acompanhamento da sessão não confere aos participantes o direito de interferir na apresentação,
+formular intervenções durante a execução dos testes ou interferir nas atividades da equipe técnica
+avaliadora, cabendo exclusivamente à Administração conduzir os trabalhos, realizar as verificações e
+registrar os resultados da avaliação.
+
+A equipe técnica avaliadora deverá registrar em ata as ocorrências relevantes, os resultados obtidos e a
+conclusão fundamentada quanto ao atendimento dos requisitos técnicos exigidos neste Termo de
+Referência.
+
+BANCO DE DADOS
+
+As informações constantes do banco de dados são de propriedade exclusiva da prefeitura municipal de
+Solonópole, não podendo ser sobre nenhuma hipótese utilizadas para outro fim que não os de interesse
+da Contratante, sob pena de responsabilidade civil e criminal sua disponibilização.
+
+O banco de dados deverá estar disponibilizado à Contratante a qualquer momento, sendo essa política de
+backup esclarecida tecnicamente quando da realização da apresentação do sistema feita conforme o item
+1.3. DEMONSTRAÇÃO TÉCNICA DA APLICAÇÃO (SISTEMA) - PROVA DE CONCEITO, deste Termo de
+Referência.
+1.4. Os serviços objeto desta contratação são caracterizados como comuns, conforme justificativa
+constante do Estudo Técnico Preliminar.
+
+
+1.5. O prazo de vigência da contratação é de 12 meses, na forma do artigo 105 da Lei n° 14.133, de 2021.
+
+
+1.6. O contrato oferece maior detalhamento das regras que serão aplicadas em relação à vigência da
+contratação.
+
+
+2. DA FUNDAMENTAÇÃO E DA DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+2.1. A fundamentação da contratação e de seus quantitativos encontra-se pormenorizada em tópico
+específico dos Estudos Técnicos Preliminares, apêndice deste Termo de Referência.
+
+
+3. DA DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA DO OBJETO E DA
+ESPECIFICAÇÃO DO PRODUTO
+3.1. A descrição da solução como um todo encontra-se pormenorizada em tópico específico dos Estudos
+Técnicos Preliminares, apêndice deste Termo de Referência.
+
+
+4. DOS REQUISITOS DA CONTRATAÇÃO
+4.1. A descrição dos requisitos da contratação encontra-se pormenorizada em tópico específico dos
+Estudos Técnicos Preliminares, apêndice deste Termo de Referência.
+
+
+4.2. Não será admitida a subcontratação do objeto contratual.
+
+
+5. DO MODELO DE EXECUÇÃO CONTRATUAL
+5.1. O prazo de execução dos serviços será de 12 meses, contado da emissão da assinatura do contrato.
+
+
+5.2. Caso não seja possível a execução dos serviços no prazo avençado, o contratado deverá comunicar as
+razões respectivas com pelo menos 30 (trinta) dias de antecedência para que o pleito de prorrogação de
+prazo seja analisado pela contratante, ressalvadas situações de caso fortuito e força maior.
+
+
+6. DO MODELO DE GESTÃO DO CONTRATO
+6.1. O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as
+normas da Lei nº 14.133, de 2021, e cada parte responderá pelas consequências de sua inexecução total
+ou parcial (caput do art. 115 da Lei nº 14.133, de 2021).
+
+
+6.2. Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma de
+execução será prorrogado automaticamente pelo tempo correspondente, anotadas tais circunstâncias
+mediante simples apostila (§5°do art. 115 da Lei nº 14.133, de 2021).
+6.3. As comunicações entre o órgão ou entidade e o contratado devem ser realizadas por escrito sempre
+que o ato exigir tal formalidade, admitindo-se, excepcionalmente, o uso de mensagem eletrônica para
+esse fim .
+
+
+6.4. O órgão ou entidade poderá convocar representante do Contratado para adoção de providências que
+devam ser cumpridas de imediato.
+
+
+6.5. Após a assinatura do termo de contrato ou instrumento equivalente, o órgão ou entidade convocará
+o representante do contratado para reunião inicial para apresentação do plano de fiscalização, que
+conterá informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias
+para execução do objeto, do plano complementar de execução do contratado, quando houver, do método
+de aferição dos resultados e das sanções aplicáveis, dentre outros.
+
+
+6.6. A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do contrato, ou pelos
+respectivos substitutos (caput do art. 117 da Lei nº 14.133, de 2021).
+
+
+6.7. O fiscal técnico do contrato acompanhará a execução do contrato, para que sejam cumpridas todas
+as condições estabelecidas no contrato, de modo a assegurar os melhores resultados para a
+Administração.
+
+
+        6.7.1. O fiscal técnico do contrato anotará no histórico de gerenciamento do contrato todas as
+ocorrências relacionadas à execução do contrato, com a descrição do que for necessário para a
+regularização das faltas ou dos defeitos observados;
+
+
+        6.7.2. Identificada qualquer inexatidão ou irregularidade, o fiscal técnico do contrato emitirá
+notificações para a correção da execução do contrato, determinando prazo para a correção;
+
+
+       6.7.3. O fiscal técnico do contrato informará ao gestor do contato, em tempo hábil, a situação que
+demandar decisão ou adoção de medidas que ultrapassem sua competência, para que adote as medidas
+necessárias e saneadoras, se for o caso.
+
+
+          6.7.4. No caso de ocorrências que possam inviabilizar a execução do contrato nas datas aprazadas,
+o fiscal técnico do contrato comunicará o fato imediatamente ao gestor do contrato.
+
+
+       6.7.5. O fiscal técnico do contrato comunicar ao gestor do contrato, em tempo hábil, o término
+do contrato sob sua responsabilidade, com vistas à renovação tempestiva ou à prorrogação contratual.
+
+
+6.8. O fiscal administrativo do contrato verificará a manutenção das condições de habilitação da
+contratada, acompanhará o empenho, o pagamento, as garantias, as glosas e a formalização de
+apostilamento e termos aditivos, solicitando quaisquer documentos comprobatórios pertinentes, caso
+necessário.
+       6.8.1. Caso ocorram descumprimento das obrigações contratuais, o fiscal administrativo do
+contrato atuará tempestivamente na solução do problema, reportando ao gestor do contrato para que
+tome as providências cabíveis, quando ultrapassar a sua competência.
+
+
+6.9. O gestor do contrato coordenará a atualização do processo de acompanhamento e fiscalização do
+contrato contendo todos os registros formais da execução no histórico de gerenciamento do contrato, a
+exemplo da ordem de serviço, do registro de ocorrências, das alterações e das prorrogações contratuais,
+elaborando relatório com vistas à verificação da necessidade de adequações do contrato para fins de
+atendimento da finalidade da administração.
+
+
+       6.9.1. O gestor do contrato acompanhará a manutenção das condições de habilitação da
+contratada, para fins de empenho de despesa e pagamento, e anotará os problemas que obstem o fluxo
+normal da liquidação e do pagamento da despesa no relatório de riscos eventuais.
+
+
+        6.9.2. O gestor do contrato acompanhará os registros realizados pelos fiscais do contrato, de todas
+as ocorrências relacionadas à execução do contrato e as medidas adotadas, informando, se for o caso, à
+autoridade superior àquelas que ultrapassarem a sua competência.
+
+
+        6.9.3. O gestor do contrato emitirá documento comprobatório da avaliação realizada pelos fiscais
+técnico, administrativo e setorial quanto ao cumprimento de obrigações assumidas pelo contratado, com
+menção ao seu desempenho na execução contratual, baseado nos indicadores objetivamente definidos e
+aferidos, e a eventuais penalidades aplicadas, devendo constar do cadastro de atesto de cumprimento de
+obrigações.
+
+
+        6.9.4. O gestor do contrato tomará providências para a formalização de processo administrativo
+de responsabilização para fins de aplicação de sanções, a ser conduzido pela comissão de que trata o art.
+158 da Lei nº 14.133, de 2021, ou pelo agente ou pelo setor com competência para tal, conforme o caso.
+
+
+6.10. O fiscal administrativo do contrato comunicará ao gestor do contrato, em tempo hábil, o término
+do contrato sob sua responsabilidade, com vistas à tempestiva renovação ou prorrogação contratual.
+
+
+6.11. O gestor do contrato deverá elaborar relatório final com informações sobre a consecução dos
+objetivos que tenham justificado a contratação e eventuais condutas a serem adotadas para o
+aprimoramento das atividades da Administração.
+
+
+7. DOS CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+7.1. Os serviços serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente com
+a nota fiscal ou instrumento de cobrança equivalente, pelo(a) responsável pelo acompanhamento e
+fiscalização do contrato, para efeito de posterior verificação de sua conformidade com as especificações
+constantes neste Termo de Referência e na proposta.
+7.2. Os serviços poderão ser rejeitados, no todo ou em parte, quando em desacordo com as especificações
+constantes neste Termo de Referência e na proposta, devendo ser substituídos no prazo de 03 (três) dias,
+a contar da notificação do contratado, às suas custas, sem prejuízo da aplicação das penalidades.
+
+
+7.3. O recebimento definitivo ocorrerá no prazo de 15 (quinze) dias, a contar do recebimento da nota
+fiscal ou instrumento de cobrança equivalente pela Administração, após a verificação da conformidade
+dos serviços prestados com as especificações contratuais e consequente aceitação mediante termo
+detalhado.
+
+
+7.4. O prazo para recebimento definitivo poderá ser excepcionalmente prorrogado, de forma justificada,
+por igual período, quando houver necessidade de diligências para a aferição do atendimento das
+exigências contratuais.
+
+
+7.5. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e quantidade,
+deverá ser observado o teor do art. 143 da Lei nº 14.133, de 2021, comunicando-se à empresa para
+emissão de Nota Fiscal no que pertine à parcela incontroversa da execução do objeto, para efeito de
+liquidação e pagamento.
+
+
+7.6. O prazo para a solução, pelo contratado, de inconsistências na execução do objeto ou de saneamento
+da nota fiscal ou instrumento de cobrança equivalente, verificadas pela Administração durante a análise
+prévia à liquidação de despesa, não será computado para os fins do recebimento definitivo.
+
+
+7.7. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela
+segurança do serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato.
+
+
+7.8. Recebida a nota fiscal ou instrumento de cobrança equivalente, correrá o prazo de dez dias úteis para
+fins de liquidação, na forma desta seção, prorrogáveis por igual período.
+
+
+        7.8.1. O prazo de que trata o item anterior será reduzido à metade, mantendo-se a possibilidade
+de prorrogação, no caso de contratações decorrentes de despesas cujos valores não ultrapassem o limite
+de que trata o inciso II do art. 75 da Lei nº 14.133, de 2021.
+
+
+7.9. Para fins de liquidação, quando cabível, o setor competente deverá verificar se a nota fiscal ou
+instrumento de cobrança equivalente apresentado expressa os elementos necessários e essenciais do
+documento, tais como:
+
+
+        a) o prazo de validade;
+        b) a data da emissão;
+        c) os dados do contrato e do órgão contratante;
+        d) o período respectivo de execução do contrato;
+        e) o valor a pagar; e
+        f) eventual destaque do valor de retenções tributárias cabíveis.
+7.10. Havendo erro na apresentação da nota fiscal ou instrumento de cobrança equivalente, ou
+circunstância que impeça a liquidação da despesa, esta ficará sobrestada até que o contratado
+providencie as medidas saneadoras, reiniciando-se o prazo após a comprovação da regularização da
+situação, sem ônus ao contratante;
+
+
+7.11. A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhado
+da comprovação da regularidade fiscal, constatada por meio de consulta junto ao cadastro de
+fornecedores ou no registro cadastral unificado disponível no Portal Nacional de Contratações Públicas
+(PNCP) ou, na impossibilidade de acesso ao referido Sistema, mediante consulta aos sítios eletrônicos
+oficiais ou à documentação mencionada no art. 68 da Lei nº 14.133, de 2021.
+
+
+7.12. A Administração deverá realizar consulta ao o cadastro de fornecedores ou no registro cadastral
+unificado disponível no Portal Nacional de Contratações Públicas (PNCP) para:
+
+
+       a) verificar a manutenção das condições de habilitação exigidas no edital;
+        b) identificar possível razão que impeça a participação em licitação, no âmbito do órgão ou
+entidade, que implique proibição de contratar com o Poder Público, bem como ocorrências impeditivas
+indiretas.
+
+
+7.13. Constatando-se, junto o cadastro de fornecedores ou no registro cadastral unificado disponível no
+Portal Nacional de Contratações Públicas (PNCP), a situação de irregularidade do contratado, será
+providenciada sua notificação, por escrito, para que, no prazo de 5 (cinco) dias úteis, regularize sua
+situação ou, no mesmo prazo, apresente sua defesa. O prazo poderá ser prorrogado uma vez, por igual
+período, a critério do contratante.
+
+
+7.14. Não havendo regularização ou sendo a defesa considerada improcedente, o contratante deverá
+comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal quanto à inadimplência do
+contratado, bem como quanto à existência de pagamento a ser efetuado, para que sejam acionados os
+meios pertinentes e necessários para garantir o recebimento de seus créditos.
+
+
+7.15. Persistindo a irregularidade, o contratante deverá adotar as medidas necessárias à rescisão
+contratual nos autos do processo administrativo correspondente, assegurada ao contratado a ampla
+defesa.
+
+
+7.16. Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até que se
+decida pela rescisão do contrato, caso o contratado não regularize sua situação junto ao o cadastro de
+fornecedores ou no registro cadastral unificado disponível no Portal Nacional de Contratações Públicas
+(PNCP).
+
+
+7.17. Em atendimento ao inciso VI do art. 92 da Lei Federal nº 14.133 de 1º de abril de 2021, o pagamento
+será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação da despesa.
+7.18. No caso de atraso pelo Contratante, os valores devidos ao contratado serão atualizados
+monetariamente entre o termo final do prazo de pagamento até a data de sua efetiva realização,
+mediante aplicação do Índice Nacional de Preços ao Consumidor Amplo (IPCA) de correção monetária.
+
+
+7.19. O pagamento será realizado por meio de ordem bancária, para crédito em banco, agência e conta
+corrente indicados pelo contratado.
+
+
+7.20. Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para
+pagamento.
+
+
+7.21. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+
+
+        7.21.1. Independentemente do percentual de tributo inserido na planilha, quando houver, serão
+retidos na fonte, quando da realização do pagamento, os percentuais estabelecidos na legislação vigente.
+
+
+7.22. O contratado regularmente optante pelo Simples Nacional, nos termos da Lei Complementar nº 123,
+de 2006, não sofrerá a retenção tributária quanto aos impostos e contribuições abrangidos por aquele
+regime. No entanto, o pagamento ficará condicionado à apresentação de comprovação, por meio de
+documento oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei
+Complementar.
+
+
+7.23.A antecipação de pagamento somente será permitida se propiciar sensível economia de recursos ou
+se representar condição indispensável para a obtenção do bem ou para a prestação do serviço, conforme
+determina o § 1º do art. 145 da lei Federal nº 14.133/21.
+
+
+8. DA FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+8.1. O fornecedor será selecionado por meio da realização de procedimento de licitação, na modalidade
+pregão, sob a forma eletrônica, com adoção do critério de julgamento pelo Menor Preço
+
+
+8.2. Para fins de habilitação, deverá o licitante comprovar os seguintes requisitos:
+
+
+                                           Habilitação Jurídica
+
+
+8.3. Pessoa física: cédula de identidade (RG) ou documento equivalente que, por força de lei, tenha
+validade para fins de identificação em todo o território nacional;
+
+
+8.4. Empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo da Junta
+Comercial da respectiva sede;
+8.5. Microempreendedor Individual - MEI: Certificado da Condição de Microempreendedor Individual -
+CCMEI, cuja aceitação ficará condicionada à verificação da autenticidade no sítio
+https://www.gov.br/empresas-e-negocios/pt-br/empreendedor;
+
+
+8.6. Sociedade empresária, sociedade limitada unipessoal - SLU ou sociedade identificada sociedade
+limitada unipessoal, conforme Lei nº 14.195/2021: inscrição do ato constitutivo, estatuto ou contrato
+social no Registro Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva sede,
+acompanhada de documento comprobatório de seus administradores;
+
+
+8.7. Sociedade empresária estrangeira: portaria de autorização de funcionamento no Brasil, publicada no
+Diário Oficial da União e arquivada na Junta Comercial da unidade federativa onde se localizar a filial,
+agência, sucursal ou estabelecimento, a qual será considerada como sua sede, conforme Instrução
+Normativa DREI/ME nº 77, de 18 de março de 2020.
+
+
+8.8. Sociedade simples: inscrição do ato constitutivo no Registro Civil de Pessoas Jurídicas do local de sua
+sede, acompanhada de documento comprobatório de seus administradores;
+
+
+8.9. Filial, sucursal ou agência de sociedade simples ou empresária: inscrição do ato constitutivo da filial,
+sucursal ou agência da sociedade simples ou empresária, respectivamente, no Registro Civil das Pessoas
+Jurídicas ou no Registro Público de Empresas Mercantis onde opera, com averbação no Registro onde tem
+sede a matriz
+
+
+8.10. Sociedade cooperativa: ata de fundação e estatuto social, com a ata da assembleia que o aprovou,
+devidamente arquivado na Junta Comercial ou inscrito no Registro Civil das Pessoas Jurídicas da respectiva
+sede, além do registro de que trata o art. 107 da Lei nº 5.764, de 16 de dezembro 1971.
+
+
+8.11. Os documentos apresentados deverão estar acompanhados de todas as alterações ou da
+consolidação respectiva.
+
+
+                                  Habilitação Fiscal, Social e Trabalhista
+
+
+8.12. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ) ou no Cadastro de Pessoas
+Físicas (CPF), conforme o caso;
+
+
+8.13. Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de certidão
+expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da
+Fazenda Nacional (PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União
+(DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social, nos termos da Portaria
+Conjunta nº 1.751, de 02 de outubro de 2014, do Secretário da Receita Federal do Brasil e da Procuradora-
+Geral da Fazenda Nacional.
+
+
+8.14. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS);
+8.15. Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante a
+apresentação de certidão negativa ou positiva com efeito de negativa, nos termos do Título VII-A da
+Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+
+
+8.16. Prova de inscrição no cadastro de contribuintes Estadual/Municipal/Distrital relativo ao domicílio
+ou sede do fornecedor, pertinente ao seu ramo de atividade e compatível com o objeto contratual;
+
+
+8.17. Prova de regularidade com a Fazenda Estadual/Municipal/Distrital do domicílio ou sede do
+fornecedor, relativa à atividade em cujo exercício contrata ou concorre;
+
+
+8.18. Caso o fornecedor seja considerado isento dos tributos estaduais/municipais ou distritais
+relacionados ao objeto contratual, deverá comprovar tal condição mediante a apresentação de
+declaração da Fazenda respectiva do seu domicílio ou sede, ou outra equivalente, na forma da lei.
+
+
+8.19. O licitante enquadrado como microempreendedor individual que pretenda auferir os benefícios do
+tratamento diferenciado previstos na Lei Complementar nº 123, de 2006, estará dispensado da prova de
+inscrição nos cadastros de contribuintes estadual e municipal.
+
+
+                                    Qualificação Econômico-Financeira
+
+
+8.20. Certidão negativa de insolvência civil expedida pelo distribuidor do domicílio ou sede do licitante,
+caso se trate de pessoa física (alínea "c" do inciso II do art. 5º da IN Seges/ME nº 116, de 2021) ou de
+sociedade simples;
+
+
+8.21. Certidão negativa de falência expedida pelo distribuidor da sede do licitante (inciso II do art. 69 da
+Lei nº 14.133, de 2021);
+
+
+8.22. Índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente (LC), maior ou igual a 1 (um),
+comprovados mediante a apresentação pelo licitante de balanço patrimonial, demonstração de resultado
+de exercício e demais demonstrações contábeis dos 2 (dois) últimos exercícios sociais e obtidos pela
+aplicação das seguintes fórmulas:
+
+
+        I - Liquidez Geral (LG) = (Ativo Circulante + Realizável a Longo Prazo) ÷ (Passivo Circulante + Passivo
+Não Circulante);
+        II - Solvência Geral (SG) = (Ativo Total) ÷ (Passivo Circulante +Passivo não Circulante); e
+        III - Liquidez Corrente (LC) = (Ativo Circulante) ÷ (Passivo Circulante).
+
+
+8.23. Caso o licitante apresente resultado inferior ou igual a 1 (um) em qualquer dos índices de Liquidez
+Geral (LG), Solvência Geral (SG) e Liquidez Corrente (LC), será exigido para fins de habilitação capital
+mínimo OU patrimônio líquido mínimo de 5% (cinco por cento) do valor total estimado da contratação.
+8.24. As empresas criadas no exercício financeiro da licitação deverão atender a todas as exigências da
+habilitação e poderão substituir os demonstrativos contábeis pelo balanço de abertura (§1º do art. 65 da
+Lei nº 14.133, de 2021).
+
+
+8.25. O balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis
+limitar-se-ão ao último exercício no caso de a pessoa jurídica ter sido constituída há menos de 2 (dois)
+anos (§6º do art. 69 da Lei nº 14.133, de 2021).
+
+
+       8.25.1. No caso de fornecimento de bens para pronta entrega, não será exigida da microempresa
+ou da empresa de pequeno porte a apresentação de balanço patrimonial do último exercício social,
+conforme dispõe o art. 3º do Decreto nº 8.538, de 2015.
+
+
+8.26. O atendimento dos índices econômicos previstos neste item deverá ser atestado mediante
+declaração assinada por profissional habilitado da área contábil, apresentada pelo licitante.
+
+
+                                         Qualificação Técnica
+
+
+8.27. Comprovação de aptidão para execução dos serviços similares de complexidade tecnológica e
+operacional equivalente ou superior com o objeto desta contratação, ou com o item pertinente, por meio
+da apresentação de certidões ou atestados, por pessoas jurídicas de direito público ou privado, ou
+regularmente emitido(s) pelo conselho profissional competente, quando for o caso.
+
+
+8.28. Os atestados de capacidade técnica poderão ser apresentados em nome da matriz ou da filial do
+fornecedor.
+
+
+8.29. O licitante disponibilizará todas as informações necessárias à comprovação da legitimidade dos
+atestados, apresentando, quando solicitado pela Administração, cópia do contrato que deu suporte à
+contratação, endereço atual da contratante e local em que foi executado o objeto contratado, dentre
+outros documentos.
+
+
+9. DA ADEQUAÇÃO ORÇAMENTÁRIA
+9.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos
+consignados no Orçamento, na(s) dotação(ções) 0901.04.122.0003.2.085 – Manutenção da Secretaria de
+Finanças e Planejamento - SEFIN, no(s) elemento(s) de despesa(s): 33903900 - Outros Serviços de
+Terceiros - Pessoa Jurídica;
+
+
+9.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após aprovação da Lei
+Orçamentária respectiva e liberação dos créditos correspondentes, mediante apostilamento.
+
+
+10. DA PARTICIPAÇÃO DE EMPRESAS REUNIDAS SOB A FORMA DE CONSÓRCIO
+10.1. Tendo em vista que, é prerrogativa do Poder Público, na condição de contratante, a escolha da
+participação, ou não, de empresas constituídas sob a forma de consórcio, com as devidas justificativas,
+conforme se depreende da literalidade do texto da Lei Federal nº 14.133/2021, art. 18, inciso IX e, ainda,
+o entendimento do Acórdão TCU nº 1316/2010, que atribui à Administração a prerrogativa de admissão
+de consórcios em licitações por ela promovidas, fica vedada a participação de empresas reunidas sob a
+forma de consórcio, sendo que, neste caso o objeto a ser licitado não envolve questões de alta
+complexidade técnica, ao ponto de haver necessidade de parcelamento do objeto, através da união de
+esforços.
+
+
+
+                                            Solonópole-CE.,
+
