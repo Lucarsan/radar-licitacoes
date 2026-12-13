@@ -1,0 +1,65 @@
+name: Varredura de sistemas (PNCP)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-s3o9hr]
+    paths: [".github/workflows/varredura-sistemas.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: varredura-sistemas
+  cancel-in-progress: true
+
+jobs:
+  mes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        mes: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Varrer o mês
+        run: |
+          DE="2026-${{ matrix.mes }}-01"
+          ATE=$(python -c "import calendar,datetime as d;m=int('${{ matrix.mes }}');h=d.date.today();f=d.date(2026,m,calendar.monthrange(2026,m)[1]);print(min(f,h))")
+          python -m radar.varredura_sistemas --de "$DE" --ate "$ATE" --saida parcial --parcial "${{ matrix.mes }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parcial-${{ matrix.mes }}
+          path: parcial/
+
+  juntar:
+    needs: mes
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          path: pedacos
+          merge-multiple: true
+      - run: python -m radar.varredura_sistemas --de 2026-01-01 --juntar pedacos --saida analises
+      - name: Guardar o resultado no ramo
+        run: |
+          mkdir -p analises/parcial && cp pedacos/* analises/parcial/
+          git config user.name "varredura"
+          git config user.email "varredura@users.noreply.github.com"
+          git add analises
+          git commit -qm "varredura de sistemas: resultado" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

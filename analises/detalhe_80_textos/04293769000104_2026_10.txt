@@ -1,0 +1,1257 @@
+
+
+===== Aviso de Contratação Direta =====
+AVISO DE DISPENSA ELETRÔNICA Nº 010/2026-CMJ
+PROCESSO ADMINISTRATIVO Nº 00099.20260917/0001-44
+A(O) Câmara Municipal de Jucás,  por intermédio do seu Agente de Contratação,
+torna público para conhecimento dos interessados que na data, horário e local
+indicados  fará  realizar  Dispensa  de  Licitação  sem  disputa,  com  critério  de
+julgamento pelo Menor Preço, Item, na hipótese do Art.  Art. 75, inciso II, nos termos
+da Lei nº 14.133, de 1º de abril de 2021, Lei Complementar nº 123, de 2006 e
+demais exigências previstas neste aviso de dispensa eletrônica e seus Anexos.
+DADOS DA SESSÃO PÚBLICA
+Data da sessão de julgamento das propostas: 
+22 de setembro de 2026 
+Link: 
+http://precodereferencia.m2atecnologia.com.br/c/5BNwclJKRO-1kP0EX7qX9Q.WmePMkxXc21v/ 
+Horário de julgamento das propostas: 
+10:00 Hs 
+1. OBJETO DA CONTRATAÇÃO DIRETA
+1.1. O objeto da presente dispensa é a escolha da proposta mais vantajosa
+para a contratação por dispensa de licitação, conforme condições, quantidades e
+exigências estabelecidas neste Aviso de Contratação Direta e seus anexos.
+1.2. A contratação será dividida em Item, conforme tabela constante abaixo.
+ITEM DESCRIÇÃO QTD UND
+1 SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO, PARAMETRIZAÇÃO E TREINAMENTO DE
+SOLUCÃO. 1.0 Serviço
+SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO, PARAMETRIZAÇÃO E TREINAMENTO DE SOLUCÃO.
+2 LICENCIAMENTO MENSAL DE PLATAFORMA SAAS 12.0 Serviço
+LICENCIAMENTO MENSAL DE PLATAFORMA SAAS PARA GESTÃO E INTELIGÊNCIA DA QUALIDADE DO ATENDIMENTO, INCLUINDO
+HOSPEDAGEM, SUPORTE, MANUTENÇÃO E ATUALIZAÇÕES.
+1.2.1.  Havendo  mais  de  um  Item  faculta-se  ao  fornecedor  a
+participação em quantos forem de seu interesse. 
+1.3.  O  critério  de  julgamento  adotado  será  o  Menor  Preço  por  Item,
+observadas as exigências contidas neste Aviso de Contratação Direta e seus Anexos
+quanto às especificações do objeto.
+2. PARTICIPAÇÃO NA CONTRATAÇÃO DIRETA
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 1/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+2.1. A participação na presente dispensa eletrônica se dará mediante Sistema
+de  Dispensa  Eletrônica,  disponível  no  endereço  eletrônico
+https://compras.m2atecnologia.com.br/.
+2.1.1. Os fornecedores deverão atender aos procedimentos previstos
+para  cadastro  no  link  https://compras.m2atecnologia.com.br/,  para  acesso  ao
+sistema e operacionalização.
+2.1.2. O fornecedor é o responsável por qualquer transação efetuada
+diretamente  ou por  seu representante no  Sistema  de  Dispensa  Eletrônica,  não
+cabendo ao provedor do Sistema ou ao órgão entidade promotor do procedimento a
+responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda
+que por terceiros não autorizados.
+2.2. Não poderão participar desta dispensa os fornecedores:
+2.2.1.  que  não  atendam  às  condições  deste  Aviso  de  Contratação
+Direta e seu(s) anexo(s);
+2.2.2. estrangeiros que não tenham representação legal no Brasil com
+poderes  expressos  para  receber  citação  e  responder  administrativa  ou
+judicialmente;
+2.2.3. que se enquadrem nas seguintes vedações:
+a)  autor  do  anteprojeto,  do  projeto  básico  ou  do  projeto
+executivo,  pessoa  física  ou  jurídica,  quando  a  contratação  versar  sobre  obra,
+serviços ou fornecimento de bens a ele relacionados;
+b) empresa, isoladamente ou em consórcio,  responsável pela
+elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor
+do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5%
+(cinco  por  cento)  do  capital  com  direito  a  voto,  responsável  técnico  ou
+subcontratado, quando a contratação versar sobre obra, serviços ou fornecimento
+de bens a ela necessários;
+c)  pessoa  física  ou  jurídica  que  se  encontre,  ao  tempo  da
+contratação, impossibilitada de contratar em decorrência de sanção que lhe foi
+imposta;
+d) aquele que mantenha vínculo de natureza técnica, comercial,
+econômica,  financeira,  trabalhista  ou  civil  com  dirigente  do  órgão  ou  entidade
+contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou
+parente em linha reta, colateral ou por afinidade, até o terceiro grau;
+e) empresas controladoras, controladas ou coligadas, nos termos
+da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si;
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 2/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à
+divulgação do aviso, tenha sido condenada judicialmente, com trânsito em julgado,
+por exploração de trabalho infantil, por submissão de trabalhadores a condições
+análogas às de escravo ou por contratação de adolescentes nos casos vedados pela
+legislação trabalhista;
+2.2.3.1. Equiparam-se aos autores do projeto as empresas integrantes do
+mesmo grupo econômico;
+2.2.3.2. aplica-se o disposto na alínea “c” também ao fornecedor
+que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a
+efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou
+coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta
+da personalidade jurídica do fornecedor;
+2.2.4. organizações da Sociedade Civil de Interesse Público - OSCIP,
+atuando nessa condição (Acórdão nº 746/2014-TCU-Plenário);
+2.3. Será permitida a participação de cooperativas, desde que apresentem
+demonstrativo  de atuação  em regime cooperado,  com  repartição  de receitas  e
+despesas entre os cooperados e atendam ao art. 16 da Lei nº 14.133/21 e desde
+que pela natureza do serviço ou pelo modo como  é usualmente executado  no
+mercado em geral, não necessite de subordinação  jurídica entre o obreiro e o
+contratado, bem como de pessoalidade e habitualidade.
+2.3.1.  Em  sendo  permitida  a  participação  de  cooperativas,  serão
+estendidas a elas os benefícios previstos para as microempresas e empresas de
+pequeno porte quando elas atenderem ao disposto no art. 34 da Lei nº 11.488, de
+15 de junho de 2007.
+ 
+               
+3. INGRESSO NA CONTRATAÇÃO DIRETA E CADASTRAMENTO DA PROPOSTA
+INICIAL
+3.1.  O  ingresso  do  fornecedor  na  contratação  direta  se  dará  com  o
+cadastramento de sua proposta inicial, na forma deste item.
+3.2. O fornecedor interessado, após a divulgação do aviso de contratação
+direta, encaminhará, exclusivamente por meio do Sistema de Dispensa Eletrônica, a
+proposta com a descrição do objeto ofertado, a marca do produto, quando for o
+caso,  e o  preço,  até a data e o horário estabelecidos para abertura do
+procedimento.
+3.2.1.  A  proposta  também  deverá  conter  declaração  de  que
+compreende a integralidade dos custos para atendimento dos direitos trabalhistas
+assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais,
+nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes na data de entrega das propostas.
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 3/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+3.3.  Todas  as  especificações  do  objeto  contidas  na  proposta,  em
+especial o preço, vinculam a Contratada.
+3.4.  Nos  valores  propostos  estarão  inclusos  todos  os  custos
+operacionais,  encargos  previdenciários,  trabalhistas,  tributários,  comerciais  e
+quaisquer outros que incidam direta ou indiretamente na prestação dos serviços;
+3.4.1.  Os  preços  ofertados  na  proposta  inicial,  serão  de  exclusiva
+responsabilidade do fornecedor, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+3.5. Se o regime tributário da empresa implicar o recolhimento de tributos
+em percentuais variáveis, a cotação adequada será a que corresponde à média dos
+efetivos recolhimentos da empresa nos últimos doze meses. 
+3.6. Independentemente do percentual de tributo inserido na planilha, no
+pagamento  serão  retidos  na  fonte  os  percentuais  estabelecidos  na  legislação
+vigente.
+3.7. A apresentação das propostas implica obrigatoriedade do cumprimento
+das disposições nelas contidas, em conformidade com o que dispõe o Termo de
+Referência,  Projeto  Básico  ou  Projeto  Executivo,  assumindo  o  proponente  o
+compromisso de executar  os serviços nos seus termos, bem como de fornecer os
+materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e
+qualidades  adequadas  à  perfeita  execução  contratual,  promovendo,  quando
+requerido, sua substituição.
+3.8. Uma vez enviada a proposta no sistema, os fornecedores poderão retirá-
+la,  substituí-la  ou  modificá-la,  até  a  data  e  o  horário  estabelecidos  para
+abertura do procedimento.
+3.9. No cadastramento da proposta inicial, o fornecedor deverá, também,
+assinalar “sim” ou “não” em campo próprio do sistema eletrônico, às seguintes
+declarações: 
+3.9.1.  que  inexistem  fatos  impeditivos  para  sua  habilitação  no
+certame, ciente da obrigatoriedade de declarar ocorrências posteriores;
+3.9.2.  que  cumpre  os  requisitos  estabelecidos  no  artigo  3°  da  Lei
+Complementar nº 123, de 2006, estando apto a usufruir do tratamento favorecido
+estabelecido em seus arts. 42 a 49;
+3.9.3. que está ciente e concorda com as condições contidas no Aviso
+de Contratação Direta e seus anexos;
+3.9.4.  que  assume  a  responsabilidade  pelas  transações  que  forem
+efetuadas no sistema, assumindo como firmes e verdadeiras;
+3.9.5. que cumpre as exigências de reserva de cargos para pessoa
+com deficiência e para reabilitado da Previdência Social, de que trata o art. 93 da
+Lei nº 8.213/91.
+3.9.6.  que  não  emprega  menor  de  18  anos  em  trabalho  noturno,
+perigoso ou insalubre e não emprega menor de 16 anos, salvo menor, a partir de 14
+anos, na condição de aprendiz, nos termos do artigo 7°, XXXIII, da Constituição.
+           
+4. JULGAMENTO DAS PROPOSTAS DE PREÇO
+4.1. Na data e hor ário indicado para abertura e julgamento da contratação
+direta,  será verificada a conformidade da proposta classificada em primeiro lugar
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 4/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+quanto  à  adequação  do  objeto  e  à  compatibilidade  do  preço  em  relação  ao
+estipulado para a contratação.
+4.2. No caso de o preço da proposta vencedora estar acima do estimado pela
+Administração, poderá haver a negociação de condições mais vantajosas.
+4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que
+tenha apresentado  o melhor preço, para que seja obtida melhor proposta  com
+preço compatível ao estimado pela Administração.
+4.2.2.  A  negociação  poderá  ser  feita  com  os  demais  fornecedores
+classificados,  respeitada a ordem de classificação,  quando o primeiro colocado,
+mesmo  após  a  negociação,  for  desclassificado  em  razão  de  sua  proposta
+permanecer acima do preço máximo definido para a contratação.
+4.2.3. Em qualquer  caso,  concluída  a  negociação,  o resultado  será
+registrado na ata do procedimento da contratação direta.
+4.3. Estando o preço compatível, será solicitado, se necessário, documentos
+complementares. 
+4.4. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a
+contar da data de sua apresentação.
+4.5. Será desclassificada a proposta vencedora que: 
+4.5.1. contiver vícios insanáveis;
+4.5.2. não obedecer às especificações técnicas pormenorizadas neste
+aviso ou em seus anexos;
+4.5.3.  apresentar  preços  inexequíveis  ou  permanecerem  acima  do
+preço máximo definido para a contratação;
+4.5.4. não tiverem sua exequibilidade demonstrada, quando exigido
+pela Administração;
+4.5.5. apresentar desconformidade com quaisquer outras exigências
+deste aviso ou seus anexos, desde que insanável.
+4.6. Quando o fornecedor não conseguir comprovar que possui ou possuirá
+recursos  suficientes  para  executar  a  contento  o  objeto,  será  considerada
+inexequível a proposta de preços que:
+4.6.1.  for  insuficiente  para  a  cobertura  dos  custos  da  contratação,
+apresente  preços  global  ou  unitários  simbólicos,  irrisórios  ou  de  valor  zero,
+incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos
+respectivos  encargos,  ainda  que  o  ato  convocatório  da  dispensa  não  tenha
+estabelecido limites mínimos, exceto quando se referirem a materiais e instalações
+de propriedade do próprio fornecedor, para os quais ele renuncie a parcela ou à
+totalidade da remuneração;
+4.6.2. apresentar um ou mais valores da planilha de custo que sejam
+inferiores àqueles fixados em instrumentos de caráter normativo obrigatório, tais
+como leis, medidas provisórias e convenções coletivas de trabalho vigentes.
+4.7. Se houver indícios de inexequibilidade da proposta de preço, ou em caso
+da  necessidade  de  esclarecimentos  complementares,  poderão  ser  efetuadas
+diligências, para que a empresa comprove a exequibilidade da proposta. 
+4.8.  Erros  no  preenchimento  da  planilha  não  constituem  motivo  para  a
+desclassificação da proposta. A planilha poderá ser ajustada pelo fornecedor, no
+prazo indicado pelo sistema, desde que não haja majoração do preço.
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 5/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+4.8.1. O ajuste de que trata este dispositivo se limita a sanar erros ou
+falhas que não alterem a substância das propostas;
+4.8.2.  Considera-se  erro  no  preenchimento  da  planilha  passível  de
+correção a indicação de recolhimento de impostos e contribuições na forma do
+Simples Nacional, quando não cabível esse regime.
+4.9.  Para  fins  de  análise  da  proposta  quanto  ao  cumprimento  das
+especificações  do  objeto,  poderá  ser  colhida  a  manifestação  escrita  do  setor
+requisitante do serviço ou da área especializada no objeto.
+4.10.  Se  a  proposta  vencedora  for  desclassificado,  será  examinada  a
+proposta subsequente, e, assim sucessivamente, na ordem de classificação.
+4.11.  Havendo  necessidade,  a  sessão  será  suspensa,  informando-se  no
+“chat” a nova data e horário para a sua continuidade.
+4.12. Encerrada a análise quanto à aceitação da proposta, se iniciará a fase
+de habilitação, observado o disposto neste Aviso de Contratação Direta.
+5. HABILITAÇÃO
+5.1.  Os  Os  licitantes  deverão  encaminhar,  nos  termos  deste  Aviso  de
+Contratação Direta, a documentação relacionada nos itens a seguir, para fins de
+habilitação:
+5.1.1. Habilitação Jurídica
+a)  no  caso  de  empresário  individual,  inscrição  no  Registro
+Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva sede;
+b)  Em  se  tratando  de  Microempreendedor  Individual  –  MEI:
+Certificado da Condição de Microempreendedor Individual - CCMEI, cuja aceitação
+ficará  condicionada  à  verificação  da  autenticidade  no  sítio
+www.portaldoempreendedor.gov.br;
+c) No caso de sociedade empresária ou empresa individual de
+responsabilidade limitada - EIRELI: ato constitutivo, estatuto ou contrato social em
+vigor,  devidamente  registrado  na  Junta  Comercial  da  respectiva  sede,
+acompanhado de documento comprobatório de seus administradores;
+d) inscrição  no Registro Público de Empresas  Mercantis  onde
+opera, com  averbação  no Registro  onde tem sede a matriz,  no caso  de ser o
+participante sucursal, filial ou agência;
+e) No caso de sociedade simples: inscrição do ato constitutivo no
+Registro Civil das Pessoas Jurídicas do local de sua sede, acompanhada de prova da
+indicação dos seus administradores;
+f)  decreto  de  autorização,  em  se  tratando  de  sociedade
+empresária estrangeira em funcionamento no País;
+g) Os documentos acima deverão estar acompanhados de todas
+as alterações ou da consolidação respectiva.
+5.1.2. Regularidade fiscal, social e trabalhista
+a) prova de inscrição no Cadastro Nacional de Pessoas Jurídicas
+ou no Cadastro de Pessoas Físicas, conforme o caso;
+b)  prova  de  regularidade  fiscal  perante  a  Fazenda  Nacional,
+mediante apresentação  de certidão expedida conjuntamente pela Secretaria  da
+Receita  Federal  do  Brasil  (RFB)  e pela  Procuradoria-Geral  da  Fazenda  Nacional
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 6/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+(PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União
+(DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social, nos
+termos da Portaria Conjunta nº 1.751, de 02/10/2014, do Secretário da Receita
+Federal do Brasil e da Procuradora-Geral da Fazenda Nacional;
+c) prova de regularidade com o Fundo de Garantia do Tempo de
+Serviço (FGTS);
+d)  prova  de  inexistência  de  débitos  inadimplidos  perante  a
+Justiça do Trabalho, mediante a apresentação de certidão negativa ou positiva com
+efeito de negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho,
+aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+e) prova de inscrição no cadastro de contribuintes estadual e/ou
+municipal, relativo ao domicílio ou sede do fornecedor, pertinente ao seu ramo de
+atividade e compatível com o objeto contratual; 
+f) prova de regularidade com a Fazenda Estadual e/ou Municipal
+do domicílio ou sede do fornecedor, relativa à atividade em cujo exercício contrata
+ou concorre; 
+g)  caso  o  fornecedor  seja  considerado  isento  dos  tributos
+estaduais ou municipais relacionados ao objeto contratual, deverá comprovar tal
+condição mediante a apresentação de declaração da Fazenda respectiva do seu
+domicílio ou sede, ou outra equivalente, na forma da lei;
+5.1.3. Qualificação Econômico-Financeira
+a) certidão negativa de falência expedida pelo distribuidor da
+sede do fornecedor;
+5.1.4. Qualificação Técnica
+a)  Comprovação  de  aptidão  compatível  em  características,
+quantidades e prazos com o objeto desta contratação, ou com o item pertinente,
+por meio da apresentação de atestados fornecidos por pessoas jurídicas de direito
+público ou privado. 
+a.1.  Os  atestados  deverão  referir-se  aos  bens/serviços
+fornecidos  no  âmbito  de  sua  atividade  econômica  principal  ou  secundária
+especificadas no contrato social vigente; 
+a.2.  O  fornecedor  disponibilizará  todas  as  informações
+necessárias à comprovação da legitimidade dos atestados, apresentando, dentre
+outros documentos, cópia do contrato que deu suporte à contratação, endereço
+atual da contratante e local em que foram fornecidos os bens.
+5.2. Como condição prévia ao exame da documentação de habilitação do
+fornecedor detentor da proposta classificada em primeiro lugar, será verificado o
+eventual descumprimento das condições de participação, especialmente quanto à
+existência  de  sanção  que  impeça  a  participação  no  certame  ou  a  futura
+contratação, mediante a consulta aos seguintes cadastros: 
+a) Registro  Cadastral  de Fornecedores  do(a)   Câmara  Municipal de
+Jucás; 
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 7/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+b)  Cadastro  Nacional  de  Empresas  Inidôneas  e  Suspensas  -  CEIS,
+mantido  pela  Controladoria-Geral  da  União
+(www.portaldatransparencia.gov.br/ceis); (Acórdão n° 1.793/2011 – Plenário);
+c) Cadastro Nacional de Condenações Cíveis por Atos de Improbidade
+Administrativa,  mantido  pelo  Conselho  Nacional  de  Justiça
+(www.cnj.jus.br/improbidade_adm/consultar_requerido.php).  (Acórdão  n°
+1.793/2011 – Plenário);
+d) Lista de Inidôneos mantida pelo Tribunal de Contas da União - TCU. 
+5.2.1. Para a consulta de fornecedores pessoa jurídica poderá haver a
+substituição  das  consultas  das  alíneas  “b”,  “c”  e  “d”  acima  pela  Consulta
+Consolidada de Pessoa Jurídica do TCU (https://certidoesapf.apps.tcu.gov.br/); 
+5.2.2. A consulta aos cadastros será realizada em nome da empresa
+fornecedora e também de seu sócio majoritário, por força do artigo 12 da Lei n°
+8.429, de 1992, que prevê, dentre as sanções impostas ao responsável pela prática
+de ato de improbidade administrativa, a proibição de contratar com o Poder Público,
+inclusive por intermédio de pessoa jurídica da qual seja sócio majoritário.
+5.2.2.1. Caso conste na Consulta de Situação do Fornecedor a
+existência de Ocorrências Impeditivas Indiretas, o gestor diligenciará para verificar
+se houve fraude por parte das empresas apontadas no Relatório de Ocorrências
+Impeditivas Indiretas.
+5.2.2.1.1. A tentativa de burla será verificada por meio
+dos vínculos societários, linhas de fornecimento similares, dentre outros;
+5.2.2.1.2. O fornecedor será convocado para manifestação
+previamente à sua desclassificação.
+5.2.3. Constatada a existência de sanção, o fornecedor será reputado
+inabilitado, por falta de condição de participação.
+5.3.  Caso  atendidas  as  condições  de  participação,  a  habilitação  dos
+fornecedores  será  verificada  por  meio  do  Cadastro  de  Fornecedores,  nos
+documentos por ele abrangidos.
+5.3.1. É dever do fornecedor atualizar previamente as comprovações
+constantes do Cadastro de Fornecedores para que estejam vigentes na data da
+abertura  da  sessão  pública,  ou  encaminhar,  quando  solicitado,  a  respectiva
+documentação atualizada.
+5.3.2. O descumprimento do subitem acima implicará a inabilitação do
+fornecedor,  exceto  se  a  consulta  aos  sítios  eletrônicos  oficiais  emissores  de
+certidões lograr êxito em encontrar a(s) certidão(ões) válida(s).
+5.4.  Havendo  a  necessidade  de  envio  de  documentos  de  habilitação
+complementares,  necessários  à  confirmação  daqueles  exigidos  neste  Aviso  de
+Contratação Direta e já apresentados, o fornecedor será convocado a encaminhá-
+los, em formato digital, após solicitação da Administração, sob pena de inabilitação.
+5.5. Somente haverá a necessidade de comprovação do preenchimento de
+requisitos mediante apresentação  dos documentos originais não-digitais quando
+houver dúvida em relação à integridade do documento digital.
+5.6.  O  fornecedor  enquadrado  como  microempreendedor  individual  que
+pretenda  auferir  os  benefícios  do  tratamento  diferenciado  previstos  na  Lei
+Complementar n. 123, de 2006, estará dispensado (a) da prova de inscrição nos
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 8/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+cadastros de contribuintes estadual e municipal e (b) da apresentação do balanço
+patrimonial e das demonstrações contábeis do último exercício.
+5.7.  Havendo  necessidade  de  analisar  minuciosamente  os  documentos
+exigidos, a sessão será suspensa, sendo informada a nova data e horário para a sua
+continuidade.
+5.8. Será inabilitado o fornecedor que não comprovar sua habilitação, seja
+por  não  apresentar  quaisquer  dos  documentos  exigidos,  ou  apresentá-los  em
+desacordo com o estabelecido neste Aviso de Contratação Direta.
+5.8.1. Na hipótese de o fornecedor não atender às exigências para a
+habilitação,  o  órgão  ou  entidade  examinará  a  proposta  subsequente  e  assim
+sucessivamente, na ordem de classificação, até a apuração de uma proposta que
+atenda às especificações do objeto e as condições de habilitação.
+5.9. Constatado o atendimento às exigências de habilitação, o fornecedor
+será habilitado.
+6. CONTRATAÇÃO
+6.1. Após a homologação e adjudicação, caso se conclua pela contratação,
+será firmado Termo de Contrato ou emitido instrumento equivalente.
+6.2.O adjudicatário terá o prazo de 05 (cinco) dias úteis , contados a
+partir da data de sua convocação, para assinar o Termo de Contrato ou aceitar
+instrumento  equivalente,  conforme  o  caso  (Nota  de  Empenho/Carta
+Contrato/Autorização), sob pena de decair do direito à contratação, sem prejuízo
+das sanções previstas neste Aviso de Contratação Direta. 
+6.2.1.  Alternativamente  à  convocação  para  comparecer  perante  o
+órgão ou entidade para a assinatura do Termo de Contrato, a Administração poderá
+encaminhá-lo  para  assinatura,  mediante  correspondência  postal  com  aviso  de
+recebimento (AR) ou meio eletrônico, para que seja assinado e devolvido no prazo
+de 03 (três) dias, a contar da data de seu recebimento. 
+6.2.2. O prazo previsto para assinatura do contrato ou aceitação da
+nota de empenho ou instrumento equivalente poderá ser prorrogado 1 (uma) vez,
+por  igual  período,  por  solicitação  justificada  do  adjudicatário  e  aceita  pela
+Administração.
+6.3. O prazo de vigência da contratação prorrogável conforme previsão nos
+anexos a este Aviso de Contratação Direta. 
+6.4. Na assinatura do contrato ou do instrumento equivalente será exigida a
+comprovação das condições de habilitação e contratação consignadas neste aviso,
+que deverão ser mantidas pelo fornecedor durante a vigência do contrato.
+7. SANÇÕES
+7.1. Comete infração administrativa o fornecedor que cometer quaisquer das
+infrações previstas no art. 155 da Lei nº 14.133, de 2021, quais sejam: 
+7.1.1. dar causa à inexecução parcial do contrato;
+7.1.2. dar causa à inexecução parcial do contrato que cause grave
+dano à Administração,  ao funcionamento dos serviços  públicos  ou ao interesse
+coletivo;
+7.1.3. dar causa à inexecução total do contrato;
+7.1.4. deixar de entregar a documentação exigida para o certame;
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 9/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+7.1.5.  não  manter  a  proposta,  salvo  em  decorrência  de  fato
+superveniente devidamente justificado;
+7.1.6. não celebrar o contrato ou não entregar a documentação exigida
+para  a  contratação,  quando  convocado  dentro  do  prazo  de  validade  de  sua
+proposta;
+7.1.7. ensejar o retardamento da execução ou da entrega do objeto da
+licitação sem motivo justificado;
+7.1.8. apresentar declaração ou documentação falsa exigida para o
+certame ou prestar declaração falsa durante a dispensa eletrônica ou a execução
+do contrato;
+7.1.9.  fraudar  a  dispensa  eletrônica  ou  praticar  ato  fraudulento  na
+execução do contrato;
+7.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza;
+7.1.10.1. Considera-se comportamento inidôneo, entre outros, a
+declaração falsa quanto às condições de participação, quanto ao enquadramento
+como  ME/EPP  ou  o  conluio  entre  os  fornecedores,  em  qualquer  momento  da
+contratação direta
+.
+7.1.11. praticar atos ilícitos com vistas a frustrar os objetivos deste
+certame;
+7.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de
+agosto de 2013.
+7.2. O fornecedor  que cometer  qualquer das  infrações  discriminadas  nos
+subitens anteriores ficará sujeito, sem prejuízo da responsabilidade civil e criminal,
+às seguintes sanções:
+a)  Advertência  pela  falta  do  subitem  7.1.1  deste  Aviso  de
+Contratação Direta, quando não se justificar a imposição de penalidade mais grave;
+b) Multa de 10% (dez por cento) sobre o valor estimado do(s)
+item(s) prejudicado(s) pela conduta do fornecedor, por qualquer das infrações dos
+subitens 7.1.1 a 7.1.12;.
+c)  Impedimento  de  licitar  e  contratar  no  âmbito  da
+Administração  Pública  direta e indireta do ente federativo que tiver aplicado  a
+sanção, pelo prazo máximo de 3 (três) anos, nos casos dos subitens 7.1.2 a 7.1.7
+deste  Aviso  de  Contratação  Direta,  quando  não  se  justificar  a  imposição  de
+penalidade mais grave;
+d)  Declaração  de  inidoneidade  para  licitar  ou  contratar,  que
+impedirá o responsável de licitar ou contratar no âmbito da Administração Pública
+direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e
+máximo de 6 (seis) anos, nos casos dos subitens 7.1.8 a 7.1.12, bem como nos
+demais casos que justifiquem a imposição da penalidade mais grave;
+7.3. Na aplicação das sanções serão considerados:
+7.3.1. a natureza e a gravidade da infração cometida;
+7.3.2. as peculiaridades do caso concreto;
+7.3.3. as circunstâncias agravantes ou atenuantes;
+7.3.4. os danos que dela provierem para a Administração Pública;
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 10/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+7.3.5.  a  implantação  ou  o  aperfeiçoamento  de  programa  de
+integridade, conforme normas e orientações dos órgãos de controle.
+7.4. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor
+de pagamento eventualmente devido pela Administração ao contratado, além da
+perda  desse  valor,  a  diferença  será  descontada  da  garantia  prestada  ou  será
+cobrada judicialmente.
+7.5. A aplicação das sanções previstas neste Aviso de Contratação Direta, em
+hipótese  alguma,  a  obrigação  de  reparação  integral  do  dano  causado  à
+Administração Pública.
+7.6.  A  penalidade  de  multa  pode  ser  aplicada  cumulativamente  com  as
+demais sanções.
+7.7. A apuração e o julgamento das infrações administrativas, seguirão seu
+rito normal na unidade administrativa.
+7.8. O processamento do PAR - Processo de Apuração de Responsabilidade,
+não interfere no seguimento regular dos processos administrativos específicos para
+apuração da ocorrência de danos e prejuízos à Administração Pública resultantes de
+ato lesivo cometido por pessoa jurídica, com ou sem a participação de agente
+público. 
+7.9.  A  aplicação  de  qualquer  das  penalidades  previstas  realizar-se-á  em
+processo  administrativo  que  assegurará  o  contraditório  e  a  ampla  defesa  ao
+fornecedor/adjudicatário, observando-se o procedimento previsto na Lei nº 14.133,
+de 2021, e subsidiariamente na Lei nº 9.784, de 1999.
+7.10.  As  sanções  por  atos  praticados  no  decorrer  da  contratação  estão
+previstas nos anexos a este Aviso.
+8. DAS DISPOSIÇÕES GERAIS
+8.1. O procedimento será divulgado no sítio eletrônico oficial do(a) Câmara
+Municipal de Jucás e no(s) endereço(s) eletrônico(s) .
+8.2.  No  caso  de  todos  os  fornecedores  restarem  desclassificados  ou
+inabilitados (procedimento fracassado), a Administração poderá:
+8.2.1. republicar o presente aviso com uma nova data;
+8.2.2. valer-se, para a contratação, de proposta obtida na pesquisa de
+preços que serviu de base ao procedimento, se houver, privilegiando-se os menores
+preços, sempre que possível, e desde que atendidas às condições de habilitação
+exigidas.
+8.2.2.1.  No  caso  do  subitem  anterior,  a  contratação  será
+operacionalizada fora deste procedimento.
+8.2.3. fixar prazo para que possa haver adequação das propostas ou da
+documentação de habilitação, conforme o caso.
+8.3. As providências dos subitens 8.2.1 e 8.2.2 acima poderão ser utilizadas
+se  não  houver  o  comparecimento  de  quaisquer  fornecedores  interessados,
+procedimento deserto.
+8.4. Havendo a necessidade de realização de ato de qualquer natureza pelos
+fornecedores, cujo prazo não conste deste Aviso de Contratação Direta, deverá ser
+atendido o prazo indicado pelo agente competente da Administração na respectiva
+notificação.
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 11/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+8.5. Caberá ao fornecedor acompanhar as operações, ficando responsável
+pelo ônus decorrente da perda do negócio diante da inobservância de quaisquer
+mensagens emitidas pela Administração ou de sua desconexão.
+8.6. Não havendo expediente ou ocorrendo qualquer fato superveniente que
+impeça a realização do certame na data marcada, a sessão será automaticamente
+transferida para o primeiro dia útil subsequente, no mesmo horário anteriormente
+estabelecido, desde que não haja comunicação em contrário.
+8.7. Os horários estabelecidos na divulgação deste procedimento observarão
+o horário de Brasília-DF, inclusive para contagem de tempo e registro no Sistema e
+na documentação relativa ao procedimento.
+8.8. No julgamento das propostas e da habilitação, a Administração poderá
+sanar erros ou falhas que não alterem a substância das propostas, dos documentos
+e sua validade jurídica, mediante despacho fundamentado, registrado em ata e
+acessível a todos, atribuindo-lhes validade e eficácia para fins de habilitação  e
+classificação.
+8.9.  As  normas  disciplinadoras  deste  Aviso  de  Contratação  Direta  serão
+sempre interpretadas  em favor da ampliação  da disputa entre os interessados,
+desde  que  não  comprometam  o  interesse  da  Administração,  o  princípio  da
+isonomia, a finalidade e a segurança da contratação. 
+8.10.  Os  fornecedores  assumem  todos  os  custos  de  preparação  e
+apresentação de suas propostas e a Administração não será, em nenhum caso,
+responsável por esses custos, independentemente da condução ou do resultado do
+processo de contratação.
+8.11. Em caso de divergência entre disposições deste Aviso de Contratação
+Direta e de seus anexos ou demais peças que compõem o processo, prevalecerá as
+deste Aviso.
+8.12. Da sessão pública será divulgada Ata no sistema eletrônico.
+8.13. Integram este Aviso de Contratação Direta, para todos os fins e efeitos,
+os seguintes anexos:
+8.13.1. ANEXO I – Termo de referência/Projeto Básico;
+8.13.2. ANEXO II – Minuta de Termo de Contrato.
+   
+         
+Jucás/CE, 17 de setembro de 2026
+assinado eletronicamente
+Eude Duarte Lucas
+ORDENADOR(A) DE DESPESAS
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assinado via IntGest Sign – ID: 266-853-7103 - Pág. 12/12 - Verificação: https://assinatura.intgest.com.br/2668537103/auth/
+
+
+===== Estudo Técnico Preliminar =====
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Estudo Técnico Preliminar Estudo Técnico Preliminar
+Processo administrativo Nº 0009920260917000144
+Processo administrativo Nº 0009920260917000144
+Unidade responsável
+Câmara Municipal de Jucás
+Câmara Municipal de Jucás
+Câmara Municipal de Jucás
+Data
+17/09/2026
+17/09/2026
+Responsável
+Comissão De Planejamento
+Comissão De Planejamento
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+A Câmara Municipal de Jucás enfrenta atualmente desa1os signi1cativos na gestão e
+monitoramento da qualidade do atendimento prestado ao cidadão. A estrutura existente,
+fundamentada em processos manuais e sistemas desatualizados, não consegue acompanhar as
+crescentes demandas dos cidadãos por serviços públicos mais e1cientes e transparentes. Esta
+inadequação torna-se evidente diante do aumento da complexidade dos serviços municipais e
+da necessidade de resposta ágil e fundamentada em dados, o que tem impactado diretamente
+na satisfação dos cidadãos e na e1cácia do serviço público, conforme relatado nos documentos
+consolidados do processo administrativo.
+Os impactos institucionais e sociais da não contratação de uma solução tecnológica integrada
+são substanciais. A ausência de um sistema robusto de coleta, análise e gestão de indicadores de
+qualidade representa um risco de interrupção na melhoria contínua dos serviços, compromete o
+cumprimento de metas institucionais e pode levar ao descontentamento da população. Além
+disso, sem uma plataforma de software como serviço (SaaS) moderna e integrada, a Câmara não
+conseguirá manter-se em conformidade com as normativas atuais de e1ciência pública e
+inovação tecnológica, o que é imperativo para promoção do interesse público e para
+alinhamento com os princípios gerais da e1ciência e economicidade postulados pelo art. 5º da Lei
+nº 14.133/2021.
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 1/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Com a contratação da solução tecnológica integrada em ambiente web, espera-se modernizar a
+capacidade operacional da Câmara, permitindo a coleta e análise e1cientes de dados de
+atendimento ao cidadão. Isso não apenas garantirá a continuidade dos serviços com qualidade,
+mas também possibilitará ajustes e melhorias contínuas com base em indicadores precisos. Além
+disso, ao adquirir uma solução que inclui licenciamento, implementação, capacitação e suporte
+técnico contínuo, a Câmara estará alinhando-se com os objetivos estratégicos de modernização
+administrativa e melhoria dos serviços prestados, fomentando a transparência e a con1abilidade
+nas ações governamentais.
+Assim, a contratação proposta é imprescindível para resolver a insu1ciência atual de recursos
+tecnológicos da Câmara, atendendo às expectativas do interesse público e contribuindo para o
+desenvolvimento sustentável da gestão pública municipal. Esta necessidade, consolidada no
+processo administrativo, evidencia a viabilidade e a razoabilidade da contratação, em
+consonância com os princípios e objetivos traçados nos arts. 5º, 6º, 11 e 18, § 2º da Lei nº 14.133/2021.
+2. ÁREA REQUISITANTE
+2. ÁREA REQUISITANTE
+Área requisitante
+Área requisitante
+Responsável
+Responsável
+Camara Municipal de Jucas
+Micael Felipe Rolim
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+A contratação de uma solução tecnológica integrada em ambiente web, no modelo de Software
+como Serviço (SaaS), visa atender à necessidade crítica da Câmara Municipal de Jucás de gerir de
+forma e1ciente os indicadores relacionados à qualidade do atendimento prestado ao cidadão. A
+demanda é reforçada pela necessidade de monitoramento contínuo e melhoria dos serviços,
+alinhando-se aos objetivos estratégicos de transparência, e1ciência e e1cácia na gestão pública.
+Os requisitos mínimos de qualidade e desempenho para esta solução incluem a capacidade de
+coleta, análise e geração de indicadores, robustez em hospedagem na nuvem, e suporte técnico
+continuado. A necessidade técnica se fundamenta na exigência de resposta ágil e baseada em
+dados às demandas dos cidadãos, conforme orientado pelo art. 5º da Lei nº 14.133/2021.
+Para assegurar a competitividade, a contratação não imporá a indicação de marcas ou modelos
+especí1cos, a menos que uma justi1cativa técnica clara mostre a indispensabilidade de certas
+características essenciais, sem percepções de direcionamento indevido. A solução requer a
+implementação, con1guração e parametrização iniciais, seguidas de treinamento e1caz dos
+operadores, garantindo assim o atendimento pleno das necessidades identi1cadas sem previsão
+de custos administrativos elevados. Em relação à sustentabilidade, considera-se a integração de
+processos que minimizem a geração de resíduos e promovam o uso eficiente dos recursos.
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 2/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Os critérios estabelecidos, embora rigorosos, são necessariamente alinhados às demandas
+operacionais e visam a viabilidade do mercado em oferecer uma solução competitiva que atenda
+aos padrões exigidos de desempenho e qualidade. A adequação desses requisitos será avaliada
+durante o levantamento de mercado, buscando Lexibilidade quando possível, mas sempre
+assegurando a conformidade com a necessidade e a legislação vigente. Resumidamente, os
+requisitos estão fundamentados na necessidade descrita no Documento de Formalização da
+Demanda e estão em conformidade com a Lei nº 14.133/2021, orientando o levantamento de
+mercado e futura escolha da solução mais vantajosa, conforme o art. 18.
+4. LEVANTAMENTO DE MERCADO
+4. LEVANTAMENTO DE MERCADO
+O levantamento de mercado, conforme art. 18, §1º, inciso V da Lei nº 14.133/2021, é crucial para o
+planejamento da contratação do objeto descrito na 'Descrição da Necessidade da Contratação',
+visando prevenir práticas antieconômicas e embasar a solução contratual, alinhado aos princípios
+dos arts. 5º e 11, de forma neutra e sistemática.
+A natureza do objeto de contratação é a prestação de serviços tecnológicos integrados em
+modelo SaaS, conforme descrito nas seções "Descrição da Necessidade da Contratação" e
+"Descrição dos Requisitos da Contratação". Este serviço abrange coleta, gestão, análise e geração
+de indicadores sobre a qualidade do atendimento ao cidadão.
+Na pesquisa de mercado, consultaram-se três fornecedores especializados na oferta de soluções
+tecnológicas SaaS, que apresentaram faixas de preços ajustadas às necessidades identi1cadas,
+com prazos de implantação entre 30 a 60 dias. Foram realizadas análises de contratações
+similares em câmaras municipais de outras regiões, onde verificou-se uma tendência à adoção de
+soluções em nuvem por conta da Lexibilidade e escalabilidade que oferecem. Informações
+adicionais foram obtidas de fontes como o Painel de Preços e o portal Comprasnet, que
+destacaram tecnologias recentes como integração com APIs abertas para potencializar a
+interoperabilidade e métodos inovadores no uso de Inteligência Artificial para análise preditiva.
+A análise comparativa das alternativas envolveu avaliação de critérios técnicos, econômicos,
+operacionais e sustentáveis relacionados às propostas obtidas na pesquisa. Destacaram-se como
+alternativas a licitação de uma solução SaaS completa versus a implementação por fases
+moduladas, permitindo ajustes conforme a evolução das necessidades tecnológicas e
+orçamentárias.
+Justi1cando a alternativa mais vantajosa, a escolha por uma solução SaaS completa se
+demonstrou e1ciente pela economicidade, devido ao modelo de pagamento por uso, viabilidade
+operacional pela fácil escalabilidade e alinhamento aos 'Resultados Pretendidos'. Estas soluções
+apresentam custo total de propriedade reduzido, ampliam a facilidade de manutenção contínua
+e suporte técnico e ainda incluem inovações tecnológicas que atendem ao dinamismo do
+mercado.
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 3/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Assim, recomenda-se a contratação de uma solução SaaS integrada, considerando o
+levantamento e os dados da pesquisa, garantindo competitividade e transparência conforme os
+princípios dos arts. 5º e 11, sem antecipar a modalidade de licitação a ser utilizada.
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+A solução proposta para a Câmara Municipal de Jucás visa atender à necessidade crítica de coleta,
+gestão, acompanhamento, análise e geração de indicadores relacionados à qualidade do
+atendimento ao cidadão por meio de uma solução tecnológica integrada. Esta será fornecida em
+ambiente web, no modelo de Software como Serviço (SaaS), garantindo que a implementação e o
+uso da solução sejam contínuos e eficazes ao longo do período contratual estipulado.
+O fornecimento incluirá os elementos essenciais de licenciamento de uso, hospedagem em
+nuvem, implantação, con1guração, parametrização, treinamento, suporte técnico, manutenção
+corretiva e evolutiva, além da disponibilização de atualizações regulares. Cada um desses
+componentes foi selecionado para assegurar a integridade e a funcionalidade da solução,
+permitindo à Administração realizar uma gestão dinâmica e baseada em dados dos indicadores
+de qualidade do atendimento prestado.
+O desenvolvimento da solução tecnologicamente robusta estará alinhado com os requisitos já
+de1nidos, proporcionando agilidade e e1ciência na resposta às demandas dos cidadãos. A
+integração dos serviços de suporte técnico, treinamento e manutenção garantirá uma
+implementação Luida e ajustada às necessidades da Administração, promovendo um ambiente
+de trabalho capacitado para operar a plataforma de forma otimizada.
+A escolha pelo modelo SaaS atende aos requisitos de economicidade e e1ciência previstos na Lei
+nº 14.133/2021, permitindo escalabilidade e Lexibilidade conforme as demandas da Câmara
+Municipal. A contratação em questão reLete a preferência por soluções que asseguram o alcance
+dos resultados pretendidos, promovendo a transparência e a e1cácia do serviço público
+municipal.
+Este modelo de contratação, não obstante não se vincular a um Plano de Contratação Anual pré-
+de1nido, foi justi1cado mediante uma análise cuidadosa do levantamento de mercado, indicando
+segurança jurídica e competitividade alinhadas aos princípios da administração pública. A
+solução proposta é, portanto, a alternativa técnica e operacional mais adequada para a plena
+satisfação das necessidades identi1cadas, em consonância com o interesse público e o escopo
+pretendido pela Câmara Municipal de Jucás.
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 4/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+1
+SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO, PARAMETRIZAÇÃO E
+TREINAMENTO DE SOLUCÃO.
+1,000
+Serviço
+2
+LICENCIAMENTO MENSAL DE PLATAFORMA SAAS
+12,000
+Serviço
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+V. UNIT (R$)
+V. UNIT (R$)
+V. TOTAL (R$)
+V. TOTAL (R$)
+1
+SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO,
+PARAMETRIZAÇÃO E TREINAMENTO DE SOLUCÃO.
+1,000
+Serviço
+30.083,33
+30.083,33
+2
+LICENCIAMENTO MENSAL DE PLATAFORMA SAAS
+12,000
+Serviço
+873,33
+10.479,96
+Deste modo, como tendo como parâmetro as pesquisas de preços realizadas, temse que o valor
+médio estimado, conforme dados demonstrados acima, totalizam a monta de 
+R$ 40.563,29
+(quarenta mil, quinhentos e sessenta e três reais e vinte e nove centavos)
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+Análise inicial: O parcelamento do objeto, conforme art. 40, V, b da Lei nº 14.133/2021, visa
+ampliar a competitividade (art. 11) e deve ser promovido quando viável e vantajoso para a
+Administração, sendo esta análise obrigatória no ETP (art. 18, §2º). Examine se a divisão por itens,
+lotes ou etapas é tecnicamente possível, considerando a 'Seção 4 - Solução como um Todo' e os
+critérios de eficiência e economicidade do art. 5º.
+Análise da possibilidade de parcelamento: Avalie se o objeto permite divisão por itens, lotes
+ou etapas, conforme o §2º do art. 40, utilizando a indicação prévia do processo administrativo (lote
+ou itens) como fator orientador. Especi1que que o mercado dispõe de fornecedores
+especializados para partes distintas, possibilitando maior competitividade (art. 11) com requisitos
+de habilitação proporcionais, e que a fragmentação pode facilitar o aproveitamento do mercado
+local e gerar ganhos logísticos, conforme a pesquisa de mercado, demandas dos setores e
+revisões técnicas.
+Comparação com a execução integral: Considere que, embora o parcelamento seja viável, a
+execução integral pode ser mais vantajosa conforme o art. 40, §3º, por garantir economia de
+escala e gestão contratual e1ciente (inciso I), preservar a funcionalidade de um sistema único e
+integrado (inciso II), ou atender à padronização e exclusividade de fornecedor (inciso III).
+Destaque que a consolidação reduz riscos à integridade técnica e à responsabilidade,
+especialmente em obras ou serviços, priorizando essa alternativa após avaliação comparativa,
+alinhada ao art. 5º.
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 5/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Impactos na gestão e 1scalização: Analise os reLexos da decisão sobre a 1scalização, o
+controle contratual e a responsabilização administrativa. Explique que a execução consolidada
+simpli1ca a gestão e preserva a responsabilidade técnica, enquanto o parcelamento poderia
+aprimorar o acompanhamento de entregas descentralizadas, mas aumentaria a complexidade
+administrativa, considerando a capacidade institucional e os princípios de eficiência do art. 5º.
+Conclusão e recomendação técnica 1nal: Recomende a alternativa mais vantajosa à
+Administração (parcelamento ou execução integral), dando ênfase à execução integral como
+preferível, alinhada aos 'Seção 10 - Resultados Pretendidos', à economicidade e competitividade
+(arts. 5º e 11), e respeitando os critérios do art. 40.
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+A contratação de empresa especializada para fornecer uma solução tecnológica integrada, em
+ambiente web e no modelo SaaS, destinada à coleta e análise de indicadores relacionados à
+qualidade do atendimento prestado ao cidadão encontra-se fundamentada na necessidade
+expressa na ‘Descrição da Necessidade da Contratação’. Entretanto, esta especí1ca demanda não
+foi identi1cada no Plano de Contratação Anual (PCA), em virtude de demandas imprevistas e
+emergenciais, que justi1cam sua exceção, conforme previsto nos art. 75, inciso II, da Lei nº
+14.133/2021. Tal condição indica que a inclusão será considerada na próxima revisão do PCA,
+alinhando-se com medidas de gestão de riscos adequadas, em conformidade com o disposto no
+art. 5º da mencionada lei.
+Ainda que ausente do PCA, a contratação propõe-se a otimizar o orçamento da Câmara Municipal
+de Jucás, garantindo coerência com os princípios de e1ciência e economicidade (arts. 5º e 11), ao
+passo que seu resultado almejado se coaduna com os objetivos institucionais. Deste modo,
+enfatiza-se o pleno alinhamento parcial da contratação aos requisitos de planejamento
+estratégico, promovendo gestão e1ciente e contribuindo de forma expressiva para a
+competitividade e a economicidade, satisfazendo os ‘Resultados Pretendidos’ enquanto assegura
+transparência e eficácia no planejamento administrativo.
+10. RESULTADOS PRETENDIDOS
+10. RESULTADOS PRETENDIDOS
+Os resultados pretendidos com a contratação da solução tecnológica integrada em modelo SaaS
+buscam, primeiramente, atender às necessidades identi1cadas quanto à coleta, gestão,
+acompanhamento, análise e geração de indicadores de qualidade do atendimento ao cidadão.
+Como delineado nos termos dos arts. 5º e 18, §1º, inciso IX da Lei nº 14.133/2021, a expectativa é que
+a implementação dessa solução garantirá o aprimoramento contínuo dos serviços prestados pela
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 6/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Câmara Municipal de Jucás, promovendo assim ganhos em e1ciência operativa e economia de
+recursos.
+Em termos de economicidade, conforme fundamentação do art. 11 da mesma lei, a solução
+deverá proporcionar uma redução expressiva nos custos operacionais devido à automação e
+otimização de processos administrativos que atualmente demandam elevada carga de trabalho
+manual, reduzindo assim o retrabalho e melhor aproveitando os recursos humanos disponíveis. A
+capacitação focada permitirá maior especialização dos colaboradores, ampliando a produtividade
+e diminuindo a necessidade de intervenções corretivas.
+Materialmente, espera-se uma signi1cativa diminuição no desperdício de recursos ao utilizar
+plataformas atualizadas e integradas que evitam a redundância de dados e processos. A
+aplicação plena da solução tecnológica visa otimizar os recursos 1nanceiros através de redução
+de custos unitários e potenciais ganhos de escala, assegurados pela competitividade do mercado,
+conforme pesquisa realizada e em respeito aos princípios do art. 6º, inciso XX e XXIII.
+Os serviços contratados serão continuamente monitorados por Instrumento de Medição de
+Resultados (IMR), possibilitando a quanti1cação dos benefícios, como percursos de economia e
+horas de trabalho otimizadas, reforçando a sustentabilidade da contratação a longo prazo e
+servindo como base para o relatório 1nal previsto pela legislação. Em última análise, os resultados
+esperados justi1cam plenamente o investimento público, garantindo a e1cácia das operações
+administrativas e a satisfação das necessidades dos cidadãos, rea1rmando o comprometimento
+com os objetivos institucionais pela via dos princípios legais delineados.
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+As providências internas antes da celebração do contrato, conforme art. 18, §1º, inciso X, serão
+essenciais ao ciclo de planejamento e governança da contratação, assegurando sua execução
+e1ciente e a consecução dos objetivos de 'Resultados Pretendidos', mitigando riscos e
+promovendo o interesse público (art. 5º), com base em 'Descrição da Necessidade da
+Contratação'. Estas medidas integrarão o planejamento e articularão com a de1nição da solução
+e o modelo de execução contratual. Os ajustes físicos, tecnológicos ou organizacionais
+necessários ao ambiente onde o objeto será executado serão descritos, justificando sua relevância
+para viabilizar os benefícios esperados. Estas providências serão organizadas em um cronograma
+detalhado, especi1cando ações, responsáveis e prazos, a ser anexado ao ETP, seguindo a ABNT
+(NBR 14724:2011), destacando que a ausência desses ajustes poderá comprometer a execução,
+como riscos à segurança operacional ou instalação de equipamentos.
+A capacitação dos agentes públicos para gestão e 1scalização do contrato (art. 116) será abordada,
+justi1cando tecnicamente como o treinamento assegurará os resultados previstos (art. 11),
+segmentada por per1s como gestor, 1scais e técnicos, conforme a complexidade da execução,
+subentendendo a metodologia e, se aplicável, utilizando listas ou cronogramas conforme ABNT
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 7/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+(NBR 14724:2011). Estas providências integrarão o Mapa de Riscos como estratégias preventivas de
+mitigação, articulando-se com a unidade de gestão de riscos ou controle interno, quando houver,
+para evitar comprometer prazos, qualidade ou conformidade legal, garantindo os benefícios
+projetados. As ações preparatórias serão indispensáveis para viabilizar a contratação e assegurar
+os resultados esperados, otimizando recursos públicos e promovendo governança e1ciente (art.
+5º), alinhadas a 'Resultados Pretendidos', sendo que, se não houver providências especí1cas, a
+ausência será fundamentada tecnicamente no texto.
+12. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+12. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+A análise da contratação de uma solução tecnológica integrada, em ambiente web e no modelo
+SaaS, para a Câmara Municipal de Jucás, envolve a consideração de critérios técnicos,
+econômicos, operacionais e jurídicos, conforme requisitos estabelecidos pelos arts. 5º, 11, e 18 da
+Lei nº 14.133/2021. Esta solução requer serviços complexos e contínuos, incluindo implantação,
+con1guração, parametrização, treinamento e suporte técnico, fundamentais para garantir a
+qualidade do atendimento ao cidadão. Tais características indicam uma demanda que não
+apenas se pauta pela inovação tecnológica, mas que também depende de uma implementação
+bem estruturada e suporte contínuo.
+A possibilidade de adoção do Sistema de Registro de Preços (SRP) foi explorada como uma
+alternativa potencialmente vantajosa. O SRP apresenta-se como uma opção quando há
+padronização e repetitividade nos serviços ou quando a demanda é incerta em termos de
+quantitativos e periodicidade. Entretanto, tal contratação envolve um conjunto especí1co de
+serviços técnicos que não são caracterizados como insumos contínuos, mas como uma
+necessidade pontual e de1nida, o que favorece a abordagem de uma contratação tradicional,
+devido a sua segurança jurídica e eficiência na execução de demandas concretas.
+Além disso, o levantamento de mercado e a demonstração de vantajosidade apontam para um
+escopo de contratação alinhado a uma necessidade especí1ca e de prazo estipulado, salientando
+a importância de uma implementação ágil e de1nida. A contratação tradicional permite a
+otimização dos recursos e do cronograma administrativo da Câmara Municipal de Jucás, um fator
+crítico para garantir que os serviços de qualidade sejam disponibilizados de forma e1caz ao
+cidadão. A ausência de um Plano de Contratação Anual para este processo reforça a consideração
+de uma abordagem mais direta e imediata à luz dos objetivos institucionais e das capacidades
+administrativas atuais.
+Portanto, considerando todos os fatores acima delineados e com base nos princípios
+estabelecidos pelos arts. 11 e 18, conclui-se que a contratação tradicional especí1ca para esta
+demanda é a modalidade mais 
+adequada
+adequada
+ para otimizar os recursos, assegurando e1ciência,
+agilidade e competitividade, em alinhamento com o interesse público e os resultados
+pretendidos pela Câmara Municipal, conforme estipulado pela Lei nº 14.133/2021.
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 8/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+13. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE CONSÓRCIO
+13. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE CONSÓRCIO
+A participação de consórcios na contratação em análise é uma questão a ser ponderada
+considerando-se os critérios técnicos, operacionais, administrativos e jurídicos previstos na Lei nº
+14.133/2021. De acordo com o art. 15, a participação de consórcios é admitida, exceto quando
+houver vedação fundamentada no Estudo Técnico Preliminar (ETP), conforme prevê o art. 18, §1º,
+inciso I. Ao avaliar a compatibilidade do objeto da contratação com consórcios, observa-se que a
+natureza do fornecimento de solução tecnológica integrada em ambiente web, para a coleta e
+gestão da qualidade do atendimento, envolve complexidade técnica que pode bene1ciar-se da
+soma de especialidades diversas que consórcios podem oferecer, principalmente em ambientes
+multifuncionais que exigem sinergia de competências para garantir inovação e eficiência.
+No entanto, a análise do Levantamento de Mercado e Demonstração da Vantajosidade sugere
+que a execução e1ciente não exige a fragmentação das funções entre múltiplas entidades, como
+ocorre em empreendimentos de grande escala, possuindo características de indivisibilidade que
+tornam a participação consorciada incompatível. Além disso, deve-se considerar o impacto
+potencial da participação de consórcios que pode introduzir complexidade adicional na gestão e
+1scalização do contrato, desviando recursos administrativos signi1cativos da Câmara Municipal
+de Jucás, conforme apontado no estudo preliminar.
+A capacidade administrativa e 1nanceira ampliada que consórcios podem oferecer, com
+exigências de acréscimo na habilitação econômico-1nanceira, é contrabalanceada pela
+simplicidade operacional e economicidade de contratação com um único fornecedor, que possa
+atender integralmente às necessidades sem a diluição de responsabilidades. À luz dos princípios
+de legalidade, e1ciência e interesse público mencionados no art. 5º, e diante dos resultados
+pretendidos de dinamismo e responsividade no atendimento ao cidadão, a opção por vedar
+consórcios assegura que as contratações sejam realizadas de forma mais ágil e econômica, sem
+comprometimento da segurança jurídica, transparência e igualdade entre os licitantes.
+Portanto, conclui-se que a vedação da participação de consórcios na presente contratação é a
+decisão mais adequada. Essa abordagem permite que a Câmara Municipal de Jucás atenda, de
+maneira direta e objetiva, à necessidade da contratação e está alinhada aos Resultados
+Pretendidos, assegurando, acima de tudo, e1ciência, economicidade e um desenho contratual
+que privilegie a execução adequada e segura dos serviços, em consonância com os dispositivos
+legais pertinentes.
+14. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+14. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+É crucial considerar a análise de contratações correlatas e interdependentes para garantir que o
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 9/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+É crucial considerar a análise de contratações correlatas e interdependentes para garantir que o
+planejamento da presente contratação seja bem integrado com outras demandas da
+Administração Pública. Ao examinar contratações com objetos semelhantes ou que
+complementem a solução proposta, como também as que dependem da solução ou vêm antes
+dela, a Administração pode evitar desperdícios, promover economia, e assegurar que as
+operações funcionem em harmonia, de acordo com os princípios de e1ciência, economicidade e
+planejamento preconizados no art. 5º da Lei nº 14.133/2021.
+Após revisão das contratações passadas, atuais e planejadas da Câmara Municipal de Jucás, até o
+presente momento, não foram identi1cadas demandas semelhantes que poderiam ser
+agrupadas ou aproveitadas, ou que precisem ser ajustadas ou ajustadas em razão da contratação
+propostas. A revisão considerou as especi1cações técnicas, quantitativas e logísticas detalhadas
+nas seções pertinentes do ETP. E importate notar que o processo corrente visa a integração
+tecnológica especializada e personalizada para melhorar o atendimento ao cidadão, e, portanto,
+não há contratos vigentes que precisem ser substituídos ou ajustados. Ainda, a operação da
+solução não requer infraestrutura pré-existente além do necessário para SaaS, dado que
+contemplará hospedagem em nuvem, portanto é autossu1ciente em relação a itens logísticos e
+operacionais.
+Concluímos que, após análise detalhada, não existem contratações correlatas ou
+interdependentes que inLuenciem ou sejam inLuenciadas pela solução proposta. Dessa forma,
+este processo pode prosseguir com base nos requisitos já estabelecidos, sem necessidade de
+ajustes nos quantitativos ou nas especi1cações técnicas. Todo o planejamento está alinhado com
+a busca de e1ciência e economidade, em total conformidade com as diretrizes da Lei nº
+14.133/2021, e a Administração deve focar-se nos próximos passos detalhados na seção
+'Providências a Serem Adotadas', garantindo assim uma execução harmoniosa da solução
+proposta.
+15. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS MITIGADORAS
+15. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS MITIGADORAS
+Os possíveis impactos ambientais decorrentes da contratação de uma solução tecnológica
+integrada em ambiente web no modelo de software como serviço (SaaS) incluem o consumo de
+energia, que é característico de plataformas digitais que operam em nuvem. Considerando o
+ciclo de vida do objeto, o tratamento e disposição 1nal de componentes eletrônicos e periféricos
+relacionados, como equipamentos de rede ou dispositivos de acesso, devem ser avaliados sob a
+perspectiva de logística reversa, em conformidade com normas ambientais e de sustentabilidade,
+conforme preconizado pelo art. 18, §1º, inciso XII da Lei nº 14.133/2021. Será fundamental garantir
+que a solução adote práticas de e1ciência energética, priorizando o uso de data centers que
+possuam selo de e1ciência energética como o Procel A, maximizando a redução de emissões de
+CO2 durante a operação.
+A sustentabilidade do projeto pode ser reforçada por medidas que promovam o uso de insumos
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 10/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+biodegradáveis nos componentes tangíveis necessários para a operação da solução, sempre que
+aplicável, minimizando assim a geração de resíduos sólidos. A logística reversa deverá ser uma
+prática incorporada para o tratamento de componentes que estejam em 1m de vida útil,
+evitando o descarte inadequado e promovendo a reciclagem desses materiais em consonância
+com o Guia Nacional de Contratações Sustentáveis e os princípios de e1ciência e sustentabilidade
+destacados no art. 5º da referida lei.
+A implementação de soluções sustentáveis, detalhada com base no levantamento de mercado e
+na promoção do planejamento sustentável conforme art. 12, estimula a manutenção otimizada
+do ambiente virtual, com atualizações que não exijam substituições frequentes de tecnologia,
+contribuindo para a redução de lixo eletrônico. As medidas propostas são 
+essenciais
+essenciais
+ para otimizar
+recursos energéticos, garantir a competitividade da contratação e agregar valor ambiental e
+econômico, atendendo aos resultados pretendidos, em conformidade com o art. 11 da Lei nº
+14.133/2021.
+16. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E RAZOABILIDADE
+16. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E RAZOABILIDADE
+DA CONTRATAÇÃO
+DA CONTRATAÇÃO
+A contratação da solução tecnológica integrada em ambiente web, no modelo de Software como
+Serviço (SaaS), destinada à coleta, gestão, acompanhamento, análise e geração de indicadores
+relacionados à qualidade do atendimento prestado ao cidadão pela Câmara Municipal de Jucás, é
+considerada viável e vantajosa. Este posicionamento é embasado em uma análise abrangente
+dos aspectos técnicos, econômicos, operacionais e jurídicos realizados ao longo do Estudo
+Técnico Preliminar (ETP).
+Os elementos técnicos avaliados revelam que a solução proposta atende plenamente às
+necessidades identi1cadas de monitoramento e melhoria contínua nos serviços prestados aos
+cidadãos, conforme descrito na seção anterior de 'Descrição da Necessidade da Contratação'.
+Economicamente, a estimativa dos valores contratados é compatível com o padrão de mercado
+identi1cado na pesquisa e análise realizada, demonstrando a economicidade e vantajosidade da
+contratação planejada, alinhando-se ao princípio de e1ciência preconizado no art. 5º da Lei nº
+14.133/2021.
+A adoção do modelo SaaS, que inclui licenciamento, hospedagem em nuvem, suporte técnico e
+atualizações durante a vigência contratual, proporciona um contexto operacional Lexível e
+evolutivo, adaptado às modernas exigências de e1ciência e e1cácia das administrações públicas,
+conforme estabelecido no art. 40 da mencionada Lei. Essa abordagem garante que a Câmara
+Municipal de Jucás tenha condições de manter um padrão elevado de atendimento, alinhando-
+se aos objetivos de modernização e responsividade da gestão pública, conforme previsto no art. 11
+da mesma Lei.
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 11/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+Embora não exista um Plano de Contratação Anual identi1cado formalmente para este processo,
+o alinhamento estratégico com as demandas de governança pública, baseando-se na lógica de
+economicidade e interesse público, reLete compromisso com os princípios da nova Lei de
+Licitações, robustecendo a fundamentação jurídica da contratação, tal como orientado no os.Art
+6º, inciso XXIII. A análise também destaca que não foram identi1cados riscos signi1cativos ou
+impactos ambientais, garantindo a sustentabilidade e a segurança jurídica da operação.
+Portanto, recomenda-se a realização da contratação, com a convicção de que esta representa a
+opção mais vantajosa para a Administração, em consonância com o posicionamento conclusivo
+exigido pelo art. 18, §1º, inciso XIII da Lei nº 14.133/2021, e sendo parte integrante fundamental do
+planejamento estratégico estabelecido. Essa decisão deve ser incorporada ao processo de
+contratação como base para a continuidade das ações pela autoridade competente, garantindo,
+assim, plena adequação às necessidades para as quais se destina.
+Jucás / CE, 17 de setembro de 2026
+Jucás / CE, 17 de setembro de 2026
+EQUIPE DE PLANEJAMENTO
+EQUIPE DE PLANEJAMENTO
+assinado eletronicamente
+assinado eletronicamente
+Micael Felipe Rolim
+Micael Felipe Rolim
+SUPLENTE
+SUPLENTE
+assinado eletronicamente
+assinado eletronicamente
+Ligiane Lucas Moura
+Ligiane Lucas Moura
+PRESIDENTE
+PRESIDENTE
+assinado eletronicamente
+assinado eletronicamente
+Magna Letícia Feitosa Ferreira
+Magna Letícia Feitosa Ferreira
+MEMBRO
+MEMBRO
+Assinado via IntGest Sign – ID: 415-852-5535 - Pág. 12/12 - Verificação: https://assinatura.intgest.com.br/4158525535/auth/
+
+
+===== Minuta de contrato =====
+ANEXO II – MINUTA DE CONTRATO
+Contratação Direta Nº 010/2026-CMJ
+PROCESSO ADMINISTRATIVO Nº  00099.20260917/0001-44
+TERMO  DE  CONTRATO  QUE FAZEM  ENTRE SI O(A)
+CÂMARA MUNICIPAL DE JUCÁS E ............................... 
+O(A) CÂMARA MUNICIPAL DE JUCÁS, com sede no(a)  --, inscrito(a) no CNPJ/MF sob o
+--,  neste  ato  representado(a)  pelo(a)  Sr(a)  EUDE  DUARTE  LUCAS,  doravante
+denominada  CONTRATANTE,  e  o(a)  ................................................,  inscrito(a)  no
+CPF/CNPJ  ................................................,  sediado(a)
+no(a)  ................................................, doravante designada CONTRATADA, neste ato
+representada  pelo(a)  Sr.(a)  ................................................,  inscrito  no  CPF
+nº  ................................................,  tendo  em  vista  o  que  consta  no  Processo  nº
+00099.20260917/0001-44 e em observância às disposições da Lei nº 14.133 de 1
+de abril de 2021, resolvem celebrar o presente Termo de Contrato, decorrente da
+Contratação Direta nº 010/2026-CMJ,  mediante as cláusulas e condições a seguir
+enunciadas.
+1. CLÁUSULA PRIMEIRA – OBJETO
+1.1. O objeto do presente Termo de Contrato é CONTRATAÇÃO DE EMPRESA
+ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO TECNOLÓGICA INTEGRADA, EM
+AMBIENTE WEB E NO MODELO DE SOFTWARE COMO SERVIÇO (SAAS), DESTINADA À
+COLETA,  GESTÃO,  ACOMPANHAMENTO,  ANÁLISE  E  GERAÇÃO  DE  INDICADORES
+RELACIONADOS  À  QUALIDADE  DO  ATENDIMENTO  PRESTADO  AO  CIDADÃO,
+INCLUINDO  LICENCIAMENTO  DE  USO,  HOSPEDAGEM  EM  NUVEM,  IMPLANTAÇÃO,
+CONFIGURAÇÃO,  PARAMETRIZAÇÃO,  TREINAMENTO,  SUPORTE  TÉCNICO,
+MANUTENÇÃO CORRETIVA E EVOLUTIVA E DISPONIBILIZAÇÃO DE ATUALIZAÇÕES
+DURANTE  A  VIGÊNCIA  CONTRATUAL,  DE  RESPONSABILIDADE  DA  CAMARA
+MUNICIPAL DE JUCAS., conforme especificações e quantitativos estabelecidos no
+Termo de Referência, anexo do Edital. 
+1.2.  Este  Termo  de  Contrato  vincula-se  ao  Aviso  de  Contratação  Direta,
+identificado  no  preâmbulo  e  à  proposta  vencedora,  independentemente  de
+transcrição.
+1.3. Discriminação do objeto:
+ITEM DESCRIÇÃO QTD UND V. UNIT V. TOTAL
+1
+SERVIÇOS  DE  IMPLANTAÇÃO,
+CONFIGURAÇÃO,  PARAMETRIZAÇÃO  E
+TREINAMENTO DE SOLUCÃO.
+1.0 Serviço
+SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO, PARAMETRIZAÇÃO E TREINAMENTO DE SOLUCÃO.
+2 LICENCIAMENTO  MENSAL  DE
+PLATAFORMA SAAS 12.0 Serviço
+LICENCIAMENTO MENSAL DE PLATAFORMA SAAS PARA GESTÃO E INTELIGÊNCIA DA QUALIDADE DO ATENDIMENTO, INCLUINDO
+HOSPEDAGEM, SUPORTE, MANUTENÇÃO E ATUALIZAÇÕES.
+2. CLÁUSULA SEGUNDA – VIGÊNCIA
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+
+2.1. O prazo de vigência deste Termo de Contrato é aquele fixado no Termo
+de  Referência,  com  início  na  data  de  ____/____/______  e  encerramento  em
+____/____/______, prorrogável na forma do art. 107 da Lei nº 14.133 de 2021.
+3. CLÁUSULA TERCEIRA – PREÇO
+3.1.  O  valor  do  presente  Termo  de  Contrato  é  de
+R$ ................................................ (................................................), conforme abaixo
+especificado:
+3.2. No valor acima estão incluídas todas as despesas ordinárias diretas e
+indiretas  decorrentes  da  execução  contratual,  inclusive  tributos  e/ou  impostos,
+encargos sociais, trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa
+de administração, frete, seguro e outros necessários ao cumprimento integral do
+objeto da contratação.
+4. CLÁUSULA QUARTA – DOTAÇÃO ORÇAMENTÁRIA
+4.1.  As  despesas  decorrentes  desta  contratação  estão  programadas  em
+dotação orçamentária própria, prevista no orçamento do(a) Câmara Municipal de
+Jucás,  na  classificação  abaixo:  9901.01.031.0001.2.001  -  Desenvolvimento  e
+Manutencao  das  Atividades  do  Legislativo,  no(s)  elemento(s)  de  despesa(s):
+33903905 - Outros Serviços de Terceiros - Pessoa Jurídica; 
+5. CLÁUSULA QUINTA – PAGAMENTO
+5.1.  O  prazo  para  pagamento  e  demais  condições  a  ele  referentes
+encontram-se no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa
+Eletrônica nº  010/2026-CMJ.
+6. CLÁUSULA SEXTA – REAJUSTE 
+6.1. Os preços inicialmente contratados são fixos e irreajustáveis no prazo de
+um ano contado da data do orçamento estimado.
+6.2.  Após  o  interregno  de  um  ano,  e  independentemente  de  pedido  do
+contratado,  os  preços  iniciais  serão  reajustados,  mediante  a  aplicação,  pelo
+contratante,  do  índice  do  IGPM,  exclusivamente para  as  obrigações  iniciadas  e
+concluídas após a ocorrência da anualidade.
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano
+será contado a partir dos efeitos financeiros do último reajuste.
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o
+contratante  pagará  ao contratado  a  importância  calculada  pela última  variação
+conhecida, liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s)
+índice(s) definitivo(s). 
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão),
+obrigatoriamente, o(s) definitivo(s).
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser
+extinto(s)  ou  de  qualquer  forma  não  possa(m)  mais  ser  utilizado(s),  será(ão)
+adotado(s), em substituição, o(s) que vier(em) a ser determinado(s) pela legislação
+então em vigor.
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes
+elegerão novo índice oficial, para reajustamento do preço do valor remanescente,
+por meio de termo aditivo. 
+6.8. O reajuste será realizado por apostilamento.
+7. CLÁUSULA SÉTIMA – GARANTIA DE EXECUÇÃO
+7.1.  Não  haverá  exigência  de  garantia  de  execução  para  a  presente
+contratação.
+8. CLÁUSULA OITAVA - ENTREGA E RECEBIMENTO DO OBJETO
+8.1. As condições de entrega e recebimento do objeto são aquelas previstas
+no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica
+nº .................................................
+9. CLAÚSULA NONA - FISCALIZAÇÃO
+9.1.  A  fiscalização  da  execução  do  objeto  será  efetuada  por
+Comissão/Representante designado pela CONTRATANTE, na forma estabelecida no
+Termo  de  Referência/Projeto  Básico,  Anexo  I  do  Aviso  de  Contratação  Direta
+nº  .................................................
+10.  CLÁUSULA  DÉCIMA  –  OBRIGAÇÕES  DA  CONTRATANTE  E  DA
+CONTRATADA
+10.1.  As  obrigações  da  CONTRATANTE  e  da  CONTRATADA  são  aquelas
+previstas no Termo de Referência/Projeto Básico, Anexo I do aviso de Contratação
+Direta nº  010/2026-CMJ.
+11. CLÁUSULA DÉCIMA PRIMEIRA – SANÇÕES ADMINISTRATIVAS
+11.1. As sanções referentes à execução do contrato são aquelas previstas no
+Termo  de Referência/Projeto  Básico,  Anexo  I do  aviso  de Dispensa  Elrônica  de
+Licitação nº .................................................
+12. CLÁUSULA DÉCIMA SEGUNDA – EXTINÇÃO
+12.1. O presente Termo de Contrato poderá ser extinto nos termos dos arts.
+106 e 137, combinado com o art. 138 e 139 da Lei nº 14.133/2021.
+12.2.  Os  casos  de  rescisão  contratual  serão  formalmente  motivados,
+assegurando-se à CONTRATADA o direito à prévia e ampla defesa.
+12.3.  A  CONTRATADA  reconhece  os  direitos  da  CONTRATANTE  nos  casos
+previstas no art. 104 da Lei 14.133, de 2021.
+12.4.  O  termo  de  rescisão  será  precedido  de  Relatório  indicativo  dos
+seguintes aspectos, conforme o caso:
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente
+cumpridos;
+12.4.2. Relação dos pagamentos já efetuados e ainda devidos;
+12.4.3. Indenizações e multas.
+13. CLÁUSULA DÉCIMA TERCEIRA – VEDAÇÕES
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+
+13.1.  É  vedado  à  CONTRATADA  interromper  o  fornecimento  dos
+bens/produtos sob alegação de inadimplemento por parte da CONTRATANTE, salvo
+nos casos previstos em lei.
+14. CLÁUSULA DÉCIMA QUARTA – ALTERAÇÕES
+14.1. Eventuais alterações contratuais reger-se-ão pela disciplina do art. 124
+da Lei nº 14.133, de 2021.
+14.2.  A  CONTRATADA  é  obrigada  a  aceitar,  nas  mesmas  condições
+contratuais, os acréscimos ou supressões que se fizerem necessários, até o limite
+de 25% (vinte e cinco por cento) do valor inicial atualizado do contrato, nos termos
+do art. 125 da Lei nº 14.133, de 2021.
+14.3.  As  supressões  resultantes  de  acordo  celebrado  entre  as  partes
+contratantes poderão exceder o limite de 25% (vinte e cinco por cento) do valor
+inicial atualizado do contrato, respeitado o art. 129 da Lei nº 14.133, de 2021..
+15. CLÁUSULA DÉCIMA QUINTA - DOS CASOS OMISSOS.
+15.1.  Os  casos  omissos  serão  decididos  pela  CONTRATANTE,  segundo  as
+disposições  contidas  na  Lei  nº  14.133,  de  2021  e  demais  normas  federais  de
+licitações e contratos administrativos e normas e princípios gerais dos contratos.
+16. CLÁUSULA DÉCIMA SEXTA – PUBLICAÇÃO
+16.1.  Incumbirá  à  CONTRATANTE  providenciar  a  publicação  deste
+instrumento,  por  extrato,  na  Imprensa  Oficial,  no  sitio  eletrônico  e  no  Portal
+Nacional  de Contratações  Públicas  (PNCP),  no prazo  previsto  no  art.  94  Lei  nº
+14.133, de 2021.
+17. CLÁUSULA DÉCIMA SÉTIMA – FORO
+17.1.  É  eleito  o  Foro  da  Comarca  de  Jucás  para  dirimir  os  litígios  que
+decorrerem da execução deste Termo de Contrato que não possam ser compostos
+pela conciliação, conforme art. 151,  da Lei nº 14.133/2021.
+Para firmeza e validade do pactuado, o presente Termo de Contrato foi lavrado em
+duas (duas) vias de igual teor, que, depois de lido e achado em ordem, vai assinado
+pelos contraentes. 
+JUCÁS/CE, .......... de.......................................... de 20.....
+CÂMARA MUNICIPAL DE JUCÁS
+CNPJ/MF Nº 04.293.769/0001-04
+EUDE DUARTE LUCAS
+Responsável legal da CONTRATANTE
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221
+CEP: 63.580-000  -  CNPJ Nº 04.293.769/0001-04 - JUCÁS - CE
+
+CONTRATADO
+CPF/CNPJ Nº XXXXXXXXXX
+Responsável legal da CONTRATADA
+TESTEMUNHAS:
+1.
+2.
+Rua José Facundo Leite, SN - Centro - Fone (88) 3517 1221

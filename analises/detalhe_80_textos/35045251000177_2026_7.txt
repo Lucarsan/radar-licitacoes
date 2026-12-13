@@ -1,0 +1,801 @@
+
+
+===== AVISO DE DISPENSA =====
+_k
+Responsabdade e Compromisso!
+AVISO DE DISPENSA ELETRONÜCA NO DLOO7/2026-CMI
+PROCESSO ADMÜNISTRATlVO NÖZOZ6030Z39
+A Cemara Municipal de Independchcia, POr intem6dio do seu Agente de Contrata£o, tOma Pbblico
+para conhecimento dos interessados que na data, horØo e local indicados farÜIealizar Dispensa
+Eletr6nica, COm Crit6rio dejulgamento pelo Menor Preco por item, na hip6tese do Art. 75,ciso II, nOS
+temos da Lei nO 14.133, de lO de abril de 2021, Lei Complementar nO 123, de 2006 e demais exigencias
+previstas neste aviso de dispensa eletr6nica e seus Anexos.
+DADOS DA SESSðo pÐBLdCA
+Data da sessm0: 17 DE MARCO DE 2026
+Link: httpsdx·omatech scrviees. com /processos
+Horario de inicio da fase de lances: 08:30H
+l. OBJETO DA CONTRATACðo DIRETA
+l. l , ContrataÔO de empresa especializada para fomecimento de solu«o tecno16gica integradafem
+²odelo SºS ( ×wÏe QOûWió),Rwa ggS¦o e acëËÏÏaXaÌdc £(EASÜoic¨ç
+Camara Municipal de Independencia - CE.
+1.2. O bbjeto da presente dispensa 6 a escolha da proposta mais vantajosa para a contratae5o por dispensa
+de licita9 , COnfome condic6es, quantidades e exigencias estabelecidas neste Aviso de Contratapao
+Direta e seus anexos.
+1.3. A contrata«o sera em item(S), COnfome tabela constante abaixo:
+RUA FREI VIDAL 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63"640-000
+CNPJ: 35.045.251/OOOl-77 1 FON¸/FAX: [88] 3675,1538
+Emacamauaindeps@hotmail.com
+¿ykq
+Responsabdade e Compromisso!
+1.3HDAS ESPECIFICAC6ES TECNICAS
+A solu9 a ser contratada deveri atender integralmente as especÈcac6es t6cnicas descritas nesta secao,
+organizadas por m6dulos correspondentes aos iteus do Lote Unico, alem dos requisitos gerais de platafoma,
+SeguuÊ9a e dese²pe0.
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63,640-000
+CNå: 3^4^.V^1/01-77 i@±ONE/FAX: [88] 367^.1538
+EmaiI: Camaraindeps@hotmaii.com
+CðMARA MuNlqPAL DE
+¦NNßå´S:pA
+Responsabdade e Compromisso!
+a) Plataforma e Arquitetura GeraI
+A platafoma deveri atender aos seguintes requisitos gerais, aPlicaveis a todos os m6dulos:
+N Requisito
+a, l Sistcma infomratizedo em modelo SaaS (Software como Servieo)·aCesSivel via navcgador web.
+Arquitetura modema baseada em tecnoÜogias web atuais (React, Nodejs, Express), garantindo
+Perfomance, eSCalabiidade e seguranca.
+SupZÜe a máipßs-SÊrios¢mudtÞ×Be mñllipìosªOÍ×êaéëßtOS, 00m Scgwgè 
+COmPIcta de dados (arquitetura multi-tenant)E
+Sistema de permissäs granular por m6dulo, permitindo configurar acesso a funcionalldedes
+especificas (visualizar, Criar, editar, eXCluir e aprovar)-
+Registro completo de logs de ac6es com data e hora, usu5rio responsivel, IP de origem, tipo de
+acfb, reCurSO afetado e dados anteriores e posteriores a alteracfro.
+Aplicativo m6vel nativo compativel com iOS e Android, integrado ao sistema web, COm
+òmCionalid1Zde cnsuÊeÏotÆcaà6es.
+Interface rcsponsiva adaptÛel a diferentes resolu96es de tela (desktop, tabIets e dispositivos
+M6vcis).
+a.­@@SigUa dZxµkâCI²©ico c¿zc´^ciégcglßa e poica ded¾CÍßdcZE
+a. 1 0@@Criptografia de dados em trinsito (HTTPS/TLS) e em rapouso.
+a. 1 1@Amazenamento seguro de arquivos cm nuvcm (AWS S3 ou cquivalente) com controIc de accsso.
+b) Workflow Integrado da Fase Intemí
+O sistema deverÜdispor de workflow integrado para a fase intema das contrata96es, COm OS Seguintes requisitosd
+NO RcqRìo
+Woknow dnico e integrado. iniciado a partir do Documento de Formalizaefb da Demanda (DFD),
+com fluxo conñgurivel confome as necessidades da Camara Municipale
+RUA FREI VIDAµ^22 - CENTRO.dNDEPENDENCIA/CE - CEP: 63,640-000
+CNPJ: 3^.045,251/0001-77 l FONE/FAX: [88] 3675.1538
+EmaiI: Camaraindeps@hotmaiã¼Om
+CAMARA MUNlqPAL DE
+ÙNSIcSIc§
+Responsabãdade e Compuomisso!
+Visualiza9aO C ara do status e da etapa atual do processo, COm indicadores visuais (COreS, icones,
+barras de progresso).
+SiseÚa de devolZva cm pos¿bÈdade de rõCimO de eBp³ÇÍior³, regisIObgaZo de
+jusÈcativa e notificaÔO autOmatica ao responsivelE
+Painel de acompanhamento de workflows com filtros por status, etapa atunl, reSPOnSeVel,
+departamcnto, Periodo e prioridade.
+c) ReqZmIS`|êsveuJs (ípÊÄved³aOdos¤Ins)
+c.1. Sistcma de Notcacées
+No Requisito
+cHa Centro de notificac5es integrado com caixa de entrada (1idas/n Iidas),XLtros por tipo e periodo.
+Portal Nacional de Contratac6es Pdblicas (PNCP): autentica9o via certificado digital, Publicaceo
+de contrata95es, COntratOS, adbvos, atas de registro de preco e Sincron¤za«o bidirecionaL
+Platafomas de disputa elctr6nica: BLL, BNC, Licita+ Brasil (upload de processos, importaÔo de
+resultados).
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63.640-000
+CNPJ: 35,045.251/OOOl©77 1 FONE/FAX: [88] 3675.1538
+¸maiI: Camaraindeps@hotmaii.com
+CðMARA MUNlqPAL DE
+Nr
+Responsabdade e Compromisso!
+c.4_b CoVSSaosÊÜco de aes por us¬0, PeÜZdo,o dc\O CdeCureD a¹ÔdoE
+c.4.c Relat6rio de logs exportivel emPDF.
+c.4.d Acesso aos Iogs restrito a administradores e auditores.
+1.4. O critcho de julgamento adotado sereo Menor Pre9O POr Lote, Observadas as exigencias contidas
+neste Aviso de Contrata9aO DireËe souS Ancxos quanto as especificap5es do oØeto.
+2. PARUCIPACðo NA DISPENSA ELETRONECA
+2E 1. A participa9æO na PreSente dispensa ele­6nica se dara mediante Sistema de Dispensa Eletr6nieaf
+disponivel no endere90 eletr6nico httPSd//spa¯TlateCehservlC.es. COm/processos.
+2HL Os fomecedores dever @atender aos procedimentos previstos para cadastro no link
+httpsd//sCJjêêated-SerVicesE COm/processos, Para aCeSSO aO Sistema e operacionaliza«o.
+2.l.2. O fomecedor 6 0 reSPOnSZel por qualquer trans£5o efetuada diretaMente Ou POrSeu
+representante no sistema de Dispena Eletr6nica, naO Cabendo ao provedor do Sistema ou ao 6rgao
+entidade promotor do procedimento a responsabiliÊde por eventÚis danos decorTenteS de uso indevido
+da senha, ainda que por terceiros næo autorizados.
+2.2. N p¨e~0\ociôar de×diptºÆßmccdod×d
+2.2.1. que n~o atendam as condi95es deste Aviso de Contrata9aO Direta e seu(s) anexo(s);
+2.2.2. estrangeiros que næo team róresenta9fb legal no Brasil com poderes expressos para receber
+citae e responder administrativa ou judicialmente;
+2.2.3. que se enquadrem nas seguintes vedacÝes:
+a) autor do anteprQjeto, do prQjeto besico ou do prQjeto executivo, PeSSOa fisica ou juridica, quando a
+contratacuo versar sobre obrafServicos ou fomecimento de bens a eIe relacionados;
+b) empresa, isoladamente ou em cons6rcio, reSPOnSaVel pela elaboraÔo do prqjeto bdsico ou do pr(\vto
+executivo, Ou emPreSa da qual o autor do prõeto sQja dirigente, gerente, ntrOlador, aCionista ou
+detentor de mais de 5% (Cinco por cento) do capital com direito a voto, reSPOnSeVel teonico ou
+subcontratado, quando a contratapao versar sobre obra, Servicos ou fomecimento de bens a ela
+c) pessoa fisica ou juridica que se encontlPe, aO temPO da contrataco¾mposslbilitada de contratar em
+dccorrencia de san9}O que lhe foi imposta;
+d) aquele que mantenha vinculo de natureza t6cnica, COmerCial, eCOnÝm¤ca, financeira, trabalhista ou
+cividcom dirigente do 6ngo ou entidade contratante ou com agente p¿lico que desempenhe fun9}O na
+licitaÔo ou atue na fiscaliza9 ou na gestao do contrato, Ou que deles sQja conJuge, COmPanheiro ou
+parente cm linha reta, COËteral ou por afinidadefat6 o terceiro grau;
+e) empresas controladoras, COntroladas ou coligadas, nOS termOS da Lei nO 6.404, de 15 de dezembro de
+1 976, COnCOrrendo entre si;
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63,640-000
+C¢P¤: 35.04^.251/0001-7ti@çZNE/FAX: y88367^.1L8
+EmaÞcamaraindeps@hotmaiI,COm
+_E\Îq
+Responsabilidade e Compuomisso!
+D pessoa fisica ou juridica que, nOS 5 (cinco) anos anteriores a divulga¸o do aviso, tenha sido condenada
+judicialmente, com tranSito em julgado, Por explora¸o de trabalho infan·, Por Submiss5o de
+trabamadores a condi96es an²ogas ds de escravo ou por contratapfo de adolescentes nos casos vedndas
+pela legislac¼o trabalhista;
+2.2.3.1. Equiparan-Se aOS autOres do prQjeto as empresas integrantes do mesmo grupo econ6mico;
+2.2.3.2. aplica-se O disposto na alinea gc" tamb6m ao fomecedor que atue em substitui£o a outra pessoa,
+fisica ou juridica, COm O intuito de burlar a efetividade da an«O a ela aplicada, inclusive a sua
+controladora, COntrolada ou ligada, desde que devidamente comprovado o ilieito ou a utiliza fb
+fraudulenta da personalidade juridica do fomecedor;
+2.2.4. organiøc6es da Sociedade Civil deteresse Pdblico - OSCIP, a¯Iande nessa condicðo (Ac6rdeo
+nO 746»O 14-TCU-Plenerio);
+2.3 " Sera pemitida a participa9fb de cooperativas, desde que apresentem demonstrativo de atuaÔo rm
+XÊiQe opdo, 0²y ÆãÑêC dcYÖaSÊZ 00 cOOØ©ïCnëPÊBßOø16 da
+Lei nO 14.133/21 e desde que pela natureza do servi90 Ou Pelo modo como e usualmente executado no
+mercado em geral. næo necessite de subordinap juridica entre o obreiro e o contraËdo, bem mO de
+pessoalidade e habitualidade.
+2.3. 1. Em sendo pem³ida a participa«O dc cooperativas, SeraO eStendidas a elas os beneficios previstus
+para as microempresas e empresas de pequeno porte qundo elas atenderem ao disposto no art. 34 da
+Lei nO l l.488, de 15 dejuo de 2007"
+3. INGRESSO NA CONTRATACðo DIRETA E CADASTRAMENTO DA PROPOSTA
+INICIAL
+3. 1. O ingresso do fomecedor na contratapfo direta se dara com o cadastranento de sun proposta inicial,
+Mfb²IdesÆiteM.
+32 O fomecedor interessado, ap6s a divulga«o do aviso de comnacaO direta, enCaminhara,
+exclusivamente por meio do Sistema de Dispensa Eletr6nica, a ProPOsta com a desch«o do objeto
+ofertado, a marCa do produto, quando for o casofe O Preapfa¹a data e o hor×o estabelecidos Dara
+abertura do DrOCedimento.
+3.2. 1 - A praposta tambem deveri conter decéarac5o de que compreende a integralidade dos custas para
+atendimento dos direitos tr aMistas assegurados na Constituicso Federal, ms leis trabaMstas, nas
+normas infralegais, naS conVenC6es 1etivas de trabalho e nos temos deÔvIStamentO de nduta
+vigentes na data de entrega das propostas.
+3.3. Todas as eapecificac5es do oIeto contidas na proposta, em eSPeCial o preap, Vinculam a Contratada.
+3.4. Nos valores propostos estarao inclusos todos os custos operacionais, enCargOS PreVidencidrios,
+tratralhistas, tribut¼³os, COmereiais e quaisquer outros que incidam direta ou indiretanente na presta9fo
+dosos;
+3.4HOs pre?OS Ofertados na proposta inicial^Serfb de exclusiva responsabilidade do fomecedorfnaO
+The assjstindo o direito de pleitear qualquer altera ao, sob alega9 de erro, Omissho ou qualquer outro
+pretex¯E
+3.5- Se o regime tribuÔrio da emprcsa implicar o recolhimento de tributos em percentuais variiveis, a
+cotacØadequada seÐa quc corresponde a media dos efedvos recolhimentos da cmpresa nos dMnos
+doze meses.
+3.6.dcpende11temente do percentual de tributo inserido na planMa, nO PaganentO SeIo retidos na
+fonte os percentuais estabelecidos na legisla9æ]o vigenteE
+3.7. A apresenta9æO das propostas inplica obrigatoriedade do cumpumento das disposi95es nelas
+contidas, em COnformidade com o que diapde o Temo de Referencia, PrQjeto Basico ou Prq¼o
+Executivo} aSSumindo o proponente Q comprOmisso de executar os servi9OS nOS Seus temOS. bem como
+RUA FREI VIDAL,^22 - CENTRO, INDEPENDENCIA/CE - CEP: 63.640-000
+CNå: 3^4^.2^/000l-77@@±Oü¸/FAX:S88] 367^,1^38
+EmailñCamauaindeps@hotma=.¼Om
+CAMARA MUNlqPAµDE
+¿NSrN:NcÄA
+Responsabdade e Compromisso!
+de fomecer os materiais, equipamentos, ferramentas e utensilios necessØos, em quantidades e
+qualidades adequadas a perfeita execuÔo contratual, PrOmOVendofquando requerido. sua substfui²o.
+3.8. Uma vez enviada a proposta no sistema, OS fomecedores poderæo retir©la, Substitui-1a ou modificv
+1a, at6 a data e o horÛo estabelecido Para abertura do procedimento.
+3.9. No cadastramento da proposta inicial, O fomecedor deverÜ, tamb6m, aSSinalar ``simffou ``naoffem
+campo pr6prio do sistema eletr6nico, aS Seguintes declarac6es:
+3.9.1. Que inexistem fatos impeditivos para srhabilitapao no certane, Ciente da obrigatoriedade de
+declarar ocorrencias po steriore ;
+3.9.2. Que esteciente e concorda com as condic6e COntidas no Aviso de Contratapao Direta e seus
+aMeXOSO
+3.9.3. Que assume a responsabilidade pelas transa96es que forem efetuadas no sistema, aSSumindo como
+pMes e verdadeiras;
+4. DO PREENCHIMENTO DA PROPOSTA INICIAL
+4HO licitante devera enviar sua proposta mediante o preenchimento, nO Sistema eletr6nico, dos
+Seguintes campos:
+4. 1. l. Valor ou desconto, COnforme critbo deünido neste aviso de contrataeo direta;
+4. l.2. Os pre9OS deverfb ser expressos em reais, COm at6 2 (duns) casas decimais.
+4H3. Desc³mO do o¨eto, COútJËo asÊßIa9 çsimb½es especßcaÜo doØÌ¾oÊsåco;
+4.2E Junto a proposta inicial a Iicitante deverd apresentar/anexar no sistema a garantia de
+manuteMÔo da proposta, COrreSPOndente a l% (um por cento) do valor estimado da licitaê0, que
+sera recolhida jMtO a Camara Municipaìde Independencia - CE.
+4.3. Caberi ao contratado optar por uma das seguintes modalidades de garantia:
+4.3HCau9ðO em dieiro ou em tåos da divida pbblica emitidos sbb a forma eschtlml, mediante
+registro em sistema centralizado de liquidacuo e de cust6dia autorizado pelo Banco Central do
+Brasil, e aValiados por seus valores econ6micos, COnfome definido pelo Ministerio da Economia;
+4.3.1.1. Quando a licitante optar pela garantia mediante cauêO em dinheiro a mesma deve³
+apresentar comprova9fro mediante a apresentacao de dó6sito em conta da Camara Municipal de
+Independencia - Agencia nO 437-2fConta Coøente NO OOO71002-8fBanco da CAIXA
+ECONOMICA FEDERAL. CasoQreeße de dódsito cons!e o depdsito feito em cheque, a
+licitante deveri jmtar declaracæo em original, fomecida pelo BANCO conumando a compensa9æ]o
+do cheque, e a libera9fb do valor na co11ta da Prefeitura, COnfome dados fomecidos
+4.3.2. SegV0-gaDn;
+4.3.2HQuando a licitante optar pela modalidade de seguro garantia a ap61ice apresentada devera
+ser emitida em favor da Contratante.
+4.3.3. Tftuzo de capitaliza9æO CuSteado por pagamentolico, COm reSgate Pelo valor total.
+4.3.4. Fian9a bancaria emitida por banco ou institui9 financeira devidamente autorizada a operar
+no Pais pelo Banco Central do Brasil.
+4.3.4HQuando a licitante optar pela modalidade fianca banceria a mesrm deveËapresentar o
+docunento original fomecido pelastituiÔO que a COnCede, nO qual constaÔ:
+1. BENEFICIARIO: Camara Municipal dedepend6ncia
+2. OBJETO: Garantia de participa«O na Dispensa de Licita«o Eletr6nica de nO DLOO7/2026-CMI-
+3.VALOR:
+4. PRAZO DE VALIDADE: 60 (SeSSenta) dias.
+RUA FREI VIDAL,^22 - C¸NTRO, INDEPENDENCIA/CE - CEP: 63.640-000
+CNPJ: 35.045.2Sl/0001-77 I FONE/FAX: [88] 367^,1538
+EmaiI: Camauaindeps@hotmail.com
+CðMARA MUNlqPAL DE
+¿NüybNSßBA
+ResponsabÍdade e Compuomisso!
+4.4. Que a libera«o serefeita mediante a devolu9æO Pelo 6rgao licitante do documento original ou,
+automaticamente, ap6s o prazo de validade da carta.
+4.5. A garantia de proposta seri devoIvida aos licitantes no prazo de lO (dez) dias dteis, COntado da
+assinatura do contrato ou da data em que for declarada fracassada a licitap5o.
+4.6. Implicar¦execu«o do valor integral da garantia de proposta a recusa em assinar o contrato ou
+a nao apresenta9æO dos docunentos para a contrata9fo.
+4.7, Caso a empdesvuo£CeEÅeGgaßTEtia de pâpOSËímesEaÔÔa s¥mb@Oxú
+DESCLASSIFICADA do certame.
+4.8, Da justificativa para a solicitacao de apresenta9fb de garantia da proposta:
+4.8. 1. A solicitaÔo de garantia de proposta em processos licitat6rios estefundamentada na Lei
+Federal nO 14.133, de lO de al)ril de 2021, que regula as licita96es e contratos administrativos no
+Brasil. Conforme o art. 58 dessa lei, a Administra9 Pdblica pode exigir garantia de prQPOSta naS
+licita96cs.
+4.8.2. O art. 58 da Lei nO 14.133/2021 estabelece que, nas COntrataC6es de obras, Servi9OS e
+fomecimentos, a Administracao Pdblica pode exigir garantia de proposta, limitada a at6 1% (um
+POr CentO) do valor estimado para a contIata«O
+4E8.3. A garantia de proposta esUprevista como uma das fomas de assegurar a seriedade da
+pa³ciIm0ÇO Cen²¼e, 0xÁa coQplexiÊdc e os c¥StOS eI0·dox³Xig¥gïiou c½ÍdÏpae
+evitar contratempos futurosE
+4.8.4. A garantia de proposta desestimula a participa950 de licitantes que nfb estfb seriamente
+comprometidos com o certame. Isso contribui para a sele9fb de prQPOnenteS mais quacados e
+engõados, redurindo as chances de desistäncias ou næo cumprimento do contrato.
+4,8.5. Caso o licitante vencedor nao cumpra suas obrigac6es, a eXeCu«O da garantia compensa
+eventuais prgjuizos causados a Administraco, garantindo maior segurancaRIanCeira e evitando a
+necessidade de uma nova licitacao, que geraria custos adicionais.
+4.8.6. Ao exigir a garantia de proposta, a Administra¸o assegura que os licitantes tenham a
+capacidede t6cnica e financeira de cumprir o contrato, O que aCelera o processo de coata9aO e
+reduz a possibilidade de atrasos e retrabalhos.
+4.8.7. A£ë¨en aîgéôia dcóâpO$õqado coëmenLesÍaSccà@Â·êÍ«q¥e¨ùE±
+empresas tecnicamente qualificadas eunanceiramente esçveis participem da licita9fb. Isso eleva o
+nivel de competitividade e melhora a qualidade dos servi9OS Oferecidos.
+4.8.8. A exigencia da garantia desestimula propostas com pre9OS artificialmente baixos ou mVlaVelS,
+pois a empresa licitante assume um compromisso financeiro ao participar do processo. Assimf
+mitiga-Se O risco de contratos mal executados ouíandonados, Onde falhas na execu«o podem
+acarretar custos elevados e atrasos sigificativos.
+4.8.9. A exigencia de garantia de proposta em licita96es, amParada peh Lei nO 14.133/202l,
+contribui para a eficie11Cia, a SeguranCa C a tranSParellCia no processo licitat6rio. Ao proteger a
+Administraeao Pdblica contra desistencias c garana participa«O de empresas comprometidas e
+qualificadas, a medida promove uma gestao mais eficaz dos recursos pdblicos e a entrega de
+ScWi90S CM¥Zor q¥kidade e de´Ido¿WgOS¾ÅipuGdE
+4.9. Todas as eapeciuca96es do o\jeto contidas na proposta vinculam o licitante.
+4. 1 0. Nos valores propostos estaræo inclusos todos os custos operacionais, enCargOS PreVidencierios,
+trabalhistas, tribuÔrios, COmerCiais e quaisquer ou­OS que incidam direta ou indiretamente na
+execu«o do oIeto.
+RUA FREI VIDAL,^22 - CENTRO, INDEPENDENCIA/CE - CEP: 63B640-000
+CNå: 35,O45,251/0001-77 I FONE/FAXñ[88] 3675,1^38
+Emacamaraindeps@hotmaiI.com
+CðMARA MuNlqPAL DE
+INüybNSNCA
+Responsabdade e CompuOmisso!
+4. 1 1. Os pre9OS Ofertados, tantO na ProPOSta inicial, quantO na etaPa de lances, Seræo de exclusiva
+responsabilidade do licitante, naO lhe assistindo o direito de pleitear qualquer alteraêO, SOb
+alega9fo de erro, Omissao ou qualquer outro pretexto.
+4.12E Se o regime tribuUrio da empresa implicar o recolhimento de tributos em percenfuais
+variaveis, a COta«O adequada sera a que corresponde a media dos efetivos recolhimentos da
+empresa nos ultimos doze meses.
+4. 13.HMdó²d¾×úenâño pewÇIaìdeÙbußbsÙdo¡poàB0£g½eÇIScb0idos
+na fonte os percentis estabelecidos na legisla9æO Vlgente.
+4. 1 4. A apresenta9 das propostas implica obrigatoriedade do cumpriMento das disposi96es nelas
+contidas, em COnfomidade com o que diap6e o prqjeto basico, aSSumindo o prQPOnente O
+compromisso de executar oieto licitado nos seus temos, bem como de fomecer os materiais,
+equipamentos, ferramentas e utensilios necessgios, em quntidades e qunlidadesadequndas a
+perfeita cxecu«o contratual, PrOmOVendo, quando requerido, Sua Substituiceo.
+4. 15. O prazo de validade da praposta nfo sera inferior a 60 (SeSSentdy dias, a COntar da data de sua
+apres entaÔo.
+4. 16. Os licitantes devem respeitar os pre9OS mïximos estabelecidos nas nomas de regencia de
+contratac6es pSblicas, quando participarem de licitap6es pùolicas;
+4.d7. O descuMp³²enÍo d¨sBgBS S¥pàenCioV¥Ês¨ela Ad^i¶is¯DO pOr píIdî
+contratados pode ensjar a responsabiliza«o pelo Tribunal de Contas e, ap6s o devido processo
+legal, gerar aS Seguintes consequenclaS: asSinatura de prazo para a ado9fb das medidas necessbas
+ao exato cumprimento da lei, temOS do inciso IX do art. 71 da Coustitui«o Federal, Ou COndena«O
+dos agentes - Phblicos responseveis e da edxpreSa COntratada ao pagamento dos prejuizos ao ed}rio,
+caso verificada a ocorrencia de superfaturamento por sobróreco na execu9æO do contrato.
+S. JULGAMENTO DAS PROPOSTAS DE PREt:0
+5.1. Na data e hor¶rio indicado para abertura e julgamento da contrataco direta, SeËver`cada a
+confomidade da proposta classificada em primeiro lugar quanto a adequa«O do otÁto c a
+compatibilidade do pre9O em rela9 ao estipulado para a contrata9o.
+5.2. No caso de o pre9O da proposta vencedora estar acima do esdmado pela Administra«o, POderÜ
+haver a negocia9aO de condi96es mais vanüosas.
+5.2.1. Neste caso, SereenCaminhada contraproposta ao fomecedor que tenha apresentado o melhor
+preco, Para que Seja obtida melhor proposta copreco compativel ao estimado pela AdministraÔo.
+5.2.2. A negociaêO POdera ser feita com os demais fomecedores classificados, reSPeitada a ordem de
+classifica9æ]o, quando o prmeiro coIocado, meSmO ap6s a negocia«O, for desclassificado em raZ de
+sua proposta pemanecer acima do pre9O méimo definido para a contrata«o.
+5.2.3.dEquªquer c«0, CnduITo¥ïOCi÷£0, Od÷¥Edo É©çgismdo na aÍa do¦Oc6di^enöo da
+COntrata95o direta.
+5 E3. Estando o pre9O COmPativel, SereSOlicitado, Se neCeSSÙio. documentos compIcmentares.
+5.4. O prazo de validade da proposta nao serÜinferior a 60 (SeSSenta) dias, a COntar da data de sua
+apresentapao.
+5.5. Sera desclassificada a proposta vencedora que:
+5.5. l. Contiver vicios insanaveis;
+5.5.2. N}o obedecer as especifica96es t6cnicas pormenorizadas neste aviso ou em seus anexos;
+5.5E3. Apresentar preeos inexequiveis ou pemanecerem zICima do preco meximo definido paraa
+COntrataCaO;
+5.5.4. Nfo tiverem sua exequibiéidade deMOnStrada, quando exigido pela Administracao;
+RUA FREI VIDAL,^22 - ¼ENTRO, INDEPENDENCIA/CE - CEP: 63.640-000
+CNPJ: 3^.045,2Sl/0001-77 1 FONE/FAX: [88] 3675,1538
+Email: Camaraindeps@hotmaii,¼Om
+_²
+ResponsabÍdade e Compuomisso!
+5E5E5E Apresentar desconfomidade com quaisquer oas exig³ncias deste aviso ou seus anexosfdesde
+quesa©eã
+5.6. Quando o fomecedor n conseguir comprovar que possui ou possuÙrecursos sucientes para
+executar a contento o oØeto, SereCOnSiderada inexequivel a proposta de pre9OS que:
+5.6.l. For insuficiente para a cobertura dos custos da contrata9fro, apreSente PreapS global ou unitarios
+simb61icos, irris6rios ou de valor zero, incompativeis com os precos dos insumos e salarios de mercado,
+acrescidos dos reapectivos encargos3 alnda que o ato convocat6rio da diapensa nao tenha estabelecido
+limites minimos, eXCetO quando se referirem a materiais e instalae6es de propriedade do pr6prio
+fomecedor, Para OS quais ele renuncie a parcela ou atotalidade da remunera«o;
+5.6.2. Apresentar um ou mais valores da planMa de custo que sQjam inferiores aqueles fixados em
+instrumentos de carater nomativo obrigat6rio, tais como leis, medidas provis6rias e convenc6es
+coletivas de trabalho vigentes.
+5.7. Se houve]rrdicios de inexequölidade da pr@asta de prìp, ou®dCasO de necesjdede de
+esclarecimentos complementares, POderao ser efetuadas diligencias, Para que a emPreSa COmPrOVe a
+exequibilidade da proposta.
+5.7HConsiderando o cen5rio nacional de inna9uo e com o objetivo de evitar a contrataÔO de
+propostas com valores inexequiveis, OS autOreS das propostas que apresentarem descontos
+superiores a 25% (vinte e cinco por cento) em rela9æ]o ao valor estimado, e que forem detentores
+das melhores propostas, deverao anexar no campo de documentos p6s-disputaE nO PraZO de at6
+2 horas a docunenta9fo complementar que comprove a exequibilidade do preco proposto.
+5.8. Para a ancse de exequibilidade das propostas de pre9OS a agente de contrataÔo deveÔconsiderar
+OS Seguintes crit6rios:
+a) Compatibilidade com os Precos de Mercado: Veriucar se os pre9OS Ofertados eso de acordo com o
+pre90 medio de mercado para os servicos licitadosE
+b) Analise do Componente Custod Avaliar os principais custos da proposta, COmO insumos,M de obra,
+tributos, tranSPOrte e OutrOS fatores que influenciam diretamente o valor finalE
+c) Margem de Lucro: Verificar se a margem de lucro proposta e razoÜvel e estede acordo com o tipo de
+atividade, eVitando lucros exoitantes ou margens tao reduzidas que comprometam a viabilidade da
+eXeCu9aZE
+d) Caz ìo dos E²CaºOS TDrhiGe Sociaisd No cß deîWico@eXWIv×@®Ío de¯D,
+verificar se os encangos­abalhistasfforam devidamente considerados.
+e) Capacidade Tecnica e Logistica: Analisar se a empresa possui os reoursos tecnicos, materiais e
+humanos necessdrios para cumprir com o contrato proposto nos prazos e condic6es estËelecidos.
+f) Custos Indiretos: Verificar se os custos indiretos foram incluidos na composicfo dos pre90S.
+5.4.9. No caso de a agente de contrata«o solicitar a comprovacao de exequibilidade das propostas de
+precos as empresas licitantes deverso apresentar a seguinte documentaeaod
+a) Planilhas de Custos Detalhadasd a COmPOSic deveri ser detalhada de todos os custos da proposta,
+incluindo insumos, m5o de obra, tributos, enCargOS SOCiais, etC.
+b) Calculos dos Encargos Sociais: Planilhas que demonstrem o calculo detalhado de encargos sociais e
+trabalhistas, Principalmente em contratos que envoIvem a execu«o dos servi90S COm m de obra
+intensiva.
+c) Comprova«O de Custos com Insumos: Documentos que comprovem os valores dos insumos
+utilizados, COmO COtaC6es de fomecedores, nOtaS fiscais ou contratos de fomecimento com prazo neo
+inferior a 60 dias contados a pada soìicitaÔO da agente de contrataÔO.
+5. 10_ Caso o custo global estimado doÐjeto licitado tenha sido decomposto em seus respectivos custos
+unitarios por meio de Planilha de Custos e Forma«o de Pre9OS elaborada pela AdministraÖOfO licitante
+classiucado em priMeiro lugar sefa convocado para apresenLr Planilha por ele elaboradefCOm OS
+respectivos valores adequados ao valor final da sua proposta, SOb pena de n5o aceita«o da proposta.
+RUA FREI VIDAL,^22 - CENTRO, INDEPENDENCIA/CE - CEP: 63,640-OOO
+CNpl:á^4^,2^1/01-7tI@±ONE/FAX:S88Ê367^,1^38
+Emaii : ¼amauaindeps@hotmaii.com
+CAMARA MUNlqPAL DE
+¿Nr
+Responsabdade e Compromisso!
+5. 1 1. Enos no preenchimento da planilha nao constituem motivo para a desclassifica«o da proposta. A
+planMa podeÔser qiustada pelo fomecedor, nO PraZO indicado pelo sistema, desde que nuo hùa
+mjora«O do pre9O.
+5.1 1HO qjuste de que trata este dispositivo se limita a sanar erros ou falhas que n¼o alterem a subst}ncia
+das propostas;
+5. 1 1.2. Considera-Se erro nO Preenchimento da planilha passivel de corre«o a indicapfo de recolhimento
+de impostos e conîbuic6es na fo²a do Simples Nacional, quando nao cabivel ese regime.
+5.12. Se a proposta vencedora for desclassificadafSera eXaminada a proposta subsequente, efaSSim
+sucessivamente, na Ordem de classifica¤o.
+5.13. Havendo necessldade, a SeSS}o sera suspensa, informando-Se nO ``chath a nova data e horØo para
+a sua continuidade.
+5.12. Encerrada a analise quanto a aceitacao da proposta«O licitante classificado provisoriamente em
+dÙQei²1®deYeÊpa|r pOr^Qa aVDliñßpIca (P¨Va de cogce\), nO p}ZO de O2 (doi) dids
+uteis contados a pardo primeiro diaG1 subsequente a convocacao realizada pela agente de
+contratacæo, Sem hip6tese de prorrogacao, SOb pena de desclassificaêO, em local, dia e horario de inicio
+da apresenta«o definidos na convoca9}OE
+5.12.1. PROVA DE CONCEdTO r AVALLACðo TEcNICA DO SÊSTEMA:
+5. 12, 1.1. DA JUSTIFICATWð:
+A exigencia de prova de conceito (PoC - Proofof Concept) em um processo de licita£o para a loca9aO
+de sistemas 6 uma pr©ica fundamental para assegurar a qualidade, a eficdeia e a adequa«o das soluc6es
+oferecidas as necessidades especÆcas do 6rgfo licitante.
+O  3O do art. 17 da Lei nO 14.133/2021 disp5e sobre a possibilidade de exigencia de amostras ou de
+prova de conceito como crit6rio de julgamento nas licitac6es. Esse dispositivo estabelece que:
+AÐ.17[c]
+ 3o Desde que previsto no edital, na fase a que se refere o
+inciso rV do caput deste artigo, O 6rgfo ou entidade licitante
+POderi em rela²O aO licitante provisoriamente vencedor,
+realizar analise e avaliacto da conformidade da proposta,
+mediante homoIoga9aO de amostras, eXame de conformidade
+e prova de conceito, entre OutrOS teSteS de interesse da
+Adniga«0, dc^odo a coQ¿VarÙavdeëCia³s
+especificae6es definidas no termo de referencia ou no prqjeto
+basico.
+A prova de conceito pemite verificar se o sistema proposto atende de foma satisfat6ria ds
+especificapdes e funcionalidades previstas no temo dc refer6ncia. Em casos de loua«o de sistcmas. 6
+essencial garantir que a solu9fb tecno16gica oferecida seja compativel com as necessidades da
+administracao pl@blica, eVitando a contrata9fb de um produto inadequado que comprometa a execu«o
+dos seWi90S.
+A exigencia de prova de conceito possibilita a avaliacao da compatibilidade do sistema com a
+infraestrutura tecno16gica ja existente na administraÔo pbblica. Isso 6 particularmente relevante em
+RUA FREI VIDAL,^22 - CENTRO, INDEPENDENCIA/CE - CEP: 63.640-000
+CNåñ3^.04^.2^/0001-77 1ËONE/çAX:u88] 357^,^38
+Ema¼amaraindeps@hotmail.com
+CðâARA]uNIQbL DE
+NSYS:NcÄA
+ResponsabIade e Compuomisso!
+PrOCeSSOS de locaefb de sistemas, Onde a integra«O COm OutrOS SOftwares e a adequaêo ao ambiente
+tecno16gico do 6rgasao fundanentais para o sucessB do prQjeto,
+A prova de conceito reduz o risco de falhas na³se de implantapfb do sistema, uma VeZ que Permite
+testar antecipadamente as funcionalidades e ideMtificar possiveis problemas ou limlta96es t6cnicas que
+POderiam comprometer a execuÔo do contrato.
+Ao exigir prova de conceito, a administra«o pdblica assegura que todos os licitantes apresentem
+SOluc6es que efetivamente atendam aos requisitos t6onicos, PrOmOVendo maior transparencia e
+COmPetitividade no processo licitat6rio. Isso evita a contratap50 de sistemas que, aPeSar de serem
+teoricamente adequados, naO Se mOStram eficientes na pr÷ica.
+A exigäncia de prova de conceito 6 reapaldada pelo  30 do ari. 17 da Lei nO 14.133/2021, que Pemrfe
+essa medida sempre que justificada a necessidade de ven°car a confomidade doÐjeto com as
+especifica96es exigidas. Assim, 6 1egitimo o uso desse criterio de julgamento quando ha elementos que
+indiquem a importancia de testar previamente as funcionalidades e a adequa¤o t6cnica do sIStema
+PrOPOStOE
+½o£anto,_eXigÞqËde p²v^de ÇÖOo no píwSO de liciËÜo póÅZéocé£Ìdc sisthnÏé¥ma
+medida que visa assegurar a contrata9aO de uma solu«O eficiente e adequada as necessidades da
+administra«o, COnfome autorizado pela legislaÔo vigente.
+5 , 12. 1.2B Ap6s decorrido a analise e classiucaÖO das propostas, O licitante classificado provisoriamente
+em primeiro lugar deverepassar por uma avalia«O Pratica (PrOVa de conceito), nO PraZO de O2 (dois)
+dias dteis contados a pado phmeiro dia util subsequente a convocap}o realizada pela agente de
+COntrataC5o, Sem hip6tese de prorrogaÔo, SOb pena de desclassifica9ro, em local, dia e horÞo de inicio
+da apresenta9 definidos na convoca9æ0.
+5. 12.1.3. A Prova dc Conceito consistir5 na demonstraÔO das funcionalidades e qualidades sistämicas
+Para fins de comprova9 de compatibilidade com as especifica96es deste temo de referencia.
+5.12.u.4. O atendimento dos i ens deveueestar pIenamente conveente com o detalhamento constante
+das re£ectivas especÀcac6es constantes no Temo de referencya.
+5.12H5. A prova de conceito sera acompanhada, eXaminada e avaliada pela Comiss±o Tecnica de
+Avalia£0, designados pela administra£O.
+5.12H5.1, A apresenta9fb das funcionalidades e especificae6es do sistema devero ser rea]izadas
+PreSenCialmente nas instala9ées da contratante.
+5.12.1.6. A prova de conceito abordara o atendimento as func6es descritas e das funcionalidades
+©Ksü nO TÏPO de ReGÅtciaÇoRwf¤oøØo devaéia9¿, i^Üsos QSwSd¥vo¯Sàßú×IS,
+deteminadas por comissæo deaValia9aO devidamente nomeada para esse fim, indicados peÊa
+administra9æo municipal, nO mOmento da realiza«o da prova.
+5.12. l,6HQuestionØo de avalia«O:
+Se¨0é-aÊßrma Gera!
+NO Requisito T6cnico Funcional
+l.1 Acesso Web: Sistema acessivel via navegador web (ChromeE Firefox, Edge)
+Sem neCeSSidade de instalacao de plugins.
+RUA FREI VIDAL, 522 - ¼ENTRO, INDEPEND¸NCIA/CE - CEP: 63.6400O
+CNPJ: 35.045.251/0001-77 1 FONE/FAX: [88] 3675.1538
+EmaiI±Camaraindeps@hotmail.¼Om
+_câq
+Responsabilidade e Compromisso!
+Perfis de Acesso: DeMonsmar diferentes perfis de usuario com permiss6es
+distintas (admin, gestOr, juridico, COntrOladoria).
+PcisséGrÛ¬uazeS: Dcn²[C£°g²a¤O de p¾QsÊ¨óÅ
+m6dulo (visuaÊizar, Criar, editar, eXCluir, aProVar).
+Logs de Ac6es: Demonstrar registro de log com data, hora, uSuario e acfb
+realizada.
+Interface Responsiva: Dem(strar adaptac5o da interface em diferentes
+µSOlÂées (dZÆ­â,Sz¢et).
+CZ­Iée de EepÏ: DXnSÏÅ¥dVaøeÁ0^e im¼ú§Va³r e­³âa ¾²
+COmPletar anteriorE
+3.4@Hist6rico: Demonstrar hi@Øco de altera²es do DFD.
+3.5@Filfros Avancados; Demonstrar filtros de busca por staÁs, departamentof
+periodo.
+3.6@DtÏicaÜZñDemonsÍrÇduplicaÜO de demanda eÛstÇte.
+Secao 4 - Pesquisa de Precos
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63.640-OOO
+CNPJ: 3^4^,251/000gAu1ËON¶/ËAX:S88]67^.1^38
+Emacamaraindeps@hotmaii.com
+CðMARA MUNlqPAL DE
+lNSIcÔSIcA
+ResponsabiËade e Compuomisso!
+MSÂipäàodD: DÏèÖq¥åsah^pelog¥0³@ßøesÔistizes
+(PNCP, TCE, fomecedores).
+5.2@Ódia IA: Dcmonstrar geracao de texto assIStlda portelÊgenCia
+5.3@Vcu10 Pesqulsa l DermnstÖr vinculamO do ETP a pesquisa de preaps
+5.4@Gera9fb PDF I Demonstrar geraNO autOmatica do ETP em PDF
+Controle de Vers5es I Demonstrar histdrico completo de alterac5es e
+coUmI«de vcées doÅTP
+5E6@ªêICO I DemoZar editor de texto rico (WYSIWYGÉa cada se÷
+Sc«0 6- Mapa de Rcos
+NO Requisito T6cnico Fu²ciona1
+6E1Ûê«ìÄÖLE§¿|
+6.2@GÞÖdlêfWEonaS de riscos prePdefrordas e
+6E3@xTªê¾dcöÞìófs
+6.4@mSt6rico i Demonstrar hist6rico de tratanento e evolu«o dos riscos com
+registro de alterae6es
+6.5 Integra×o ETPIWorkflow I Demonstrar vincula9fo do Mapa de R¤scos ao
+¬(µeSSO C iMtegrn9o coosdo TçcMic PIjÊau
+RUA FREI VIDAL, 522 - CENTRO. INDEPENDENCIA/CE - CEP: 63.640-000
+CNPJ: 3^.045,V^1/000l-77 l@ËON/FAX:S88367^,1L8
+Email: Camauaindeps@hotmail.com
+_w]
+Responsabade e Compromisso!
+Gera×O PDF I DemollStrar gera9fb autom@ca do Mapa de Riscos em PDF
+com matriz visual e riscos cadastrados
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63.640-00O
+CNPJ: 35.O45.251/OOOl-7tI FON¸/FAX: [88] 3675.1538
+Emabcamaraindeps@hotma=.com
+CðMARAuNlqPAL DE
+INN­vNS:BCA
+Responsabilidade e Compromisso!
+ConsulÔDocumen os: Demonstrar visualizapÆde docunentas no
+aplicatlVO.
+RUA FREI VIDAL,^22 - CENTRO,dNDEPENDENCIA/CE - CEP: 63.640-00O
+CNPJ: 35.045.2^1/OOOl-77 1 FON¸/FAX: [88] 3675.1538
+Email: CÝmauaindeps@hotmaii,¼Om
+CðMARA MuNìqPAµDE
+ResponsabÍdade e Compromisso!
+Exportapro PDFÏxcel: DemonstrÏexpeÈaÔo de relatÙus em PDF c
+Êxcel.
+5. 12H7, A Cmara Municipal de Independencia-CE, POr meio da comiss5o tecnica avaliarecada item
+acima com base nos testes realizados e nas demonstrac5es fomecidas pela empresa contratada. A prova
+de conceito sereconsiderada bem-SuCedida se o sistema atender a, nO minimo, 90% dos crit6rios
+avaliados de forma satisÆt6ria.
+5.12.1.8. A Comissæo T6cnica de Avalia9 @apresentare@relat6rio t6cnico que demonstre o
+funcionamento do sistema e evidencie o atendiento dos requisitos funcionais exigidos. Esse relat6rio
+conterea conclusfo final de APROVACðo ou REPROVACðo.
+5.12.1.8.1. No caso da REPROVACð0, O relat6rio t6cnico deveÔapresentar as justificativas que
+fundamentaram a decisao, i(ientificando as especifica96es e cririos oüetiYOS deRlidos no instrumento
+convocat6rio que nfb foram atendidos.
+5.12.1.9. As demals licitantes poderao participar, na qualidade de observadores, do processo de prova
+de conceito das outras licitantes. Para isso, dever indicar apenas um profissional representante para
+acompanhar. Os representantes das empresas participantes n podero interromper a prova de conceito
+de nenhun modo, Sendo-1hes permitido, aPenaS, fazer constar um breve prommciamento ao final da
+apdcseaÔ0, SCßr o ca80
+5.12H10. Caso a licitante nao atenda aos requisitos da prova de conceito, SerePrOCedida a convocacao
+da prdxima coIocadaºeguindo a ordem de clasbecapao na Hcita9aO, aSSim por diantc at6 a apua«O de
+uma licitante aprovada, que atende a todos os requisitos"
+5.13. Ap6s declarado bcm-SuCCdido na Prova de conceito, Se iniciari a fase de habilita9ao, Observado o
+disposto neste Aviso de Dispensa Eletr6nica.
+6. HABILITACðo
+6. 1 , Os licitantes deverao encaminhar, nOS termOS deste Aviso de Contratapao Direta, a documenta­ûO
+relacionada nos itens a seguir, Para fins de habilitacao:
+RUA FREI VIDAL,^22 - CENTRO, INDEPENDENCIA/CE - CEP: 63,640-00O
+CNPJ: 35.045.251/OOOl-77 1 FON¸/FAX:S88] 3675.1538
+Email: Camaraindeps@hotmaii,COm
+¿yk
+Responsabi"dade e CompuOmisso!
+6.1.1. Habilita«o Juridica:
+a) no caso de empresØo individual, inscri²b no Registro Pdblico de Empresas Mercantis, a CargO da
+Junta Comercial da respectiva sede;
+b) Em se tratando de Microempreendedordividual - MEId Certificado da Condi«O de
+Microempreendedordividual - CCMEI, ouja aceitacao ficara condicionada a verifica«o da
+autenticidade no sitio www.portaldoempreendedorE gOV.br;
+c) No caso de sociedade empresba ou empresa individual de reaponsabilidade limitada - EIRELI: atO
+constitutivo, eStatutO Ou COntrato SOCial em vigor, devidamente registrado na Junta Comercial da
+respectiva sede, aCOMPaado de documento comprobat6rio de seus administradores;
+d) inscricto no Registro PMico de Empresas Mercantis onde opera, COm aVerbaceo no Registro onde
+tem sede a matriz, nO CaSO de ser o participante sucursal,üial ou agencia;
+e) No caso de sociedade simples: inscri9fb do ato constitutivo no Registro Civil das Pessoas Juridicas
+do Iocal de sua sede, acOmPanhedÚde provPda jndicapao dos seÚadministrndores;
+f) decreto de autoriza«o, Cm Se tratando de sociedade empreseria estrangeira em funcionamcnto no
+Pais;
+g) No caso de sociedade cooperativad ata de fundapao e estatuto social em vigor, COm a ata da assembleia
+que o aprovou, devidamente arquivado na Junta Comercial ou inscrito no Registro Civil das Pcssoas
+Juridicas da respectiva sede, bem como o registro de que trata o art. 107 da Lei nO 5.764E dc 1971.
+h) Os documentos acima dever^estar acompanhados de todas as alterac6es ou da consolidaêO
+respectiva.
+i) RG e CPF do rapresentante legal.
+6.1.2. ReguIaridade fiCal} SOCial e trabahista
+a) prova de inscrimo no Cadastro Nacional de Pessoas Juridicas;
+b) prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentaeao de certid expedida
+conjMtamente Pela Secretaria da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da Fazenda
+Nacional (PGFN), referente a todos os creditos tributarios federais e a Divida Ativa da Uni5o (DAU)
+por elas administrados, inclusive aqueles relativos a Seguridade Social, nOS temOS da Portaria CoÂunta
+no L75 1 , de O2/10/2014, do SecretØo da Receita Federal do Brasil e da Procuradora-Geral da Fazenda
+Nacional;
+c) prova de reguézdede com o Fundo de GaXØa do Tempe de Servió(FGTS);
+d) prova de inexistencia de debitos inadimplidos perante a Justiea do Trabalho, mediante a apresenta? 
+de certidao negativa ou positiva com efeito de negativaE nOS temOS do Titulo VII-A da Consolida9 
+das Leis do Trabalho, aprOVada pelo Decreto-Lei nO 5.452fde lO de maio de 1943;
+e) prova de inscricao no cadastro de contribuintes estadual e/ou municipal, relativo ao domicilio ou sede
+do fomecedor, Pertinente ao seu ramo de atividade e compativel com o objeto contratual;
+f) prova de regularidade com a Fazenda Estaduade/ou Municipal do domicilio ou sede do fomecedor,
+relativa a atividade em cujo exercicio contrata ou concorre;
+g) caso o fomecedor seja considerado isento dos tributos estaduais ou municipais relacionados ao o¨eto
+contratual, dever5 comprovar tal condicao mediantc a apresenta9 dc declara¤o da Fazenda respcctiva
+do seu domicilio ou sede, Ou outra equivalente, na forma da lei;
+6.1¤. Habilita9aO Econ6micouFancei^:
+a) certidfb negativa de falencia expedida pelo distribuidor da sede do filmeCedor na hlP6tese de o
+documcnto n}o conter expressamente o prazo de validade, SereCOnSiderado o prazo de 30 dias, a Partir
+da data de sua emisseo.
+6.1.4, Habilitaèo Tecnica:
+a) Atestado(S) de capacidade t6cnica fomecido(S) por pessoajuridica (Phblica ou privada) comprovando
+a execuèO dcjWi90S CmpaÈvejs.
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63.640-000
+CNPJ: 3^,045,251/0001-77 u FONE/FAX: [88] 3675.1538
+Email: Camaraindeps@hotma=.com
+¿yÕ
+Responsabdade e Compromisso!
+6.2. Como condicfro previa ao exame da documentac de habilita9ÅO do fomecedor detentor da
+proposta classificada em primeiro lugar, Ser5 verifroado o eventual descumprimento das condi²es de
+participaÔ0, eSPeCialmente quanto a existencia de san¸o que impeca a participapao no certame ou a
+futun cgêöqøëLIöíMB.PAL BE ENBEPENB©NBRA,
+b) Cadastro Nacional de Condenap5es Civeis por Atos de Improbidade Administrativa. mantido
+pelo Conselho Nacional de Justica
+(www.cnj.jus.br/improbidade_adm/consultavrequerido.php). (Ac6rdeo nO l.793/201 1 -
+PlenÜÜZ);
+c) Lista deid6neos mantida pelo Tribunal de Contas da Uniao - TCU.
+6.2.1. Constatada a existencia de sanÔO, O fomecedor sera reputado inabilitado, POr falta de condi9 
+de participa9aO.
+6.3. Caso atdidßäC^di9Ýes d@aricipac¨¤a haÁiI9 doß×Êe´orÍs sÇvcr®cad^ßr²eio
+do Cadastro de Fomecedores, nOS documentos por ele abrangidos.
+6.3.1. E dever do fomecedor atualizar previamente as comprovap6es constantes do Cadastro de
+FoMecedores para que estõam vigentes na data da abertura da sessæo pdblica, Ou enCaminhar,
+quando solicitado, a reSPeCtiva docunenta«O atualizada.
+6.3.2. O descumprimento do subitem acima implicaYa inabilita9eO do fomecedor, eXCeto Se a
+consulta aos sgios eør6nicos oficiais emissores de certid6es Iograr 6xito em encontrar a(S)
+Certidfb(6es) valida(S).
+6.4. Havendo a necessidade de envio de documentos de habilitacao complementares, neCeSSarios a
+confima«o daqueÊes exigidos neste Aviso de Contrata«o Direta e ja apresentados, O fomecedor sera
+convocado a encaminha-1os, em fomato digital, aP6s solicita9æO da AdministraÖO, SOb pena de
+ab~iË9 .
+6.5. Somente haverea necessidade de comprova9æ]o do preenchimento de requisitos mediante
+apresenta9æO dos docunentos originais nfo-digitais quando houver dida em relacao a integridade do
+documento digital.
+6.6. Havendo necessidade de analisar minuciosamente os documentos exigidos, a SeSSTo sersuspensa,
+sendo infomada a nova data e horÜrio para a sua continuidade,
+6.7. SÏéindbaÊd oî²ecòodqueÌu) CüprOVauëÍhabUü\0, S®ÝPOd¤o aXèÏuÄaisqu@f
+dos documentos exigidos, Ou aPreSenta-los em desacordo com o estabelecido neste Aviso de Contratae 
+Direta,
+6.7.1. Na hip6tese de o fomecedor n atender ds exigencias para a habilita«0, O 6rg ou
+entidade examinari a proposta subsequente e assim sucessivamente, na Ordem de classifica9æ]o,
+ate a apura¤o de uma proposta que atenda as especificac6es do objeto e as condic6es de
+habidË«0.
+6. 8. Constatado o atendimento as exigencias de habilita«o, O fomecedor seri habilitado.
+7. CON`RATA(lð0
+7HAp6s a homoIoga«O e adjudicacao, CasO Se COnClua pela contratacso, SerdÞmado Termo de
+Contrato ou emitido inµ¬mentO equivalente.
+7.2. O adjudicatario teruo prazo de O5 (Cinco) diasSteis, COntados apartir da data de sua convoca«O,
+para assinar o Termo de Contrato ou aceitar instrumento equivalente, COnfome o caso (Nota de
+Empenho/Caøa Contrato/AukorizaÔO), SOb pena de decair do direito a contrataGaO, Sem Prejuizo das
+San95es previstas neste Aviso de ContrataÔo Direta.
+7.2HAltemativamente a convoca9^para comparecer perante o 6rgfo ou entidade para a assinatura do
+Temo de Contrato, a Administra9 podeÔencaminh©lo para assinatum, mediante conPOndencia
+RUA FREI VIDAL, 522 - CENTRO INDEPENDENCIA/CE - CEP: 63.640-000
+CNå: 3^,04^,V^1/0001-77 I@çZNE/FAX:S88] 3675,1^38
+Emabcamaraindeps@hotmail.com
+_wk
+Responsabilidade e Compromisso!
+postal com aviso de recebimento (AR) ou meio eletr6rico. para que sQja assinado e devoIvido no prazo
+dc O3®res) dias, a contar da data de seu recchimento.
+7.2.2. O prazo previsto para assinatura do cuntrato ou aceitac da nota de empenho ou instr`mento
+equivalente poderÊser prorrogado l (uma) vez, Por igual periodo, POr SOlicita9fb justificada do
+adjudicatario e aceita pela Administra«o.
+7.3. O prazo de vigencia da contratac de lO meses prorrogavel confome previsao nos anexos a este
+Aviso de Contratacao Direta.
+7.4. Na assinatura do contrato ou do inst²mento equivalente seri exigida a comprovacao das condic6es
+de habilitacæo e contrataefo usignadas neste aviso, que dever5o ser mantidas pelo fomecedor durante
+a vigencia do contrato.
+÷SANC6ES
+8HComeñ¾´øé¤Oód²inisøúva Q fà£²eCedor q^e c¿éMùqÃRyuCrÊçbfËâéäpLVisÊS nO a
+155 daLeinO 14.133, de2021, quais sõam:
+8.1.1. Dar causa a inexecucao paroial do contrato;
+8,1,2. Dar causa inexecuâo parcial do contrato que cause grave dano a Administra9fb, aO
+funcionamento dos serviaps pñblicos ou ao interesse coletivo;
+8.1.3. Dar causa a inexecu«o total do contrato;
+8.1.4. Deixar de entregar a documentac5o exigida pa.ra o certame;
+8. 1.5. No manter a proposta, Saivo em decorrencia de fato superveniente devidamente justificado;
+8.1 ,6. Nso celebrar o contrato ou no entregar a documenta9 exigida para a contratap5o, quando
+COnVOcado dentro do prazo de validade de sua proposta;
+8H7. Ensõar o retardamento da execu9æo ou da entrega do objeto da licita«o sem motivo justificado;
+8.1.8. Apresentar decÏafo ou documentapao falsa exigida para o certame ou prestar declara fb fesa
+durante a dispensa eletr6nica ou a execuæ]o do contrato;
+8H9. Fraudar a diapensa eletr6nica ou praticar ato fraudulento na execu9fb do ntratO;
+8,1.10. Comportar-Se de modo inid6neo ou cometer fraude de qualquer natureza;
+8H1 0. l. Considera-Se COmPOrtamentO inid6neo, entre OutroS. a declara9aO falsa quanto as condi96es de
+ParticipaÔo, quanto aO enquadramento como MEÏPP ou o conluio entre os fomecedores, em qualquer
+²omcn¶da djspúJ,J¯eSQO a¼S OJCôù¬IµÌdaÙ£e dZÔcCeS.
+8. 1.1 l. Praticar atos ilicitas com vistas a frustrar os oñetivos deste certame;
+8,l,12. Praticar ato lesivo previsto no art. 5O da Lei nO 12.846. de lO de agosto de 2013.
+8.2. O fomecedor que cometer qualquer das infra9 eS discriminadas nos subitens anteriores ficar5
+Sujeito, Sem Prõuizo da responsabilidade civil e criminal, aS Seguintes san des:
+a) Advertencia pela falta do subitem 8.1. 1 deste Aviso de Contrata¤o Direta, quando nao sejustificar a
+imposi9so de penalidade mais grave;
+b) Multa de lO% (dez por cento) sobre o valor estimado do(S) item(s) prejudicado(s) pela conduta do
+fomecedor, POr qualquer das infrap6es dos subitens 8HI a 8. l. 12;
+C) Impcdimento de licitar e contratar no ambito da AdministraÔo Pdblica direta e indireta do entc
+federativo que tiver aplicado a san9aO, Pelo prazo mÙino de 3 (trfis) ar10S, nOS CasoS dos subitens 8. 1.2
+a 8.1.7 deste Aviso de ContrataÔo Direta, quando nao se justifroar a inposiÔO de penaødrde mais
+glVe;
+d) Declaracao de inidoneidade para licitar ou contratar, que impedira o responsevel de licitar ou contratar
+no ambito da Administracao Pdblica direta e indireta de todos os entes federativos, Pelo prazo minimo
+de 3 (tr6s) anos e maximo de 6 (Seis) anos, nOS CaSOS dos subitens 8.1.8 a 8.1.12, bem como nos demais
+CasoS que justifiquem a imposi«O da penalidade mais grave;
+8.3. Na aplica«o das san96es serao consideÂdos:
+8.3.1. A natureza e a gravidade da inua«O COmetida;
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63,640-000
+CNPJ: 3^,04^,2^1/0001-77 I FONE/FAX:S88RR67^.1^38
+EmaiI: Camaraindeps@hotmaiã¼Om
+_wÕ
+ResponsabIade e Compuomisso!
+8.3.2. As peculiaridades do caso concreto;
+8.3.3. As circunstancias agdavantes ou atenuantes;
+8.3.4. Os danos que dela provierem para a Administra9aO Pdblica;
+8.3.5. A implanta9fro ou o aperfeicoamento de programa de integridade, COnfome nomas e orientap6es
+dos 6rgæ]os de controle.
+8.4. Se a multa aplicada e as indeniza95es cabiveis fom SuPeriores ao valor de pagamento
+eventuaumente devido pela Administra¸O aO COntratado, a16mperda desse vaéor, a diferenca sera
+descontada da garantia prestada ou sera cobrada judicialmente.
+8.5E A aplicaÖo das sanc6es previstas neste Aviso de Contrata9aO Direta, em hip6tese alguma, a
+obrigapao de reparapao integral do dano causado a AdministrapÅo Phblica.
+8.6. A penalådade de multa pode ser aplicada cumulativaMente com as demais sanc6es.
+8.7. A apura9fb e o julgamento das infra95es adMinistrativas, SegulraO Seu rito nomal na unidade
+admjàsITpv
+8.8. O processamento do PAR - Processo de Apura9aO de Responsabilidade, n interfere no seguimento
+regular dos processos administrativos especÈcos para apura«o da ocorrencia de danos e prõuizos a
+Administra9uo Pdblica resultantes de ato lesivo cometido por pessoajuridica, COm Ou Sem a Participa9fb
+de agente phblico.
+8.9. A aplica«O de qualquer das penalidades previstas realizar-Se-a em PrOCeSSO administrativo que
+assegurarïo contàdit6rio e a ampla defesa ao fomecedor/aqjudicatærio, Observando-Se O PrOCedimento
+previsto na Lei nO 14.133, de 2021, e Subsidiarianente na Lei nO 9.784, de 1999.
+8.10. As sang6es por atos praticados no decorrer da contrata«o estao previstas nos anexos a este Aviso.
+9. DA VIGXNCIA DO CONTRATO
+9.l. O futuro Contrato terivigäncia de ate lO (dez) meses, a COntar da data de sua assinatura^POdendo
+ter a sua duraaO ProrrOgada na foma da Lei Federal nO 14.133 delO de al)ril de 2021.
+10. DAS DISPOSIC6ES GERAIS
+l O. 1. O procedimento sededivulgado no sitio eletr6nico oficial da Camara Municipal de Independ6ncia
+e no(s) endereeo(S) eletr6nico(s).
+10,2. No c¸SO de (Odos oJßXÍ«C\doà£buß²ddZÔcËsÈJdo 0°iIàIdQS (ÝIÌ¹ÙcIðO
+fracassado), a Administra9fb podera:
+10.2.1 , Republicar o presente aviso com uma nova data;
+10.2.2. Valer-Se, Para a COn­atac , de proposta obtida na pesquisa de precos que serviu de base ao
+PrOCedimento, Se houver, Privilegiando-Se OS menOreS Pre90S, SemPre que POSSivel, e desde que
+atendidas as condic6es de habilita«o exigidas.
+1 0.2.2. 1. No caso do subitem anteior, a COntrata«O Serçoperacionalizada fora deste procedento,
+10.2.3. Fixar prazo para que possa haver adequa«o das propostas ou da documentaco de habilita(O,
+confbe o caso.
+10.3. As providäncias dosSubitens lO.2.l e lO.2.2 acima poderio ser utilizadas se næo houver o
+COmPareCimento de quaisquer fomecedores interessados, PrOCedimento deserto.
+1 0.4. Havendo a necessidade de realizapao de|) de qualquer na@reza pelos fomecedores, Cio p·zo
+nÅo conste deste Aviso de Contrata«o Direta, deveri ser atendido o prazo indicado pelo agente
+COmPetente da AdministraÖO na reSpeCtiva notiÜca9O.
+1 0.5. Cabera ao fomecedor acompanhar as opera96es, ficando rcsponsÜvel pelo 6nus decorrente da perda
+do neg6ciB diante da inobservancia de quaisquer mensagens emitidas pela Administrapao ou de sua
+dcscoMexeo.
+RUA FREI VIDAL, 522 - CENRO. INDEPENDENCIA/CE - CEP: 63.640-000
+CNPJ±3^A04^.2^1/000g7AI@ËO¢è/FAX±[88]á67^,1^38
+Email: Camaraindeps@hotmaiãcom
+CðMARA MUNlqPAµDE
+¿NSßåcS:NCÄA
+Responsabilidade e Compuomisso!
+10,5HNa hip6tese de o sistema eletr6nico se desconectar no decorrer da etapa de envio de lances da
+SeSSæo pdblica e pemmecer acessivel aos licitantcs, OS lances continuarao sendo recebidos. sem
+PrgSzo dos atos realizados,
+10.5.2. Caso a desconexæo do sistema eletr6nico persistirpOr temPO SuPerior a dez minutos para o 6rgao
+ou a entidade promotora da HcitaÔo, a SeSSo p¯Hica serÜsuspensa e reiniciada somente decorridas
+Vinte e quatro horas ap6s a comunica«o do fato aos participantes, nO Sitio eletr6nico utilizado para
+divulgaeeo.
+10.6. N havendo expediente ou oconendo qualquer fato superveniente que impe9a a realizap}o do
+Certame na data marcada, a SeSSaO SereautOmaticamente transferida para o primeiro diail subsequente,
+no mesmo horario anteriomente estabelecido, desde que nfb haja comunicaceo em contririo.
+1 0.7. Os horarios estabelecidos na divulga9Åo deste procedimento e durante o envio de lances observarao
+O horario de Brasilia-DF¾nclusive para contagem de tempo e registro no Sistema e na documentaVO
+^liva ao p×hqi²e^ß.
+10.8. No julgamento das propostas e da habilita95o, a Administrap poderesanar erros ou faMas que
+nao alterem a substäncia das propostas, dos documentos e sua validade juridica, mediante despacho
+fundamentado, registrado em ata e acessivel a todos, atribuindo-1hes validade e eucdeia para fins de
+habilita(ÖO e Classifica9aO.
+1 0.9. As nomas disciplinadoras deste Aviso de Contrata«o Direta serao sempre interpretadas em favor
+dampliaVo da disputa entre os interessados, desde que nao comprometam o interesse da
+Administrac , O Principio da isonomia, a finalidade e a seguranca da contratacfo.
+10.10. Os fomecedores assuMem todos os custos de prapara9O e aPreSentaÔo dc suas propostas e a
+Administra9aO naO Sere, em nenhun caso, reSPOnSeVel por esses custos¾ndependentemente da
+COndu«o ou do resultado do processo de contrata9aO.
+10.1 1. Em caso de divergencia entre diaposi96es deste Aviso de Contratapao Direta e de seus anexos ou
+demais pe9aS que COmP6em o processo, PreValecerÜas deste Aviso.
+10.12. Da sessao pSblica sera divulgada Ata no sistema eletr6nico.
+10E13.tegram este Aviso de Contratac Dlreta, Para tOdos os fins e efeitos, OS Seguintes anexos:
+10.13,1. ANEXO I - Temo de refer6nciaÏrQjeto Bvico;
+10.13.2, ANEXO II - Esmdo T6cnico PreliMinar;
+d0.é3.3. AN³XO HãMin²Êde T×¯nO dc®uúPÊ.
+Independencia/CE, 12 de marco de 2026
+äÙÙ²\@
+Ant6nÊo Danilo Do Nascimento Amaro
+Ordenador De Despesas Da Camara MuicipaI De Independ6ncia
+RUA FREI VIDAL, 522 - CENTRO, INDEPENDENCIA/CE - CEP: 63.640-000
+CNPJñ35,04^.251/0001-77 1 FONE/FAX: [88] 3675.1538
+Emacamauaindeps@hotmail,COm

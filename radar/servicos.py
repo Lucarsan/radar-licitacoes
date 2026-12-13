@@ -10,6 +10,18 @@ from .normaliza import norm
 # (grupo, [(categoria, regex obrigatória, regex que também precisa aparecer ou None, regex que exclui ou None)])
 _MANUT = r"MANUTEN|CONSERT|REPARO|RECUPERAC|REVISA|ASSISTENCIA TECNICA|PREVENTIVA|CORRETIVA"
 _AR = r"AR[ -]?CONDICIONADO|CONDICIONADORES? DE AR|SPLIT|CLIMATIZ"
+_SOFTWARE = (r"SOFTWARE|\bSAAS\b|\bERP\b|\bAPLICATIVOS?\b|ANTIVIRUS|SUBSCRIC"
+             r"|SISTEMAS? (INFORMATIZ|DE GESTAO|WEB|COMPUTACIONA|INTEGRADO)"
+             r"|SOLUC(AO|OES) (INFORMATIZADA|DIGITA|TECNOLOGICA|DE SOFTWARE|INTEGRADA DE (GESTAO|SOFTWARE))"
+             r"|LICENC(A|IAMENTO|AS) (ORIGINA|DE (USO|SOFTWARE|SISTEMA))|LOCACAO DE (SISTEMA|SOFTWARE)"
+             r"|PLATAFORMA (WEB|DIGITAL|TECNOLOGICA|ONLINE|EDUCACIONAL|DE (GESTAO|ENSINO|CORRECAO|AVALIAC))"
+             r"|CONSULTORIA EM TECNOLOGIA DA INFORMACAO|DESENVOLVIMENTO DE (SOFTWARE|SISTEMA|APLICATIVO|SITE|PORTAL)"
+             r"|HOSPEDAGEM (DE (SITE|SISTEMA|DADOS|PORTAL)|EM NUVEM)|COMPUTACAO EM NUVEM|NUVEM (CORPORATIVA|PUBLICA|PRIVADA)"
+             r"|(IMPLANTACAO|HOSPEDAGEM|MANUTENCAO) D[EO] (SITE|PORTAL)|SITES? (INSTITUCIONA|OFICIA)|PRONTUARIO ELETRONICO|GESTAO ELETRONICA DE")
+# Objetos que citam software mas são outra coisa: cartão de abastecimento, aparelho de raio-X, outsourcing de impressão,
+# câmeras e compra de equipamento que vem com o programa junto
+_NAO_SOFTWARE = (r"COMBUSTIV|ABASTECIMENTO|\bFROTA|RAIOS?[ -]X|RADIOLOG|TOMOGRAF|OUTSOURCING DE IMPRESS|IMPRESSAO,? COPIA"
+                 r"|VIDEOMONITORAMENTO|\bCFTV\b|^AQUISICAO DE EQUIPAMENTOS")
 
 GRUPOS = [
     ("Climatização e refrigeração", [
@@ -48,9 +60,7 @@ GRUPOS = [
         ("Crachás, cordões e carimbos", r"CRACHA|CORDOES|CORDAO|CARIMBO", None, None),
     ]),
     ("Tecnologia e segurança eletrônica", [
-        ("Software / sistemas / licenças",
-         r"SOFTWARE|SISTEMAS? (INFORMATIZ|DE GESTAO|WEB|COMPUTACIONA|INTEGRADO)|LICENC(A|IAMENTO|AS) DE (USO|SOFTWARE|SISTEMA)|LOCACAO DE (SISTEMA|SOFTWARE)|PLATAFORMA (WEB|DIGITAL)|\bSAAS\b",
-         None, r"COMBUSTIV|ABASTECIMENTO DE (VEICULOS|FROTA)"),
+        ("Software / sistemas / licenças", _SOFTWARE, None, _NAO_SOFTWARE),
         ("Manutenção de impressoras e informática",
          r"IMPRESSORA|COMPUTADOR|NOTEBOOK|INFORMATICA|EQUIPAMENTOS DE (TI|TIC)|NOBREAK|RECARGA DE (CARTUCHO|TONER)|OUTSOURCING DE IMPRESS",
          _MANUT + r"|OUTSOURCING|LOCACAO|RECARGA", None),
@@ -72,13 +82,17 @@ GRUPOS = [
 ]
 
 CATEGORIAS = [c for _, cs in GRUPOS for c, *_ in cs]
+# Foco sugerido quando o portal é ligado em "Só sistemas" nos Ajustes (dá para marcar outras categorias lá)
+FOCO_SISTEMAS = ["Software / sistemas / licenças"]
 # Modalidades buscadas só para serviços (4 = concorrência eletrônica): reformas e manutenção costumam sair assim.
 # Não entram no radar de produtos nem nos alertas.
 MODALIDADES_EXTRAS = [4]
 _REGRAS = [(c, re.compile(a), re.compile(b) if b else None, re.compile(x) if x else None) for _, cs in GRUPOS for c, a, b, x in cs]
 # Categorias que contam mesmo quando o objeto diz "aquisição" (são confecção sob encomenda)
+# e software (licença comprada é software do mesmo jeito: "aquisição de licenças Kaspersky")
 _PRODUZIDOS = {"Impressos gráficos (apostilas, agendas, blocos, folders)",
-               "Banners, placas, adesivos e comunicação visual", "Crachás, cordões e carimbos"}
+               "Banners, placas, adesivos e comunicação visual", "Crachás, cordões e carimbos",
+               "Software / sistemas / licenças"}
 _SERVICO = re.compile(r"SERVIC|MANUTEN|PRESTAC|CONTRATACAO DE EMPRESA|EMPRESA ESPECIALIZADA|CONFECC|LICENCIAMENTO|INSTALAC|CONSERTO|LOCACAO DE (SISTEMA|SOFTWARE)|TERCEIRIZ")
 _AQUISICAO = re.compile(r"^(\[[A-Z]+\] - )?(.{0,80}(REGISTRO DE PRECOS?|SELECAO DE (MELHOR )?PROPOSTA).{0,60})?"
                         r"(AQUISIC|COMPRA|FORNECIMENTO DE (MATERIA|PRODUTO|GENERO|BENS)|MATERIA(L|IS) DE|GENEROS)")
@@ -90,10 +104,12 @@ _GENERICAS = {"Manutenção de equipamentos diversos", "Manutenção predial ger
 _LINHA_SERVICO = re.compile(r"SERVIC|MANUTEN|CONSERT|REPARO|CONFECC|INSTALACAO DE|PRESTACAO")
 
 
-def _casa(texto, regras):
+def _casa(texto, regras, obj=""):
+    """Categorias que casam com o texto. A exclusão vale também para o objeto: um item que diz "locação de sistema"
+    não faz de uma locação de raio-X uma licitação de software."""
     out = []
     for cat, a, b, x in regras:
-        if a.search(texto) and (not b or b.search(texto)) and not (x and x.search(texto)):
+        if a.search(texto) and (not b or b.search(texto)) and not (x and (x.search(texto) or x.search(obj))):
             out.append(cat)
     return out
 
@@ -115,5 +131,5 @@ def classificar(objeto, itens=""):
     linhas = [ln for ln in norm(itens or "").split(" | ") if _LINHA_SERVICO.search(ln)]
     if aquisicao:  # só serviço gráfico/comunicação visual pedido como item de serviço
         linhas = [ln for ln in linhas if "SERVIC" in ln]
-    extra = _casa(" | ".join(linhas), _REGRAS if not aquisicao else produzidos) if linhas else []
+    extra = _casa(" | ".join(linhas), _REGRAS if not aquisicao else produzidos, obj) if linhas else []
     return out + [c for c in extra if c not in out]

@@ -1,0 +1,3875 @@
+
+
+===== Edital [Edital] =====
+Prefeitura Municipal de Senador Pompeu E
+
+EDITAL DE PREGÃO ELETRÔNICO Nº GM-PE016/2026
+processo administrativo nº00002.20260804/0001-08
+
+Torna-se público que as Secretaria de Agricultura, Recursos Hídricos E Pesca,
+Secretaria De Cultura, Diversidade E Turismo, Secretaria De Educação, Secretaria De
+Esporte E Juventude, Secretaria De Finanças, Administração E Gestão, Secretaria De
+Infraestrutura, Secretaria De Meio Ambiente, Secretaria De Saúde, Secretaria Do
+Desenvolvimento Econômico, Secretaria Do Trabalho E Assistência Social, por meio
+do(a) Pregoeiro, realizará licitação, na modalidade pregão, na forma eletrônica, nos
+termos da Lei nº 14133, de 1º de abril de 202], e demais normas aplicáveis e, ainda, de
+acordo com as condições estabelecidas neste Edital.
+
+Data da sessão pública: 27 DE OUTUBRO DE 2026
+Horário da sessão pública: 08:00 HORAS
+
+Critério de julgamento: Menor Preço por Lote
+Modo de disputa: Aberto e fechado
+
+Link: compras.m2atecnologia.com.br
+
+1. DO OBJETO
+
+11. O objeto da presente licitação é a escolha da proposta mais vantajosa para
+CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO DE
+SOFTWARE, NA MODALIDADE SAAS (SOFTWARE COMO SERVIÇO), DESTINADO
+À ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PLANO DE CONTRATAÇÕES
+ANUAL (PCA) PARA O EXERCÍCIO DE 2027, COM SUPORTE TÉCNICO REMOTO,
+VISANDO ATENDER ÀS NECESSIDADES DE DIVERSAS SECRETARIAS DO
+MUNICÍPIO DE SENADOR POMPEU - CE. conforme condições, quantidades e
+exigências estabelecidas neste Edital e seus anexos.
+
+12. A licitação será subdivida em Lote, conforme tabela constante do Termo
+de Referência, facultando-se ao licitante a participação em quantos Lote forem de
+seu interesse.
+
+13. O critério de julgamento adotado será o Menor Preço por Lote, observadas
+as exigências contidas neste Edital e seus Anexos quanto às especificações do
+objeto.
+
+2. DA PARTICIPAÇÃO NA LICITAÇÃO
+21. Poderão participar deste Pregão interessados cujo ramo de atividade seja
+compatível com o objeto desta licitação, e que estejam com seus dados cadastrais
+regular junto ao provedor do sistema.
+
+22. O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas
+em seu nome, assume como firmes e verdadeiras suas propostas e seus lances,
+
+ON,
+de Senador Pompeu/CE frio) | | .
+- eo Rir sãa o
+
+Prefeitura Mom
+
+
+
+& ISSAS DE ucir
+
+.M Ex Aga
+
+. e RUBRIC, O
+Estado do Ceará OM em o
+
+Prefeitura Municipal de Senador Pompeu
+
+inclusive os atos praticados diretamente ou por seu representante, excluída a
+responsabilidade do provedor do sistema ou do órgão ou entidade promotora da
+licitação por eventuais danos decorrentes de uso indevido das credenciais de acesso,
+ainda que por terceiros.
+
+23. É de responsabilidade do cadastrado conferir a exatidão dos seus dados
+cadastrais na plataforma e mantê-los atualizados junto aos órgãos responsáveis pela
+informação, devendo proceder, imediatamente, à correção ou à alteração dos
+registros tão logo identifique incorreção ou aqueles se tornem desatualizados.
+
+2.4. A não observância do disposto no item anterior poderá ensejar desclassificação
+no momento da habilitação.
+
+2.5. Será concedido tratamento favorecido para as microempresas e empresas de
+pequeno porte, para as sociedades cooperativas mencionadas no art. 16 da Lei nº
+14.133, de 2021, para o agricultor familiar, o produtor rural pessoa física e para O
+microempreendedor individual - MEI, nos limites previstos da Lei Complementar nº
+123, de 2006.
+
+2.6. Não poderão disputar esta licitação:
+2.61. aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+
+2.6.2. pessoa física ou jurídica que se encontre, ao tempo da licitação,
+impossibilitada de participar da licitação em decorrência de sanção que lhe foi
+imposta;
+
+2.63. aquele que mantenha vínculo de natureza técnica, comercial,
+econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade
+contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou
+parente em linha reta, colateral ou por afinidade, até o terceiro grau;
+
+2.6.4. empresas controladoras, controladas ou coligadas, nos termos da Lei nº
+6.404, de 15 de dezembro de 1976, concorrendo entre si;
+
+2.6.5. pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação
+do edital, tenha sido condenada judicialmente, com trânsito em julgado, por
+exploração de trabalho infantil, por submissão de trabalhadores a condições
+análogas às de escravo ou por contratação de adolescentes nos casos vedados pela
+legislação trabalhista;
+
+2.6.6. agente público do órgão ou entidade licitante; VW
+
+Prefeitura Municipal de Senador Pompeu/CE do |
+] CNP o E 1.82 - CCF nº 06.920.284-2 NY ig LD
+
+
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+2.6.7. pessoas jurídicas reunidas em consórcio;
+
+2.6.8. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando
+nessa condição;
+
+26.9. Não poderá participar, direta ou indiretamente, da licitação ou da
+execução do contrato agente público do órgão ou entidade contratante, devendo
+ser observadas as situações que possam configurar conflito de interesses no
+exercício ou após o exercício do cargo ou emprego, nos termos da legislação que
+disciplina a matéria, conforme 81º do art. 9º da Lei nº 14.133, de 2021.
+
+2.7. O impedimento de que trata o item 2.7.2 será também aplicado ao licitante que
+atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a
+efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou
+coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta
+da personalidade jurídica do licitante.
+
+2.8. A vedação de que trata o item 2.7.6 estende-se a terceiro que auxilie a condução
+da contratação na qualidade de integrante de equipe de apoio, profissional
+especializado ou funcionário ou representante de empresa que preste assessoria
+técnica.
+
+3. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+31. Na presente licitação, a fase de habilitação sucederá as fases de apresentação de
+propostas e lances e de julgamento.
+
+3.2. Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico, a
+proposta com o preço, conforme o critério de julgamento adotado neste Edital, até a
+data e o horário estabelecidos para abertura da sessão pública.
+
+321. Juntamente com o arquivo da Proposta Inicial, os licitantes deverão apresentar
+o Comprovante de Deposito da Garantia de Proposta, acumulativo em razão da
+participação na quantidade de lotes, correspondente à 1% do valor estimado da
+Administração, na forma do 51º do art. 96 da Lei no 14.133/2021.
+
+3.2.2. A garantia de proposta será devolvida aos licitantes no prazo de 10 (dez) dias
+úteis, contado da assinatura do contrato ou da data em que for declarada fracassada
+a licitação.
+3.2.3. A garantia de proposta poderá ser prestada nas seguintes modalidades: ,
+
+3.231. caução em dinheiro ou em títulos da dívida pública emitidos sob à
+
+forma escritural, mediante registro em sistema centralizado de a,
+Prefeitura Municipal de Senador Pompeu/CE dio / L BM
+MPT 42 4 t
+
+2 - CGE nº 06.920. 284-2 ba
+
+
+
+COÔMISSAO Dk Licita
+
+Estado do Ceará RUBRICA MM
+Prefeitura Municipal de Senador Pompeu
+
+e de custódia autorizado pelo Banco Central do Brasil, e avaliados por seus
+
+valores econômicos, conforme definido pelo Ministério da Fazenda;
+
+3.2.3.2. seguro-garantia;
+
+3233. fiança bancária emitida por banco ou instituição financeira
+
+devidamente autorizada a operar no País pelo Banco Central do Brasil.
+3.2.4. Optando por seguro-garantia ou fiança bancária, a garantia deverá ser
+apresentada em um único documento, junto com a proposta inicial.
+3.2.5. Caso ofertada em dinheiro, a garantia deverá ser através de depósito na Conta
+do Banco do Brasil, da Prefeitura Municipal de Senador Pompeu/CE, Banco: 001,
+Agência nº 0239-9; Conta Corrente nº 151044; Favorecido: P M S P CONTA
+MOVIMENTO. CNPJ: 07.728.421/0001-82.
+3.3. Caso a fase de habilitação anteceda as fases de apresentação de propostas e
+lances, os licitantes encaminharão, na forma e no prazo estabelecidos no item
+anterior, simultaneamente os documentos de habilitação e a proposta com o preço,
+observado o disposto nos itens 7.11 e 7.711 deste Edital.
+3.4. No cadastramento da proposta inicial, o licitante declarará, em campo próprio
+do sistema, que:
+
+3.41. está ciente e concorda com as condições contidas no Edital e seus
+anexos, bem como de que a proposta apresentada compreende a integralidade dos
+custos para atendimento dos direitos trabalhistas assegurados na Constituição
+Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de
+trabalho e nos termos de ajustamento de conduta vigentes na data de sua entrega
+em definitivo e que cumpre plenamente os requisitos de habilitação definidos no
+instrumento convocatório;
+
+3.42. não emprega menor de 18 (dezoito) anos em trabalho noturno, perigoso
+ou insalubre e não emprega menor de 16 (dezesseis) anos, salvo menor, a partir dos
+14 (quatorze), na condição de menor aprendiz, nos termos do inciso XXXII do art. 7º
+da Constituição Federal;
+
+3.43. não possui, em sua cadeia produtiva, empregados executando trabalho /
+degradante ou forçado, observando o disposto nos incisos Ill e IV do art. 1º e no is 4
+
+Hi do art. 5º da Constituição Federal; Y EE
+Vh L—
+
+a
+'
+EA
+
+q
+
+Prefeitura Mun:
+CNPJ o?
+
+i de Senador Pompeu/CE
+CGF nº 06.920. 284.2
+
+
+
+COMISSÃO DE LiCiTaAÇAU
+
+FL 490
+
+Estado do Ceará AA
+
+Prefeitura Municipal de Senador Pompeu
+
+3.4.4. cumpre as exigências de reserva de cargos para pessoa com deficiência
+e para reabilitado da Previdência Social, de que trata o art. 93 da Lei nº 8.213, de 1991.
+3.5. O licitante organizado em cooperativa deverá declarar, ainda, em campo próprio
+do sistema, que cumpre os requisitos estabelecidos no art. 16 da Lei nº 14.133, de 2021.
+3.6. O licitante enquadrado como microempresa, empresa de pequeno porte ou
+sociedade cooperativa deverá declarar, ainda, em campo próprio do sistema, que
+cumpre os requisitos estabelecidos no art. 3º da Lei Complementar nº 123, de 2006,
+estando apto a usufruir do tratamento favorecido estabelecido em seus arts. 42 a 49,
+observado o disposto nos 88 1º ao 3º do art. 4º da Lei nº 14,133, de 2021.
+
+3.61. no item exclusivo para participação de microempresas e empresas de
+pequeno porte, a assinalação do campo "não" impedirá o prosseguimento no
+certame, para aquele item;
+
+3.6.2. nos itens em que a participação não for exclusiva para microempresas e
+empresas de pequeno porte, a assinalação do campo "não" apenas produzirá o
+efeito de o licitante não ter direito ao tratamento favorecido previsto na Lei
+Complementar nº 123, de 2006, mesmo que microempresa, empresa de pequeno
+porte ou sociedade cooperativa.
+
+3.7. A falsidade da declaração de que trata os itens 3.4 ou 3.6 sujeitará o licitante às
+sanções previstas na Lei nº 14.133, de 2021, e neste Edital.
+
+3.8. Os licitantes poderão retirar ou substituir a proposta ou, na hipótese de a fase de
+habilitação anteceder as fases de apresentação de propostas e lances e de
+julgamento, os documentos de habilitação anteriormente inseridos no sistema, até a
+abertura da sessão pública.
+
+3.9. Não haverá ordem de classificação na etapa de apresentação da proposta e dos
+documentos de habilitação pelo licitante, o que ocorrerá somente após os
+procedimentos de abertura da sessão pública e da fase de envio de lances.
+
+310. Serão disponibilizados para acesso público os documentos que compõem a
+proposta dos licitantes convocados para apresentação de propostas, após a fase de
+
+envio de lances.
+
+3.11. Caberá ao licitante interessado em participar da licitação acompanhar a
+
+operações no sistema eletrônico durante o processo licitatório e se(;
+
+Prefeitura Senador Pompeu/CE (as A Da /
+CNPra? “CGE RS 060209840 | ac NO
+
+
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+responsabilizar pelo ônus decorrente da perda de negócios diante da
+inobservância de mensagens emitidas pela Administração ou de sua
+desconexão.
+
+312. O licitante deverá comunicar imediatamente ao provedor do sistema qualquer
+acontecimento que possa comprometer o sigilo ou a segurança, para imediato
+bloqueio de acesso.
+4. DO PREENCHIMENTO DA PROPOSTA
+41. O licitante deverá enviar sua proposta mediante o preenchimento, no sistema
+eletrônico, dos seguintes campos:
+
+414. valor ou desconto, conforme critério definido neste edital;
+
+41.2. Marca, quando cabível;
+413. Fabricante, quando cabível;
+
+41.4, Descrição do objeto, contendo as informações similares à especificação
+do Termo de Referência;
+
+4.2. Todas as especificações do objeto contidas na proposta vinculam o licitante.
+
+4.3. Nos valores propostos estarão inclusos todos os custos operacionais, encargos
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam
+direta ou indiretamente na execução do objeto.
+
+4.4. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão
+de exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear
+qualquer alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+
+4.5. Se o regime tributário da empresa implicar o recolhimento de tributos em
+percentuais variáveis, a cotação adequada será a que corresponde à média dos
+efetivos recolhimentos da empresa nos últimos doze meses.
+
+4.6. Independentemente do percentual de tributo inserido na planilha, no
+pagamento serão retidos na fonte os percentuais estabelecidos na legislação
+vigente.
+
+4.7. A apresentação das propostas implica obrigatoriedade do cumprimento das
+disposições nelas contidas, em conformidade com o que dispõe o Termo de
+Referência, assumindo o proponente o compromisso de executar o objeto licitado
+nos seus termos, bem como de fornecer os materiais, equipamentos, ferramentas e
+utensílios necessários, em quantidades e qualidades adequadas à perfeita execuçã
+contratual, promovendo, quando requerido, sua substituição. |
+
+Prefeitara Municipal de Senador Pompeu/CE + ;
+b Ê 1/0001-82 - CGE nº 06.920.284-2 T t
+
+
+
+COM
+
+it
+
+SJ
+
+RUBRICA mam
+
+en
+
+temem
+
+arma ne
+meme
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+4.8. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar
+da data de sua apresentação.
+
+4.9. Os licitantes devem respeitar os preços máximos estabelecidos nas normas de
+regência de contratações públicas, quando participarem de licitações públicas;
+
+410. O descumprimento das regras supramencionadas pela Administração por
+parte dos contratados pode ensejar a responsabilização pelo Tribunal de Contas e,
+após o devido processo legal, gerar as seguintes consequências: assinatura de prazo
+para a adoção das medidas necessárias ao exato cumprimento da lei, nos termos do
+inciso IX do art. 71 da Constituição Federal, ou condenação dos agentes públicos
+responsáveis e da empresa contratada ao pagamento dos prejuízos ao erário, caso
+verificada a ocorrência de superfaturamento por sobrepreço na execução do
+contrato.
+
+5. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E
+FORMULAÇÃO DE LANCES
+
+51. A abertura da presente licitação dar-se-á em sessão pública, por meio de sistema
+eletrônico, na data, horário e local indicados neste Edital.
+
+52. Os licitantes poderão retirar ou substituir a proposta ou os documentos de
+habilitação, quando for o caso, anteriormente inseridos no sistema, até a abertura da
+sessão pública.
+
+5.21. Será desclassificada a proposta que identifique o licitante.
+
+52.2. A desclassificação será sempre fundamentada e registrada no sistema,
+com acompanhamento em tempo real por todos os participantes.
+
+523. A não desclassificação da proposta não impede o seu julgamento
+definitivo em sentido contrário, levado a efeito na fase de aceitação.
+
+5.3. O sistema ordenará automaticamente as propostas classificadas, sendo que
+somente estas participarão da fase de lances.
+
+5.4. O sistema disponibilizará campo próprio para troca de mensagens entre o
+Pregoeiro e os licitantes.
+
+5.5. Iniciada a etapa competitiva, os licitantes deverão encaminhar lances
+exclusivamente por meio de sistema eletrônico, sendo imediatamente informados
+do seu recebimento e do valor consignado no registro.
+
+5.6.0 lance deverá ser ofertado por Menor Preço do Lote E NA
+
+Prefeitors Municipal de Senador Pompes/CE dd
+CNPinº 07.728. j001-82 - CGF nº 06.220.284-2
+
+
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+5.7. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado
+para abertura da sessão e as regras estabelecidas no Edital.
+
+5.8. O licitante somente poderá oferecer lance de valor inferior ao último por ele
+ofertado e registrado pelo sistema.
+
+5.9. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que
+incidirá tanto em relação aos lances intermediários quanto em relação à proposta
+que cobrir a melhor oferta deverá ser de R$1,00
+
+510. O licitante poderá, uma única vez, excluir seu último lance ofertado, no
+intervalo de quinze segundos após o registro no sistema, na hipótese de lance
+inconsistente ou inexequível.
+
+510.1. Não excluindo o item em tempo hábil, o licitante poderá enviar alerta ao
+pregoeiro para que o mesmo adote as providências cabíveis.
+
+51. O procedimento seguirá de acordo com o modo de disputa adotado.
+
+5.12. Será adotado para o envio de lances no pregão eletrônico o modo de disputa
+“ABERTO E FECHADO", em que os licitantes apresentarão lances públicos e
+sucessivos, com lance final e fechado.
+
+521A etapa de lances da sessão pública terá duração inicial de quinze
+minutos. Após esse prazo, o sistema encaminhará aviso de fechamento iminente
+dos lances, após o que transcorrerá o período de tempo de até dez minutos,
+aleatoriamente determinado, findo o qual será automaticamente encerrada a
+recepção de lances.
+
+5122. Encerrado o prazo previsto no item anterior, o sistema abrirá
+oportunidade para que o autor da oferta de valor mais baixo e os das ofertas com
+preços até dez por centos superior àquela possam ofertar um lance final e fechado
+em até cinco minutos, o qual será sigiloso até o encerramento deste prazo.
+
+51221. Não havendo pelo menos três ofertas nas condições definidas
+neste item, poderão os autores dos melhores lances subsequentes, na ordem de
+classificação, até o máximo de três, oferecer um lance final e fechado em até cinco
+minutos, o qual será sigiloso até o encerramento deste prazo.
+
+512.3. Após o término dos prazos estabelecidos nos itens anteriores, o sistema
+ordenará os lances segundo a ordem crescente de valores.
+
+51231. Não havendo lance final e fechado classificado. na forma
+estabelecida nos itens anteriores, haverá o reinício da etapa fechada, para que os +
+demais licitantes, até o máximo de três, na ordem de classificação, possam ofertar
+um lance final e fechado em até cinco minutos, o qual será sigiloso até o
+encerramento deste prazo.
+512.4.Definida a melhor proposta, se a diferença em relação à proposta classificada
+em segundo lugar for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado
+
+Prefeitura Municepa! de Senador Pompes/CE SA
+CNPT nº 07 0901-32 — CGF nº 06.920.284-2 ,
+
+
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+pela equipe de apoio, poderá admitir o reinício da disputa aberta, para a definição
+das demais colocações.
+
+5.12.5.Após o reinício previsto no item supra, os licitantes serão convocados para
+apresentar lances intermediários.
+
+5.12.6.Serão considerados intermediários os lances:
+
+| - iguais ou inferiores ao maior já ofertado, quando adotado o critério de julgamento
+de maior lance;
+
+Il - iguais ou superiores ao menor já ofertado, quando adotados os demais critérios
+de julgamento.
+
+5.13. Após o término dos prazos estabelecidos nos subitens anteriores, o sistema
+ordenará e divulgará os lances segundo a ordem crescente de valores.
+
+5.14. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele
+que for recebido e registrado em primeiro lugar.
+
+515. Durante o transcurso da sessão pública, os licitantes serão informados, em
+tempo real, do valor do menor lance registrado, vedada a identificação do licitante.
+
+5.16. No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do
+Pregão, o sistema eletrônico poderá permanecer acessível aos licitantes para a
+recepção dos lances.
+
+5./7.Quando a desconexão do sistema eletrônico para o pregoeiro persistir por
+tempo superior a dez minutos, a sessão pública será suspensa e reiniciada somente
+após decorridas vinte e quatro horas da comunicação do fato pelo Pregoeiro aos
+participantes, no sítio eletrônico utilizado para divulgação.
+
+518. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+
+519. Em relação a itens não exclusivos para participação de microempresas e
+empresas de pequeno porte, uma vez encerrada a etapa de lances, será efetivada a
+verificação do porte da entidade empresarial. O sistema identificará em coluna
+própria as microempresas e empresas de pequeno porte participantes, procedendo
+à comparação com os valores da primeira colocada, se esta for empresa de maior
+porte, assim como das demais classificadas, para o fim de aplicar-se o disposto nos
+arts. 44 e 45 da Lei Complementar nº 123, de 2006.
+
+5191. Nessas condições, as propostas de microempresas e empresas de
+pequeno porte que se encontrarem na faixa de até 5% (cinco por cento) acima da,
+melhor proposta ou melhor lance serão consideradas empatadas com a primeir
+colocada.
+
+Preieitura Municipal
+
+Mes aí de Senador Pompeu/CE a
+CNPJ nº D7728.401/0001-82 — CGF nº 06.920. 2842 fes |:
+
+
+
+COMISSAO DE LiCitaç
+
+st PII
+
+ruBriCa AA
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+519.2. A melhor classificada nos termos do subitem anterior terá o direito de
+encaminhar uma última oferta para desempate, obrigatoriamente em valor inferior
+ao da primeira colocada, no prazo de 5 (cinco) minutos controlados pelo sistema,
+contados após a comunicação automática para tanto.
+
+5193. Caso a microempresa ou a empresa de pequeno porte melhor
+classificada desista ou não se manifeste no prazo estabelecido, serão convocadas as
+demais licitantes microempresa e empresa de pequeno porte que se encontrem
+naquele intervalo de 5% (cinco por cento), na ordem de classificação, para o exercício
+do mesmo direito, no prazo estabelecido no subitem anterior.
+
+519.4. No caso de equivalência dos valores apresentados pelas microempresas
+e empresas de pequeno porte que se encontrem nos intervalos estabelecidos nos
+subitens anteriores, será realizado sorteio entre elas para que se identifique aquela
+que primeiro poderá apresentar melhor oferta.
+
+5.20.56 poderá haver empate entre propostas iguais (não seguidas de lances),
+ou entre lances finais da fase fechada do modo de disputa aberto e fechado.
+
+5.201. Havendo eventual empate entre propostas ou lances, o critério de
+desempate será aquele previsto no art. 60 da Lei nº 14.133, de 2021, nesta ordem:
+
+52011. disputa final, hipótese em que os licitantes empatados poderão
+apresentar nova proposta em ato contínuo a classificação;
+
+5.20.12. avaliação do desempenho contratual prévio dos licitantes, para a qual
+deverão preferencialmente ser utilizados registros cadastrais para efeito de atesto de
+cumprimento de obrigações previstos nesta Lei;
+
+5.2013. desenvolvimento pelo licitante de ações de equidade entre homens e
+mulheres no ambiente de trabalho, conforme regulamento;
+
+5.2011.4. desenvolvimento pelo licitante de programa de integridade, conforme
+orientações dos órgãos de controle.
+
+5.20.2. Persistindo o empate, será assegurada preferência, sucessivamente, aos
+bens e serviços produzidos ou prestados por:
+
+5.20.21. empresas estabelecidas no território do Estado ou do Distrito
+Federal do órgão ou entidade da Administração Pública estadual ou distrital licitante
+ou, no caso de licitação realizada por órgão ou entidade de Município, no territóri
+do Estado em que este se localize;
+
+Prefeitura Municipal de Senador Pompeu/CE
+CNPJ nº 07.728.421/0001-82 - CGE nº 06.920.284-2
+
+
+
+RuBrica
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+5.20.2.2. empresas brasileiras;
+
+520.23. empresas que invistam em pesquisa e no desenvolvimento de
+tecnologia no País;
+
+5.20.2.4. empresas que comprovem a prática de mitigação, nos termos
+da Lei nº 12.187, de 29 de dezembro de 2009.
+
+5.21. Encerrada a etapa de envio de lances da sessão pública, na hipótese da
+proposta do primeiro colocado permanecer acima do preço máximo definido para a
+contratação, o pregoeiro poderá negociar condições mais vantajosas, após definido
+o resultado do julgamento.
+
+5211. A negociação poderá ser feita com os demais licitantes, segundo a
+ordem de classificação inicialmente estabelecida, quando o primeiro colocado,
+mesmo após a negociação, for desclassificado em razão de sua proposta
+permanecer acima do preço máximo definido pela Administração.
+
+5212. A negociação será realizada por meio do sistema, podendo ser
+acompanhada pelos demais licitantes.
+
+5213. O resultado da negociação será divulgado a todos os licitantes e
+anexado aos autos do processo licitatório.
+
+5.214. O pregoeiro solicitará ao licitante mais bem classificado que, no prazo
+de 02 (duas) horas, envie a proposta adequada ao último lance ofertado após a
+negociação realizada, acompanhada, se for o caso, dos documentos
+complementares, quando necessários à confirmação daqueles exigidos neste Edital
+e já apresentados.
+
+5215. É facultado ao pregoeiro prorrogar o prazo estabelecido, a partir de
+solicitação fundamentada feita no chat pelo licitante, antes de findo o prazo.
+
+5.22. Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e
+julgamento da proposta.
+
+6. DA FASE DE JULGAMENTO
+
+61. Encerrada a etapa de negociação, o pregoeiro verificará se o licitante
+provisoriamente classificado em primeiro lugar atende às condições de participação
+no certame, conforme previsto no art. 14 da Lei nº 14.133, da 2021, legislação correlata
+e no item 2.7 deste Edital, especialmente quanto à existência de sanção que ,
+impeça a participação no certame ou a futura contratação, mediante a consult
+
+aos seguintes cadastros: :
+Y
+
+Prefeitura Municipal de Senador Pompeu/CE
+CNPEn So OLH7 — CGE nº 06.920. 284-2
+
+
+
+Estado do Ceará GUBRICA a
+Prefeitura Municipal de Senador Pompeu
+
+a. Sistema de Cadastramento de Fornecedores;
+
+b. Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS), mantido pela
+Controladoria - Geral da União,
+https:/Amww.portaltransparencia.gov.br/sancoes/ceis/2ordenarPor=nomegdirecao=as
+ce
+
+c. Cadastro Nacional de Empresas Punidas (CNEP), mantido pela
+Controladoria-Geral da União,
+https:/Amww.portaltransparencia.gov.br/sancoes/cnep?ordenarPor=nomeadirecao=a
+sc.
+
+6.2. A consulta aos cadastros será realizada em nome da pessoa física ou, em
+caso de pessoa jurídica, da empresa fornecedora e também de seu sócio
+majoritário, por força da vedação de que trata o art. 12 da Lei nº 8.429, de 2 de
+junho de 1992.
+
+6.3. Caso conste na Consulta de Situação do licitante a existência de Ocorrências
+Impeditivas Indiretas, o Pregoeiro diligenciará para verificar se houve fraude por
+parte das empresas apontadas no Relatório de Ocorrências Impeditivas Indiretas.
+
+631. A tentativa de burla será verificada por meio dos vínculos societários,
+linhas de fornecimento similares, dentre outros.
+
+63.2. O licitante será convocado para manifestação previamente à sua
+desclassificação.
+
+6.3.3. Constatada a existência de sanção, o licitante será reputado inabilitado,
+por falta de condição de participação.
+
+6.4. Caso atendidas as condições de participação, será iniciado o procedimento de
+habilitação.
+
+6.5. Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado
+de algum tratamento favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao
+benefício, em conformidade com os itens 2.6 e 3.6 deste Edital.
+
+6.6. Verificadas as condições de participação e de utilização do tratamento
+favorecido, o pregoeiro examinará a proposta classificada em primeiro lugar quanto
+à adequação ao objeto e à compatibilidade do preço em relação ao máximo
+estipulado para contratação neste Edital e em seus anexos.
+
+6.7. Será desclassificada a proposta vencedora que:
+
+Prefeitora Municipal de Senador Pompeu/CE /
+CNP[nº 077 1-82 - CGE nº 06.920.284-2
+
+
+
+Prefeitura Municipal de Senador Pompeu
+6.71. contiver vícios insanáveis;
+
+6.72. não obedecer às especificações técnicas contidas no Termo de
+Referência;
+
+6.7.3. apresentar preços inexeguíveis ou permanecerem acima do preço
+máximo definido para a contratação;
+
+6.7.4. não tiverem sua exequibilidade demonstrada, quando exigido pela
+Administração;
+
+6.7.5. apresentar desconformidade com quaisquer outras exigências deste
+Edital ou seus anexos, desde que insanável.
+6.8. No caso de bens e serviços em geral, é indício de inexequibilidade das propostas
+valores inferiores a 25,01% do valor orçado pela Administração.
+6.81. Considerando o cenário nacional de inflação e com o objetivo de prevenir a
+apresentação de propostas com valores inexeguíveis, os licitantes que apresentarem
+propostas com descontos superiores a 25% (vinte e cinco por cento) em relação ao
+valor estimado — ou seja, a partir de 25,01% — e estiverem classificados com as
+melhores ofertas deverão, obrigatoriamente, anexar, em campo próprio do sistema,
+no prazo de até 02 (duas) horas, a contar da solicitação feita no chat pelo(a)
+pregoeiro(a), documentação complementar que comprove a exequibilidade do
+preço proposto.
+6.8.2. A documentação exigida deverá conter, no mínimo: a) notas fiscais recentes,
+entendendo-se como tais aquelas emitidas nos últimos 12 (doze) meses, compatíveis
+com o objeto da licitação e que demonstrem práticas de mercado similares ao preço
+ofertado; b) planilha detalhada de composição de custos, com indicação clara dos
+insumos, mão de obra, logística, tributos e demais variáveis que compõem a
+formação do preço.
+6.8.3. Poderão ainda ser apresentados outros documentos complementares que
+reforcem a viabilidade da proposta, os quais serão analisados pela equipe técnica,
+conforme diligência solicitada pelo(a) pregoeiro(a). No caso de dúvidas, poderá ser
+realizada diligência complementar com o objetivo de saná-las
+6.9. Se houver indícios de inexequibilidade da proposta de preço, ou em caso da
+necessidade de esclarecimentos complementares, poderão ser efetuadas
+diligências, para que a empresa comprove a exeguibilidade da proposta.
+6.10. Caso o custo global estimado do objeto licitado tenha sido decomposto em
+seus respectivos custos unitários por meio de Planilha de Custos e Formação de
+Preços elaborada pela Administração, o licitante classificado em primeiro lugar será
+convocado para apresentar Planilha por ele elaborada, com os respectivos valores
+adequados ao valor final da sua proposta, sob pena de não aceitação da proposta.
+61. Erros no preenchimento da planilha não constituem motivo para a
+desclassificação da proposta. A planilha poderá” ser ajustada pelo fornecedor, no
+prazo indicado pelo sistema, desde que não haja majoração do preço.
+
+Prefeitura Municipal de Senador Pompeu/CE S AO,
+CNPIo? 90 1.82 — CGF nº 06.920.284-2 EN A A
+
+; CAM ITAÇÃO
+RSS
+
+| RUBRICA Ao
+
+Estado do Ceará E
+
+
+Estado do Ceará RUBRICA Mo
+Prefeitura Municipal de Senador Pompeu
+
+6N1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que
+não alterem a substância das propostas;
+
+611.2. Considera-se erro no preenchimento da planilha passível de correção a
+indicação de recolhimento de impostos e contribuições na forma do Simples
+Nacional, quando não cabível esse regime.
+
+7. DA FASE DE HABILITAÇÃO
+
+71. Os documentos previstos no Termo de Referência, necessários e suficientes para
+demonstrar a capacidade do licitante de realizar o objeto da licitação, serão exigidos
+para fins de habilitação, nos termos dos arts. 62 a 70 da Lei nº 14.133, de 2021.
+
+711. A documentação exigida para fins de habilitação jurídica, fiscal, social e
+trabalhista e econômico-financeira, poderá ser substituída pelo registro cadastral.
+
+7.2. Quando permitida a participação de empresas estrangeiras que não funcionem
+no País, as exigências de habilitação serão atendidas mediante documentos
+equivalentes, inicialmente apresentados em tradução livre.
+
+7.21. Na hipótese de o licitante vencedor ser empresa estrangeira que não
+funcione no País, para fins de assinatura do contrato ou da ata de registro de preços,
+os documentos exigidos para a habilitação serão traduzidos por tradutor
+juramentado no País e apostilados nos termos do disposto no Decreto nº 8.660, de
+29 de janeiro de 2016, ou de outro que venha a substituí-lo, ou consularizados pelos
+respectivos consulados ou embaixadas.
+
+7.3. Quando permitida a participação de consórcio de empresas, a habilitação
+técnica, quando exigida, será feita por meio do somatório dos quantitativos de cada
+consorciado e, para efeito de habilitação econômico-financeira, quando exigida, será
+observado o somatório dos valores de cada consorciado.
+
+7.4. Os documentos exigidos para fins de habilitação poderão ser apresentados em
+original ou por cópia.
+
+7.5. Os documentos exigidos para fins de habilitação poderão ser substituídos por
+registro cadastral emitido por órgão ou entidade pública, desde que o registro tenha
+sido feito em obediência ao disposto na Lei nº 14.133, de 2021.
+
+7.6. Será verificado se o licitante apresentou declaração de que atende aos requisitos
+de habilitação, e o declarante responderá pela veracidade das informações
+prestadas, na forma do inciso | do art. 63 da Lei nº 14.133, de 2021.
+
+7.7. Será verificado se o licitante apresentou no sistema, sob pena de inabilitação, a
+declaração de que cumpre as exigências de reserva de cargos para pessoa com
+
+Prefeitura Municipal
+CNPla? 2421
+
+€ Senador Pompeu/CE
+2- CGE nº 06.920.284-2 h/ em
+
+
+
+JE LiCirar
+FE 33 a
+A Eua RUBRICA Po
+Estado do Ceará TT
+
+Prefeitura Municipal de Senador Pompeu
+
+deficiência e para reabilitado da Previdência Social, previstas em lei e em outras
+normas específicas.
+
+7.8. O licitante deverá apresentar, sob pena de desclassificação, declaração de que
+suas propostas econômicas compreendem a integralidade dos custos para
+atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis
+trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos
+termos de ajustamento de conduta vigentes na data de entrega das propostas.
+
+79. A habilitação será verificada por meio do Registro Cadastral, nos documentos
+por ele abrangidos.
+
+7.91. Somente haverá a necessidade de comprovação do preenchimento de
+requisitos mediante apresentação dos documentos originais não-digitais quando
+houver dúvida em relação à integridade do documento digital ou quando a lei
+expressamente o exigir.
+
+710. É de responsabilidade do licitante conferir a exatidão dos seus dados cadastrais
+no Registro Cadastral e mantê-los atualizados junto aos órgãos responsáveis pela
+informação, devendo proceder, imediatamente, à correção ou à alteração dos
+registros tão logo identifique incorreção ou aqueles se tornem desatualizados.
+
+7101. A não observância do disposto no item anterior poderá ensejar
+desclassificação no momento da habilitação.
+
+7. A verificação pelo pregoeiro, em sítios eletrônicos oficiais de órgãos e
+entidades emissores de certidões constitui meio legal de prova, para fins de
+habilitação.
+
+GN. Os documentos exigidos para habilitação que não estejam
+contemplados no Registro Cadastral serão enviados por meio do sistema, em
+formato digital, no prazo mínimo de duas horas, prorrogável por igual período,
+contado da solicitação do pregoeiro.
+
+712. A verificação no Registro Cadastral ou a exigência dos documentos nele não
+contidos somente será feita em relação ao licitante vencedor.
+
+7121. Os documentos relativos à regularidade fiscal que constem do Termo de
+Referência somente serão exigidos, em qualquer caso, em momento posterior ao
+julgamento das propostas, e apenas do licitante mais bem classificado.
+
+713. Após a entrega dos documentos para habilitação, não será permitida a
+substituição ou a apresentação de novos documentos, salvo em sede de diligência
+
+(art. 64 da Lei nº 14.133, de 2021), para:
+vo
+i de Senador Pompen/CE N o
+1.32 - CGE nº 06.920.284-2 ob Ah e
+
+
+
+COMISSAD Li LIC
+
+emonesa teses encto ao seta
+
+Estado do Cear
+Prefeitura Municipal de Senador Pompeu
+
+7131. complementação de informações acerca dos documentos já
+apresentados pelos licitantes e desde que necessária para apurar fatos existentes à
+época da abertura do certame; e
+
+713.2. atualização de documentos cuja validade tenha expirado após a data de
+recebimento das propostas;
+
+714. Na análise dos documentos de habilitação, a comissão de contratação poderá
+sanar erros ou falhas, que não alterem a substância dos documentos e sua validade
+jurídica, mediante decisão fundamentada, registrada em ata e acessível a todos,
+atribuindo-lhes eficácia para fins de habilitação e classificação.
+
+715. Na hipótese de o licitante não atender às exigências para habilitação, o
+pregoeiro examinará a proposta subsequente e assim sucessivamente, na ordem de
+classificação, até a apuração de uma proposta que atenda ao presente Edital,
+observado o prazo disposto no subitem 71.
+
+7.16. Somente serão disponibilizados para acesso público os documentos de
+habilitação do licitante cuja proposta atenda ao Edital de licitação, após
+concluídos os procedimentos de que trata o subitem anterior.
+
+717. A comprovação de regularidade fiscal e trabalhista das microempresas e das
+empresas de pequeno porte somente será exigida para efeito de contratação, e não
+como condição para participação na licitação.
+
+8. DOS RECURSOS
+
+81. A interposição de recurso referente ao julgamento das propostas, à habilitação
+ou inabilitação de licitantes, à anulação ou revogação da licitação, observará o
+disposto no art. 165 da Lei nº 14.133, de 2021.
+
+8.2. O prazo recursal é de 3 (três) dias úteis, contados da data de intimação ou de
+lavratura da ata.
+
+8.3. Quando o recurso apresentado impugnar o julgamento das propostas ou o ato
+de habilitação ou inabilitação do licitante:
+
+8.31. a intenção de recorrer deverá ser manifestada imediatamente, sob pena
+de preclusão;
+
+832. o prazo para apresentação das razões recursais será iniciado na data de
+intimação ou de lavratura da ata de habilitação ou inabilitação; N
+
+CGF nº 06.920.284-2
+
+tenador Pompeu/CE N / ] Ear
+os.
+
+PTAL a
+
+do sã,
+
+
+COMISSAO DE LICITAÇÃO
+
+RUBRICA A
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+8.4. Os recursos deverão ser encaminhados em campo próprio do sistema.
+
+8.5. O recurso será dirigido à autoridade que tiver editado o ato ou proferido a
+decisão recorrida, a qual poderá reconsiderar sua decisão no prazo de 3 (três) dias
+úteis, ou, nesse mesmo prazo, encaminhar recurso para a autoridade superior, a qual
+deverá proferir sua decisão no prazo de 10 (dez) dias úteis, contado do recebimento
+dos autos.
+
+8.6. Os recursos interpostos fora do prazo não serão conhecidos.
+
+8.7. O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes
+será de 3 (três) dias úteis, contados da data da intimação pessoal ou da divulgação
+da interposição do recurso, assegurada a vista imediata dos elementos
+indispensáveis à defesa de seus interesses.
+
+8.8. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da
+decisão recorrida até que sobrevenha decisão final da autoridade competente.
+
+89. O acolhimento do recurso invalida tão somente os atos insuscetíveis de
+aproveitamento.
+
+8.10. Os autos do processo permanecerão com vista franqueada aos interessados no
+sítio eletrônico compras.m2atecnologia.com.br.
+
+9. DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+91. Comete infração administrativa, nos termos da lei, o licitante que, com dolo ou
+culpa:
+
+9.11. deixar de entregar a documentação exigida para o certame ou não
+entregar qualquer documento que tenha sido solicitado pelo/a pregoeiro/a durante
+o certame;
+
+91.2. Salvo em decorrência de fato superveniente devidamente justificado, não
+mantiver a proposta em especial quando:
+
+91.21. não enviar a proposta adequada ao último lance ofertado ou após
+a negociação;
+
+9.1.2.2. recusar-se a enviar o detalhamento da proposta quando exigível;
+
+91.23. pedir para ser desclassificado quando encerrada a etapa
+competitiva; ou
+
+Prefeitura Mu:
+CNPia” AB
+
+Senador Pompeo/CE
+CGF nº 06.920.284-2
+
+
+
+COMiISSAs QuE Liciraç ÃO
+
+Estado d do Ceará RUBRICA O ATT
+Prefeitura Municipal de Senador Pompeu
+
+9.1.2.4. apresentar proposta em desacordo com as especificações do
+
+Edital;
+
+91.3. não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta;
+
+9.131. recusar-se, sem justificativa, a assinar o contrato ou a ata de
+registro de preço, ou a aceitar ou retirar o instrumento equivalente no prazo
+estabelecido pela Administração;
+
+9.1.4. apresentar declaração ou documentação falsa exigida para o certame ou
+prestar declaração falsa durante a licitação
+
+91.5. fraudar a licitação
+
+91.6. comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza, em especial quando:
+
+9.1.6.1. agir em conluio ou em desconformidade com a lei;
+
+9.1.6.2. induzir deliberadamente a erro no julgamento;
+
+9.1.7. praticar atos ilícitos com vistas a frustrar os objetivos da licitação
+91.8. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 2015.
+
+9.2. Com fulcro na Lei nº 14.133, de 2021, a Administração poderá, garantida a prévia
+defesa, aplicar aos licitantes e/ou adjudicatários as seguintes sanções, sem prejuízo
+das responsabilidades civil e criminal:
+
+9.21. advertência:
+9.2.2. multa;
+9.2.3. impedimento de licitar e cóntratar e
+
+9.2.4. declaração de inidoneidade para licitar ou contratar, enquanto
+perdurarem os motivos determinantes da punição ou até que seja promovida sua
+reabilitação perante a própria autoridade que aplicou a penalidade.
+
+9.3. Na aplicação das sanções serão considerados:
+
+Prefeitura Muni: ai de Senador Pompes/CE
+S 2 — CGE nº 06. 920. 2842
+
+
+COS BáiSo SA
+
+. RE - O DE Liciraç
+Estado do Ceará ma Bda
+Prefeitura Municipal de Senador Pompéw Cs...
+
+9,31. a natureza e a gravidade da infração cometida.
+
+9.3.2. as peculiaridades do caso concreto.
+
+9.3.3. as circunstâncias agravantes ou atenuantes.
+
+9.3.4. os danos que dela provierem para a Administração Pública.
+
+93.5. a implantação ou o aperfeiçoamento de programa de integridade,
+conforme normas e orientações dos órgãos de controle.
+
+9.4. A multa será recolhida em percentual de 0,5% a 30% incidente sobre o valor do
+contrato licitado, recolhida no prazo máximo de O5 (cinco) dias úteis, a contar da
+comunicação oficial.
+
+9.4.1. Para as infrações previstas dos itens 9.11 a 913, a multa será de 0,5% a 15%
+do valor do contrato licitado.
+
+9.4.2. Para as infrações previstas dos itens 91.4 a 918, a multa será de 15% a
+30% do valor do contrato licitado.
+
+9.5. As sanções de advertência, impedimento de licitar e contratar e declaração de
+inidoneidade para licitar ou contratar poderão ser aplicadas, cumulativamente ou
+não, à penalidade de muita.
+
+9.6. Na aplicação da sanção de multa será facultada a defesa do interessado no prazo
+de 15 (quinze) dias úteis, contado da data de sua intimação.
+
+9.7. A sanção de impedimento de licitar e contratar será aplicada ao responsável em
+decorrência das infrações administrativas relacionadas dos itens 9.11 a 9.1.3, quando
+não se justificar a imposição de penalidade mais grave, e impedirá o responsável de
+licitar e contratar no âmbito da Administração Pública direta e indireta do ente
+federativo a qual pertencer o órgão ou entidade, pelo prazo máximo de 3 (três) anos.
+
+9.8. Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para
+licitar ou contratar, em decorrência da prática das infrações dispostas dos itens 9.1.4
+a 91.8, bem como pelas infrações administrativas previstas dos itens 9.11 a 9.1.3 que
+justifiquem a imposição de penalidade mais grave que a sanção de impedimento de
+licitar e contratar, cuja duração observará o prazo previsto no 55º do art. 156 da Lei nº
+14.133, de 2021.
+
+9.9. A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro
+de preço, ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido
+
+icspaé de Senador Pompeu/CE a | ly Gy
+
+001.87 - CGE nº 06.920. 2842 LA
+
+SAO
+
+A
+
+
+Estado do Ceará RUBRICA
+Prefeitura Municipal de Senador Pompeu
+
+pela Administração, descrita no item 91.3, caracterizará o descumprimento total da
+obrigação assumida e o sujeitará às penalidades e à imediata perda da garantia de
+proposta em favor do órgão ou entidade promotora da licitação.
+
+910. A apuração de responsabilidade relacionadas às sanções de impedimento de
+licitar e contratar e de declaração de inidoneidade para licitar ou contratar
+demandará a instauração de processo de responsabilização a ser conduzido por
+comissão composta por 2 (dois) ou mais servidores estáveis, que avaliará fatos e
+circunstâncias conhecidos e intimará o licitante ou o adjudicatário para, no prazo de
+15 (quinze) dias úteis, contado da data de sua intimação, apresentar defesa escrita e
+especificar as provas que pretenda produzir.
+
+91. Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de
+advertência, multa e impedimento de licitar e contratar, contado da data da
+intimação, o qual será dirigido à autoridade que tiver proferido a decisão recorrida,
+que, se não a reconsiderar no prazo de 5 (cinco) dias úteis, encaminhará o recurso
+com sua motivação à autoridade superior, que deverá proferir sua decisão no prazo
+máximo de 20 (vinte) dias úteis, contado do recebimento dos autos.
+
+912. Caberá a apresentação de pedido de reconsideração da aplicação da sanção de
+declaração de inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias
+úteis, contado da data da intimação, e decidido no prazo máximo de 20 (vinte) dias
+úteis, contado do seu recebimento.
+
+9.13. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da
+decisão recorrida até que sobrevenha decisão final da autoridade competente.
+
+914. A aplicação das sanções previstas neste Edital não exclui, em hipótese alguma,
+a obrigação de reparação integral dos danos causados.
+
+10. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+
+101. Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade
+na aplicação do art. 164 da Lei nº 14.133, de 2021, devendo protocolar o pedido até 3
+(três) dias úteis antes da data da abertura do certame.
+
+10.2. A resposta à impugnação ou ao pedido de esclarecimento será divulgado em
+sítio eletrônico oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil
+anterior à data da abertura do certame.
+
+10.3. A impugnação e o pedido de esclarecimento poderão ser realizados por forma
+eletrônica, pelos seguintes meios: compras.m2atecnologia.com.br.
+
+10.4. As impugnações e pedidos de esclarecimentos não suspendem os prazos
+
+previstos no certame. 7
+K
+Prefeitura Munici & Vl go fo.
+
+CNPIo?
+
+
+
+; SAO Espere
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+
+10.41. A concessão de efeito suspensivo à impugnação é medida
+excepcional e deverá ser motivada pelo agente de contratação, nos autos do
+processo de licitação.
+
+10.5. Acolhida a impugnação, será definida e publicada nova data para a realização
+do certame.
+
+n. DAS DISPOSIÇÕES GERAIS
+1. Será divulgada ata da sessão pública no sistema eletrônico.
+
+11.2. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça
+a realização do certame na data marcada, a sessão será automaticamente
+transferida para o primeiro dia útil subsequente, no mesmo horário anteriormente
+estabelecido, desde que não haja comunicação em contrário, pelo Pregoeiro.
+
+11.3. Todas as referências de tempo no Edital, no aviso e durante a sessão pública
+observarão o horário de Brasília - DF.
+
+11.4. A homologação do resultado desta licitação não implicará direito à contratação.
+
+71.5. As normas disciplinadoras da licitação serão sempre interpretadas em favor da
+ampliação da disputa entre os interessados, desde que não comprometam o
+interesse da Administração, o princípio da isonomia, a finalidade e a segurança da
+contratação.
+
+11.6. Os licitantes assumem todos os custos de preparação e apresentação de suas
+propostas e a Administração não será, em nenhum caso, responsável por esses
+custos, independentemente da condução ou do resultado do processo licitatório.
+
+11.7. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o
+dia do início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em
+dias de expediente na Administração.
+
+1.8. O desatendimento de exigências formais não essenciais não importará o
+afastamento do licitante, desde que seja possível o aproveitamento do ato,
+observados os princípios da isonomia e do interesse público.
+
+11.9. Em caso de divergência entre disposições deste Edital e de seus anexos ou
+demais peças que compõem o processo, prevalecerá as deste Edital.
+
+TO. O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de
+Contratações Públicas (PNCP) e no endereço eletrônico
+compras.m2atecnologia.com.br. V
+
+
+
+Estado do Ceará
+Prefeitura Municipal de Senador Pompeu
+Yin. Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+ANEXO | - Termo de Referência
+ANEXO 11 - Estudo Técnico Preliminar
+
+ANEXO Il - Minuta de Termo de Contrato
+
+Senador Pompeu/CE, 07 de Outubro de 2026.
+
+Lucia Cavalcante Silva
+ORDENADORA DE DESPESAS DA SECRETARIA DE SAÚDE
+
+Lisias] E)
+
+Mateus Lima da Silva Ferreira
+ORDENADOR DE DESPESAS DA SECRETARIA DO
+
+TRABALHO E ASSISTENCIA SOCIAL E SECRETÁRIO
+INTERINO DO DESENVOLVIMENTO ECONÔMICO
+
+Francisco de Assis Lucas
+
+ORDENADOR DE DESPESAS DA SECRETARIA DE
+EDUCAÇÃO '
+
+Antônia Joelma De Araújo Lima N
+ORDENADORA DE DESPESAS DA SECRETARIA DE
+FINANÇAS, ADMINISTRAÇÃO E GESTÃO
+
+Edvan Lima De Oliveira ”
+ORDENADOR DE DESPESAS DA SECRETARIA DE :
+- ..
+a)
+
+INFRAESTRUTURA
+
+Fulvio Benevides de Almeida / ú
+ORDENADOR DE DESPESAS DA SEC. AGRIC. REC.
+
+HÍDRICOS E PESCA E SECRETÁRIO INTERINO DO MEIO
+AMBIENTE . 4 )
+
+Antônio Martins da Silva Junior
+
+A
+
+ORDENADOR DE DESPESAS DA SECRETARIA DE
+ESPORTE E JUVENTUDE Jd
+Erik Chistopher Pereira Vieira
+ORDENADOR DE DESPESAS DA SECRETARIA DE ,
+CULTURA, DIVERSIDADE E TURISMO e Lilia Pa,
+z |
+
+Prefeitura Municipal de Senador Pompeu/CE
+CNP. t-82 CGE nº 06.920. 084.2
+
+
+
+===== Anexo - Edital [Outros Documentos] =====
+J
+‘<1 Iszo s K. ».f:=»~~=..H53%:i inA\;,&‘\:::t\:‘:JP't*F»‘l—\‘~~{~\’ 3 ~- ~_ ' T
+» == ‘~*~»@~;.@'iE‘:\:“\ M“-"”"““"‘~>~~ ._., ' ~ Q3,‘ ,1;45; M. . W“"“""~—--~..~_W
+H“ 11 Q‘ ~N“""““*\)$§*,. .»\,. ~../A-,
+_.,_»__
+Esizadoéﬁ {lasers
+?1:*:a§éai>mm?§§§.§.§;ici§a§{Ea§:ma§m* ?ompe:§x,
+V _ “éwéwé
+ANEXQ E- TERMO DE REFERENCIA
+Processo administrative n°0O00g.20260804l0O01-O8
+TERMO DE REFERENCIA
+1. DO OBJETO
+U. Contratagao de empresa especializada para a locagao de software, na modalidade SaaS
+(Softvvarecomo Servigo),destinado a eiaboragao, gestao e publicagéo do Plano de Contratagoes
+Anual (PC/-\)para o exercfcio de 2027, com suporte técnico remoto, para atendimento das
+Secretarias do Municipio de Senador Pompeu — CE.
+1.2.A contratagao compreende a implantagao do sistema, a custornizagao as necessidades do
+Municipio, 0 treinamento dos servidores usuarios, a integragao com o Portal Nacional de
+Contratagoes Pﬁzblicas(PNCP) e o suporte técnico e a manutengao durante toda a vigéncia
+contratual.
+2. DAS UNBDADESADMINBSTRATHVASREQUISITANTES
+2.1.O sistema atenderé, de forma mtegrada e simulténea, as 10(dez)Secretarias Municipais abaixo
+relacionadas, cada qua; com credenciais proprias e ambiente consolidado de gestao do DCA:
+1.Secretariade Finangas,Adrninistragaoe Gestao
+2. Secretaria do Trabalho e Assisténcia Social
+3.SecretariadeAgricultureRecursosHidricose Pesca
+4. Secretaria de Infraestrutura
+5.Secretaria de Educagao
+6. Secretaria de Savjde
+7. Secretaria do Desenvolvimento Economico
+8. Secretaria do Meio Ambiente
+9. Secretaria de Cultu ra, Diversidade e Turismo
+10.Secretariade Esporte e Juventude
+2.2. O milmero de credenciais simultaneas devera cornportar, no minimo, O3 (trés) usuérios por
+Secretaria, totaiizando 30 (trinta) acessos,sem prejufzo da criagao de novos usuérios ao longo da
+execugéo contratual.
+3. DA MODALIDADE, DO CRITERK)DEJULGAMENTO E DO REGIMEDE EXECUQAO
+3.1.A contrataoao sera processada mediante UCITAC;/5\O,na modalidade PREO/10,em sua forma
+ELETRCNICA,com modo de dispute aberto, por se iratar de sen/igo comum, nos termos dos arts.
+6°, incisos XIHe XLI,28, inciso 1,e 29 da Lei n° 14.133/2021.
+3.2.O critério dejulgamento seré o de MENORPREQOFOR LOTE,aolotado o regime de empreitada
+por prego glob;-1!.
+3.3. Os itemsserao agrupados em LOTE UNICO, uma vez due o sisterna deve operar de forma
+centralizada, consolidando em um Unico Piano de Contratagoes Anual as demandas de todas as
+Secretarias.O parceiamento por unidade administrativa inviabilizaria a integ ragaoe a padronizagao
+das informagoes e comprometeria o envio consolidado dos dados ao PNCP.
+3.4. Nao seré admitida a subcontratagéo ou a sublocagéo do oiojeto.
+3.5.Nao sera admitida a participagao de empresas reunidas em consorcio.
+3.6.O prazo de vigéncia contratual sera ole12(doze) meses,contados do recebimento da Nota de ,»
+Empen ho, Contrato ou instrumento equivalents, prorrogévei na forma da lei.  
+E5-*3
+' »
+. » .. . .. .E.,7?r&2e1m1"=aMumczpal ﬁe ~Se:1§aﬁm"?om§ezz,CE
+WWW? ré E rm w-:8 .»::n§mn:'n-R1-- PH“? 119m6.n2n;~.".x3;3!'-1*, H ‘
+a‘-..
+%* E" X "\§§\\§\\\*\*"“
+r “‘
+' éi” » ~=‘§». 313:: > ;'.,.@=ﬁ: ii" A “.\~'~""i>1>§v:F.,
+‘A ‘.-
+ - \ < $ I /I
+3~ 8;,“
+~ 1.4
+1
+»~~~.~1. <1M vw ~»<:...:"
+2$1.’. =2 ’
+- ..»=<'*“*-»~?T\.
+*-§i**§;
+ﬁsﬁaﬁo81:»Caaxé
+Exrsféaiixxm%i@=§§$§‘3;iﬁ§?§$§{Eaﬁawaaior ?am§>e>xz
+4. DOS 1TEN5E DOS \/ALORES
+Egg
+5 ._%......
+~ ; 1~) N. ,.,_
+HD ;-~<f51,,,2,
+\M;-\~§~*a\-YY;ID *5‘)P O
+F»_»..._.___-_‘..._,__,_ --.-..._.,_,>..--....
+~“1'1Y"§..;%;=*%=5’-?5v2iIz%z 5’-5512235?‘F15? ...
+. ITEM DEscPn;Ao  %=i , QTD um: v. uNT.P$ A v;TOTALR$
+1
+1
+LOCAQAO DE SOFTWARE, NA MODALIDADE SAAS
+(SQFTWAREcomo sEPv1go),DESTINADOA
+ELABORAQAO,GESTAOE PUBLICAQAODo PLANO
+DEcoNTPATA<;oEsANUAL(PCA)PAPAo EXEPCKIIO
+DE2027,comsuPoPTETECNICOREMOTO,V1SANDO
+ATENDEPAs NECESSIDADESDAsEcPETAP:ADo
+MEIOAMB1EN1'EDo MUNICIPIODE sENADoP
+PDMPEU-CE
+1 Servigo 174$8995,83 PS58995,83
+12 l_ocA<;AoDEsoPrv\/APE,NAMODAUDADEsAAs,
+PAPAE1ABoPA~;Ao,oEsTAoE PuDDcA<;AoDo
+PLANODE<:or\1TPATAc;oEsANUAL(PCA)2027,COM
+SUPOPTETECN1COPEMoTo~ sEcPETAP1ADo
+DESENVOLVIMENTOECONONHCO
+1 Servigo P$ 8.995,83 132$8995,83 1
+3 LOCAQAO DE SOWWAPE, NA MODALEDADE SAAS,
+PARA ELABORAQAO, GESTAO E PUBUCAQAO DO
+PLANO DE CONTRATAQDESANUAL (PCA) 2027, COM
+SUPOPTE TECNICO REMOTO — SECRETARIA DE
+AGPICULTURA
+1 Se-rvigo P$ 8.995,83 RS58995,83
+4 LOCACAODESOFTWARE,NAMODALIDADESAAS,PAPAELABORACAO,_oEsTAoE PUBUCAQAODoPLANODEcoNTPATAgoEsANUAL(PCA)2027,cow:SUPORTETECN1COPEMoTo- sEcPETAP1AMUNICIPAL DE CULTUPA
+1 Servigo R$ 8.995,83 R$ 8995,83
+5
+1
+I
+EocAc;AoDESOFTWARE,NAMODAUDADESAAS,
+PAPAEDABoPAc;Ao,cEsTAoE PuBDcA<;AoDo
+PLANODEcoNTPATAgoEsANUAL(PCA)2027,COM
+SUPOPTETECNICOPEMOTO- sEcPETAP1ADE
+EDucAgAo
+1 Sen/igo 172$8.995,83 132$8995,83
+6 LocA<;AoDEsoPrvvAPE,NAMODALIDADESAAS,
+PAPAELABORAQAO,GESTAOE PUBDCAQAODo
+PLANODEcoNTPATAc_:C>EsANUAL(PCA)2027,COM
+suPoPTETECNKIOPEMoTo- sEcPETAP1ADo
+TRABALHOEASS1STENC1ASOCIAL
+1 Servigo 172$8.995,83 P5 8995,83
+7 Eo<:A<;AoDESOFTWARE,NAMODALIDADESAAS,
+PAPAELABORAQAO,oEsTAoE PuDDcA<;AoDo
+PLANODEco1~1TPATAcoEsANUAL(PCA)2027,COM
+suPoPTETECNKIOPEMoTo- sEcPETAP1ADE
+SAUDE
+1 Sen/igo R$8995,83 R338995,83
+8 EocA<;AoDESOFWVAPE,NAMODALIDADESAAS,
+PAPAELABOPAQAO,oEsTAoE PuDDcAgAoDo
+PLANODEcoNTPATAgoEsANUAL(PCA)2027,com
+SUPOPTETECNKIOPEMoTo_ sEcPETAPzADE
+ESPOPTEEJUVENTUDE
+1 Servigo 132$8.995,83 R$8995,83
+9 EocA<;AoDESOFFWAPE,NAMODAUDADEsAAs,
+PAPAEEADoPAc;Ao,cEsTAoE PuBE|cAc;AoDo
+PLANODEcoNTPATAgoEsANUAL(PCA)2027,com
+suPoPTETECNICOPEMoTo- SECRETAPIADE
+INFPAESTRUTURA
+1 Servigo |32$8995,83 12$8995,83
+1
+,2.
+1O LOCAQAO DE SOETWAPE, NA 1\/1ODALIDADE~ SAAS,
+PAPA ELABORAQAO, GESTAO E PUBUCAQAO DO
+1 Servigo P358995,83 PS58995,83
+f.
+Prsfxaitura Mu:1i=i:i}:>a182 amass: ?°omp&u§'CE»
+Q”?-SDI‘ "n *1r1": -‘“."!'R ~l"V1v‘7r-sun-¢..$§-1'._PH"? 1"1§'s';4§rvlrn. »-x'F§§i-A-1
+ﬁ%~l'~§kT,!&S»§ZAzsxstis-"r»'¢~fI -=;,"1:_§
+.1.
+W ‘ .
+W’-
+$8
+..~',@~1‘\%‘i%P“\>
+,.>s‘»§;:;tsts>‘.é_
+/:
+W ,i4
+/
+5
+'\ ““¢
+Q)?’
+<>,, -»~ i ‘E ~.<
+at A “
+,,;._;~.>.;..;;. $5 %»:1:=a:s:
+at -...__..--._~____,
+Esiiaﬁacia ilaaaa
+§IZ'£§&.i§§?..ii}f‘a§£.a..§;§.%ci§a§{Eaﬁanaﬁaxs \?om;>e§::
+ska
+lo...13>"*1
+2*»{*1E55»,
+\
+.....A_~..».y.._.. 1’
+-------»...--~\...,=->-w<~...,,
+PLANO DE CQNTPATAQDESANUAL (PCA} 2027, COM
+SUPOPTE TECNICO REMOTO ~ SECPETAFNA DE
+l3lNAN(;AS,ADMEMSTPAQIAOE GESTAO
+vAi_oPTOTALEsTiMADoID_oLOTE.~’0'l A 5 5 , L L2 1R$89.95950 l4.1.O valor de referencia da contratacao, apurado em pesquisa de mercado anexa ao processo,e de
+P$ 89.95830 (oitenta e nove mil, novecentos e clnquenta e oito reais e trinta centavos), parametro
+maximo de aceitabilidacle das propostas.
+4.2. O pagamento sera realizado em 12 (doze) parcelas mensais, iguais e sucessivas, mediante
+apresentacao de nota fiscal atestada pelo fiscal do contrato.
+5. DAS ESPECIFECAQDES TECNICAS DO SISTEMA
+5.1.G software ofertado devera atender, no rninimo, aosseguintes requisitos:
+a) Planejarnento do PCA:O software devera reunir e organizar as demandas de cada secretaria em
+um Plano de Contratacoes Anuais Consolidado do Grgao, permitindo o controle das requisigoes,
+priorizagoes e consolidagao de dados.
+D) Automacao de Processos: A solucao deve importar dados de contratagées anteriores e
+recorrentes, facilitando o preencnimento de demandas e agregando informacoes para unificar os
+processosde formalizacao.Deveinclulrferramentasde acompanhamentoe atualizagaodo Plano
+de ContratacoesAnuais(PCA),permitindo o monitorannentocontinuo e a integracaodas novas
+demandasaoplano.
+c)lntegracaoPréviacom o PNCP:OsistennadeveraestarpreviarnenteintegradoaoPortalNacional
+de ContratacoesPClb|lC8S(PNCP),comprovandoexperiénciaem suaintegracaoe operacao,para
+assegurar a conformidade irnediata com 0 padrao nacional de contratagoes e permitir o envio
+automatizado das informacoes do PCA.
+d) Personalizacaoe Sollcitacoes de Ajustes:Q municfpio podera solicitar a elaboracao,confeccao ou
+modificacoes no softvvarevisando otimizar o processode elaboracao do PCA.A em presacontratada
+dex/eraveriﬁcara conformidade dessasmudancas com a Lei n°14.133/2021antes da implementacao.
+e) Controle de Acessoe Seguranca: O sistema deve pernnitir a criacao de mﬂltiplas credenciais para
+usuarios de diferentes secretaries, com criptograﬁa de dados e controle de acesso seguro. Cada
+login devera ter acessosimultaneo (mico, garantindo a seguranca e evitando acessosconcorrentes
+ern uma mesma credencial.
+f) Paine! de lvionitoramento: Deve possuir painel para monltoramento e visualizacao do progresso
+das contratacoes, com indicadores e relatorios gerenciais.
+g) Pelatorios Customizaveisi Possibilidade de geracao cle relatérios e graficos. permltindo analise
+dos dados das contratacoes para fins oleplanejamento e execucao.
+n) Plataforma Web: O sistema devera ser uma plataforma \/veb~loased, acessivel por navegadores,
+dispensando a necessidade de instalacao local.
+i) Banco de Dados EscalavelzDevesuportar banco de dados escalavelpara acomodar 0 crescimento
+continuo das informacoes de diversassecretarias, garantindo alta disponibilidade e desempenno.
+1)Potinas de Seguranca e Backup: implementacao de rotinas robustas de seguranca para protecao
+dos dados, incluindo controle de acesso,criptografia, autenticacao de mijltiplos fatores e auditoria
+de logs. Backups regulares deverao ser realizados para evitar perda de informacoes, com polftica
+de retencao e recuperacao de dados em caso de falha.
+l»<)Catalogo CATMAT/CATSEP:o sisterna devera disponibilizar, cleforma nativa e como padrao para
+a selecao dos itens, os catalogos CA1'MA1'(Cata|ogode Materials) e CATSEP(Catélogo de Servigos),
+com busca por codigo e por descricao,vinculando obrigatoriamente cada item do PCAa um codigo
+de catalogo e transmitindo essa classificacao ao PNCP.A atualizacao dos catalogos correra por
+conta da contratada, sem carga manual pelo l\/iunicipio.
+1)Calendario anual de contratacoes: o sistema deveré registrar, para cada demanda, 0 grau de
+prioridade (alta, media ou balxal e a data pretendida para a conclusao da contratacao, gerando
+' .A . . \_ v, . . _ ~ _ . =..».,¢?,Yé£(*;,$k‘.\i,‘5‘§1%»‘i!,&iK>7‘,'e'_='§§3 J:-:’>:‘~ ...s-“§s".»::¢1>===¢:
+PmezertaraMummpal dc Senaﬁor P*on1peu.;f¥CE' éxnsxxswi§»§s>&.\ii:;ra, ‘~ ..,;.,;§¥@g,cf‘
+»'~nrn1.._; 5 ,..~ I-1—»ﬁ .._.A->“ﬂ.-.ﬁ-1_§:.-8.._, .>"‘a"1§1°$ﬁwﬂ1§:- |“\"PJ'\-r3Ii'.1“..‘-1 Mwmwlmw VXV :9 .\ ‘I E
+is.
+1 11,
+r x
+"§{::1l;E:M, _
+W1
+2 .wit; ...:r§a:*:~i';=:*?~:1:»s;<>Y’
+E - C 1» A~ " V
+a . V’ A4‘l.sr;‘;m,.»1g *1 , it 1» . ’ W‘M A~ '“"*‘-
+.,$£;§§;; 2L. A3 Q
+... V.;. »;a. ti I .. .. '"'~=-D..."""" _k_""---.
+'. _~»~v»_x\\{4%\\\)>\\);:~)):>:’V
+ta\. .
+LG'1:1"Mas.Q
+,1trlE3’?1z‘P1~11‘ .\
+EataﬁadoeQaasra
+Erafaitara ¥@§ax%Ei§*:.ipa§éa Saaaﬁax ?am_§2e"§x
+automaticamente o calendarlo do exercicio, com \/isualizagaoconsolidada e por Secretaria, alertas
+quanto as datas pretendidas e exportacao em planiiha e em PDE.
+m) Publicacao e retificacao no PNCP:além do envio iniciai do PCA,o sistema devera promover a
+retificacao do piano la publicado por meio dos servicos de integracao do Portal, registrando e
+exibindo 0 l'lElfT1€i'Ode controle atribufdo pelo PNCP,mantendo o histérico das versoes do piano e
+informando ao usuario eventuais erros de retorno da APl, para correcao e reenvio.
+n) Perfis e fluxo de aprovacao: o sistema devera dispor de perfis distintos de acesso (requisitante,
+gestor da Secretaria e setor de cornpras), com fiuxo de aprovacao hierarquico due permita a
+devolucao da demanda ao reduisitante para ajuste mediantejustificativa reglstrada, bem corno a
+identificacao e o agrupamento de itens iguais ou semelhantes lancados por Secretarias distintas,
+com apresentacao dos somatérios consolidados e preservacao da rastreabilidade da unidade de
+origem de cada item.
+5.2. A solucao devera ser inteiramente web, acesslvel por navegadores de mercado, sem
+necessidade de instalacao local, e permanecer hospedada em ambiente de nuvem sob
+responsabilidade da contratada, que arcara com toda a infraestrutura, licenciamento e
+disponibilidade.
+5.3.A0termino davigenciacontratuai,acontratadadeveradisponibilizaraoiviunicipioafntegrados
+dados registrados no sistema, em formato aberto e legivel por maquina, no prazo maxlmo de 15
+(quinze) dias corridos, contados da solicitacéo.
+6. DA IMPLANTAQAO E DO TREINAMENTO -~
+6.1.A impiantagao do sisterna de eiaboracao, gestao e pubiicacao do Plano de Contratacao Anual
+(PCA) deveré ser realizada conforme o cronograma acordado entre as partes, com as seguintes
+etapas e prazos:
+a) Etapa 1 - Planejamento e Anaiise de Pequisitos (Prazo:1Odias corridosl: Levantamento das
+necessidades especificas do ivlunicipio de Senador Pompeu - CE, realizacao de reunioes com as
+secretarias para detalharnento das demandas e personalizacoes necessarias no sisterna.
+b) Etapa 2 — instalacao e Configuracao inicial (Prazo:15dias corridos): lnstalacao do sistema em
+arnbiente de nuvem, configuracao das funcionalidades basicas, integracao com os sisternas
+lnternos existentes (se necessario), e ajuste de conflguracées para adequacao ao Plano de
+Contratacao Anual.
+c) Etapa3 — Personalizacaodo Sistema (Prazo:2Odias corridos): Customizacao do sisterna confornne
+as especiflcacoes solicitadas pelo iviunicipio, incluindo a adaptacao do software para atender as
+particularidades locals de cada secretaria.
+d) Etapa 4'— Testes de Conforrnidade (Prazo:1Odias corridos): Peallzacao de testes lnternos de
+funcionalidaole do sistema, verificacao de conformidade com asespecificacoes acorcladas,e ajustes
+finals. Durante essafase,sera realizada a validacao da integracao com o PNCP.
+e) Etapa 5 —Treinamento e Capacitagao (Prazo:1Odias corridos): Peallzagaode treinamento pratico
+e teérico com os usuarios das diversas secretaries do i\/lunicipio de Senador Pornpeu - CE. O
+treinamento deve abranger todos os méduios do sistema, incluindo a criacao de demandas,
+controle olecontratacoes, geracao de reiatérios, e monitoramento do PCA.
+6.2.Apos a conciusao das etapasanteriores, sera realizadaa entrega formal do sistema ao Municipio,
+com a devida documentacao técnica e treinamento completo. O l\/lunicipio tera um prazo de ate
+1O(dez) dias corridos para avaliar 0 funcionamento do sisterna e fornecer feedback, validando a
+conclusao da implantacao. .
+‘7. DO SUPORTE TECNICO E DA MANUTENQAO
+7,1.Durante o periodo contratual, a empresa contratada devera disponibilizar suporte técnico
+remoto para atendimento das diversas secretaries do Municipio de Senador Pompeu - CE. O
+suporte devera abranger: 1,1
+.+"
+<??=""“'
+aw»(.<:;--
+'€?
+' _=>.zs V‘ K/' QM". \ 8.,13
+ElreﬁeitmraIls*§uYi§.f.iPa3};€i&“5~E§kE1r§*E¥§'Eonttpeufﬁi “;_ _ ’ r.-v..vrm - I9 mo . __ >~__\__ era >'“:""T.‘ _¢:» D,-5 _.__ D-Dr. _. - ~>,'$>:. I //'
+A\
+/K
+>
+1
+l
+r
+.l.:=>‘~'
+~mz3~‘; ‘,§\\f_"R§5§\‘*?§°i§‘.f§§
+1, ~u
+‘E .."a= '““'“*~—--t.
+‘A
+- =.,..,,_ ~~-A............D,.
+“Y;
+J:.4 (IM
+.C)lla. 5}8‘‘5-"ii?
+4“:‘,2-‘
+, .»===- \..*<~. “”"*"
+Eastadsidle{Iaaaa
+Erefeitxzra aiaxticipai Ateﬁaaariers Eaimpett.
+a)Atendimento remoto via e-mall, chat ou telefone, disponlvel em horario comercial (das8h as17h,
+de segunda a sexta-feira), para resolucao de problemas tecnicos, duvidas operaclonais e
+orientacées gerals sobre o uso do sisterna.
+b) Prloridade no atendimento em caso do falhas crlticas ou interrupcao do sisterna, com prazo
+maxlmo de 4 (quatro) horas para resposta inicial e 24 (vinte e quatro) horas para resoiucao completa
+do prololenria.
+7.2.A rnanutencao do sistema incluira os seguintes sen/icos:
+a)Atuallzagoes regulares do sistema, incluindo melhorias de performance, correcao de bugs, novas
+funcionalidades, ajustes e adequacoes as novas normativas legals,em especial a Lei n° 14.133/2021.
+b) Atualizagoes oleseguranca, com impiernentacao de patches e correcoes de vuinerabiildades,
+conforme necessario para garantir a seguranca dos dados e a conformidade com as normas de
+protecao de informacées sensiveis.
+cl i\/lelhoriascontinuas com base no feedback do iviuniclpio, visando a otimizacao do sistema para
+atender meihor asdemandas das diversas secretarias.
+7.3.O Municipio podera solicitar ajustes adicionais ou personallzacées no slstema para atender
+novas necessidaclesou melhorar processos.A empresa contratada devera fornecer urn orcamento
+para as modiflcacoes solicltadas, due sera analisado e aprovado pelo i\/iuniclplo antes da execucao.
+A execucaodas modificacoesestaracondicionadaa verificacaode conformidadecom a Lei n°
+14.133/2021.
+7.4. A empresacontratadadeverafornecerrelatériosperiédicossobreo statusda manutencaodo
+sistema, lncluindo:
+a) Pelatérios de desempenho do sistema, com indlcadores de disponibilidade, tempo de resposta
+e nurnero de inclclentes resolvidos.
+b) Pelatorios sobre atualizacoes realizadas, melhorias implernentadas e conformidade com as
+novas exigéncias legals ou operacionais.
+7.5. O Municipio tera acesso a esses relatorios a duaiquer momento, permitincio o
+acompanhamento contlnuo da operacao e manutencao do slstema.
+8. DA EQUIPETECNICA
+8.1.Para a p'lenaexecucao dos sen/lcos de locacao do software especiallzado na elaboracao, gestao
+e publicacao do Plano de Contratacdes Anuais (PCA),o fornecedor devera dlsponibillzar uma
+eduipe técnica composta, no minimo, por O2(dois) profissionais quallficados na area de anaiise de
+sistemas e/ou tecnologia da informacao, com formacao de nivei superior ou técnico.
+8.2.A equlpe técnica devera incluir os seguintes proflssionais:
+8.2.1.Analista de Sistemas / Suporte Técnico (PesponsavelTécnlco 1)
+8.2.1.1.Quallficacao: Nivei superior ou técnico em Anaiise de Sisternas,Tecnologia da lnformagao ou
+areas correlates.
+8.2.11.1.Pesponsabilidades:
+a) Pealizar 0 suporte técnlco remoto, prestando auxilio continuo as secretarias do municlpio de
+Senador Pompeu no uso do software. .-
+io) Oarantir a configuragao e adeduacao do sistema para atender as especificacées técnicas
+exlgidas, como o planejamento e a automacao de processos do PCA.
+c) Pealizar o controle de acesso e a seguranca dos dados, conforme as cliretrizes deflnidas para
+criptografla, autenticacao e prevencao de acessosconcorrentes.
+d) Manter a lntegracao do slstema com o Portal Nacional de Contratacoes Pubiicas (PNCP),
+assegurando a conformidade com a leglslacao vigente.
+8.2.2.Desenvoivedor / Especlalistaem Customlzacao e lntegracao (PesponsavelTécnico 2)
+8.2.2.1.Ouallficacao: Nlvel superior ou técnico em Desenvolvirnento de Sistemas, Engenharia de
+8.2.2.2.Pesponsabllidades: ,
+Software, Tecnologia da lnformacao ou areasafins. 3%)
+~-a... ,
+Erazermra kiurzazlpal de Samaria: P@zaapeu;CE .. I; §- ~\$3€‘§§5? ’% \\==>
+mm'r\Q....".~“1c1::.l§,i\F\t"?k“l‘-\Q""!~._FE?119"£152;nan-..~.=. “ “red 2/.
+~=~..,...._,,,_
+1
+L»
+1
+*::~~:.<E ~ A“‘ ‘\\\*~“\&=>>\*>;~:r-'>~:*i>» -. > ‘~>ND > (Q1 .
+: : .
+iiretextura Mumcipal de Sextaﬁpr §~i‘ampeu;’LE
+,@
+Er5“)
+":3E3?Y6fl \
+Eataﬁadist;$88318
+Frefaimaa 8§"e.a%ci§;a§tie ﬁaaaiﬁar ?am§:e§:s
+a) Pealizar a personalizacao do software e ajustes tecnlcos especificos, conforme as soiicitacoes da
+administracao municipal, garantindo a conformldade com a _Lei n° 14.133/2021antes da
+implementacao.
+b) Desenvolver rotinas de seguranca e backup, incluindo controle de acesso,criptografla e audltoria
+de logs,assegurando a protecao das lnformacoes.
+cl ivionitorar o desempenho do banco de dados escalaveie apiicar rotinas de backup para preservar
+a integridade e recuperacao dos dados.
+d) Criar e adaptar relatorios e graficos customizaveis conforme as necessidades das secretarias,
+gerando indlcadores e painéis de monitoramento para analise do progresso e planejamento do
+PCA.
+8.3. A presence desses profissionais é impresclndivel para garantir a conformldade técnlca e
+operaclonal do software especializado. conslderando a complexldade e a exigéncia de
+personalizacao do sistema as necessidades do municipio de Senador Pompeu. A equlpe técnlca
+sera responsavei por assegurar a eficlencia e continuidade do processode elaboracao do PCA,com
+suporte continuo e capacidade de resoiucao do problemas em tempo habil, promovendo a
+conflabilidade, seguranca e cumprimento das diretrizes legals em vigor para as contratacdes
+publlcas.
+9. DA GARANTIA DE PROPOSTA(SEGURO-GARANTIA)
+9.1.Seraexiglda C-APANTIADE PPOPOSTA,como requisito de pré—habilitac;ao, no percentuai de 1%
+(um por cento) do valor total estimado da contratacao, nos termos do art. 58 da Lei n° 14.133/2021.
+9.2.A comprovacao do recoihimento deveré ser apresentada no momento da apresentacao da
+proposta de precosjuntamente com os docu rnentos de habllltacao.
+9.4.A garantla podera ser prestada, a escoiha do licltante, em qualquer das modalidades do §1°do
+art. 96 da Lei n° 14.133/2021,sendo preferenclal o SEGUPO—GAPANTlA,emltido por seguradora
+autorizada a funclonar no Pais pela SUSEP: _.
+a) seguro-garantla,
+b) caucao em dinheiro ou em titulos da divlda publica;
+cl flanca bancaria emitida por instituicao autorlzada pelo Banco Central do Brasil;
+d) titulo de capitalizacao custeado por pagamento unico, com resgate pelo valor total.
+9.5.O seguro—garantia, a fianca bancéria e o titulo de capitallzagao deverao ser ernitldos em favor
+do MUN|ClPlODESENADOPPOMPEU— CE,lnscritonoCNPJsobo n°CNPJ:07.728.-421/OOO1-82.
+9.6. Caso ofertada em dinheiro, a garantia devera ser atraves de deposito na Conta do Banco do
+Brasil, da Prefeitura i\/lunicipal ole Senador Pompeu/CE, Banco: OO1,Agencla n° 0239-9; Conta
+Corrente n"15.104-1;Favorecido: P M S P CONTAi\/lO\/li\/IENTO.CNP.1:O7.728.421/OO01-82.
+9.6.A garantla de\/era ter prazo devalldacle nao inferior ao da proposta, fixado em 60 (sessenta)dias
+corridos, prorrogando-se na mesrna medida em due prorrogada a validade da proposta.
+9.7. A ausencia da garantla, sua apresentacao em valor inferior ao exigido ou com validade
+insuficiente irnplicara a desclasslflcacao do licitante.
+9.8.A garantia sera devolvlda no prazo de1O (dez)dias uteis,contados da assinatura do contrato ou
+da data em due declarada fracassada a licitacao.
+9.9.Sera executado o valor integral da garantla na hipotese de recusa em assinar o contrato ou de
+nao apresentacao dos documentos exigldos para a contratacao, sem prejuizo das demais sancdes
+cabiveis.
+9.10.A reprovacao na prova de conceito por incompatlbilidade técnica da solucao, apurada em
+relatorlo fundamentado da Comlssao Técnica de Avaliacao, enseja a desclassiflcacao, mas nao a
+execucao da garantla, ressalvadas a recusa injustificada em submeter-se a avaliacao, o nao
+compareclmento a convocacao e a apresentacao de documentacao falsa.
+r > . 9- ._ . ~ 9, \, F‘ 2:11 .;.f:;;;;§.;:Ii_¢:";1:-ii::*‘= . I . “' ' ~*-I ~t.~.*¢ . 4 "
+»s§§;s:s;::::z::.;:a;_~**1 A 1 A. W‘ L353L-5\»l‘A
+~ rt ........._.,, "IW ...........D..M,,,_“MW u
+,,.,,§;. Z § --»-_a
+-t____.,,-a-sea-W-s._...»-.-_...,.-_¢.._,,,_._.
+\
+<”'":'$”**¢-<)€“"'”""V
+E’
+1
+1
+1
+;=.::.:i:.*§’:'
+<1“;{.3"‘%
+sfwr». -\,7,/§,.,,_¢, .. ...i.-.,_;,_*3’§‘_;_.g >';§‘:»»>’r>“»‘<»-.1.
+II:
+§,%»%@§r~§/ritraz
+.221;cf
+%N;?;§"'~>$;,,&§*‘*
+§»$‘iI8§;ﬂas Qeaxa
+Ereieitaaa ie§*aa.%.ei§a§sitterﬁeaatias ?§:mtpe"t.t
+10. DA PROVA DE CONCEITO
+10.1.Concluida a fase de lances e classiflcacao das propostas,o licitante provisoriamente classificado
+em primeiro lugar sera convocado para a realizacao de PPO\/A DE CONCEITO,na forma do §3° do
+art. 17da Lei n°14.133/2021,destlnadaa comprovar a aderencia da solucao ofertada asespecificacoes
+deste Termo de Peferencia.
+10.2.A prova de conceito sera reaiizada no prazo de O2 (doisi dias uteis, contados do primeiro dia
+utll subseduente a convocacao, sem hipotese de prorrogacao, sob pena de desclassificacao, em
+local,dia e horario definidos na convocacao.
+10.3.A apresentacao sera presenclal, nas instalacoes claContratante, e conslstira na clemonstracao
+pratica das funcionalidades do sistema.
+10.4. A prova sera acompanhada, examlnada e avaliada por Comissao Técnica de Avaliacao
+designada pela Administracao, due utilizara o questionario constante do item 10.7.
+10.5.Os demais licitantes poderao acompanhar a sessao na qualidade de observadores, mediante
+lndicacao de um unico representante, vedada qualquer interrupcao, facultado breve
+pronunciamento ao final da apresentacao.
+10.6. A prova de concelto sera considerada bem-sucedida se o sistema atender, de forma
+satisfatoria,_ano rninimo90%(noventaporcento)dosquesitosavaliados.
+10.7.Questionariode avaliacao:
+1.INTEGRAQAOCOM O PNCP
+1.1O sistema é capaz de enviar o PCA para o Portal Nacional de Contratacoes Publicas (PNCP)
+automaticamente?
+D Sim D Nao
+1.2O envio de dados ao PNCP é reaiizado sem erros e em conformldade com as exlgenclas do
+portal?
+D Sim D Nao
+1.3 O sistema mantém a sincronizacao constante com o PNCP para garantir a atuallzacao
+continua dos dados? .»
+D Sim D Nao
+1.4 O processo de integracao foi testado em diferentes cenarios e com dados de diferentes
+secretarias?
+D Sim D Nao
+2. FUNCIONALIDADE DO SISTEMA
+2.1O sistema perrnite a consolidacao das demandas de todas as secretarias no PCA de forma
+centraiizada?
+D Sim D Nao
+2.2 O sistema permite lmportar dados de contratacoes anteriores e recorrentes de forma
+eficiente?
+D Sim D Nao
+2.3O sistema tem ferramentas automatizadas para acompanhamento e atuallzacao do PCA?
+D Sim D Nao
+2.4 O sistema gera relatorios gerenciais detaihados e customizaveis?
+D Sim D Nao
+2.5.O sistema possui os catalogos CATMAT(materials) e CATSEP(servicos)integrados de forma
+nativa, disponibilizados como padrao para a seiecao dos itens do PCA?
+D Sim D Nao
+3. USABILEDADE E ACESSIBELIDADE
+3.1.A interface do sistema e clara, intuitiva e fécil de navegar para os usuarios? .
+D Sim D Nao “
+\
+1\1 i * x
+3.2.As fu ncionalidades sao acessiveisem poucos cliques, sem complexidade excessiva?
+mm
+A‘-'3 ‘*<.-~
+5-V’ 5:."l“‘ ‘ .4“ .1.2,E.i<,l yégqp _,.
+~.»--»-.~..,,;---».._,
+r<W\€
+f 2 i ‘s 5
+'1 A-IA . - . . » 1.5 =i‘\1‘%§'?2‘E§leItaraYtiutliaizxpalﬁe Sezaaﬁafis?'an1pe1;,,iCEv. . ==2=§z;-<=$z=::T\$»‘~;i..-zsss2§z=;>.§21ez>f:=:
+'-~»»--W
+1
+1
+.§;._ »;i; , _
+‘ .~ eh, C 5*.>;:.—,>.»'._>.*.\~.~~~ ~
+see;\;:\:1.~t~:1i\>:rQ
+x star Q
+| ........ .4..~...?.._;_____._-4-~44 44 .
+i
+pg 1,4,-1 A-.1-Ra F
+2 M . 5:5 A )/i>., ..1%.;.‘.¢'L;':=:s.;.:;%’>>.\t-2-Y='
+asct513:1it rt Di/l»s>\z,s. - f§§\K\=~‘ -1»"'\->*>-*:“‘"’<'*»» es?‘“Nit ‘““*~-~-:-_..._..., M
+Eetadedo Qeara
+Frseiiaitttsa §ria.§?s.%ei§a.§dia SaaadaszFompett
+D Sim D Nao
+3.3.O sistema é acessivelvia dispositlvos moveis (seapiicavei)?
+D Sim D Nao
+3.4.O treinamento oferecido é suficiente para capacitar os usuarlos sem dificuldades?
+D Sim D Nao
+4. SEGURANQAE CONTROLEDE ACESSO
+4.1O sistema permite a criacao de muitipias credenciais de acesso para diferentes secretarias?
+D Sim D Nao
+4.2 O controle de acessoé baseado em permissoes configuraveis por secretaria ou usuario?
+D Sim D Nao
+4.3.Os dados sao crlptografados durante 0 armazenamento e a transmissao7
+D Sim D Nao
+4.4. Existe um sistema de audltoria de logs due registre os acessos e modificacoes feitas no
+sistema?
+D Sim D N550
+5. DESEMPENHO E ESTABILIDADE
+5.10 sistema apresenta bom desempenho em ambientes de grande volume cledados e trafego
+de usuariossimultaneos?
+D Sim D Nao
+5.2Osistemafuncionade maneiraestavelduranteo usocontinuo e em horariosde plco?
+D Sim D Nao ~"
+5.3 O tempo de resposta do sistema é adequado (tempo de carregamento das paginas e
+resposta ao usuario)?
+D Sim D Nao
+6. BACKUP E RECUPERAQAODE DADOS
+6.1.O sistema lmplementa rotinas automaticas de backup?
+D Sim D Nao
+6.2.O sistema permite a recuperacao de dados de forma eﬁciente em caso de faihas?
+D Sim D Nao
+6.3.A politica de retencao de backups esta clara e é eficaz para prevenir a perda de dados?
+D Sim D Nao
+‘7.DOCUMENTAQAOESUPORTE
+7.1A documentacao técnica fornecida pelo fornecedor é clara e detalha todos os processos
+operacionais e de manutencao?
+D Sim D Nao
+7.2.O suporte técnico é oferecldo de forma eficiente e dentro dos prazos estipulaolos?
+D Sim D Nao
+7.3.O sistema oferece recursos de autoajuda, como tutorials ou FAQs?
+D Sim D Nao
+7.4. Fol apresentado Certlficado de Pegistro de Programa de Cornputador expedido pelo lNPi -
+instituto Nacional da Propriedade Industrial, em nome da licitante, referente ao sistema
+ofertado? .1
+D Sim D Nao
+7.5. O quesito 7.4 compoe a avaliacao de forma cumulativa, nao constituindo, isoiadamente
+considerado, requisito de habilitacao, dada a natureza facultativa do registro de programa de
+computador (Lei n° 9.609/1998,art. 2°,§3°).
+F8 » 8”» 48% \
+Dy‘ “’ $§l<>‘¥t§Z€TJ5\w§::>"i>»as ‘ vi? Q‘ 83$!
+trarelmratrmaiates‘-SeaaﬂmFamasufiii 1  ‘
+r~.Etzyéi
+“£88 ..“ti 
+r "M" C 4.»-5 V
+Prefeimra l."~>§umii:ipei'tie'Senad»o§"?ampeu.i€“E 1. PM‘ ..aerial:seass§s:ss:s%:1s§§:z;:z;<=1
+{n.fN§.§i:‘?v“ .»- .
+..,.,
+....
+~ ..
+Estededo {Tease
+§ra§e.i.t~r.1:r:*aii§an~%.r:i§a§ate EezaadmrEamgretz.
+7.6. A Comissao Tecnica apresentara relatorio tecnico com a conclusao final cle APPOVAQAO ou
+PEPPOVAQAO.Em caso de reprovacao, o relatorio indicara as especificacoes e os criterios objetivos
+nao atendidos.
+7.7.Peprovado o licitante, sera convocado o proximo classificado, sucessivamente, ate a apuracao
+de proposta due atenda a todos os requlsltos.
+11.DA FORMA E CRITERIOSDE SELEQAODO FORNECEDOR
+11.1.O fornecedor sera selecionado por melo da reallzacao de procedimento de licltacao, na
+modalldade pregao, sob a forma eletronica, com adocao do criterio de julgamento pelo l\/lenor
+Preco,por Lote.
+11.2.Parafins de habilitacao, devere o licitante comprovar osseguintes requisitos:
+Habilitagao iuridica
+11.3.Pessoafisica: cedula de identidade (PG)ou documento eduivalente due, por forca clelei,tenha
+validade para fins de identificacao em todo 0 territorio nacional;
+11.4.Empresario individual: inscricao no Pegistro Ptlblico de Empresas i\/lercantis,a cargo da Junta
+Comercial da respectiva sede;
+11.5.iviicroempreendedorindividual - iviEl: Certificado da Condicao de i\/licroempreencledor
+individual - CCMEI, cuja aceitacao ficara condicionada a verificacao da autenticidade no sitio
+https://wvvw.gov.br/empresas-e-negocios/pt-lor/empreendedor;
+11.6.Sociedade empresaria limitada — LTDAou socledade limitada unipessoal — SLU:inscricao do ato
+constitutivo,estatuto ou contrato socialno PegistroPublicode Ernpresasivlercantls,a cargo da
+Junta Cornercial da respectivasede, acompanhada de documento comprobatorlo de seus
+administradores;
+11.7.Sociedade ernpresaria estrangeira: portaria de autorizacao de funcionamento no Brasil,
+publicada no Diario Oflcial da Uniao e arquivada na Junta Comercial da unldade federativa onde se
+localizar a filial, agencia, sucursal ou estabelecimento, a qual sera considerada como sua sede,
+conforme lnstrucao Normativa DP.El/MEn° 77, de 18de marco de 2020.
+11.8.Sociedade simples: inscricao do ato constitutivo no Peglstro Civil de PessoasJuridicas do local
+de sua sede,acompanhada de documento comprobatorio de seus administradores;
+11.9.Filial,sucursal ou agéncia de socledade simples ou empresaria: inscricao do ato constitutivo da
+filial, sucursal ou agencia da socledade simples ou empresaria, respectivamente, no Pegistro Civil
+das PessoasJuridicas ou no Pegistro Piibllco de Empresas ivlercantis onde opera, com averbacao
+no Pegistro onde tem sede a matriz "
+11.10.Sociedade cooperativa: ata de fundacao e estatuto social, com a ata da assembleia due 0
+aprovou, devidamente arqulvado na Junta Comercial ou inscrito no Pegistro Civil das Pessoas
+Juridicas cla respectiva sede, além do registro de due trata o art. 107 da Lei n° 5.764, de 16 de
+dezembro 1971.
+11.11.Os documentos apresentados cleverao estar acompanhados de todas as alteracoes ou da
+consolidacao respectiva.
+l-labiiitagao Fiscal, Social e Trabalhista
+11.12.Prova de lnscrlcao no Caclastro Nacional de PessoasJuridicas (CNPJ) ou no Cadastro de
+PessoasEisicas(CPF),conforme o caso;
+11.13.Prova cle regularidade fiscal perante a Fazenda Nacional, mediante apresentacao de certidao
+expedida conjuntamente pela Secretaria da Pecelta Federal do Brasll (PFB) e pela Procuradoria—
+Geral da EazenclaNacional (POFN),referente a todos os creditos tributarios federais e a Divida Ativa
+claUniao (DAU)por elas administrados, inclusive adueles relativos a Seguridade Social,nos termos
+da Portaria'Conjunta n° 1.751,de 02 de outubro de 2014,do Secretario da Peceita Federal do Brasil e
+da Procuradora-Geral da Fazenda Nacional.
+11.14.Prova de regularidade com o Eunclo de Garantia do Tempo de Servico (POTS);
+11.15.Prova de inexistencla de debitos inadimplidos perante a Justica do Trabalho, mediante a
+apresentacao cle certidao negativa ou positiva com efeito de negativa, nos termos do Titulo Vll~A
+da Consolldacao das Leisdo Trabalho, aprovada pelo Decreto»Lein° 5.452,de 1°de maio de 1943;
+ii
+2; 1 ~. . , i.,, ﬁr. .. \s‘$‘> .. .. . . ‘ .
+'1§ rt “’ “J”f gitg’».§*R1.iI;:§:;>:73 ' E " * ~A,at /Q:~;~s~:~z~:»:~:»:-i-"1:* ~» 1
+g ~.
+@' °' I WM¢W‘"""“"““'“-~-.....,___
+re ~
+it ti‘ Q‘J A‘PCAm*~~-»~~-’
+3Pt.
+“\;‘::’Drt"),3
+ill  . /A
+ti’,
+»: ::@=;5*>I‘Ai*‘
+zie‘I>li?’iEf££\3Z~§‘*’-*9‘353~*\@~21Z1Z\E~3:€~E~?4§%*/
+A i . 2
+‘ii,’ \, '
+< , .
+. . . . ... -Ezreieltara Mun1mp&}-§E‘1S~Eﬂﬂt’i§l§§'Pompeu;LE *4» E-~ - .4 ~ A .-i,»~~»~.-.-.,- _; _ _':} _ ‘ rt‘? ‘ /»‘
+-WM.
+"‘.r"" .
+Estradado Qeaaa
+Frrefaiitrsira?t§§a.§s.§.i:i§:a§tie ﬁenadazr i?*o1s.t;ae“e
+11.16.Prova cle inscricao no cadastro de contribuintes Estadual/ivlunicipal/Distrltal relativo ao
+domicilio ou sede do fornecedor, pertinente ao seu ramo de atlviolade e compativel com o obieto
+contratual;
+11.17.Prova_deregularldade com a FazenclaEstadual/Municipal/DistritaI do domicilio ou sede do
+fornecedor, relativa a atividade em cujo exercicio contrata ou concorre;
+11.18.Caso o fornecedor seja considerado isento dos tributos estaduais/municipais ou dlstritais
+relacionados ao objeto coritratual, devera comprovar tal condicao mediante a apresentacao de
+declaracao da Fazenda respectiva do seu domicilio ou sede,ou outra equivalente, na forma da lei.
+11.19.O licitante enquadrado como mlcroempreendedor individual que pretenda auferir os
+beneficios do tratamento diferenciado previstos na Lei Complementar n° 123,de 2006, estara
+dlspensado da prova cleinscricao nos cadastros de contribuintes estadual e municipal.
+Qualificacao Econémico-Financeira
+11.20.Certidao negativa de faiencia expeclida pelo distribuidor da sede do licitante (inciso ll do art.
+69 da Lei n° 14.133,de 2021),na hipétese de o documento nao conter expressamente o prazo de
+validade o documento sera consideradovalido pelo prazo de 30 (trinta) dias,a partir cladata de sua
+emlssao.
+11.21.lndicesde l_iquldeZC3eral(L6),SolvenciaCeral(S6)e LiquidezCorrente(LC),superioresa1(um),
+comprovados mediante a apresentacao pelo licitante de balanco patrimonial, demonstracao de
+resultadode exercicioe demaisdemonstracoescontabeisdos2 (dois)Oltirnosexerciciossociaise
+obtidospelaaplicacaodasseguintesformulas:
+l- LiquldezGeral(LG)=(AtivoCirculante+Peailzavela LongoPrazo)
+(PassivoCirculante + PassivoNao Circulante);
+ii ~Solvencia Geral (S0) = (Ativo Total) -1-(PassivoCirculante +Passivonao Circulante); e
+ill ~Llduidez Corrente (LC)= (Ativo Circulante)
+(PassivoCirculante).
+11.22.As empresas criadas no exercicio flnancelro da licitacao deverao atender a todas asexigencies
+da habilitacao e poderao substituir os demonstrativos contabeis pelo balanco de abertura (§1°do
+art. 65 claLei n° 14.133,de 2021).
+11.23.O balanco patrimonial, demonstracao de resultado de exercicio e demais demonstracoes
+contabeis limitar~se—ao ao Ultimo exercicio no caso de a pessoajuridica ter sido constituida ha
+menos de 2 (dois) anos (§6° do art. 69 da Lei n°14.133,de 2021).
+11.231.No caso de fornecimento de bens para pronta entrega, nao sera exigida da microempresa ou
+da empresa de pequeno porte a apresentacao de balanco patrimonial do ultimo exercicio social
+11.24.O atendimento dos indices economicos previstos neste item clevera ser atestado mediante
+declaracao assinada por profissional habilitado da area contabil, apresentada pelo licitante.
+11.25.jlUSTlElCATlVADA QUAl..lFlCACAOECOi\lOivllCO-Fli\lANCElPA:Considerando a contratacao
+torna»se imprescindivel realizar anaiise quanto a saude financeira dapretensa contratada, de modo
+a evitar contratacao com empresa incapaz cle executar a avenca durante toda vigencia, com
+consequente prejuizo quanto a obtencao do objeto contratado ou descumprimento, pela
+contratada, das obrigacoes previstas em legislacao especifica e no contrato. Portanto, faz-se
+necessaria a exigencia de qualificacao econémico-financeira pela necessidade de aferir a satiide
+financeira da CONTPATADApara cumprir com todas as obrigacoes exigidas durante o periodo de
+execucao contratual.
+Qualificagao Técnica
+11.26.Apresentacao de no minimo 01 (um) atestado de capacidade tecnica fornecido por pessoa
+juridica de dire-lto pClbilCOou privado com identificacao do assinante, comprovando que a
+LlClTAl\lTEprestou ou esteja prestando os servicos compativeis com o objeto deste termo de
+referencia. A1 ,L
+£12’ m
+i~~\i...lr{is ; fni-it ’" ‘A1 ,
+2~==*=r... =~_-~.- - L ‘ , . ‘ -
+““"‘"“?""**~»~4..s.2”..‘f_i~_,,_,___
+-.8, »»»\I .. i
+414$
+W aw ms: \§¢>&—
+. , Q/.\..,_.,.~.\~.~.\».»~1-‘1.\*i*‘~~;~¢~.>».~.:.:;\:~.-..~.-
+.1.\<;;;.<.< _.. ~ Y’ 6-‘H§r_‘Z.
+_.<>.:;§:Yi5:Ya{;$.l11§.iI‘ , . ~ "er>2 xi .“.. . .. .?
+%%
+61J’.»~.U2 Ia».--\'54‘;f"!V,:“““%
+.V .....,..,..\~..~_.._,..».__
+;- ._- . >.__.L; _ 13
+Q“
+A ‘~ rA <_....,_% lMMMMM.a............
+K ﬁataﬁa ﬁe Qaaxa
+§*1*e¥ei<m::aE%*§m‘ri.r:i§a§tie Senaxims?am§§a§1:.
+1126.1.Podera, facultatlvamente, vir acompanhaclo junto ao atestado cle capacidacle técnica
+lnstrumento cle nota ﬁscal/contrato de prestagao ole servigo respectivos ao qual o atestado faz
+vinculacao.
+11.27.A proponente devera cornprovar na fase cle habilitacao, que clispoe ou que olispora,até a
+assinatura clo contrato, cle estrutura operacional composta por, no nninirno: O2(dois) proﬁssionais
+responsaveis técnicos com nlvel superior ou técnico em Analise cle Sistemas e/ou Tecnologia ola
+lnforrnacao.
+11.28.Entencle-se,corno pertencente ao quad ro permanente claproponente:
+a) Parasocio, mediante a apresentagao do ato constitutivo, estatuto, contrato social consoliclado ou
+contrato social e todos os aclitivos;
+‘o)Para cliretor, mediante a apresentagao da ata cleeleigao e posseclaatual diretorla;
+c) Empregaclo — copia autenticacla claﬁcha ou livro cle registro cleempregados registrada na DRT
+ou ainda, cépia claCarteira cleTrabalho e PrevlclenciaSocial.
+d) PrestaclorcleService——A comprovagao aluclida tarnbérn pocleréser feita atraves clecontrato cle
+iorestacaocleservico celebraclo de acordo com a legislacao civil comum.
+e) Profissional a ser contratado — mediante declaracao cle contratagao futura, acompanhada cla
+anuéncia expressa do profissional indicado, ern observancia a jurisprudéncia consolidada do
+Tribunal de Contas claUniao, que veda a exigéncia clevinculo prévio como condicao de habilitacao.
+11.29.A empresa llcitante devera apresentar cleclaragaoconstando indicacao do pessoaltécnico, das
+instalacoes e do aparelharnento aolequadose disponiveis para a realizacao do objeto clalicitacao.
+11.30.O licitante devera juntar declaracao expressaassinaclapelos proﬁssionais técnicos indicaclos
+pela proponente, informando que os rnesmos concordam com a inclusao cle seus nomes na
+participacao perrnanente dos services na conclicao cle profissionals responsavelstecnicos.
+11.31.Evedada a participagao cle proﬁssional como responsavel tecnico cle rnais cleuma licitante.
+12.DA GARANTIA CONTRATUAL
+12.1.Sera exigicla garantia cle execucao contratual corresponclente a 5% (cinco por cento) do valor
+inicial do contrato, nos terrnos dos arts. 96 a 102cla Lei Federal n° 14.133/2021,a ser prestada pelo
+contratado no prazo de ate 10 (dez)dias uteis, contados claassinatura do contrato, prorrogavel por
+igual perioclo mecliantejustiﬁcativa aceita pela Aclrninistracao.
+12.2.A exigéncia cle garantia justii‘ica—se pela natureza continuacla e essencial do sen/i<;o— o
+controle de frequéncia dos serviclores nao pocle sofrer clescontinuidade —pelo regime de locacao
+cle equipamentos instalaclos em 88 (oitenta e oito) unidades aclministrativas, pelo tratarnento cle
+claclos pessoais sensiveis (biometria facial) e pelos riscos e prejuizos potenciais clecorrentes cle
+inexecugao, retiraola prematura dos equipa rnentos ou indisponibiliclade prolongada do sistema.
+12.3.Cabera ao contrataclo optar por uma das seguintes moolalicladesolegarantla, nos terrnos do §
+1°do art. 96 cla Lei Federal n° 14.133/2021:(i) caucao ern dinheiro ou em titulos cladivicla pixblica; (ii)
+segurogarantia; (iii) ﬁance bancaria ernitiola por banco ou instituicao financeira cleviclamente
+autorizada a operar no Pais pelo Banco Central clo Brasil;ou (iv)titulo clecapitalizacao custeado por
+pagamento unico, com resgate pelo valor total.
+12.4.Na hipotese cle opgao pelo seguro-garantia: a) a apélice devera ser ernitida por seguraclora
+autorizada a operar pela SUSEP~Superintencléncia de Seguros Privados,ﬁgurando o l\/lunicipio cle
+Senaclor Pompeu ~ CE como segurado; b) o prazo cle vigéncia da apélice devera ser igual ou
+superior ao prazo de vigencia do contrato, acompanhando eventuais prorrogagoes e alteracoes
+contratuais, mediante enclosso; c) a apolice nao poclera conter cléusula de cancelamento por
+inaclimplernento do tomaclor quanto ao pagamento do premio, permanecendo a seguradora
+responsavel perante a Aolnninistragao;cl) a apélice devera prever, expressamente, coloertura para
+multas contratuais e inclenizagoes cl-eviclasa Aclministracao.
+12.5.A garantla, em qualquer modalldade, respondera pelo ﬁel cumprimento das obrigagoes
+assurniclas,abrangendo: a) prejuizos aclvindos do nao cumprimento total ou parcial do objeto; b)
+prejuizos cliretos causados a Aclministragao ou a terceiros clecorrentes de culpa ou clolo do
+5%» Q AF’
+I -;“> 1;
+()
+l\,.-E4“.11"i-r‘3?“)
+(7Em
+MPrefertura Mum=:1pa1'§eS-enaﬁmrﬁanapeufﬁﬁ ir '7rm rnw __ R .__ _;n , __ r_ _"__._ ._»::<';§ A-..~ i-{B '...7~ mmWW:%m?§§:‘VViki 6}’ J? ll ‘
+Q1
+‘Q»
+*<"<*"'/ 4 .
+’“' " :i..
+>1“
+~>.~=\>.>>:»:~¢;:—
+01 "L‘,1i Q.‘ L‘
+rj:>
+Q?
+kg '.~q.w"“
+ﬁstaﬁo éo Qaaréi "
+Frafaitzara ?i§¢r.§a.§a":i;;2sai§lie ﬁaaiaéaa ?ompe&s.
+contratado durante a execucao; c) multas moratérias e punitivas aplicadas ao contratado; e d)
+obrigagoes trabalhistas e previdenciarias de qualquer natureza nao adimplidas pelo contratado,
+quanolo coulaer.
+12.6.Em caso cle acréscimo do valor contratual, prorrogagao de vigencia ou execugao parcial da
+garantla, 0 contratado devera complementé—la ou reforga-la, no prazo de ate 10 (dezl dias uteis, de
+modo a restaloelecero percentual estabelecido no item 23.1.
+12.7.A garantia sera Iiloeraolaou restituida apos o cumprimento integral das obrigacoes contratuais
+e o recebimento deﬁnitivo do objeto, incluida a entrega dos dados a Admlnistracao e a retirada dos
+eduipamentos, e,quando prestada em dinheiro, sera atualizada monetariamente.
+12.8.A nao prestacao da garantia no prazo estabelecido caracterizara descumprimento contratual,
+sujeitando o contratado as sancoes previstas na Lei Federal n° 14.133/2021,no edital e no contrato,
+sem prejuizo da possibilidade de extincao contratual.
+12.9.As condicoes relativas a garantia contratual previstas nesta secao deverao ser reproduzidas no
+edital e na minuta do contrato, a exernplo do que ocorre com a Prova de Conceito e com a
+Qualiﬁcacao Técnica.
+Das declaragﬁes
+12.10.A proponente devera apresentar as seguintes declaracoes:
+a)Declaracaodeque,em cumprimento aoestabelecidonaLein°9.854,de27/10/1999,publicadano
+DOU de 28/10/1999,e ao inciso XXXlll,do artigo 70, da Constituicéo Federal,nao emprega menores
+ole 18 (dezoito) anos em trabalho noturno, perigoso ou insalulore, nem emprega menores de 16
+(dezesseis)anosem trabalhoalgurn,salvonacondigaodeaprendiz,a partir de14(quatorze)anos;
+b) Que nao possui, em sua cadeia produtiva, empregados executando trabalho degradante ou
+forcado,observandoo dispostonosincisosIll e |\/ do art.1°e no incisoIIIdo art.5°da Constituicao
+Federal;
+c) Que cumpre as exigéncias de reserva de cargos para pessoacom deficiéncia e para reabilitado
+cla Previdencia Social,previstas no art. 93 da Lei 8.213/1991.
+d) Declaracao de conhecimento oletodos os parametros e elementos da descriminagao do produto
+a ser ofertado e que sua proposta atende integralmente aos requisitos constantes no edital;
+e) Declaracao expressade integral concordancia com os termos do edital e seus anexos;
+f) Declaracao, sob as penalidades cabiveis, de inexisténcia de fato superveniente impeditivo da
+nabilitacao.
+: 
+we ,, M {Le$.
+ﬁstsrrwraiiiiumﬁaalﬁeEwaﬁvrQamaewﬁi»-~ --.1 a ' .-.7 ,- . . 6 v .1-4»--wn.~._ .=.-2 A A an _ _ W...“ I., _,__. ~S5? N _ M
+.._,.,\;,A‘ 3 ,~._ P)'~a(.1...2%;L;;;; Mk
+aar..ia.a:c,<=. “'
+2’(Q
+‘\.. e..-$2
+F
+w as \*\ . A .iire“ . -.
+W
+‘Y9 \ ~\~ vi ,, Y-\ .1-~7 » »; .
+Wg~< \ . ' \ :l;..=»;=; *. k
+U , 5"" 4.
+tr ... A. ~ii~Wi rs? =»it 3 . -~-~-....... /09- ‘if ~~~~~~~“_"‘<->~<A .. ' ~--~~.-.........g‘ 1-; ‘“--
+i. » ¢ . _
+' - ‘ T _*'”“““~—-ma?/\e "‘¥‘.\. <. ”““"""'-----..»~'=*§"3{’\§ M“'~“re
+Estaﬁo éo Qearﬁl t Pk ik
+Fiaeileatzxxranienisexgrﬁ ﬁe ﬁeaariee §empet§.z.
+ANEXO l.l
+ESTUDOTECNICOPRELiMiNARPROCESSOADlVliNlSTRATlVON°00002.20260804i0001-08
+1.DADESCRIQAODANECESSlDADEDACONTRATAQAO
+A AdministracaoPublica Municipalcle Senador Pompeu,no Estado do Ceara, tem a
+responsabilidadedepianejare executarassuascontratagéescleformaeﬁciente,transparentee
+conformeas diretrizesda Lei n° 14.133/2021,queestabeieceas normasgeraisde licitacaoe
+contratosaciministrativos.Nessesenticlo,o PlanodeContratacéoAnual(PCA)é umaferramenta
+essencialparao planejamentodasaquisicoese contratacéesreaiizadasnoanosubsequente,e
+suaelaboragao,gestaoe pubiicacaorequeremsoiucéestecnoiégicasaclequadasparagarantir
+que o processo seja reaiizado de maneira eficiente, sem falhas e dentro dos prazos
+estabelecidos.
+A locagéode softwareespecializaciopara a elaboracao,gestaoe publicacaodo Planode
+ContratacaoAnual(PCA)justifica-sepelanecessidadedeobservanciaasdisposigoesdaLein°
+14.133/2021,que instituiuo novoregimejuridicodas licitacoese contratosadministrativosno
+ambitodaAdministracéoPublica.
+O PCAconstituiinstrumentoindispensévelaoplanejamentogovernamental,a transparénciae a
+eiiciénciaadministrative,porquantoconsolida,de formasistematizada,todasas coniratacoes
+previstas para 0 exercicio financeira subsequente. Trata—se cle mecanismo obrigatério que
+asseguraa compatibilidadedas aquisigoescom o planejamentoestratégicoinstitucional,
+promovendoadequadaexecucéoorcamentariae observanciaaosprincipiosconstitucionaisda
+legalidade,eficiéncia,publicidadee transparéncia,pilaresda boa governancepublica.
+Nostermosciareferidalegislacao,osorgaose enticlaclespubiicasdevemdisponibilizar0 Plano
+oleContratacaoAnualde maneiraclara,objetivae acessivela socledade,contemplandoa
+descricaodosobjetosa seremcontratados,as respectivasjustificativas,estimativasclevalores
+e fontes de recursos.O descumprimentoclessaexigenciapode acarretarirreguiariclades
+procedimentais, fragilizar a validade das contratagoes e comprometer a transparéncia
+administrative. -
+Cumpredestacarque,conformea Lei n° 1.809/2025,cle19 de novembrode 2025,houvea
+reestruturacaoadministrativedo MunicipiodeSenaclorPompeu— CE,coma criacéoclenovas
+Secretariese a redefinigaoclecompetenciesinstitucionais,passandoa estruturaadministrative
+a contarcom10(dez)unidadesrequisitantesdestacontratacao.As referidasunidades,parao
+regular desempenho de suas atribuicoes insiitucionais, necessitam dispor de ferramenta
+tecnologicaadequadaque possibiiitea elaboracao,0 acompanhamentoe a publicacaode seus
+respectivosPianoscleContratacaoAnual,deformaintegradae padronizada.
+Nessecontexto,a contratacaoolesistemaespecializadona modalldadeSAAS(Soﬁwareas a
+Service)reveia-semedidatecnicarnenteadequadae administrativamentevantajosa,pols
+proporcionaao l\/lunicipioacessoa plataformatecnologicasegura,atualizadae compativelcom
+as exigénciasnormativasvigentes.A solucaoviabiliza maior controle,padronizagéocl
+®<‘. .% QM
+1"” t
+tram“iii“mPai§‘@mPs“*‘1E--   - r“
+aﬁi-'-=9» ,sea§.\~...\W,
+an»
+" '
+A _” °&\“=\.~:».:-::.:*..:~*:~;_>’ * ' .. =7*‘ “F it »ca: r
+A - sis _ 5*i~"§*“@¢5*“~\W
+'~.(.\ , ,
+Tt>..6‘;r‘\r; . ..¢=,g_i
+5E:4,
+.,,.._,.. , §~%\3\\uis $7, M-_..<sm..W.,,,,,_AW__MNM__W_MM_
+s isisrL ”"’\" \*““““*~--~~ ~»~.~...,__,,_‘_Nw
+ﬁstaae as ﬁssra
+ﬁaefeitxzsa iiisartieiprsi {EaSseearierri?e2ss§:e"e.
+informacées,integragaoentresecretarias— inclusiveasrecém-criadas—- e racionalizagaodos
+fluxosinternosrelacionadosao pianejamentodas contratacées.
+Ademais,a adocaodesolucaoemnuvemimplicareducaoclecustoscominfraestruturaprépria
+cletecnologiada informacao,clispensainvestimentosem manutencaoclesen/idoreslocalse
+garanteatualizacéescontinuesconformeaiteracéeslegisiativase regulamentares,alémde
+possibiiitaracessoremotoe acompanhamentoemtemporealciasdemandasadministrativas.
+A ampiiacaoda estruturaorganizacionaiimpos aumentosignificativona demandapor
+planejamento,coordenacaoe controledasfuturascontratacéespublicas,tornandoainclamais
+imprescindivela aciocaooleferramentatecnolégicacapazcleintegrar,organizare consoliclaras
+informacﬁesprovenientesdas10(dez)unidadesadministrativasrequisitantes.
+Dessaforma,a locacaodosistemaconfiguremedidaestrategicae necessariaparaasseguraro
+cumprimentointegralda Lein° 14.133/2021,atendera novaestruturaorganizacionalinstituioia
+por Decreto Municipal, fortalecer os mecanismos de governance ptiblica, aprimorar 0
+planejamentodas contratacoese garantirmaiortransparénciae eficiénciana aplicacaodos
+recursospublicos.
+2.DASAREASREQUISITANTES
+2.1. Sao areasrequisitantese beneficiariasda presentecontratacaoas 10 (dez)Secretarias
+Municipaisabaixorelacionaclas:
+1.Secretariade Financas,Administracaoe Gestao
+2. Secretariado Trabaihoe AssisténciaSocial
+3.SecretariadeAgriculturaRecursosHidricose Pesca
+4. Secretariadelnfraestrutura
+5. Secretariade Educacao
+6. SecretariacleSatide
+7.Secretariado DesenvolvimentoEconémico
+8.Secretariadoll/ieioAmbiente
+9.SecretariacleCultura,Diversidadee Turismo
+10.SecretariacleEsportee Juventude
+3. DADESCRKJAODOSREQLHSITOSDACONTRATAQAO
+Estasecaotemcomopropésitoestabelecere clefinirosrequisitesnecessariese suficientespara
+a escolhacla Solucaode Locacaocle softwareespecializadopara eiaboragao,gestaoe
+publicacaodo Pianode ContratagaoAnual(PCA)namodalldadeSaaS.Taisrequisitesdevem
+observaras normasde sustentabiliciacie,bem comorespeitarregulamentacéesespeciﬁcas,
+garantindopadroes minimos de quaiidadee desempenho.Este planejamentovisa atender as
+e:<igéncias_previstasna Lei 14.133/2021,garantindoum processoeficientee seguro, alinhado
+comosprincipioscleeconomicidaciee transparéncia.
+RequisitosGerais:
+O softwaredeveserumasolucaonamodalidadeSaaS(Softwareas a Service),dispensancioa
+necessidadeclelnstalacaolocal.
+Deveserumapiataformaweb-based,acessivelpormeiodenavegadorescompativeis.
+was%
+s
+Q
+I
+nr
+ \
+.1
+.... A . . . .a .F:re3e1"ts1;raMur1s>r:s~1*de.Senadm*Pam auiiii 1 "
+{INF} 21.9o§'.fr1S.aa1~§@oo’1~§s— CG? I19Y€"iﬁ.rx';n.:19ih-Q
+\
+r ~
+_. .. . . .. . ,4 6aeaermra Mumazpei ée'@arﬁor Pemg.=eu,,r£B. q ‘
+»_.Q -_*;_=§, \ . D 1-.,1\.. i_._,Lg .
+ii*22!?:1:%1§Z§§§‘Y<*§*‘*‘*“ i i’ § l Z::>l 5"-1,15%;§\/\if I- s(9 <~..D*=-
+I1 {Q}lie
+-===-1*"-." =:. . ~ . .
+: sir wasrt" ‘ ' '51.‘),
+sass asass
+§r;*e§ei¥.*§r.ss.aasxtieipﬁ tie ﬁeaaéerr iiemgaest
+O sistemasievepossuirum bancode dadosescalavelpara suportaro crescimentodas
+informacéesgerenciadas.
+Deve permitira Personalizacaoe a Solicitagaode ajustespara atenderas necessidades
+especiﬁcasdomunicipio,desdequeemconformidadecoma Lei14.133/2021.
+Requisitos,i_egais:
+integracaopreviae comprovadacom 0 PortalNacionalcle ContratagoesPubiicas(PNCP),
+assegurandoconformldadecompaciréesnacionais.
+O sistemadeveraproporcionarcontrolede acessoe loginscriptografados,garantindoseguranca
+juridicae protecaoaosdadosdaadministracao.
+RequisitosdeSustentabiliclade:
+Faciiitara redugaodousoclepapelcoma digitaiizacaodosprocessosadministrativos.
+irnpiementacaoderotinasdebackupsregularesemedidasclesegurancarobustasparaprevenir
+perdaciedados.
+RequisitosclaContratacao: '1
+Planejamentodo PCA:Devereunire organizardemandasclecadasecretariaem um piano
+consolidado,permitindocontroleclerequisicéese priorizacées.
+AutomagaocleProcesses:Possibiiitara importagaode dadosolecontratagoesanteriorespara
+facilitarnovosprocessos.
+Paine!de Monitoramento:Disponibilizarindlcadorese relatériosgerenciaisparavisualizacao
+claradasetapasdecontratacao.
+RelatériosCustomizaveis:Possibiiicladeclegerarrelatoriosparaanalisededados,pianejamento
+e execucaodascontratacées.
+Os requisitesespecificadossao necessariesa contratagaoclasolugaotecnologicarequericla,
+atendendo a necessidade de modemizacao dos processos das diversas Secretaries do
+Municipiode SenadorPompeu-CE.A observanciarigorosaa estesrequisitosgarantirauma
+licitacaoiusta, competitivee alinhaciaas me-inorespraticase normasvigentes,sem impor
+limitacéesincievidasa competicaoentreosfornecedoresinteressados.
+RequisitosCompiementares:
+k)CataiogoCATMAT/CATSER:O sistemadeveradisponibilizar,deformanativae comopadrao
+paraa selecaodositens,os catalogosCATMAT(Catalogode Materials)e CATSER(Catalogo
+deServices),combuscaporcocligoe porciescricao,vincuiancloobrigatoriamentecadaitemdo
+Pianode ContratacéesAnuala um codigoclecatalogoe transmitindoessaclassificacaoao
+PNCP.A atualizagaodos cataiogoscorrera integralmentepor conta cla contratada,sem
+necessidadedecargamanualpeloMunicipio.
+4. DOLEVANTAMENTODEMERCADO
+Esta secaoapresentauma analisedetalhadaciassolucéesdisponiveisno mercadoparaa
+locacaocle softwareespeciaiizadopara elaboracao,gestao e pubiicacaodo Piano de
+ContratacaoAnual(PCA)emmodaiidadeSaaS,alémdeavaliara meihoropcaoparaatenderas
+\ e/-. """""""" Vlwxn>4! r ‘ , ~ "'--
+:.~.-:..~;:... .§$§- \ ' iv fit, ‘\*—-\ »
+_ ~»- ,_MM__
+2:, ,. “Mmewas we
+I
+necessidadesda PrefeituraMunicipalde SenadorPompeu-CE.
+ ii.s ",
+rs as» emsst“
+W-‘awn
+~-o.¢§:.>>~<-\
+W
+U1‘:57’£1‘5"“.
+‘
+F7”!
+\/\\e\/\5r'
+t.€i»‘~.,r,;§§,
+1" \,, 5
+aaaa.._ - - ..LM .
+- ??I’i_§E5_i,;'-;$»;;;:)._,L.. W,....,._ §_.s.._.,___ ~
+ﬁsteée etaQeesa
+§‘t?e¥e§etteeiértaeitzeigrafiits aeeerier ?oespe"t1
+ContretagaoDiretacomo Fornecedor:ConsistenaaquisicaociiretedoservicocleSaeSdeuma
+empresaespecializede,0 que gerentemaiorcontrolesobreas funcionelidadese suportetécnico
+especifico.Essaopcaopermiteacessodiretoaofornecedorparenegociacéese custornizacées
+necessaries,fecilitendoe eclaptacaoclaferrementeaosrequisitesdomunicipio.
+Contratacaoatrevesde Terceirizacao:Nessemodelo,umterceirogerencia0 relacionemento
+como fornecedordosoftware,frequentementeincluindoe operecaoe manutencaodosistema.
+Tal aborciegempoclereoluzir0 envolvimentoadministrativeclireto,porém pode limiter e
+flexibilidadeem adapter rapidamentefuncionelidedesespecificas.
+FormesAlternativesde Contretacao:lnclui mocieloscomo consércioscle prefeituraspara
+negocierconcliceesventajosescoletivamente,ou perceriascomagenciesestecluaise federais
+quepossemofertersolugeescompartilhades.
+Apos aveliecaodas alternatives,conclui-seque a contretacaodire-tajunto eo fornecedorde
+solucao,semintennediacaode terceiros,é 0 modelomaisadequadoparaestanecessidade
+especificeda AciministracaoMunicipalde SeneclorPompeu-CE,a ser formelizademediante
+proceclimentolicitetoriona modalldadePREGAOELE1'RONlCO.Estemodeiogarantemaior
+adequacaodo softwareas demandaspeculiaresdo municipio,elemde possibiliterumsuporte
+técnicomaisagile personelizado,alinhendoa praticeasexigenciesda Lein°14.133/2021.
+5. DADESCRIQAODASOLUQAOCOMOUMTODO ~
+A presentesolucaovisee contratacaodeumsoftwareespecieiizedoparaelaborecao,gestaoe
+publicacaodoPlanodeContretecaoAnual(PCA)para0exerciciode2027,namodalldadeSaeS
+(Softwareas e Service), com suporte técnico remoto, destinadoa diversas unidedes
+aclministrativesdo MunicipiocleSenadorPompeu»CE.O softwaredeveatenderaosrequisites
+previamentedefinidos,essegurancioalinhementocomo interessepiliblicoe o cumprimentodas
+normetivasclaLei14.133/2021.
+A escolhada solucaoSaeSse fundementene necessidadeolemodernizecaodos processos
+eclministrativos,buscendoeficiéncie,trensperenciae economiciclede.A modeliciadeSaeS
+permiteacessomultiplataforma,sem a necessidadecle instalecaolocal, 0 que facilita a
+lmplementacaoe o uso por diversassecretaries,garantindoum acessoseguroe controledo.
+Alem ciisso, o software oferecera funcionaliclaclesespecifices, como plenejarnentodo PCA,
+automecaocleprocessos,integragaopréviecom0 PNCP,peinéisolemonitoramento,reletorios
+customizaveise segurangecledados,todasessenciaispare a gestaoeficazdo PCA.Teis
+ceracteristicasforam minuciosernenteavaliadese demonstremque a solucao esta em
+conformidadecom os principiosdo plenejamentoe da eficiencieprevistosna legislecaovigente.
+Combasenolevantamentodemercadoreaiizado,a solucaopropostaé e maisedequeda,nao
+epenaspor forneceras funcionalicieciesexigidas,mestambémpor gerentirsuportetécnico
+especializado,o que minimizeriscosde operacaoe promovea resolucaoagil clequaisquer
+problemastecnicos,potencielizancioo beneficioeconémicosocielesperadocoma contrataceo.
+6. DAESTiMATlVADASQUANTEDADESE DOSVALORESA SEREMCONTRATADOS
+.’f..l~§ase
+a
+~ ~ ’ ““~ _ . . . . , ' ' ' . r . V.-mtrtqrtve-s. §. sw\w= <”' 1
+Fratelmre Mummpel as Sessaﬁor,§iomP€'rI.fCE~ »H_ __“ _ ____ . Y M H.'_H_7 I‘ I V “ __ .=,;,.,. _.>.-»,;;;-.=~ \» ts;
+\ ..§
+,.' ' ﬁrst 4¢ﬁ~
+ix r v‘
+. ....2 . .- 1 . . 1 -Prefettura 1'*»iur::.=::i.p=e1de S§1I1&53@§‘.?on1pau,r~i.'jfE. , J‘,.--Q.~1~.a IW . ﬁr s . _ _ es; ‘ ~ r'<z<"rs _. P!/\_ 5* _ J. _ .-'m= ‘. _ ' l ' '/'3 \
+>’i>.. ~'.s.s.:~:>:t»s»:.>~:».~.t:~->i
+l
+1- 8' 3 ~~~" ‘=-"' , = , "M *~--
+-a2.
+4-.-
+Estaﬁeéle Qeerzra
+?re§s?§;t.r.t:*=a%*§t.r.§t£»:i§s§.rte ﬁfereettea?empett.
+til’ ii
+“ »---.._______” /
+- * s.§.~1I.. ~ .1=‘?"¥‘§T7~‘>}>';:f:“-.1:5; ff .. 1 t 1'1.-“;- ‘ r ~ s ..* s A 1 t‘ P --~ 1»1 1%F) ti,..--:=:;:~~>:'-».»ts»~\1 z " it - ‘ -I iias "<-.:.~.-.~.\._.\~_P-~-set» -==
+s\_a...
+r‘~-.,.‘, -=-.»t~..»->...,..lAWWFQW‘...
+1
+lTEM DESCRl(}AO 9 “ uNTTR$ %ef|'{@)TAL,.R.$i.‘ ,"51 LOOAOAODE SOFTWARE,NA
+ivioDAi_iDADESAAS(sOFn/i/AREcoivio
+sER_\/loo),DEsTiNADOA ELABORAOAO,GESTAOE PueL|cAcAODOPLANODE
+cONTRATAcOEsANuA|_(PCA)PARAO
+EXERClClODE 2027,coivi SUPORTE
+TEcNioOREMOTO,VlSANDOATENDERAs
+NEcEssiDADEsDASECRETARlADOMEIO
+AlviBlENTEDO|\/iuNiciP|ODESENADOR
+POMPEU-CE
+1 ServicoW R$ 8995,83
+4:0
+$ 8995,83
+l
+l
+2 LocA<;Ao DE SOFTWARE,NAMODAUDADEsAAs,PARAELABORAQAO,eEsTAOE PuBucA<;AODo PLANODE
+coNTRATAcoEsANUAL(PCA)2027,COMSUPORTETECNICOREMOTO-SECRETARIADODESENVOLVlMENTOECONOMICO
+1 Service R958.995,83 R$ 8995,83
+3 LocAcAo DE SOFTVVARE,“NAMODAl_lDADEsAAs,PARAELABORACAO,GESTAOE PuBucAcAoDOPLANODEcoNrRArAcoEsANUAL(PCA)202?,COMSUPORTETECNICOREMOTO-sscRErARiADEAGRICULTURA
+1 Sen/ico R$ 8995,83 R$ 8995,83
+4 LOOAOAO DE SOFTWARE,NA
+MODALlDADESAAS,PARAELABORAOAO,
+eEsTAOE PuBLicAcAoDo PLANODE
+cONTRATAcOEsANUAL(PCA)2027,COM
+suPoRTE TEcNico REMOTO -
+sEcRETARiAMLlNlClPALDECULTURA
+1 Sen/ico R$8995,83 R$ 8995,83
+l
+5 LocAcAo DE SOFTWARE,NAMODAUDADEsAAs,PARAELABORAQAO,
+eEsTAoE Puei_icAt;AODo PLANODEcONTRATAcOEsANUAL(PC/1\)2O27,COMSUPORTETECNICO REMOTO -SECRETARlADEEDucAcAo
+1 Servico R$ 8995,83 R$ 8995,83
+6 i_ocAcAo DE SOFTWARE,“NAivloDAuDADESAAS,PARAELAeoRA<;Ao,GESTAOE PusucAcAoDo PLANODE
+coN"rRATAcoEsANUAL(PCA)2027,COMSUPORTETECNICOREMOTO-sEcRETARiADo TRABALHOEAssisrENciASOClAl.
+1 Sen/ico R$ 8995,83 R$ 8995,83
+7 LocAcAo DE SOFTWARE,NAMODAUDADEsAAs,PARAELAeoRAcAo,eEsTAoE PuBucAcAODOPLANODEcoNrRATA<;OEsANUAL(PCA)2027,COM
+SUPORTETECNICO REMOTO -
+1 Sen/ico RS 8.995,83
+‘ SECRETARlA DE SAUDE
+R$ 8995,83
+ill“/%Q.»~*
+\,,
+i \’ "E . $7 ,.w at M -. g, ; gin‘ L:H A N V
+ii? Q m.».s;s.rItifLir , "
+% L M1'53‘r ts»...s~ ,
+- “>ea'?"‘<\>§:?:\
+A ,2)-. A
+sire.. . »~.AL, Ag \_~_____ F**~~~.4...
+ﬁstede sin ﬁleesa
+?aa§eit.ttL;se.aaetticipﬁ rte ﬁeeeriiozr Eompest
+8 LOCAOAO DE SOFTWARE, NA 1 Sen/loo
+l\/lODAl_lDADE SAAS, PARA ELABORAQAO,
+GESTAO E FZUBLICAQAO DO PLANO DE _
+CONTRATAQOES ANUAL (PCA) 2027, COM
+SUPORTE TECNICO REMOTO —
+SECRET/RRlA DE ESPORTE E JUVENTUDE
+9 LOCAOAO DE SOFTWARE, NA 1 Service
+l\/lODAl_lDADE SAAS, PARA ELABORAQAO,
+GESTAO E PUBLlC/XQAO DO PLANO DE l
+CONTRATAQOES ANUAL (PCA) 2027, COM
+SUPORTE TECNlCO REMOTO —
+SECRETARlA DE lNFR/XESTRUTURA
+10 LOOAOAO DE SOFTWARE,NA 1
+MODALIDADEsAAs,PARAELABORAQAO,eEsTAOE PUBLIOADAODOPLANODE
+coNrRArAcoEsANUAL(PCA)2027,COMsuP_oRTETECNlCO REMOTO -
+SECRETARlA DE i=iNANcAs, 1ADiviiN|srRAcAoEGESTAO
+R$ 8995,83 R5 8995,83
+R3 8995,83 R$ 8995,83
+Sen/ico R$ 8995,83 R$ 8995,83
+VALORTOTALEsTiMAppi;;nd"LoTE . . .. . R$a9.9sa,3o
+6.1.A quantidecleestimadacorrespondea 1 (uma)licenceoleusodo sistemaporSecretaria
+requisitante,totalizendo10 (dez)unidedes,peloperiodode 12 (doze)meses,consideredae
+necessidadeoleacessosimultaneoe credenciaispropriesparecadaunldadeadministrative.
+6.2.Destemodo,tendocomoperametroas pesquisescieprecosrealizadas,tem-seque0 valor
+medioestimedo,conformedadosdemonstradosacime,totaiizae montadeR$89.95830(oitente
+e nove mil, novecentose cinquentae oito reaise trinta centevos).
+~ r
+7. DA MODALlDADEDELlClTA(;AOE DOCRlTERlODEJULGAMENTO
+7.1.Oobjetopretendidoqualiﬁca-secomoSERVIQOCOMUM,nostermosdoart.6°,incisoXlll,
+cla Lei n° 14.133/2021,porquantoseus padréesde desempenhoe quaiidedepoclemser
+objetivemente definidos no instrurnentoconvocatorio por meio de especificecées usuais de
+mercedo,taiscomopletaformaweb,integracaocom0 PNCP,controlede acesso,geragaode
+relatoriosgerenciaise suportetécnicoremoto.
+7.2.Emrezaoclaempliecaode estmtureadministrativemunicipal,coma inclusaode 10(dez)
+Secretariescomounidadesrequisitentes,0valortotalestimedosuperaoslimitesdedispensede
+licitecao previstosno art. 75, inciso ii, de Lei n° 14.133/2021,afastando-sea possibilideclede
+contratacaodiretae impondo-sea realizegaodeprocedimentolicitatorio.
+7.3.Tretando-seclesen/icocomum,0 art.6°,incisoXLl,claLein° 14.133/2021impéea adocao
+clemodalldadePREGAO,emsuaformaELETRONlCA,commodode disputeaberto(art.29),
+criterioclejulgamentodeMENORPREQOPORLOTEe regimedeempreitedaporprecoglobal.
+7.4.A opcaopelopregaoeletronicoasseguramaiorpublicidade,ampliaa competitividade,reoluz
+os custos operecionaisdo certame e viabilize a participacaode licitantes cle todo 0 territorio
+necional,ematencaoaosprincipiosclaeficiencia,daeconomicidade,de isonomiee daseleceo
+clapropostamaisvantejosa,insculpidosno art. 5° da Lei n° 14.133/2021. ‘ L
+/ L
+. - . .Ereﬁattera Mummpat c1e'Sened>os.Pompeu.,*CE ~srt<»s.:»§‘ ’-‘..*t;;T:.»?Z*>‘ 5, 3 ,“. /
+?P»*8% e *1 ~\< ‘*“§§\\\\‘
+‘ 5”.‘ ~.\<~~1¢'\ ,-~.,
+\‘l$§\\X\§‘§"t* Q-., . 5130‘_' "P “Y 5‘; ,f »
+st . *3 '*‘%
+s , i 1,,§I&’¢§»? A > _M.LW__M
+' .~('9if, r
+\_,“<21;mm.
+3?
+‘as _. “""-—~..
+(E
+:11:~,,cjj~ ti?1? £1?
+ea’!
+if.‘“’i*‘
+Estsséeas Qeesa
+Esefeisttre att.n:tie§.gie§as asserts: Demtsess
+7.5.Naosecogita,nocaso,dejulgamentoportecnicae precooudemodalldadeconcurso,uma
+vez que o objeto nao constitui service técnico especializedode natureza predominentemente
+intelectual,sendo suficientea efericaoobjetiva da conformidedetecnica por meio da prova de
+conceitoprevistano§ 3°doart.17claLein°14.133/2021.
+8. DAGARANTEADEPROPOSTA
+8.1. Sera exigidaGARANTlADE PROPOSTA,como requisitode pré-habilitacao,no percentuel
+cle1%(umporcento)dovalortotalestimaclodecontratacao,comfundamentonoart.58,caput
+e § 1°,deLein°14.133/2021,cujomontanteexatoconstaradoeditale doTermodeReferencia.
+8.2.A medideclestina-sea assegurere seriedadee aﬁrmezadaspropostas,coibindoa atuecao
+clelicitantesque,valendo-sedo modocledisputeebertopropriodo pregaoeletronico,ofertam
+lancesinexequiveisparadepoisserecusarema assinar0 contretooudeixaremdeapresentera
+documentecaoexigida,frustrandoo certame. 83
+8.3. O riscoe agravadonestacontratacaoporque0 objetosera submetidoa PROVADE
+CONCElTO,etepa que mobilizecomissaotécnica, servidorescles 10 (dez) Secretaries
+requisitantese estruturafisicadoMunicipio,demodoquee desistenciainjustificadadolicitante
+provisoriamenteclassificadoecarrete desperdicio de recursos publicos e sucessivas
+convoceceesdosremanescentes,comprejuizoaceleridededoprocedimentoeaocumprimento
+dosprazoslegalscledivulgecaodoPCAnoPNCP.
+8.4.A garantiapoderaserprestada,a escolhado licitante,emqualquerdasmodelioladesdo §
+1°doart.96de Lein°14.133/2021—- SEGURO-GARANTIA(modalidadepreferenciai),ceucao
+emdinheiroou emtitulosdadivideptiblica,fiancebancarieoutitulode capitalizacaocusteado
+porpagamentounico—, seradevolvldanoprazode 10(dez)diastiteiscontadosdaassinatura
+do contratoou cledeclaracaode fracassode licitacao,e seraexecutadaintegralmentenas
+nipotesesdo § 3° do art. 58 da referidaLei.
+8.5.Fixedenopercentualminimoadmitidoemlei,aplicavelinclistintementea todosos licitantes
+e integreimenterestituiveia quematuarde boa-fe,a exigéncianaorestringeindeviclementea
+competitividacle,guerclandoproporcionalidadeentre 0 meio empregadoe e finalidade
+perseguide.
+9. DAPROVADECONCElTO— AVALIAQAOTECNICAD0 SlSTEMA
+7.1.A exigenciadeprovadeconceito(PoC- ProofofConcept)em‘umprocessodelicitecaopare
+a locacaode sistemase umapraticefundamentalparaassegurara qualiclade,a eficaciee e
+adequacaodas soluceesoferecidesas necessidedesespecificasdo orgao licitante.
+O § 3°doart.17de Lein° 14.133/2021dispeesobree possibiiidadedeexigenciede amostres
+oucleprovadeconceitocomocriteriodeiulgamentonaslicitacees.Essadispositivoestebelece
+que:
+An‘.17[..]
+§ 3° Desdeque previstono edital, ne fese a que se refere 0 inciso IV
+docaputdestearfigo,0 érgaoou entidadelicitantepodera,em relagaoao
+licitanteprovisoriamenfevencedor,reafizaranaiisee eveliagaode oonformidede
+da proposta, mediante homo/ogagaode amostres, exame de conformldadee
+\\
+P1‘a=~§EIi‘i‘Dt1?>B.tviummpel cleSeaaﬂor §"D2:epeu,.iL_E. __ Q\ I J, PE 925%_ L- _. . ._ mu... , _. .,_, . / ...._.$ r A gvga
+l,“ QQ A
+~$,9§‘§$';3‘“§ : ‘39“‘**“€§?>»‘*2ea
+it
+t _we 7.-irr.i:' ><~'" , . -' , L»,
+t -=--==;==:s»>.>~ '~ \ ~
+1».§;1§1§%:T§37Zii~*-9*\,> g 4$:§:ii;s..:§1:.f:::.:v:s:t~*§‘ 3 *3’ >
+\
+-1 ‘ z {
+. V j, 1
+“Q ‘ M
+Atursssessnesadesnmesrss it
+r s 51?. E "W-~~~~~~....._L_~.12.-' ' 1%’ ---W-
+“ r 8 Frlitie ~
+Estaﬁeras {Tease
+Eirrefeisttisett1§etsici§e§rte Eseeriea Eempest
+provadeconceito,entreoutrostestesdointeressedeAdministracao,olemodo
+a comprovarsuaederencieas especiﬁcacoesdeﬁnidasnotermoolereferencia
+ounoprojetobasico.
+A provade conceitopenniteverificerse o sistemapropostoetendede formasetisfatériaas
+especificacéese funcionalidadesprevistasno termode referencie.Em cesosde locacaode
+sistemes,e essencielgarantirque e solucaotecnologiceoferecidaseje competivelcornas
+necessidadesclaedministrecaopublica,evitendoa contratecaode umprodutoinadequadoque
+comprometea execucaodosservicos.
+A exigenciede provadeconceitopossibilitaa avaliacaode competibilidededo sistemacome
+infraestruturatecnologicaja existentenaadministracaoptiblice.lssoé particularmenterelevante
+emprocessosde locacaoclesistemes,ondea integracaocomoutrossoftwerese e adequacao
+aoembientetecnologicodoorgaosaofundamentalspareo sucessodoprojeto.
+A provede conceitoreduzo riscode felhasna fasede implentacaodo sistema,umavezque
+permitetester entecipadamenteas funcionalidadese identificarpossiveisproblemesou
+limitacéestécnicasquepoderiamcomprometere execucaodocontrato.
+A0exigirprovacleconceito,e administracaopﬁibliceessegurequetodososlicitantesepresentem
+solucéesqueefetivementeatendemaosrequisitostécnicos,promovendomaiortransperenciee
+competitividedeno processolicitatorio.lsso evitae contratecaode sistemesque, apeserde
+seremteoricamenteedequedos,naosemostrameficientesnapratice.
+A exigenciade prova de conceitoé respeldedapelo § 3° do art. 17 da Lei n° 14.133/2021,que
+permiteessamedidesemprequejustiﬁcedae necessidadedeverificara conformicladedoobjeto
+comasespeciﬁcacfiesexigidas.Assim,é legitimo0 usodessecriteriodejulgementoquandoha
+eiementosqueindiqueme importanciedetesterpreviamenteasfuncionelidadese a edequecao
+tecnicedosistemaproposto.
+Portanto,a exigencieoleprove de conceitono processode licitacaopare locacaode sistemaé
+uma me-dideque visa assegurer e contratacao de uma solucao eficiente e edequada as
+necessioleclesdeedministracao,conformeeutorizadopelalegislacaovigente.
+A exigenciemostra-seaindamaispertinentenopresentecaso,emqueasolucaocleveraatender
+sirnulteneamentea 1O(dez)SecretariesMunicipais,comcredenciaisdistintes,consolidecaode
+demandasempianoLinicoeenviointegradodasinformecoesaoPortalNacionaldeContratacdes
+PL]bllCaS(PNCP).
+9.2. Apos clecorricloa enalise e classificacaodas propostas,o licitante classificado
+provisoriamenteemprimeirolugardeverapasserporumaavaliecaopratice(provadeconceito),
+noprazodeO2(dois)diaslliteiscontadosa pertirdoprimeirodiaLitilsubsequentea convocacao
+reelizeclapela agente de contratacao,sem hipotese de prorrogacao,sob pena de
+clesclassificacao,em local,dia e horariode inicio da apresentacaodeﬁnidosna convocacao.
+9.3. A Prova cle Conceitoconsistirana demonstracaodas funcionalidaclese qualidades
+sistemicasparefinsdecomprovacaodecompatibilidadecomasespecificacoesdestetermode
+referencia.
+9.4. O etendimentodos itens deveraester plenamenteconvergentecom o detalhamento
+constantsdasrespectivesespecificecoesconstantesnoTermoclereferéncia.
+M/1*“
+/ A,-51
+eases
+.7}:5;")25><5 F79
+iwit
+(FL/iif}
+wig;
+4'?Ea
+s 5*?§tI/J.~w__M“_M~_M‘11111111111MM""‘----.._
+/‘N‘ J'\:IW-»~ \‘J ~»~‘:4»: ."~»A rs »-~-7". >§< I45:aw? gééh §
+\\\ 1,,
+’“ "§~>“§'> . =1~'*Y’""‘::““"”‘i‘~\7>~ - .1 V
+>~i?’»(- -» . ~éi '39.‘-¢£§1:§1i:3:¢i?i1:1t-:L:-°\' ' "~““‘"~~~—__>12; , an:.~;m;:o;;w~;~.=':~ ~'~__a_~___
+4ﬁ»*%"§%"»%§2/Wa
+,_\r\1._..jVQLP
+‘>5£53
+»€“>
+g;,~/».-¢§z;.§>\;\;.(\.;:;\ ‘M
+:1séiipi§i§1‘¢;?:?:?§i’>" ;;"\ ». '"“'“‘"*"‘~~—»~~.»....
+1is . =\“U wﬁg:.\ “""""-.:.<::.<_~.~:5..:.:::1»" " ’ \-‘ ‘ ‘*4 “M
+“*»ygrp_~¢§»»»\*>N». . M».
+Eataﬁa §.aQaaaé .
+?ra§ai*£"as;<*a§i§m§.§r:1i§a§{EaSazaaicimsPampaaz.
+9.5.A provacieconceitoseraacompanhada,examinadae avaiiadapelaComissaoTécnicade
+Avaiiapéo,designadospela administragéo.
+9.5.1.A apresentagéodasfuncionaiidadese especifioagoesdo sistemadeveréoser reaiizadas
+presenciaimenienasinstaiagoesclacontratante.
+9.6.A provade conceitoabordarao atendimentoas fungoesciescritase dasfuncionalidades
+previstasno Termode Referénciae no questionariode avaiiagéo,inciusosos respectivos
+subitens,deterrninadaspor comisséode avaiiagaodevidamentenomeadapara esse fim,
+indicadospeiaadministragéomunicipal,no momentada reaiizagaoda prova.
+9.6.1.Questionariodeavaiiagao:
+1.BNTEGRAQAOCOMO PNCP
+1.1O sistemaé capazde enviaro PCApara0 PortalNacionalde ContratagoesPilibiicas
+(PNCP)automaticamente?
+E!SimElNéo
+1.2O enviociedadosaoPNCPé reaiizadosemerrose emconformidadecomasexigéncias
+doportai?
+E1SimElNao 1
+1.3O sistemamantéma sincronizagéoconstantecom0 PNCPparagarantira atuaiizagéo
+continuadosdados?
+E]SimElNéo
+1.4O processode integragéofoi testadoemdiferentescenariose comdadosda diferentes
+secretarias’?
+E1SimE1Nae
+2. FUNGONALIDADEDOSiSTEMA
+2.1OsistemapermiteaconsoiidagéodasdemandasdetodasassecretariasnoPCAdeforma
+centraiizada’?
+E1SimE1Néo
+2.2 O sistemapermiteimportardadosde oontratagoesanteriorese recorrentesde forma
+eficiente’?
+EiSimE1Nao
+2.3 O sistematem ferramentasautomatizadasparaacompanhamentoe atualizagéodo PCA?
+ElSimE1Néo
+2.4O sistemagerareiatoriosgerenciaisdetalhadose customizaveis’?
+E!SimE1Nao
+2.5.O sistemapossuios cataiogosCATMAT(materiais)e CATSER(servigos)integradosde
+forma nativa,disponibilizadoscomopadréopara a seiegéodos itensdo PCA’?
+ElSimElNéo - . 5
+3. USABHJDADEEACESSEBIUDADE
+3.1.A interfacedosistemaé ciara,intuitivee faciidenave-garparaos usuarios? . -.
+E3Sim Ci Néo L ‘
+3 2 A f alid d " s i ue sem m iexidadeexcessive‘? ‘. . s uncion ' a essaoacessiveisempouco ciq s, co p ' ' . 9.
+CiSimE]Nao
+3.3.O sistemaé acessiveiviadispositivosmoveis(seapiicavei)? L ‘I,
+. n//"
+.9. ._... . ... .55Fraiertara Mumazpal dieSenadm" ?am§ieu.;£..E
+a
+-. ..
+_ *4'
+‘i.'f'§. §»f*».»
+‘R.fir 9. . l.
+€:;z::3%€"*?§_:/x&(‘/\ par2\u.\§D. 1&2}
+H /\ 7 "'“‘““'“"*‘*"‘~-A»-i_._____‘___
+"““"“‘\~\ -..<,»-~>, N W
+< i?Ui~".3i~15§Ca~\ W=~ ‘M““““““"-~@---.~..
+Eatadaéa {laaora "“"“"-~-
+?m§ai§.§:i::*a%v*§a§1si§ai§a§sip ﬁaaairiaar?amg>ax1
+ fa
+[Ii Sim El Néo -
+3.4. O treinamentooferecidoé suficienteparacapacitaros usuariossem diﬁculdades?
+II! SimElNéo
+4. SEGURANQAE CONTROLEDE ACESSO
+4.1 O sistemapennite a criagéode muitiplascredenciaisde acesso para diferentes
+secretarias’?
+E!Sim1] Néo
+4.2 O controlede acessoé baseadoem permisséesconfiguraveispor secretariaou usuério?
+EiSimE1Nap
+4.3.Osdadosséocriptografadosduranteo armazenamentoe a transmisséo?
+E1SimElNao
+4.4.Existeumsistemadeauciitoriade logsqueregistreosacessose modificagoesfeitasno
+sistema?
+E!SimE!Nae
+i 5. DESEMPENHOE ESTABILIDADE
+5.1 O sistemaapresentabomdesempenhoem ambientesde grandevolumede dadose
+trafegodeusuariossimuitaneos’?
+D&mUN%
+5.2O sistemafuncionademaneiraestavelduranteo usocontinuoe emhorariosdepico?
+D Sim[Ii Nao
+5.3 O tempo de resposta do sistema é adequado (tempo de carregamentodas paginas e
+respostaaousuério)?
+EiSimE1Nao
+6.BACKUPE RECUPERAQAODEDADOS
+6.1.Osistemaimplementarotinasautomaiicasdebackup?
+U&mUN%
+6.2.Osistemapermitea recuperagaodedadosdeformaeficienteemcasodefaihas’?
+U SimEiNao
+6.3.A poiiticaderetengéodebackupsestaclarae é eficazparaprevenira perciaoledados’?
+E1Sim1] Nao
+T.DOCUMENTAQAOESUPORTE7.1 A documentagéotécnica fornecidapelo fornecedoré clara e detalhatodos os processos
+operacionaise demanutengao?
+E1SimU Néo
+7.2.Osuportetécnicoé oferecidodeformaeficientee dentrociosprazosestipuiados? r\
+EiSimE1Néo . '
+7.3. O sistemaoferecerecursosde autoajucia,comoiutoriais ou FAQS? \
+E]Sim El Néo ‘ ‘
+7.4. FoiapresentadoCertificadode Registrode Programade Computadorexpedidopelo INF‘!
+— institute Nacional da Propriedadeindustrial, em nome da licitante, referente ao sistema
+ofertada’? M
+CiSimU Néo
+¥r1&.'§:a1mraMumiizlpal‘ de Sanaviar ?ampeu.£CE *;»?T%
+@
+9/» )1iggf ?a\g1?§§\$»\.\\\ ¢ \\
+. ‘< \ :<i»;»1~!~‘2~:T1I13l-iI~3\I~‘’“
+::*'@.~5l§%li‘il:>i:i:¢<:1:i‘i°‘I
+E5:>.:%:{§%i:i:§:§:;i§:¥§»"‘
+:%;i:<"
+§<%§;a. ta . zitiili‘Ia A‘ »@
+is W
+$3
+mi.',/
+aaaa w)”;
+“it YW:
+§; »<t">£>>Pa.(
+‘- -{*5 ‘:6i ’““ ‘‘‘‘‘‘‘‘‘‘‘ wk"
+' aw; ---._._..(“gag .. , v___ ., _. _.a._.......,m,_
+q/K........-
+WM W,»twii». ~»-»m._,,~___WWmm
+fﬁstaxaaéa{Iamé
+§rafait§t::a §ir§aa.iai;aa§éa ﬁaaaszlaxs§em;>a¢<t::
+O quesito7.4 compéea avaliagéocle forma cumulative,nao constituincio,isoiadamente
+considerado,requisitecle habilitaoéo,em observanciaa naturezafacultativado registrode
+programaclecomputador,nostermosdo § 3°do art.2° da Lein°9.609,de 19defevereirode
+1998.
+9.7.O lvlunicipiode SenaclorPompeu— CE,pormeioda comissaotéonlcaavaliaracadaitem
+acimacom.basenostestesrealizadosenasdemonstragoesfornecidaspelaempresacontratada.
+A prova cleconceito sera consideradabem-sucediciase 0 sistema atender a, no minimo, 90%
+doscritériosavaliadosdeformasatisfatoria.
+9.8. A ComissaoTécnica de Avaliagaoapresentarareiatoriotécnico que demonstre0
+funcionamentodo sistemae evidencie0 atendimentodosrequisitosfuncionaisexigidos.Esse
+relatorioconteraa concluséofinalcleAPROVAQAOou REPROVAQAO.
+9.8.1.No casoda REPROVAQAO,0 relatoriotécnicodeveraapresentarasjustificativasque
+fundamentarama deciséo,identificandoas especificagoese critériosobjetivosdefinidosno
+instrumentoconvocatérioquenéoforamatendidos.
+9.9.Asdemaislicitantespoderéoparticipar,naqualidadedeobservadores,doprocessodeprova
+de conceito das outras licitantes. Para isso, deveréo indicar apenas um profissional
+representanteparaacompanhar.Os representantesdasempresasparticipantesnaopoolerao
+interrompera provadeconceitodenenhummodo,sendo-lhespermitido,apenas,fazerconstar
+umbrevepronunciamentoaofinalclaapresentagao,sefor0 caso
+9.10. Caso a licitantenao atenolaaos requisitosda prova de conceito,sera procecliclaa
+convocagéoda proximacolocada,seguindoa ordemde ciassiﬁcagaona licitagéo,assimpor
+dianteatea apuragéocleumalicitanteaprovada,queatendaatodososrequisitos.
+10. DAS JUSTlF!CAT|VAS PARA O PARCELAMENTO OU NAG DA SOLUQAO
+10.1.Viabilidacietécnicae operacional
+O objetoretere-sea locagzéode umsoftwareespecializaclonaelaboragao,gestaoe publicagéo
+do PianocleContratagoesAnuais(PCA),integradoasnecessioladesespeciﬁcasdetodasas 10
+(dez) Secretariesdo l\/lunicipiode Senador Pompeu- CE. Emborao servigoseja destinacloa
+diferentessecretarias,0 softwarecleveoperarclemaneiracentralizacla,consoliclandodadose
+garantindoa integragéiode todasas demandasem um unicoPlanode ContratagoesAnuais
+Consolidado.
+Parcelara contratagaopor secretariainviabiiizariaa uniformidadedo sistema,além cle
+comprometera integragéoe acentralizagéodasinformaooes,quesaorequisitosessenciaispara
+0 cumprimentodas obrigaooeslegais, como a conformldadecom o Portal Nacionalde
+ContratapoesPublicas(PNCP).
+10.2.Unicidaoledo sistemae dofornecedor  \  iA .
+/6V.. V.. .._._W. ,_M__W§.
+Qrafeitura I'viut1i.¢:Ipa1&e'Seaa§u'r§’ic:n'ap&i~_1.;’CE V __
+Ki}
+ii
+5
+/“\
+Q it
+*‘¢‘i?1¢:;>/:.:: i I ~ - Qt»,l ..§:-::2‘.22:<;:11~\ ("-1.
+~<-‘: .¢~..~;»s.*.I.>=.;»~:-;1:~:1:i1.1‘
+;»fs1‘&fii5I»$~ii<\I~I~I:i:‘ A. ( ..~I-ii.
+£1“):’“s$56,‘?
+i. tivéa
+c....._._.
+1 35.?if J3512’{ab ‘"‘ lili.-1%
+' FﬁsizaaaéiaQaaaé
+Frafaéaasraiiir§a§xi.ai§a§tie Saaadaa §ampax1
+A divisaoemtotesparacadasecretariapoderialevara contratacaodefornecedoresciistintos,0
+que resuitaria em sistemas incompativeis, interfaces despadronizadas e dificuldades de
+integracao.lssocomprometeria;
+A automagéodosprocessos(quedependedeumunicobancodedadoscompartiihado);
+O pianeiarnentoconsolidaolodo PCA,essencialpara otimizaras contratacoespublicasdo
+municipio;
+A segurancae o controledeacesso, queexigemumambienteuniformee centralizaclo.
+Dessaforma, a contratacaocleum unico fornecedorpara todas as secretariasé indispensavel
+paraa operacionalizagéodosistemademaneiraintegradae eficiente.
+10.3.Eficiénciaeconomics:e aolministrativa
+A centralizacaodoobjetoemumunicolotegarantemaioreticiénciaaclministrativae economica,
+reduzindocustosassociadosa gestaoe aosuportetécnico.Comumunicocontrato,evita-se:
+Reciundanciacle treinamentos para sistemes distintos; Custos adicionais para ajustes ou
+adaptacoesdeintegragéoentresistemescontratadosseparadamente;
+Complexidaolenagestéocontratualdemultiplosfornecedores.
+10.4.Conformidadecoma Lei n° 14.133I2021
+A legislagaoexigequeascontratacoessejamrealizadasdemaneiraeficientee economica,sem
+tracionamento injustiﬁcaclodo objeto. O agrupamento em lote unico para atender todas as
+secretariasdo municipio atende ao principio da economiciclaclee evita a fragmentagaocleum
+servigoque,pelasuanatureza,é indivisivele interclepenolente.
+10.5.Competitividadeno certame .
+A concentracaoem um lote uniccinao restringea competitividade,vistoque o mercadode
+software como servigo (SaeS) apresenta ampla oterta de fornecedores qualificados com
+capacidadetécnicae operacionalparaatenderas especificagoesapresentadas.As exigéncias
+previstasnoedital,comointegracéocom0 PNCPe suportetécnicoremoto,saocaracteristicas
+comunsa esse tipo de servico,garantindoampla participacaode empresasdo setor cle
+tecnologia.
+10.6.Pacironizagzaodasfuncionalidadese suportetécnico
+A centraiizacaodoobjetoemumunicoloteasseguraa padronizacaodetodasasfuncionalidades
+e rotinasclesuportetécnico,como:
+Atualizacoese manutencéodosistema;
+Treinamentoparaosusuarios;
+Atenclimentoremotoe suportetécnicoimecliato.
+A padronizagaoe essencialpara evitar diferengzasna execucéodo servico entre secretarias,0
+quecomprometeriaa gestaouniﬁcadadoPCAe a confomtidadecomasnom1aslegais.
+., A/"’
+f4‘. £3-
+....
+i
+‘eaP:I fa 413{Y ‘5.2
+*—--4»... ..._.,,_~_M‘
+*"----...e____u_____~____mM
+‘Vi A iv ,~
+we < ' - rA ».» raw , ~>. _ “AM
+PrsrslmrsAiuewpelisEseeﬁar?@mPsHi‘CE "
+k_\l.~.
+\
+= ‘”‘-‘l€é’?\'~»/.‘~/‘.i’3~:.» ‘K.’ ‘ or" i~ _\ iv?g\“I.vl\J;§“;,‘k’5 ;\§ V2“
+"@"@'W%
+.~ 5*1 a
+"‘““‘“”'---~_.__
+5% ..> _.A\.¢. \.\,.a§“*\ <_\...\..\.,.-.. o. .». Q» A , .4
+" '1’. >.f§iI:“1‘1?I'i1ir~:r-1’“ " M3 - \- P-.»'~'i I " F 1"- .1\ta?-‘.§ss&:s2:;:&:;/:3111* . a A we\» ; At.iv rt,.= <' ~ "
+$trA~A?-r. ‘EA-:a
+a\ gtﬁgxeam1;
+- »,>?tiv‘>1%?‘ i W:W.. {W/he £~\i ‘J -_....,i,_.<~>.~M.sw..\.,».....W-.Mk_
+iiataao diaQaaaa
+§ra§iait:sts*ai?%i’§a.st%.r:i§a§tie ﬁeaartar i§o1sapat.t
+11.DOALINHAMENTOENTREA CONTRATAQAOEO PLANEJAMENTO
+O presente processo de contratacéopara locacéo olesoftware especializadoem elaboragao,
+gestaoe publicacaodo Planode ContratacaoAnual(PCA)estaemplenoalinhamentocom0
+PlanodeContratagoesAnualdo iviunicipiodeSenaclorPompeu-CEparao exerciciofinanceiro
+de 2027. Esta contratacaoé parte integrantedo planejamentoestratégicodas Secretarias
+lvlunicipaiscleSenadorPompeu,quevisamoolemizare otimizaros processosadministrativos,
+garantindoa eﬁciénciae a conformldadecoma Lei14.133/2021.
+O softwarepermitiraa centralizacaoe consolidacéodas demandascletodas as secretariasem
+umunicopiano,tacilitanolo0 controlee atransparénciadoprocessodecontratacoesmunicipais.
+incorpora-seao plano a necessidadede integraras informagoesao Portal Nacionalde
+ContratacoesPublicas(PNCP),mantendoa aderénciaas exigénciaslegalse os padroes
+nacionaisdecontratagéo. ’
+A cligitalizacaodos processose reciugéode consumode papel estao em concordanciacom os
+objetivosdesustentabilidadeambientalclefiniclosnoambitodoplanejamentomunicipal.
+O alinhamentoclacontratacéocomo planejamentoestratégicoobjetivatambémaumentara
+colaboracéiointersetorialdentroda prefeitura,criandoum fluxo de trabalhomais coesoe
+eficiente.
+Combaseno mapeamentodas demandase projegoesparao exerciciode 2027,o software
+atenderaatodasasexpectativasdeaprimoramentodaspraticasdegestaopublicanomunicipio.
+12.DOSRESULTADOSPRETENDlDOS
+Aumentodaeticiéncia:Comalocagaodosoftwareespecializaclo,espera-sequeaAdministragao
+Municipaldol\/lunicipiodeSenaclorPompeu~CEobtenhamaioreﬁciéncianaelaboragao,gestéo
+e publicagaodo Plano de ContratacéoAnual (PCA) para o ano de 2027, otimizancloo
+planejamentoe a execugaodosprocessoslicitatoriose contratacoes.
+ivlooiernizagaodosprocessos:Pretende-semodernizaros processoslnternosclaSecretaria,
+reduzindoa dependénciadepapele incentivandoa digitalizacéodastaretasadministrativas,em
+conformicladecomosprincipiosclaeconomicidadee eficienciaprevistosnaLei14.133/2021.
+Transparéncia:A contratacéo visa melhorar a transparéncia nos processos de contratagao,
+permitincioum controlemais rigorosoe uma melhorsuperviséodas fases do PCA, em
+alinhamentocomo principioclapublicidade. »
+Cumprimentodas normativaslegals:Faciiitaro cumprimentodas exigénciasprevistasna Lei
+14.133/2021,garantindoque as praticasda secretariaestejamem sintoniacomas diretrizes
+legalsvigentes.
+lntegracaoecolaboracéo:Aimeia-sea melhorianacomunicacaoecolaboracéoentreosoliversos
+setoresclaprefeitura,promovendouma gestaomais integraolae eficazdos recursospublicos.
+Reducaode erros: l\/linimizarerros e retrabalhonos processoscle contratacéoatravéscle
+tuncionalidadesde automacaoe suportetécnicooferecidospelo software,assegurandoa
+eficaciae a celeridedeconformeclelineadona legislacao.
+13. DAS PROVIDENCIAS A SEREM ADOTADAS ./ 'L‘
+ya‘r . . _ix-. r
+.§;i/
+~
+iiirafeiture Mutsiaipat ﬁeﬂanadicrr Pon1peujC§ _ _’ 1"-*""’“ r ’ ' '"‘ " i so r I
+Q ;:17?£55i ,~~A . WWWWWWWWWWWWMMW~
+W£ 3g$‘§»€ 1%%ﬁs.“"‘:‘;.:31 §:;..: Q5
+W 1“ “‘A» .\.~.\<...1‘i:I:~::‘-ff?-t"W
+** f'%i"m‘2“ > ~.~» -_mi *Mi=§?§'i§‘i:Q‘$”
+£5
+?aa§a.im::a §itr§a:aici§a§{Eaﬁasaaéas ?om§aas.t..
+CapacitacaocleServidores:Organizertreinamentosespecificosparaos servidoresque irao
+utilizar o software, garantincloque todos estejam familiarizados com suas funcionalidadese
+possamoperar0 sistemaoleformaeficaz.
+Adequacaode lnfraestrutura:\/erificar e atualizar,se necessario,a infraestruturatecnologicado
+municipio,incluindoequipamentose conexaoa internet,paraassegurar0 funcionamentopleno
+dosoftwarenamodalldadeSaaS.
+ContratacaodeSuporteTécnico:Estabelecercontratodesuportetécnicoremotoquecontemple
+atendimentoemtempohabilas demandase duvidasdosusuarios,garantindoa continuidade
+dasoperacéesseminterrupgoes.
+lntegracaocomSistemasExistentes:Assegurarqueo softwarecontrataolopoderaserintegrado
+aclequadamentecom outros sistemas ole gestao utilizados pela prefeitura, evitando
+incompatibilicladese garantindoatrocaeficientecleinformacoes.
+Avaliagao Continua da Solugaoi lmplementar um processo rte acompanhamentoe avaliacao
+continuado desempenhodo software,pemtitincloajustese melhoriasao longodo tempopara
+melhoratenderAsnecessidadesdaadministragaoe dassecretarias.
+Divulgacaoe Sensibilizagao:Promovera divulgacaodonovosistemaentretodosossetoresda
+prefeituraparagarantiraclesaoe usocolaborativo,alémde destacaros beneficiosesperados
+coma novaferramenta.
+Plano cleContingéncia:Desenvolverum plano de contingénciapara lidar com eventuaisfalhas
+nosoftware,inciuindobackupsregularese recuperagaodedados,paraminimizarimpactosem
+caso de incicientes.
+14.DAJUSTlFlCATlVAPARAA NAOADOQAODOSlSTEMADEREGlSTRODEPREQOS
+A contratacaoclesoftwareespecializadona modalldadeSaaS(Softwareas a Sen/ice)para
+elaboracao,gestaoe publicagaodo Planode ContratacaoAnual(PCA),comsuportetécnico
+remoto,apresentaparticularicladesquetornaminviavelo usodo sistemade registrode precos
+previstona Lei Federaln° 14.133/2021.A seguir,elencam-se’os fundamentospara essa
+conclusao, embasaclosnos clispositivoslegais aplicaveis e nas caracteristicasintrinsecas do
+objetoa ser contratado.
+14.1.NECESSlDADEDEESPEClFlClDADETECNICA
+De acordo com o artigo 82 olaLei n° 14.133/2021,o sistema de registrode precos é indicado
+para contratacoesem que o objetoé padronizadoe suas especificacoessao amplamente
+conheciciase replicaveisnomercado.Contudo,softwaresespecializadosnamodalldadeSaaS
+envolvem requisitos técnicos complexos e personalizagoesespecificas as necessicladesdo
+contratante.
+O softwareparaelaboracaoe gestaodo PCAexige:
+Parametrizacaotecnica:Configuragaoadaptactaaslegislagoese regulamentacoeslocals.
+lntegracaosisté-mica:Compatibilidaclecom sistemasja em uso pela administracaopublica
+municipal.
+ti“?/ L
+*1* “ ﬁt ai?:\§
+%"‘“.?‘"
+is ‘I " A ..
+. sitis ... .- “ ‘Aiii:arr:9» ‘§<'r§»§>~\§.mﬁ é‘ é ''''' .__m“v‘W 3 Q‘
+Estaéoéo Qeara ““““"‘**"-f-1
+Cis
+al \g
+\.
+..:..: i . ~~
+.< _ . - - V. . . Q A f .F.'F'§¥L}’!<\Z\1§'
+Fisefexmra Mtmtmpel do Sesaaﬁoa"?Cli1'£1§&U,,*@t:E
+or To — ~> ~ -r" -»-"-— ~ ~' -» ' ~ ea /--~\ /
+(_ i ~=g,....=1ag 0 ' £41 ~L
+‘F;7'£j=.:°,_.,j¢;{' :§;§:;:;:¢:;,,.'i;;;§:~'1;¢2Z§.;“,:;-*‘;€1E¢§§.1i?*
+“AA/ttrar ‘K
+if
+»t
+gm.
+i ‘(WU*z~*"~:r~.A-*z'.r§iw
+A >1 1...’";\o,\§.~,;§$ » .>
+\ ---...~m
+:f:€;§;§tl§;<§,:' .1 gs 5 r i. . 1'la».£1:1,». c. Mm
+,<,.,»»,.>»>»% ,,,._».~*~»»...M)§§,‘
+Eistarilerﬁrstﬁaasra
+Pxraiaimm Ar§aa.§.ai§a§éa ﬁa-aariaa Eatagaaszr.
+"2 ;\ s‘W’fQ»r’5-IE .r ..,.
+3F:U\\“>
+a
+J») ¢\‘f”_\my/'
+,1--.
+u_.__
+*1
+-.__g___~‘.c,,,_“
+Treinamentoe suportetécnico:Sewicoscontinuadosque clemandaminteracaodiretacoma
+contratanteparaatenderas necessidadesespecificasde cada secretaria.
+Essascaracteristicasdificuitama deﬁnigaodeumobjetopadronizaclo,afastandoa possibilidade
+deaclocaoclecritérioscomoo demenorpreco.queé basedosistemacleregistrodeprecos.
+14.2. ENCOMPATIBILIDADE COM A MODALIDADE DE REGlSTRO DE PREQOS EM
+CONTRATOSSAAS
+O artigo83 claLei n° 14.133/2021deixaclaroque o sistemacleregistrocleprecosnaogera
+obrigacaoclecontratacaopeloorgaopublico.Contuolo,nocasocleservicosSaaS,acontinuiclade
+cia prestacaoclependecle um compromissoflrme cle fornecimentoe pagamento.A
+imprevisibilidadedevolumeseaquisicoesadicionais—- inerenteaosistemaderegistrocleprecos
+- contrariaa necessidadeclecontinuicladecontratualessencialparao plenofuncionamentodo
+sistemadegestaodo PCA.
+Além disso,0 artigo84 estabeleceque a ata de registrode pregostem prazode vigénciade até
+umano,prorrogavelporigualperiodo.A contratacaocleservigosSaaSpara0 PCA,entre-tanto,
+olemandacontinuidadeparaalémdesseperiodo,conslderando0 carateranuale estratégicodo
+planejamentoclecontratacoespublicas.
+14.3.IMPOSSIBILIDADEozADESAOPOROUTROSORGAOSouENTIDADES
+O artigo 86 e seusparagrafosregulama possibilidadede adesaocleoutrosérgaosou enticlades
+a ata oleregistrocleprecos.Todavia,0 caraterespecificoe personalizaclodo softwareinviabiliza
+a utilizacaocompartilhadado servico por mtiltiplos orgaos ou entidades,ja que as
+parametrizacoesnecessariesparao municipiodeSenadorPompeudiﬁcilmenteseaplicariama
+outrasaclministragoes,mesmomunicipais.
+14.4.CONFORMEDADECOMOPRll\lClPlODAEFl€lEl\lClAE DAECONOMIA
+A contratacaodiretapormeiodeprocedimentolicitatorioespecifico,foradosistemacleregistro
+oleprecos,permitea selecaoclefornecedorqueatendaclemaneiramaiseficazas demandas
+técnicasdo municipio,alémcleassegurarmaiorsegurancajuriolicaquantoa continuidadedo
+servigoprestaclo.Essaabordagemestaemconsonanciacomos principiosda eficiénciae da
+economicidadeprevistosno artigo 37 da ConstituicaoFederale no artigo 5° da Lei n°
+14.133/2021.
+Oonsiderandoas especificicladestécnicas,a necessidadecle continuidacledo service,a
+inviabilidadeclepadronizacaoeaexigénciadecomprometimentocontratualfirme,conclui-seque
+0 sistemacleregistrode precosnaoé aclequadoparaa contratacaoclesoftwareespecializado
+namodalldadeSaaSparaagestaodoPCA;Dessaforma,justifica-seaaclocaocleproceclimento *1 v‘
+licitatorioespecifico,na modalidadePREGAOELETRONICO,com contratacaodireta e imediata f
+dovencedor,comoformaclegarantiraeﬁciencia,asegurancajuridicaeaqualidadenaexecucao
+do objetocontratado.
+AXk ,
+1?‘
+..
+\t \
+ts.DAVEDAQAODAPARTlClPA(;AODEEMPRESASNAFORMADECONSORClO
+§" A-
+Frafeimra Municipal‘ de'~Saaaém'?amaau.,iCE I* ~ -rt). 4»--._ -“A55.~.Is:>..;;§-e;=i;=;;:=;;;»s®§
+x
+l
+lr\
+l
+l
+7
+l
+.aaa
+‘ﬁg
+W \~ ». .
+4 \“§i}j‘
+iistalﬁo §i;§Qaaaa
+\ 3‘ 5% 9
+?ra§ias.t>aaa§ir§'a§§.sa:§sa§§.(Ea.ﬁrmaéasz Eampatt
+ConformeprevistonaLei14.133,epossivelestabeleceravedacaodaparticipacaodeempresas
+na forma de consorcio em processos licitatorios, desde que haja justificativa técnica
+fundamentada.Paraesta contratacaoespecificade locacaode softwareespecializadopara
+elaboragao,gestaoe publicacaodo Planode ContratacaoAnual(PCA),namodalldadeSaaS,
+nao sera pemtitidaa participacaode consorcios.Esta decisaoé baseadanos seguintes
+aspectos:
+NaturezaTécnicae Especificado Obieto:O softwarea ser contratadoé de nichoespecifico,
+exigindoprofundoconhecimentotécnico e experiénciacomprovadaem solucoesde tecnologla
+oleinfonnacaovoitadasparao setorpublico,caracteristicasestasquesaomaisbematendidas
+porempresasinclividualmenteespecializadas.
+Segurangae Responsabilidade:A concentracaode responsabilidadeem umaijinicaempresa
+facilita o monitoramentoe a responsabilizacaoem caso de falhas ou inconformidades
+contratuais‘,garantindomaior controlepela administracaopublica.
+Eficienciano Processode Contratacao:A simplicidadede lidar com um unicofornecedor
+proporcionaumagestaomaiseficientedo contrato,reduzindoa complexidadeadministrativa
+associadaa coordenagaodemultiplosconsorciados.
+AlinhamentocomasMelhoresPraticasdeGovernance:Considerandoosprincipiosdaeficiéncia
+e economicidadeprevistosnaLei14.133,a contratagaodiretadeumaempresasealinhamelhor
+aos objetivosde govemancada aclministracaopublicafrente as caracteristicasdo sen/icoa ser
+contratado.
+Portanto,justifica-sea vedagaodeconsorciosparaestacontratagao,assegurandoa selecaode
+umapropostaqueatendadeformamaisvantajosaaosinteressesdasunidadesadministrativas
+doMunicipiodeSenadorPompeu-CE.
+16.DOSPOSSlVElSlMPACTOSAMBIENTAISE RESPECTIVASMEDIDASMlTlGADORAS
+A contratacaodesoftwarenamodalidadeSaaSparaaelaboracao,gestaoe publicagaodoPlano
+cleContratacaoAnual(PCA)apresentaimpactosambientaisreduzidosvistoquesetratadeuma
+solugaotecnologicabaseadaem nuvem.No entanto,é importanteconsideraros seguintes
+aspectose medidasmitigadoras:
+ConsumedeEnergia:Osservicesemnuvemrequeremdatacentersqueconsomemquantidades
+significativasde energia.Paramitigaresteimpacto,é recomendavelescolherprovedoresque
+utilizemfontesde energiarenovavele quetenhampoliticasde eficiénciaenergeticaem seus
+centrosdedados.
+DescarteoleEquipamentosEletronicostA digitalizacaodos processosadministrativospodelevar
+aummenorusodepapel,masimpiicatambémnaquestaododescartedeequipamentosantigos.
+Efundamentalassegurara logisticareversae queaspoliticasdedescartesigamasnormativas
+ambientaisvigentes,promovendoa reciclageme a reutilizacaodepegas.
+PapelReduzido:A digitalizagaocontribuiparaa reducaodo usode papel,0 queé positivodo
+pontode vistaambiental,diminuindoo cortede arvorese o uso de aguae energiaparaa
+produgaode papel. Esteimpactoé mitigadorpor si so. r kw
+PffmmifMtimmflﬁe5mf»i*°"F°mPe“~r*5
+. ..
+~.-t:¢:::s1;11:::1~::r;#~ "’ /"~r"“1:x~<<¢ . >~\/~V \..»s@e:...>£3>.i~.L§by i 1:“ 1' . - ,
+V. ' " ‘""*‘~'5‘~""1\.»1~iat’:-‘-=:* . r
+)M§>.~~I '~"~taEN. . H ii-éff/l§»;.;.;>;;_j(,L.“Q new
+Pt
+\.
+1is‘.‘IA
+/\t\ /“'
+/it l
+/‘\ ,-\ €
+rx» .,;.~.=~» .. a ‘\<r’ Z/‘§%m;3§?\ _<.;.:.;.../.1914».1V: 0 A K.».<»,.~1~ﬁr. cg /»
+.
+a‘
+a¢;’?rr ears:
+“*2
+Eattaaoaa Qaaaa
+Erefaitazsa Ar§e.a.i.c§.pa§are ﬁeaaﬁoa §§ot.apes.z.
+Eficiénciae Sustentabilidade:lncentivaro uso de tecnologiasde comunicacaodigital e
+treinementosoniinepode reduzira necessidadede desiocamentos,contribuindoassimpara um
+menorconsumodecombustivelfossile emissoesdecarbono.
+Deacordocomos principiosda Lei14.133,taiscomodesenvolvimentonacionalsustentavel,é
+importantequeascontratacoesconsideremaspectosambientaisalinhadosaoplanejamentoe a
+execucao.Assim,a escolhede solucoesem SaaSpodepromoverpraticassustentaveisque
+contribuemparae protecaodomeioambiente.
+17.DOPO'SiCiONAl\IlEN'i'OCONCLUSIVOSOBREA VlABlLlDADEEA RAZOABlLlDADE
+DACONTRATAQAO
+Apos analisedetalhadadas necessidadesdas UnidadesAdministrativesdo Municipiode
+SenadorPompeu-CE,e considerandoas funcionalidadesespecificasesperadasdo software
+especializadoparaelaboragao,gestaoe publicacaodo Planode ContratagaoAnual(PCA),
+conclui-sequea contratacaonamodalidadeSoftwareasa Service(SaaS)é tecnicamenteviavel
+e economicamenterazoavel.Estaconclusaobaseia-senosseguintesaspectos:
+Atendimentoao interessePublicozA implementacaodestesoftwareatendediretamenteao
+principiodo interessepublicodeterminadopelaLei 14.133,ao proporcionarmaioreficiénciae
+modernizacaoaosprocessosdeplanejamentoe execugaodascontratagoesmunicipais.
+Adaptacaoao MarcoLegal:O softwarepermitiraquea Prefeiturade SenadorPompeu-CEse
+alinheas exigenciesimpostaspela nova legislacaode licitecoese contratos,notadamente
+aquelasreiacionadasaoplanejamento,transparénciee eficiéncia,conformeprevistonosartigos
+peitinentesclaLei 14.133.
+viabilidadeEconémica:A estimativede valorparaa contratacao.de R$ 89958.30(oitentae
+novemil,novecentose cinquentae oitoreaisetrintacentavos),foiobtidaatravésdeumrigoroso
+levantamentode mercado,mostrendo-secompativelcomos valorespraticadospor solucoes
+semelhantes.Assim,evita-seo sobrepreco,de acordocomas orientacoesdo art.23 de Lein°
+14.133/2021.
+PotencialdeEficiencia:A previsaodeautomacaodosprocessosea melhorianeintegracaodas
+informaoiies entre diferentes setores da prefeiture reﬂetem uma administracaomais eficaz e
+eficientena utilizagaodos recursospublicos,corroborandocomos objetivosda Lei 14.133de
+incentivara economicidadee e eficaciaadministrativa.
+Segurancaclalnformacao:Osrequisitosdeseguranca,comocontroledeacessoe criptografia,
+garantemque os dadossensiveisda edministracaosejamprotegidos,contribuindoparaa
+segurancajuridica claoperacao,conformeindicadono art. 5° da Lei 14.133.
+Dessaforma.verifica-sequea contratacaopropostaé naoapenasviavel,masessencialparao
+cumprimentodas normativaslegais e avancotecnolégicodo municipio,promovendoum
+ambientedegestaopublicamaistransparente,eficientee comprometidocomodesenvolvimento
+localsustentavei.
+Esta EstudoTecnicoPreliminarevidenciaa viabilidadetécnicae economicada contretaca
+pretendida,sen/indodefundamentoparaa eleboracaodorespectiveTermodeReferéncia.
+"-'~ ;:i i" r-Masai.A ~»W..v...........MM
+X€"*35431;-“\ M “‘""~-*5‘ 7:5’- W ‘O7 ‘. I Us
+. wt" . . ”"“*~---. . x ;.._.;.» ---“MM
+A $§\~>?,v 5:__:._.,_\‘_\ x _,__
+A
+O'<~
+I
+< 2 - ' - ~ . , . r 1. . §ZPaa;&rtx;§1>€;<i.‘ Q =1:_§»*‘7§ _;31t<.i=t‘1mttw.a.1'153.1'Fft@.\i?"i'i3a3}.tie Senador ?omnett:’CE reaaaa ,_
+r e
+
+===== Anexo - Minuta do Edital [Outros Documentos] =====
+. Q;‘$1 Q
+Q <3 W“w ‘<~-"’£%’£: P1;-f..:;..~ - a
+.;=;-..===;=,a=.=»'-'-;.:~_ ' ‘;\ *1
+Es¥:aé.io-doCoaxé E
+?:roi’oi£§.§.m§@§1misi.§~o§do ﬁonador ?§>m§1orm H
+$44?“
+ANEXO ll — MENUTA DO CONTRATO
+PREGAO ELETRDNICA N° XXXX/XX)(X
+PROCESSO ADMlNlSTRATlVO N° 0000220260804/OOO1-O8
+TERMO DE CONTRATO DE PRESTAQAO DE SERVIQOS, QUE
+_ EAZEM ENTRE SI O(A) ~—E ....................................
+O(A)--, com sode no(a)--, inscrito(a) no CNP3/MPsob o --, noste ato roprosontado(a)polo(a)Sr(a)
+...........................................................doravanto donominada CONTRATANTE, o 0(a)
+ins<:rito(a) no ...........................................sodiado(a) no .........................................,doravanto dosignada
+CONTRATADA, nosto ato roprosontada |oo1o(a) Sr.(a) .......... ............ portador(a) do
+.................................,tendo em vista o duo consta no Procosso n° OOOO2.20260804/OOO1-O8e em
+observéncia és disposigoosdo Lei n° 14.133,do 1°de abril do 2021,o domais logislagéoaplicévol,
+rosoivom celobrar o prosonto Tormo do Contrato, modianto as cléusulas o condigoos a seguir
+onunciadas.
+1.CLAUSULAPRIMEIRA— OBJETO(art. 92,1e ll)
+1.1.O objoto do prosonto instrumonto é CONTRATAQAO DE EMPRESA ESPECIALIZADA PARA A
+LOCAQAODESOFTWARE,NA MODALIDADESAAS(SOFTWARECOMOSERVIQIO),DESTINADO
+AELABORAQAO,GESTAOEPuEL|cAg:Aono PLANODECONTRATAQDESANUAL(PCA)PARA
+O EXERCiClO DE 2027, COM SUPORTE TECNICO REMOTO, VISANDO ATENDER AS
+NECESSIDADESDE DIVERSASSECRETARIASDO MUNICTPIODESENADORPOMPEU— CE.,nas
+condigoesestabeiocidasno Tormo do Reforéncia.
+1.2.Objeto do contratagéo: A
+1.3.Vincu1amosta contratagéo, indopondontonnonto do ‘cranscrigéoz
+1.3.1.0Tormo do Roforéncia;
+1.3.2.0 Edital da Licitagéo;
+1.3.3.A Proposta do contratado;
+1.3.4.Evontuaisanoxosdosdocumontos supracitados.
+2.CLAUSULASEGUNDA- VIGENClAEPRORROGAQAO
+2.1.O prazo do vigéncia da contratagéo é do 12moses, contados do data do assinatura do contrato,
+na forma do art.105 do Lei n° 14.133,do 2021.
+3.CLAUSULATERCEIRA- MODELOSDEExEcu<;A0EGESTAOCONTRATUAIS(art.92,IV,v|| e
+xvm)
+3.1.0 regime do oxocugéocontratuai, os modolosdo gostéoo do oxocugéo,assimcomo os prazoso
+condigoos do concluséo, ontrega, obsorvagéoo rocobimonto do objoto constam no Termo do
+Roforéncia, anoxo a osto Contrato.
+4. CLAUSULA QUARTA - SUBCONTRATAQAO
+4.1.Néo soré admitida a subcontratagéo do objoto contratual.
+5. CLAUSULA QUINTA — PREQO (art. 92, V)
+5.1.O valor total da contratagéo é do ....................................(..............................................................). 3
+Q?%1*
+P:<»f§€§€¥.1f;1:3if§%322§C§f}$§doEemrior?oms&a_;’CE 4,.--__”,..»»'/'/' 1‘
+>
+l
+l
+V.» I “ " ‘°"’*"“~»<<<.,,_,.3Z12:»._ aw/“ »“>~.»~.»¢¢_»... 1-v
+I
+‘ii 4 ﬂ 59% 5“ ,l{’,,3‘§~‘,.."iii; @gff,“*fP.3116
+,*.C-.4-.__..._..
+%>::>~>:»;r,..-
+ti“ §*.,~‘“i&t.w.~. .g Mr:W>m‘:a)f’}\1,/C”?‘Q?
+£35
+2'1'M°\;,-I‘>6
+“" " CS5 Egg i .1.2%,."“W »~ 4...,
+pgW.- “"W»...= . .. \ 5*==.~ '1‘ff; *,.»<’»-»;§§i;i;3% “' W ,4
+Eaiaéortio Qoaaé
+P‘.rafa.i"§rm*a.§%i'§z.x::.§.a§;aa.§;do ﬁamaéor Fompeu
+SVA“.-%~4w~‘-
+5.2. No valor acirna ostao incluidas todas as dosposas ordinarias dirotas o indirotas docorrontos da
+oxocucao do objoto, inclusive tributos o/ou impostos, oncargos sociais, tra balnistas, providoncia rios,
+fiscais o comorciais incidontos, taxa do administragao, froto, soguro o outros nocossérios ao
+cumprimonto intogral do objoto da contratacao.
+6.CLAUSULASEXTA- PAGAMENTO(art.92,V e VI)
+6.1.Os sorvigos sorao rocobidos provisoriarnonto, do forrna surnaria, no ato da ontroga,
+juntarnonto com a nota fiscal ou instrumonto do cobranca oquivalonto, polo(a)
+rosponsavol polo acompanharnonto o ﬁscalizagaodo contrato, para ofoito do postorior
+vorificacao do sua conforrnidado com as ospocificagoos constantos no Tormo do
+Roforéncia o na proposta.
+6.2.Os sorvigos podorao sor rojoitados, no todo ou orn parto, quando om dosacordo
+corn asospociﬁcagoos constantos no Torrno do Roforéncia o na proposta, dovondo sor
+substituidos no prazo do O3(trés) dias, a contar da notificacao do contratado, as suas
+custas, som projuizo da aplicacao das ponalidados.
+6.3. O rocobimonto dofinitivo ocorrora no prazo do 15 (quinzo) dias, a contar do
+rocoloimonto da nota ﬁscal ou instrumonto do cobranca oquivalonto pola
+Administragao, apos a vorificacao da qualidade o quantidado do material o
+consoquonto acoitacao rnodianto torrno dotalhado.
+6.4.0 prazopararecoloimontodofinitivo poderésoroxcopcionalmentoprorrogado,do
+forrnajustiﬁcada, por igual poriodo, quando houvor nocossidado do diligéncias para a
+aforioao do atondimonto das oxigéncias contratuais.
+6.5. No caso do controvérsia sobro a oxocucao do objoto, quanto a dinnonsao,
+qualidado o quantidado, dovora sor obsorvado o toor do art. 143da Loi n°14.133,do
+2021, comunicando-so a ornprosa para omisséo do Nota Fiscal no duo portino a
+parcola incontrovorsa da oxocucao do objoto, para ofoito do liquidacao o pagarnonto.
+6.6.0 prazo para a solucao, polo contratado, do inconsistoncias na oxocugao do objoto
+ou do sanoamonto da nota fiscal ou instrurnonto do cobranga oquivalonto, voriﬁcadas
+pola Administracao duranto a analiso prévia a liquidacao do dosposa, nao sora
+computado para os ﬁns do rocoloirnonto dofinitivo.
+6.7. O rocoloirnonto provisorio ou dofinitivo nao oxcluiré a rosponsabilidado civil pola
+solidoz o pola soguranga do sorvico nom a rosponsabilidado ético-proﬁssional pola
+porfoita oxocucao do contrato.
+6.8. Rocobida a nota ﬁscal ou instrumonto do cobranca oquivalonto, corrora o prazo
+do doz dias Citoispara fins do liquidacao, na forrna olostasocéo, prorrogavois por igual
+poriodo.
+6.8.1.O prazo do duo trata o itonn antorior sora roduzido a motaolo, rnantondo-
+so a possibilidado do prorrogacao, no caso do contratacoos docorrontos do dosposas
+cujos valoros nao ultrapassom 0 lirnito do duo trata o inciso ll do art. 75 da Loi n° 14.133,
+do 2021.
+of/“\ t?:c:”<:%¥:maTsknicéozldoiesaéoi Pomoe=afCE Qf
+‘ ‘;\
+W. ..
+v“____
+ "“— —' — M, '-~"»‘~’?»>»> W 5 »: E»?5» -4
+. il i WM.a;¢sy;¢> .=.,,-.._. (1 =1 ~W°”,A~=/ r‘ *0.‘
+35:'5:1:'.'<!:l:1":7>4 , L - ﬁg,“ s
+7' . M.I.@>' l¢l.».§.'i/' go . WA MW *$(~*' w;§§<l;‘Q""*“ or . '.=.<-.=-='
+I'll ‘l$1
+2”‘
+»aaa~aa»
+as»... W t4%,,».,: WM
+:~l,:..2.> Tk1¥‘;<.,- .1 ' . ‘ii
+Eaizadodo ﬁoaaé f ’“
+51153155;1mg ,“K “o -iv...-. .’,;I;i._"-r’
+Paofoimrya. ﬁﬁxxmiaiyarido §ona.&.ox*Fompoa
+6.9. Para fins do liduidagao, duando cabivol, o sotor compotonto dovora vorificar so a
+nota fiscal ou instrumonto do cobranga oduivalonto aprosontado oxprossa os
+olornontos nocossarios o ossonciais do docurnonto, tais como:
+a) o prazo do validado;
+1a data da omissao;
+os dados do contrato o do orgao contratanto;
+o poriodo rospoctivo do oxocugao do contrato;
+o o valor a pagar; o
+f) ovontual dostaduo do valor do rotongoos tributarias cabivois.
+6.10. Havondo orro na aprosontacao do nota fiscal ou instrumonto do cobranca
+oduivalonto, ou circunstancia duo inripoca a liduidacao da dosposa, osta ﬁcara
+sobrostada até duo o contratado providoncio as rnodidas sanoadoras, roiniciando-so
+o prazo apos a connprovacao da rogularizacao da situacao, sorn onus ao contratanto;
+6.11. A nota fiscal ou instrumonto do coloranga oduivalonto dovora sor
+obrigatoriarnonto acornpanhado da comprovacao da rogularidado fiscal, constatada
+por rnoio do consulta junto ao cadastro do fornocodoros ou no rogistro cadastral
+unificado disponivol no Portal Nacional do Contratacoos Publicas (PNCP) ou, na
+innpossibilidado do acosso ao roforido Sistoma, rnedianto consulta aos sitios
+olotronicos oficiais ou a docurnontagao rnoncionada no art. 68 da Lei n°14.133,do 2021.
+6.12.A Administragao dovora roalizar consulta ao o cadastro do fornocodoros ou no
+rogistro cadastral unificado disponivol no Portal Nacional do Contratagéos Publicas
+(PNCP) para:
+a) voriﬁcar a rnanutoncao das condicoos do habilitacao oxigidas no odital;
+b) idontiﬁcar possivol razéioduo innpogaa participagao om licitacao, no amloito
+do orgéo ou ontidado, duo irnpliduo proibigao do contratar com o Podor Publico, bem
+como ocorroncias irnpoolitivas indirotas.
+6.13.Constatando-so, junto o cadastro do fornocodoros ou no rogistro cadastral
+unificado disponivol no Portal Nacional do Contratagoos Publicas (PNCP),a situagéo
+do irrogularidaolo do contratado, sora providonciada sua notificagao, por oscrito, para
+duo, no prazo do 5 (cinco) dias utois, rogularizo sua situacao ou, no mosmo prazo,
+aprosonto sua dofosa. O prazo podora sor prorrogado unnavoz, por igual poriodo, a
+critério do contratanto.
+6.14. Nao havondo rogularizacao ou sondo a dofosa considorada improcodonto, o
+contratanto dovora comunicar aos orgaos rosponsavois pola fiscalizacao da
+rogularidado ﬁscal duanto a inadirnploncia do contratado, born como duanto a
+oxisténcia do pagarnonto a sor ofotuado, para duo sojam acionados os rnoios
+portinontos o nocossarios para garantir o rocobimonto do sous créditos.
+6.15.Porsistindo a irrogularidado, o contratanto dovoré adotar as modidas nocossérias
+a roscisao contratual nos autos do procosso adrninistrativo corrospondonto,
+assogurada ao contratado a ampla dofosa.
+6.16. Havondo a ofotiva oxocucao do objoto, os pagamontos sorao roalizados
+norrnalrnonto, ato duo so docida pola roscisao do contrato, caso o contratado nao
+VQQU
+ 1__?____~__.m.__. ________._._,_.,_",..,__._.,..._._,___._u_.....__.u..,______ , //,, ¢‘ .l
+?.r&§o§’£§.:1'aﬁiiazzicigmitie 5m;ac§o:'?ompE"s,5CE ‘ {\ k‘/ ‘
+..Msa?<"“H;¢»»'~;$fi_:»_;g»a4 ,. ,“*‘ Q .-5; wwwaw N; W1.: _ <, 7713 '=
+> Ugo l 5”;
+2;)? .”%v*
+a.:5.
+<3.
+/~
+.3.
+Q?Q3=\~‘vé.<“;&~§),f§&gm}:53?3.»
+X“ii Q'
+Lia»{ET3"."-
+‘?‘ \**$i EWMEMNWW"”~~- ?%©;.»..<.. . , . (,;_»_'\;\;,_\'\. pg M2} “~- ~\»~
+... . . _ "w~<§i;:,.\.
+Bstaéo do {Iowa \MM”‘"£:r\*-a~»-~-~....--_
+Pi1*ofa~it§.;u.*a§‘§’§i§iiti€§§&§do ﬁaaaéar Fomiaotz.
+regularizo sua situacao iunto ao o cadastro do fornocedoros ou no rogistro cadastral
+unificado disponivel no Portal Nacional do Contratacoes Publicas (PNCP).
+6.17.Em atondimonto ao inciso Vi do art. 92 da l_oiFederal n° 14.133do 1°do abril do
+2021,o pagamento sera efotuado no prazo do até 10 (doz) dias uteis contados da
+finalizagao da liduidagao da dosposa.
+6.18. No caso do atraso polo Contratante, os valoros dovidos ao contratado serao
+atualizados monetariamonto entre o tormo ﬁnal do prazo do pagamento ate a data
+do sua efotiva realizacao, medianto aplicagao do lndico Nacional do Progos ao
+Consumidor Amplo (lPCA)do correcao monotaria.
+6.19.O pagamonto sera roalizado por moio do ordem bancaria, para crédito om banco,
+agéncia o conta corrente indicados polo contratado.
+6.20. Sera considorada data do pagamonto o dia em duo constar como omitida a
+ordem bancaria para pagamonto.
+6.21.Quando do pagamento, sera efetuada a retongao tributaria provista na legislacao
+aplicavol.
+6.21.1.lndopendentomento do percontual do tributo insorido na planilha,
+duando houver, serao retidos na fonte, duando da realizagaodo pagamonto, os
+percentuaisestabelecidosna legislacéovigente.
+6.22.O contratado rogularmento optanto polo Simples Nacional,nos tormos da Lei
+Complementar n° 123,do 2006, nao sofrora a retengao tributéria duanto aos impostos
+o contribuicoes abrangidos por aduolo regime. No entanto, o pagamento ficaré
+condicionado a apresontacao do comprovagao, por moio do documonto oficial, do
+due fazjus ao tratamonto tributario favorocido provisto na roforida Lei Cornplomentar.
+6.23.A antecipagao do pagamento somonto sera permitida so propiciar sonsivel
+oconomia do rocursos ou so reprosontar condicao indisponsavel para a obtoncao do
+bom ou para a prostagao do sorvigo, conforme determina o § 1° do art. 145 da lei
+Federal n° 14.133/21.
+7. CLAUSULA SETIMA - REAJUSTE (art. 92, V)
+7.1.Os preeos inicialmonto contratados sao ﬁxos e irreajustavois no prazo do um ano contado da
+data do orcamento estimado.
+7.2. Apos o interregno do um ano, medianto a aplicacao, polo contratante, do indico do IOPM,
+oxclusivamente para as obrigagoos iniciadas e concluidas apos a ocorréncia da anualidade.
+7.3.Nosroajustossubseduontosao primeiro, o interrogno minimo do um ano soracontado a partir
+dos ofoitos ﬁnancoiros do ultimo reajuste.
+7.4. No caso do atraso ou nao divulgacao do(s) indice (s)do roajustamonto, o contratante pagara ao
+contratado a importéncia calculada pola ultima variacao conhocida, liduidando a diforenca
+corrospondonte tao logo seja(m)divulgado(s)o(s)indicels)dofinitivols).
+7.5. Nas afericoes finals, o(s) indicels) utilizado(s) para reajuste serélao), obrigatoriamonte, o(s)
+dofinitivo(s).
+7.6. Caso o(s) indice(s) estabolocidols) para reajustamonto vonha(m) a sor oxtinto(s) ou do qualduor
+forma nao possa(m)mais sor utilizadols),sera(éo)adotado(s),em substituicao, o(s)due vier(em) a
+sor dotorminado(s) pola legislacao entao om vigor.
+5 v.
+I
+:_ . .1’;
+,,.
+Fzeioitzszo doSosa-adore?ompea§CB Wu l ¢..__._... _,__ _,..-..-,_,... , of/’Y?
+»~-i.»..< ...»,~/ .. r..- . . - ~* -
+W \ ">’¥‘ K
+at ~.1* 1- Q " ‘W .
+;._.;. .,— \_-1 ix» ~.-;»;._-;.;.-_;-,:_._.-.....---.-W»!-.1. .1»
+8%,,
+1/
+E ‘<1sci E ’aia o o eaara
+2:.%:§.~§?‘., . ' .....,_M
+1 "““-~~»~.._
+ijK1.,_,1
+\/W“.5*‘
+1
+Q _{"\Fa
+7 __ _. i . . . e , P - 14"‘ 5"» '““‘*--»,... > wig} ‘,..,_(_ W N NW
+~15.t.....
+Frsa§o%tm:aiaﬁtzaioipai do ﬁaaaéor Fompoa
+7.7.Naausonciado provisaolegalduanto ao indicosubstituto, aspartosolegeraonovo indico oficial,
+para roajustamento do progodo valor remanosconto,por moio do termo aditivo.
+7.8. O roajusto sera roalizado por apostilamento.
+8. CLAUSULA OITAVA - OBRIGAQDES DO CONTRATANTE (art. 92, X, XI e XIV)
+8.1.Saoolorigacoesdo Contratante:
+8.2. Exigir o cumprimonto do todas as obrigacoes assumidas polo Contratado, do acordo com o
+contrato o sous anoxos;
+8.3. Pocobor o objoto no prazo o condicoos estabolocidas no Termo do Roforéncia;
+8.4. Notiﬁcar o Contratado, por oscrito, soloro vicios, dofoitos ou incorrecoes voriﬁcadas no objoto
+fornocido, para due soja por ole sulostituido, roparado ou corrigido, no total ou om parte, as suas
+oxponsas;
+8.5. Acompannar e fiscalizar a oxocucao do contrato o o cumprlmonto das obrigacoes polo
+Contratado;
+8.6. Comunicar a omprosa para omissao do Nota Fiscal om rolacao a parcola incontroversa da
+oxecucéo do objeto, para ofoito do liduidacao e pagamonto, duando nouvor controvérsia sobre a
+oxocucao do olojoto, duanto a dimonsao, dualidado o duantidado, conformo o art. 143 da Lei n°
+14.133,do 2021;
+8.7.Efetuar o pagamonto ao Contratado do valor correspondonte a exocucéodo objeto, no prazo,
+forma e condicoos estabelecidosno presenteContrato e noTermo do Peferoncla;
+8.8.Aplicar ao Contratado assancoesprovistasna lei e nestoContrato;
+8.9. Cientificar o orgéo do reprosontacaojudicial da Aclvocacia-Geralda Uniao para adocéo das
+medidas cabiveisduando do doscumprimonto do obrigagoespolo Contratado;
+8.10. Explicitamonto emitir dociséo sobre todas as solicitacoes e roclamagoes rolacionadas a
+oxecucéo do prosente Contrato, ressalvadosos reduorimentos manifestamonto importinentes,
+moramento protolatorios ou do nonhum intoresso para a looaexocucao do ajusto.
+8.10.1.A Administracao tera 0 prazo do 1 (um) mos, a contar da data do protocolo do
+roduorimento para docidir, admitida a prorrogacaomotivada, por igual poriodo.
+8.11.Responderoventuais pedidos do reostabelocimentodo eduilibrio oconomico-tinanceiro feitos
+polo contratado no prazo maximo de1 (um) mos.
+8.12.Notiﬁcar osomitontos dasgarantiasduanto aoinicio do processoadministrative paraapuracao
+do doscumprimonto do clausulas contratuais.
+8.13.Comunicar o Contratado na hipotose do posterior altoracao do projeto polo Contratanto, no
+caso do art. 93, §2°,da Loi n°14.133,do 2021.
+8.14.A Administracao nao rospondera por duaisduer compromissos assumidos polo Contratado
+com torceiros, ainda duo vinculados a oxocugao do contrato, bom como por dualduor dano causado
+a tercoiros om docorréncia do ato do Contratado, do sous emprogados, prepostos ou subordinados.
+9. CLAUSULA NONA — OBRIGAQDES DO QONTRATADO (art. 92, XIV, XVI e XVII)
+9.1.O Contratado dove cumprir todas as obrigacoos constantos dosto Contrato e do sous anoxos,
+assumindo como exclusivamonto sous os riscos e as dosposas docorrontos da boa e porfoita
+oxocucéo do olojoto, observando, ainda, as obrigacoes a soguir dispostas:
+9.2.lvlanter preposto acoito polaAdministracao no localdo servicopara ropresenta-lona oxocucao
+do contrato.
+9.3. A indicacao ou a manutencao do preposto da omprosa podera sor rocusada polo orgao ou
+ontidade, dosde duo dovidamontojustiﬁcada, dovondo a omprosa dosignar outro para o oxorcicio
+da atividado.
+l
+re’__..,-—
+ErofeétaraI‘§§z*.z2§ci;.§2Zdo§cnario1'Pom§c'o,5CE.
+~.._».....,,___w___M
+»».-.,.._,__
+l ris.
+Ii
+i
+>
+i
+1
+l
+i
+.. . . ....~2»~.,..».<....~ ~ QWm , _v_ H., “4/~*>>,<,.m»&W&
+<§w s~ ..==>==_ iv?_-
+=~.»»~wwr§Z.~w@,§/> ail-r§§.§r»
+Q“Q
+3\\Q}. .4-M e@
+>3»
+OC“;*“$4P.- .<\,.._=wz.;,. *~.{K.r\ ~~._‘”“i*J $2 iX M it .._.it.lgr,»~~,,.,we-1\11.~.~* Y;=:=:.¥,a,=.,g=;.;$&;z-.,=,>.-__,., ,2 , 4 i . \,,-,4»,-,5 _ , ._;=.-.;..5-.'~;>\¢-z'=o»=~r$,<,ir r . . K
+-~~4E....,_Mtwig »1 >../..~oi; --~-MA...» -1. » i ..§§ -_.,..»>.><».r¢->8 . we a ~../Mr» ~\~.._ 1.@>~~*“**~»...»~<~‘*‘\‘*»1~\.». . _ ~~-».M... . - . -4%,»,__WW
+1»~..-_.,.3,... .»
+Eatado do Ceaaé. ““““““““““““~~~--~.........-.a.,__~___
+Q3‘fl 55 5'”?\..,.,.
+Prafoiaaaa Eriamiaiyai do Soaiaéor Fompon
+D4-/\
+9.4. Atendor as determinacoes regulares omitidas polo fiscal do contrato ou autoridade superior
+(art.137,ll) e prostartodo osclarocimontoou informacao por olessolicitados;
+9.5.Alocar os empregados necessariesao perfoito cumprirnento dasclausulasdeste contrato, com
+habilitacao o connecimonto adeduados, fornecondo os materials oduipamentos, ferramentas o
+utensilios domandados, cuja duantidado, dualidado o tecnologia doverao atondor as
+rocomondacoesdo boatecnica e a legislacaodo regéncia;
+9.6.Peparar,corrigir, remover, roconstruir ou substituir, assuasoxpensas,no total ou em parte, no
+prazo fixado polo fiscal do contrato, os servicos nos duais so verificarem vicios, dofeitos ou
+incorrocoes rosulta ntos da oxecucao ou dos matoriais emprogados;
+9.7. Rosponsabilizar-so polos vicios e danos docorrontos da execucao do objeto, do acordo com o
+Codigo do Defosado Consumidor (Lei n° 8.078,do 1990),bom como por todo e dualduer dano
+causado a Administracao ou terceiros, nao roduzindo ossa responsabilidade a fiscalizacaoou o
+acompanhamento da exocucao contratual polo Contratante, due ficara autorizado a descontar dos
+pagamontos dovidos ou da garantia, caso oxigida no edital, 0 valor corrospondento aos danos
+sofridos;
+9.8.Naocontratar, durante avigencia do contrato, conjuge,companhoiro ou parente em linha rota,
+colatoral ou por afinidade, ate o torcoiro grau, do dirigente do contrata nto ou do fiscal ou gestor do
+contrato, nos tormos do artigo 48, paragrafo unico, da Lei n°14.133,do 2021;
+9.9. Quando nao for possivel a verificacao da regularidade no Cadastro do Fornocodoros, 0
+contratado dovera entregar ao setor responsavelpola fiscalizacaodo contrato, ate o dia trinta do
+mes seguinte ao da prestacao dos sorvigos,os seguintes documentos:1)prova do regularidade
+relativa a Seguridade Social;2) certidao conjunta relativaaostributos federais e a Divida Ativa da
+Uniao;3) certidoes due comprovem a regularidade peranto a FazendaMunicipal ou Distrital do
+domicilio ou sededo contratado; 4)Certidaodo Pegularidadedo FGTS- CPF;e 5)Certidao Negative
+do DébitosTrabalnistas— CNDT;
+9.10. Rosponsabilizar-so polo cumprimonto das obrigacoes provistas em Acordo, Convoncao,
+Dissidio Coletivo do Traloalno ou oduivalontes das categorias abrangidas polo contrato, por todas as
+obrigacoos trabalnistas, sociais,providenciarias,tributarias e as demais provistas em logislacao
+ospecifica, cuja inadimploncia nao transforo a responsabilidade ao Contratante;
+9.11.Comunicar ao Fiscaldo contrato, no prazo do 24 (vinto o duatro) horas,dualduer ocorroncia
+anormal ou acidonte due so verifiduo no local dos sorvicos.
+9.12.Prestartodo esclarocimentoou informacaosolicitadapolo Contratante ou por souspropostos,
+garantindo-lhos o acosso,a dualduer tempo, ao local dos trabalhos, bom como aos documentos
+rolativos a execucao do omproondimento.
+9.13. Paralisar, por doterminacao do Contratante, dualduer atividade duo nao esteja sendo
+exocutada do acordo com a boa tocnica ou due ponha om risco a seguranca do pessoas ou bens
+do tercoiros.
+9.14.Promovor a guarda, manutencao e vigilancia do materials, ferramentas, e tudo o duo for
+necessario a execucao do objeto, durante a vigéncia do contrato.
+9.15.Conduzir os trabalnos com ostrita obsorvancia as normas da logislacao pertinento, cumprindo
+as detorminacoos dos Poderos Publicos, mantendo sompre limpo o local dos sorvicos e nas
+melhoros condicoes do seguranca, higione e disciplina.
+9.16. Submotor proviamento, por escrito, ao Contratante, para analise e aprovacao, duaisduer
+mudancas nos motodos executives due fujam as ospocificacoos do memorial doscritivo ou
+instrumonto congenero.
+9.17.Nao pormitir a utilizacao do dualduer trabalho do menor do dozosseis anos, oxceto na condicao
+do aprendiz para os maiorosdo duatorzo anos,nem pormitir a utilizacaodo traloalhodo menor do
+dezoito anos em trabalno noturno, perigoso ou insalulore;
+fie.i%____.-.a-..-_-,_ _ _ <;>-»/$1»:ieétara tic i\e:2-actorPompom’CE I  
+f"~\‘1‘\T >9 R’? fﬁﬁ A-’$\i Cr".-’\_-‘\-9 &“‘<*\ K‘/‘T7 .13 iii i'\’“h’\ ‘T9,! '7 I ‘A 5.
+K .*/‘
+If
+g °21n§>AR¢§4$‘(<?$" g. “Q23 Q?
+“%?..
+8% A1»; »> . s _e-r.~\\.-\ ,~~»»M~ *<.<<.<“ '-5*‘ .: -ii gr ’».l'“"
+0 ;¢i§>,~ar~» . ft-._ s ¢\, 7,.‘_<s>=;.._j ._..;i >5,-5ii». r.-*"’§?>~>.' 5; \~»’~.i‘.3
+g, <,___:. A ,
+W; ‘M. ,,_ W ,.,,\.k Z‘57,
+ao
+i4#3gigs?
+2,....¢».._.‘,\__N V“
+w gm M M
+Eisaadodo Qoaara m?~“’3*’~1@\..s,_\_
+Frrofoimrsaatazaicigai do ﬁanaéor Fomyetx. "
+9.18. Manter durante teda a vigoncla do contrato, em cempatlbllldade com as ebrlgacees
+assumldas,todas ascendicoosexigidasparanabllitacae na licitacae;
+9.19.Cumprir, durante todo e periode do exocucae do contrato, a reserva do carges prevista om lei
+para pessoa com doficiéncia, para roabilitade da Providoncia Social eu para aprendiz, bom come as
+rosorvasdo carges provistasna legislacae(art.116);
+9.20.Cemprovar a reservado cargesa due so referoa clausulaacima,no prazofixade pole fiscal do
+contrato, com a indicacae dos emprogadesdue preencneram asreferidasvagas(art.116,paragrafe
+unlce);
+9.21.Guardar sigile sobre todas as infermacoes ebtidas em decerréncla do cumprimonte do
+contrate;
+9.22.Arcar com e onus decerronte do eventual oduivece no dimensionamento dos duantitatlves do
+sua proposta, inclusive duanto aos custos variaveis docorrontos do fatores futures o lncertes,
+dovondo cemplemonta-les, caso o previste inicialmonto om sua proposta nae soja satisfatorie para
+e atondlmonte do ebjote da centratacae, oxcote duando ocerrer algum des oventes arrolados no
+art. 124,ll, d, da Lei n°14.133,do 2021;
+9.23. Cumprir, além dos pestulades legals vlgentes do amblte federal, ostadual eu municipal, as
+normas do soguranca do Centratanto;
+9.24. Reallzara transicao contratual com transferéncia do cenheclmente, tecnelegia e técnicas
+omprogadas, sem porda do informacees,podendo exigir, inclusive,a capacitacaedos técnices do
+contratante eu da novaomprosaduo centinuara a exocucaedosservices;
+10.CLAUSULADECIMA-eB|2ieA<;eEsPERTINENTESALGPD
+10.1.As partos doverao cumprir a Lei n° 13.709,do 14do agosto do 2018(LGPD),duanto a todos es
+dados pesseaisa due tenham acesseem razae do cortame eu do contrate administrative due
+eventualmonte venha a sor flrmade, a partir da apresentacaeda proposta no precedimente do
+centratacae, lndopondentemente do declaracae eu do aceltacae expressa.
+10.2. Os dados ebtldes somonto pedorae sor utllizades para as finalldados due justlflcaram sou
+acossoo do acordo com a bea—fo o com es principles do art. 6° do LGPD.
+10.3.Evodado e cempartilnamente com tercolros dos dados ebtides fora das hipetosos pormltidas
+em Lei.
+10.4.AAdmlnistracae dovera sor infermada no prazo do 5 (cince) dias utols sobre todos es centratos
+do subeporacae firmades eu duo venham a sor colebrades pole Centratade.
+10.5.Terminade e tratamente dos dados nos tormos do art. 15da LGPD,e dover do contratado
+ellmlna-les, com oxcocae das nipotoses do art. 16da LGPD,incluinde aduelas em duo heuver
+nocossidado do guarda do decurnontacae para fins do cemprevacae do cumprimonte do
+ebrlgacoes legals eu centratuals e somonto onduante nae prescrltas ossas ebrlgacoos.
+10.6. E devor do contratado orientar e trolnar sous emprogades sobre es doveres, requisites e
+respensabilidados docorrontos da LGPD.
+10.7.O Centratade dovora exigir do subeporaderos o subcentratades e cumprimonte dos doveres
+da presonto clausula, pormanecende lntogralmente rospensavol per garantir sua ebservancia.
+10.8.O Contratanto pedera roalizar diligéncia para aforir e cumprimonte dessa clausula, dovondo e
+Centratade atender prentarnento oventuals podides do cemprevacae fermulades.
+10.9.O Contratade dovera prostar, no prazo flxade polo Centratanto, prerregavol justificadamente,
+duaisduer infermacoes acerca dos dados pesseais para cumprimonte da LGPD, inclusive duanto a
+eventual descarto realizado.
+10.10.Bancosdo dados fermados a partir do centratos aolmlnlstratlves,netadamonto aduoles due
+so prepenham a armazonar dados pesseais,devom sor mantides em ambiento virtual centrelado,
+com reglstre individual rastreavel do tratamontes roalizados (LGPD,art. 37),com cada acosso, data,
+--__ --_\__,_,_“_Wn
+../4
+\\ K’
+‘f? J.‘Q
+Ezcfeéozre do§r:zz;acio:'Pom;seo;"CE I %/ RA»--—-~ '\"~““"'“4\ la. -.—..~~.. -- »-.>--.~:—- nr\.»' nmnnﬂim I _ ix ‘
+i
+\
+i
+_ 7 ;,9~' >§><<~;@.,,§:%/ 2*;
+;;§;<§;s‘$1’1 , I , .»-e¢;,(,»/»~»~w,>>-,\-Zw11:7 I _ »/1%/z§,~¢<&s>z>s /r
+2 2
+t
+1»
+I
+3 § § $9 >5
+Q »~% §'“‘f”'\*:r,@13» \.4 It“,/3-1:3“,V;Q; Q; r~~.... 1
+- ' “
+:51 NW» T><4§M w“§"5/§§§:\
+M M ,
+' /1
+"‘*““"-~..~..,
+W ta» M _ '"”"‘"~~~W“qi/”
+{:5 5*:
+3;-itii CID‘rr
+‘\J\°§W;'\.J2\1"*1
+3-_.-~..“,_____M
+Estado do ﬁeaara --~»»~..~,..,_“
+tP1'e¥e%t"%.§.§:*aﬁtxzxicigei tie ﬁwaaazlairPmnpen
+horério e registro da finaiidade, para efeito de responsabiiizagao,em casode eventuais omissoes,
+desvios ou abusos.
+10.10.1.Os referidos bancos de dados devem ser desenvolvidos ern formato interoperavei, a
+ﬁm de garantir a reutiiizagao desses dados peia Administragéo nas hipoteses previstas na LGPD.‘
+10.11.O contrato esta sujeito a ser aiterado nos procedirnentos pertinentes ao tratarnento de dados
+pessoais, duando indicado peia autoridade competente, em especial a ANPD por rneio de opinioes
+técnicas ou recomendagoes, editadas na forma da LGPD.
+10.12.Os contratos e convénios de que trata o § 1°do art. 26 da LGPD deverao ser comunicados a
+autoridade nacionai.
+‘I1.CLAUSULA DECIMA SEGUNDA ~ INFRAQOES E SANQOES ADMINISTRATIVAS (art. 92, XIV)
+11.1.Comete infragao administrative, nos terrnos da Lei n°14.133,de 2021,o contratado que:
+a) der causa a inexecugao parciai do contrato;
+b) der causa a inexecugéo parciai do contrato que cause grave dano a Administragao ou ao
+funcionamento dos servigos pdbiicos ou ao interesse coietivo;
+c) der causaa inexecugaototal do contrato;
+d) ensejar o retardamento da execugao ou da entrega do objeto da contratagéo sem motivo
+justiﬁcado;
+e) apresentar documentagao faisa ou prestar declaragéo faisa durante a execugéo do
+contrato;
+f) praticar ato fraudulerito na execugaodo contrato;
+g) cornportar-se de modo inidoneo ou cometer fraude de quaiquer natureza;
+h) praticar ato iesivoprevisto no art.5°da Lein°12.846,de 1°de agosto de 2013.
+11.2.Seréoapiicadasaocontratado due incorrer nasinfragoesacima descritasasseguintes sangoesz
+i) Adverténcia, duando o contratado der causa a inexecugao parcial do contrato, sernpre que
+nao sejustificar a imposigaode penaiidade mais grave (art.156,§2°,da Lei n°14.133,de 2021);
+H)impedimento de Iicitar e contratar, duando praticadas as condutas descritas nas aiineas
+“b”, “c” e “d” do subitem acima deste Contrato, sempre que nao se justiﬁcar a imposigao de
+penaiidade mais grave (art.156,§ 4°, da Lei n°1-4.133,de 2021);
+Hi) Deciaragaode inidoneidade para iicitar e contratar, quando praticadas as condutas
+descritas nas aiineas“e”, “g” e “h” do subitem acima deste Contrato, bem como nasaiineas“b”,
+“c” e “d”, que justifiquem a imposigao de penaiidade mais grave (art. 156,§5°, da Lei n°14.133, de
+2021).
+iv) Multaz
+1) i\/ioratoria de 1%(urn. por cerito) por dia de atraso injustiﬁcado sobre o vaior da
+parceia inadirnplida, ate o iirnite de 30 (trinta) dias;
+2) i\/ioratoria de 0,07% (sete centésimos por cento) do valor total do contrato por dia
+de atraso injustificado, ate o maximo de 2%(dois por cento), peia inoioservéncia do prazo ﬁxado para
+apresentaoéo, suplementagao ou reposigéo da garantia.
+a. O atraso superior a 30 (TRINTA) dias autoriza a Adrninistragéo a promover a
+extingéo do contrato por descumprimento ou curnprimento irregular de suasclausulas,conforrne
+dispoe o inciso i do art. 137da Lei 11.14.13}de 2021.
+3) Compensatoria, para as infragoes descritas nas aiineas “e” a "h" do subitern 12.1,de
+10 % a 30% do vaior do Contrato.
+4) Cornpensatoria, para a inexecugao totai do contrato prevista na aiinea “c” do
+subitern 11.1,de 20% a 30% do vaior do Contrato.
+1
+as 1%?
+tr/7),;)i‘rr
+*5‘)E ea
+‘--N.,,_”____
+-a..___\_
+1‘
+( K
+W W Poznpew’CE k'~---* ‘/'/"'~'/--- ‘*1--<~* *~~ Hi-\— >~»-Wrnnhﬂnkﬁ _1 :1 ‘W 5;‘3
+1~ »m“m¥M"c%%%@: r ,;w;,,~..;~.»=»,%.,
+; -» \’\T§.’;,""
+s_>~>:i>>2;~.; ¢
+w.
+<»><
+I A
+».'i'='i .»;\~~ A *1’ < *“~ M .
+Q §\.‘Y=.-~i -
+% ,1. " "~ ~~-rm‘
+aaﬁaaa 4,2- 39?I
+:2WM if; 4.”)21>’I*"a
+Estardeﬁe £Iea.t"a‘i --....____.,_______‘__W~
+-._,,_
+Frefeirtrra ﬁtxzxricipai ée ﬁanaéer faampea """""*"--
+5) Para infragao descrita na alinea “b” do subitem12.1, a multa sera de 20.% a 30% do
+valor do Contrato.
+6) Para infragoes descritas na alinea “d" do subitem 12.1,a multa sera de 5%a 20% do
+valor do Contrato.
+7) Paraa infragaodescrita na alinea"a"do subitem 12.1,a multa serade 8%a 25%do
+valor do Contrato, ressalvadas as seguintes infragoes:
+11.3.A aplicagaodassangoesprevistasnesteContrato nao exclui,em hipotese alguma, a obrigagao
+de reparagao integral do dano causado ao Contratante (art.156, §9°,da Lei n°14.133,de 2021)
+11.4.Todas as sangoes previstas neste Contrato poderao ser aplicadas cumulativamente com a
+multa (art. 156,§7°,da Lei n°14.133,de 2021).
+11.4.1.Antes da aplicaoao da multa sera facultada a defesa do interessado no prazo de 15
+(quinze) dias Citeis,contado da data de sua intimagao (art. 157,da Lei n°14.133,de 2021)
+11.5.Se a rnulta aplicada e as indenizagoescabiveis forerri superiores ao valor do pagamento
+eventualmente devido pelo Contratante aoContratado,além da perda dessevalor,a diferengasera
+descontada da garantia prestada ou sera cobrada judicialmente (art.156,§8°, da Lei n°14.133, de
+2021).
+11.6.Previamente ao encarninharnento a copranga judicial, a multa podera ser recolhida
+adrninistrativamente no prazo maximo de 10 (dez) dias, a contar da data do recebimento da
+cornunicaoao enviada pela autoridade cornpetente.
+11.7.A aplicagaodassangoesrealizar~se-aem processoadrninistrativo que assegureo contraditério
+e a ampla defesaao Contratado,observando-seo procedirnento previsto no caput e paragrafosdo
+art. 158da Lei n°14.133,de 2021,para as penalidadesde impedirnento de licitar e contratar e de
+declaragaode inidoneidade paralicitar ou contratar.
+11.8.Naaplicagaodassangoesseraoconsiderados(art.156,§1°,da Lein°14.133,de 2021):
+a) a natureza e a gravidade da infragao cometida;
+b) as peculiaridades do caso concreto;
+c) ascircunstancias agravantesou atenuantes;
+d) os danos due deia provierem para o Contratante;
+e) a irnplantagao ou o aperteigoarnento de programa de integridade, conforme normas e
+orientagoes dos orgaos de controle.
+11.9.Osatos previstoscomo infragoesadrninistrativasna Lei n°14.133,de 2021,ou em outras leisde
+licitagoese contratos da Administragao Pfiblica due tarnbérn sejam tipiﬁcados como atos lesivos
+na Lei n° 12.846,de 2013,serao apurados ejulgados conjuntamente, nos mesmos autos, observados
+o rito procedirnental e autoridade cornpetente definidos na referida Lei (art. 159).
+11.10.A personalidadejuridica do Contratado poderaserdesconsideradasernpre que utilizada com
+abuso do direito para facilitar, encobrir ou dissirnular a pratica dos atos ilicitos previstos neste
+Contrato ou para provocar confusao patrirnonial, e, nesse caso, todos os efeitos das sangoes
+aplicadas a pessoa juridica serao estendidos aos seus administradores e socios com poderes de
+administragao, a pessoajuridica sucessora ou a empresa do rnesmo ramo com relagao de coligagao
+ou contro1e,de fato ou de direito, com o Contratado, observados, ern todos os casos, o contraditorio,
+a arnpla defesae a obrigatoriedade de analisejuridica prévia(art.160,da Lein°14.133,de 2021)
+11.11.O Contratante devera,no prazomaximo de 15(quinze)diasUteis,contado da data de aplicagao
+da sangéo, informar e manter atualizados os dados relativos as sangoes por ela aplicadas, para ﬁns
+de publicidade no Cadastro Nacional de Empresaslnidoneas e Suspensas(Ceis)e no Cadastro
+Nacional de Empresas Punidas (Cnep), instituidos no ambito do Poder Executivo Federal. (Art. 161,
+da Lei n°14.133,de 2021)
+11.12.As sangoes de impedirnento de licitar e contratar e declaragao de inidoneidade para licitar ou
+contratar sao passiveis de reabilitagao na forma do art. 163da Lei n° 14.133/21.
+1))Wale§<ermdr>1'FemgreefCE. Whurry-v 4 /\-'1~*'~\=s.~i~\i”.-..~.~....4-. /'<I1Y—. s .1; i\#§/3ran; "1 I I ... L“,/ii’;
+14/itr
+\‘
+>>
+~’<"&-‘>-3? .~~...
+.r;.w~~»r...."Q . .V . , ”"““ ~\.._,_W~Mv%:~1 "‘""
+hstade ﬁe Qearé """“"--»__L
+$4.» I‘5
+la LT‘{I11"F7
+_ *"~-~ _ ~- .\-,-.v»;,;j>,»;,;,//¢'-*‘ ( , if”; ‘i, . 1,
+‘,rt(' I ¢’*"~\¥ .,\\'-=1i 1 1. =.-ave» 1-. v/\\§, 4%? \ ~ 1,.»1,_
+1»i=6‘ w " 4
+§3»:=r:ie/*>)*Vr€§‘.»»§=~”~> .. -- -.111»:~ *\¥\\'.~A\ ..:a-H: ..... N 4
+6‘ V ~‘<1%
+§refe%tx.tx*aEtttzxtixrigrairte ﬁieszméexr§Q2¥3§€f“§..t
+11.13.Os debitos do contratado para corn a Administragao contratante, resultantes de rnulta
+administrativa e/ou indenizagoes,nao inscritosem divida ativa,poderaosercompensados,total ou
+parcialmente, com os creditos devidos pelo referido orgao decorrentes deste mesmo contrato ou
+de outros contratos administrativos due o contratado possua com o mesmo orgao ora contratante,
+na forrna da lnstrugao Norrnativa SEGES/MEn° 26, de 13de abril de 2022.
+12.c|_Ausu|_ADECIMA1'ERCElRA- DAEX‘1l'iNC}AOCONTRATUAL(art.92,XIX)
+12.1.O contrato sera extinto duando cumpridas asobrigagoesde arnbas as partes,ainda que isso
+ocorra antes do prazo estipulado para tanto.
+12.2.Seasobrigagoesnao forem cumpridas no prazoestipulado,a vigéncia ﬁcara prorrogada ate a
+conclusao do objeto, caso ern due devera a Administraeao providenciar a readequagao do
+cronograma fixado parao contrato.
+12.3.Quando a naoconclusaodo contrato referidano item anterior decorrerde culpa do contratado:
+a) ficara ele constituido em mora, sendo-lhe aplicaveis as respectivas sangoes
+ad ministrativas; e
+b) podera a Administragao optar pela extingao do contrato e, nesse caso,adotara as medidas
+admitidas em lei para a continuidade da execugao contratual
+12.4.O contrato podera serextinto antes de cumpridas asolorigagoesnele estipuladas,ou antes do
+prazo nele ﬁxado, por algum dos motivos previstos no artigo 137da Lei n° 14.133/21,bern como
+amigavelrnente, asseguradoso contraditério e a ampla defesa.
+12.4.1.Nestahipotese,aplicarn-setambém osartigos 138e 139da mesma Lei.
+12.4.2.A alteragao social ou a rnodificagaoda finalidade ou da estrutura da empresa nao
+ensejaraa extingao se nao restringir suacapacidadede concluir o contrato. '
+12.4.2.1.Se a operagaoimplicar rnudangada pessoajuridica contratada, devera ser
+formalizado termo aditivo paraalteragaosubjetiva.
+12.5.O termo de extingao,sernpredue possivel,seraprececlido:
+12.5.1..Balango dos eventos contratuaisja cumpridos ou parcialmente curnpridos;
+12.5.2..Relagao dos pagamentosja efetuados e ainda devidos;
+12.5.3..lndenizagoes e multas.
+12.6. A extingao do contrato nao conﬁgura obice para o reconhecimento do desequilibrio
+economico-financeiro, nipétese em que sera concedida indenizagao por rneio de termo
+indenizatorio (art.131,caput, da Lein.°14.133,de 2021).
+12.7.O contrato podera ser extinto caso se constate que o contratado mantern vinculo de natu reza
+tecnica, comercial, econornica,ﬁnanceira,traloalnistaou civil com dirigente do orgao ou entidade
+contratante ou corn agente pﬁiblico due tenna desempenhado fungao na licitagao ou atue na
+ﬁscalizagao ou na gestao do contrato, ou due deles seja conjuge, companheiro ou parente em linha
+reta, colateral ou por afinidade, ate o terceiro grau (art. 14,inciso iV, da Lei n.°14.133,de 2021).
+13.CLAUSULADECIMAQUARTA — DOTAQAOORQAMENTARIA(art. 92,VIII)
+13.1.As despesas decorrentes da presente contratagao correrao a conta de recursos especificos
+consignados no Orgamento da Secreta ria ......... .......................na dotagao:
+13.2.A dotagao relativa aos exercicios financeiros subsequentes sera indicada apés aprovagao da Lei
+Orgamentaria respectiva e liberagao dos creditos correspondentes, mediante apostilarnento.
+14.CLAUSULADEQMA QUlNTA— DOSCASOSOMlSSOS(art. 92, III)
+14.1.Oscasosornissosseraodecididos pelo contratante, segundo asdisposigoescontidas na Lei n°
+14.133,de 2021,e demais normas federais aplicaveise, subsidiariamente, segundo as disposigoes
+contidas na Lei n° 8.078, de1990 ~ Codigo de Detesa do Consumidor - e normas e principios gerais
+dos contratos.
+15.CLAUSULA|:>éc|MASEXTA- ALTERAQOES
+,,,W..i1’1 v r, .V if
+H“ mmmmmmmmm“H"""" §i£~.mEé§5§§&ZT§%E%éd@:Pmpeazriﬁ -
+_ “Kw
+aw;W. N\"‘“ ~~~~~~~-84 *4 ~\ ~ r -W»:f . “'r~~»~.M ‘.§i:,.:,:g. \,_/1,,Qw:ff? Z‘ M M
+. 3 ~ >»/ . . iii i' g
+-' ..¢.........rt'
+.. . .r;*§“‘I'¢.\’>\\{.;.¢3 ¢ » \ ",2$3 @116,“ \\\,...#\\¢;...;,v;\,, g
+/9 5:
+~
+1/‘; g \M4 ‘"1 \
+..x"iWW» Ms J
+1“.. J2
+55"; .3
+f ..()...'41’) 2...
+»~" ;\J.1;».'{L:‘
+Elstatiotie iieara _.,,_“““““““" -... my R 231-.Q ...__,__
+P3r;‘efe<it"t§t.*aFrttrixxieigaiea Seaadea Pnmpetsf ii -~___...Wf’*lQ_
+15.1.Eventuaisalteragoescontratuais reger-se-aopela disciplina dos arts.124e seguintes da Lei n°
+14.133,de 2021.
+15.2. O contratado e obrigado a aceitar, nas mesmas condigoes contratuais, os acrescirnos ou
+supressoes due se ﬁzerem necessarios, ate o limite de 25% (vinte e cinco por cento) do valor inicial
+atualizado do contrato.
+15.3.As alteragées contratuais deverao ser promovidas mediante celebragao de termo aditivo,
+submetido a previaaprovagaoda consultoriajuridica do contratante, salvonoscasosdejustiﬁcada
+necessidade de antecipagao de seus efeitos, nipotese em due a formalizacgaodo aditivo devera
+ocorrer no prazo rnaximo de1 (urn)mes (art.132da Lein°14.133,de 2021).
+15.4. Pegistros due nao caracterizam alteragao do contrato podern ser realizados por simples
+apostila, dispensada a celebragao de termo aditivo, na forma do art. 136da Lei n°14.133,de 2021.
+16.CLAUSULAoéciMASETIMA~puai.|c:A§/Fiio
+16.1.lncumbira ao contratante divulgar o presenteinstrumento no Portal Nacionaide Contratagoes
+Pﬁblicas (PNCP), na forma prevista no art. 94 da Lei 14.133,de 2021,bern como no respectivo sitio
+oﬁcial na Internet, em atengaoao art. 91,caput, da Lei n.°14.133,de 2021,e ao art. 8°,§2°,da Lei n.
+12.527,de 2011,c/c art. 7°, §3°,inciso V, do Decreto n. 7.724, de 2012.
+1'7.CLAUSULAoéc1MA0lTAVA-FORD(art.92,§1°)
+17.1.Fica eleito o Foro da Comarcade Senador Ponnpeuparadirimir os litigios que decorrerem da
+execugaodeste Termo de Contrato due nao puderem ser compostos pela conciliagao,conforme
+art. 92, §1°, da Lei n° 14.133/21.
+SENADOPPOMPEU/CE,
+cumN°--
+Responsével legal da CONTRATANTE
+1 CQNTRATADA ,
+Responsave legal da CONTRATADA ’
+TESTEMUNHAS2 l .
+1. W
+l.1W .
+"W" :1~- ..-,¢".-....-a-...-....»~e
+
+===== 00-ATA DE REALIZACAO E JULGAMENTO DA PROVA DE CONCEITO-GM-PE016.2026 OCR [Outros Documentos] =====
+, A gm
+NW >§,»s»
+L E >
+Estado do Cearé C ‘ ~~»..,\,
+Prefeitura Municipal ﬁe Senaclor Pompeu D-\‘* --___ l-.____“
+ATADEREALIZAQAOEJULGAMENTODAPROVADECONCEITO- PREGAOELETRGNICON°GM-PE016/2026
+PROCESSOADMINISTRATIVON°0000220260304/0001-oa
+As i1h15rnin do dia 28 de outubro de 2026, na sede da Prefeitura Municipal de Senador Pompeu/CE,
+reunirarn-se os membros da Cornissaode Avaliagaodesignados para proceder aojulgamento da Prova de
+Conceito (POC), referente a CONTRATACAO DE EMPRESA ESPECIALIZADA PARA A LOCACAO DE
+SOFTWARE, NA MODALIDADE SAAS (SOFTWARE COMO SERVICO), DESTINADO A ELABORACAO, GESTAO
+E PUBLICACAO DO PLANO DE CONTRATACOES AN UAL (PCA) PARA O EXERCiCiO DE 2027, COM SUPORTE
+TECNICO REMOTO, VISANDO ATEN DER AS NECESSIDADES DE DIVERSAS SECRETARIAS DO MUN|CiP|O DE
+SENADOR POMPEU — CE.
+A Comissao de Avaliaqao é composta pelos seguintes membros: Presidente: Otacilio Rodrigues da Silva
+Jijinior; Mernbro: lsac Ribeiro Pinheiro; Membro: CalebeTavaresArruda Alves Pinheiro.
+Registra-se que a Prova de Conceito foi realizada no dia 28 de outubro de 2026,as11h15min,ocasiao em que
+a empresa LIMATECHSERVICESLTDA,inscrita no CNPJn° 42.058542/OO01-65,devidamente representada,
+apresentou 0 sistema e suasfuncionalidades, conforme exigéncias previstas no instrumento convocatorio.
+Apos a realizagao da demonstragao, a Comissao procedeu a anélise técnica detalhada, com base no
+Questionario de Avaliagao constante no edital, contemplando os seguintes critérios: integragao com o
+PNCP, funcionalidades do sistema, usabilidade e acessibilidade, seguranga e controle de acesso,
+desempenho e estabilidade, backup e recuperagao de dados, documentagao e suporte.
+Apés analise minuciosa, a Comissao apurou os seguintes resultadosz
+0 Total de itens avaiiados:27
+I ltens atendidos: 27
+0 Taxade aprovagao:100,0%
+\/erificou-se que a soiugéo apresentada atendeu integralmente aos requisitos técnicos exigidos,
+destacando-se a integragéo efetiva corn 0 Portal Nacional de Contrataooes Pdblicas (PNCP),a automagéo
+dos processos,o bom desempenho do sistema, os rnecanisrnos de seguranga da informagao, bem como a
+adequada geragéo de relatorios gerenciais. Ademais, a solugao demonstrou satisfatoria usabiiidade, clareza
+na documentaoéo apresentada e suporte técnico cornpativel corn as necessidadesda Administragao.
+Ressalta-se que todos os itens foram devidamente demonstrados de forrna pratica durante a Prova de
+Conceito,possibilitandoavalidagaoobjetivadosrequisitosestabelecidosnoedital.
+Considerando que 0 edital estabeiece como critério minirno de aprovagao o atendimento de 90% dos
+requisitos avaliados,conforme item 10,e tendo a empresa alcangado 100%de atendirnento, a Comissao de
+Avaliagao conciui que a empresa LIMA TECHSERVICESLTDAesta APROVADA na Prova de Conceito, por
+atender plenarnente aos requisitos técnicos exigidos para execugao do objeto, nos termos do item 10 do
+instrumento convocatério.
+Nada rnais havendo a tratar, foi encerrada a presente sessao,Iavrando-se a presente ata, que apos lida e
+aprovada, sera assinada pelos rnembros da Comisséo.
+7 /7 ’Senador 90 eu E outubro
+/
+\ ora¢?i§iodrCi %/aJuniM__Presiden e __
+6.40/\x> Jazz),-0,
+lsac Ribeiro inheiro
+Mem ro
+2% mm/M MaCalebeTavaresArruda Alves Pinheiro
+Membro
+.._ _§_‘
+173$
+’ Y . 2.., QM \ I r ~'.<"\.S
+:=_=,,;--».,,.»
+Estado do Cearé 3’
+Prefeimra Municipal die Senador P0mPeu ~--
+5
+PROVA DE CONCEITO
+QUESTIONARIO DE AVALIACAO
+‘I. INTEGRAQAO COM O PNCP
+1.1O sistema é capaz de enviar o PCA para o Portal Nacional de Contratacoes Pubiicas (PNCP)
+automaticamente?
+121Sim D Nao
+1.2O envio de dados ao PNCP é reaiizado sem erros e em conformidade com as exigéncias do
+portal?
+I21Sim D Nao
+1.3O sistema mantém a sincronizacaoconstante corn o PNCPparagarantir a atuaiizagaocontinua
+dos dados?
+I21Sim D Nao
+1.4 O processo de integragao foi testado em diferentes cenarios e com dados de diferentes
+secretarias?
+[XISim D Nao
+2. FUNCIONALIDADE DO SISTEMA
+2.1O sistema permite a consoiidacéo das demandas de todas as secretarias no PCA de forma
+centraiizada?
+I21Sim D Nao
+2.2 O sistema permite importar dados de contratacoes anteriores e recorrentes de forma eficiente?
+I21Sim D Nao
+2.3O sistematem ferramentas automatizadasparaacompanhamento e atualizacaodo PCA?
+I21Sim D Néo
+2.4 O sistema gera relatorios gerenciais detalhados e customizaveis?
+[Z1Sim D Nao
+2.5.O sistema possui os catalogos CATMAT(materiais) e CATSER(servicos)integrados de forma
+nativa,disponibiiizados como padrao paraa selegaodos itens do PCA?
+Sim D Néo
+3. USABILIDADEEACESSIBILIDADE
+3.1.A interface do sistema é clara,intuitiva e facil de navegarparaosusuarios?
+IZISim D Nao
+3.2.As funcionalidades sao acessiveis em poucos cliques, sem complexidade excessiva?
+[XISim D Nao
+3.3.O sistema é acessiveivia dispositivosmoveis (seaplicavel)?
+Sim D Nao
+3.4.0 treinamento oferecido é suficiente paracapacitar os usuariossem diﬁculdades?
+IZISim D Nao
+4. SEGURAN§A E CONTROLE DE ACESSO
+4.1O sistema permite a criacao de muitiplas credenciais de acesso para diferentes secretaries’?
+121Sim D Nao
+4.2 O controle de acesso é baseado em permissoes configuraveis por secretaria ou usuario?
+Sim D Nao
+4.3.Osdados saocriptografados durante 0 armazenamento e atransmissao?
+Sim D Néo
+4.4.Existeum sistemade auditoria de logsque registreosacessose modiﬁcacoesfeitas nosistema?
+Sim D Nao
+5. DESEMPENHOE ESTABILIDADE
+5.10 sistema apresenta bom desempenho em ambientes de grande volume de dadosetrafego de
+usuariossimuitaneos? /»
+\_
+"" “ (
+’\%'\ w - D
+swﬁ
+_ »~. , I.‘
+. .. ,.. . __\H'
+Estadodo Ceairé ____1
+Prefeitmta Municipal die Senador Pompeu ’ -
+Sim D Nao
+5.2O sistema funciona de maneira estaveldurante 0 usocontinuo e em horariosde pico?
+Sim D Nao
+5.3 O tempo de resposta do sistema é adequado (tempo de carregamento das péginas e resposta
+ao usuario)?
+El Sim D Nao
+6. BACKUP E RECUPERAQAO DE DADOS
+6.1.O sistema implementa rotinas automaticas de backup?
+I21Sim D Nao
+6.2.O sistema permite a recuperacaode dadosde forma eficiente em casode falhas?
+Sim D Nao
+6.3.A politica de retencao de backupsestaclarae é eficazpara prevenir a perda de dados?
+I21Sim D Nao
+7. DOCUMENTAQAO E SUPORTE
+7.1A documentacao técnica fornecida pelo fornecedor é clara e detalha todos os processos
+operacionaise de manutengao?
+lZlSim D Nao
+7.2.O suporte técnico é oferecido de forma eficiente e dentro dos prazosestipulados?
+I21Sim D Nao
+7.3.O sistema oferece recursosde autoajuda,como tutoriais ou FAQs?
+I21Sim D Nao
+7.4. Foi apresentado Certiﬁcado de Registro de Prograrna de Computador expedido pelo INPI -
+lnstituto Nacional da Propriedade industrial, em nome da licitante, referente ao sistema ofertado?
+I21Sim D Nao
+7.5. O quesito 7.4 compoe a avaliacao de forma cumulative, néo constituindo, isoladamente
+considerado, requisito de habilitagao, dada a natureza facultativa do registro de programa de
+computador (Lein° 9.609/1998,art. 2°,§3°).
+7.6. A Comisséo Técnica apresentara relatério técnico com a conclusao final de APROVACAO ou
+REPROVAQAO.Em caso de reprovacao,o relatorio indicara as especiﬁcacoese os critérios objetivos
+nao atendidos.
+7.7. Reprovado o licitante, sera convocado o proximo classificado, sucessivamente, até a apuracéo de
+proposta que atenda a todos os requisitos
+Senador / pe CE e outubr de 2026
+-*i Otacilio Rodr Silva30%
+Presidente
+J /5/éiel/tolsac Ribeiro Pinheiro
+Membro
+jam &7[MZéM/M
+CalebeTavaresArruda AlvesPinheiro
+Membro

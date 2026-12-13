@@ -2,7 +2,7 @@
 {% import "_abas.html" as ab %}
 {% block title %}Serviços{% endblock %}
 {% block status %}{% if ultima %}<span>Última busca no PNCP</span> <b>{{ dt(ultima) }}</b> <span><i>· </i>{{ abertas }} abertas no CE</span>{% else %}O robô ainda não rodou{% endif %}{% endblock %}
-{% block topo %}{{ ab.topo('servicos', none, total, tarefa) }}{% endblock %}
+{% block topo %}{{ ab.topo('servicos', none, total, tarefa, foco) }}{% endblock %}
 
 {% block barra %}
 <form class="barra" method="get" id="filtros">
@@ -29,12 +29,14 @@
 {% block body %}
 {{ ab.aviso_tarefa(tarefa, sync) }}
 <div class="kpis">
-  {{ ab.kpi('Licitações de serviço abertas', total) }}
+  {{ ab.kpi('Licitações de sistemas abertas' if foco == ['Software / sistemas / licenças'] else 'Licitações de serviço abertas', total) }}
   {{ ab.kpi('Fecham em 7 dias', semana, 'urg' if semana else '') }}
   {{ ab.kpi('Valor estimado somado', brl(valor_total, 0)) }}
   {{ ab.kpi('Categorias no filtro', (cats|length) if cats else 'todas') }}
 </div>
 
+{% if foco %}<p class="tiny muted">Portal no foco: {{ foco|join(', ') }}. Produtos e as outras categorias estão escondidos (<a href="/config#foco">Ajustes</a>).</p>{% endif %}
+{% if not foco or foco|length > 1 %}
 <details class="filtro-cats" {{ 'open' if aberto }}>
   <summary>
     <span class="fc-tit">Filtrar por categoria de serviço</span>
@@ -64,6 +66,7 @@
     </div>
   </form>
 </details>
+{% endif %}
 
 {% if lista %}
 <div class="tabela-lics">

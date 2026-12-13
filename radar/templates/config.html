@@ -3,7 +3,7 @@
 {% block body %}
 {% if tarefa.nome and not tarefa.fim %}<meta http-equiv="refresh" content="20">{% endif %}
 
-{% if request.query_params.get('ok') %}<div class="note">Salvo. As margens foram recalculadas.</div>{% endif %}
+{% if request.query_params.get('ok') == '1' %}<div class="note">Salvo. As margens foram recalculadas.</div>{% endif %}
 
 <form method="post" action="/config" class="panel">
   <h3>Conta da margem</h3>
@@ -36,6 +36,26 @@
     <label>Hora do resumo da manhã<input name="resumo_hora" value="{{ cfg.resumo_hora }}" inputmode="numeric" style="width:70px"></label>
   </div>
   <button class="pri">Salvar</button>
+</form>
+
+<form method="post" action="/config/foco" class="panel" id="foco">
+  <h3>Foco do portal</h3>
+  {% if request.query_params.get('ok') == 'foco' %}<div class="note small">Foco salvo.</div>{% endif %}
+  <label class="chk"><input type="checkbox" name="foco_ligado" value="1" {{ 'checked' if foco }}>
+    Mostrar só as licitações das categorias marcadas abaixo (esconde Produtos e as outras categorias de serviço)</label>
+  <div class="fc-grupos">
+  {% for g, itens in grupos %}
+    <fieldset class="fc-grupo">
+      <legend>{{ g }}</legend>
+      {% for c, _a, _b, _x in itens %}
+      <label class="fc-op"><input type="checkbox" name="foco_cat" value="{{ c }}" {{ 'checked' if c in (foco or foco_padrao) }}><span>{{ c }}</span></label>
+      {% endfor %}
+    </fieldset>
+  {% endfor %}
+  </div>
+  <p class="tiny muted" style="margin:0">Ligado sem nenhuma categoria marcada, fica só "Software / sistemas / licenças". Os alertas do Telegram de produtos continuam
+    enquanto "avisar oportunidades novas" estiver marcado acima.</p>
+  <button class="pri">Salvar foco</button>
 </form>
 
 {% set e = cfg.empresa or {} %}
