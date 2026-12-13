@@ -1,0 +1,11 @@
+caririacu_ata;https://pncp.gov.br/pncp-api/v1/orgaos/06738132000100/compras/2026/63/arquivos/7
+caririacu_edital;https://pncp.gov.br/pncp-api/v1/orgaos/06738132000100/compras/2026/63/arquivos/1
+caririacu_anexo;https://pncp.gov.br/pncp-api/v1/orgaos/06738132000100/compras/2026/63/arquivos/3
+caririacu_homolog;https://pncp.gov.br/pncp-api/v1/orgaos/06738132000100/compras/2026/63/arquivos/9
+itaicaba_laudo_poc;https://pncp.gov.br/pncp-api/v1/orgaos/07403769000108/compras/2026/52/arquivos/5
+itaicaba_anexo_tr;https://pncp.gov.br/pncp-api/v1/orgaos/07403769000108/compras/2026/52/arquivos/4
+solonopole_poc;https://pncp.gov.br/pncp-api/v1/orgaos/07733256000157/compras/2026/92/arquivos/11
+solonopole_tr;https://pncp.gov.br/pncp-api/v1/orgaos/07733256000157/compras/2026/92/arquivos/7
+altaneira_poc;https://pncp.gov.br/pncp-api/v1/orgaos/07385503000171/compras/2026/71/arquivos/2
+altaneira_edital;https://pncp.gov.br/pncp-api/v1/orgaos/07385503000171/compras/2026/71/arquivos/1
+taua_tr;https://pncp.gov.br/pncp-api/v1/orgaos/07849532000147/compras/2026/89/arquivos/3
