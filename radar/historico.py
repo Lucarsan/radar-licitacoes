@@ -91,7 +91,7 @@ def _gravar(caminho, rows):
         w.writerows(rows)
 
 
-def rodar(entrada, saida):
+def rodar(entrada, saida, so_textos=False):
     with open(entrada, encoding="utf-8-sig") as f:
         lista = list(csv.DictReader(f))
     pasta = saida + "_textos"
@@ -104,6 +104,8 @@ def rodar(entrada, saida):
                 f.write(txt)
             print(f"  {r['id_pncp']}: {info['modo_disputa']} · {info['n_arquivos']} arquivos · {len(txt)} caracteres", flush=True)
     _gravar(saida + "_compras.csv", compras)
+    if so_textos:
+        return
     cnpjs = sorted({r["cnpj"] for r in lista})
     with ThreadPoolExecutor(4) as ex:
         orgaos = [x for ls in ex.map(_orgao, cnpjs) for x in ls]
@@ -115,5 +117,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("entrada")
     ap.add_argument("--saida", default="analises/historico")
+    ap.add_argument("--so-textos", action="store_true", help="só baixa os documentos (sem o histórico dos órgãos)")
     a = ap.parse_args()
-    rodar(a.entrada, a.saida)
+    rodar(a.entrada, a.saida, a.so_textos)
