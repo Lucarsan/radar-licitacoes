@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/project-thread-s3o9hr]
-    paths: ["radar/act.py", ".github/workflows/act.yml", "analises/entrada/**"]
+    paths: ["radar/act.py"]
 
 permissions:
   contents: write

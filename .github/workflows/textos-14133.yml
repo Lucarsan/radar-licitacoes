@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/project-thread-s3o9hr]
-    paths: [".github/workflows/textos-14133.yml]
+    paths: [".github/workflows/textos-14133.yml"]
 
 permissions:
   contents: write
