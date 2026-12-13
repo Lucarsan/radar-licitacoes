@@ -1,0 +1,3863 @@
+
+
+===== Aviso de Contratação Direta [Aviso de Contratação Direta] =====
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+AVISO DE DISPENSA ELETRÔNICA Nº 2026020901-DE 
+PROCESSO ADMINISTRATIVO Nº 05010007/26 
+ 
+A(O) Secretaria de Administração e Finanças, por intermédio d a sua Autoridade 
+Competente, torna público para conhecimento dos interessados que na data, horário e 
+local indicados fará realizar Dispensa de Licitação sem disputa, com critério de 
+julgamento pelo Menor Preço por Item, na hipótese do Art. Art. 75, inciso II, nos termos 
+da Lei nº 14.133, de 1º de abril de 2021, Lei Complementar nº 123, de 2006 e demais 
+exigências previstas neste aviso de dispensa eletrônica e seus Anexos. 
+ 
+DADOS DA SESSÃO PÚBLICA 
+Data da sessão de julgamento das propostas: 20 de fevereiro de 2026. 
+Horário de julgamento das propostas: 09h:00min  
+Link: http://precodereferencia.m2atecnologia.com.br/usuario/login/certame/988ba8ee-
+79ea-4acb-b71c-c7ec3f58b905/ 
+ 
+1. OBJETO DA CONTRATAÇÃO DIRETA 
+1.1. O objeto da presente dispensa é a escolha da proposta mais vantajosa para a 
+contratação por dispensa de licitação, conforme condições, quantidades e exigências 
+estabelecidas neste Aviso de Contratação Direta e seus anexos. 
+1.2. A contratação será dividida em item, conforme tabela constante abaixo. 
+ITEM DESCRIÇÃO QTD UND V. UNIT V. TOTAL 
+1 Licença de aplicativo mobile especializado 
+em gestão de folha de pagamento 12 Mês R$ 5.086,67 R$ 61.040,04 
+Licença de aplicativo mobile especializado em gestão de folha de pagamento para IOS/Android, 
+elaboração e envio da REINF (Escrituração fiscal digital de retenções e outras informações fiscais, 
+parcelamento previdenciário PASEP, PGFN e Dívida Ativa da União  nos Tributos Federais, 
+acompanhamento da regularidade do município junto ao CAUC, Processamento da DCTF e Controle 
+de Certidões. 
+1.2.1. Havendo mais de um item faculta-se ao fornecedor a participação em 
+quantos forem de seu interesse.  
+1.3. O critério de julgamento adotado será o Menor Preço por item, observadas as 
+exigências contidas neste Aviso de Contratação Direta e seus Anexos quanto às 
+especificações do objeto. 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 1/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+ 
+2. PARTICIPAÇÃO NA CONTRATAÇÃO DIRETA 
+2.1. A participação na presente dispensa eletrônica se dará mediante Sistema de 
+Dispensa Eletrônica, disponível no endereço eletrônico 
+https://compras.m2atecnologia.com.br/. 
+2.1.1. Os fornecedores deverão atender aos procedimentos previstos para 
+cadastro no link https://compras.m2atecnologia.com.br/, para acesso ao sistema e 
+operacionalização. 
+2.1.2. O fornecedor é o responsável por qualquer transação efetuada diretamente 
+ou por seu representante no Sistema de Dispensa Eletrônica, não cabendo ao provedor 
+do Sistema ou ao órgão entidade promotor do procedimento a responsabilidade por 
+eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros não 
+autorizados. 
+2.2. Não poderão participar desta dispensa os fornecedores: 
+2.2.1. que não atendam às condições deste Aviso de Contratação Direta e seu(s) 
+anexo(s); 
+2.2.2. estrangeiros que não tenham representação legal no Brasil com poderes 
+expressos para receber citação e responder administrativa ou judicialmente; 
+2.2.3. que se enquadrem nas seguintes vedações: 
+a) autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou 
+jurídica, quando a contratação versar sobre obra, serviços ou fornecimento de bens a 
+ele relacionados; 
+b) empresa, isoladamente ou em consórcio, responsável pela elaboração do 
+projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja 
+dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do 
+capital com direito a voto, responsável técnico ou subcontratado, quando a contratação 
+versar sobre obra, serviços ou fornecimento de bens a ela necessários; 
+c) pessoa física ou jurídica que se encontre, ao tempo da contratação, 
+impossibilitada de contratar em decorrência de sanção que lhe foi imposta; 
+d) aquele que mantenha vínculo de natureza técnica, comercial, econômica, 
+financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 2/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão 
+do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral 
+ou por afinidade, até o terceiro grau; 
+e) empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, 
+de 15 de dezembro de 1976, concorrendo entre si; 
+f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do aviso, 
+tenha sido condenada judicialmente, com trânsito em julgado, por exploração de 
+trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo 
+ou por contratação de adolescentes nos casos vedados pela legislação trabalhista; 
+2.2.3.1. Equiparam -se aos autores do projeto as empresas integrantes do 
+mesmo grupo econômico; 
+2.2.3.2. aplica-se o disposto na alínea “c” também ao fornecedor que atue em 
+substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da 
+sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que 
+devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica 
+do fornecedor; 
+2.2.4. organizações da Sociedade Civil de Interesse Público - OSCIP, atuando 
+nessa condição (Acórdão nº 746/2014-TCU-Plenário); 
+2.3. Será permitida a participação de cooperativas, desde que apresentem 
+demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas 
+entre os cooperados e atendam ao art. 16 da Lei nº 14.133/21 e desde que pela natureza 
+do serviço o u pelo modo como é usualmente executado no mercado em geral, não 
+necessite de subordinação jurídica entre o obreiro e o contratado, bem como de 
+pessoalidade e habitualidade. 
+2.3.1. Em sendo permitida a participação de cooperativas, serão estendidas a elas 
+os benefícios previstos para as microempresas e empresas de pequeno porte quando 
+elas atenderem ao disposto no art. 34 da Lei nº 11.488, de 15 de junho de 2007. 
+                 
+3. INGRESSO NA CONTRATAÇÃO DIRETA E CADASTRAMENTO DA PROPOSTA 
+INICIAL 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 3/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+3.1. O ingresso do fornecedor na contratação direta se dará com o cadastramento de 
+sua proposta inicial, na forma deste item. 
+3.2. O fornecedor interessado, após a divulgação do aviso de contratação direta, 
+encaminhará, exclusivamente por meio do Sistema de Dispensa Eletrônica, a proposta 
+com a descrição do objeto ofertado, a marca do produto, quando for o caso, e o preço, 
+até a data e o horário estabelecidos para abertura do procedimento. 
+3.3. Todas as especificações do objeto contidas na proposta, em especial o preço, 
+vinculam a Contratada. 
+3.4. Nos valores propostos estarão inclusos todos os custos operacionais, encargos 
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam 
+direta ou indiretamente na prestação dos serviços; 
+3.4.1. Os preços ofertados na proposta inicial, serão de exclusiva responsabilidade 
+do fornecedor, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação 
+de erro, omissão ou qualquer outro pretexto. 
+3.5. Se o regime tributário da empresa implicar o recolhimento de tributos em 
+percentuais variáveis, a cotação adequada será a que corresponde à média dos efetivos 
+recolhimentos da empresa nos últimos doze meses.  
+3.6. Independentemente do percentual de tributo inserido na planilha, no pagamento 
+serão retidos na fonte os percentuais estabelecidos na legislação vigente. 
+3.7. A apresentação das propostas implica obrigatoriedade do cumprimento das 
+disposições nelas contidas, em conformidade com o que dispõe o Termo de Referência, 
+Projeto Básico ou Projeto Executivo, assumindo o proponente o compromisso de 
+executar os  serviços nos seus termos, bem como de fornecer os materiais, 
+equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades 
+adequadas à perfeita execução contratual, promovendo, quando requerido, sua 
+substituição. 
+3.8. Uma vez enviada a proposta no sistema, os fornecedores poderão retirá -la, 
+substituí-la ou modificá -la, até a data e o horário estabelecidos para abertura do 
+procedimento. 
+3.9. No cadastramento da proposta inicial, o fornecedor deverá, também, assinalar “sim” 
+ou “não” em campo próprio do sistema eletrônico, às seguintes declarações:  
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 4/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+3.9.1. que inexistem fatos impeditivos para sua habilitação no certame, ciente da 
+obrigatoriedade de declarar ocorrências posteriores; 
+3.9.2. que cumpre os requisitos estabelecidos no artigo 3° da Lei Complementar nº 
+123, de 2006, estando apto a usufruir do tratamento favorecido estabelecido em seus 
+arts. 42 a 49; 
+3.9.3. que está ciente e concorda com as condições contidas no Aviso de 
+Contratação Direta e seus anexos; 
+3.9.4. que assume a responsabilidade pelas transações que forem efetuadas no 
+sistema, assumindo como firmes e verdadeiras; 
+3.9.5. que cumpre as exigências de reserva de cargos para pessoa com deficiência 
+e para reabilitado da Previdência Social, de que trata o art. 93 da Lei nº 8.213/91. 
+3.9.6. que não emprega menor de 18 anos em trabalho noturno, perigoso ou 
+insalubre e não emprega menor de 16 anos, salvo menor, a partir de 14 anos, na 
+condição de aprendiz, nos termos do artigo 7°, XXXIII, da Constituição. 
+3.9.7. que compreende a integralidade dos custos para atendimento dos direitos 
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas 
+infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de 
+conduta vigentes na data de entrega das propostas. 
+3.9.8. que cumpre a cota de aprendizagem nos termos estabelecidos no art. 429 
+da CLT. 
+3.9.9. que, no ano -calendário de realização do certame licitatório, ainda não 
+celebramos contratos com a Administração Pública cujos valores somados extrapolem 
+a receita bruta máxima admitida para fins de enquadramento como empresa de pequeno 
+porte. 
+            
+4. JULGAMENTO DAS PROPOSTAS DE PREÇO 
+4.1. Na data e hor ário indicado para abertura e julgamento da contratação direta, será 
+verificada a conformidade da proposta classificada em primeiro lugar quanto à 
+adequação do objeto e à compatibilidade do preço em relação ao estipulado para a 
+contratação. 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 5/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+4.2. Não será admitida a contratação por valor superior ao valor estimado do item. Caso 
+a proposta classificada em primeiro lugar apresente valores acima dos limites 
+estimados, deverá ser promovida negociação para adequação, sob pena de 
+desclassificação da proposta. 
+4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que tenha 
+apresentado o melhor preço, para que seja obtida melhor proposta com preço 
+compatível ao estimado pela Administração. 
+4.2.2. A negociação poderá ser feita com os demais fornecedores classificados, 
+respeitada a ordem de classificação, quando o primeiro colocado, mesmo após a 
+negociação, for desclassificado em razão de sua proposta permanecer acima do preço 
+máximo definido para a contratação. 
+4.2.3. Em qualquer caso, concluída a negociação, o resultado será registrado na 
+ata do procedimento da contratação direta. 
+4.3. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da 
+data de sua apresentação. 
+4.4. Estando o preço compatível, será solicitado, a proposta readequada no prazo de 
+2(duas) horas. 
+4.4.1. É facultado ao agente de contratação prorrogar o prazo estabelecido para 
+apresentação da proposta readequada, a partir de solicitação fundamentada feita no 
+chat pelo licitante, antes de findo o prazo 
+4.5. No caso de aquisição de bens e serviços comuns, serão consideradas inexequíveis 
+as propostas cujos valores globais forem inferiores a 50% (cinquenta por cento) do valor 
+estimado pela Administração.  
+4.5.1. Se houver indícios de inexequibilidade da proposta de preço, ou em caso da 
+necessidade de esclarecimentos complementares, poderão ser efetuadas diligências, 
+para que a empresa comprove a exequibilidade da proposta. 
+4.5.2. Será aberto o prazo de 02(duas) horas para comprovação da exequibilidade. 
+4.5.3. O prazo mencionado no item anterior será divulgado no chat do sistema. 
+4.5.4. É facultado ao agente de contratação prorrogar o prazo estabelecido, a partir 
+de solicitação fundamentada feita no chat pelo licitante, antes de findo o prazo. 
+4.6. Será desclassificada a proposta vencedora que:  
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 6/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+4.6.1. contiver vícios insanáveis; 
+4.6.2. não obedecer às especificações técnicas pormenorizadas neste aviso ou em 
+seus anexos; 
+4.6.3. apresentar preços inexequíveis ou permanecerem acima do preço máximo 
+definido para a contratação; 
+4.6.4. não tiverem sua exequibilidade demonstrada, quando exigido pela 
+Administração; 
+4.6.5. apresentar desconformidade com quaisquer outras exigências deste aviso 
+ou seus anexos, desde que insanável. 
+4.7. Quando o fornecedor não conseguir comprovar que possui ou possuirá recursos 
+suficientes para executar a contento o objeto, será considerada inexequível a proposta 
+de preços que: 
+4.7.1. for insuficiente para a cobertura dos custos da contratação. 
+4.7.2. apresente preços global ou unitários simbólicos, irrisórios ou de valor zero, 
+incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos 
+respectivos encargos, ainda que o ato convocatório da dispensa não tenha estabelecido 
+limites mínimos, exceto quando se referirem a materiais e instalações de propriedade 
+do próprio fornecedor, para os quais ele renuncie a parcela ou à totalidade da 
+remuneração; 
+4.7.3. apresentar um ou mais valores da planilha de custo que sejam inferiores 
+àqueles fixados em instrumentos de caráter normativo obrigatório, tais como leis, 
+medidas provisórias e convenções coletivas de trabalho vigentes. 
+4.8. Erros no preenchimento da planilha não constituem motivo para a desclassificação 
+da proposta. A planilha poderá ser ajustada pelo fornecedor, no prazo indicado pelo 
+sistema, desde que não haja majoração do preço. 
+4.8.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que 
+não alterem a substância das propostas; 
+4.8.2. Considera -se erro no preenchimento da planilha passível de correção a 
+indicação de recolhimento de impostos e contribuições na forma do Simples Nacional, 
+quando não cabível esse regime. 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 7/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+4.9. Para fins de análise da proposta quanto ao cumprimento das especificações do 
+objeto, poderá ser colhida a manifestação escrita do setor requisitante do serviço ou da 
+área especializada no objeto. 
+4.10. Se a proposta vencedora for desclassificada, será examinada a proposta 
+subsequente, e, assim sucessivamente, na ordem de classificação. 
+4.11. Havendo necessidade, a sessão será suspensa, informando -se no “chat” a nova 
+data e horário para a sua continuidade. 
+4.12. Encerrada a análise quanto à aceitação da proposta, se iniciará a fase de 
+habilitação, observado o disposto neste Aviso de Contratação Direta e anexo. 
+ 
+5. HABILITAÇÃO 
+5.1. Os licitantes deverão encaminhar, nos termos do item 10 do Anexo I – Termo de 
+referência, os documentos de habilitação relacionados. 
+5.1.1. Será aberto o prazo de 02(duas) horas para apresentação dos documentos 
+de habilitação. 
+5.1.2. O prazo mencionado no item anterior será divulgado no chat do sistema. 
+5.1.3. É facultado ao agente de contratação prorrogar o prazo estabelecido, a partir 
+de solicitação fundamentada feita no chat pelo licitante, antes de findo o prazo. 
+5.2. Como condição prévia ao exame da documentação de habilitação do fornecedor 
+detentor da proposta classificada em primeiro lugar, será verificado o eventual 
+descumprimento das condições de participação, especialmente quanto à existência de 
+sanção que im peça a participação no certame ou a futura contratação, mediante a 
+consulta aos seguintes cadastros:  
+a) Registro Cadastral de Fornecedores do(a) Secretaria do Desenv. Econômico, 
+Aquicultura e Pesca (SEDEAP);  
+b) Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela 
+Controladoria-Geral da União (www.portaldatransparencia.gov.br/ceis); (Acórdão n° 
+1.793/2011 – Plenário); 
+c) Cadastro Nacional de Condenações Cíveis por Atos de Improbidade Administrativa, 
+mantido pelo Conselho Nacional de Justiça 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 8/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+(www.cnj.jus.br/improbidade_adm/consultar_requerido.php). (Acórdão n° 1.793/2011 – 
+Plenário); 
+d) Lista de Inidôneos mantida pelo Tribunal de Contas da União - TCU.  
+5.2.1. Para a consulta de fornecedores pessoa jurídica poderá haver a substituição 
+das consultas das alíneas “b”, “c” e “d” acima pela Consulta Consolidada de Pessoa 
+Jurídica do TCU (https://certidoesapf.apps.tcu.gov.br/);  
+5.2.2. A consulta aos cadastros será realizada em nome da empresa fornecedora 
+e também de seu sócio majoritário, por força do artigo 12 da Lei n° 8.429, de 1992, que 
+prevê, dentre as sanções impostas ao responsável pela prática de ato de improbidade 
+administrativa, a proibição de contratar com o Poder Público, inclusive por intermédio de 
+pessoa jurídica da qual seja sócio majoritário. 
+5.2.2.1. Caso conste na Consulta de Situação do Fornecedor a existência de 
+Ocorrências Impeditivas Indiretas, o gestor diligenciará para verificar se houve fraude 
+por parte das empresas apontadas no Relatório de Ocorrências Impeditivas Indiretas. 
+5.2.2.1.1. A tentativa de burla será verificada por meio dos vínculos 
+societários, linhas de fornecimento similares, dentre outros; 
+5.2.2.1.2. O fornecedor será convocado para manifestação previamente 
+à sua desclassificação. 
+5.2.3. Constatada a existência de sanção, o fornecedor será reputado inabilitado, 
+por falta de condição de participação. 
+5.3. Caso atendidas as condições de participação, a habilitação dos fornecedores será 
+verificada por meio do Cadastro de Fornecedores, nos documentos por ele abrangidos. 
+5.3.1. É dever do fornecedor atualizar previamente as comprovações constantes 
+do Cadastro de Fornecedores para que estejam vigentes na data da abertura da sessão 
+pública, ou encaminhar, quando solicitado, a respectiva documentação atualizada. 
+5.3.2. O descumprimento do subitem acima implicará a inabilitação do fornecedor, 
+exceto se a consulta aos sítios eletrônicos oficiais emissores de certidões lograr êxito 
+em encontrar a(s) certidão(ões) válida(s). 
+5.4. Havendo a necessidade de envio de documentos de habilitação complementares, 
+necessários à confirmação daqueles exigidos neste Aviso de Contratação Direta e já 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 9/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+apresentados, o fornecedor será convocado a encaminhá -los, em formato digital, após 
+solicitação da Administração, sob pena de inabilitação. 
+5.4.1. É facultado ao agente de contratação prorrogar o prazo estabelecido, a partir 
+de solicitação fundamentada feita no chat pelo licitante, antes de findo o prazo. 
+5.5. Somente haverá a necessidade de comprovação do preenchimento de requisitos 
+mediante apresentação dos documentos originais não-digitais quando houver dúvida em 
+relação à integridade do documento digital. 
+5.6. O fornecedor enquadrado como microempreendedor individual que pretenda auferir 
+os benefícios do tratamento diferenciado previstos na Lei Complementar n. 123, de 
+2006, estará dispensado (a) da prova de inscrição nos cadastros de contribuintes 
+estadual e municipal e (b) da apresentação do balanço patrimonial e das demonstrações 
+contábeis do último exercício. 
+5.7. Havendo necessidade de analisar minuciosamente os documentos exigidos, a 
+sessão será suspensa, sendo informada a nova data e horário para a sua continuidade. 
+5.8. Será inabilitado o fornecedor que não comprovar sua habilitação, seja por não 
+apresentar quaisquer dos documentos exigidos, ou apresentá-los em desacordo com o 
+estabelecido neste Aviso de Contratação Direta. 
+5.8.1. Na hipótese de o fornecedor não atender às exigências para a habilitação, o 
+órgão ou entidade examinará a proposta subsequente e assim sucessivamente, na 
+ordem de classificação, até a apuração de uma proposta que atenda às especificações 
+do objeto e as condições de habilitação. 
+5.9. Constatado o atendimento às exigências de habilitação, o fornecedor será 
+habilitado. 
+ 
+6. DA PROVA DE CONCEITO (POC) E DA CONTRATAÇÃO 
+6.1. Da prova de conceito (poc) e dos critérios objetivos de avaliação 
+6.1.1. Da realização da Prova de Conceito 
+6.1.1.1. Após a análise d os documentos de habilitação, a Administração 
+poderá convocar o fornecedor classificado provisoriamente em primeiro lugar para a 
+realização de Prova de Conceito (POC), através do chat do certame, previamente à 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 10/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+adjudicação e homologação, com a finalidade exclusiva de verificar o atendimento aos 
+requisitos técnicos e funcionais previstos no Termo de Referência. 
+6.1.1.2. A Prova de Conceito consistirá na demonstração prática do sistema 
+ofertado, em ambiente funcional, por meio da execução de procedimentos previamente 
+definidos, observados os critérios objetivos de avaliação estabelecidos neste Aviso. 
+6.1.1.3. A Prova de Conceito será realizada no prazo máximo de 02 (dois) 
+dias úteis, contados do primeiro dia útil subsequente à convocação, em data, horário e 
+local previamente informados pela Administração, devendo ocorrer de forma presencial. 
+6.1.1.4. A avaliação será realizada por Comissão Técnica de Avaliação, 
+formalmente designada, que se limitará a verificar o atendimento ou não atendimento 
+dos critérios objetivos abaixo descritos, vedada qualquer análise comparativa, subjetiva 
+ou baseada em juízo de valor. 
+6.1.1.5. A prova de conceito é comumente realizada na fase externa, utilizada 
+para certificar que a administração tenha certeza da adequação entre o objeto licitado e 
+a proposta apresentada pela licitante. Trata -se, portanto, usualmente, análise de 
+amostra realizada nas licitações para a contratação de soluções de tecnologia da 
+informação. 
+6.1.1.5.1. Nesse diapasão, assim se posiciona o TCU 
+ 
+“A Prova de Conceito (POC) regra geral é realizada na fase externa 
+da contratação pública, e destina-se a permitir que a Administração 
+contratante se certifique sobre a efetiva adequação entre o objeto 
+oferecido pelo licitante em sua proposta e as condiçõe s técnicas 
+estabelecidas no edital (vide o Acórdão nº 2763/2013 - Plenário, 
+TCU).” 
+ 
+6.1.1.5.2. Também é importante destacar que se encontra claramente 
+definido neste aviso a forma que será feita a prova de conceito, restando claro que tal 
+exigência é perfeitamente legal. 
+6.2. Dos critérios objetivos de avaliação da Prova de Conceito 
+6.2.1. Durante a Prova de Conceito, a solução apresentada deverá demonstrar, de 
+forma objetiva, o atendimento aos seguintes requisitos mínimos: 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 11/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+I 
+Interface do 
+Usuário 
+A) Interface intuitiva e de fácil utilização para administradores e usuários;  
+B) Acesso seguro por meio de login e senha, admitida autenticação de dois 
+fatores, quando aplicável. 
+II 
+Gestão de 
+Funcionários 
+C) Armazenamento seguro de informações funcionais e pessoais dos servidores, 
+incluindo nome, cargo, remuneração e dados bancários. 
+III 
+Folha de 
+Pagamento 
+D) Sistema de cálculo automático da folha de pagamento, considerando salários 
+fixos, benefícios e descontos; 
+E) Geração de resumos e demonstrativos de pagamento detalhados; 
+F) Disponibilização dos resumos de pagamento por meio eletrônico, permitindo 
+visualização ou download. 
+IV 
+Verbas e 
+Benefícios 
+G) Registro e gestão das verbas remuneratórias e benefícios concedidos aos 
+servidores. 
+V 
+Obrigações 
+Patronais 
+H) Cálculo automático das obrigações patronais incidentes sobre a folha de 
+pagamento; 
+I) Visualização e exportação de relatórios das obrigações patronais para fins de 
+controle e conformidade legal. 
+VI 
+Relatórios e 
+Análises 
+J) Geração de relatórios relacionados à folha de pagamento, encargos e verbas;  
+K) Exportação dos relatórios em formatos eletrônicos usuais, tais como PDF, CSV 
+ou planilha eletrônica. 
+VII 
+Segurança e 
+Conformidade 
+L) Adoção de mecanismos de segurança da informação; 
+M) Conformidade com a legislação vigente de proteção de dados pessoais, em 
+especial a Lei Geral de Proteção de Dados – LGPD. 
+ 
+6.3. Do resultado da Prova de Conceito 
+6.3.1. Será considerada aprovada a solução que atender a, no mínimo, 90% 
+(noventa por cento) dos requisitos listados no item 6.2. 
+6.3.2. O resultado da Prova de Conceito será registrado em relatório técnico, 
+indicando os requisitos atendidos e não atendidos. 
+6.3.3. Na hipótese de reprovação, será convocado o fornecedor classificado 
+subsequente, observada a ordem de classificação. 
+6.4. Após a homologação e adjudicação, caso se conclua pela contratação, será firmado 
+Termo de Contrato ou emitido instrumento equivalente. 
+6.4.1. O adjudicatário terá o prazo de 05 (cinco) dias úteis, contados a partir da 
+data de sua convocação, para assinar o Termo de Contrato ou aceitar instrumento 
+equivalente (Nota de Empenho, Carta Contrato ou Autorização), podendo a assinatura 
+ocorrer por meio da plataforma eletrônica em que se realiza o certame ou 
+presencialmente, conforme o caso, sob pena de decair do direito à contratação, sem 
+prejuízo das sanções previstas neste Aviso de Contratação Direta. 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 12/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+6.4.2. Alternativamente à convocação para comparecer perante o órgão ou 
+entidade para a assinatura do Termo de Contrato, a Administração poderá encaminhá -
+lo para assinatura, mediante correspondência postal com aviso de recebimento (AR) ou 
+meio eletrônico, para que seja assinado e devolvido no prazo de 03 (três) dias, a contar 
+da data de seu recebimento. 
+6.4.3. O prazo previsto para assinatura do contrato ou aceitação da nota de 
+empenho ou instrumento equivalente poderá ser prorrogado 1 (uma) vez, por igual 
+período, por solicitação justificada do adjudicatário e aceita pela Administração. 
+6.4.4. Na assinatura do contrato ou do instrumento equivalente será exigida a 
+comprovação das condições de habilitação e contratação consignadas neste aviso, que 
+deverão ser mantidas pelo fornecedor durante a vigência do contrato. 
+6.4.5. Caso o licitante vencedor não comprove as condições de habilitação exigidas 
+no edital, recuse -se a assinar o Termo de Contrato ou a aceitar, retirar ou receber o 
+instrumento equivalente, no prazo e nas condições estabelecidas, a Administração, 
+poderá, observada a ordem de classificação, convocar os licitantes remanescentes para 
+a celebração do contrato nas condições propostas pelo licitante vencedor. 
+6.4.5.1. Na hipótese prevista no item anterior, os licitantes remanescentes 
+deverão comprovar o atendimento aos requisitos de habilitação, sendo analisada a 
+respectiva proposta, bem como eventuais documentos complementares, podendo ser 
+realizada negociação, nos termos da legislação vigente. 
+6.4.5.2. Decorrido o prazo de validade das propostas indicado neste Edital 
+sem convocação para a contratação, os licitantes ficarão automaticamente liberados dos 
+compromissos assumidos, não lhes sendo exigível qualquer obrigação decorrente da 
+proposta apresentada. 
+6.4.5.3. Caso nenhum dos licitantes remanescentes aceite a contratação nas 
+condições previstas no item 6.4 .5, a Administração, observado o valor estimado da 
+contratação e sua eventual atualização, poderá: 
+I – Convocar os licitantes remanescentes, na ordem de classificação, 
+para negociação, visando à obtenção de condições mais vantajosas para a 
+Administração, ainda que o preço final seja superior ao do adjudicatário original; 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 13/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+II – Adjudicar e celebrar o contrato nas condições ofertadas pelos 
+licitantes remanescentes, respeitada a ordem classificatória, quando restar frustrada a 
+tentativa de negociação por melhores condições. 
+ 
+7. SANÇÕES 
+7.1. Comete infração administrativa o fornecedor que cometer quaisquer das infrações 
+previstas no art. 155 da Lei nº 14.133, de 2021, quais sejam:  
+7.1.1. dar causa à inexecução parcial do contrato; 
+7.1.2. dar causa à inexecução parcial do contrato que cause grave dano à 
+Administração, ao funcionamento dos serviços públicos ou ao interesse coletivo; 
+7.1.3. dar causa à inexecução total do contrato; 
+7.1.4. deixar de entregar a documentação exigida para o certame; 
+7.1.5. não manter a proposta, salvo em decorrência de fato superveniente 
+devidamente justificado; 
+7.1.6. não celebrar o contrato ou não entregar a documentação exigida para a 
+contratação, quando convocado dentro do prazo de validade de sua proposta; 
+7.1.7. ensejar o retardamento da execução ou da entrega do objeto da licitação 
+sem motivo justificado; 
+7.1.8. apresentar declaração ou documentação falsa exigida para o certame ou 
+prestar declaração falsa durante a dispensa eletrônica ou a execução do contrato; 
+7.1.9. fraudar a dispensa eletrônica ou praticar ato fraudulento na execução do 
+contrato; 
+7.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer natureza; 
+7.1.10.1. Considera-se comportamento inidôneo, entre outros, a declaração 
+falsa quanto às condições de participação, quanto ao enquadramento como ME/EPP ou 
+o conluio entre os fornecedores, em qualquer momento da contratação direta 
+7.1.11. praticar atos ilícitos com vistas a frustrar os objetivos deste certame; 
+7.1.12. praticar ato lesivo previsto no  art. 5º da Lei nº 12.846, de 1º de agosto de 
+2013. 
+ 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 14/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+7.2. O fornecedor que cometer qualquer das infrações discriminadas nos subitens 
+anteriores ficará sujeito, sem prejuízo da responsabilidade civil e criminal, às seguintes 
+sanções: 
+a) Advertência pela falta do subitem 7.1.1 deste Aviso de Contratação Direta, quando 
+não se justificar a imposição de penalidade mais grave; 
+b) Multa de 10% (dez por cento) sobre o valor estimado do(s) item(s) prejudicado(s) pela 
+conduta do fornecedor, por qualquer das infrações dos subitens 7.1.1 a 7.1.12;. 
+c) Impedimento de licitar e contratar no âmbito da Administração Pública direta e indireta 
+do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos, nos 
+casos dos subitens 7.1.2 a 7.1.7 deste Aviso de Contratação Direta, quando nã o se 
+justificar a imposição de penalidade mais grave; 
+d) Declaração de inidoneidade para licitar ou contratar, que impedirá o responsável de 
+licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes 
+federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos, no s casos 
+dos subitens 7.1.8 a 7.1.12, bem como nos demais casos que justifiquem a imposição 
+da penalidade mais grave; 
+7.3. Na aplicação das sanções serão considerados: 
+7.3.1. a natureza e a gravidade da infração cometida; 
+7.3.2. as peculiaridades do caso concreto; 
+7.3.3. as circunstâncias agravantes ou atenuantes; 
+7.3.4. os danos que dela provierem para a Administração Pública; 
+7.3.5. a implantação ou o aperfeiçoamento de programa de integridade, conforme 
+normas e orientações dos órgãos de controle. 
+7.4. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de 
+pagamento eventualmente devido pela Administração ao contratado, além da perda 
+desse valor, a diferença será descontada da garantia prestada ou será cobrada 
+judicialmente. 
+7.5. A aplicação das sanções previstas neste Aviso de Contratação Direta, em hipótese 
+alguma, a obrigação de reparação integral do dano causado à Administração Pública. 
+7.6. A penalidade de multa pode ser aplicada cumulativamente com as demais sanções. 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 15/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+7.7. A apuração e o julgamento das infrações administrativas, seguirão seu rito normal 
+na unidade administrativa. 
+7.8. O processamento do PAR - Processo de Apuração de Responsabilidade, não 
+interfere no seguimento regular dos processos administrativos específicos para 
+apuração da ocorrência de danos e prejuízos à Administração Pública resultantes de ato 
+lesivo cometido por pessoa jurídica, com ou sem a participação de agente público.  
+7.9. A aplicação de qualquer das penalidades previstas realizar -se-á em processo 
+administrativo que assegurará o contraditório e a ampla defesa ao 
+fornecedor/adjudicatário, observando-se o procedimento previsto na Lei nº 14.133, de 
+2021, e subsidiariamente na Lei nº 9.784, de 1999. 
+7.10. As sanções por atos praticados no decorrer da contratação estão previstas nos 
+anexos a este Aviso. 
+ 
+8. DAS DISPOSIÇÕES GERAIS 
+8.1. O procedimento será divulgado no sítio eletrônico oficial da Prefeitura Municipal de 
+Jaguaribara/CE(https://jaguaribara.ce.gov.br/) e no Portal Nacional de Contratações 
+Públicas – PNCP(https://www.gov.br/pncp/pt-br). 
+8.2. No caso de todos os fornecedores restarem desclassificados ou inabilitados 
+(procedimento fracassado), a Administração poderá: 
+8.2.1. republicar o presente aviso com uma nova data; 
+8.2.2. valer-se, para a contratação, de proposta obtida na pesquisa de preços que 
+serviu de base ao procedimento, se houver, privilegiando-se os menores preços, sempre 
+que possível, e desde que atendidas às condições de habilitação exigidas. 
+8.2.2.1. No caso do subitem anterior, a contratação será operacionalizada 
+fora deste procedimento. 
+8.2.3. fixar prazo para que possa haver adequação das propostas ou da 
+documentação de habilitação, conforme o caso. 
+8.3. As providências dos subitens 8.2.1 e 8.2.2 acima poderão ser utilizadas se não 
+houver o comparecimento de quaisquer fornecedores interessados, procedimento 
+deserto. 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 16/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+8.4. Havendo a necessidade de realização de ato de qualquer natureza pelos 
+fornecedores, cujo prazo não conste deste Aviso de Contratação Direta, deverá ser 
+atendido o prazo indicado pelo agente competente da Administração na respectiva 
+notificação. 
+8.5. Caberá ao fornecedor acompanhar as operações, ficando responsável pelo ônus 
+decorrente da perda do negócio diante da inobservância de quaisquer mensagens 
+emitidas pela Administração ou de sua desconexão. 
+8.6. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a 
+realização do certame na data marcada, a sessão será automaticamente transferida 
+para o primeiro dia útil subsequente, no mesmo horário anteriormente estabelecido, 
+desde que não haja comunicação em contrário. 
+8.7. Os horários estabelecidos na divulgação deste procedimento observarão o horário 
+de Brasília -DF, inclusive para contagem de tempo e registro no Sistema e na 
+documentação relativa ao procedimento. 
+8.8. No julgamento das propostas e da habilitação, a Administração poderá sanar erros 
+ou falhas que não alterem a substância das propostas, dos documentos e sua validade 
+jurídica, mediante despacho fundamentado, registrado em ata e acessível a todos, 
+atribuindo-lhes validade e eficácia para fins de habilitação e classificação. 
+8.9. As normas disciplinadoras deste Aviso de Contratação Direta serão sempre 
+interpretadas em favor da ampliação da disputa entre os interessados, desde que não 
+comprometam o interesse da Administração, o princípio da isonomia, a finalidade e a 
+segurança da contratação.  
+8.10. Os fornecedores assumem todos os custos de preparação e apresentação de suas 
+propostas e a Administração não será, em nenhum caso, responsável por esses custos, 
+independentemente da condução ou do resultado do processo de contratação. 
+8.11. Em caso de divergência entre disposições deste Aviso de Contratação Direta e de 
+seus anexos ou demais peças que compõem o processo, prevalecerá as deste Aviso. 
+8.12. Da sessão pública será divulgada Ata no sistema eletrônico. 
+8.13. Integram este Aviso de Contratação Direta, para todos os fins e efeitos, os 
+seguintes anexos: 
+8.13.1. ANEXO I – TERMO DE REFERÊNCIA; 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 17/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+8.13.2. ANEXO II – MINUTA DE TERMO DE CONTRATO. 
+    
+         Jaguaribara/CE, 10 de fevereiro de 2026. 
+ 
+ 
+Assinado eletronicamente 
+Secretaria de Administração e Finanças 
+Ana Maria Silva Sena 
+Ordenador(a) de Despesas 
+Assinado via IntGest Sign – ID: 346-618-7582 - Pág. 18/18 - Verificação: https://assinatura.intgest.com.br/3466187582/auth/
+
+
+===== ANEXO I - TERMO DE REFERENCIA [Outros Documentos] =====
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+ANEXO I - TERMO DE REFERÊNCIA 
+AVISO DE DISPENSA ELETRÔNICA N° 2026020901-DE 
+PROCESSO ADMINISTRATIVO Nº 05010007/26 
+ 
+1. DAS CONDIÇÕES GERAIS DA CONTRATAÇÃO 
+1.1. CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA DA 
+INFORMAÇÃO PARA FORNECIMENTO DE SOLUÇÃO TECNOLÓGICA, COM ACESSO 
+REMOTO, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS), DESTINADA À 
+GESTÃO ADMINISTRATIVA E FINANCEIRA, VISANDO ATENDER ÀS DEMANDAS DA 
+SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS DO MUNICÍPIO DE 
+JAGUARIBARA/CE, conforme condições e exigências estabelecidas neste 
+instrumento. 
+ 
+ITEM DESCRIÇÃO QTD UND V. UNIT V. TOTAL 
+01 Licença de aplicativo mobile especializado em gestão de 
+folha de pagamento 12 Mês R$ 5.086,67 R$ 61.040,04 
+Licença de aplicativo mobile especializado em gestão de folha de pagamento para IOS/Android, elaboração e envio da REINF 
+(Escrituração fiscal digital de retenções e outras informações fiscais, parcelamento previdenciário PASEP, PGFN e Dívida Ativ a da 
+União nos Tributos Federais, acompanhamento da regularidade do município junto ao CAUC, Processamento da DCTF e Controle 
+de Certidões. 
+ 
+1.2. Os serviços objeto desta contratação são caracterizados de acordo com as 
+necessidades especificadas, conforme detalhado neste Termo de Referência. 
+1.3. A execução dos serviços ocorrerá de forma contínua e mensal, correspondentes 
+aos quantitativos previstos neste Termo de Referência. 
+1.4. A contratação de solução tecnológica em ambiente SaaS, com acesso remoto e 
+utilização de aplicativo móvel especializado, é essencial para assegurar a adequada 
+gestão administrativa, financeira, fiscal e previdenciária da Secretaria . A solução 
+proposta permitirá o controle eficiente da folha de pagamento do funcionalismo 
+municipal, bem como o correto processamento, acompanhamento e envio das 
+obrigações acessórias, tais como EFD -Reinf, DCTF, parcelamentos previdenciários e 
+controle de certidões, garantindo a regularidade do Município perante os órgãos de 
+controle e fiscalização. 
+1.5. A adoção de sistema integrado, aliado ao suporte técnico especializado, contribui 
+para a padronização dos procedimentos, mitigação de riscos operacionais, prevenção 
+de falhas e inconsistências nas informações prestadas, além de proporcionar maior 
+transparência, segurança dos dados e eficiência na tomada de decisões. Tal medida 
+reflete diretamente na melhoria da gestão pública e na utilização racional dos 
+recursos, evitando sanções, retrabalho e custos adicionais decorrentes do 
+descumprimento de obrigações legais. 
+ 
+2. DA FUNDAMENTAÇÃO E DA DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO 
+2.1. O valor apresentado na pesquisa de mercado enquadra-se no disposto no Art. 75, 
+inciso II, da Lei nº. 14.133/2021, referindo-se à dispensa de licitação para contratação do 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 1/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+objeto demandado neste termo, com pequena relevância econômica, diante da 
+onerosidade de uma licitação. O Art. 75, inciso II, da Lei nº. 14.133, de 1 de abril de 2021, 
+dispõe que é DISPENSÁVEL a licitação O art. 75, inciso II, da Lei nº 14.133/2021 permite 
+a contratação direta, por dispensa de licitação, para outros serviços e compras cujo 
+valor seja inferior ao limite estabelecido em regulamento. Com a publicação do 
+Decreto nº 12.807, de 29 de dezembro de 2025, os valores da Nova Lei de Licitações 
+foram atualizados, passando o limite do art. 75, inciso II, a ser de R$ 65.492,11, (sessenta 
+e cinco mil, quatrocentos e noventa e dois reais e onze centavos). 
+2.2. As aquisições e contratações públicas seguem, em regra, o princípio do dever de 
+licitar, previsto no artigo 37, inciso XXI da Constituição. Porém, o comando 
+constitucional já enuncia que a lei poderá estabelecer exceções à regra geral, com a 
+expressão "ressalvados os casos especificados na legislação". 
+2.3. O fundamento principal que reza por esta iniciativa é o artigo 37 inciso XXI da 
+Constituição Federal de 1988, no qual determina que as obras, os serviços, compras e 
+alienações devem ocorrer por meio de licitações. 
+2.4. A licitação foi o meio trazido para a Administração Pública, via aprovação e sanção 
+de lei na esfera federal, para tornar isonômica a participação de interessados em 
+procedimentos que visam suprir as necessidades dos órgãos públicos acerca dos 
+serviços dis ponibilizados por pessoas físicas e/ou pessoas jurídicas nos campos 
+mercadológicos distritais, municipais, estaduais e nacionais, e ainda procurar 
+conseguir a proposta mais vantajosa às contratações. 
+2.5. Para melhor entendimento, vejamos o que dispõe o inciso XXI do Artigo 37 da 
+CF/1988: 
+ 
+(...) 
+XXI - ressalvados os casos especificados na legislação, as obras, 
+serviços, compras e alienações serão contratados mediante 
+processo de licitação pública que assegure igualdade de 
+condições a todos os concorrentes, com cláusulas que 
+estabeleçam obrigações de pagamento, mantidas as condições 
+efetivas da proposta, nos termos da lei, o qual somente permitirá 
+as exigências de qualificação técnica e econômica indispensáveis 
+à garantia do cumprimento das obrigações. 
+ 
+2.6. Portanto, a lei poderá criar hipóteses em que a contratação será feita de forma 
+direta. O novo regulamento geral das licitações, a Lei n° 14.133 de 01 de abril de 2021, 
+a exemplo da Lei n° 8.666/93, também prevê os casos em que se admite a contratação 
+direta, podendo a licitação ser dispensável ou inexigível. 
+2.7. A nova Lei de Licitações, sancionada no dia 01 de abril de 2021, trouxe inovações 
+diversas, inclusive adequou os limites de dispensa de licitação em seu Art. 75, inciso 
+II, que assim preconizou: 
+ 
+Da Dispensa de Licitação -  Art. 75, inciso II 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 2/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+O art. 75, inciso II, da Lei nº 14.133/2021 permite a contratação direta, 
+por dispensa de licitação, para outros serviços e compras cujo 
+valor seja inferior ao limite estabelecido em regulamento. Com a 
+publicação do Decreto nº 12.807, de 29 de dezembro de 2025, os 
+valores da Nova Lei de Licitações foram atualizados, passando o 
+limite do art. 75, inciso II, a ser de R$ 65.492,11, (sessenta e cinco mil, 
+quatrocentos e noventa e dois reais e onze centavos). 
+ 
+3. DA DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE 
+VIDA DO OBJETO E DA ESPECIFICAÇÃO DO SERVIÇO. 
+3.1. A descrição da solução como um todo encontra -se pormenorizada em tópico 
+específico dos Estudos Técnicos Preliminares. 
+ 
+3.2. Requisitos funcionais e técnicos da solução 
+3.2.1. Interface e Acesso 
+3.2.1.1. Interface intuitiva e de fácil utilização, compatível com dispositivos 
+móveis e ambiente web; 
+3.2.1.2. Mecanismos de acesso seguro, mediante autenticação por login e 
+senha, admitida a utilização de autenticação em múltiplos fatores, quando aplicável; 
+3.2.1.3. A solução deverá possuir aplicativo móvel nativo ou compatível com 
+os sistemas operacionais IOS e Android, permitindo o acesso às funcionalidades 
+previstas neste Termo de Referência, observados os perfis de acesso e os requisitos 
+de segurança da informação. 
+3.2.2. Gestão de Servidores 
+3.2.2.1. Armazenamento seguro de informações funcionais e cadastrais dos 
+servidores, incluindo dados pessoais, cargo, remuneração e dados bancários, 
+observadas as normas de proteção de dados pessoais. 
+3.2.3. Folha de Pagamento 
+3.2.3.1. Sistema de cálculo automático da folha de pagamento, 
+contemplando salários fixos, horas trabalhadas, vantagens, descontos e benefícios; 
+3.2.3.2. Geração de demonstrativos e resumos de pagamento claros, 
+precisos e detalhados; 
+3.2.3.3. Disponibilização dos demonstrativos aos servidores, por meio 
+eletrônico, para consulta ou download. 
+3.2.4. Verbas e Benefícios 
+3.2.4.1. Registro, controle e gerenciamento das verbas remuneratórias e 
+benefícios concedidos aos servidores. 
+3.2.5. Obrigações Patronais 
+3.2.5.1. Cálculo e controle das obrigações patronais, incluindo encargos 
+previdenciários e tributários; 
+3.2.5.2. Emissão e exportação de relatórios para fins de conformidade legal 
+e acompanhamento contábil. 
+3.2.6. Relatórios Gerenciais 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 3/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+3.2.6.1. Geração de relatórios gerenciais personalizados, relativos à folha de 
+pagamento, encargos, verbas e demais informações pertinentes; 
+3.2.6.2. Possibilidade de exportação dos relatórios em formatos 
+amplamente utilizados, tais como PDF, CSV ou planilhas eletrônicas. 
+3.2.7. Segurança da Informação e Conformidade 
+3.2.7.1. Adoção de mecanismos de segurança da informação compatíveis 
+com boas práticas de mercado; 
+3.2.7.2. Conformidade com a legislação vigente de proteção de dados 
+pessoais, em especial a Lei Geral de Proteção de Dados – LGPD. 
+3.2.8. A empresa deverá, obrigatoriamente, instalar o software em conformidade 
+com as especificações neste Termo de Referência. 
+3.2.9. O prazo de implantação, customização , migração (caso necessário)  e 
+treinamento da solução, serão de no máximo 15 (quinze) dias, contados a partir da 
+emissão da ordem de serviço. 
+ 
+3.3. Detalhamento dos serviços 
+3.3.1. A empresa contratada deverá prestar serviços especializados de natureza 
+continuada, compreendendo o fornecimento, a disponibilização e o suporte técnico 
+de solução tecnológica em ambiente SaaS, bem como o acompanhamento 
+operacional e técnico das rotinas ad ministrativas, fiscais e previdenciárias do 
+Município, incluindo, no mínimo, as seguintes atividades: 
+3.3.1.1. Atendimento às consultas formuladas pelo (a) ordenador(a) de 
+despesas e/ou por servidores formalmente designados, relacionadas às matérias 
+abrangidas pelo objeto contratual, por meio de telefone, correio eletrônico ou 
+atendimento presencial no escritório-sede da contratada; 
+3.3.1.2. Acompanhamento das informações prestadas à Receita Federal do 
+Brasil e à Caixa Econômica Federal, incluindo a emissão de relatórios gerenciais e 
+DARF’S, quando aplicável; 
+3.3.1.3. Apoio técnico ao usuário responsável da Prefeitura Municipal 
+durante os procedimentos de geração, validação e transmissão de arquivos 
+eletrônicos vinculados às obrigações acessórias; 
+3.3.1.4. Disponibilização de profissional da empresa contratada para 
+prestação de serviços in loco, no Município, pelo período mínimo de 16 (dezesseis) 
+horas semanais, destinadas ao suporte operacional e ao acompanhamento das 
+rotinas objeto da contratação; 
+3.3.1.5. Acompanhamento técnico das defesas administrativas relacionadas 
+a penalidades previdenciárias, no que se refere aos aspectos operacionais, fiscais e 
+procedimentais; 
+3.3.1.6. Acompanhamento fiscal contínuo, incluindo o envio e o controle das 
+obrigações acessórias exigidas pela legislação vigente; 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 4/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+3.3.1.7. Apoio técnico durante procedimentos de fiscalização conduzidos 
+pela Secretaria da Receita Federal do Brasil, no âmbito das obrigações abrangidas 
+pelo objeto; 
+3.3.1.8. Acompanhamento técnico -operacional de processos 
+administrativos e judiciais de natureza previdenciária, no que couber ao objeto 
+contratado, sem prejuízo das atribuições da Procuradoria do Município; 
+3.3.1.9. Elaboração, validação, transmissão e acompanhamento da EFD -
+Reinf (Escrituração Fiscal Digital de Retenções e Outras Informações Fiscais). 
+ 
+3.4. Do treinamento 
+3.4.1. O Treinamento deverá ser ministrado na sede da CONTRATANTE; 
+3.4.2. Será de responsabilidade da CONTRATANTE, providenciar o local dos 
+treinamentos e formar as turmas dos empregados a serem treinados; 
+3.4.3. A capacitação dos usuários designados pela CONTRATANTE tem como 
+objetivo geral estabelecer as bases que permitam a absorção do conhecimento 
+necessário à administração do ambiente, configuração, operacionalização, utilização 
+da solução e demais atividades necessárias à sua gestão;  
+3.4.4. Será de responsabilidade da CONTRATADA, propor a estratégia, prover a 
+metodologia de transferência de conhecimento adequada ao porte do projeto, e 
+executá-la;  
+3.4.5. Todos os treinamentos deverão acontecer no ambiente de Testes ou em 
+ambiente disponibilizado pela CONTRATADA; 
+3.4.6. Os trabalhos do processo de capacitação deverão ser realizados na sede 
+da CONTRATANTE, no horário de 08h:00min às 11h:30min.; 
+3.4.7. A CONTRATADA arcará com todas as despesas relativas a instrutores e 
+demais técnicos próprios ou contratados envolvidos com as atividades do 
+treinamento, bem como com todo o material técnico e de apoio e demais recursos 
+necessários à realização dos treinamentos; 
+3.4.8. Em todos os módulos do treinamento os exemplos utilizados deverão ser 
+realizados por meio das ferramentas adquiridas; 
+3.4.9. A abordagem deve ser eminentemente prática, com fundamentos 
+teóricos que ilustrem os conceitos e capacitem os participantes a empregar os 
+recursos oferecidos pelas ferramentas; 
+ 
+4. DOS REQUISITOS DA CONTRATAÇÃO 
+4.1. A descrição dos requisitos da contratação encontra-se pormenorizada em tópico 
+específico dos Estudos Técnicos Preliminares, apêndice deste Termo de Referência. 
+4.2. Não será admitida a subcontratação do objeto contratual. 
+ 
+5. DO MODELO DE EXECUÇÃO CONTRATUAL 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 5/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+5.1. O prazo de execução dos serviços é de 12(doze) meses, contados do recebimento 
+da Nota de Empenho, Contrato ou Instrumento equivalente, prorrogável na forma do 
+Art 107 da Lei 14.133/2021. 
+5.2. Caso não seja possível a execução dos serviços no prazo avençado, o contratado 
+deverá comunicar as razões respectivas com pelo menos 30 (trinta) dias de 
+antecedência para que o pleito de prorrogação de prazo seja analisado pela 
+contratante, ressalvadas situações de caso fortuito e força maior. 
+ 
+6. MODELO DE GESTÃO DO CONTRATO 
+6.1. O contrato deverá ser executado fielmente pelas partes, de acordo com as 
+cláusulas avençadas e as normas da Lei nº 14.133, de 2021, sendo cada parte 
+responsável pelas consequências de sua inexecução total ou parcial. 
+6.1.1. DAS OBRIGAÇÕES DA CONTRATANTE 
+6.1.1.1. Nomear Gestor e Fiscais do Contrato para acompanhar e fiscalizar 
+sua execução; 
+6.1.1.2. Encaminhar formalmente as demandas de serviços, de acordo com 
+os critérios estabelecidos neste Projeto Básico;  
+6.1.1.3. Receber o objeto prestado pela CONTRATADA que esteja em 
+conformidade com a proposta aceita, conforme inspeções realizadas;   
+6.1.1.4. Supervisionar a execução do objeto do Contrato, exigindo presteza 
+na execução e correção das falhas eventualmente detectadas;  
+6.1.1.5. Aplicar à CONTRATADA as sanções administrativas regulamentares 
+e contratuais cabíveis;  
+6.1.1.6. Liquidar o empenho e efetuar o pagamento à CONTRATADA, dentro 
+dos prazos preestabelecidos em Contrato;   
+6.1.1.7. Comunicar à CONTRATADA todas e quaisquer ocorrências 
+relacionadas com a prestação dos serviços;  
+6.1.1.8. Prestar as informações e os esclarecimentos pertinentes que 
+venham a ser solicitados pelo representante da CONTRATADA;  
+6.1.1.9. Disponibilizar para a equipe técnica da CONTRATADA os recursos 
+necessários para cumprimento do objeto do Contrato;  
+6.1.1.10. Assistir a equipe técnica da CONTRATADA na indicação dos locais 
+de execução dos serviços, como forma de prevenir a ocorrência de danos de qualquer 
+natureza;  
+6.1.1.11. Registrar as ocorrências que estejam em desacordo com as 
+condições estabelecidas neste Projeto Básico, solicitando a CONTRATADA a pronta 
+regularização;  
+6.1.1.12. Permitir acesso dos empregados da CONTRATADA às suas 
+dependências para a execução dos serviços;  
+6.1.1.13. Proceder com a avaliação dos serviços e ateste das respectivas 
+faturas decorrentes. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 6/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+6.1.1.14. A Administração não responderá por quaisquer compromissos 
+assumidos pela Contratada com terceiros, ainda que vinculados à execução do 
+presente Projeto Básico, bem como por qualquer dano causado a terceiros em 
+decorrência de ato da Contratada, de seus empregados, prepostos ou subordinados. 
+6.1.2. OBRIGAÇÕES DA CONTRATADA 
+6.1.2.1. A Contratada deve cumprir todas as obrigações constantes no 
+Projeto Básico e sua proposta, assumindo como exclusivamente seus os riscos e as 
+despesas decorrentes da boa e perfeita execução do objeto; 
+6.1.2.2. Indicar formalmente preposto apto a representá -la junto à 
+CONTRATANTE, que deverá responder pela fiel execução do contrato;   
+6.1.2.3. Atender prontamente quaisquer orientações e exigências do fiscal 
+do contrato, inerentes à execução do objeto contratual;  
+6.1.2.4. Sujeitar-se à mais ampla e irrestrita fiscalização por parte da 
+CONTRATANTE, prestando todos os esclarecimentos solicitados e atendendo 
+prontamente às reclamações formuladas;  
+6.1.2.5. Tomar todas as providências necessárias à fiel execução dos serviços 
+objeto do Contrato;  
+6.1.2.6. Reparar quaisquer danos diretamente causados à CONTRATANTE 
+ou a terceiros por culpa ou dolo de seus representantes legais, prepostos ou 
+empregados, em decorrência da relação contratual, não excluindo ou reduzindo a 
+responsabilidade da fiscalização ou o aco mpanhamento da execução dos serviços 
+pela CONTRATANTE;   
+6.1.2.7. Propiciar todos os meios e facilidades necessárias à fiscalização dos 
+serviços pela CONTRATANTE, cujo representante terá poderes para sustar o 
+fornecimento, total ou parcialmente, em qualquer tempo, sempre que considerar a 
+medida necessária;  
+6.1.2.8. Manter durante toda a vigência do contrato, em compatibilidade 
+com as obrigações assumidas, todas as condições de habilitação e qualificação 
+exigidas no aviso de dispensa eletrônica de licitação;  
+6.1.2.9. Providenciar que seus contratados portem documento de 
+identificação quando da execução do objeto à CONTRATANTE;  
+6.1.2.10. Promover a execução dos serviços dentro dos parâmetros e rotinas 
+estabelecidas, em observância às normas legais e regulamentares aplicáveis e às 
+recomendações aceitas pela boa técnica;  
+6.1.2.11. Ceder os direitos de propriedade intelectual e direitos autorais sobre 
+os diversos artefatos e produtos produzidos ao longo do contrato, incluindo relatórios 
+e documentação técnica à Administração;   
+6.1.2.12. Prestar todas as informações e esclarecimentos solicitados pela 
+CONTRATANTE, julgados necessários à boa gestão do contrato; 
+6.1.2.13. Cumprir com os prazos, disposições e especificações estabelecidas 
+neste Projeto Básico; 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 7/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+6.1.2.14. Repassar aos fiscais do Contrato, em tempo hábil, quaisquer 
+justificativas de situações específicas que envolvam impedimento do cumprimento 
+dos termos do Contrato, por razões alheias ao controle da CONTRATADA;  
+6.1.2.15. Comunicar a contratante quaisquer ocorrências que impeçam, 
+mesmo que temporariamente, a execução dos serviços;  
+6.1.2.16. Manter identificados todos os materiais e equipamentos de sua 
+propriedade, de forma a não serem confundidos com similares de propriedade da 
+CONTRATANTE;  
+6.1.2.17. Apresentar a CONTRATANTE, sempre que exigido pela equipe de 
+fiscalização do contrato, relatórios e outros documentos inerentes à execução dos 
+serviços; 
+6.1.2.18. Manter sigilo de todos os dados ou informações da CONTRATANTE 
+obtidas em função da execução dos serviços;  
+6.1.2.19. Submeter seus empregados, durante o tempo de permanência nas 
+dependências da CONTRATANTE, aos regulamentos de segurança e disciplina por 
+este instituído, mantendo-os devidamente identificados;  
+6.1.2.20. Orientar-se pelo sigilo do teor de todos os documentos produzidos 
+e abster-se de transferir responsabilidade a outrem;  
+6.1.2.21. Assumir a responsabilidade por todos os encargos previdenciários 
+e obrigações sociais previstos na legislação social e trabalhista em vigor, obrigando -
+se a saldá -los na época própria, uma vez que seus empregados não manterão 
+nenhum vínculo empregatício com a CONTRATANTE;  
+6.1.2.22. Assumir a responsabilidade por todas as providências e obrigações 
+estabelecidas na legislação específica de acidentes de trabalho, quando, em 
+ocorrência da espécie, forem vítimas os seus empregados quando da execução do 
+objeto ou em conexão com ele, ainda que acontecido nas dependências da 
+CONTRATANTE, inclusive por danos causados a terceiros;  
+6.1.2.23. Abster-se de remanejar ou desativar equipamentos ou recursos 
+sem prévia autorização da CONTRATANTE;  
+6.1.2.24. Fornecer à sua equipe técnica todos os materiais necessários para 
+a prestação dos serviços; 
+6.1.2.25. Responder por quaisquer acidentes de que possam sofrer os seus 
+empregados, quando em serviço nas dependências da CONTRATANTE;  
+6.1.2.26. Adotar práticas de sustentabilidade ambiental na execução dos 
+serviços, quando couber, nos termos das legislações em vigor;  
+6.1.2.27. Abster-se de veicular publicidade acerca do contrato, salvo 
+mediante prévia autorização da CONTRATANTE. 
+6.2. Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o 
+cronograma de execução será prorrogado automaticamente pelo tempo 
+correspondente, anotadas tais circunstâncias mediante simples apostila. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 8/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+6.3. As comunicações entre o órgão ou entidade e a contratada devem ser realizadas 
+por escrito sempre que o ato exigir tal formalidade, admitindo-se o uso de mensagem 
+eletrônica para esse fim. 
+6.4. O órgão ou entidade poderá convocar representante da empresa para adoção de 
+providências que devam ser cumpridas de imediato. 
+6.5. Após a assinatura do contrato ou instrumento equivalente, o órgão ou entidade 
+poderá convocar o representante da empresa contratada para reunião inicial para 
+apresentação do plano de fiscalização, que conterá informações acerca das 
+obrigações contratu ais, dos mecanismos de fiscalização, das estratégias para 
+execução do objeto, do plano complementar de execução da contratada, quando 
+houver, do método de aferição dos resultados e das sanções aplicáveis, dentre outros. 
+ 
+Preposto 
+ 
+6.6. A Contratada designará formalmente o preposto da empresa, antes do início da 
+prestação dos serviços, indicando no instrumento os poderes e deveres em relação à 
+execução do objeto contratado. 
+6.7. A Contratante poderá recusar, desde que justificadamente, a indicação ou a 
+manutenção do preposto da empresa, hipótese em que a Contratada designará 
+outro para o exercício da atividade. 
+ 
+Fiscalização 
+ 
+6.8. A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do 
+contrato, ou pelos respectivos substitutos (Lei nº 14.133, de 2021, art. 117, caput). 
+6.9. O fiscal do contrato acompanhará a execução do contrato para garantir que todas 
+as condições estabelecidas no contrato sejam cumpridas, assegurando os melhores 
+resultados para a Administração. 
+6.10. O fiscal do contrato anotará no histórico de gerenciamento do contrato todas as 
+ocorrências relacionadas à execução do contrato, com a descrição do que for 
+necessário para a regularização das faltas ou dos defeitos observados (Lei nº 14.133, de 
+2021, art. 117, §1º). 
+6.11. Identificada qualquer inexatidão ou irregularidade, o fiscal do contrato emitirá 
+notificações para a correção da execução do contrato, determinando prazo para a 
+correção. 
+6.12. O fiscal do contrato informará ao gestor do contrato, em tempo hábil, qualquer 
+situação que demandar decisão ou adoção de medidas que ultrapassem sua 
+competência, para que as medidas necessárias sejam adotadas. 
+6.13. No caso de ocorrências que possam inviabilizar a execução do contrato nas datas 
+aprazadas, o fiscal técnico do contrato comunicará o fato imediatamente ao gestor 
+do contrato. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 9/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+6.14. O fiscal do contrato comunicará ao gestor do contrato, em tempo hábil, o 
+término do contrato sob sua responsabilidade, visando à tempestiva renovação ou 
+prorrogação contratual. 
+6.15. O fiscal do contrato verificará a manutenção das condições de habilitação da 
+contratada, acompanhará o empenho, o pagamento, as garantias, as glosas e a 
+formalização de apostilamento e termos aditivos, solicitando quaisquer documentos 
+comprobatórios pertinentes, se necessário. 
+6.16. Em caso de descumprimento das obrigações contratuais, o fiscal do contrato 
+atuará tempestivamente na solução do problema, reportando ao gestor do contrato 
+para que tome as providências cabíveis, quando ultrapassar a sua competência. 
+6.17. O gestor do contrato coordenará a atualização do processo de 
+acompanhamento e fiscalização do contrato, contendo todos os registros formais da 
+execução no histórico de gerenciamento do contrato, como a ordem de serviço, o 
+registro de ocorrências, as alterações e as prorrogações contratuais, elaborando 
+relatório para verificar a necessidade de adequações do contrato para atendimento 
+da finalidade da administração. 
+6.18. O gestor do contrato acompanhará os registros realizados pelos fiscais do 
+contrato, de todas as ocorrências relacionadas à execução do contrato e as medidas 
+adotadas, informando, se for o caso, à autoridade superior aquelas que ultrapassarem 
+a sua competência. 
+6.19. O gestor do contrato acompanhará a manutenção das condições de habilitação 
+da contratada para fins de empenho de despesa e pagamento, anotando os 
+problemas que obstem o fluxo normal da liquidação e do pagamento da despesa no 
+relatório de riscos eventuais. 
+6.20. O gestor do contrato emitirá documento comprobatório da avaliação realizada 
+pelo fiscal quanto ao cumprimento das obrigações assumidas pelo contratado, com 
+menção ao seu desempenho na execução contratual, baseado nos indicadores 
+objetivamente definid os e aferidos, e a eventuais penalidades aplicadas, devendo 
+constar do cadastro de atesto de cumprimento de obrigações. 
+6.21. O gestor do contrato tomará providências para a formalização de processo 
+administrativo de responsabilização para fins de aplicação de sanções, a ser 
+conduzido pela comissão de que trata o art. 158 da Lei nº 14.133, de 2021, ou pelo 
+agente ou setor competente. 
+6.22. O gestor do contrato deverá elaborar relatório final com informações sobre a 
+consecução dos objetivos que justificaram a contratação e eventuais condutas a 
+serem adotadas para o aprimoramento das atividades da Administração. 
+6.23. O gestor do contrato deverá enviar a documentação pertinente ao setor de 
+contratos para a formalização dos procedimentos de liquidação e pagamento, no 
+valor dimensionado pela fiscalização e gestão nos termos do contrato. 
+ 
+7. CRITÉRIOS DE MEDIÇÃO E PAGAMENTO 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 10/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+7.1. A avaliação da execução do objeto utilizará o Instrumento para aferição da 
+qualidade da prestação dos serviços.  
+7.1.1. Será indicada a retenção ou glosa no pagamento, proporcional à 
+irregularidade verificada, sem prejuízo das sanções cabíveis, caso se constate que a 
+Contratada:   
+7.1.1.1. Não produziu os resultados acordados;   
+7.1.1.2. Deixou de executar, ou não executou com a qualidade mínima 
+exigida, as atividades contratadas; ou   
+7.1.1.3. Deixou de utilizar materiais e recursos humanos exigidos para a 
+execução do serviço, ou utilizou -os com qualidade ou quantidade inferior à 
+demandada. 
+7.2. A utilização de Instrumento para aferição da qualidade da prestação dos serviços 
+não impede a aplicação concomitante de outros mecanismos para a avaliação da 
+prestação dos serviços. 
+7.3. Os serviços serão recebidos provisoriamente, no prazo de 10 (dez) dias, pelos 
+fiscais técnico e administrativo, mediante termos detalhados, quando verificado o 
+cumprimento das exigências de caráter técnico e administrativo (Art. 140, I, a, da Lei 
+nº 14.133, de 2021). 
+7.4. O prazo mencionado acima será contado a partir do recebimento de 
+comunicação de cobrança oriunda do contratado, com a comprovação da prestação 
+dos serviços a que se refere a parcela a ser paga. 
+7.5. O fiscal do contrato realizará o recebimento provisório do objeto do contrato 
+mediante termo detalhado que comprove o cumprimento das exigências de caráter 
+técnico. 
+7.6. Para efeito de recebimento provisório, ao final de cada período de faturamento, o 
+fiscal do contrato apurará o resultado das avaliações da execução do objeto e, se for 
+o caso, a análise do desempenho e qualidade da prestação dos serviços realizados em 
+consonância com os indicadores previstos, podendo resultar no redimensionamento 
+de valores a serem pagos à contratada, registrando em relatório a ser encaminhado 
+ao gestor do contrato.  
+7.6.1. Será considerado como ocorrido o recebimento provisório com a entrega 
+do termo detalhado ou, havendo mais de um, com a entrega do último.  
+7.6.2. O contratado fica obrigado a reparar, corrigir, remover, reconstruir ou 
+substituir, às suas expensas, no todo ou em parte, o objeto em que se verificarem 
+vícios, defeitos ou incorreções resultantes da execução ou materiais empregados, 
+cabendo à fiscalização não atestar a última e/ou única medição de serviços até que 
+sejam sanadas todas as eventuais pendências apontadas no Recebimento Provisório.
+ 7.6.3. A fiscalização não efetuará o ateste da última e/ou única medição de 
+serviços até que sejam sanadas todas as eventuais pendências apontadas no 
+Recebimento Provisório (Art. 119 c/c art. 140 da Lei nº 14.133, de 2021).  
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 11/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+7.6.4. Os serviços poderão ser rejeitados, no todo ou em parte, quando em 
+desacordo com as especificações constantes neste Termo de Referência e na 
+proposta, sem prejuízo da aplicação das penalidades. 
+7.7. Os serviços serão recebidos definitivamente no prazo de 15 (quinze) dias, contados 
+do recebimento provisório, por servidor ou comissão designada pela autoridade 
+competente, após a verificação da qualidade e quantidade do serviço e consequente 
+aceitação mediante termo detalhado, obedecendo aos seguintes procedimentos:  
+7.7.1. Emitir documento comprobatório da avaliação realizada pelo fiscal, 
+quando houver, quanto ao cumprimento das obrigações assumidas pelo contratado, 
+com menção ao seu desempenho na execução contratual, baseado em indicadores 
+objetivamente definidos e a feridos, e eventuais penalidades aplicadas, devendo 
+constar do cadastro de atesto de cumprimento de obrigações, conforme 
+regulamento.  
+7.7.2. Realizar a análise dos relatórios e de toda a documentação apresentada 
+pela fiscalização e, caso haja irregularidades que impeçam a liquidação e o 
+pagamento da despesa, indicar as cláusulas contratuais pertinentes, solicitando à 
+CONTRATADA, por escrito, as respectivas correções.  
+7.7.3. Emitir Termo Detalhado para efeito de recebimento definitivo dos serviços 
+prestados, com base nos relatórios e documentações apresentadas.  
+7.7.4. Comunicar a empresa para que emita a Nota Fiscal ou Fatura, com o valor 
+exato dimensionado pela fiscalização.  
+7.7.5. Enviar a documentação pertinente ao setor de contratos para a 
+formalização dos procedimentos de liquidação e pagamento, no valor dimensionado 
+pela fiscalização e gestão. 
+7.8. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, 
+qualidade e quantidade, deverá ser observado o teor do art. 143 da Lei nº 14.133, de 
+2021, comunicando-se à empresa para emissão de Nota Fiscal referente à parcela 
+incontroversa da execução do objeto, para efeito de liquidação e pagamento. 
+7.9. Nenhum prazo de recebimento ocorrerá enquanto pendente a solução, pelo 
+contratado, de inconsistências verificadas na execução do objeto ou no instrumento 
+de cobrança. 
+7.10. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela 
+solidez e segurança do serviço, nem a responsabilidade ético -profissional pela 
+perfeita execução do contrato. 
+ 
+Liquidação 
+ 
+7.11. Recebida a Nota Fiscal ou documento de cobrança equivalente, correrá o prazo 
+de dez dias úteis para fins de liquidação, na forma desta seção, prorrogáveis por igual 
+período. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 12/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+7.12. O prazo mencionado será reduzido à metade, mantendo -se a possibilidade de 
+prorrogação, nos casos de contratações decorrentes de despesas cujos valores não 
+ultrapassem o limite de que trata o inciso III do art. 70 da Lei nº 14.133, de 2021. 
+7.13. Para fins de liquidação, o setor competente deve verificar se a Nota Fiscal ou 
+Fatura apresentada expressa os elementos necessários e essenciais do documento, 
+tais como:  
+7.13.1. O prazo de validade;  
+7.13.2. A data da emissão;  
+7.13.3. Os dados do contrato e do órgão contratante;  
+7.13.4. O período respectivo de execução do contrato;  
+7.13.5. O valor a pagar; e  
+7.13.6. Eventual destaque do valor de retenções tributárias cabíveis. 
+7.14. Havendo erro na apresentação da Nota Fiscal/Fatura, ou circunstância que 
+impeça a liquidação da despesa, esta ficará sobrestada até que o contratado 
+providencie as medidas saneadoras, reiniciando -se o prazo após a comprovação da 
+regularização da situação, sem ônus à contratante. 
+7.15. A Nota Fiscal ou Fatura deverá ser obrigatoriamente acompanhada da 
+comprovação da regularidade fiscal, constatada por meio de consulta ao cadastro de 
+fornecedores ou, na impossibilidade de acesso ao referido cadastro, mediante 
+consulta aos sítios eletrônicos oficiais ou à documentação mencionada no art. 68 da 
+Lei nº 14.133, de 2021. 
+7.16. A Administração deverá realizar consulta ao cadastro de fornecedores para:
+ a) Verificar a manutenção das condições de habilitação exigidas; e  
+b) Identificar possível razão que impeça a contratação no âmbito do órgão ou 
+entidade, tais como a proibição de contratar com a Administração ou com o Poder 
+Público, bem como ocorrências impeditivas indiretas. 
+7.17. Constatando-se, junto ao cadastro de fornecedores, a situação de irregularidade 
+do contratado, será providenciada sua notificação, por escrito, para que, no prazo de 
+5 (cinco) dias úteis, regularize sua situação ou, no mesmo prazo, apresente sua defesa. 
+O prazo poderá ser prorrogado uma vez, por igual período, a critério do contratante. 
+7.18. Não havendo regularização ou sendo a defesa considerada improcedente, o 
+contratante deverá comunicar aos órgãos responsáveis pela fiscalização da 
+regularidade fiscal quanto à inadimplência do contratado, bem como quanto à 
+existência de pagamento a se r efetuado, para que sejam acionados os meios 
+pertinentes e necessários para garantir o recebimento de seus créditos. 
+7.19. Persistindo a irregularidade, o contratante deverá adotar as medidas necessárias 
+à rescisão contratual nos autos do processo administrativo correspondente, 
+assegurada ao contratado a ampla defesa. 
+7.20. Havendo a efetiva execução do objeto, os pagamentos serão realizados 
+normalmente, até que se decida pela rescisão do contrato, caso o contratado não 
+regularize sua situação junto ao cadastro de fornecedores. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 13/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+7.21. O pagamento será efetuado no prazo máximo de até dez dias úteis, contados da 
+finalização da liquidação da despesa. 
+7.22. No caso de atraso pelo Contratante, os valores devidos ao contratado serão 
+atualizados monetariamente entre o termo final do prazo de pagamento até a data 
+de sua efetiva realização, mediante aplicação do Índice Nacional de Preços ao 
+Consumidor Amplo (IPCA). 
+ 
+Forma de pagamento 
+ 
+7.23. O pagamento será realizado através de ordem bancária, para crédito em banco, 
+agência e conta corrente indicados pelo contratado. 
+7.24. Será considerada data do pagamento o dia em que constar como emitida a 
+ordem bancária para pagamento. 
+7.25. Quando do pagamento, será efetuada a retenção tributária prevista na 
+legislação aplicável.  
+7.25.1. Independentemente do percentual de tributo inserido na planilha, 
+quando houver, serão retidos na fonte, no momento do pagamento, os percentuais 
+estabelecidos na legislação vigente. 
+7.26. O contratado regularmente optante pelo Simples Nacional, nos termos da Lei 
+Complementar nº 123, de 2006, não sofrerá a retenção tributária quanto aos impostos 
+e contribuições abrangidos por aquele regime. No entanto, o pagamento ficará 
+condicionado à apresentação de comprovação, por meio de documento oficial, de 
+que faz jus ao tratamento tributário favorecido previsto na referida Lei 
+Complementar. 
+ 
+8. DAS SANÇÕES ADMINISTRATIVAS 
+8.1. Comete infração administrativa nos termos do art. 155 da Lei nº 14.133, de 2021, a 
+Contratada que: 
+8.1.1. der causa à inexecução parcial do contrato; 
+8.1.2. der causa à inexecução parcial do contrato que cause grave dano à 
+Administração, ao funcionamento dos serviços públicos ou ao interesse coletivo; 
+8.1.3. der causa à inexecução total do contrato; 
+8.1.4. deixar de entregar a documentação exigida para o certame; 
+8.1.5. não manter a proposta, salvo em decorrência de fato superveniente 
+devidamente justificado; 
+8.1.6. não celebrar o contrato ou não entregar a documentação exigida para a 
+contratação, quando convocado dentro do prazo de validade de sua proposta; 
+8.1.7. ensejar o retardamento da execução ou da entrega do objeto da dispensa 
+eletrônica de licitação sem motivo justificado; 
+8.1.8. apresentar declaração ou documentação falsa exigida para o certame ou 
+prestar declaração falsa durante a dispensa eletrônica de licitação ou a execução do 
+contrato; 
+8.1.9. fraudar a dispensa eletrônica de licitação ou praticar ato fraudulento na 
+execução do contrato; 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 14/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+8.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer natureza; 
+8.1.11. praticar atos ilícitos com vistas a frustrar os objetivos da dispensa eletrônica 
+de licitação; 
+8.1.12. praticar ato lesivo previsto no  art. 5º da Lei nº 12.846, de 1º de agosto de 
+2013. 
+8.2. A Contratada que cometer qualquer das infrações discriminadas no subitem 
+acima ficará sujeita, sem prejuízo da responsabilidade civil e criminal, às seguintes 
+sanções: 
+8.2.1. advertência por faltas leves, assim entendidas aquelas que não acarretem 
+prejuízos significativos para a Contratante; 
+8.2.2. Multa de 0,33% (trinta e três centésimos por cento) por dia de atraso, na 
+execução dos serviços, calculado sobre o valor correspondente à parte inadimplente, 
+até o limite de 9,9% (nove vírgula nove por cento), que corresponde até 30 (trinta) dias 
+de atraso; 
+8.2.3. Multa de 0,66% (sessenta e seis centésimos por cento) por dia de atraso, na 
+execução dos serviços, calculado, desde o primeiro dia de atraso, sobre o valor 
+correspondente à parte inadimplente, em caráter excepcional, e a critério do órgão 
+contratante, quando o atraso ultrapassar 30 (trinta) dias;  
+8.2.4. Multa de 5% (cinco por cento) sobre o valor total do contrato/nota de 
+empenho, por descumprimento do prazo de entrega, sem prejuízo de demais 
+sanções;  
+8.2.5. Multa de 15% (quinze por cento) em caso de recusa injustificada do 
+adjudicatário em assinar o contrato ou retirar o instrumento equivalente e/ou 
+entrega da garantia contratual, dentro do prazo estabelecido pela administração, 
+recusa parcial ou total  na entrega do material, recusa na conclusão do serviço, ou 
+rescisão do contrato/nota de empenho, calculado sobre a parte inadimplente; e  
+8.2.6. 20% (vinte por cento) sobre o valor do contrato/nota de empenho, pela 
+inexecução total do contrato.  
+8.3. Também ficam sujeitas às penalidades do art. 156, III e IV da Lei nº 14.133, de 2021, 
+as empresas e os profissionais que: 
+8.3.1. tenham sofrido condenação definitiva por praticar, por meio dolosos, 
+fraude fiscal no recolhimento de quaisquer tributos; 
+8.3.2. tenham praticado atos ilícitos visando a frustrar os objetivos da licitação; 
+8.3.3. demonstrem não possuir idoneidade para contratar com a Administração 
+em virtude de atos ilícitos praticados. 
+8.4. A aplicação de qualquer das penalidades previstas realizar-se-á em processo 
+administrativo que assegurará o contraditório e a ampla defesa à Contratada, 
+observando-se o procedimento previsto na Lei nº 14.133, de 2021, e subsidiariamente 
+a Lei nº 9.784, de 1999. 
+8.5. A autoridade competente, na aplicação das sanções, levará em consideração a 
+gravidade da conduta do infrator, o caráter educativo da pena, bem como o dano 
+causado à Administração, observado o princípio da proporcionalidade. 
+8.6. As penalidades serão obrigatoriamente registradas no Cadastro de Fornecedores. 
+ 
+9. CRITÉRIOS DE SUSTENTABILIDADE AMBIENTAL 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 15/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+9.1. A empresa CONTRATADA deverá garantir, no que couber, o descarte correto e 
+seguro de todos os insumos/itens que forem removidos em manutenções, adotando 
+práticas de sustentabilidade ambiental na execução do objeto. 
+9.2. A CONTRATADA deverá contribuir para a promoção do desenvolvimento nacional 
+sustentável no cumprimento de diretrizes e critérios de sustentabilidade ambiental 
+de acordo com o art. 225 da Constituição Federal de 1988. 
+9.3. A empresa contratada deverá adotar medidas a orientar seus empregados para 
+adotarem condutas e técnicas para redução de consumo de energia elétrica, de 
+consumo de água e redução de produção de resíduos sólidos, observadas e 
+respeitadas as normas ambientais vigentes. 
+9.4. É dever da contratada, observar entre outras: o menor impacto sobre recursos 
+naturais como flora, fauna, ar, solo e água; preferência para materiais, tecnologias e 
+matérias-primas de origem local; maior eficiência na utilização de recursos naturais 
+como água e energia; maior geração de empregos, preferencialmente com mão de 
+obra local; uso de inovações que reduzam a pressão sobre recursos naturais; e origem 
+ambientalmente regular dos recursos naturais utilizados nos serviços. 
+ 
+10. DA FORMA E CRITÉRIOS DE SELEÇÃO DA EMPRESA 
+10.1. A empresa será selecionada por meio da realização de procedimento de dispensa 
+de licitação, sob a forma eletrônica, com adoção do critério de julgamento pelo 
+MENOR PREÇO POR ITEM. 
+10.2. Para fins de habilitação, deverá o licitante comprovar os seguintes requisitos: 
+ 
+HABILITAÇÃO JURÍDICA 
+ 
+10.2.1. Pessoa física: cédula de identidade ( RG) ou documento equivalente que, 
+por força de lei, tenha validade para fins de identificação em todo o território nacional; 
+10.2.2. Empresário individual: inscrição no Registro Público de Empresas 
+Mercantis, a cargo da Junta Comercial da respectiva sede; 
+10.2.3. Microempreendedor Individual - MEI: Certificado da Condição de 
+Microempreendedor Individual - CCMEI, cuja aceitação ficará condicionada à 
+verificação da autenticidade no sítio https://www.gov.br/empresas -e-negocios/pt-
+br/empreendedor; 
+10.2.4. Sociedade empresária, sociedade limitada unipessoal - SLU ou sociedade 
+identificada como empresa individual de responsabilidade limitada - EIRELI: 
+inscrição do ato constitutivo, estatuto ou contrato social no Registro Público de 
+Empresas Mercantis, a cargo da Junta Comercial da respectiva sede, acompanhada 
+de documento comprobatório de seus administradores; 
+10.2.5. Sociedade empresária estrangeira: portaria de autorização de 
+funcionamento no Brasil, publicada no Diário Oficial da União e arquivada na Junta 
+Comercial da unidade federativa onde se localizar a filial, agência, sucursal ou 
+estabelecimento, a qual será considerada como sua sede, conforme Instrução 
+Normativa DREI/ME nº 77, de 114 de março de 2020. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 16/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+10.2.6. Sociedade simples: inscrição do ato constitutivo no Registro Civil de 
+Pessoas Jurídicas do local de sua sede, acompanhada de documento comprobatório 
+de seus administradores; 
+10.2.7. Filial, sucursal ou agência de sociedade simples ou empresária: inscrição 
+do ato constitutivo da filial, sucursal ou agência da sociedade simples ou 
+empresária, respectivamente, no Registro Civil das Pessoas Jurídicas ou no Registro 
+Público de Empresas Mercantis onde opera, com averbação no Registro onde tem 
+sede a matriz. 
+10.2.8. Os documentos apresentados deverão estar acompanhados de todas as 
+alterações ou da consolidação respectiva. 
+ 
+HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA 
+ 
+10.2.9. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ( CNPJ) ou 
+no Cadastro de Pessoas Físicas (CPF), conforme o caso; 
+10.2.10. Prova de regularidade fiscal perante a Fazenda Nacional , mediante 
+apresentação de certidão expedida conjuntamente pela Secretaria da Receita 
+Federal do Brasil (RFB) e pela Procuradoria -Geral da Fazenda Nacional (PGFN), 
+referente a todos os créditos tributários federais e à Dívida Ativa da União (DAU) por 
+elas administrados, inclusive aqueles relativos à Seguridade Social, nos termos da 
+Portaria Conjunta nº 1.751, de 02 de outubro de 2014, do Secretário da Receita Federal 
+do Brasil e da Procuradora-Geral da Fazenda Nacional. 
+10.2.11. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço 
+(FGTS); 
+10.2.12. Prova de inexistência de débitos inadimplidos perante a Justiça do 
+Trabalho, mediante a apresentação de certidão negativa ou positiva com efeito de 
+negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho, aprovada 
+pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; 
+10.2.13. Prova de inscrição no cadastro de contribuintes Municipal relativo ao 
+domicílio ou sede do fornecedor, pertinente ao seu ramo de atividade e compatível 
+com o objeto contratual; 
+10.2.14. Prova de regularidade com a Fazenda Estadual e Municipal  do 
+domicílio ou sede do fornecedor, relativa à atividade em cujo exercício contrata ou 
+concorre; 
+10.2.15. Caso o fornecedor seja considerado isento dos tributos 
+estaduais/municipais ou distritais relacionados ao objeto contratual, deverá 
+comprovar tal condição mediante a apresentação de declaração da Fazenda 
+respectiva do seu domicílio ou sede, ou outra equivalente, na forma da lei. 
+10.2.16. O licitante enquadrado como microempreendedor individual que 
+pretenda auferir os benefícios do tratamento diferenciado previstos na Lei 
+Complementar nº 123, de 2006, estará dispensado da prova de inscrição nos cadastros 
+de contribuintes estadual e municipal. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 17/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+10.2.17. As microempresas e das empresas de pequeno porte que pretenda 
+auferir os benefícios do tratamento diferenciado previstos na Lei Complementar n° 
+123 de 2006 e Lei Complementar 147 de 2014, deverão apresentar toda a 
+documentação exigida para efeito de  comprovação de regularidade fiscal/social e 
+trabalhista. 
+10.2.18. Havendo alguma restrição na comprovação da regularidade fiscal e 
+trabalhista será assegurado o prazo de 5(cinco) dias úteis conforme amparado pelo 
+item acima. 
+ 
+QUALIFICAÇÃO ECONÔMICO-FINANCEIRA 
+ 
+10.2.19. Certidão negativa de insolvência civil  expedida pelo distribuidor do 
+domicílio ou sede do licitante, caso se trate de pessoa física (alínea "c" do inciso II do 
+art. 5º da IN Seges/ME nº 116, de 2021); 
+10.2.20. Certidão negativa de falência  expedida pelo distribuidor da sede do 
+licitante (inciso II do art. 69 da Lei nº 14.133, de 2021);  caso a certidão não consigne 
+prazo de validade, serão considerados 30 (trinta) dias a partir da data de sua emissão. 
+10.2.21. Balanço patrimonial, demonstração de resultado de exercício e 
+demais demonstrações contábeis dos 02 (dois) últimos exercícios sociais , 
+acompanhados dos Índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez 
+Corrente (LC), superiores a 1 (um), obtidos pela aplicação das seguintes fórmulas: 
+I - Liquidez Geral (LG) = (Ativo Circulante + Realizável a Longo Prazo) ÷ (Passivo 
+Circulante + Passivo Não Circulante); 
+II - Solvência Geral (SG) = (Ativo Total) ÷ (Passivo Circulante +Passivo não 
+Circulante); e 
+III - Liquidez Corrente (LC) = (Ativo Circulante) ÷ (Passivo Circulante). 
+10.2.22. Caso o licitante apresente resultado inferior ou igual a 1 (um) em 
+qualquer dos índices de Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente 
+(LC), será exigido para fins de habilitação capital mínimo ou patrimônio líquido 
+mínimo de 5% (cinco por cento) do valor total estimado da contratação. 
+10.2.23. As empresas criadas no exercício financeiro da licitação deverão atender 
+a todas as exigências da habilitação e poderão substituir os demonstrativos contábeis 
+pelo balanço de abertura (§1º do art. 65 da Lei nº 14.133, de 2021). 
+10.2.24. O balanço patrimonial, demonstração de resultado de exercício e demais 
+demonstrações contábeis limitar -se-ão ao último exercício no caso de a pessoa 
+jurídica ter sido constituída há menos de 02 (dois) anos (§6º do art. 69 da Lei nº 14.133, 
+de 2021). 
+10.2.25. O(s) balanço(s) patrimonial deve ser apresentado na forma da lei, 
+registrado no órgão competente conforme regimento de tributação do licitante e 
+assinado por contador ou por outro profissional equivalente, devidamente registrado 
+no Conselho de Contabilidade. 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 18/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+10.2.26. Fica dispensado a apresentação do balanço patrimonial para 
+MICROEMPREENDEDOR INDIVIDUAL – MEI. 
+ 
+QUALIFICAÇÃO TÉCNICA 
+ 
+10.2.27. Comprovação de aptidão para a execução de serviços similares com o  
+objeto desta contratação, ou com o item pertinente, por meio da apresentação de  
+atestado(s), por pessoas jurídicas de direito público ou privado. 
+10.2.27.1. Em sede de diligência, poderão ser requisitados documentos  
+complementares, no sentido de comprovar o que está sendo afirmado no teor do  
+atestado de qualificação técnica apresentado. 
+10.2.27.2. Os atestados de capacidade técnica poderão ser apresentados em 
+nome da matriz ou da filial do fornecedor. 
+10.2.27.3. E m relação às fornecedoras cooperativas será, ainda, exigida a 
+seguinte documentação complementar: 
+10.2.27.3.1. A relação dos cooperados que atendem aos requisitos 
+técnicos exigidos para a contratação e que executarão o contrato, com as respectivas 
+atas de inscrição e a comprovação de que estão domiciliados na localidade da sede 
+da cooperativa, respeitado o disposto  nos arts. 4º, inciso XI, 21, inciso I e 42, §§2º a 6º 
+da Lei n. 5.764 de 1971; 
+10.2.27.3.1. A declaração de regularidade de situação do contribuinte 
+individual – DRSCI, para cada um dos cooperados indicados; 
+10.2.27.3.1. A comprovação do capital social proporcional ao número 
+de cooperados necessários à prestação do serviço;  
+10.2.27.3.1. O registro previsto na Lei n. 5.764/71, art. 107; 
+10.2.27.3.1. A comprovação de integração das respectivas quotas -
+partes por parte dos cooperados que executarão o contrato; e 
+10.2.27.3.1. Os seguintes documentos para a comprovação da 
+regularidade jurídica da cooperativa: a) ata de fundação; b) estatuto social com a ata 
+da assembleia que o aprovou; c) regimento dos fundos instituídos pelos cooperados, 
+com a ata da assembleia; d) editais de convocação das três últimas assembleias gerais 
+extraordinárias; e) três registros de presença dos cooperados que executarão o 
+contrato em assembleias gerais ou nas reuniões seccionais; e f) ata da sessão que os 
+cooperados autorizaram a cooperativa a contratar o objeto da dispensa; 
+10.2.27.3.1. A última auditoria contábil -financeira da cooperativa, 
+conforme dispõe o art. 112 da Lei n. 5.764/71 ou uma declaração, sob as penas da lei, 
+de que tal auditoria não foi exigida pelo órgão fiscalizador. 
+10.2.28. A licitante deverá comprovar que dispõe, em seu quadro permanente, 
+de profissionais legalmente habilitados, responsáveis pela execução técnica do 
+objeto, observadas as seguintes exigências: 
+10.2.28.1. 01 (um) profissional Administrador , legalmente habilitado, com 
+registro ativo e em situação regular perante o Conselho Regional de Administração – 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 19/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+CRA, cuja comprovação se dará mediante a apresentação de Certidão de Registro e 
+Regularidade Profissional (ou documento equivalente) emitida pelo respectivo 
+Conselho. 
+10.2.28.2. Os responsáveis técnicos e/ou membros da equipe técnica  
+acima elencados deverão pertencer ao quadro permanente da empresa licitante, na 
+data prevista para entrega da proposta, entendendo -se como tal, para fins deste 
+certame, o sócio que comprove seu vínculo por intermédio de contrato 
+social/estatuto social; o administrador ou o diretor; o empregado devidamente 
+registrado em Carteira de Trabalho e Previdência Social; e o prestador de serviços 
+com contrato escrito firmado com o licitante com firma reconhecida da s partes, ou 
+ainda, declaração de compromisso de futura contratação expedida pelo profissional 
+e empresário com firma reconhecida das partes. 
+ 
+11. DOTAÇÃO ORÇAMENTÁRIA 
+11.1. As despesas correrão a conta de dotações específica do orçamento do(a) 
+Secretaria de Administração e Finanças, na classificação econômica 
+1201.04.122.0114.2.117 - Gerenciamento da Secretaria de Administração e Finanças, 
+no(s) elemento(s) de despesa(s):  33903900 - Outros Serviços de Terceiros - Pessoa 
+Jurídica. 
+11.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após 
+aprovação da Lei Orçamentária respectiva e liberação dos créditos correspondentes, 
+mediante apostilamento. 
+ 
+Jaguaribara/CE, 10 de fevereiro de 2026. 
+ 
+Ricardo Martins Sousa 
+Membro da Equipe de Planejamento 
+ 
+Regina Alves Costa 
+Membro da Equipe de Planejamento 
+ 
+Flavianna Maria Saldanha Vieira 
+Membro da Equipe de Planejamento 
+ 
+APROVO o TERMO DE REFERÊNCIA elaborado, por entender que ele cumpre todos 
+os requisitos necessários para esta contratação. 
+ 
+Assinado Eletronicamente 
+Ana Maria Silva Sena 
+Ordenadora se Despesas 
+Secretaria de Administração e Finanças 
+Assinado via IntGest Sign – ID: 217-483-3260 - Pág. 20/20 - Verificação: https://assinatura.intgest.com.br/2174833260/auth/
+
+
+===== Minuta de contrato [Minuta do Contrato] =====
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+ANEXO II – MINUTA DE CONTRATO N° XXXXXXXX 
+ 
+DISPENSA ELETRÔNICA DE LICITAÇÃO Nº 2026020901-DE 
+PROCESSO ADMINISTRATIVO Nº 05010007/26 
+ 
+TERMO DE CONTRATO QUE FAZEM ENTRE SI 
+O(A) SECRETARIA DE ADMINISTRAÇÃO E 
+FINANÇAS E ....................  
+ 
+A SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS, com sede no(a)  --, inscrito(a) no 
+CNPJ/MF sob o --, neste ato representado(a) pelo(a) Sr(a) Ana Maria Silva Sena , 
+doravante denominada CONTRATANTE, e o(a) ................................................, 
+inscrito(a) no CPF/CNPJ ................................................, sediado(a) no(a)  
+................................................, doravante designada C ONTRATADA, neste ato 
+representada pelo(a) Sr.(a) ................................................, inscrito no CPF nº 
+................................................, tendo em vista o que consta no Processo nº 
+05010007/26 e em observância às disposições da Lei nº 14.133 de 1 de abril de 2021, 
+resolvem celebrar o presente Termo de Contrato, decorrente da Dispensa Eletrônica nº 
+2026020901-DE,  mediante as cláusulas e condições a seguir enunciadas. 
+ 
+1. CLÁUSULA PRIMEIRA – OBJETO 
+1.1. O objeto do presente Termo de Contrato é CONTRATAÇÃO DE EMPRESA 
+ESPECIALIZADA EM TECNOLOGIA DA INFORMAÇÃO PARA FORNECIMENTO DE 
+SOLUÇÃO TECNOLÓGICA, COM ACESSO REMOTO, NA MODALIDADE 
+SOFTWARE COMO SERVIÇO (SAAS), DESTINADA À GESTÃO ADMINISTRATIVA 
+E FINANCEIRA, VISANDO ATENDER ÀS DEMANDAS DA SECRETA RIA 
+MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS DO MUNICÍPIO DE 
+JAGUARIBARA/CE, conforme especificações e quantitativos estabelecidos no Termo 
+de Referência, anexo do Edital.  
+Assinado via IntGest Sign – ID: 123-546-9993 - Pág. 1/6 - Verificação: https://assinatura.intgest.com.br/1235469993/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+1.2. Este Termo de Contrato vincula -se ao Aviso de Dispensa Eletrônica de 
+Licitação, identificado no preâmbulo e à proposta vencedora, independentemente de 
+transcrição. 
+1.3. Discriminação do item: 
+ 
+ITEM DESCRIÇÃO QTD UND V. UNIT V. TOTAL 
+01 
+Licença de aplicativo mobile 
+especializado em gestão de folha de 
+pagamento 
+12 Mês   
+Licença de aplicativo mobile especializado em gestão de folha de pagamento para IOS/Android, 
+elaboração e envio da REINF (Escrituração fiscal digital de retenções e outras informações fiscais, 
+parcelamento previdenciário PASEP, PGFN e Dívida Ativa da União  nos Tributos Federais, 
+acompanhamento da regularidade do município junto ao CAUC, Processamento da DCTF e Controle 
+de Certidões. 
+ 
+2. CLÁUSULA SEGUNDA – VIGÊNCIA 
+2.1. O prazo de vigência do presente Termo de Contrato será aquele estabelecido 
+no Termo de Referência, iniciando-se na data de sua assinatura e encerrando -se após 
+12 (doze) meses, podendo ser prorrogado na forma do art. 107 da Lei nº 14.133, de 1º 
+de abril de 2021. 
+ 
+3. CLÁUSULA TERCEIRA – PREÇO 
+3.1. O valor do presente Termo de Contrato é de R$ xx.xxx,xx(valor por extenso). 
+3.2. No valor acima estão incluídas todas as despesas ordinárias diretas e 
+indiretas decorrentes da execução contratual, inclusive tributos e/ou impostos, encargos 
+sociais, trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa de 
+administração, frete, seguro e outros necessários ao cumprimento integral do objeto da 
+contratação. 
+ 
+4. CLÁUSULA QUARTA – DOTAÇÃO ORÇAMENTÁRIA 
+4.1. As despesas decorrentes desta contratação estão programadas em dotação 
+orçamentária própria, prevista no orçamento do(a) Secretaria de Administração e 
+Finanças, na classificação abaixo: 1201.04.122.0114.2.117 - Gerenciamento da 
+Assinado via IntGest Sign – ID: 123-546-9993 - Pág. 2/6 - Verificação: https://assinatura.intgest.com.br/1235469993/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+Secretaria de Administr acao e Financas, no(s) elemento(s) de despesa(s): 33903999 - 
+Outros Serviços de Terceiros - Pessoa Jurídica - Outros serviços de terceiros - PJ;  
+ 
+5. CLÁUSULA QUINTA – PAGAMENTO 
+5.1. O prazo para pagamento e demais condições a ele referentes encontram-se 
+no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica nº  
+2026020901-DE. 
+ 
+6. CLÁUSULA SEXTA – REAJUSTE  
+6.1. Os preços inicialmente contratados são fixos e irreajustáveis no prazo de um 
+ano contado da data do orçamento estimado. 
+6.2. Após o interregno de um ano, e independentemente de pedido do contratado, 
+os preços iniciais serão reajustados, mediante a aplicação, pelo contratante, do índice 
+do IGPM, exclusivamente para as obrigações iniciadas e concluídas após a ocorrência 
+da anualidade. 
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será 
+contado a partir dos efeitos financeiros do último reajuste. 
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o 
+contratante pagará ao contratado a importância calculada pela última variação 
+conhecida, liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s) 
+índice(s) definitivo(s).  
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão), 
+obrigatoriamente, o(s) definitivo(s). 
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser 
+extinto(s) ou de qualquer forma não possa(m) mais ser utilizado(s), será(ão) adotado(s), 
+em substituição, o(s) que vier(em) a ser determinado(s) pela legislação então em vigor. 
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes elegerão 
+novo índice oficial, para reajustamento do preço do valor remanescente, por meio de 
+termo aditivo.  
+6.8. O reajuste será realizado por apostilamento. 
+.  
+Assinado via IntGest Sign – ID: 123-546-9993 - Pág. 3/6 - Verificação: https://assinatura.intgest.com.br/1235469993/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+7. CLÁUSULA SÉTIMA – GARANTIA DE EXECUÇÃO 
+7.1. Não haverá exigência de garantia de execução para a presente contratação. 
+ 
+8. CLÁUSULA OITAVA - ENTREGA E RECEBIMENTO DO OBJETO 
+8.1. As condições de entrega e recebimento do objeto são aquelas previstas no 
+Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica nº  
+2026020901-DE. 
+ 
+9. CLAÚSULA NONA - FISCALIZAÇÃO 
+9.1. A fiscalização da execução do objeto será efetuada por 
+Comissão/Representante designado pela CONTRATANTE, na forma estabelecida no 
+Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica de 
+Licitação nº 2026020901-DE. 
+ 
+10. CLÁUSULA DÉCIMA – OBRIGAÇÕES DA CONTRATANTE E DA CONTRATADA 
+10.1. As obrigações da CONTRATANTE e da CONTRATADA são aquelas 
+previstas no Termo de Referência/Projeto Básico, Anexo I do aviso de Dispensa 
+Eletrônica de Licitação nº 2026020901-DE. 
+ 
+11. CLÁUSULA DÉCIMA PRIMEIRA – SANÇÕES ADMINISTRATIVAS 
+11.1. As sanções referentes à execução do contrato são aquelas previstas no 
+Termo de Referência/Projeto Básico, Anexo I do aviso de Dispensa Eletrônica de 
+Licitação nº 2026020901-DE. 
+ 
+12. CLÁUSULA DÉCIMA SEGUNDA – EXTINÇÃO 
+12.1. O presente Termo de Contrato poderá ser extinto nos termos dos arts. 106 
+e 137, combinado com o art. 138 e 139 da Lei nº 14.133/2021. 
+12.2. Os casos de rescisão contratual serão formalmente motivados, 
+assegurando-se à CONTRATADA o direito à prévia e ampla defesa. 
+12.3. A CONTRATADA reconhece os direitos da CONTRATANTE nos casos 
+previstas no art. 104 da Lei 14.133, de 2021. 
+Assinado via IntGest Sign – ID: 123-546-9993 - Pág. 4/6 - Verificação: https://assinatura.intgest.com.br/1235469993/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+12.4. O termo de rescisão será precedido de Relatório indicativo dos seguintes 
+aspectos, conforme o caso: 
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente 
+cumpridos; 
+12.4.2. Relação dos pagamentos já efetuados e ainda devidos; 
+12.4.3. Indenizações e multas. 
+ 
+13. CLÁUSULA DÉCIMA TERCEIRA – VEDAÇÕES 
+13.1. É vedado à CONTRATADA interromper o fornecimento dos bens/produtos 
+sob alegação de inadimplemento por parte da CONTRATANTE, salvo nos casos 
+previstos em lei. 
+ 
+14. CLÁUSULA DÉCIMA QUARTA – ALTERAÇÕES 
+14.1. Eventuais alterações contratuais reger -se-ão pela disciplina do art. 124 da 
+Lei nº 14.133, de 2021. 
+14.2. A CONTRATADA é obrigada a aceitar, nas mesmas condições contratuais, 
+os acréscimos ou supressões que se fizerem necessários, até o limite de 25% (vinte e 
+cinco por cento) do valor inicial atualizado do contrato, nos termos do art. 125 da Lei nº 
+14.133, de 2021. 
+14.3. As supressões resultantes de acordo celebrado entre as partes contratantes 
+poderão exceder o limite de 25% (vinte e cinco por cento) do valor inicial atualizado do 
+contrato, respeitado o art. 129 da Lei nº 14.133, de 2021. 
+ 
+15. CLÁUSULA DÉCIMA QUINTA - DOS CASOS OMISSOS 
+15.1. Os casos omissos serão decididos pela CONTRATANTE, segundo as 
+disposições contidas na Lei nº 14.133, de 2021 e demais normas federais de licitações 
+e contratos administrativos e normas e princípios gerais dos contratos. 
+ 
+16. CLÁUSULA DÉCIMA SEXTA – PUBLICAÇÃO 
+Assinado via IntGest Sign – ID: 123-546-9993 - Pág. 5/6 - Verificação: https://assinatura.intgest.com.br/1235469993/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+16.1. Incumbirá à CONTRATANTE providenciar a publicação deste instrumento, 
+por extrato, na Imprensa Oficial, no sitio eletrônico e no Portal Nacional de Contratações 
+Públicas (PNCP), no prazo previsto no art. 94 Lei nº 14.133, de 2021. 
+ 
+17. CLÁUSULA DÉCIMA SÉTIMA – FORO 
+17.1. É eleito o Foro da Comarca de Jaguaribara para dirimir os litígios que 
+decorrerem da execução deste Termo de Contrato que não possam ser compostos pela 
+conciliação, conforme art. 151, da Lei nº 14.133/2021. 
+Para firmeza e validade do pactuado, o presente Termo de Contrato foi lavrado em duas 
+(duas) vias de igual teor, que, depois de lido e achado em ordem, vai assinado pelos 
+contraentes.  
+ 
+Jaguaribara/CE, ___ de ______ de 2026. 
+ 
+Secretaria de Administração e Finanças 
+CNPJ: 07.442.981/0001-76 
+Ana Maria Silva Sena 
+Responsável legal da CONTRATANTE 
+ 
+CONTRATADO 
+CPF/CNPJ Nº XXXXXXXXXX 
+Responsável legal da CONTRATADA 
+ 
+TESTEMUNHAS: 
+1. _______________________________________ 
+2. _______________________________________ 
+Assinado via IntGest Sign – ID: 123-546-9993 - Pág. 6/6 - Verificação: https://assinatura.intgest.com.br/1235469993/auth/
+
+
+===== Aviso [Outros Documentos] =====
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+AVISO DE DISPENSA ELETRÔNICA N° 2026020901-DE 
+ 
+A(O) SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS, torna público que realizará as 
+09:00, do dia 20 de fevereiro de 2026, no endereço eletrônico 
+compras.m2atecnologia.com.br, Dispensa nº 2026020901 -DE. Objeto: 
+CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA DA 
+INFORMAÇÃO PARA FORNECIMENTO DE SOLUÇÃO TECNOLÓGICA, COM 
+ACESSO REMOTO, NA MO DALIDADE SOFTWARE COMO SERVIÇO (SAAS), 
+DESTINADA À GESTÃO ADMINISTRATIVA E FINANCEIRA, VISANDO ATENDER ÀS 
+DEMANDAS DA SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS DO MUNICÍPIO 
+DE JAGUARIBARA/CE.  Aviso de Contratação Direta à disposição com o Agente de 
+Contratação no s seguintes endereços: https://www.gov.br/pncp/pt-br, 
+https://jaguaribara.ce.gov.br/ e no Centro Administrativo Porcino Maia – Av. Bezerra de 
+Menezes, Nº 350, Centro, cep: 63.490 -000. Jaguaribara/CE, 10 de fevereiro de 2026. 
+Alan Vinicius dos Santos Miguel - Agente de Contratação. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PUBLICACAO NO D.O.M [Outros Documentos] =====
+ PREFEITURA MUNICIPAL DE JAGUARIBARA  
+DIÁRIO OFICIAL DO MUNICÍPIO  
+Instituído pela Lei Municipal de N.º 994/2018, de 26 de junho de 2018 e regulamentado pelo Decreto Municipal  
+N.º 320/2018, de 26 de julho de 2018. 
+ 
+Jaguaribara-Ceará, terça-feira, 10 de fevereiro de 2026                                                                                           Edição N.º 1905 
+8 
+                                                                                                                                                                                                                                                                                                                                  
+página | 2 
+ 
+I - zelar pelo fiel cumprimento do contrato, anotando em registro próprio 
+todas as ocorrências à sua execução, determinando o que for 
+necessário à regularização das faltas ou dos defeitos observados, e, 
+submeter aos seus superiores, em tempo hábil, as deci sões e as 
+providências que ultrapassarem a sua competência, nos termos da lei; 
+II - avaliar, continuamente, a qualidade dos serviços prestados e/ou 
+materiais fornecidos pela CONTRATADA, em periodicidade adequada 
+ao objeto do contrato, e durante o seu período de validade, 
+eventualmente, propor a autoridade superior a aplicação das 
+penalidades legalmente estabelecidas;  
+III - atestar, formalmente, nos autos dos processos, as notas fiscais 
+relativas aos serviços prestados e/ou aos materiais fornecidos, antes 
+do encaminhamento ao Financeiro para pagamento. 
+Art. 3º - Dê-se ciência ao servidor designado e publique-se. 
+Art. 4º - Esta Portaria entra em vigor na data de sua publicação.  
+Art. 5º - Revogam-se as disposições em contrário.  
+Registre-se,  
+Publique-se,  
+Cumpra-se.  
+ 
+Jaguaribara/CE, 10 de fevereiro de 2026. 
+ 
+ 
+Secretaria de Infraestrutura e Urbanismo 
+Francisco Daniell Maciel Saldanha 
+Ordenador de Despesas 
+ 
+******************************************************************************** 
+ 
+AVISO DE DISPENSA ELETRÔNICA N° 2026020901-DE 
+ 
+A(O) SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS, torna público 
+que realizará as 09:00, do dia 20 de fevereiro de 2026, no endereço 
+eletrônico compras.m2atecnologia.com.br, Dispensa nº 2026020901 -
+DE. Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM 
+TECNOLOGIA DA  INFORMAÇÃO PARA FORNECIMENTO DE 
+SOLUÇÃO TECNOLÓGICA, COM ACESSO REMOTO, NA 
+MODALIDADE SOFTWARE COMO SERVIÇO (SAAS), DESTINADA À 
+GESTÃO ADMINISTRATIVA E FINANCEIRA, VISANDO ATENDER ÀS 
+DEMANDAS DA SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS 
+DO MUNICÍPIO DE JAGUARIBARA/CE. Aviso de Contratação Direta à 
+disposição com o Agente de Contratação nos seguintes endereços: 
+https://www.gov.br/pncp/pt-br, https://jaguaribara.ce.gov.br/ e no 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, 
+Centro, cep: 63.490-000. Jaguaribara/CE, 10 de fevereiro de 2026. Alan 
+Vinicius dos Santos Miguel - Agente de Contratação. 
+ 
+******************************************************************************** 
+ 
+EXTRATO DO PRIMEIRO TERMO ADITIVO 
+AO CONTRATO Nº 20250128. 
+ 
+PROCESSO ADMINISTRATIVO Nº 26120001/24 - 
+CONTRATO Nº 20250128 - ORIGEM: Dispensa Nº 
+2025012401-DE - CONTRATANTE: SECRETARIA DE 
+ADMINISTRACAO E FINANCAS  - CONTRATADA(O): W C 
+COSTA SERVIÇOS - OBJETO: CONTRATAÇÃO DOS 
+SERVIÇOS DE LOCAÇÃO DE 02 (DOIS) COMPUTADORES 
+DE MESA COMPLETO, E 03 (TRÊS) IMPRESSORAS 
+MULTIFUNCIONAIS DE USO PROFISSIONAL DE GRANDE 
+PORTE, PARA ATENDER AS NECESSIDADES DA 
+SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS  DO 
+MUNICIPIO DE JAGUARIBARA/CE. - VALOR ADITIVADO: 
+R$ 43.200,00 
+(quarenta e três mil, duzentos reais) - VALOR ATUALIZADO: R$ 
+86.400,00 (oitenta e seis mil, quatrocentos reais) - DATA DA 
+ASSINATURA: 05 de fevereiro de 2026. 
+ 
+ESTADO DO CEARÁ – PREFEITURA MUNICIPAL DE 
+JAGUARIBARA - EXTRATO DE EXTINÇÃO CONTRATUAL  – A 
+Prefeitura Municipal de Jaguaribara, através da Secretaria de Trabalho 
+e Assistência Social , comunica a Extinção do Termo de Contrato nº 
+20250022, da empresa GLAUANE CARLOS VIEIRA , inscrito(a) no 
+CNPJ/MF N° 26.470.342/0001-69, proveniente do processo de Pregão 
+Eletrônico 2024041901PERP  - PROCESSO ADMINISTRATIVO nº. 
+04040001/24, pela via unilateral . OBJETO: AQUISIÇÃO DE 
+GÊNEROS ALIMENTÍCIOS  (CESTA BÁSICA) PARA A 
+DISTRIBUIÇÃO GRATUITA AS FAMÍLIAS EM VUNERABILIDADE 
+SOCIAL, JUNTO AO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL 
+E SECRETARIA DO TRABALHO E ASSISTÊNCIA SOCIAL -SETAS 
+DO MUNICÍPIO DE JAGUARIBARA -CE. Fundamentação: 
+Considerando o que dispõe art. 137, inciso VIII c/c 138, inciso II, ambos 
+da Lei 14.133/21 . Data da Extinção: 06/02/2026. RAIMUNDA 
+DIÓGENES SALDANHA –Secretária do Trabalho e Assistência Social. 
+ 
+******************************************************************************** 
+ 
+PORTARIA Nº 060/2026 
+ 
+A Secretária do Trabalho e Assistência Social , no uso de suas 
+atribuições legais, tendo em vista a Lei Municipal nº 580/2005 e 
+29/12/2005, combinado com o Decreto nº 322/2018 de 06/08/2018,  
+que disciplinou a concessão de diárias, ajuda de custo no âmbito da 
+Secretaria do Trabalho, Assistência Social e Cidadania , Resolve 
+autorizar o servidor abaixo identificado, para viajar LIMOEIRO DO 
+NORTE-CE no(s) dia(s) 10/02/2026 a Serviço da Secretaria 
+Municipal do Trabalho, Assistência Social e Cidadania, para levar 
+servidores para tratar de assuntos referentes a  Secretaria 
+Municipal do Trabalho, Assistência Social e Cidadania , devendo a 
+despesa correr à conta do orçamento vigente da Prefeitura Municipal 
+de Jaguaribara. 
+ 
+Nome Cargo Diária 
+Nº 
+Valor 
+Unitário - 
+Total- 
+R$ 
+PAULO ISAIAS 
+DE OLIVEIRA 
+PINTO 
+Motorista 01 50,00 R$ 50,00 
+R$ 
+ 
+Paço da Prefeitura Municipal de Jaguaribara, em 10 de fevereiro de 
+2026 
+ 
+Raimunda Diógenes Saldanha 
+Secretária do Trabalho e Assistência Social 
+ 
+******************************************************************************** 
+ 
+SECRETARIA DE SAÚDE 
+PORTARIA Nº 308/2026, em 09 de Fevereiro de 2026. 
+A SECRETÁRIA MUNICIPAL DE SAÚDE DE JAGUARIBARA, no uso 
+de suas atribuições que lhe são conferidas pela Lei Orgânica do 
+Município – LOM. 
+RESOLVE:  
+Art. 1º - Autoriza a despesa com pagamento de diárias para o servidor 
+municipal abaixo relacionado, deslocar-se para fora deste município 
+para tratar de assuntos de interesse desta Municipalidade, na forma 
+abaixo descriminada: 
+NOME DO SERVIDOR
+  
+Sarlene Pinheiro de 
+Freitas 
+CARGO/FUNÇÃO
+  
+Tec. De saúde bucal 
+SECRETARIA/SETOR Secretaria de Saúde 
+NÚMERO DE DIÁRIAS 01 (UMA) 
+PERÍODO 09/02/2026 
+ASSUNTO Para deslocar-se para 
+dentro do município 
+localidade (Mineiro/ 
+Curupati) em missão de 
+
+
+===== Estudo Técnico Preliminar [Estudo Técnico Preliminar] =====
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Estudo Técnico Preliminar Estudo Técnico Preliminar
+Processo administrativo Nº 05010007/26
+Processo administrativo Nº 05010007/26
+Unidade responsável
+Secretaria de Administração e Finanças
+Secretaria de Administração e Finanças
+Prefeitura Municipal de Jaguaribara
+Data
+03/02/2026
+03/02/2026
+Responsável
+Comissão De Planejamento
+Comissão De Planejamento
+1. ÁREA REQUISITANTE
+1. ÁREA REQUISITANTE
+Área requisitante
+Área requisitante
+Responsável
+Responsável
+Secretaria de Administração e Finanças
+REGINA ALVES COSTA
+2. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+2. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+A Administração Pública Municipal enfrenta a necessidade de aprimorar os
+procedimentos internos relacionados ao registro, ao processamento, ao controle
+e ao acompanhamento das informações funcionais, >nanceiras, >scais e
+previdenciárias, especialmente aquelas vinculadas à gestão da folha de
+pagamento do funcionalismo e ao cumprimento das obrigações legais correlatas.
+Atualmente, a complexidade e o volume dessas informações exigem maior
+organização, padronização e con>abilidade dos dados utilizados pelos setores
+administrativos envolvidos, de modo a reduzir riscos operacionais, inconsistências,
+retrabalhos e falhas no atendimento às exigências legais impostas pelos órgãos
+de controle e fiscalização.
+A ausência de mecanismos adequados para integrar e acompanhar tais
+informações pode resultar em atrasos no cumprimento de prazos, divergências
+nos registros, di>culdades no controle das obrigações acessórias e impactos
+negativos na regularidade administrativa do Município, comprometendo a
+eficiência da gestão pública e a continuidade dos serviços prestados à população.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 1/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Diante desse contexto, torna-se necessária a adoção de medidas que possibilitem
+maior e>ciência, segurança e controle dos processos administrativos relacionados
+à gestão de pessoal e às obrigações legais associadas, assegurando a
+conformidade com a legislação vigente, a melhoria dos Fuxos internos de
+trabalho e o fortalecimento da governança administrativa.
+3. LEVANTAMENTO DE MERCADO
+3. LEVANTAMENTO DE MERCADO
+4.1. Análise das alternativas possíveis
+4.1. Análise das alternativas possíveis
+No levantamento de mercado, foram avaliadas as seguintes alternativas para
+atendimento da necessidade identificada:
+a) Execução direta pelo Município
+Essa alternativa mostrou-se limitada, considerando a inexistência de estrutura
+técnica especializada permanente, bem como a necessidade de
+acompanhamento contínuo das rotinas >scais, previdenciárias e administrativas,
+sujeitas a frequentes alterações normativas. A execução direta demandaria
+investimentos adicionais em capacitação de pessoal, desenvolvimento ou
+aquisição de ferramentas adequadas e manutenção constante de soluções
+internas, o que poderia elevar custos e comprometer a eficiência administrativa.
+b) Utilização de controles manuais ou ferramentas genéricas
+A adoção de planilhas, controles manuais ou ferramentas genéricas não
+integradas foi considerada insu>ciente para atender à complexidade e ao volume
+das informações envolvidas, apresentando riscos elevados de inconsistências,
+retrabalhos, falhas operacionais e di>culdades de rastreabilidade, além de não
+garantir suporte técnico especializado.
+c) Contratação de empresa especializada
+A contratação de empresa especializada apresenta-se como alternativa mais
+viável e adequada, pois possibilita o acesso a solução tecnológica estruturada,
+associada a suporte técnico especializado, garantindo maior padronização dos
+procedimentos, segurança das informações, atualização contínua e
+acompanhamento das rotinas administrativas, >scais e previdenciárias. Ressalta-
+se, ainda, que foi veri>cada a existência de pluralidade de fornecedores no
+mercado aptos a fornecer soluções compatíveis com o objeto pretendido,
+afastando a caracterização de inviabilidade de competição.
+Ressalta-se que a análise de mercado evidenciou a existência de 
+pluralidade de
+fornecedores
+ aptos a fornecer soluções tecnológicas e serviços compatíveis com o
+objeto pretendido, não se caracterizando situação de inviabilidade de
+competição, mas sim a adoção da solução mais adequada sob os aspectos
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 2/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+técnico, operacional e administrativo.
+Diante da análise comparativa, conclui-se que a contratação de empresa
+especializada se mostra a alternativa mais e>ciente, econômica e compatível com
+a realidade administrativa do Município.
+4.2. Estimativa dos quantitativos
+4.2. Estimativa dos quantitativos
+A estimativa dos quantitativos demandados foi realizada a partir da análise da
+necessidade administrativa identificada, considerando a natureza continuada
+das atividades relacionadas à gestão da folha de pagamento do funcionalismo
+municipal e ao acompanhamento das obrigações fiscais e previdenciárias
+correlatas. Em razão de tais atividades serem executadas de forma permanente
+ao longo do exercício administrativo, e demandarem acompanhamento
+contínuo, suporte técnico recorrente e atualização sistemática das informações,
+definiu-se como referência temporal o período de 12 (doze) meses.
+Dessa forma, o quantitativo foi estimado com base na prestação mensal dos
+serviços, compatível com a natureza do objeto, abrangendo tanto a utilização da
+solução tecnológica quanto o suporte técnico necessário à execução das rotinas
+administrativas, fiscais e previdenciárias, assegurando a continuidade dos
+serviços e a regularidade dos procedimentos ao longo do período considerado.
+ 
+4.3. Estimativa de valores
+4.3. Estimativa de valores
+A estimativa de valores foi elaborada com base em pesquisa de preços realizada
+junto a fornecedores do mercado e em bases públicas e sistemas utilizados pela
+Administração, contemplando informações referentes a contratações similares
+realizadas por outros órgãos e entidades da Administração Pública.
+Foram analisados valores praticados em processos com objetos equivalentes,
+envolvendo a disponibilização de soluções tecnológicas voltadas à gestão de
+folha de pagamento, associadas à prestação de serviços técnicos
+especializados, observando-se a compatibilidade técnica, a abrangência dos
+serviços ofertados e a atualidade das contratações consultadas.
+A partir dessas informações, procedeu-se à apuração de valor referencial médio
+mensal, o qual foi projetado para o período estimado de 12 (doze) meses,
+servindo como parâmetro para definição do valor global estimado da
+contratação, em observância aos princípios da economicidade, razoabilidade e
+planejamento, conforme previsto na Lei nº 14.133/2021.
+ 
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 3/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+4.4. Regime de execução e forma de agrupamento
+4.4. Regime de execução e forma de agrupamento
+Considerando a natureza integrada do objeto, entende-se mais vantajoso o
+agrupamento em item único, contemplando de forma conjunta a
+disponibilização da solução tecnológica e a prestação dos serviços técnicos
+associados.
+A eventual fragmentação do objeto poderia resultar na contratação de múltiplos
+fornecedores, aumento da complexidade da gestão contratual, riscos de
+incompatibilidade entre soluções e dificuldade de coordenação das atividades,
+além de comprometer a continuidade e a eficiência dos serviços.
+O regime de execução deverá assegurar a prestação contínua dos serviços ao
+longo do período estimado, com pagamentos realizados de forma periódica,
+compatíveis com a execução mensal das atividades.
+ 
+4.5. Modo de seleção do fornecedor
+4.5. Modo de seleção do fornecedor
+Considerando a natureza da demanda, os valores estimados apurados no
+levantamento de mercado e a avaliação quanto à viabilidade administrativa da
+solução, registra-se que a contratação poderá ser viabilizada, a depender da
+decisão do(a) ordenador(a) de despesas, por meio de contratação direta, na
+modalidade de dispensa de licitação, nos termos do art. 75, inciso II, da Lei nº
+14.133, de 1º de abril de 2021, quando atendidos os requisitos legais.
+Nessa hipótese, em observância ao disposto no art. 75, § 3º, da Lei nº 14.133/2021,
+será promovida a divulgação de aviso contendo o objeto pretendido na imprensa
+oficial do Município e no sítio eletrônico oficial da Prefeitura Municipal, a fim de
+possibilitar que eventuais interessados apresentem propostas no prazo mínimo
+previsto na legislação vigente, garantindo transparência e competitividade
+possível.
+ 
+4.6. Conclusão do levantamento de mercado
+4.6. Conclusão do levantamento de mercado
+Diante das análises realizadas, o levantamento de mercado evidencia que a
+contratação de empresa especializada, com execução integrada em item único
+e prestação contínua dos serviços, constitui a alternativa mais adequada para
+atendimento da necessidade identificada.
+Tal solução assegura maior eficiência operacional, padronização dos
+procedimentos, segurança das informações, conformidade legal e
+economicidade, além de garantir a continuidade das atividades administrativas,
+servindo como base técnica consistente para a tomada de decisão e para as
+etapas subsequentes do processo de contratação.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 4/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+4. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+4. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+A partir da análise da necessidade identi>cada, veri>cou-se que o atendimento
+das demandas administrativas relacionadas à gestão da folha de pagamento,
+bem como ao cumprimento e acompanhamento das obrigações >scais e
+previdenciárias do Município, exige solução estruturada, integrada e
+tecnicamente especializada, não sendo atendida de forma adequada por
+controles manuais, planilhas isoladas ou sistemas fragmentados.
+Os requisitos da contratação envolvem, de forma indissociável, 
+a disponibilização
+de solução tecnológica em ambiente SaaS
+ e 
+a prestação de serviços técnicos
+especializados
+, capazes de assegurar a correta operacionalização das rotinas
+administrativas, >scais, trabalhistas e previdenciárias, com segurança da
+informação, padronização de procedimentos e conformidade legal.
+No que se refere à 
+solução tecnológica
+, esta deverá permitir o gerenciamento
+completo das informações relativas à folha de pagamento dos servidores
+municipais, contemplando funcionalidades de cadastro, processamento, geração
+de demonstrativos, controle de verbas e benefícios, apuração de encargos e
+geração de relatórios gerenciais. A solução deverá ser acessível por meio de
+ambiente web e aplicativo móvel compatível com os sistemas operacionais IOS e
+Android, observados os per>s de acesso e os requisitos de segurança da
+informação.
+A ferramenta deverá possibilitar, ainda, o suporte às rotinas de cumprimento das
+obrigações acessórias, incluindo a elaboração, validação, transmissão e
+acompanhamento das informações exigidas pelos órgãos federais competentes,
+tais como Receita Federal do Brasil e Caixa Econômica Federal, garantindo
+rastreabilidade, con>abilidade dos dados e atendimento tempestivo às exigências
+legais.
+Além da disponibilização da solução tecnológica, a contratação deverá abranger a
+prestação de serviços técnicos continuados
+, compreendendo o
+acompanhamento operacional das rotinas administrativas, >scais e
+previdenciárias do Município. Esses serviços incluem o atendimento às consultas
+formuladas pelos gestores e servidores designados, o apoio técnico durante a
+geração e transmissão de arquivos eletrônicos, o acompanhamento das
+informações prestadas aos órgãos de controle e a orientação contínua quanto à
+correta utilização da solução.
+A empresa contratada deverá, ainda, disponibilizar suporte técnico presencial no
+Município, em carga horária mínima semanal previamente de>nida, destinado ao
+acompanhamento das rotinas objeto da contratação, bem como prestar apoio
+técnico em procedimen
+tos de >scalização, análises e veri>cações promovidas
+pelos órgãos competentes, inclusive no âmbito previdenciário, sem prejuízo das
+atribuições institucionais da Procuradoria do Município.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 5/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Considerando a natureza da solução tecnológica pretendida, bem como a
+necessidade de assegurar a efetiva aderência funcional da ferramenta às rotinas
+administrativas, >scais e previdenciárias do Município, admite-se a utilização de
+procedimento de validação técnica da solução ofertada, mediante critérios
+objetivos a serem de>nidos no instrumento convocatório, com a >nalidade de
+verificar o atendimento aos requisitos funcionais e técnicos estabelecidos.
+Dessa forma, os requisitos da contratação compreendem 
+uma solução integrada
+,
+composta por ferramenta tecnológica adequada às necessidades da
+Administração e por serviços técnicos especializados de apoio e
+acompanhamento, visando garantir e>ciência operacio
+nal, segurança da
+informação, conformidade legal e continuidade dos serviços públicos, em
+consonância com os princípios da e>ciência, economicidade e interesse público
+previstos na Lei nº 14.133/2021.
+5. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+5. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+1
+Licença de aplicativo mobile especializado em gestão de folha de
+pagamento
+12,000
+Mês
+6. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+6. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+V. UNIT (R$)
+V. UNIT (R$)
+V. TOTAL (R$)
+V. TOTAL (R$)
+1
+Licença de aplicativo mobile especializado
+em gestão de folha de pagamento
+12,000
+Mês
+5.086,67
+61.040,04
+Deste modo, como tendo como parâmetro as pesquisas de preços realizadas, temse
+que o valor médio estimado, conforme dados demonstrados acima, totalizam a monta
+de 
+R$ 61.040,04 (sessenta e um mil e quarenta reais e quatro centavos)
+7. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+7. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+A solução proposta envolve a contratação de uma empresa especializada em
+Tecnologia da Informação para fornecer uma solução tecnológica na modalidade
+Software como Serviço (SaaS), dedicada à gestão administrativa e >nanceira da
+Secretaria de Administração e Finanças de Jaguaribara/CE. Esta solução é
+fundamental para modernizar e otimizar os processos administrativos e
+>nanceiros, permitindo acesso remoto seguro e centralização de informações
+essenciais. A plataforma SaaS possibilitará a integração com o sistema de gestão
+existente, ampliando a e>cácia no acompanhamento de obrigações municipais,
+incluindo escrituração fiscal digital e controle de certidões.
+O escopo técnico contempla o fornecimento de licença de aplicativo mobile
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 6/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+especializado em gestão de folha de pagamento para sistemas iOS e Android.
+Este aplicativo facilitará a elaboração e envio da REINF, processamento da DCTF,
+e controle de certidões, além de assegurar a regularidade do município junto ao
+CAUC. Além da licença, a solução incluirá suporte técnico contínuo, atualizações
+de software, treinamento da equipe de usuários >nais e as demais especi>cação
+que serão tratadas no Termo de referência, garantindo uma implementação
+eficaz e o pleno benefício das funcionalidades ofertadas.
+A escolha desta solução foi embasada em um levantamento de mercado, que
+demonstrou ser esta a opção tecnicamente mais avançada e economicamente
+viável. Ela oferece Fexibilidade, segurança e aderência às necessidades especí>cas
+do município de Jaguaribara, promovendo a e>ciência, a economicidade e o
+alinhamento com as exigências legais e >scais. Com base nestes fatores, a opção
+por esta modalidade de contratação atende aos princípios e objetivos da Lei nº
+14.133/2021, sendo a solução mais adequada para alcançar os resultados
+pretendidos pela Administração.
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+Nos termos do art. 40, inciso V, alínea “b”, da Lei nº 14.133/2021, o parcelamento do
+objeto deve ser avaliado sempre que tecnicamente possível e economicamente
+vantajoso, com vistas à ampliação da competitividade, conforme disposto no art.
+11 do mesmo diploma legal, sendo tal análise obrigatória no âmbito do Estudo
+Técnico Preliminar, nos termos do art. 18, §2º.
+No presente estudo, foi examinada a possibilidade de parcelamento do objeto,
+considerando a eventual divisão por itens, lotes ou etapas. A análise levou em
+conta a natureza da demanda, a interdependência técnica entre os componentes
+da solução e os impactos administrativos decorrentes de eventual fragmentação
+da execução.
+Veri>cou-se que o objeto em análise constitui 
+uma solução única, integrada e
+indivisível
+, na qual a ferramenta tecnológica e os serviços técnicos associados são
+intrinsecamente relacionados e dependentes entre si para o adequado
+atendimento da necessidade administrativa identi>cada. A separação do objeto
+em itens distintos poderia comprometer a funcionalidade do conjunto, gerar
+riscos de incompatibilidade entre soluções, di>cultar a integração dos dados e
+enfraquecer a responsabilidade técnica sobre os resultados pretendidos.
+Embora o mercado apresente fornecedores com atuação em partes especí>cas
+da solução, a contratação de múltiplos fornecedores para componentes
+interdependentes implicaria aumento da complexidade na gestão contratual,
+maior carga de >scalização, di>culdades de coordenação entre executores
+distintos e potenciais prejuízos à continuidade e à e>ciência dos serviços, em
+afronta aos princípios da e>ciência e da economicidade previstos no art. 5º da Lei
+nº 14.133/2021.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 7/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Por outro lado, a execução de forma 
+integral e consolidada
+, em item único,
+possibilita maior padronização dos procedimentos, preserva a integridade técnica
+da solução, assegura a centralização da responsabilidade pela execução e
+favorece a obtenção de economia de escala, nos termos do art. 40, §3º, da Lei nº
+14.133/2021, além de simpli>car o acompanhamento e a >scalização por parte da
+Administração.
+Diante do exposto, conclui-se que, embora o parcelamento tenha sido
+devidamente analisado, 
+não se mostra vantajoso nem recomendável no caso
+concreto
+, sendo a execução integral do objeto, em item único, a alternativa que
+melhor atende aos princípios da e>ciência, economicidade e competitividade
+possível, bem como aos resultados pretendidos pela Administração, nos termos
+dos arts. 5º, 11 e 40 da Lei nº 14.133/2021.
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+A demanda identi>cada no presente Estudo Técnico Preliminar encontra-se
+devidamente alinhada ao planejamento institucional do Município,
+estando 
+prevista no Plano de Contratações Anual (PCA)
+ da Secretaria de
+Administração e Finanças, elaborado em consonância com as diretrizes
+estratégicas e orçamentárias da Administração Pública Municipal.
+O registro da demanda no PCA assegura a compatibilidade com o planejamento
+das aquisições e contratações, permitindo a adequada previsão orçamentária, a
+organização das ações administrativas e a observância do princípio do
+planejamento, conforme disposto no art. 18 da Lei nº 14.133/2021.
+Dessa forma, o alinhamento entre a necessidade identi>cada e o planejamento
+anual evidencia a regularidade do processo, garantindo coerência entre a
+execução das atividades administrativas e os instrumentos formais de gestão
+adotados pelo Município.
+10. RESULTADOS PRETENDIDOS
+10. RESULTADOS PRETENDIDOS
+Os benefícios diretos esperados da contratação da solução tecnológica em
+modalidade SaaS, voltada à gestão administrativa e >nanceira da Secretaria de
+Administração e Finanças de Jaguaribara/CE, fundamentam-se na busca pela
+economicidade e no melhor aproveitamento dos recursos institucionais,
+conforme prescrições dos arts. 5º e 18, §1º, inciso IX da Lei nº 14.133/2021. A
+necessidade pública, identi>cada anteriormente e detalhada na 'Descrição da
+Necessidade da Contratação', indica que a solução proposta deve promover uma
+redução signi>cativa nos custos operacionais ao otimizar processos como a
+escrituração >scal digital e o controle de certidões, resultando em menores
+gastos com erro e retrabalho. Ademais, a centralização e digitalização das
+informações críticas facilitam a tomada de decisões estratégicas, otimizando o
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 8/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+uso dos recursos humanos pela racionalização de tarefas e promovendo
+capacitação direcionada para melhor gerência financeira e administrativa.
+A solução como um todo promete não apenas diminuir a subutilização de
+recursos materiais e >nanceiros, mas também conquistar ganhos de es
+cala pela
+redução dos custos unitários. Estes aspectos são sustentados pela pesquisa de
+mercado e pelo princípio da competitividade conforme o art. 11, que assegura
+uma escolha mais vantajosa para a Administração. 
+A medição dos serviços
+prestados dar-se-á por meio da veri>cação do regular funcionamento da solução,
+do atendimento às demandas formalizadas pela Administração e da entrega dos
+relatórios previstos, devidamente atestados pelo fiscal do contrato.
+Deste modo, a contratação pretende justi>car plenamente o dispêndio público
+envolvido, promovendo e>cácia e o melhor uso dos recursos institucionais
+conforme delineado nos 'Resultados Pretendidos'. Mesmo na ausência de um
+Plano de Contratação Anual, conforme observado, a solução está alinhada aos
+objetivos institucionais de modernização e otimização da gestão pública, em
+consonância com o art. 11, e reforçada pela previsão das disposições da Lei nº
+14.133/2021.
+11. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+11. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+Nos termos da Lei nº 14.133/2021, o Sistema de Registro de Preços – SRP é
+instrumento indicado, em regra, para contratações que envolvam aquisições ou
+serviços de uso frequente, repetitivo ou com quantitativos incertos, possibilitando
+contratações futuras conforme a necessidade da Administração, dentro de
+determinado período de vigência.
+No presente caso, a análise da necessidade administrativa identi>cada demonstra
+que o objeto possui 
+escopo de>nido
+, 
+quantitativo previamente estimado
+ e
+período de execução determinado. 
+Trata-se de demanda contínua, porém
+planejada
+, com previsibilidade quanto à extensão temporal e à forma de
+execução, não se enquadrando nas hipóteses típicas que recomendam a adoção
+do Sistema de Registro de Preços.
+Ademais, a solução pretendida envolve a disponibilização de 
+serviço integrado e
+indivisível
+, que compreende a utilização contínua de solução tecnológica
+associada a suporte técnico especializado, cuja execução depende de
+acompanhamento permanente e de responsabilidade técnica centralizada. A
+adoção do SRP, nesse contexto, não agregaria vantagens operacionais ou
+econômicas, podendo, ao contrário, gerar insegurança quanto à efetiva execução
+do objeto e à gestão contratual.
+Ressalte-se, ainda, que o uso do Sistema de Registro de Preços pressupõe a
+possibilidade de contratações futuras e fracionadas ao longo do tempo, o que não
+se coaduna com a natureza do objeto em análise, que demanda 
+contratação
+única
+, com condições contratuais claramente de>nidas desde o início, permitindo
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 9/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+planejamento, fiscalização e controle mais eficientes.
+Dessa forma, conclui-se que a 
+não adoção do Sistema de Registro de Preços
+mostra-se tecnicamente justi>cada e compatível com os princípios do
+planejamento, da e>ciência e da economicidade previstos no art. 5º da Lei nº
+14.133/2021, sendo mais adequada a formalização de contratação especí>ca para
+atendimento da demanda identi>cada, em consonância com o interesse público
+e os resultados pretendidos pela Administração.
+12. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE
+12. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE
+CONSÓRCIO
+CONSÓRCIO
+A contratação de uma solução tecnológica na modalidade Software como Serviço
+(SaaS) para a gestão administrativa e >nanceira da Secretaria de Administração e
+Finanças de Jaguaribara/CE deve observar a viabilidade de participação de
+consórcios com base nos artigos 5º, 15 e 18, §1º, inciso I, da Lei nº 14.133/2021. A
+análise da necessidade da contratação e o levantamento de mercado indicam
+que a natureza do objeto não requer alta complexidade técnica ou múltiplas
+especialidades que justi>quem a formação de consórcios, uma vez que a solução
+SaaS proposta busca modernizar processos por meio de uma plataforma
+integrada e centralizada, adaptável aos sistemas administrativos existentes. A
+simplicidade e indivisibilidade do serviço, que preza pelo fornecimento contínuo e
+uniforme, sugerem que a participação consorciada pode ser 
+incompatível
+ com a
+execução e>ciente e de baixo custo, conforme os princípios de economicidade e
+eficiência do art. 5º.
+A análise do impacto administrativo demonstra que a inclusão de consórcios
+poderia aumentar a complexidade na gestão e >scalização do contrato,
+especialmente devido à necessidade de coordenar múltiplos participantes e
+garantir a responsabilidade solidária, além de potencialmente comprometer a
+segurança jurídica e a isonomia entre licitantes, conforme preceitos dos artigos 5º
+e 11. Embora consórcios possam oferecer uma capacidade >nanceira ampliada, o
+objeto da contratação, descrito na seção de demanda, não parece exigir uma
+composição tal que não possa ser atendida por fornecedores individuais,
+cumprindo-se assim os critérios de simplicidade e eficiência operacionais.
+Conclui-se que a vedação à participação de consórcios se apresenta como a
+opção mais 
+adequada
+ para esta contratação. Esta decisão privilegia a e>ciência, a
+economicidade e a segurança jurídica, garantindo que a administração alcance
+seus objetivos operacionais de forma direta e e>caz, sem adicionar camadas de
+complexidade que contravenham os resultados pretendidos. Esta
+fundamentação se alinha ao interesse público de modernizar e otimizar as
+operações administrativas e >nanceiras de Jaguaribara, mantendo a contratação
+coesa com os parâmetros técnicos descritos no ETP e as condições da Lei nº
+14.133/2021.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 10/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+13. PROVIDÊNCIAS A SEREM ADOTADAS
+13. PROVIDÊNCIAS A SEREM ADOTADAS
+As providências internas antes da celebração do contrato, conforme art. 18, §1º,
+inciso X, serão essenciais ao ciclo de planejamento e governança da contratação,
+assegurando sua execução e>ciente e a consecução dos objetivos de resultados
+pretendidos, mitigando riscos e promovendo o interesse público (art. 5º), com
+base em descrição da necessidade da contratação. Essas medidas integrarão o
+planejamento e articularão com a de>nição da solução e o modelo de execução
+contratual. Os ajustes físicos, tecnológicos ou organizacionais necessários ao
+ambiente onde o objeto será executado, como a instalação de infraestrutura e
+adequação de espaço físico, serão descritos, justi>cando sua relevância para
+viabilizar os benefícios esperados. Essas providências serão organizadas em um
+cronograma detalhado, especi>cando ações, responsáveis e prazos, a ser anexado
+ao ETP, seguindo a ABNT (NBR 14724:2011), destacando que a ausência desses
+ajustes poderá comprometer a execução, como riscos à segurança operacional ou
+instalação de equipamentos. A capacitação dos agentes públicos para gestão e
+>scalização do contrato (art. 116) será abordada, justi>cando tecnicamente como o
+treinamento, no uso de ferramentas e boas práticas, assegurará os resultados
+previstos (art. 11), segmentada por per>s como gestor, >scais e técnicos, conforme
+a complexidade da execução, subentendendo a metodologia e, se aplicável,
+utilizando listas ou cronogramas conforme ABNT (NBR 14724:2011). Essas
+providências integrarão o Mapa de Riscos como estratégias preventivas de
+mitigação, articulando-se com a unidade de gestão de riscos ou controle interno,
+quando houver, para evitar comprometer prazos, qualidade ou conformidade
+legal, garantindo os benefícios projetados. As ações preparatórias serão
+indispensáveis para viabilizar a contratação e assegurar os resultados esperados,
+otimizando recursos públicos e promovendo governança e>ciente (art. 5º),
+alinhadas aos resultados pretendidos, sendo que, se não houver providências
+especí>cas, a ausência será fundamentada tecnicamente no texto, no caso de
+objeto simples que dispensa ajustes prévios.
+14. MAPA DE RISCOS
+14. MAPA DE RISCOS
+​
+Descrição dos Impactos
+Descrição dos Impactos
+Baixo
+Baixo
+: Não compromete a execução. Deve ser registrado para fins de melhoria
+contínua.
+Médio
+Médio
+: Compromete parcialmente prazos ou qualidade. Pode gerar retrabalho.
+Alto / Extremo
+Alto / Extremo
+: Ameaça direta à conclusão ou à legalidade do contrato. Exige
+intervenção imediata.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 11/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Etapa
+Etapa
+Risco 
+Risco 
+Identificado
+Identificado
+Probabilidade
+Probabilidade
+Impacto
+Impacto
+Plano 
+Plano 
+de Mitigação
+de Mitigação
+Planejamento
+Planejamento
+Estimativa de 
+prazo
+ou quantitativos
+incompatível com a
+demanda real
+Média
+Médio
+Basear o
+dimensionamento
+adequado, prevendo
+execução continuada e
+acompanhamento
+periódico da
+necessidade.
+De>nição 
+insuficiente
+da necessidade
+administrativa
+Baixa
+Médio
+Revisão 
+integrada da
+DFD, ETP e Termo de
+Referência,
+assegurando 
+coerência
+entre problema
+identi>cado e solução
+pretendida.
+Inconsistência 
+entre
+ETP e Termo de
+Referência
+Baixa
+Médio
+Conferência 
+cruzada
+dos documentos antes
+da autorização da
+contratação, com
+validação 
+pela área
+requisitante.
+Estimativa de 
+preços
+desalinhada com o
+mercado público
+Baixa
+Médio
+Utilização de 
+bases
+públicas, cotação
+direta com
+fornecedores, sistemas
+o>ciais e 
+contratações
+similares de outros
+entes da
+Administração.
+Seleção 
+Seleção 
+da
+da
+Solução
+Solução
+Escolha 
+inadequada
+da alternativa de
+atendimento da
+demanda
+Baixa
+Médio
+Análise 
+comparativa
+formal das alternativas
+(execução direta,
+ferramentas genéricas
+e 
+contratação
+especializada),
+registrada no ETP.
+Questionamentos
+quanto ao
+enquadramento
+jurídico da
+contratação
+Média
+Alto
+Fundamentação
+expressa no processo,
+com indicação da base
+legal aplicável e
+decisão formal 
+do
+ordenador de
+despesas.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 12/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Risco de 
+subjetividade
+na avaliação da
+solução tecnológica
+Média
+Alto
+De>nição 
+prévia de
+critérios objetivos no
+Termo de Referência e
+no Aviso de
+Contratação,
+especialmente para
+eventual prova de
+conceito.
+Execução
+Execução
+Solução 
+tecnológica
+não atender
+plenamente às
+necessidades
+administrativas
+Média
+Alto
+Exigência de 
+requisitos
+mínimos claros no
+Termo de Referência e
+validação técnica
+p r é v i a , 
+quando
+aplicável.
+Supor t e 
+técnico
+insu>ciente ou
+incompatível com a
+demanda
+Média
+Médio
+De>nição 
+expressa das
+obrigações de suporte,
+atendimento e
+acompanhamento
+técnico no 
+contrato.
+Descontinuidade 
+dos
+serviços durante a
+vigência contratual
+Baixa
+Alto
+Previsão 
+contratual de
+continuidade,
+penalidades e
+mecanismos de
+substituição ou
+correção de falhas.
+Fiscalização
+Fiscalização
+Falhas no
+acompanhamento da
+execução contratual
+Média
+Alto
+Designação 
+formal de
+>scal do contrato e
+exigência de registros
+periódicos das
+atividades executadas.
+Pagamento por
+serviços não
+executados ou
+executados
+parcialmente
+Baixa
+Alto
+Condi ci onar 
+os
+pagamentos à
+comprovação da
+execução efetiva,
+mediante relatórios
+técnicos 
+e validação do
+fiscal.
+Etapa
+Etapa
+Risco 
+Risco 
+Identificado
+Identificado
+Probabilidade
+Probabilidade
+Impacto
+Impacto
+Plano 
+Plano 
+de Mitigação
+de Mitigação
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 13/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Encerramento
+Encerramento
+Ausência de 
+registros
+formais das atividades
+realizadas
+Baixa
+Médio
+Exigir 
+relatório >nal
+consolidado da
+execução e manter a
+documentação
+arquivada no 
+processo
+administrativo.
+Etapa
+Etapa
+Risco 
+Risco 
+Identificado
+Identificado
+Probabilidade
+Probabilidade
+Impacto
+Impacto
+Plano 
+Plano 
+de Mitigação
+de Mitigação
+Conclusão
+Conclusão
+Este Mapa de Riscos tem por objetivo antecipar falhas que possam comprometer
+a legalidade, e>cácia e economicidade da contratação. Todas as medidas
+apresentadas visam garantir execução segura, e>ciente e conforme os requisitos
+estabelecidos na Lei nº 14.133/2021.
+15. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+15. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+A análise de contratações correlatas e interdependentes é essencial para
+assegurar que a solução proposta atenda às necessidades atuais da
+Administração Pública de forma e>caz e econômica. Ao conferir atenção a
+contratos que possam compartilhar semelhanças ou dependências com o objeto
+da presente contratação, a Administração Municipal de Jaguaribara-CE promove
+o planejamento integrado. Este enfoque diminui a possibilidade de desperdícios
+decorrentes de sobreposições e desarmonias na execução contratual, conforme
+orientam os princípios de e>ciência e economicidade previstos no art. 5º da Lei nº
+14.133/2021. Ademais, essa análise propicia uma visão estruturada das
+interdependências entre as diferentes soluções que compõem o panorama da
+gestão pública, facilitando a busca por oportunidades de economia de escala e
+padronização preconizadas no art. 40 da referida lei.
+Ao investigar contratações passadas, presentes e futuras, veri>ca-se que a
+fornecimento da solução tecnológica para a gestão administrativa e >nanceira, na
+modalidade SaaS, não apresenta interdependências signi>cativas com
+contratações já estabelecidas pela Secretaria de Administração e Finanças de
+Jaguaribara-CE, além das soluções de tecnologia da informação vigentes. Não
+foram identi>cadas contratações em andamento ou planejadas que necessitem
+substituição imediata ou ajuste na transição atual. Não obstante, veri>ca-se a
+necessidade de considerar possíveis adaptações futuras que exijam
+compatibilidade técnica com o novo serviço proposto. Além disso, não há
+dependências logísticas ou de infraestrutura que precisem ser abordadas, como
+instalação de cabos ou disponibilidade de energia elétrica, uma vez que a
+modalidade SaaS permitirá que o serviço opere remotamente, evitando a oferta
+de serviços adicionais em conjunto.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 14/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Conclui-se que não existem contratações correlatas ou interdependentes que
+exijam alterações nas especi>cações técnicas, quantitativos, ou na forma de
+contratação para a solução aqui planejada, conforme veri>cado. A análise não
+aponta necessidade de ajustes ou providências adicionais especí>cas nesse
+contexto, reforçando o caráter independente da contratação solicitada. Assim,
+para a seção 'Providências a Serem Adotadas', não são previstas ações adicionais
+consequentes dessa análise, garantindo que a implementação da solução possa
+ocorrer sem contratempos derivados de outras contratações. Este delineamento
+contribui para uma execução Fuida e harmoniosa da solução proposta,
+garantindo que o objetivo de modernização e otimização administrativa seja
+cumprido conforme previsto.
+16. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+16. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+MITIGADORAS
+MITIGADORAS
+A contratação de soluções tecnológicas para gestão administrativa e >nanceira,
+na modalidade SaaS, carrega consigo impactos ambientais ao longo de seu ciclo
+de vida, como o consumo de energia elétrica, especialmente nos servidores que
+suportam o serviço, e a geração de resíduos, incluindo eletrônicos e documentos
+impressos. De acordo com o art. 18, §1º, inciso XII da Lei nº 14.133/2021, tais impactos
+serão considerados com base nas informações da 'Descrição da Necessidade da
+Contratação' e em dados de mercado para assegurar práticas sustentáveis como
+ditado pelo art. 5º. As soluções para mitigar esses impactos incluem a escolha de
+serviços que possuam certi>cações de e>ciência energética, como o selo Procel A,
+e a implementação de medidas de logística reversa, especialmente para toners,
+documentos e possíveis equipamentos associados, em conformidade com o
+planejamento sustentável articulado no art. 12, 
+promovendo o equilíbrio entre as
+dimensões econômica, social e ambiental.
+A principal estratégia para minimizar o consumo de energia será a contratação
+de serviços que façam uso otimizado dos recursos computacionais, explorando
+soluções em computação em nuvem, que inerentemente oferecem vantagens
+sobre servidores locais em termos de e>ciência energética e escalabilidade. A
+análise do ciclo de vida do serviço considera itens como emissão de gases e uso
+de recursos, possibilitando a escolha e recomendação de serviços de energia
+renovável ou práticas certi>cadas ambientalmente, conforme identi>cado no
+'Levantamento de Mercado e Demonstração da Vantajosidade'. Além disso,
+medidas adicionais irão abordar a gestão de resíduos, garantindo que todo
+material físico, quando gerado por impressão ou descarte, seja processado via
+cadeia de reciclagem, otimizando recursos e garantindo que o impacto ambiental
+seja reduzido ao mínimo.
+Estas medidas são 
+essenciais
+essenciais
+ para promover a sustentabilidade no contexto
+operacional, e seu planejamento e implementação serão alinhados com o
+'Resultados Pretendidos', conforme estipulado na legislação vigente. Dessa forma,
+a contratação do sistema atenderá ao viés competitivo e vantajoso para a
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 15/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+administração, permitindo que o impacto ambiental seja devidamente mitigado,
+sem criar barreiras administrativas ou de custo, assegurando que o planejamento
+da Secretaria de Administração e Finanças de Jaguaribara seja realizado com
+e>ciência e conforme o interesse público, alinhando-se assim aos objetivos de
+desenvolvimento sustentável. Caso não sejam identi>cados impactos
+signi>cativos, isso será fundamentado tecnicamente, incluindo exemplos de bens
+de uso imediato que não acarretem impactos ambientais consideráveis.
+17. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+17. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+RAZOABILIDADE DA CONTRATAÇÃO
+RAZOABILIDADE DA CONTRATAÇÃO
+A contratação proposta para a seleção de uma empresa especializada em
+tecnologia da informação, para o fornecimento de solução tecnológica na
+modalidade Software como Serviço (SaaS), destinada à gestão administrativa e
+>nanceira, é declarada viável e imprescindível para atender as demandas da
+Secretaria de Administração e Finanças do Município de Jaguaribara/CE. Este
+posicionamento é fundamentado pela análise detalhada dos elementos técnicos,
+econômicos, operacionais e jurídicos apresentados ao longo do Estudo Técnico
+Preliminar (ETP).
+A pesquisa de mercado revelou soluções tecnológicas compatíveis com a
+necessidade apresentada, destacando a modalidade SaaS, que garante a
+centralização de informações, segurança no acesso remoto e melhor
+atendimento às exigências legais e >scais. Estas soluções atendem às
+especi>cações de e>ciência e economicidade previstas no art. 5º da Lei nº
+14.133/2021, oferecendo custos competitivos e integração aos sistemas já
+existentes, conclusões estas que se alinham aos objetivos explícitos no art. 11 da
+mesma Lei, que visam garantir a vantajosidade das contratações.
+A viabilidade econômica e operacional da contratação é corroborada pelas
+estimativas de quantidades necessárias e a preci>cação referenciada em valores
+praticados no mercado, assegurando a adequação >nanceira (art. 23). A
+justi>cativa da contratação se ancora ainda na necessidade premente de
+modernizar processos administrativos, elemento que se coaduna com os
+princípios de planejamento estratégico (art. 40) e e>ciência (art. 5º), promovendo
+uma administração pública mais eficaz e inovadora.
+Conclusivamente, a decisão pela realização da contratação é recomendada,
+devendo esta orientação ser incorporada ao processo como base para a
+autoridade competente, alinhando-se ao termo de referência (art. 6º, inciso XXIII)
+e reforçando o interesse público envolvido, segundo o art. 18, §1º, inciso XIII. Esta
+decisão está embasada em sólidos argumentos que representam a melhor
+solução para as necessidades detectadas, reFetindo o compromisso com a
+economicidade, sustentabilidade e eficiência operacional.
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 16/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Jaguaribara / CE, 3 de fevereiro de 2026
+Jaguaribara / CE, 3 de fevereiro de 2026
+EQUIPE DE PLANEJAMENTO
+EQUIPE DE PLANEJAMENTO
+assinado eletronicamente
+assinado eletronicamente
+FLAVIANNA MARIA SALDANHA VIEIRA
+FLAVIANNA MARIA SALDANHA VIEIRA
+MEMBRO
+MEMBRO
+assinado eletronicamente
+assinado eletronicamente
+REGINA ALVES COSTA
+REGINA ALVES COSTA
+MEMBRO
+MEMBRO
+assinado eletronicamente
+assinado eletronicamente
+RICARDO MARTINS SOUSA
+RICARDO MARTINS SOUSA
+MEMBRO
+MEMBRO
+Assinado via IntGest Sign – ID: 353-739-2415 - Pág. 17/17 - Verificação: https://assinatura.intgest.com.br/3537392415/auth/
+
+
+===== Minuta da ata de registro de preço [Outros Documentos] =====
+DESPACHO
+AUTORIZAÇÃO DE PUBLICAÇÃO
+CONSIDERANDO  os  elementos  contidos  no  processo  administrativo  nº
+05010007/26;
+CONSIDERANDO que o processo foi instruído com os documentos elencados
+nos incisos I, II e IV do Art. 72 da Lei nº 14.133/2021;
+APROVO a realização de Dispensa de licitação, devendo ser precedidas de
+divulgação   de aviso em sítio eletrônico oficial, pelo prazo mínimo de 3 (três) dias
+úteis), nos termo do § 3º do Art. 75 da NLLCA..
+DECLARO, para os efeitos do inciso II do artigo 16 da Lei Complementar nº
+101  -  Lei  de  Responsabilidade  Fiscal,  que  a  despesa  demandada  no  Processo
+Administrativo nº 05010007/26, possui adequação orçamentária e financeira com a
+Lei Orçamentária Anual (LOA). 
+DETERMINO  o  envio  do  processo  administrativo  nº  05010007/26  à(o)
+Senhor(a) ALAN VINICIUS DOS SANTOS MIGUEL, Agente de Contratação, para as
+providências cabíveis.
+Cumpra-se.
+Jaguaribara/CE, 06 de fevereiro de 2026
+assinado eletronicamente
+Ana Maria Silva Sena
+ORDENADOR(A) DE DESPESAS
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Assinado via IntGest Sign – ID: 393-515-4769 - Pág. 1/1 - Verificação: https://assinatura.intgest.com.br/3935154769/auth/
+
+
+===== Parecer jurídico [Outros Documentos] =====
+PARECER JURÍDICO
+PROCESSO ADMINISTRATIVO Nº 05010007/26
+INTERESSADO: Secretaria de Administração e Finanças
+ASSUNTO: Análise de juridicidade da Minuta de Aviso de Contratação Direta e anexos referente à
+CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA DA INFORMAÇÃO PARA
+FORNECIMENTO DE SOLUÇÃO TECNOLÓGICA, COM ACESSO REMOTO, NA MODALIDADE
+SOFTWARE  COMO  SERVIÇO  (SAAS),  DESTINADA  À  GESTÃO  ADMINISTRATIVA  E
+FINANCEIRA, VISANDO ATENDER ÀS DEMANDAS DA SECRETARIA DE ADMINISTRAÇÃO
+E FINANÇAS DO MUNICÍPIO DE JAGUARIBARA/CE..
+EMENTA: DIREITO  ADMINISTRATIVO.  CONTRATAÇÃO  DIRETA  (LEI  Nº  14.133/2021).
+ANÁLISE JURÍDICO-FORMAL DA MINUTA DE AVISO DE CONTRATAÇÃO DIRETA E
+ANEXOS. ART. 75, § 3º. VERIFICAÇÃO DA CONFORMIDADE DO ATO CONVOCATÓRIO COM
+OS DOCUMENTOS INSTRUTÓRIOS E OS REQUISITOS LEGAIS DE PUBLICIDADE. PARECER
+PELA APROVAÇÃO DA MINUTA E POSSIBILIDADE DE PROSSEGUIMENTO DO FEITO.
+I - RELATÓRIO
+Submete-se a esta Procuradoria Jurídica a minuta do Aviso de Contratação Direta e anexos,
+peças centrais do presente processo, por meio da qual a Secretaria de Administração e Finanças
+pretende  dar  publicidade  à  sua  intenção  de  CONTRATAÇÃO  DE  EMPRESA
+ESPECIALIZADA EM TECNOLOGIA  DA INFORMAÇÃO  PARA FORNECIMENTO  DE
+SOLUÇÃO TECNOLÓGICA, COM ACESSO REMOTO, NA MODALIDADE SOFTWARE
+COMO SERVIÇO (SAAS), DESTINADA À GESTÃO ADMINISTRATIVA E FINANCEIRA,
+VISANDO  ATENDER  ÀS  DEMANDAS  DA  SECRETARIA  DE  ADMINISTRAÇÃO  E
+FINANÇAS DO MUNICÍPIO DE JAGUARIBARA/CE..
+A contratação direta em tela fundamenta-se na hipótese de dispensa de licitação prevista no
+Art. 75, inciso II da Lei nº 14.133/2021. O objetivo do Aviso é garantir a publicidade e a
+transparência do ato, permitindo que eventuais interessados apresentem suas propostas, conforme
+determina o art. 75, § 3º, do mesmo diploma legal.
+Serve de supedâneo à elaboração da referida minuta a instrução processual que contém, dentre
+outros, os seguintes documentos essenciais (art. 72 da Lei):
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Assinado via IntGest Sign – ID: 214-512-1778 - Pág. 1/3 - Verificação: https://assinatura.intgest.com.br/2145121778/auth/
+
+Documento  de  Formalização  da  Demanda  (DFD),  acompanhado  do  competente  Termo  de
+Referência/Projeto Básico;
+Estimativa da despesa, no valor de R$ 61.040,04 (sessenta e um mil e quarenta reais e quatro
+centavos), apurada em conformidade com o art. 23 da Lei;
+Demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a
+ser assumido.
+Vieram os autos a esta Assessoria para o exame de legalidade da minuta do ato convocatório, nos
+termos do art. 53, § 4º, da Lei nº 14.133/2021.
+II - ANÁLISE JURÍDICA
+A contratação direta, embora excepcional ao dever de licitar (art. 37, XXI, CF/88), exige o
+cumprimento de um rito procedimental rigoroso, destinado a garantir a seleção da proposta mais
+vantajosa para a Administração. Um dos pilares deste procedimento, para as dispensas em razão
+do valor, é a publicidade conferida pelo Aviso de Contratação Direta.
+O art. 75, § 3º, da Lei nº 14.133/2021 estabelece que as contratações diretas por dispensa de valor
+"serão preferencialmente divulgadas em sítio eletrônico oficial, pelo prazo mínimo de 3 (três)
+dias úteis, com a especificação do objeto e com a indicação para que eventuais interessados
+possam manifestar seu interesse em contratar com a Administração".
+A presente análise, portanto, cinge-se a verificar se a  minuta do Aviso e anexos  sob exame
+atende aos requisitos legais e se seu conteúdo é consentâneo com os demais documentos do
+processo.
+Examinando a minuta, constata-se que ela contempla os elementos essenciais à sua validade e
+eficácia, a saber:
+Objeto: Descrito  de  forma  clara,  precisa  e  sucinta,  em  conformidade  com  o  Termo  de
+Referência.
+Condições  de  Participação: Remete  aos  requisitos  de  habilitação  previstos  no  Termo  de
+Referência,  o  que  é  prática  adequada,  desde  que  não  haja  exigências  que  restrinjam
+indevidamente a competição.
+Prazo e Forma de Apresentação de Propostas:  Estabelece o prazo mínimo de 3 (três) dias
+úteis  para  manifestação  de  interesse  e  detalha  a  forma  de  envio  das  propostas,  conferindo
+objetividade ao procedimento.
+Critério de Julgamento:  Indica, de forma inequívoca, que a seleção se dará pelo critério do
+menor preço, o que se coaduna com a natureza do objeto.
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Assinado via IntGest Sign – ID: 214-512-1778 - Pág. 2/3 - Verificação: https://assinatura.intgest.com.br/2145121778/auth/
+
+A  minuta,  ao  prever  esses  elementos,  cumpre  sua  dupla  função:  (i)  conferir  publicidade  e
+transparência  à  pretensão  da  Administração;  e  (ii)  fomentar  a  competitividade,  ao  abrir  a
+possibilidade para que o mercado em geral, conhecendo a demanda, possa ofertar propostas
+potencialmente mais vantajosas.
+A legalidade do Aviso está, outrossim, vinculada à regularidade da instrução processual que o
+precede.  Neste  ponto,  verifica-se  que  o  processo  se  encontra  devidamente  instruído  com  a
+justificativa da necessidade (DFD), a especificação da solução (TR) e a estimativa de preços,
+conferindo substrato fático e jurídico para a divulgação que se pretende realizar.
+III - CONCLUSÃO
+Diante do exposto, esta Assessoria Jurídica opina pela regularidade e possibilidade jurídica da
+aprovação  da  Minuta  do  Aviso  de  Contratação  Direta  e  anexos,  por  considerá-la  em
+conformidade com as exigências da Lei nº 14.133/2021, em especial seu art. 75, § 3º, e com os
+demais documentos que instruem o processo.
+Por conseguinte, opina-se favoravelmente ao prosseguimento do feito, com vistas à publicação
+do referido Aviso no sítio eletrônico oficial  e no Portal Nacional  de Contratações  Públicas
+(PNCP), para que se cumpram os prazos legais e se proceda à etapa de recebimento e julgamento
+das propostas.
+Ressalta-se, por derradeiro, que a presente análise se restringe aos aspectos jurídico-formais da
+minuta e do procedimento. Questões de ordem técnica, orçamentária, financeira ou de mérito
+administrativo são de responsabilidade exclusiva da autoridade competente e dos setores técnicos
+da Secretaria de Administração e Finanças.
+É o parecer, salvo melhor juízo (s.m.j.).
+Jaguaribara/CE, 09 de fevereiro de 2026.
+Assinado eletronicamente
+Thayane Patricia Nogueira Diogenes
+OAB/CE N° 35.693
+Procuradora geral
+ 
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro
+CEP 63.490-000
+Assinado via IntGest Sign – ID: 214-512-1778 - Pág. 3/3 - Verificação: https://assinatura.intgest.com.br/2145121778/auth/
+
+
+===== PROPOSTA VENCEDORA [Outros Documentos] =====
+PROPOSTA READEQUADA
+PROPOSTA READEQUADA
+Dados do Processo
+Dados do Processo
+Dados do Fornecedor
+Dados do Fornecedor
+Dados da Proposta de Preços
+Dados da Proposta de Preços
+1 - Licença de aplicativo mobile especializado em gestão de folha de pagamento
+1 - Licença de aplicativo mobile especializado em gestão de folha de pagamento
+Total geral da proposta: R$ 59.880,00 
+Total geral da proposta: R$ 59.880,00 
+(cinquenta e nove mil, oitocentos e oitenta reais)
+(cinquenta e nove mil, oitocentos e oitenta reais)
+Dados de Registro da Proposta:
+Dados de Registro da Proposta:
+Data de finalização do registro da proposta: 
+Data de finalização do registro da proposta: 
+20 de Fevereiro de 2026 às 09:26
+Dados do Usuário:
+Dados do Usuário:
+Município:
+Município:
+ 
+Jaguaribara / CE
+Unidade gestora: 
+Unidade gestora: 
+Secretaria de Administração e
+Finanças
+Número do processo:
+Número do processo:
+ 
+05010007/26
+Modalidade: 
+Modalidade: 
+Dispensa Eletrônica
+Número da contratação:
+Número da contratação:
+ 2026020901-DE
+Data da abertura: 
+Data da abertura: 
+20/02/2026 às 
+09:00
+Razão social: 
+Razão social: 
+RH PARENTE ASSESSORIA E
+PROCESSAMENTO DE DADOS
+Telefone: 
+Telefone: 
+(85) 9989-0709 
+/ (85) 9998-9070
+CNPJ/MF: 
+CNPJ/MF: 
+10.468.125/0001-02
+E-mail: 
+E-mail: 
+rhparente08@gmail.com
+Endereço: 
+Endereço: 
+Avenida Ministro José Américo, 326, sala 1009, Parque Iracema, Fortaleza / CE - CEP: 60.824-245
+Especificação:
+Especificação:
+ Licença de aplicativo mobile especializado em gestão de folha de pagamento para
+IOS/Android, elaboração e envio da REINF (Escrituração fiscal digital de retenções e outras informações
+fiscais, parcelamento previdenciário PASEP, PGFN e Dívida Ativa da União nos Tributos Federais,
+acompanhamento da regularidade do município junto ao CAUC, Processamento da DCTF e Controle de
+Certidões.
+Quantidade:
+Quantidade:
+ 12,0
+Unidade: 
+Unidade: 
+Mês
+Valor ofertado: 
+Valor ofertado: 
+R$ 4.990,00
+Valor total: 
+Valor total: 
+R$ 59.880,00
+Fabricante/Marca: 
+Fabricante/Marca: 
+--
+Modelo: 
+Modelo: 
+--
+Valor de referência: 
+Valor de referência: 
+R$ 5.086,67
+Usuário logado como:
+Usuário logado como:
+ 
+ROBSON ROQUE
+E-mail: 
+E-mail: 
+rhparente08@gmail.com
+CPF/MF: 
+CPF/MF: 
+010.724.613-90
+ RH PARENTE ASSESSORIA E
+PROCESSAMENTO DE DADOS
+10.468.125/0001-02
+Avenida Ministro José Américo, 326, sala 1009, Parque Iracema, Fortaleza / CE - CEP: 60.824-245.
+
+RH PARENTE ASSESSORIA E PROCESSAMENTO DE DADOS
+CNPJ/MF: 
+CNPJ/MF: 
+10.468.125/0001-02
+ RH PARENTE ASSESSORIA E
+PROCESSAMENTO DE DADOS
+10.468.125/0001-02
+Avenida Ministro José Américo, 326, sala 1009, Parque Iracema, Fortaleza / CE - CEP: 60.824-245.
+
+
+===== PORTARIA N 010/2026 [Outros Documentos] =====
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+PORTARIA Nº 010/2026 
+Dispõe sobre a Nomeação da Comissão Técnica 
+de Avaliação  para Prova de Conceito (POC)  
+referente a Dispensa Eletrônica n° 2026020901-
+DE, na forma que indica, e dá outras 
+providências. 
+ 
+O(a) Sr.(a) Ana Maria Silva Sena, Ordenador(a) de Despesas da Secretaria Municipal de Administração 
+e Finanças, no uso de suas atribuições legais,  
+ 
+CONSIDERANDO a realização da Dispensa Eletrônica nº 2026020901 -DE Processo 
+Administrativo nº 05010007/26, cujo objeto é a contratação de empresa especializada em tecnologia 
+da informação para fornecimento de solução tecnológica, com acesso remoto, na modalidade 
+Software como Serviço (SaaS), destinada à gestão administrativa e financeira, conforme especificações 
+constantes no Termo de Referência; 
+ 
+CONSIDERANDO que o Aviso de Dispensa Eletrônica prevê, expressamente, a possibilidade de 
+realização de Prova de Conceito (POC), previamente à adjudicação e homologação, com a finalidade 
+exclusiva de verificar o atendimento aos requisitos técnicos e funcionais estabelecidos no instrumento 
+convocatório; 
+ 
+CONSIDERANDO a necessidade de designação formal de Comissão Técnica de Avaliação para 
+proceder à análise objetiva da solução apresentada pelo fornecedor classificado provisoriamente em 
+primeiro lugar; 
+ 
+RESOLVE: 
+ 
+Art.1º - INSTITUIR a Comissão Técnica de Avaliação para aplicação da Prova de Conceito (POC) 
+referente à Dispensa Eletrônica nº 2026020901-DE. 
+ 
+Art.2º - Ficam nomeados os seguintes membros para compor a COMISSÃO TÉCNICA DE 
+AVALIAÇÃO: 
+ 
+I – Geovanne Martins Saldanha 
+CPF: 604.xxx.003-xx 
+II – Gilvano de Freitas Candido 
+CPF: 604.xxx.883-xx 
+III – Ana Carolina de Oliveira 
+CPF: 416.xxx.608-xx 
+ 
+Art.3º - Compete à Comissão Técnica de Avaliação: 
+ 
+Assinado via IntGest Sign – ID: 980-634-406 - Pág. 1/2 - Verificação: https://assinatura.intgest.com.br/980634406/auth/
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+I – Acompanhar a realização da Prova de Conceito, observando rigorosamente os critérios objetivos 
+estabelecidos no Aviso de Dispensa Eletrônica e no Termo de Referência; 
+II – Verificar, de forma técnica e fundamentada, o atendimento aos requisitos mínimos exigidos para 
+a solução tecnológica ofertada; 
+III – Avaliar, de maneira objetiva, os requisitos relacionados à interface do usuário, gestão de 
+servidores, processamento da folha de pagamento, gestão de verbas e benefícios, obrigações 
+patronais, relatórios gerenciais, segurança da informação e conformidade com a Lei Geral de Proteção 
+de Dados (LGPD), nos termos do item 6.2.1 do Aviso da dispensa; 
+IV – Registrar o resultado da avaliação em Relatório Técnico circunstanciado, indicando 
+expressamente os requisitos atendidos e não atendidos; 
+V – Concluir pela aprovação da solução quando atendido, no mínimo, 90% (noventa por cento) dos 
+requisitos exigidos, ou pela reprovação, quando não alcançado o referido percentual; 
+VI – Encaminhar o Relatório Técnico ao Agente de Contratação para as providências subsequentes. 
+ 
+Art.4º - A Prova de Conceito deverá ser realizada no prazo máximo de 02 (dois) dias úteis, contados 
+da convocação do licitante classificado provisoriamente em primeiro lugar, em data, horário e local 
+previamente informados pela Administração, de forma presencial. 
+ 
+Art.5º - A Comissão deverá limitar-se à verificação objetiva do atendimento ou não atendimento dos 
+requisitos técnicos e funcionais previstos no Aviso e no Termo de Referência, sendo vedada qualquer 
+análise comparativa entre licitantes, avaliação subjetiva ou juízo  de valor não previsto nos critérios 
+estabelecidos. 
+ 
+Art.6º - Na hipótese de reprovação da solução apresentada na Prova de Conceito, será convocado o 
+fornecedor classificado subsequente, observada a ordem de classificação, para realização de nova 
+Prova de Conceito, nos termos do Aviso de Dispensa Eletrônica. 
+ 
+Art.7º - Esta Portaria entra em vigor na data de sua publicação. 
+ 
+ 
+Jaguaribara/CE, 23 de fevereiro de 2026. 
+ 
+ 
+ 
+Assinado eletronicamente 
+Ana Maria Silva Sena 
+Secretária de Administração e Finanças 
+ 
+Assinado via IntGest Sign – ID: 980-634-406 - Pág. 2/2 - Verificação: https://assinatura.intgest.com.br/980634406/auth/
+
+
+===== PUBLICACAO DA PORTARIA [Outros Documentos] =====
+ PREFEITURA MUNICIPAL DE JAGUARIBARA  
+DIÁRIO OFICIAL DO MUNICÍPIO  
+Instituído pela Lei Municipal de N.º 994/2018, de 26 de junho de 2018 e regulamentado pelo Decreto Municipal  
+N.º 320/2018, de 26 de julho de 2018. 
+ 
+Jaguaribara-Ceará, segunda-feira, 23 de fevereiro de 2026                                                                                     Edição N.º 1911  
+8 
+                                                                                                                                                                                                                                                                                                                                  
+página | 1 
+ 
+PORTARIA Nº 010/2026 
+ 
+Dispõe sobre a Nomeação da Comissão Técnica de Avaliação para 
+Prova de Conceito (POC) referente a Dispensa Eletrônica n° 
+2026020901-DE, na forma que indica, e dá outras providências. 
+ 
+O(a) Sr.(a) Ana Maria Silva Sena, Ordenador(a) de Despesas da 
+Secretaria Municipal de Administração e Finanças, no uso de suas 
+atribuições legais,  
+ 
+CONSIDERANDO a realização da Dispensa Eletrônica nº 2026020901-
+DE Processo Administrativo nº 05010007/26, cujo objeto é a 
+contratação de empresa especializada em tecnologia da informação 
+para fornecimento de solução tecnológica, com acesso remoto, na 
+modalidade Softwa re como Serviço (SaaS), destinada à gestão 
+administrativa e financeira, conforme especificações constantes no 
+Termo de Referência; 
+ 
+CONSIDERANDO que o Aviso de Dispensa Eletrônica prevê, 
+expressamente, a possibilidade de realização de Prova de Conceito 
+(POC), previamente à adjudicação e homologação, com a finalidade 
+exclusiva de verificar o atendimento aos requisitos técnicos e funcionais 
+estabelecidos no instrumento convocatório; 
+ 
+CONSIDERANDO a necessidade de designação formal de Comissão 
+Técnica de Avaliação para proceder à análise objetiva da solução 
+apresentada pelo fornecedor classificado provisoriamente em primeiro 
+lugar; 
+ 
+RESOLVE: 
+ 
+Art.1º - INSTITUIR a Comissão Técnica de Avaliação para aplicação da 
+Prova de Conceito (POC) referente à Dispensa Eletrônica nº 
+2026020901-DE. 
+ 
+Art.2º - Ficam nomeados os seguintes membros para compor a 
+COMISSÃO TÉCNICA DE AVALIAÇÃO: 
+ 
+I – Geovanne Martins Saldanha 
+CPF: 604.xxx.003-xx 
+II – Gilvano de Freitas Candido 
+CPF: 604.xxx.883-xx 
+III – Ana Carolina de Oliveira 
+CPF: 416.xxx.608-xx 
+ 
+Art.3º - Compete à Comissão Técnica de Avaliação: 
+ 
+I – Acompanhar a realização da Prova de Conceito, observando 
+rigorosamente os critérios objetivos estabelecidos no Aviso de 
+Dispensa Eletrônica e no Termo de Referência; 
+II – Verificar, de forma técnica e fundamentada, o atendimento aos 
+requisitos mínimos exigidos para a solução tecnológica ofertada; 
+III – Avaliar, de maneira objetiva, os requisitos relacionados à interface 
+do usuário, gestão de servidores, processamento da folha de 
+pagamento, gestão de verbas e benefícios, obrigações patronais, 
+relatórios gerenciais, segurança da informação e conformi dade com a 
+Lei Geral de Proteção de Dados (LGPD), nos termos do item 6.2.1 do 
+Aviso da dispensa; 
+IV – Registrar o resultado da avaliação em Relatório Técnico 
+circunstanciado, indicando expressamente os requisitos atendidos e 
+não atendidos; 
+V – Concluir pela aprovação da solução quando atendido, no mínimo, 
+90% (noventa por cento) dos requisitos exigidos, ou pela reprovação, 
+quando não alcançado o referido percentual; 
+VI – Encaminhar o Relatório Técnico ao Agente de Contratação para as 
+providências subsequentes. 
+ 
+Art.4º - A Prova de Conceito deverá ser realizada no prazo máximo de 
+02 (dois) dias úteis, contados da convocação do licitante classificado 
+provisoriamente em primeiro lugar, em data, horário e local previamente 
+informados pela Administração, de forma presencial. 
+ 
+Art.5º - A Comissão deverá limitar -se à verificação objetiva do 
+atendimento ou não atendimento dos requisitos técnicos e funcionais 
+previstos no Aviso e no Termo de Referência, sendo vedada qualquer 
+análise comparativa entre licitantes, avaliação subjetiva ou ju ízo de 
+valor não previsto nos critérios estabelecidos. 
+ 
+Art.6º - Na hipótese de reprovação da solução apresentada na Prova 
+de Conceito, será convocado o fornecedor classificado subsequente, 
+observada a ordem de classificação, para realização de nova Prova de 
+Conceito, nos termos do Aviso de Dispensa Eletrônica. 
+ 
+Art.7º - Esta Portaria entra em vigor na data de sua publicação. 
+ 
+ 
+Jaguaribara/CE, 23 de fevereiro de 2026. 
+ 
+ 
+Ana Maria Silva Sena 
+Secretária de Administração e Finanças 
+ 
+******************************************************************************** 
+ 
+AVISO DE DISPENSA ELETRÔNICA N° 2026021301-DE 
+  
+A(O) SECRETARIA DO TRABALHO E ASSISTÊNCIA SOCIAL, torna 
+público que realizará as  08:00 horas, do dia 27 de fevereiro de 2026, 
+no endereço eletrônico  compras.m2atecnologia.com.br, Dispensa nº 
+2026021301-DE. Objeto: CONTRATAÇÃO DE EMPRESA PARA A 
+PRESTAÇÃO DE SERVIÇOS DE APOIO OPERACIONAL E 
+SUPORTE LOGÍSTICO À REALIZAÇÃO DE EVENTOS, AÇÕES 
+COLETIVAS E ATIVIDADES INSTITUCIONAIS PROMOVIDAS PELA 
+SECRETARIA DO TRABALHO, ASSISTÊNCIA SOCIAL E CIDADANIA 
+DO MUNICÍPIO DE JAGUARIBARA-CE.   Aviso de Dispensa Eletrônica 
+à disposição com o(a) Agente de Contratação na Sede da Prefeitura 
+Municipal de Jaguaribara/CE ou no endereço eletrônico  
+https://www.jaguaribara.ce.gov.br/transparencia/diario-oficial e 
+https://www.gov.br/pncp/pt-br.  Jaguaribara/CE, 23 de fevereiro de 
+2026.DARILENE QUEIROS DE FIGUEIREDO - AGENTE DE 
+CONTRATAÇÃO. 
+ 
+******************************************************************************** 
+ 
+EXTRATO DO RESULTADO PRELIMINAR DA CHAMADA 
+PÚBLICA Nº 2026011601-CPA 
+ 
+A Agente de Contratação da Prefeitura Municipal de Jaguaribara torna 
+público para cumprimento do artigo 71, da Lei nº. 14.133/21, e suas 
+posteriores alterações que a foi concluída o julgamento da sessão 
+realizada da CHAMADA PUBLICA Nº 2026011601-CPA, e apresenta 
+o RESULTADO PRELIMINAR do processo: Foram declaradas 
+HABILITADAS, por cumprirem todos os requisitos do Edital da 
+Chamada Pública nº 2026011601 -CPA, os seguintes proponentes e 
+proposta: ASSOCIAÇÃO COMUNITARIA DOS JOVENS DE PEDRO 
+GOMES E ADJACENCIAS nos ITENS: 1 - PEITO DE FRANGO 
+CAIPIRA, 10-PEITO DE FRANGO CAIPIRA 16 , 12-CARNE BOVINA 
+IN NATURA 13 , 2 -PEITO DE FRANGO CAIPIRA 2, 28 -CARNE 
+BOVINA IN NATURA MOIDA 3 , 21-PEITO DE FRANGO CAIPIRA 4 , 
+29-CARNE BOVINA IN NATURA MOIDA 4 , 30-CARNE BOVINA IN 
+NATURA MOIDA 5, 25-PEITO DE FRANGO CAIPIRA 8, 33- CARNE 
+BOVINA IN NATURA 4 , 34 -CARNE BOVINA IN -NATURA 5 , 44 - 
+PEITO DE FRANGO CAIPIRA 15 , 45- CARNE BOVINA IN NATURA 
+MOIDA 8 e 46- CARNE BOVINA IN-NATURA 10, com o valor total de 
+R$ 544.038,85 (quinhentos e quarenta e quatro mil, trinta e oito reais e 
+oitenta e cinco centavos); JOSÉ FERNANDES DA SILVA no ITEM 23-
+PEITO DE FRANGO CAIPIRA 6  com o valor total de R$ 39.980,58 
+trinta e nove mil, novecentos e oitenta reais e cinquenta e oito 
+
+
+===== RELATORIO TECNICO [Outros Documentos] =====
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+RELATÓRIO TÉCNICO 
+PROVA DE CONCEITO (POC) 
+ 
+Dispensa Eletrônica nº 2026020901-DE 
+Processo Administrativo nº 05010007/26 
+ 
+Aos 25 (vinte e cinco) dias do mês de fevereiro de 2026, na sede da Prefeitura Municipal de 
+Jaguaribara/CE, reuniram-se os membros da Comissão Técnica de Avaliação, designados por meio 
+da Portaria nº 010/2026, com a finalidade de proceder à realização e av aliação da Prova de 
+Conceito (POC) referente à Dispensa Eletrônica nº 2026020901-DE. 
+ 
+1. IDENTIFICAÇÃO 
+Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA DA INFORMAÇÃO 
+PARA FORNECIMENTO DE SOLUÇÃO TECNOLÓGICA, COM ACESSO REMOTO, NA MODALIDADE 
+SOFTWARE COMO SERVIÇO (SAAS), DESTINADA À GESTÃO ADMINISTRATIVA E FINANCEIRA, 
+VISANDO ATENDER ÀS DEMANDAS DA  SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS DO 
+MUNICÍPIO DE JAGUARIBARA/CE. 
+Fundamentação: Item 6 do Aviso de Dispensa Eletrônica nº 2026020901 -DE e requisitos 
+técnicos previstos no Termo de Referência. 
+Data da realização da POC: 25/02/2026 
+Local: Sede da Prefeitura Municipal de Jaguaribara/CE 
+Empresa avaliada: RH PARENTE ASSESSORIA E PROCESSAMENTO DE DADOS  – CNPJ: 
+10.468.125/0001-02 
+ 
+2. METODOLOGIA DE AVALIAÇÃO 
+A Prova de Conceito foi realizada de forma presencial, mediante demonstração prática do 
+sistema ofertado, em ambiente funcional. 
+A avaliação foi conduzida com base: 
+• Nos critérios objetivos previstos no item 6.2 do Aviso de Dispensa Eletrônica; 
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+ 
+• Nos requisitos funcionais e técnicos constantes no Termo de Referência; 
+• No critério de aprovação estabelecido no item 6.3 do Aviso, que exige atendimento 
+mínimo de 90% dos requisitos. 
+A Comissão limitou -se à verificação objetiva de “ATENDE” ou “NÃO ATENDE”, sendo 
+vedada qualquer análise subjetiva ou comparativa. 
+ 
+3. MATRIZ DE AVALIAÇÃO DOS REQUISITOS 
+ 
+TOPICOS REQUISITO AVALIADO RESULTADO 
+I 
+Interface do 
+Usuário 
+A) Interface intuitiva e de fácil utilização para 
+administradores e usuários; 
+B) Acesso seguro por meio de login e senha, 
+admitida autenticação de dois fatores, quando 
+aplicável. 
+ATENDE 
+II 
+Gestão de 
+Funcionários 
+C) Armazenamento seguro de informações 
+funcionais e pessoais dos servidores, incluindo 
+nome, cargo, remuneração e dados bancários. 
+ATENDE 
+III 
+Folha de 
+Pagamento 
+D) Sistema de cálculo automático da folha de 
+pagamento, considerando salários fixos, 
+benefícios e descontos; 
+E) Geração de resumos e demonstrativos de 
+pagamento detalhados; 
+F) Disponibilização dos resumos de pagamento por 
+meio eletrônico, permitindo visualização ou 
+download. 
+ATENDE 
+IV 
+Verbas e 
+Benefícios 
+G) Registro e gestão das verbas remuneratórias e 
+benefícios concedidos aos servidores. ATENDE 
+V 
+Obrigações 
+Patronais 
+H) Cálculo automático das obrigações patronais 
+incidentes sobre a folha de pagamento; 
+I) Visualização e exportação de relatórios das 
+obrigações patronais para fins de controle e 
+conformidade legal. 
+ATENDE 
+VI 
+Relatórios e 
+Análises 
+J) Geração de relatórios relacionados à folha de 
+pagamento, encargos e verbas; 
+K) Exportação dos relatórios em formatos 
+eletrônicos usuais, tais como PDF, CSV ou planilha 
+eletrônica. 
+ATENDE 
+
+ 
+ 
+ 
+ 
+  
+Centro Administrativo Porcino Maia – Av. Bezerra de Menezes, Nº 350, Centro 
+CEP 63.490-000 
+ 
+VII 
+Segurança e 
+Conformidade 
+L) Adoção de mecanismos de segurança da 
+informação; 
+M) Conformidade com a legislação vigente de 
+proteção de dados pessoais, em especial a Lei 
+Geral de Proteção de Dados – LGPD. 
+ATENDE 
+ 
+4. RESULTADO QUANTITATIVO 
+Total de 
+requisitos 
+avaliados 
+Requisitos 
+atendidos 
+Requisitos não 
+atendidos 
+Percentual de 
+atendimento 
+Critério mínimo 
+exigido para 
+aprovação 
+Resultado 
+13 13 0 100% 90% APROVADO 
+ 
+5. CONCLUSÃO TÉCNICA 
+Após a realização da Prova de Conceito, esta Comissão Técnica constatou que a solução 
+apresentada demonstra aderência integral aos requisitos técnicos e funcionais estabelecidos . 
+Diante do atendimento superior ao percentual mínimo de 90% exigido, esta Comissão manifesta -
+se pela APROVAÇÃO da solução tecnológica apresentada. 
+Encaminha-se o presente Relatório Técnico ao Agente de Contratação para as providências 
+subsequentes, nos termos do Aviso de Dispensa Eletrônica. 
+ 
+Jaguaribara/CE, 25 de fevereiro de 2026. 
+ 
+ 
+ 
+Assinado eletronicamente 
+Geovanne Martins Saldanha 
+Coordenador de Informática 
+ 
+Assinado eletronicamente 
+Gilvano de Freitas Candido 
+Diretor de Divisão Tecnologia da 
+Informação – Ti 
+ 
+Assinado eletronicamente 
+Ana Carolina de Oliveira 
+Diretora do Departamento de 
+Recursos Humanos 
+ 

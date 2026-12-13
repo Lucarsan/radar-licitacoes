@@ -1,0 +1,2697 @@
+
+
+===== Aviso de Contratação Direta [Aviso de Contratação Direta] =====
+AVISO DE DISPENSA ELETRÔNICA Nº 003.2026DL-03
+PROCESSO ADMINISTRATIVO Nº 00003.20251219/0001-64
+A(O) Sec. de Planej. Administração e Finanças, por intermédio do seu Agente de
+Contratação,  torna  público  para  conhecimento  dos  interessados  que  na  data,
+horário  e  local  indicados  fará  realizar  Dispensa  de  Licitação  sem  disputa,  com
+critério de julgamento pelo Menor Preço, Item, na hipótese do Art.  Art. 75, inciso II,
+nos termos da Lei nº 14.133, de 1º de abril de 2021, Lei Complementar nº 123, de
+2006 e demais  exigências  previstas  neste  aviso  de  dispensa  eletrônica  e seus
+Anexos.
+DADOS DA SESSÃO PÚBLICA
+Data da sessão de julgamento das propostas: 
+30 de janeiro de 2026 
+Link: 
+http://precodereferencia.m2atecnologia.com.br/usuario/login/certame/a0bacb8b-
+b1bd-42b3-8b11-99f2ab2f4db7/ 
+Horário de julgamento das propostas: 
+10:40 Hs 
+1. OBJETO DA CONTRATAÇÃO DIRETA
+1.1. O objeto da presente dispensa é a escolha da proposta mais vantajosa
+para a contratação por dispensa de licitação, conforme condições, quantidades e
+exigências estabelecidas neste Aviso de Contratação Direta e seus anexos.
+1.2. A contratação será dividida em Item, conforme tabela constante abaixo.
+ITEM DESCRIÇÃO QTD UND
+1 SISTEMA DE FOLHA DE PAGAMENTO 12.0 Mês
+*  Oferecer  integração  de  todas  as  etapas  do  e-Social,  atendendo  todas  as  obrigações  acessórias  e  emissão  de  relatórios
+comparativos; * Permitir a elaboração do arquivo mensal de servidores para o Sistema S.I.M do TCE; * Permitir  cadastro dos
+servidores municipais com uso de imagens digitais, integrado com o sistema e-Social; * Permitir cálculo das folhas de pagamento:
+mensal,  adiantamento de 13º e folha de 13º salário (parcela  final);  * Permitir cálculo  de folhas especiais (abonos,  diferenças
+individuais e por grupos de servidores); * Permitir o comparativo de folhas de pagamento de competências diferentes; * Permitir
+elaboração automática do abono FUNDEB (média anual e salário atual); * Permitir emissão de guias de pagamentos como GEFIP e
+RAIS; * Permitir a elaboração de relatórios especiais para controle da previdência municipal, acompanhamento do plano de cargos e
+carreiras  ou  ainda  elaborados  pelo  próprio  usuário;  *  Possuir  módulo  especial  de  controle  do  setor  de  pessoal  (pedidos  e
+atendimentos  dos  servidores);  *  Permitir  integração  com  sistemas  de  controle  de  ponto  digital,  com  leitura  e  lançamentos
+automáticos;  *  Permitir  a  geração  de  arquivos  bancários  digitais  com  informações  financeiras  para  pagamento  da  folha,
+contemplando bancos públicos e privados; * Permitir a consignação com as redes bancárias e o controle do percentual permitido pelo
+município; * Oferecer módulo especial de acompanhamento do histórico funcional: férias, licenças, suspensões e eventos criados
+pelo usuário; * Oferecer recurso especial para registro de todas as alterações realizadas com o servidor: função, cargo, nível salarial,
+distrito, secretaria, setor, carga horária e outros; * Permitir o envio dos prestadores de serviço integrado ao e-Social; * Oferecer
+módulo de BI (Business Intelligence) que permita a exploração do banco de dados na elaboração de consultas dinâmicas, geração de
+relatórios, gráficos e exportação de dados para diversos formatos como CSV, Excel e outros; * Permitir integração ao sistema de
+recursos humanos por meio de API; * Permitir backup de forma manual ou automática; * Possuir módulo de segurança com controle
+de nível de acesso por usuário, com personalização individual ou por perfil de acesso.
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 1/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+1.2.1.  Havendo  mais  de  um  Item  faculta-se  ao  fornecedor  a
+participação em quantos forem de seu interesse. 
+1.3.  O  critério  de  julgamento  adotado  será  o  Menor  Preço  por  Item,
+observadas as exigências contidas neste Aviso de Contratação Direta e seus Anexos
+quanto às especificações do objeto.
+2. PARTICIPAÇÃO NA CONTRATAÇÃO DIRETA
+2.1. A participação na presente dispensa eletrônica se dará mediante Sistema
+de  Dispensa  Eletrônica,  disponível  no  endereço  eletrônico
+https://compras.m2atecnologia.com.br/.
+2.1.1. Os fornecedores deverão atender aos procedimentos previstos
+para  cadastro  no  link  https://compras.m2atecnologia.com.br/,  para  acesso  ao
+sistema e operacionalização.
+2.1.2. O fornecedor é o responsável por qualquer transação efetuada
+diretamente  ou por  seu representante no  Sistema  de  Dispensa  Eletrônica,  não
+cabendo ao provedor do Sistema ou ao órgão entidade promotor do procedimento a
+responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda
+que por terceiros não autorizados.
+2.2. Não poderão participar desta dispensa os fornecedores:
+2.2.1.  que  não  atendam  às  condições  deste  Aviso  de  Contratação
+Direta e seu(s) anexo(s);
+2.2.2. estrangeiros que não tenham representação legal no Brasil com
+poderes  expressos  para  receber  citação  e  responder  administrativa  ou
+judicialmente;
+2.2.3. que se enquadrem nas seguintes vedações:
+a)  autor  do  anteprojeto,  do  projeto  básico  ou  do  projeto
+executivo,  pessoa  física  ou  jurídica,  quando  a  contratação  versar  sobre  obra,
+serviços ou fornecimento de bens a ele relacionados;
+b) empresa, isoladamente ou em consórcio,  responsável pela
+elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor
+do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5%
+(cinco  por  cento)  do  capital  com  direito  a  voto,  responsável  técnico  ou
+subcontratado, quando a contratação versar sobre obra, serviços ou fornecimento
+de bens a ela necessários;
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 2/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+c)  pessoa  física  ou  jurídica  que  se  encontre,  ao  tempo  da
+contratação, impossibilitada de contratar em decorrência de sanção que lhe foi
+imposta;
+d) aquele que mantenha vínculo de natureza técnica, comercial,
+econômica,  financeira,  trabalhista  ou  civil  com  dirigente  do  órgão  ou  entidade
+contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou
+parente em linha reta, colateral ou por afinidade, até o terceiro grau;
+e) empresas controladoras, controladas ou coligadas, nos termos
+da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si;
+f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à
+divulgação do aviso, tenha sido condenada judicialmente, com trânsito em julgado,
+por exploração de trabalho infantil, por submissão de trabalhadores a condições
+análogas às de escravo ou por contratação de adolescentes nos casos vedados pela
+legislação trabalhista;
+2.2.3.1. Equiparam-se aos autores do projeto as empresas integrantes do
+mesmo grupo econômico;
+2.2.3.2. aplica-se o disposto na alínea “c” também ao fornecedor
+que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a
+efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou
+coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta
+da personalidade jurídica do fornecedor;
+2.2.4. organizações da Sociedade Civil de Interesse Público - OSCIP,
+atuando nessa condição (Acórdão nº 746/2014-TCU-Plenário);
+2.3. Será permitida a participação de cooperativas, desde que apresentem
+demonstrativo  de atuação  em regime cooperado,  com  repartição  de receitas  e
+despesas entre os cooperados e atendam ao art. 16 da Lei nº 14.133/21 e desde
+que pela natureza do serviço ou pelo modo como  é usualmente executado  no
+mercado em geral, não necessite de subordinação  jurídica entre o obreiro e o
+contratado, bem como de pessoalidade e habitualidade.
+2.3.1.  Em  sendo  permitida  a  participação  de  cooperativas,  serão
+estendidas a elas os benefícios previstos para as microempresas e empresas de
+pequeno porte quando elas atenderem ao disposto no art. 34 da Lei nº 11.488, de
+15 de junho de 2007.
+ 
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 3/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+               
+3. INGRESSO NA CONTRATAÇÃO DIRETA E CADASTRAMENTO DA PROPOSTA
+INICIAL
+3.1.  O  ingresso  do  fornecedor  na  contratação  direta  se  dará  com  o
+cadastramento de sua proposta inicial, na forma deste item.
+3.2. O fornecedor interessado, após a divulgação do aviso de contratação
+direta, encaminhará, exclusivamente por meio do Sistema de Dispensa Eletrônica, a
+proposta com a descrição do objeto ofertado, a marca do produto, quando for o
+caso,  e o  preço,  até a data e o horário estabelecidos para abertura do
+procedimento.
+3.2.1.  A  proposta  também  deverá  conter  declaração  de  que
+compreende a integralidade dos custos para atendimento dos direitos trabalhistas
+assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais,
+nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes na data de entrega das propostas.
+3.3.  Todas  as  especificações  do  objeto  contidas  na  proposta,  em
+especial o preço, vinculam a Contratada.
+3.4.  Nos  valores  propostos  estarão  inclusos  todos  os  custos
+operacionais,  encargos  previdenciários,  trabalhistas,  tributários,  comerciais  e
+quaisquer outros que incidam direta ou indiretamente na prestação dos serviços;
+3.4.1.  Os  preços  ofertados  na  proposta  inicial,  serão  de  exclusiva
+responsabilidade do fornecedor, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+3.5. Se o regime tributário da empresa implicar o recolhimento de tributos
+em percentuais variáveis, a cotação adequada será a que corresponde à média dos
+efetivos recolhimentos da empresa nos últimos doze meses. 
+3.6. Independentemente do percentual de tributo inserido na planilha, no
+pagamento  serão  retidos  na  fonte  os  percentuais  estabelecidos  na  legislação
+vigente.
+3.7. A apresentação das propostas implica obrigatoriedade do cumprimento
+das disposições nelas contidas, em conformidade com o que dispõe o Termo de
+Referência,  Projeto  Básico  ou  Projeto  Executivo,  assumindo  o  proponente  o
+compromisso de executar  os serviços nos seus termos, bem como de fornecer os
+materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e
+qualidades  adequadas  à  perfeita  execução  contratual,  promovendo,  quando
+requerido, sua substituição.
+3.8. Uma vez enviada a proposta no sistema, os fornecedores poderão retirá-
+la,  substituí-la  ou  modificá-la,  até  a  data  e  o  horário  estabelecidos  para
+abertura do procedimento.
+3.9. No cadastramento da proposta inicial, o fornecedor deverá, também,
+assinalar “sim” ou “não” em campo próprio do sistema eletrônico, às seguintes
+declarações: 
+3.9.1.  que  inexistem  fatos  impeditivos  para  sua  habilitação  no
+certame, ciente da obrigatoriedade de declarar ocorrências posteriores;
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 4/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+3.9.2.  que  cumpre  os  requisitos  estabelecidos  no  artigo  3°  da  Lei
+Complementar nº 123, de 2006, estando apto a usufruir do tratamento favorecido
+estabelecido em seus arts. 42 a 49;
+3.9.3. que está ciente e concorda com as condições contidas no Aviso
+de Contratação Direta e seus anexos;
+3.9.4.  que  assume  a  responsabilidade  pelas  transações  que  forem
+efetuadas no sistema, assumindo como firmes e verdadeiras;
+3.9.5. que cumpre as exigências de reserva de cargos para pessoa
+com deficiência e para reabilitado da Previdência Social, de que trata o art. 93 da
+Lei nº 8.213/91.
+3.9.6.  que  não  emprega  menor  de  18  anos  em  trabalho  noturno,
+perigoso ou insalubre e não emprega menor de 16 anos, salvo menor, a partir de 14
+anos, na condição de aprendiz, nos termos do artigo 7°, XXXIII, da Constituição.
+           
+4. JULGAMENTO DAS PROPOSTAS DE PREÇO
+4.1. Na data e hor ário indicado para abertura e julgamento da contratação
+direta,  será verificada a conformidade da proposta classificada em primeiro lugar
+quanto  à  adequação  do  objeto  e  à  compatibilidade  do  preço  em  relação  ao
+estipulado para a contratação.
+4.2. No caso de o preço da proposta vencedora estar acima do estimado pela
+Administração, poderá haver a negociação de condições mais vantajosas.
+4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que
+tenha apresentado  o melhor preço, para que seja obtida melhor proposta  com
+preço compatível ao estimado pela Administração.
+4.2.2.  A  negociação  poderá  ser  feita  com  os  demais  fornecedores
+classificados,  respeitada a ordem de classificação,  quando o primeiro colocado,
+mesmo  após  a  negociação,  for  desclassificado  em  razão  de  sua  proposta
+permanecer acima do preço máximo definido para a contratação.
+4.2.3. Em qualquer  caso,  concluída  a  negociação,  o resultado  será
+registrado na ata do procedimento da contratação direta.
+4.3. Estando o preço compatível, será solicitado, se necessário, documentos
+complementares. 
+4.4. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a
+contar da data de sua apresentação.
+4.5. Será desclassificada a proposta vencedora que: 
+4.5.1. contiver vícios insanáveis;
+4.5.2. não obedecer às especificações técnicas pormenorizadas neste
+aviso ou em seus anexos;
+4.5.3.  apresentar  preços  inexequíveis  ou  permanecerem  acima  do
+preço máximo definido para a contratação;
+4.5.4. não tiverem sua exequibilidade demonstrada, quando exigido
+pela Administração;
+4.5.5. apresentar desconformidade com quaisquer outras exigências
+deste aviso ou seus anexos, desde que insanável.
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 5/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+4.6. Quando o fornecedor não conseguir comprovar que possui ou possuirá
+recursos  suficientes  para  executar  a  contento  o  objeto,  será  considerada
+inexequível a proposta de preços que:
+4.6.1.  for  insuficiente  para  a  cobertura  dos  custos  da  contratação,
+apresente  preços  global  ou  unitários  simbólicos,  irrisórios  ou  de  valor  zero,
+incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos
+respectivos  encargos,  ainda  que  o  ato  convocatório  da  dispensa  não  tenha
+estabelecido limites mínimos, exceto quando se referirem a materiais e instalações
+de propriedade do próprio fornecedor, para os quais ele renuncie a parcela ou à
+totalidade da remuneração;
+4.6.2. apresentar um ou mais valores da planilha de custo que sejam
+inferiores àqueles fixados em instrumentos de caráter normativo obrigatório, tais
+como leis, medidas provisórias e convenções coletivas de trabalho vigentes.
+4.7. Se houver indícios de inexequibilidade da proposta de preço, ou em caso
+da  necessidade  de  esclarecimentos  complementares,  poderão  ser  efetuadas
+diligências, para que a empresa comprove a exequibilidade da proposta. 
+4.8.  Erros  no  preenchimento  da  planilha  não  constituem  motivo  para  a
+desclassificação da proposta. A planilha poderá ser ajustada pelo fornecedor, no
+prazo indicado pelo sistema, desde que não haja majoração do preço.
+4.8.1. O ajuste de que trata este dispositivo se limita a sanar erros ou
+falhas que não alterem a substância das propostas;
+4.8.2.  Considera-se  erro  no  preenchimento  da  planilha  passível  de
+correção a indicação de recolhimento de impostos e contribuições na forma do
+Simples Nacional, quando não cabível esse regime.
+4.9.  Para  fins  de  análise  da  proposta  quanto  ao  cumprimento  das
+especificações  do  objeto,  poderá  ser  colhida  a  manifestação  escrita  do  setor
+requisitante do serviço ou da área especializada no objeto.
+4.10.  Se  a  proposta  vencedora  for  desclassificado,  será  examinada  a
+proposta subsequente, e, assim sucessivamente, na ordem de classificação.
+4.11.  Havendo  necessidade,  a  sessão  será  suspensa,  informando-se  no
+“chat” a nova data e horário para a sua continuidade.
+4.12. Encerrada a análise quanto à aceitação da proposta, se iniciará a fase
+de habilitação, observado o disposto neste Aviso de Contratação Direta.
+5. HABILITAÇÃO
+5.1.  Os  Os  licitantes  deverão  encaminhar,  nos  termos  deste  Aviso  de
+Contratação Direta, a documentação relacionada nos itens a seguir, para fins de
+habilitação:
+5.1.1. Habilitação Jurídica
+a)  no  caso  de  empresário  individual,  inscrição  no  Registro
+Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva sede;
+b)  Em  se  tratando  de  Microempreendedor  Individual  –  MEI:
+Certificado da Condição de Microempreendedor Individual - CCMEI, cuja aceitação
+ficará  condicionada  à  verificação  da  autenticidade  no  sítio
+www.portaldoempreendedor.gov.br;
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 6/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+c) No caso de sociedade empresária ou empresa individual de
+responsabilidade limitada - EIRELI: ato constitutivo, estatuto ou contrato social em
+vigor,  devidamente  registrado  na  Junta  Comercial  da  respectiva  sede,
+acompanhado de documento comprobatório de seus administradores;
+d) inscrição  no Registro Público de Empresas  Mercantis  onde
+opera, com  averbação  no Registro  onde tem sede a matriz,  no caso  de ser o
+participante sucursal, filial ou agência;
+e) No caso de sociedade simples: inscrição do ato constitutivo no
+Registro Civil das Pessoas Jurídicas do local de sua sede, acompanhada de prova da
+indicação dos seus administradores;
+f)  decreto  de  autorização,  em  se  tratando  de  sociedade
+empresária estrangeira em funcionamento no País;
+g) Os documentos acima deverão estar acompanhados de todas
+as alterações ou da consolidação respectiva.
+5.1.2. Regularidade fiscal, social e trabalhista
+a) prova de inscrição no Cadastro Nacional de Pessoas Jurídicas
+ou no Cadastro de Pessoas Físicas, conforme o caso;
+b)  prova  de  regularidade  fiscal  perante  a  Fazenda  Nacional,
+mediante apresentação  de certidão expedida conjuntamente pela Secretaria  da
+Receita  Federal  do  Brasil  (RFB)  e pela  Procuradoria-Geral  da  Fazenda  Nacional
+(PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União
+(DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social, nos
+termos da Portaria Conjunta nº 1.751, de 02/10/2014, do Secretário da Receita
+Federal do Brasil e da Procuradora-Geral da Fazenda Nacional;
+c) prova de regularidade com o Fundo de Garantia do Tempo de
+Serviço (FGTS);
+d)  prova  de  inexistência  de  débitos  inadimplidos  perante  a
+Justiça do Trabalho, mediante a apresentação de certidão negativa ou positiva com
+efeito de negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho,
+aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+e) prova de inscrição no cadastro de contribuintes estadual e/ou
+municipal, relativo ao domicílio ou sede do fornecedor, pertinente ao seu ramo de
+atividade e compatível com o objeto contratual; 
+f) prova de regularidade com a Fazenda Estadual e/ou Municipal
+do domicílio ou sede do fornecedor, relativa à atividade em cujo exercício contrata
+ou concorre; 
+g)  caso  o  fornecedor  seja  considerado  isento  dos  tributos
+estaduais ou municipais relacionados ao objeto contratual, deverá comprovar tal
+condição mediante a apresentação de declaração da Fazenda respectiva do seu
+domicílio ou sede, ou outra equivalente, na forma da lei;
+5.1.3. Qualificação Econômico-Financeira
+a) certidão negativa de falência expedida pelo distribuidor da
+sede do fornecedor;
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 7/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+b) balanço patrimonial, demonstração de resultado de exercício
+e demais demonstrações contábeis dos 2 (dois) últimos exercícios sociais;
+b.1.  As  empresas  criadas  no  exercício  financeiro  da
+dispensa deverão atender a todas as exigências da habilitação e poderão
+substituir os demonstrativos contábeis pelo balanço de abertura.
+b.2.  Os  documentos  referidos  acima  limitar-se-ão  ao
+último exercício no caso de a pessoa jurídica ter sido constituída há menos de 2
+(dois) anos.
+c)  comprovação  da  boa  situação  financeira  da  empresa  mediante  obtenção  de
+índices  de  Liquidez  Geral  (LG),  Solvência  Geral  (SG)  e  Liquidez  Corrente  (LC),
+superiores a 1 (um), obtidos pela aplicação das seguintes fórmulas: 
+LG = Ativo Circulante + Realizável a Longo Prazo
+Passivo Circulante + Passivo Não Circulante
+SG = Ativo Total
+ Passivo Circulante + Passivo Não Circulante
+LC = Ativo Circulante
+ Passivo Circulante
+c.1. As empresas, que apresentarem resultado inferior ou
+igual a 1(um) em qualquer dos índices de Liquidez Geral (LG), Solvência Geral (SG)
+e Liquidez Corrente (LC), deverão comprovar capital ou patrimônio líquido mínimo
+de  5%.(cinco  por  cento)  do  valor  total  estimado  da  contratação  ou  do  item
+pertinente.
+5.1.4. Qualificação Técnica
+a)  Comprovação  de  aptidão  compatível  em  características,
+quantidades e prazos com o objeto desta contratação, ou com o item pertinente,
+por meio da apresentação de atestados fornecidos por pessoas jurídicas de direito
+público ou privado. 
+a.1.  Os  atestados  deverão  referir-se  aos  bens/serviços
+fornecidos  no  âmbito  de  sua  atividade  econômica  principal  ou  secundária
+especificadas no contrato social vigente; 
+a.2.  O  fornecedor  disponibilizará  todas  as  informações
+necessárias à comprovação da legitimidade dos atestados, apresentando, dentre
+outros documentos, cópia do contrato que deu suporte à contratação, endereço
+atual da contratante e local em que foram fornecidos os bens.
+b) Declaração do fornecedor atestando que conhece todas as
+informações  e  condições  locais  para  o  cumprimento  das  obrigações  objeto  da
+contratação.
+c) Em relação às fornecedoras cooperativas será, ainda, exigida
+a seguinte documentação complementar:
+c.1. A relação dos cooperados que atendem aos requisitos
+técnicos  exigidos  para  a  contratação  e  que  executarão  o  contrato,  com  as
+respectivas  atas  de  inscrição  e  a  comprovação  de  que  estão  domiciliados  na
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 8/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+localidade da sede da cooperativa, respeitado o disposto nos arts. 4º, inciso XI, 21,
+inciso I e 42, §§2º a 6º da Lei n. 5.764 de 1971;
+c.2.  A  declaração  de  regularidade  de  situação  do
+contribuinte individual – DRSCI, para cada um dos cooperados indicados;
+c.3.  A  comprovação  do  capital  social  proporcional  ao
+número de cooperados necessários à prestação do serviço; 
+c.4. O registro previsto na Lei n. 5.764/71, art. 107;
+c.5. A comprovação de integração das respectivas quotas-
+partes por parte dos cooperados que executarão o contrato; e
+c.6.  Os  seguintes  documentos  para  a  comprovação  da
+regularidade jurídica da cooperativa: a) ata de fundação; b) estatuto social com a
+ata  da  assembleia  que  o  aprovou;  c)  regimento  dos  fundos  instituídos  pelos
+cooperados, com a ata da assembleia; d) editais de convocação das três últimas
+assembleias gerais extraordinárias; e) três registros de presença dos cooperados
+que executarão o contrato em assembleias gerais ou nas reuniões seccionais; e f)
+ata da sessão que os cooperados autorizaram a cooperativa a contratar o objeto da
+dispensa;
+c.7. A última auditoria contábil-financeira da cooperativa,
+conforme dispõe o art. 112 da Lei n. 5.764/71 ou uma declaração, sob as penas da
+lei, de que tal auditoria não foi exigida pelo órgão fiscalizador.
+5.2. Como condição prévia ao exame da documentação de habilitação do
+fornecedor detentor da proposta classificada em primeiro lugar, será verificado o
+eventual descumprimento das condições de participação, especialmente quanto à
+existência  de  sanção  que  impeça  a  participação  no  certame  ou  a  futura
+contratação, mediante a consulta aos seguintes cadastros: 
+a)  Registro  Cadastral  de  Fornecedores  do(a)   Sec.  de  Planej.
+Administração e Finanças; 
+b)  Cadastro  Nacional  de  Empresas  Inidôneas  e  Suspensas  -  CEIS,
+mantido  pela  Controladoria-Geral  da  União
+(www.portaldatransparencia.gov.br/ceis); (Acórdão n° 1.793/2011 – Plenário);
+c) Cadastro Nacional de Condenações Cíveis por Atos de Improbidade
+Administrativa,  mantido  pelo  Conselho  Nacional  de  Justiça
+(www.cnj.jus.br/improbidade_adm/consultar_requerido.php).  (Acórdão  n°
+1.793/2011 – Plenário);
+d) Lista de Inidôneos mantida pelo Tribunal de Contas da União - TCU. 
+5.2.1. Para a consulta de fornecedores pessoa jurídica poderá haver a
+substituição  das  consultas  das  alíneas  “b”,  “c”  e  “d”  acima  pela  Consulta
+Consolidada de Pessoa Jurídica do TCU (https://certidoesapf.apps.tcu.gov.br/); 
+5.2.2. A consulta aos cadastros será realizada em nome da empresa
+fornecedora e também de seu sócio majoritário, por força do artigo 12 da Lei n°
+8.429, de 1992, que prevê, dentre as sanções impostas ao responsável pela prática
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 9/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+de ato de improbidade administrativa, a proibição de contratar com o Poder Público,
+inclusive por intermédio de pessoa jurídica da qual seja sócio majoritário.
+5.2.2.1. Caso conste na Consulta de Situação do Fornecedor a
+existência de Ocorrências Impeditivas Indiretas, o gestor diligenciará para verificar
+se houve fraude por parte das empresas apontadas no Relatório de Ocorrências
+Impeditivas Indiretas.
+5.2.2.1.1. A tentativa de burla será verificada por meio
+dos vínculos societários, linhas de fornecimento similares, dentre outros;
+5.2.2.1.2. O fornecedor será convocado para manifestação
+previamente à sua desclassificação.
+5.2.3. Constatada a existência de sanção, o fornecedor será reputado
+inabilitado, por falta de condição de participação.
+5.3.  Caso  atendidas  as  condições  de  participação,  a  habilitação  dos
+fornecedores  será  verificada  por  meio  do  Cadastro  de  Fornecedores,  nos
+documentos por ele abrangidos.
+5.3.1. É dever do fornecedor atualizar previamente as comprovações
+constantes do Cadastro de Fornecedores para que estejam vigentes na data da
+abertura  da  sessão  pública,  ou  encaminhar,  quando  solicitado,  a  respectiva
+documentação atualizada.
+5.3.2. O descumprimento do subitem acima implicará a inabilitação do
+fornecedor,  exceto  se  a  consulta  aos  sítios  eletrônicos  oficiais  emissores  de
+certidões lograr êxito em encontrar a(s) certidão(ões) válida(s).
+5.4.  Havendo  a  necessidade  de  envio  de  documentos  de  habilitação
+complementares,  necessários  à  confirmação  daqueles  exigidos  neste  Aviso  de
+Contratação Direta e já apresentados, o fornecedor será convocado a encaminhá-
+los, em formato digital, após solicitação da Administração, sob pena de inabilitação.
+5.5. Somente haverá a necessidade de comprovação do preenchimento de
+requisitos mediante apresentação  dos documentos originais não-digitais quando
+houver dúvida em relação à integridade do documento digital.
+5.6.  O  fornecedor  enquadrado  como  microempreendedor  individual  que
+pretenda  auferir  os  benefícios  do  tratamento  diferenciado  previstos  na  Lei
+Complementar n. 123, de 2006, estará dispensado (a) da prova de inscrição nos
+cadastros de contribuintes estadual e municipal e (b) da apresentação do balanço
+patrimonial e das demonstrações contábeis do último exercício.
+5.7.  Havendo  necessidade  de  analisar  minuciosamente  os  documentos
+exigidos, a sessão será suspensa, sendo informada a nova data e horário para a sua
+continuidade.
+5.8. Será inabilitado o fornecedor que não comprovar sua habilitação, seja
+por  não  apresentar  quaisquer  dos  documentos  exigidos,  ou  apresentá-los  em
+desacordo com o estabelecido neste Aviso de Contratação Direta.
+5.8.1. Na hipótese de o fornecedor não atender às exigências para a
+habilitação,  o  órgão  ou  entidade  examinará  a  proposta  subsequente  e  assim
+sucessivamente, na ordem de classificação, até a apuração de uma proposta que
+atenda às especificações do objeto e as condições de habilitação.
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 10/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+5.9. Constatado o atendimento às exigências de habilitação, o fornecedor
+será habilitado.
+6. CONTRATAÇÃO
+6.1. Após a homologação e adjudicação, caso se conclua pela contratação,
+será firmado Termo de Contrato ou emitido instrumento equivalente.
+6.2.O adjudicatário terá o prazo de 05 (cinco) dias úteis , contados a
+partir da data de sua convocação, para assinar o Termo de Contrato ou aceitar
+instrumento  equivalente,  conforme  o  caso  (Nota  de  Empenho/Carta
+Contrato/Autorização), sob pena de decair do direito à contratação, sem prejuízo
+das sanções previstas neste Aviso de Contratação Direta. 
+6.2.1.  Alternativamente  à  convocação  para  comparecer  perante  o
+órgão ou entidade para a assinatura do Termo de Contrato, a Administração poderá
+encaminhá-lo  para  assinatura,  mediante  correspondência  postal  com  aviso  de
+recebimento (AR) ou meio eletrônico, para que seja assinado e devolvido no prazo
+de 03 (três) dias, a contar da data de seu recebimento. 
+6.2.2. O prazo previsto para assinatura do contrato ou aceitação da
+nota de empenho ou instrumento equivalente poderá ser prorrogado 1 (uma) vez,
+por  igual  período,  por  solicitação  justificada  do  adjudicatário  e  aceita  pela
+Administração.
+6.3. O prazo de vigência da contratação prorrogável conforme previsão nos
+anexos a este Aviso de Contratação Direta. 
+6.4. Na assinatura do contrato ou do instrumento equivalente será exigida a
+comprovação das condições de habilitação e contratação consignadas neste aviso,
+que deverão ser mantidas pelo fornecedor durante a vigência do contrato.
+7. SANÇÕES
+7.1. Comete infração administrativa o fornecedor que cometer quaisquer das
+infrações previstas no art. 155 da Lei nº 14.133, de 2021, quais sejam: 
+7.1.1. dar causa à inexecução parcial do contrato;
+7.1.2. dar causa à inexecução parcial do contrato que cause grave
+dano à Administração,  ao funcionamento dos serviços  públicos  ou ao interesse
+coletivo;
+7.1.3. dar causa à inexecução total do contrato;
+7.1.4. deixar de entregar a documentação exigida para o certame;
+7.1.5.  não  manter  a  proposta,  salvo  em  decorrência  de  fato
+superveniente devidamente justificado;
+7.1.6. não celebrar o contrato ou não entregar a documentação exigida
+para  a  contratação,  quando  convocado  dentro  do  prazo  de  validade  de  sua
+proposta;
+7.1.7. ensejar o retardamento da execução ou da entrega do objeto da
+licitação sem motivo justificado;
+7.1.8. apresentar declaração ou documentação falsa exigida para o
+certame ou prestar declaração falsa durante a dispensa eletrônica ou a execução
+do contrato;
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 11/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+7.1.9.  fraudar  a  dispensa  eletrônica  ou  praticar  ato  fraudulento  na
+execução do contrato;
+7.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza;
+7.1.10.1. Considera-se comportamento inidôneo, entre outros, a
+declaração falsa quanto às condições de participação, quanto ao enquadramento
+como  ME/EPP  ou  o  conluio  entre  os  fornecedores,  em  qualquer  momento  da
+contratação direta
+.
+7.1.11. praticar atos ilícitos com vistas a frustrar os objetivos deste
+certame;
+7.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de
+agosto de 2013.
+7.2. O fornecedor  que cometer  qualquer das  infrações  discriminadas  nos
+subitens anteriores ficará sujeito, sem prejuízo da responsabilidade civil e criminal,
+às seguintes sanções:
+a)  Advertência  pela  falta  do  subitem  7.1.1  deste  Aviso  de
+Contratação Direta, quando não se justificar a imposição de penalidade mais grave;
+b) Multa de 10% (dez por cento) sobre o valor estimado do(s)
+item(s) prejudicado(s) pela conduta do fornecedor, por qualquer das infrações dos
+subitens 7.1.1 a 7.1.12;.
+c)  Impedimento  de  licitar  e  contratar  no  âmbito  da
+Administração  Pública  direta e indireta do ente federativo que tiver aplicado  a
+sanção, pelo prazo máximo de 3 (três) anos, nos casos dos subitens 7.1.2 a 7.1.7
+deste  Aviso  de  Contratação  Direta,  quando  não  se  justificar  a  imposição  de
+penalidade mais grave;
+d)  Declaração  de  inidoneidade  para  licitar  ou  contratar,  que
+impedirá o responsável de licitar ou contratar no âmbito da Administração Pública
+direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e
+máximo de 6 (seis) anos, nos casos dos subitens 7.1.8 a 7.1.12, bem como nos
+demais casos que justifiquem a imposição da penalidade mais grave;
+7.3. Na aplicação das sanções serão considerados:
+7.3.1. a natureza e a gravidade da infração cometida;
+7.3.2. as peculiaridades do caso concreto;
+7.3.3. as circunstâncias agravantes ou atenuantes;
+7.3.4. os danos que dela provierem para a Administração Pública;
+7.3.5.  a  implantação  ou  o  aperfeiçoamento  de  programa  de
+integridade, conforme normas e orientações dos órgãos de controle.
+7.4. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor
+de pagamento eventualmente devido pela Administração ao contratado, além da
+perda  desse  valor,  a  diferença  será  descontada  da  garantia  prestada  ou  será
+cobrada judicialmente.
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 12/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+7.5. A aplicação das sanções previstas neste Aviso de Contratação Direta, em
+hipótese  alguma,  a  obrigação  de  reparação  integral  do  dano  causado  à
+Administração Pública.
+7.6.  A  penalidade  de  multa  pode  ser  aplicada  cumulativamente  com  as
+demais sanções.
+7.7. A apuração e o julgamento das infrações administrativas, seguirão seu
+rito normal na unidade administrativa.
+7.8. O processamento do PAR - Processo de Apuração de Responsabilidade,
+não interfere no seguimento regular dos processos administrativos específicos para
+apuração da ocorrência de danos e prejuízos à Administração Pública resultantes de
+ato lesivo cometido por pessoa jurídica, com ou sem a participação de agente
+público. 
+7.9.  A  aplicação  de  qualquer  das  penalidades  previstas  realizar-se-á  em
+processo  administrativo  que  assegurará  o  contraditório  e  a  ampla  defesa  ao
+fornecedor/adjudicatário, observando-se o procedimento previsto na Lei nº 14.133,
+de 2021, e subsidiariamente na Lei nº 9.784, de 1999.
+7.10.  As  sanções  por  atos  praticados  no  decorrer  da  contratação  estão
+previstas nos anexos a este Aviso.
+8. DAS DISPOSIÇÕES GERAIS
+8.1. O procedimento será divulgado no sítio eletrônico oficial do(a) Sec. de
+Planej.  Administração  e  Finanças  e  no(s)  endereço(s)  eletrônico(s)
+https://www.monsenhortabosa.ce.gov.br/;  https://municipios-
+licitacoes.tce.ce.gov.br/index.php/licita.
+8.2.  No  caso  de  todos  os  fornecedores  restarem  desclassificados  ou
+inabilitados (procedimento fracassado), a Administração poderá:
+8.2.1. republicar o presente aviso com uma nova data;
+8.2.2. valer-se, para a contratação, de proposta obtida na pesquisa de
+preços que serviu de base ao procedimento, se houver, privilegiando-se os menores
+preços, sempre que possível, e desde que atendidas às condições de habilitação
+exigidas.
+8.2.2.1.  No  caso  do  subitem  anterior,  a  contratação  será
+operacionalizada fora deste procedimento.
+8.2.3. fixar prazo para que possa haver adequação das propostas ou da
+documentação de habilitação, conforme o caso.
+8.3. As providências dos subitens 8.2.1 e 8.2.2 acima poderão ser utilizadas
+se  não  houver  o  comparecimento  de  quaisquer  fornecedores  interessados,
+procedimento deserto.
+8.4. Havendo a necessidade de realização de ato de qualquer natureza pelos
+fornecedores, cujo prazo não conste deste Aviso de Contratação Direta, deverá ser
+atendido o prazo indicado pelo agente competente da Administração na respectiva
+notificação.
+8.5. Caberá ao fornecedor acompanhar as operações, ficando responsável
+pelo ônus decorrente da perda do negócio diante da inobservância de quaisquer
+mensagens emitidas pela Administração ou de sua desconexão.
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 13/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+8.6. Não havendo expediente ou ocorrendo qualquer fato superveniente que
+impeça a realização do certame na data marcada, a sessão será automaticamente
+transferida para o primeiro dia útil subsequente, no mesmo horário anteriormente
+estabelecido, desde que não haja comunicação em contrário.
+8.7. Os horários estabelecidos na divulgação deste procedimento observarão
+o horário de Brasília-DF, inclusive para contagem de tempo e registro no Sistema e
+na documentação relativa ao procedimento.
+8.8. No julgamento das propostas e da habilitação, a Administração poderá
+sanar erros ou falhas que não alterem a substância das propostas, dos documentos
+e sua validade jurídica, mediante despacho fundamentado, registrado em ata e
+acessível a todos, atribuindo-lhes validade e eficácia para fins de habilitação  e
+classificação.
+8.9.  As  normas  disciplinadoras  deste  Aviso  de  Contratação  Direta  serão
+sempre interpretadas  em favor da ampliação  da disputa entre os interessados,
+desde  que  não  comprometam  o  interesse  da  Administração,  o  princípio  da
+isonomia, a finalidade e a segurança da contratação. 
+8.10.  Os  fornecedores  assumem  todos  os  custos  de  preparação  e
+apresentação de suas propostas e a Administração não será, em nenhum caso,
+responsável por esses custos, independentemente da condução ou do resultado do
+processo de contratação.
+8.11. Em caso de divergência entre disposições deste Aviso de Contratação
+Direta e de seus anexos ou demais peças que compõem o processo, prevalecerá as
+deste Aviso.
+8.12. Da sessão pública será divulgada Ata no sistema eletrônico.
+8.13. Integram este Aviso de Contratação Direta, para todos os fins e efeitos,
+os seguintes anexos:
+8.13.1. ANEXO I – Termo de referência/Projeto Básico;
+8.13.2. ANEXO II – Minuta de Termo de Contrato.
+   
+         
+Monsenhor Tabosa/CE, 27 de janeiro de 2026
+assinado eletronicamente
+Maria Célia Franco Do Nascimento Madeiro
+ORDENADOR(A) DE DESPESAS
+Assinado via IntGest Sign – ID: 261-768-8961 - Pág. 14/14 - Verificação: https://assinatura.intgest.com.br/2617688961/auth/
+
+
+===== Projeto básico [Projeto Básico] =====
+PROJETO BÁSICO
+PROCESSO ADMINISTRATIVO Nº 00003.20251219/0001-64
+1. DO OBJETO
+1.1. CONTRATAÇÃO DE SISTEMA INFORMATIZADO DE FOLHA DE PAGAMENTO,
+EM AMBIENTE WEB, DESTINADO À GESTÃO DE RECURSOS HUMANOS DO MUNICÍPIO,
+CONTEMPLANDO  O  CADASTRO  E  CONTROLE  FUNCIONAL  DE  SERVIDORES  E
+PRESTADORES  DE  SERVIÇO,  PROCESSAMENTO  E  CÁLCULO  DA  FOLHA  DE
+PAGAMENTO,  GERAÇÃO  DE  FOLHAS  ESPECIAIS,  ENCARGOS  E  OBRIGAÇÕES
+ACESSÓRIAS,  INTEGRAÇÃO  TOTAL  COM  O  E-SOCIAL,  SIM/TCE,  SISTEMAS
+BANCÁRIOS,  CONTROLE  DE  CONSIGNAÇÕES,  PONTO  ELETRÔNICO,  EMISSÃO  DE
+RELATÓRIOS  GERENCIAIS  E  LEGAIS,  MÓDULO  DE  BUSINESS  INTELLIGENCE  (BI),
+CONTROLE  DE  ACESSO  POR  PERFIL  DE  USUÁRIO,  INTEGRAÇÃO  VIA  API  COM
+OUTROS SISTEMAS CORPORATIVOS, BEM COMO MECANISMOS DE SEGURANÇA E
+BACKUP AUTOMÁTICO E MANUAL, VISANDO GARANTIR EFICIÊNCIA, CONFORMIDADE
+LEGAL, TRANSPARÊNCIA E APOIO À TOMADA DE DECISÃO ADMINISTRATIVA.
+1.2. A contratação será divida em Item(s), conforme tabela constante abaixo:
+ITEM DESCRIÇÃO QTD UND V. UNIT V. TOTAL
+1 SISTEMA DE FOLHA DE PAGAMENTO 12.0 Mês 2.300,07 27.600,84
+* Oferecer integração  de  todas as etapas do  e-Social,  atendendo  todas as obrigações  acessórias e emissão  de  relatórios
+comparativos; * Permitir a elaboração do arquivo mensal de servidores para o Sistema S.I.M do TCE; * Permitir cadastro dos
+servidores  municipais  com  uso  de  imagens  digitais,  integrado  com  o  sistema  e-Social;  *  Permitir  cálculo  das  folhas  de
+pagamento: mensal, adiantamento de 13º e folha de 13º salário (parcela final); * Permitir cálculo de folhas especiais (abonos,
+diferenças individuais e por grupos de servidores); * Permitir o comparativo de folhas de pagamento de competências diferentes;
+* Permitir elaboração automática do abono FUNDEB (média anual e salário atual); * Permitir emissão de guias de pagamentos
+como GEFIP e RAIS; * Permitir a elaboração de relatórios especiais para controle da previdência municipal, acompanhamento do
+plano de cargos e carreiras ou ainda elaborados pelo próprio usuário; * Possuir módulo especial de controle do setor de pessoal
+(pedidos  e  atendimentos  dos servidores);  * Permitir  integração  com  sistemas  de  controle  de  ponto  digital,  com  leitura  e
+lançamentos automáticos; * Permitir a geração de arquivos bancários digitais com informações financeiras para pagamento da
+folha, contemplando bancos públicos e privados; * Permitir a consignação com as redes bancárias e o controle do percentual
+permitido pelo município; * Oferecer módulo especial de acompanhamento do histórico funcional: férias, licenças, suspensões e
+eventos criados pelo usuário; * Oferecer recurso especial para registro de todas as alterações realizadas com o servidor: função,
+cargo, nível salarial, distrito, secretaria, setor, carga horária e outros; * Permitir o envio dos prestadores de serviço integrado ao
+e-Social;  * Oferecer módulo de BI (Business Intelligence)  que permita  a exploração do banco  de dados na elaboração de
+consultas dinâmicas, geração de relatórios, gráficos e exportação de dados para diversos formatos como CSV, Excel e outros; *
+Permitir integração ao sistema de recursos humanos por meio de API; * Permitir backup de forma manual ou automática; *
+Possuir módulo de segurança com controle de nível de acesso por usuário, com personalização individual ou por perfil de acesso.
+2. DA PESQUISA DE PREÇO
+2.1. O Setor de Compras realizou ampla pesquisa de mercado levando-se em
+consideração todos os detalhes que envolvem o objeto a ser adquirido,  e anexa-se
+ao processo os valores apurados  compilados em relatório, que visa subsidiar o
+Valor de Referência no montante de R$ R$ 27.600,84 (vinte e sete mil, seiscentos
+reais  e  oitenta  e  quatro  centavos),   que  norteará  as  decisões  do  Agente  de
+Contratação  designado  para  a  realização  da  Dispensa  Eletrônica  de  Licitação,
+quanto à aceitabilidade das propostas.
+3.  DA  FUNDAMENTAÇÃO  E  DA  DESCRIÇÃO  DA  NECESSIDADE  DA
+CONTRATAÇÃO
+3.1. A fundamentação Legal da contratação encontra-se amparada na Lei nº
+14.133/2021.
+3.2. Necessidade da Contratação
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 1/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+3.2.1. A administração do Município de Monsenhor Tabosa tem a necessidade
+da contratação significativa na estrutura de gestão de recursos humanos em face
+dos  requisitos  técnicos  atualizados  e das  demandas  crescentes  de  eficiência  e
+conformidade legal. A gestão administrativa da folha de pagamento e dos recursos
+humanos é impactada pela complexidade normativa exigida por obrigações como o
+e-Social,  SIM/TCE e demais  integrações  necessárias  com  entidades  bancárias  e
+sistemas de controle. Esta situação resulta na necessidade premente de atualização
+e  modernização  dos  processos  administrativos  através  de  um  sistema
+informatizado de folha de pagamento.
+A ausência de uma solução integrada e automatizada afeta diretamente a
+eficiência operacional, aumentando o risco de erros manuais e comprometendo a
+integridade e confiabilidade das informações essenciais para a efetiva tomada de
+decisões administrativas. Caso a demanda atual não seja atendida, poderá ocorrer
+interrupção em serviços essenciais, comprometer o cumprimento das obrigações
+fiscais  e  previdenciárias,  assim  como  impactar  negativamente  o  equilíbrio
+financeiro e orçamentário da administração municipal. Tal cenário ressalta o caráter
+de interesse público desta contratação, em linha com os princípios de eficiência e
+economicidade estipulados no art. 5º da Lei nº 14.133/2021.
+Os resultados pretendidos com a contratação incluem a modernização dos
+processos  de  gestão  de  pessoal,  assegurando  maior  eficiência,  transparência,
+conformidade  legal  e  segurança  da  informação,  bem  como  o  suporte  à
+administração  para  enfrentar  desafios  estratégicos  relacionados  à  gestão  de
+recursos humanos. A melhoria do desempenho administrativo e a adequação legal
+são objetivos essenciais que estão alinhados às metas de interesse público e que
+são  viáveis através  desta  contratação,  de modo  a  garantir  a  continuidade e a
+modernização dos serviços operacionais e administrativos.
+Em conformidade com o art. 18, § 2º da Lei nº 14.133/2021, a contratação de
+um  sistema  informatizado  de  folha  de  pagamento  é  vista  como  uma  medida
+imperativa para resolver as incompatibilidades e limitações atuais, garantindo o
+atingimento  dos  objetivos  institucionais  do  município  e  cumprindo  com  as
+exigências técnicas e legais. Assim, o presente estudo técnico preliminar dá suporte
+à  viabilidade e à  razoabilidade  desta  contratação,  reiterando  seu indispensável
+papel na melhoria contínua dos processos administrativos e no fortalecimento da
+gestão  pública, em conformidade com  os princípios estabelecidos na legislação
+vigente.
+4. JUSTIFICATIVA DA CONTRATAÇÃO
+4.1.  A  contratação  justifica-se  pela  necessidade  de  modernização,
+padronização  e  otimização  dos  procedimentos  administrativos  relacionados  à
+gestão de pessoal, atividade essencial e estratégica da Administração Pública, que
+envolve elevado grau de complexidade técnica, responsabilidade legal e impacto
+direto no equilíbrio financeiro e orçamentário do Município.Atualmente, a gestão de
+recursos  humanos  demanda  soluções  tecnológicas  integradas,  seguras  e  em
+conformidade  com  a  legislação  vigente,  especialmente  no  que  se  refere  às
+obrigações  trabalhistas,  previdenciárias,  fiscais  e  de  transparência  pública,  tais
+como e-Social, SIM/TCE, órgãos previdenciários, instituições bancárias e sistemas
+de controle interno e externo.A adoção de um sistema informatizado em ambiente
+web possibilitará:Maior eficiência operacional, reduzindo retrabalho, erros manuais
+e tempo de processamento da folha de pagamento;Confiabilidade e integridade das
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 2/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+informações, por meio de controles automatizados, trilhas de auditoria, controle de
+acesso  por  perfil  de  usuário  e  mecanismos  de  segurança;Conformidade  legal,
+assegurando  o  correto  cumprimento  das  normas  trabalhistas,  previdenciárias  e
+fiscais, bem como das exigências dos órgãos de controle;Integração total com o e-
+Social, SIM/TCE, sistemas bancários, ponto eletrônico e controle de consignações,
+garantindo  consistência  dos  dados  e  evitando  divergências;Transparência
+administrativa,  com a geração  de relatórios legais, gerenciais e demonstrativos
+exigidos  pela  legislação;Apoio  à  tomada  de  decisão,  por  meio  de  relatórios
+analíticos, indicadores gerenciais e módulo de Business Intelligence (BI);Segurança
+da  informação,  com  rotinas  de  backup  automático  e  manual,  proteção  contra
+acessos não autorizados e mitigação de riscos de perda de dados;Escalabilidade e
+interoperabilidade, por meio de integração via API com outros sistemas corporativos
+utilizados pelo Município.Ressalta-se que a contratação de solução especializada se
+mostra mais vantajosa do que o desenvolvimento interno, considerando os custos,
+a necessidade de constante atualização legal, a complexidade técnica e a exigência
+de suporte contínuo, garantindo melhor relação custo-benefício à Administração
+Pública.Dessa forma, a contratação pretendida atende aos princípios da legalidade,
+eficiência, economicidade, transparência e interesse público, sendo indispensável
+para  assegurar  a  adequada  gestão  dos  recursos  humanos  municipais,  a
+regularidade da folha de pagamento e a confiabilidade das informações prestadas
+aos órgãos de controle e à sociedade.
+5. JUSTIFICATIVA DE CONTRATAÇÃO POR DISPENSA DE LICITAÇÃO
+5.1. O valor apresentado na pesquisa de mercado enquadra-se no disposto
+no Art. 75, inciso II, da Lei nº. 14.133/2021, referindo-se à dispensa de licitação para
+contratação  do  objeto  demandado  neste  termo,  com  pequena  relevância
+econômica, diante da onerosidade de uma licitação. O Art.  75, inciso II, da Lei nº.
+14.133, de 1 de abril de 2021, dispõe que é DISPENSÁVEL a licitação O art. 75,
+inciso  II,  da Lei nº 14.133/2021 permite a contratação  direta,  por dispensa  de
+licitação,  para  outros  serviços  e  compras  cujo  valor  seja  inferior  ao  limite
+estabelecido em regulamento. Com a publicação do Decreto nº 12.807, de 29 de
+dezembro  de  2025,  os  valores  da  Nova  Lei  de  Licitações  foram  atualizados,
+passando o limite do art. 75, inciso II, a ser de R$ 65.492,11, (sessenta e cinco mil,
+quatrocentos e noventa e dois reais e onze centavos).
+5.2. As aquisições e contratações públicas seguem, em regra, o princípio do
+dever de licitar, previsto no artigo 37, inciso XXI da Constituição. Porém, o comando
+constitucional já enuncia que a lei poderá estabelecer exceções à regra geral, com
+a expressão "ressalvados os casos especificados na legislação".
+O fundamento principal que reza por esta iniciativa é o artigo 37 inciso XXI da
+Constituição Federal de 1988, no qual determina que as obras, os serviços, compras
+e alienações devem ocorrer por meio de licitações.
+A licitação foi o meio trazido para a Administração Pública, via aprovação e
+sanção  de  lei  na  esfera  federal,  para  tornar  isonômica  a  participação  de
+interessados  em  procedimentos  que  visam  suprir  as  necessidades  dos  órgãos
+públicos  acerca  dos  serviços  disponibilizados  por  pessoas  físicas  e/ou  pessoas
+jurídicas nos campos mercadológicos distritais, municipais, estaduais e nacionais, e
+ainda procurar conseguir a proposta mais vantajosa às contratações.
+Para melhor entendimento, vejamos o que dispõe o inciso XXI do Artigo 37 da
+CF/1988:
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 3/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+(...)
+XXI  -  ressalvados  os  casos  especificados  na
+legislação, as obras, serviços, compras e alienações
+serão  contratados  mediante  processo  de  licitação
+pública que assegure igualdade de condições a todos
+os  concorrentes,  com  cláusulas  que  estabeleçam
+obrigações  de  pagamento,  mantidas  as  condições
+efetivas  da  proposta,  nos  termos  da  lei,  o  qual
+somente  permitirá  as  exigências  de  qualificação
+técnica  e  econômica  indispensáveis  à  garantia  do
+cumprimento das obrigações.
+Portanto, a lei poderá criar hipóteses em que a contratação será feita de
+forma direta. O novo regulamento geral das licitações, a Lei n° 14.133 de 01 de
+abril de 2021, a exemplo da Lei n° 8.666/93, também prevê os casos em que se
+admite a contratação direta, podendo a licitação ser dispensável ou inexigível.
+A nova Lei de Licitações, sancionada no dia 01 de Abril de 2021, trouxe
+inovações diversas, inclusive adequou os limites de dispensa de licitação em seu
+Art. 75, inciso II, que assim preconizou:
+Da Dispensa de Licitação -  Art. 75, inciso II
+O art. 75, inciso II, da Lei nº 14.133/2021 permite a
+contratação  direta,  por  dispensa  de  licitação,  para
+outros serviços e compras cujo valor seja inferior ao
+limite  estabelecido  em  regulamento.  Com  a
+publicação do Decreto nº 12.807, de 29 de dezembro
+de 2025, os valores da Nova Lei de Licitações foram
+atualizados, passando o limite do art. 75, inciso II, a
+ser  de  R$  65.492,11,  (sessenta  e  cinco  mil,
+quatrocentos e noventa e dois reais e onze centavos).
+6. ENTREGA E CRITÉRIOS DE ACEITAÇÃO DO OBJETO.
+6.1. Prazo e execução:
+6.1.1. O prazo de execução dos serviços é de 12 meses, contados do
+recebimento da Nota de Empenho, Contrato ou Instrumento equivalente.
+6.1.2. Cumprida a obrigação, o objeto da licitação será recebido:
+6.1.2.1.  Mediante  termo,  os  serviços  serão  recebidos
+PROVISORIAMENTE,  pelo(s)  servidor(es)  responsável(eis)  designado  pelo(a)
+Secretaria  de  Administração  e  Finanças  para  acompanhamento  e  fiscalização,
+mediante termo circunstanciado, assinado pelas partes em até 10 (dezs) dias úteis
+da prestação do serviço.
+6.1.2.2. DEFINITIVAMENTE, mediante termo, em até 15 (QUINZE)
+dias úteis da emissão do Termo de Recebimento Provisório, pelo(s) servidor(es)
+responsável(eis)  designado(s)  pelo(a)  Secretaria  de  Administração  e  Finanças,
+mediante termo circunstanciado, assinado pelas partes, após o decurso do prazo de
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 4/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+observação  ou  vistoria  que  comprove  a  adequação  do  objeto  aos  termos
+contratuais.
+6.1.2.2.1. O prazo para recebimento definitivo poderá ser
+estendido de forma a garantir maior possibilidade ao contratante de verificação da
+adequação do serviço contratado. 
+6.1.2.2.2.   O  referido  prazo  pode  ficar  suspenso,  ou
+mesmo ser prorrogado, em eventual discordância das condições de prestação e
+validação, de modo que a CONTRATADA faça os ajustes necessários de correção, ou
+apresente as justificativas pertinentes a avaliação realizada. 
+6.1.3.  A  Administração  rejeitará,  no  todo  ou  em  parte,  o(s)  serviço(s)
+executado(s) em desacordo com os termos do Projeto Básico.
+6.1.4. Se no ato da entrega do(s) serviços a nota fiscal/fatura não for aceita
+pela Administração, devido a irregularidades em seu preenchimento, será procedida
+a sua devolução para as necessárias correções. Somente após a reapresentação do
+documento,  devidamente  corrigido,  e  observados  outros  procedimentos,  se
+necessários, procederá a Administração ao recebimento provisório do(s) serviço(s).
+7. DAS OBRIGAÇÕES DA CONTRATANTE
+7.1. São obrigações da Contratante:
+7.1.1.  Nomear  Gestor  e  Fiscais   do  Contrato  para  acompanhar  e
+fiscalizar sua execução; 
+7.1.2. Encaminhar formalmente as demandas de serviços, de acordo
+com os critérios estabelecidos neste Projeto Básico; 
+7.1.3. Receber o objeto prestado pela CONTRATADA que esteja em
+conformidade com a proposta aceita, conforme inspeções realizadas;  
+7.1.4.  Supervisionar  a  execução  do  objeto  do  Contrato,  exigindo
+presteza na execução e correção das falhas eventualmente detectadas; 
+7.1.5.  Aplicar  à  CONTRATADA  as  sanções  administrativas
+regulamentares e contratuais cabíveis; 
+7.1.6. Liquidar o empenho e efetuar o pagamento à CONTRATADA,
+dentro dos prazos preestabelecidos em Contrato;  
+7.1.7.  Comunicar  à  CONTRATADA  todas  e  quaisquer  ocorrências
+relacionadas com a prestação dos serviços; 
+7.1.8. Prestar  as informações  e os esclarecimentos pertinentes que
+venham a ser solicitados pelo representante da CONTRATADA; 
+7.1.9. Disponibilizar para a equipe técnica da CONTRATADA os recursos
+necessários para cumprimento do objeto do Contrato; 
+7.1.10. Assistir a equipe técnica da CONTRATADA na indicação dos
+locais de execução dos serviços, como forma de prevenir a ocorrência de danos de
+qualquer natureza; 
+7.1.11. Registrar as ocorrências que estejam em desacordo com as
+condições estabelecidas neste Projeto Básico, solicitando a CONTRATADA a pronta
+regularização; 
+7.1.12.  Permitir  acesso  dos  empregados  da  CONTRATADA  às  suas
+dependências para a execução dos serviços; 
+7.1.13. Proceder com a avaliação dos serviços e ateste das respectivas
+faturas decorrentes.
+7.2. A Administração não responderá por quaisquer compromissos assumidos
+pela  Contratada  com  terceiros,  ainda  que  vinculados  à  execução  do  presente
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 5/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+Projeto Básico, bem como por qualquer dano causado a terceiros em decorrência de
+ato da Contratada, de seus empregados, prepostos ou subordinados.
+8. OBRIGAÇÕES DA CONTRATADA
+8.1. A Contratada deve cumprir todas as obrigações constantes no Projeto
+Básico  e  sua  proposta,  assumindo  como  exclusivamente  seus  os  riscos  e  as
+despesas decorrentes da boa e perfeita execução do objeto e, ainda:
+8.1.1.  Indicar  formalmente  preposto  apto  a  representá-la  junto  à
+CONTRATANTE, que deverá responder pela fiel execução do contrato;  
+8.1.2.  Atender  prontamente  quaisquer  orientações  e  exigências  do
+fiscal do contrato, inerentes à execução do objeto contratual; 
+8.1.3. Sujeitar-se à mais ampla e irrestrita fiscalização por parte da
+CONTRATANTE,  prestando  todos  os  esclarecimentos  solicitados  e  atendendo
+prontamente às reclamações formuladas; 
+8.1.4. Tomar todas as providências necessárias à fiel execução dos
+serviços objeto do Contrato; 
+8.1.5. Reparar quaisquer danos diretamente causados à CONTRATANTE
+ou  a  terceiros  por  culpa  ou  dolo  de  seus  representantes  legais,  prepostos  ou
+empregados, em decorrência da relação contratual, não excluindo ou reduzindo a
+responsabilidade da fiscalização ou o acompanhamento da execução dos serviços
+pela CONTRATANTE;  
+8.1.6. Propiciar todos os meios e facilidades necessárias à fiscalização
+dos serviços pela CONTRATANTE, cujo representante terá poderes para sustar o
+fornecimento, total ou parcialmente, em qualquer tempo, sempre que considerar a
+medida necessária; 
+8.1.7. Manter durante toda a vigência do contrato, em compatibilidade
+com as obrigações assumidas, todas as condições de habilitação e qualificação
+exigidas no aviso de dispensa eletrônica de licitação; 
+8.1.8.  Providenciar  que  seus  contratados  portem  documento  de
+identificação quando da execução do objeto à CONTRATANTE; 
+8.1.9. Promover  a  execução  dos  serviços  dentro  dos  parâmetros  e
+rotinas  estabelecidas,  em  observância  às  normas  legais  e  regulamentares
+aplicáveis e às recomendações aceitas pela boa técnica; 
+8.1.10. Ceder os direitos de propriedade intelectual e direitos autorais
+sobre os diversos artefatos e produtos produzidos ao longo do contrato, incluindo
+relatórios e documentação técnica à Administração;  
+8.1.11. Prestar todas as informações e esclarecimentos solicitados pela
+CONTRATANTE, julgados necessários à boa gestão do contrato;
+8.1.12.  Cumprir  com  os  prazos,  disposições  e  especificações
+estabelecidas neste Projeto Básico;
+8.1.13. Repassar aos fiscais do Contrato, em tempo hábil, quaisquer
+justificativas de situações específicas que envolvam impedimento do cumprimento
+dos termos do Contrato, por razões alheias ao controle da CONTRATADA; 
+8.1.14. Comunicar a contratante quaisquer ocorrências que impeçam,
+mesmo que temporariamente, a execução dos serviços; 
+8.1.15. Manter identificados todos os materiais e equipamentos de sua
+propriedade, de forma a não serem confundidos com similares de propriedade da
+CONTRATANTE; 
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 6/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+8.1.16. Apresentar a CONTRATANTE, sempre que exigido pela equipe
+de fiscalização do contrato, relatórios e outros documentos inerentes à execução
+dos serviços;
+8.1.17.  Manter  sigilo  de  todos  os  dados  ou  informações  da
+CONTRATANTE obtidas em função da execução dos serviços; 
+8.1.18. Submeter seus empregados, durante o tempo de permanência
+nas dependências da CONTRATANTE, aos regulamentos de segurança e disciplina
+por este instituído, mantendo-os devidamente identificados; 
+8.1.19.  Orientar-se  pelo  sigilo  do  teor  de  todos  os  documentos
+produzidos e abster-se de transferir responsabilidade a outrem; 
+8.1.20.  Assumir  a  responsabilidade  por  todos  os  encargos
+previdenciários e obrigações sociais previstos na legislação social e trabalhista em
+vigor, obrigando-se a saldá-los na época própria, uma vez que seus empregados
+não manterão nenhum vínculo empregatício com a CONTRATANTE; 
+8.1.21.  Assumir  a  responsabilidade  por  todas  as  providências  e
+obrigações estabelecidas na legislação específica de acidentes de trabalho, quando,
+em ocorrência da espécie, forem vítimas os seus empregados quando da execução
+do objeto ou em conexão com ele, ainda que acontecido nas dependências da
+CONTRATANTE, inclusive por danos causados a terceiros; 
+8.1.22. Abster-se de remanejar ou desativar equipamentos ou recursos
+sem prévia autorização da CONTRATANTE; 
+8.1.23. Fornecer à sua equipe técnica todos os materiais necessários
+para a prestação dos serviços;
+8.1.24. Responder por quaisquer acidentes de que possam sofrer os
+seus empregados, quando em serviço nas dependências da CONTRATANTE; 
+8.1.25. Adotar práticas de sustentabilidade ambiental na execução dos
+serviços, quando couber, nos termos das legislações em vigor; 
+8.1.26.  Abster-se  de  veicular  publicidade  acerca  do  contrato,  salvo
+mediante prévia autorização da CONTRATANTE. 
+9. DA SUBCONTRATAÇÃO
+9.1. Não será admitida a subcontratação do objeto licitatório.
+10. ALTERAÇÃO SUBJETIVA
+10.1. É admissível a fusão, cisão  ou incorporação  da contratada  com/em
+outra pessoa jurídica, desde que sejam observados pela nova pessoa jurídica todos
+os requisitos de habilitação exigidos na licitação original; sejam mantidas as demais
+cláusulas e condições do contrato; não haja prejuízo à execução do objeto pactuado
+e haja a anuência expressa da Administração à continuidade do contrato.
+11. CONTROLE DA EXECUÇÃO
+11.1.  Nos  termos  do  art.  117  Lei  nº  14.133,  de  2021,  será  designado
+representante  para  acompanhar  e  fiscalizar  a  execução  do(s)  serviço(s)
+contratado(s), anotando em registro próprio todas as ocorrências relacionadas com
+a execução  e determinando o  que for necessário  à regularização  de falhas  ou
+defeitos observados.
+11.2.  A  fiscalização  de  que  trata  este  item  não  exclui  nem  reduz  a
+responsabilidade  da  Contratada,  inclusive  perante  terceiros,  por  qualquer
+irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitórios,
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 7/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+e, na ocorrência desta, não implica em co-responsabilidade da Administração ou de
+seus agentes e prepostos, de conformidade com o § 2º do art. 140 da Lei nº 14.133,
+de 2021.
+11.4. O representante da Administração anotará em registro próprio todas as
+ocorrências relacionadas com a execução do contrato, indicando dia, mês e ano,
+bem como o nome dos funcionários eventualmente envolvidos, determinando o que
+for necessário à regularização das falhas ou defeitos observados e encaminhando
+os apontamentos à autoridade competente para as providências cabíveis.
+12. DO PAGAMENTO
+12.1. O pagamento dos serviços será efetuado em moeda corrente nacional,
+por  meio  de  emissão  de  Ordem  Bancária,  para  crédito  em  conta  corrente  da
+CONTRATADA em até 30 (trinta) dias após apresentação da(s) Nota(s) Fiscal(is)
+atestada(s) pela Administração, na forma e prazo estabelecido neste Projeto Básico.
+12.2. O pagamento somente será autorizado depois de efetuado o “atesto”
+pelo servidor competente, condicionado este ato à verificação da conformidade da
+Nota Fiscal/Fatura apresentada em relação aos serviços efetivamente prestados.
+12.3.  Havendo  erro  na  apresentação  da  Nota  Fiscal  ou  dos  documentos
+pertinentes à contratação,  ou, ainda, circunstância  que impeça  a liquidação  da
+despesa,  como,  por  exemplo,  obrigação  financeira  pendente,  decorrente  de
+penalidade imposta ou inadimplência, o pagamento ficará sobrestado até que a
+Contratada  providencie  as  medidas  saneadoras.  Nesta  hipótese,  o  prazo  para
+pagamento  iniciar-se-á  após  a  comprovação  da  regularização  da  situação,  não
+acarretando qualquer ônus para a Contratante. 
+12.4.  Será  considerada  data  do  pagamento  o  dia  em  que  constar  como
+emitida a ordem bancária para pagamento.
+12.5. Antes de cada  pagamento à contratada,  será realizada consulta ao
+Cadastro de Fornecedores para verificar a manutenção das condições de habilitação
+exigidas no aviso de dispensa eletrônica de licitação.
+12.6.  Constatando-se,   a  situação  de  irregularidade  da  contratada,  será
+providenciada sua advertência, por escrito, para que, no prazo de 5 (cinco) dias,
+regularize sua situação ou, no mesmo prazo, apresente sua defesa. O prazo poderá
+ser prorrogado uma vez, por igual período, a critério da contratante. 
+12.7.  Não  havendo  regularização  ou  sendo  a  defesa  considerada
+improcedente,  a  contratante  deverá  comunicar  aos  órgãos  responsáveis  pela
+fiscalização da regularidade fiscal quanto à inadimplência da contratada, bem como
+quanto à existência de pagamento a ser efetuado, para que sejam acionados os
+meios pertinentes e necessários para garantir o recebimento de seus créditos. 
+12.8. Persistindo a irregularidade, a contratante deverá adotar as medidas
+necessárias  à  rescisão  contratual  nos  autos  do  processo  administrativo
+correspondente, assegurada à contratada a ampla defesa.
+12.9. Havendo a efetiva execução do objeto, os pagamentos serão realizados
+normalmente, até que se decida pela rescisão do contrato, caso a contratada não
+regularize sua situação junto ao Cadastro de Fornecedores.
+12.10. A Contratada regularmente optante pelo Simples Nacional, nos termos
+da Lei Complementar nº 123, de 2006, não sofrerá a retenção tributária quanto aos
+impostos e contribuições abrangidos por aquele regime. No entanto, o pagamento
+ficará  condicionado  à  apresentação  de  comprovação,  por  meio  de  documento
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 8/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei
+Complementar.
+12.11.  Nos  casos  de  eventuais  atrasos  de  pagamento,  desde  que  a
+Contratada não tenha concorrido, de alguma forma, para tanto, fica convencionado
+que a taxa de compensação financeira devida pela Contratante, entre a data do
+vencimento e o efetivo adimplemento da parcela, é calculada mediante a aplicação
+da seguinte fórmula: EM = I x N x VP, sendo:
+EM = Encargos moratórios; 
+N = Número de dias entre a data prevista para o pagamento e a do efetivo
+pagamento; 
+VP = Valor da parcela a ser paga. 
+I = Índice de compensação financeira = 0,00016438, assim apurado: 
+I = (TX) ( 6 / 100 )                           I = 0,00016438 
+                   365                                TX = Percentual da taxa anual = 6% 
+             
+13. DAS SANÇÕES ADMINISTRATIVAS
+13.1.  Comete  infração  administrativa  nos  termos  do  art.  155  da  Lei  nº
+14.133, de 2021, a Contratada que:
+13.1.1. der causa à inexecução parcial do contrato;
+13.1.2. der causa à inexecução parcial do contrato que cause grave
+dano à Administração,  ao funcionamento dos serviços  públicos  ou ao interesse
+coletivo;
+13.1.3. der causa à inexecução total do contrato;
+13.1.4. deixar de entregar a documentação exigida para o certame;
+13.1.5.  não  manter  a  proposta,  salvo  em  decorrência  de  fato
+superveniente devidamente justificado;
+13.1.6.  não  celebrar  o  contrato  ou  não  entregar  a  documentação
+exigida para a contratação, quando convocado dentro do prazo de validade de sua
+proposta;
+13.1.7. ensejar o retardamento da execução ou da entrega do objeto
+da dispensa eletrônica de licitação sem motivo justificado;
+13.1.8. apresentar declaração ou documentação falsa exigida para o
+certame ou prestar declaração falsa durante a dispensa eletrônica de licitação ou a
+execução do contrato;
+13.1.9.  fraudar  a  dispensa  eletrônica  de  licitação  ou  praticar  ato
+fraudulento na execução do contrato;
+13.1.10.  comportar-se  de  modo  inidôneo  ou  cometer  fraude  de
+qualquer natureza;
+13.1.11.  praticar  atos  ilícitos  com  vistas  a  frustrar  os  objetivos  da
+dispensa eletrônica de licitação;
+13.1.12. praticar ato lesivo previsto no  art. 5º da Lei nº 12.846, de 1º
+de agosto de 2013.
+13.2. A Contratada  que cometer qualquer das infrações  discriminadas  no
+subitem acima ficará sujeita, sem prejuízo da responsabilidade civil e criminal, às
+seguintes sanções:
+13.2.1. advertência por faltas leves, assim entendidas aquelas que não
+acarretem prejuízos significativos para a Contratante;
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 9/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+13.2.2. Multa de 0,33% (trinta e três centésimos por cento) por dia de
+atraso, na execução dos serviços, calculado sobre o valor correspondente à parte
+inadimplente, até o limite de 9,9% (nove vírgula nove por cento), que corresponde
+até 30 (trinta) dias de atraso;
+13.2.3. Multa de 0,66% (sessenta e seis centésimos por cento) por dia
+de atraso, na execução dos serviços, calculado, desde o primeiro dia de atraso,
+sobre o valor correspondente à parte inadimplente, em caráter excepcional, e a
+critério do órgão contratante, quando o atraso ultrapassar 30 (trinta) dias; 
+13.2.4.  Multa  de  5%  (cinco  por  cento)  sobre  o  valor  total  do
+contrato/nota de empenho, por descumprimento do prazo de entrega, sem prejuízo
+de demais sanções; 
+13.2.5.  Multa  de  15%  (quinze  por  cento)  em  caso  de  recusa
+injustificada  do  adjudicatário  em  assinar  o  contrato  ou  retirar  o  instrumento
+equivalente e/ou entrega da garantia contratual, dentro do prazo estabelecido pela
+administração, recusa parcial ou total na entrega do material, recusa na conclusão
+do serviço,  ou rescisão  do  contrato/nota  de empenho,  calculado  sobre  a  parte
+inadimplente; e 
+13.2.6.  20%  (vinte  por  cento)  sobre  o  valor  do  contrato/nota  de
+empenho, pela inexecução total do contrato. 
+12.3. Também ficam sujeitas às penalidades do art. 156, III e IV da Lei nº
+14.133, de 2021, as empresas e os profissionais que:
+13.3.1. tenham sofrido condenação definitiva por praticar, por meio
+dolosos, fraude fiscal no recolhimento de quaisquer tributos;
+13.3.2. tenham praticado atos ilícitos visando a frustrar os objetivos da
+licitação;
+13.3.3.  demonstrem  não  possuir  idoneidade  para  contratar  com  a
+Administração em virtude de atos ilícitos praticados.
+13.4. A aplicação  de qualquer das penalidades previstas  realizar-se-á em
+processo  administrativo  que  assegurará  o  contraditório  e  a  ampla  defesa  à
+Contratada, observando-se o procedimento previsto na Lei nº 14.133, de 2021, e
+subsidiariamente a Lei nº 9.784, de 1999.
+13.5.  A  autoridade  competente,  na  aplicação  das  sanções,  levará  em
+consideração a gravidade da conduta do infrator, o caráter educativo da pena, bem
+como o dano causado à Administração, observado o princípio da proporcionalidade.
+13.6.  As  penalidades  serão  obrigatoriamente  registradas  no  Cadastro  de
+Fornecedores.
+14. CRITÉRIOS DE SUSTENTABILIDADE AMBIENTAL
+14.1. A empresa CONTRATADA deverá garantir, no que couber, o descarte
+correto e seguro de todos os insumos/itens que forem removidos em manutenções,
+adotando práticas de sustentabilidade ambiental na execução do objeto.
+14.2. A CONTRATADA deverá contribuir para a promoção do desenvolvimento
+nacional sustentável no cumprimento de diretrizes e critérios de sustentabilidade
+ambiental de acordo com o art. 225 da Constituição Federal de 1988 .
+14.3.  A  empresa  contratada  deverá  adotar  medidas  a  orientar  seus
+empregados  para  adotarem  condutas  e  técnicas  para  redução  de  consumo  de
+energia elétrica, de consumo de água e redução de produção de resíduos sólidos,
+observadas e respeitadas as normas ambientais vigentes.
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 10/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+14.4. É dever da contratada,  observar entre outras: o menor impacto sobre
+recursos naturais como flora, fauna, ar, solo e água; preferência para materiais,
+tecnologias e matérias-primas de origem local; maior eficiência na utilização de
+recursos  naturais  como  água  e  energia;  maior  geração  de  empregos,
+preferencialmente com mão de obra local; uso de inovações que reduzam a pressão
+sobre recursos naturais; e origem ambientalmente regular dos recursos naturais
+utilizados nos serviços.
+15. DA FORMA E CRITÉRIOS DE HABLITAÇÃO DO FORNECEDOR 
+15.1. Para fins de habilitação, deverá a futura CONTRATADA comprovar os
+seguintes requisitos: 
+Habilitação Jurídica
+15.2. Pessoa  física: cédula de identidade (RG) ou documento equivalente
+que, por força de lei, tenha validade para fins de identificação em todo o território
+nacional;
+15.3.  Empresário  individual:  inscrição  no  Registro  Público  de  Empresas
+Mercantis, a cargo da Junta Comercial da respectiva sede;
+15.4.  Microempreendedor  Individual  -  MEI:  Certificado  da  Condição  de
+Microempreendedor  Individual  -  CCMEI,  cuja  aceitação  ficará  condicionada  à
+verificação  da  autenticidade
+https://www.gov.br/empresas-e-negocios/ptbr/empreendedor;
+15.5.  Sociedade  empresária,  sociedade  limitada  unipessoal  -  SLU  ou
+sociedade  identificada  como  empresa  individual  de  responsabilidade  limitada
+EIRELI: inscrição do ato constitutivo, estatuto ou contrato social no Registro Público
+de  Empresas  Mercantis,  a  cargo  da  Junta  Comercial  da  respectiva  sede,
+acompanhada de documento comprobatório de seus administradores;
+15.6.  Sociedade  empresária  estrangeira:  portaria  de  autorização  de
+funcionamento no Brasil, publicada no Diário Oficial da União e arquivada na Junta
+Comercial da unidade federativa  onde se localizar  a filial, agência, sucursal ou
+estabelecimento,  a  qual  será  considerada  como  sua  sede,  conforme  Instrução
+Normativa DREI/ME nº 77, de 18 de março de 2020.
+15.7. Sociedade simples: inscrição do ato constitutivo no Registro Civil de
+Pessoas Jurídicas do local de sua sede, acompanhada de documento comprobatório
+de seus administradores;
+15.8.  Filial,  sucursal  ou  agência  de  sociedade  simples  ou  empresária:
+inscrição do ato constitutivo da filial, sucursal ou agência da sociedade simples ou
+empresária, respectivamente, no Registro Civil das Pessoas Jurídicas ou no Registro
+Público de Empresas Mercantis onde opera, com averbação no Registro onde tem
+sede a matriz
+15.9. Sociedade cooperativa: ata de fundação e estatuto social, com a ata da
+assembleia que o aprovou, devidamente arquivado na Junta Comercial ou inscrito
+no Registro Civil das Pessoas Jurídicas da respectiva sede, além do registro de que
+trata o art. 107 da Lei nº 5.764, de 16 de dezembro 1971. 
+15.10. Os documentos apresentados deverão estar acompanhados de todas
+as alterações ou da consolidação respectiva.
+ 
+Habilitação Fiscal, Social e Trabalhista
+15.11. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ) ou
+no Cadastro de Pessoas Físicas (CPF), conforme o caso; 
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 11/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+15.12. Prova de regularidade fiscal perante a Fazenda Nacional, mediante
+apresentação  de  certidão  expedida  conjuntamente  pela  Secretaria  da  Receita
+Federal  do  Brasil  (RFB)  e pela Procuradoria-Geral  da  Fazenda  Nacional  (PGFN),
+referente a todos os créditos tributários federais e à Dívida Ativa da União (DAU)
+por elas administrados, inclusive aqueles relativos à Seguridade Social, nos termos
+da Portaria Conjunta nº 1.751, de 02 de outubro de 2014, do Secretário da Receita
+Federal do Brasil e da Procuradora-Geral da Fazenda Nacional. 
+15.13. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço
+(FGTS);
+15.14. Prova de inexistência de débitos inadimplidos perante a Justiça do
+Trabalho, mediante a apresentação de certidão negativa ou positiva com efeito de
+negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho, aprovada
+pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; 
+15.15.  Prova  de  inscrição  no  cadastro  de  contribuintes
+Estadual/Municipal/Distrital relativo ao domicílio ou sede do fornecedor, pertinente
+ao seu ramo de atividade e compatível com o objeto contratual; 
+15.16. Prova de regularidade com a Fazenda Estadual/Municipal/Distrital do
+domicílio ou sede do fornecedor, relativa à atividade em cujo exercício contrata ou
+concorre; 
+15.17.  Caso  o  fornecedor  seja  considerado  isento  dos  tributos
+estaduais/municipais  ou  distritais  relacionados  ao  objeto  contratual,  deverá
+comprovar  tal  condição  mediante  a  apresentação  de  declaração  da  Fazenda
+respectiva do seu domicílio ou sede, ou outra equivalente, na forma da lei. 
+15.18.  O  licitante  enquadrado  como  microempreendedor  individual  que
+pretenda  auferir  os  benefícios  do  tratamento  diferenciado  previstos  na  Lei
+Complementar  nº  123,  de  2006,  estará  dispensado  da  prova  de  inscrição  nos
+cadastros de contribuintes estaduais e municipais.
+ 
+Qualificação Econômico-Financeira
+15.19. Certidão negativa de insolvência civil expedida pelo distribuidor do
+domicílio ou sede do licitante, caso se trate de pessoa física (alínea "c" do inciso II
+do art. 5º da IN Seges/ME nº 116, de 2021) ou de sociedade simples;
+15.23. Certidão negativa de falência expedida pelo distribuidor da sede do
+licitante (inciso II do art. 69 da Lei nº 14.133, de 2021); 
+15.24.  Índices  de  Liquidez  Geral  (LG),  Solvência  Geral  (SG)  e  Liquidez
+Corrente (LC), superiores a 1 (um), comprovados mediante a apresentação pelo
+licitante de balanço patrimonial, demonstração de resultado de exercício e demais
+demonstrações  contábeis  dos  2 (dois)  últimos  exercícios  sociais  e obtidos  pela
+aplicação das seguintes fórmulas:
+I - Liquidez Geral (LG) = (Ativo Circulante + Realizável a Longo Prazo) ÷
+(Passivo Circulante + Passivo Não Circulante); 
+II - Solvência Geral (SG) = (Ativo Total) ÷ (Passivo Circulante +Passivo não
+Circulante); e 
+III - Liquidez Corrente (LC) = (Ativo Circulante) ÷ (Passivo Circulante). 
+15.25. Caso o licitante apresente resultado inferior ou igual a 1 (um) em
+qualquer  dos  índices  de  Liquidez  Geral  (LG),  Solvência  Geral  (SG)  e  Liquidez
+Corrente (LC), será exigido para fins de habilitação capital mínimo OU patrimônio
+líquido mínimo de 5% (cinco por cento) do valor total estimado da contratação. 
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 12/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+15.26.  As  empresas  criadas  no  exercício  financeiro  da  licitação  deverão
+atender a todas as exigências da habilitação e poderão substituir os demonstrativos
+contábeis pelo balanço de abertura (§1º do art. 65 da Lei nº 14.133, de 2021).
+15.27.  O  balanço  patrimonial,  demonstração  de  resultado  de  exercício  e
+demais demonstrações contábeis limitar-se-ão ao último exercício no caso de a
+pessoa jurídica ter sido constituída há menos de 2 (dois) anos (§6º do art. 69 da Lei
+nº 14.133, de 2021).
+15.27.1. No caso de fornecimento de bens para pronta entrega, não será
+exigida da microempresa ou da empresa de pequeno porte a apresentação  de
+balanço patrimonial do último exercício social, conforme dispõe o art. 3º do Decreto
+nº 8.538, de 2015. 
+15.28. O atendimento dos índices econômicos previstos neste item deverá
+ser  atestado  mediante  declaração  assinada  por  profissional  habilitado  da  área
+contábil, apresentada pelo licitante.
+ 
+Qualificação Técnica
+15.29. Comprovação  de aptidão para  execução  dos  serviços  similares  de
+complexidade tecnológica e operacional equivalente ou superior com o objeto desta
+contratação, ou com o item pertinente, por meio da apresentação de certidões ou
+atestados, por pessoas jurídicas de direito público ou privado, ou regularmente
+emitido (s) pelo conselho profissional competente, quando for o caso. 
+15.30. Os atestados de capacidade técnica poderão ser apresentados em
+nome da matriz ou da filial do fornecedor. 
+15.31.  O  licitante  disponibilizará  todas  as  informações  necessárias  à
+comprovação da legitimidade dos atestados, apresentando, quando solicitado pela
+Administração, cópia do contrato que deu suporte à contratação, endereço atual da
+contratante  e  local  em  que  foi  executado  o  objeto  contratado,  dentre  outros
+documentos.
+15.32.  Para  fins  de  comprovação  da  capacidade  técnico-operacional  da
+licitante, para fins de comprovação da capacidade técnico-profissional da licitante,
+possuir  no  mínimo  1  (um)  profissional  (is)  de  nível  superior  da  área  de  T.l.
+(tecnologia da informação) reconhecido(s) pelo Conselho Regional de Administração
+- CRA. A comprovação de vínculo profissional será feita através de, no mínimo, um
+dos seguintes documentos:
+a) Cópia autenticada da Carteira de trabalho (CTPS) em que conste a licitante
+como contratante;
+b) Em se tratando de sócio ou diretor, através do estatuto ou contrato social
+atual e consolidado; ou
+c) Contrato de trabalho/prestação de serviços em que conste a licitante como
+contratante com firma reconhecida.
+PROVA DE CONCEITO
+15.33. A LICITANTE VENCEDORA, APÓS APROVAÇÃO DA PROPOSTA FINAL,
+DEVERÁ APRESENTAR, NO PRAZO DE ATÉ 02 (DOIS) DIAS APÓS A CONVOCAÇÃO
+DO(A) AGENTE DE CONTRATAÇÃO, O SOFTWARE PROPOSTO.
+15.33.1.  Os  sistemas  caracterizam-se  por  plataformas  de  uso  contínuo,
+deverá,  no  entanto,  ser  implantado  imediatamente  após  a  contratação,  é
+fundamental que a Licitante comprove já ter uma solução  com funcionalidades
+nativas  para  atendimento  às  necessidades  da  Prefeitura.  A  comprovação  do
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 13/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+cumprimento  das  especificações  exigidas  pelo  sistema  deverá  ser  feita  pela
+demonstração  do mesmo à equipe técnica da Contratante, devendo a Licitante
+convocada em primeiro lugar (menor preço), e habilitada quanto aos documentos
+de qualificação (após habilitação e análise de propostas), para apresentação de
+todos os recursos listados no Subitem do Termo de Referência anexo a este Edital,
+sob pena de desclassificação e convocação da Licitante classificada imediatamente
+na sequência,
+15.33.2. A prova de conceito deverá demonstrar a capacidade do sistema de
+acomodar,  organizar  e  disseminar  o  acesso  às  informações  oriundas  dos
+levantamentos  e  recadastramentos  utilizados,  bem  como  a  viabilidade  de
+integração do mesmo com rotinas já existentes e exigidas. O atendimento dos itens
+deverá  estar  plenamente  convergente  com  o  detalhamento  constante  das
+respectivas especificações constantes deste Termo, com as operações executadas
+a partir da interface atual, atendendo também aos requisitos do sistema atual em
+uso na prefeitura.
+15.33.3. A Prova de Conceito consistirá da apresentação do software/sistema
+objeto desta licitação; 
+15.33.4.  A  POC  permitirá  a  averiguação  prática  das  funcionalidades  e
+características do sistema/software e sua real compatibilidade com os requisitos
+deste termo de referência;
+15.33.5. Não será permitido, durante a realização da prova de conceito, uso
+de  apresentações  em  slides  ou  vídeos  quando  tratarem  da  confirmação  dos
+requisitos constantes no termo de referência do Edital; 
+15.33.6. A  infração  de quaisquer das  regras  estabelecidas  neste capítulo
+desclassificará a licitante. A prova de conceito avaliará, os itens relacionados no
+Subitem do Termo de Referência anexo a este Edital, com os critérios Satisfatório
+ou Não Satisfatório, sendo ao final da Prova de Conceito, emitido Laudo Avaliativo
+com  o  Resultado  Aprovado  ou  Reprovado,  devidamente  justificado,  para  os
+requisitos elencado.
+16. SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA DO OBJETO
+16.1. A solução proposta para o atendimento das necessidades da Prefeitura
+Municipal  de  Monsenhor  Tabosa  consiste  na  contratação  de  um  sistema
+informatizado de folha de pagamento, em ambiente web, destinado à gestão de
+recursos  humanos  do  município.  Essa  solução  visa  modernizar,  padronizar  e
+otimizar  os  procedimentos  administrativos  relacionados  à  gestão  de  pessoal,
+conforme identificado na seção de necessidade de contratação, sendo vital para
+garantir eficiência nas operações e conformidade legal. 
+A solução integra diversos elementos críticos para o funcionamento eficiente
+da administração pública. Inclui o cadastro e controle funcional de servidores e
+prestadores de serviço, processamento e cálculo da folha de pagamento e geração
+de folhas especiais. Além disso, contempla encargos e obrigações acessórias, como
+a  integração  total  com  o  e-Social,  SIM/TCE,  sistemas  bancários,  controle  de
+consignações, ponto eletrônico, bem como a emissão de relatórios gerenciais e
+legais.
+O sistema será completado por um módulo de Business Intelligence (BI),
+permitindo  a  exploração  de  dados  para  consultorias  dinâmicas  e  geração  de
+relatórios  customizados,  essenciais  para  a  tomada  de  decisões  administrativas
+fundamentadas.  O  controle  de  acesso  por  perfil  de  usuário,  assim  como  a
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 14/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+integração via API com outros sistemas corporativos, garantirá a escalabilidade e
+interoperabilidade necessária para o funcionamento adequado dos processos de
+RH. 
+Mecanismos de segurança e rotinas de backup automatizado e manual serão
+implementados  para assegurar  a proteção  da informação  e a continuidade dos
+negócios,  minimizando  riscos  associados  à  perda  de  dados  e  acessos  não
+autorizados.  A  viabilidade  dessa  solução,  fundamentada  em  levantamento  de
+mercado, garante que ela é competitiva, atualizada tecnologicamente e capaz de
+atender às exigências legais e operacionais essenciais para o município. 
+Assim,  a  solução  proposta  atende  às  expectativas  de  eficiência,
+economicidade, legalidade e interesse público, em consonância com os princípios e
+objetivos  estabelecidos  pela  Lei  nº  14.133/2021.  Essa  abordagem  integrada
+representa a alternativa mais adequada e vantajosa do ponto de vista técnico e
+operacional, garantindo a regularidade dos processos administrativos e a aderência
+às normas vigentes.
+17. DOTAÇÃO ORÇAMENTÁRIA
+17.1. As despesas correrão a conta de dotações específica do orçamento
+do(a)  Secretaria  de  Administração  e  Finanças,  na  classificação  econômica
+0301.04.122.0401.2.004 - Manutencao da Secretaria Municipal de Administracao e
+Financas, no(s) elemento(s) de despesa(s): 33904000 - Serviços de Tecnologia da
+Informação  e  Comunicação  –  Pessoa  Jurídica,  R$  27.600,84  (vinte  e  sete  mil,
+seiscentos reais e oitenta e quatro centavos); .
+Monsenhor Tabosa/CE, 23 de dezembro de 2025
+assinado eletronicamente
+Maria Célia Franco Do Nascimento Madeiro
+ORDENADOR(A) DE DESPESAS
+Assinado via IntGest Sign – ID: 278-937-1862 - Pág. 15/15 - Verificação: https://assinatura.intgest.com.br/2789371862/auth/
+
+
+===== ANEXO I.I ETP [Outros Documentos] =====
+Estudo Técnico Preliminar Estudo Técnico Preliminar
+Processo administrativo Nº 0000320251219000164
+Processo administrativo Nº 0000320251219000164
+Unidade responsável
+Secretaria de Administração e Finanças
+Secretaria de Administração e Finanças
+Prefeitura Municipal de Monsenhor Tabosa
+Data
+05/01/2026
+05/01/2026
+Responsável
+Comissão De Planejamento
+Comissão De Planejamento
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+A administração do Município de Monsenhor Tabosa tem a necessidade da contratação signi6cativa na
+estrutura de gestão de recursos humanos em face dos requisitos técnicos atualizados e das demandas
+crescentes de e6ciência e conformidade legal. A gestão administrativa da folha de pagamento e dos recursos
+humanos é impactada pela complexidade normativa exigida por obrigações como o e-Social, SIM/TCE e demais
+integrações necessárias com entidades bancárias e sistemas de controle. Esta situação resulta na necessidade
+premente de atualização e modernização dos processos administrativos através de um sistema informatizado de
+folha de pagamento.
+A ausência de uma solução integrada e automatizada afeta diretamente a e6ciência operacional,
+aumentando o risco de erros manuais e comprometendo a integridade e con6abilidade das informações
+essenciais para a efetiva tomada de decisões administrativas. Caso a demanda atual não seja atendida, poderá
+ocorrer interrupção em serviços essenciais, comprometer o cumprimento das obrigações 6scais e
+previdenciárias, assim como impactar negativamente o equilíbrio 6nanceiro e orçamentário da administração
+municipal. Tal cenário ressalta o caráter de interesse público desta contratação, em linha com os princípios de
+eficiência e economicidade estipulados no art. 5º da Lei nº 14.133/2021.
+Os resultados pretendidos com a contratação incluem a modernização dos processos de gestão de
+pessoal, assegurando maior e6ciência, transparência, conformidade legal e segurança da informação, bem como
+o suporte à administração para enfrentar desa6os estratégicos relacionados à gestão de recursos humanos. A
+melhoria do desempenho administrativo e a adequação legal são objetivos essenciais que estão alinhados às
+metas de interesse público e que são viáveis através desta contratação, de modo a garantir a continuidade e a
+modernização dos serviços operacionais e administrativos.
+Em conformidade com o art. 18, § 2º da Lei nº 14.133/2021, a contratação de um sistema informatizado de
+folha de pagamento é vista como uma medida imperativa para resolver as incompatibilidades e limitações atuais,
+garantindo o atingimento dos objetivos institucionais do município e cumprindo com as exigências técnicas e
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 1/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+legais. Assim, o presente estudo técnico preliminar dá suporte à viabilidade e à razoabilidade desta contratação,
+reiterando seu indispensável papel na melhoria contínua dos processos administrativos e no fortalecimento da
+gestão pública, em conformidade com os princípios estabelecidos na legislação vigente.
+2. ÁREA REQUISITANTE
+2. ÁREA REQUISITANTE
+Área requisitante
+Área requisitante
+Responsável
+Responsável
+Secretaria de Administracao e Financas
+Tailson de Lima Andrade
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+A necessidade identi6cada pela área requisitante do município de Monsenhor Tabosa é a contratação de
+um sistema informatizado de folha de pagamento, em ambiente web, essencial para a gestão de recursos
+humanos. Este sistema é vital para modernizar, padronizar e otimizar os procedimentos administrativos
+relacionados à gestão de pessoal, sustentando o equilíbrio 6nanceiro e orçamentário do município. Em particular,
+o sistema deve se integrar total e adequadamente ao e-Social, SIM/TCE, sistemas bancários, ponto eletrônico e
+controle de consignações, além de garantir a emissão de relatórios gerenciais e legais, apoio à tomada de decisão
+administrativa e segurança da informação através de rotinas de backup automáticas e manuais.
+Os padrões mínimos de qualidade e desempenho incluem a garantia de maior e6ciência operacional,
+precisão e integridade das informações, conformidade legal, integração total com sistemas de controle internos e
+externos, e suporte para escalabilidade e interoperabilidade via API com outros sistemas corporativos municipais.
+Cada um desses padrões é justi6cado pela crescente necessidade de soluções tecnológicas integradas, conforme
+exigido pela legislação vigente e pelas demandas operacionais estratégicas da administração pública. As
+métricas objetivas incluem a capacidade de elaboração automática de abonos, cálculos de folha de diferentes
+naturezas e a integração segura e e6ciente de dados com bancos. A vedação à indicação de marcas ou modelos
+especí6cos é respeitada, exceto quando características técnicas essenciais e devidamente justi6cadas que
+integram os requisitos do sistema sejam imprescindíveis.
+A certi6cação de que o objeto da contratação não se trata de um bem de luxo é realizada em
+conformidade com o art. 20 da Lei nº 14.133/2021. Para serviços, essa certi6cação não é aplicável. As exigências de
+entrega e6ciente e suporte técnico adequado permeiam toda a concepção do sistema, subentendendo a
+importância de evitar custos administrativos elevados, tais como os relacionados a ine6ciências evitáveis. A
+contratação deve cumprir os princípios da legalidade, e6ciência, economicidade, e interesse público conforme
+disposto no art. 5º da Lei nº 14.133/2021.
+Cumpre ressaltar a integração de critérios de sustentabilidade, alinhados ao Guia Nacional de
+Contratações Sustentáveis, o que inclui práticas como o uso de soluções que reduzam a geração de resíduos e
+otimizem o consumo de recursos, sempre que tecnicamente viável. Entende-se a ausência de tais critérios
+somente em contextos onde a natureza da demanda ou a prioridade operacional assim exigirem.
+Os requisitos aqui de6nidos orientarão o levantamento de mercado, destacando a capacidade dos
+fornecedores em atender aos critérios técnicos e condições operacionais estabelecidos. Apenas em casos de
+incompatibilidade evidente serão considerados Kexibilizações justi6cadas, alinhando-se sempre à necessidade do
+DFD e à Lei nº 14.133/2021. Em suma, os requisitos de6nidos fundamentam a base técnica do levantamento de
+mercado, buscando assegurar a escolha da solução mais vantajosa para a administração, conforme os arts. 5º e 18
+da mesma lei.
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 2/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+4. LEVANTAMENTO DE MERCADO
+4. LEVANTAMENTO DE MERCADO
+O levantamento de mercado buscou identi6car as soluções tecnológicas que atendam aos requisitos de
+gestão de folha de pagamento e RH em ambiente web, bem como as práticas contratuais vigentes na
+Administração Pública.
+Tipos de Soluções Disponíveis no Mercado
+Tipos de Soluções Disponíveis no Mercado
+        
+Solução A: Software como Serviço (SaaS - Software as a Service) 
+Solução A: Software como Serviço (SaaS - Software as a Service) 
+Esta solução baseia-se na assinatura de uma
+plataforma 100% web, onde a contratada é responsável por toda a infraestrutura, servidores, segurança de dados
+e atualizações legais. É a solução mais moderna, dispensando instalações locais e garantindo acesso remoto via
+navegadores, com alta escalabilidade e foco em interoperabilidade via API.
+        
+Solução B: Sistemas de Gestão Pública Integrada (ERP Municipal) 
+Solução B: Sistemas de Gestão Pública Integrada (ERP Municipal) 
+Nesta modalidade, o módulo de folha de
+pagamento faz parte de um ecossistema maior que engloba contabilidade, tesouraria, compras e tributos de um
+mesmo fornecedor. A vantagem reside na integração nativa entre as pastas, mas pode apresentar menor
+especialização em recursos avançados de BI e controle de ponto em comparação com softwares especialistas.
+        
+Solução C: Soluções Híbridas (On-Premise com Módulo Web) 
+Solução C: Soluções Híbridas (On-Premise com Módulo Web) 
+Sistemas que exigem instalação em servidores
+locais (na prefeitura) ou datacenters contratados à parte, mas que oferecem uma interface web para o usuário
+6nal. Embora comuns em sistemas legados, apresentam maior custo de manutenção de hardware e maior
+complexidade em rotinas de backup e segurança cibernética por parte do Município.
+Modalidades de Contratação Disponíveis
+Modalidades de Contratação Disponíveis
+Pregão (Eletrônico): 
+Pregão (Eletrônico): 
+É a 
+modalidade regra para a aquisição de bens e serviços comuns, como é o caso 
+de
+licenciamento ou locação de software de prateleira. Permite ampla 
+competitividade e seleção pelo menor
+preço ou maior desconto.
+Concorrência: 
+Concorrência: 
+Aplicável em casos de maior 
+complexidade técnica ou quando a solução exige
+desenvolvimentos sob medida 
+(customizações profundas) que não se enquadram como serviços comuns,
+podendo adotar o critério de técnica e preço.
+Dispensa de Licitação 
+Dispensa de Licitação 
+(Eletrônica): Utilizada 
+fundamentada no limite de valor (Art. 75, II da Lei 14.133/21) para
+contratações de baixo valor ou em casos especí6cos previstos em lei. É um 
+rito célere e adequado para
+contratações imediatas de soluções de custo 
+reduzido.
+Inexigibilidade: 
+Inexigibilidade: 
+Aplicável 
+apenas quando houver inviabilidade de competição, geralmente por
+exclusividade de fornecedor ou marca especí6ca devidamente comprovada, o 
+que é raro para sistemas de
+folha de pagamento dada a pluralidade de 
+fornecedores no mercado.
+Contratações Similares na Administração Pública
+Contratações Similares na Administração Pública
+CASCAVEL | Prefeitura Municipal
+        
+Dispensa: 002-2025DL/2025
+        
+Objeto: Contratação de empresa para a prestação de serviços de locação e manutenção de sistema de folha de
+pagamento, integrado com módulos: servidor online (contracheque, 6cha 6nanceira, declaração de rendimentos
+e margem consignável), transparência de dados (publicação na internet, no site do município ou através do portal
+transparência do setor pessoal, junto a Secretaria de Planejamento e Administração do Município de Cascavel/CE.
+        
+L i n k : 
+https://municipios-
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 3/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/252322/licit/48744
+.
+ARARIPE | Prefeitura Municipal
+        
+Dispensa: 2025.06.03.2/2025
+        
+Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NOS SERVIÇOS DE LICENÇA DE USO E MANUTENÇÃO DE
+SISTEMAS INFORMATIZADOS (SOFTWARE) DA FOLHA DE PAGAMENTO PARA ATENDER AS NECESSIDADES DO
+INSTITUTO DE PREVIDÊNCIA PROPRIA DE ARARIPE/CE.
+        
+Link: 
+https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/258617/licit/51053
+.
+QUIXERE | Prefeitura Municipal
+        
+Dispensa: DI 70-2025 SAAE/2025
+        
+Objeto: CONTRATAÇÃO DE SERVIÇOS DE ASSESSORIA DE RECURSOS HUMANOS PARA DAR SUPORTE NA
+IMPLEMENTAÇÃO DE POLITICAS E PROCEDIMENTOS COMO: GESTÃO DE BENEFÍCIOS, ADMINISTRAÇÃO DE
+FOLHA DE PAGAMENTO, RECRUTAMENTO E SELEÇÃO, TREINAMENTO E DESENVOLVIMENTO, JUNTO AO
+SERVIÇO AUTÔNOMO DE AGUA E ESGOTO – SAAE DE LAGOINHA, MUNICÍPIO DE QUIXERE.
+        
+Link: 
+https://municipios-licitacoes.tce.ce.gov.br/index.php/dispensa_inexibilidade/detalhes/proc/252365/licit/48761
+.
+Solução Recomendada
+Solução Recomendada
+Considerando a análise das soluções disponíveis e a necessidade de agilidade, e6ciência e conformidade
+técnica para a gestão de recursos humanos do Município, a 
+Solução Recomendada
+Solução Recomendada
+ consiste na contratação de
+um 
+Sistema Informatizado de Folha de Pagamento em ambiente Web (SaaS)
+Sistema Informatizado de Folha de Pagamento em ambiente Web (SaaS)
+, que contemple todas as
+integrações exigidas (e-Social, SIM/TCE, BI e Ponto Eletrônico).
+Propõe-se a viabilização do objeto por meio da modalidade de 
+Dispensa Eletrônica
+Dispensa Eletrônica
+, fundamentada no 
+Art.
+Art.
+75, inciso II da Lei Federal nº 14.133/2021
+75, inciso II da Lei Federal nº 14.133/2021
+, desde que o valor total da contratação (considerando o período de
+vigência pretendido) esteja dentro dos limites legais permitidos para esta dispensa. Tal escolha justi6ca-se pela
+celeridade processual, redução de custos operacionais do certame e plena adequação às necessidades
+administrativas de curto e médio prazo.
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+A solução proposta para o atendimento das necessidades da Prefeitura Municipal de Monsenhor Tabosa
+consiste na contratação de um sistema informatizado de folha de pagamento, em ambiente web, destinado à
+gestão de recursos humanos do município. Essa solução visa modernizar, padronizar e otimizar os procedimentos
+administrativos relacionados à gestão de pessoal, conforme identi6cado na seção de necessidade de contratação,
+sendo vital para garantir eficiência nas operações e conformidade legal.
+A solução integra diversos elementos críticos para o funcionamento e6ciente da administração pública.
+Inclui o cadastro e controle funcional de servidores e prestadores de serviço, processamento e cálculo da folha de
+pagamento e geração de folhas especiais. Além disso, contempla encargos e obrigações acessórias, como a
+integração total com o e-Social, SIM/TCE, sistemas bancários, controle de consignações, ponto eletrônico, bem
+como a emissão de relatórios gerenciais e legais.
+O sistema será completado por um módulo de Business Intelligence (BI), permitindo a exploração de
+dados para consultorias dinâmicas e geração de relatórios customizados, essenciais para a tomada de decisões
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 4/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+administrativas fundamentadas. O controle de acesso por per6l de usuário, assim como a integração via API com
+outros sistemas corporativos, garantirá a escalabilidade e interoperabilidade necessária para o funcionamento
+adequado dos processos de RH.
+Mecanismos de segurança e rotinas de backup automatizado e manual serão implementados para
+assegurar a proteção da informação e a continuidade dos negócios, minimizando riscos associados à perda de
+dados e acessos não autorizados. A viabilidade dessa solução, fundamentada em levantamento de mercado,
+garante que ela é competitiva, atualizada tecnologicamente e capaz de atender às exigências legais e
+operacionais essenciais para o município.
+Assim, a solução proposta atende às expectativas de e6ciência, economicidade, legalidade e interesse
+público, em consonância com os princípios e objetivos estabelecidos pela Lei nº 14.133/2021. Essa abordagem
+integrada representa a alternativa mais adequada e vantajosa do ponto de vista técnico e operacional,
+garantindo a regularidade dos processos administrativos e a aderência às normas vigentes.
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+1
+SISTEMA DE FOLHA DE PAGAMENTO
+12,000
+Mês
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+V. UNIT (R$)
+V. UNIT (R$)
+V. TOTAL (R$)
+V. TOTAL (R$)
+1
+SISTEMA DE FOLHA DE PAGAMENTO
+12,000
+Mês
+2.300,07
+27.600,84
+Deste modo, como tendo como parâmetro as pesquisas de preços realizadas, temse
+que o valor médio estimado, conforme dados demonstrados acima, totalizam a monta
+de 
+R$ 27.600,84 (vinte e sete mil, seiscentos reais e oitenta e quatro centavos)
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+A análise inicial do parcelamento do objeto, conforme o art. 40, V, b da Lei nº 14.133/2021, busca ampliar a
+competitividade, em consonância com o art. 11, devendo ser promovido quando tecnicamente viável e vantajoso
+para a Administração Pública. Esta análise é mandatória no ETP, segundo art. 18, §2º. Considerando a 'Seção 4 -
+Solução como um Todo', o parcelamento por itens, lotes ou etapas deve ser tecnicamente examinado sob os
+princípios de eficiência e economicidade, expressos no art. 5º.
+Na análise da possibilidade de parcelamento, veri6ca-se que o objeto permite divisão segundo critérios do §2º do
+art. 40. A estrutura do processo administrativo sugere contratação consolidada por itens, possibilitando que
+fornecedores especializados em diferentes aspectos da solução ofertem suas propostas, ampliando a
+competitividade como prevê o art. 11. A pesquisa de mercado evidencia a presença de fornecedores distintos
+aptos a atender partes especí6cas da demanda, com benefícios logísticos e de aproveitamento do mercado local
+que atendem às revisões técnicas e demandas dos setores requisitantes.
+Entretanto, ao comparar com a execução integral, essa estratégia se mostra mais adequada de acordo
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 5/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+com o art. 40, §3º. A execução integral do sistema garante economia de escala e e6ciência na gestão contratual,
+preservando a funcionalidade de um sistema informatizado integrado. Adicionalmente, ela assegura a
+padronização e exclusividade necessárias em algumas etapas críticas do serviço. A consolidação do contrato
+demonstra-se vantajosa por reduzir os riscos relacionados à integridade técnica e à responsabilidade, conforme
+os princípios do art. 5º.
+A decisão entre parcelamento ou execução integral impacta gestão, 6scalização e controle contratual.
+Enquanto a execução consolidada simpli6ca a gestão e preserva a responsabilidade técnica, o parcelamento, por
+outro lado, potencializa o acompanhamento de entregas descentralizadas, mas eleva a complexidade
+administrativa e exige maiores recursos institucionais. Os princípios de e6ciência expressos no art. 5º orientam a
+escolha por uma alternativa que favoreça a capacidade institucional disponível e a eficiência administrativa.
+Em conclusão, recomenda-se a execução integral como a alternativa mais vantajosa para a Administração.
+Essa recomendação alinha-se com os 'Seção 10 - Resultados Pretendidos', atentos à economicidade e à
+competitividade de acordo com os arts. 5º e 11, respeitando ainda os critérios do art. 40. Portanto, a preferência
+pela execução integral considera os benefícios de um sistema único e coeso que facilita o atendimento e6caz das
+necessidades administrativas do Município.
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+O alinhamento da contratação ao Plano de Contratações Anual (PCA) e outros
+instrumentos de planejamento antecipa demandas e otimiza o orçamento,
+assegurando coerência, e6ciência e economicidade, conforme os princípios
+estabelecidos nos artigos 5º e 11 da Lei nº 14.133/2021. Com base na necessidade
+identi6cada na ‘Descrição da Necessidade da Contratação’, veri6cou-se que a
+contratação do sistema informatizado de folha de pagamento está prevista no PCA. 
+Id pca PNCP: 
+07693989000105-0-000001/2026
+Id do item no PCA: 293
+Classe/Grupo: 831 - SERVIÇOS DE CONSULTORIA E DE GERÊNCIA/GESTÃO
+Link de acesso ao PCA 2026: https://pncp.gov.br/app/pca/07693989000105/2026/1. 
+10. RESULTADOS PRETENDIDOS
+10. RESULTADOS PRETENDIDOS
+             A contratação do sistema informatizado de folha de pagamento, conforme
+abordado na Lei nº 14.133/2021, art. 18, §1º, inciso IX, visa propiciar benefícios diretos,
+especialmente no âmbito da economicidade e otimização dos recursos institucionais
+municipais. Alinhada aos princípios de planejamento, e6ciência e economicidade
+presentes no art. 5º, essa contratação busca modernizar as operações relacionadas à
+gestão de pessoal, melhorando signi6cativamente a e6ciência operacional e reduzindo
+os custos associados a erros manuais e retrabalho. Está embasada na necessidade
+pública detalhada na "Descrição da Necessidade da Contratação", onde se
+identi6caram processos desatualizados que impactam negativamente o desempenho
+institucional. 
+Por meio da solução proposta, espera-se uma substancial redução de
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 6/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+custos operacionais e uma maximização da produtividade dos recursos humanos, ao
+automatizar tarefas repetitivas e integrar informações dispersas em uma plataforma
+uni6cada. Essa integração facilitará o cumprimento das obrigações legais, como o e-
+Social e SIM/TCE, com maior precisão e menos recurso humano, atendendo ao art. 6º,
+incisos XX e XXIII, que de6nem e subsidiarão o termo de referência. Espera-se que a
+implementação do sistema resulte em melhorias nos procedimentos atuais,
+permitindo um acompanhamento em tempo real dos dados 6nanceiros e laborais, o
+que facilitará a tomada de decisão e contribuirá para a redução de custos 6nanceiros.
+Recursos materiais também serão otimizados, evitando desperdícios associados ao
+uso excessivo de papel e materiais de escritório, além de garantir a troca de
+informações de maneira segura e confiável.
+              Com relação ao monitoramento dos resultados, utilizar-se-á Instrumento de
+Medição de Resultados (IMR), fundamentado pela pesquisa de mercado, assinalando
+indicadores-chave como economia de horas de trabalho e redução de custos unitários,
+reforçando o princípio da competitividade conforme art. 11. Estes indicadores
+permitem não apenas acompanhar, mas comprovar a e6ciência e os ganhos
+estimados, garantindo que o dispêndio público seja justi6cado e alinhado aos
+objetivos institucionais, tal como prescrito pelo art. 11. 
+Em suma, os resultados
+pretendidos pela contratação visam não apenas atualizar e otimizar a gestão de
+recursos humanos, mas assegurar que a administração municipal de Monsenhor
+Tabosa atue com transparência, e6ciência e e6cácia, sempre em conformidade com as
+legislações vigentes, garantindo assim o melhor uso dos recursos disponíveis.
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+              As providências internas antes da celebração do contrato, conforme art. 18, §1º,
+inciso X, serão essenciais ao ciclo de planejamento e governança da contratação,
+assegurando sua execução e6ciente e a consecução dos objetivos de 'Resultados
+Pretendidos', mitigando riscos e promovendo o interesse público (art. 5º), com base na
+'Descrição da Necessidade da Contratação'. Essas medidas integrarão o planejamento
+e articularão com a de6nição da solução e o modelo de execução contratual. Os
+ajustes físicos, tecnológicos ou organizacionais necessários ao ambiente onde o objeto
+será executado, como a instalação de infraestrutura e a adequação de espaço físico,
+serão descritos, justi6cando sua relevância para viabilizar os benefícios esperados.
+Essas providências serão organizadas em um cronograma detalhado, especi6cando
+ações, responsáveis e prazos, a ser anexado ao ETP, conforme a norma ABNT (NBR
+14724:2011), destacando que a ausência desses ajustes poderá comprometer a
+execução, resultando em riscos à segurança operacional ou problemas na instalação
+de equipamentos. A capacitação dos agentes públicos para gestão e 6scalização do
+contrato (art. 116) será abordada, justi6cando tecnicamente como o treinamento, por
+exemplo, no uso de ferramentas e boas práticas, assegurará os resultados previstos
+(art. 11), segmentada por per6s como gestor, 6scais e técnicos, conforme a
+complexidade da execução, subentendendo a metodologia e, se aplicável, utilizando
+listas ou cronogramas conforme a ABNT (NBR 14724:2011). Essas providências
+integrarão o Mapa de Riscos como estratégias preventivas de mitigação, articulando-
+se com a unidade de gestão de riscos ou controle interno, quando houver, para evitar
+comprometer prazos, qualidade ou conformidade legal, garantindo os benefícios
+projetados. As ações preparatórias serão indispensáveis para viabilizar a contratação e
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 7/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+assegurar os resultados esperados, otimizando recursos públicos e promovendo
+governança e6ciente (art. 5º), alinhadas a 'Resultados Pretendidos', sendo que, se não
+houver providências especí6cas, a ausência será fundamentada tecnicamente,
+considerando um contexto em que o objeto é simples e dispensa ajustes prévios.
+12. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+12. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+A análise de contratações correlatas e/ou interdependentes é crucial para garantir o alinhamento das
+aquisições com os princípios da legalidade, e6ciência, e economicidade, conforme art. 5º da Lei nº 14.133/2021.
+Compreender a interconexão entre a solução proposta e outras contratações da administração pública auxilia no
+planejamento adequado, evitando duplicações, aproveitando economias de escala e assegurando a
+padronização. A avaliação de contratações com objetos semelhantes ou complementares, bem como aquelas
+que possam depender ou inKuenciar a contratação em questão, contribui para a operacionalidade integrada e
+eficiente dos sistemas públicos e para o melhor uso dos recursos disponíveis.
+Atualmente, não foram identi6cadas contratações passadas, em andamento ou planejadas no âmbito da
+Prefeitura Municipal de Monsenhor Tabosa que sejam explicitamente correlatas ou interdependentes com o
+sistema informatizado de folha de pagamento proposto. Não obstante, a capacidade de integração com e-Social,
+SIM/TCE, sistemas bancários e controle de consignações foi considerada essencial na seção 'Descrição da Solução
+como um Todo', o que sugere a necessidade de alinhamento com sistemas de infraestrutura de tecnologia da
+informação (TI) pré-existentes. Além disso, a estrutura tecnológica para suportar o novo sistema requer
+veri6cação se não depende de contratações preexistentes de serviços complementares, como rede de dados ou
+hardware particular, assegurando que os prazos e especi6cações técnicas estejam ajustados para permitir uma
+transição suave no caso de necessidade de substituição de sistemas.
+Conclui-se que, na presente análise, não há contratações correlatas ou interdependentes identi6cadas
+que requeiram ajustes nos quantitativos ou nas especi6cações técnicas da solução proposta. Todavia, sugere-se
+que a seção 'Providências a Serem Adotadas' contemple mecanismos de monitoramento contínuo de novas
+contratações de serviços de TI, que possam, no futuro, exigir reavaliações para manter a congruência no
+ambiente tecnológico do município. Caso novas contratações a serem realizadas no campo da tecnologia de
+informação sejam planejadas, será indispensável manter o acompanhamento técnico, alinhando-as
+estrategicamente com o presente projeto, visando manter a eficiência e a integridade do sistema proposto.
+13. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+13. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+MITIGADORAS
+MITIGADORAS
+No contexto da contratação de um sistema informatizado de folha de pagamento em ambiente web
+destinado à gestão de recursos humanos do Município de Monsenhor Tabosa, os possíveis impactos ambientais
+são avaliados desde a geração de resíduos eletrônicos até o consumo energético. Dado o aumento do uso de
+sistemas informatizados, é imprescindível considerar a e6ciência energética dos servidores e dispositivos
+associados à contratação. A implementação de soluções que contemplem hardware com selo Procel A ou
+similares garantirá baixo consumo de energia, em conformidade com o planejamento sustentável estabelecido
+no art. 5º da Lei nº 14.133/2021.
+O ciclo de vida do sistema contratado não deverá acentuar emissões de gases ou uso excessivo de
+recursos, pois a tecnologia em nuvem e a modulação via API reduzem a necessidade de atualização constante de
+equipamentos físicos locais e minimizam obsolescência. Além disso, a logística reversa para componentes como
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 8/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+toners ou insumos relacionados deve ser prioridade, assegurando que materiais sejam adequadamente
+reciclados ao 6m de sua vida útil, promovendo uma gestão baseada no princípio da sustentabilidade previsto no
+art. 12.
+Medidas mitigadoras especí6cas, como a capacitação para manuseio e descarte correto dos periféricos,
+serão 
+essenciais
+essenciais
+ para adaptar a infraestrutura existente às novas demandas de TI, otimizando o uso dos recursos
+humanos, materiais e 6nanceiros, de acordo com os resultados pretendidos e o levantamento de mercado. Este
+alinhamento atenderá não só à e6ciência operacional como também às obrigações legais de conformidade
+ambiental, complementando a proposta mais vantajosa à Administração Pública, garantindo competitividade
+conforme o art. 11.
+14. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+14. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+RAZOABILIDADE DA CONTRATAÇÃO
+RAZOABILIDADE DA CONTRATAÇÃO
+A contratação proposta para o sistema informatizado de folha de pagamento em ambiente web,
+destinado à gestão de recursos humanos do Município de Monsenhor Tabosa, revela-se viável e vantajosa,
+consolidando os elementos técnicos, econômicos, operacionais e jurídicos analisados ao longo deste Estudo
+Técnico Preliminar (ETP). Fundamentado no art. 18, §1º, inciso XIII da Lei nº 14.133/2021, este posicionamento
+conclui que o projeto atende ao interesse público, cumprindo os princípios de e6ciência e economicidade
+previstos no art. 5º da mesma Lei.
+A análise de mercado demonstra que há soluções tecnológicas disponíveis que garantem maior e6ciência
+operacional, con6abilidade das informações e conformidade legal, integrando-se plenamente com plataformas
+obrigatórias como o e-Social e sistemas bancários, conforme exigências levantadas. A solução proposta suporta a
+necessidade de modernização e padronização dos processos, melhorando não apenas a performance técnica,
+mas também assegurando a transparência e integridade das operações de gestão de pessoal no município.
+A estimativa de quantidades e valores, conforme detalhado no ETP, aliada à pesquisa de mercado,
+sustenta a viabilidade econômica do investimento, considerando a comparação dos custos das alternativas e a
+manutenção de um ótimo custo-benefício. A adoção de uma solução especializada em vez de desenvolvimento
+interno é justi6cada pela complexidade técnica e exigência de atualização contínua, reforçando a vantajosidade
+econômica preconizada no art. 11 da Lei.
+Além disso, o sistema proposto promove vantagens operacionais e legais, garantindo integração e
+segurança no tratamento de dados, duas exigências fundamentais identi6cadas pela Administração para
+assegurar a qualidade e e6cácia dos serviços públicos, conforme estabelecido no art. 40 da Lei nº 14.133/2021, que
+aborda o alinhamento ao planejamento estratégico.
+Conclui-se, portanto, que a contratação deve prosseguir, pois ela não apenas cumpre as exigências legais,
+mas também maximiza a e6ciência e a economicidade de processos críticos à Administração Pública municipal.
+Este ETP consolida-se como base para a elaboração do Termo de Referência, conforme prevê o art. 6º, inciso XXIII,
+e reforça a necessidade de continuidade nas providências de contratação, instando a autoridade competente a
+incorporar as conclusões aqui apresentadas para decisão 6nal, sempre observando os interesses públicos e o
+cumprimento da legislação vigente.
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 9/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+Monsenhor Tabosa / CE, 5 de janeiro de 2026
+Monsenhor Tabosa / CE, 5 de janeiro de 2026
+EQUIPE DE PLANEJAMENTO
+EQUIPE DE PLANEJAMENTO
+assinado eletronicamente
+assinado eletronicamente
+José Wilton Sales de Sousa
+José Wilton Sales de Sousa
+PRESIDENTE
+PRESIDENTE
+assinado eletronicamente
+assinado eletronicamente
+Thierry da Silva Alves
+Thierry da Silva Alves
+MEMBRO
+MEMBRO
+assinado eletronicamente
+assinado eletronicamente
+FRANCISCA RAVENA VIEIRA DE SOUSA
+FRANCISCA RAVENA VIEIRA DE SOUSA
+MEMBRO
+MEMBRO
+Assinado via IntGest Sign – ID: 333-833-3871 - Pág. 10/10 - Verificação: https://assinatura.intgest.com.br/3338333871/auth/
+
+
+===== Minuta de contrato [Minuta do Contrato] =====
+ANEXO II – MINUTA DE CONTRATO
+Contratação Direta Nº 003.2026DL-03
+PROCESSO ADMINISTRATIVO Nº  00003.20251219/0001-64
+TERMO  DE  CONTRATO  QUE FAZEM  ENTRE SI O(A)
+SEC.  DE  PLANEJ.  ADMINISTRAÇÃO  E  FINANÇAS
+E ............................... 
+O(A) SEC. DE PLANEJ. ADMINISTRAÇÃO E FINANÇAS, com sede no(a)  --, inscrito(a)
+no CNPJ/MF sob o --, neste ato representado(a) pelo(a) Sr(a) MARIA CÉLIA FRANCO
+DO  NASCIMENTO  MADEIRO,  doravante  denominada  CONTRATANTE,  e
+o(a)  ................................................,  inscrito(a)  no
+CPF/CNPJ  ................................................,  sediado(a)
+no(a)  ................................................, doravante designada CONTRATADA, neste ato
+representada  pelo(a)  Sr.(a)  ................................................,  inscrito  no  CPF
+nº  ................................................,  tendo  em  vista  o  que  consta  no  Processo  nº
+00003.20251219/0001-64 e em observância às disposições da Lei nº 14.133 de 1
+de abril de 2021, resolvem celebrar o presente Termo de Contrato, decorrente da
+Contratação Direta nº 003.2026DL-03,  mediante as cláusulas e condições a seguir
+enunciadas.
+1. CLÁUSULA PRIMEIRA – OBJETO
+1.1. O objeto do presente Termo de Contrato é CONTRATAÇÃO DE SISTEMA
+INFORMATIZADO DE FOLHA DE PAGAMENTO, EM AMBIENTE WEB, DESTINADO À
+GESTÃO DE RECURSOS HUMANOS DO MUNICÍPIO, CONTEMPLANDO O CADASTRO E
+CONTROLE  FUNCIONAL  DE  SERVIDORES  E  PRESTADORES  DE  SERVIÇO,
+PROCESSAMENTO E CÁLCULO DA FOLHA DE PAGAMENTO, GERAÇÃO DE FOLHAS
+ESPECIAIS, ENCARGOS E OBRIGAÇÕES ACESSÓRIAS, INTEGRAÇÃO TOTAL COM O E-
+SOCIAL, SIM/TCE, SISTEMAS BANCÁRIOS, CONTROLE DE CONSIGNAÇÕES, PONTO
+ELETRÔNICO,  EMISSÃO  DE  RELATÓRIOS  GERENCIAIS  E  LEGAIS,  MÓDULO  DE
+BUSINESS  INTELLIGENCE  (BI),  CONTROLE  DE ACESSO  POR PERFIL  DE  USUÁRIO,
+INTEGRAÇÃO  VIA  API  COM  OUTROS  SISTEMAS  CORPORATIVOS,  BEM  COMO
+MECANISMOS  DE  SEGURANÇA  E  BACKUP  AUTOMÁTICO  E  MANUAL,  VISANDO
+GARANTIR  EFICIÊNCIA,  CONFORMIDADE  LEGAL,  TRANSPARÊNCIA  E  APOIO  À
+TOMADA DE DECISÃO ADMINISTRATIVA., conforme especificações e quantitativos
+estabelecidos no Termo de Referência, anexo do Edital. 
+1.2.  Este  Termo  de  Contrato  vincula-se  ao  Aviso  de  Contratação  Direta,
+identificado  no  preâmbulo  e  à  proposta  vencedora,  independentemente  de
+transcrição.
+1.3. Discriminação do objeto:
+ITEM DESCRIÇÃO QTD UND V. UNIT V. TOTAL
+1 SISTEMA DE FOLHA DE PAGAMENTO 12.0 Mês
+* Oferecer integração  de  todas as etapas do  e-Social,  atendendo  todas as obrigações  acessórias e emissão  de  relatórios
+comparativos; * Permitir a elaboração do arquivo mensal de servidores para o Sistema S.I.M do TCE; * Permitir cadastro dos
+
+servidores  municipais  com  uso  de  imagens  digitais,  integrado  com  o  sistema  e-Social;  *  Permitir  cálculo  das  folhas  de
+pagamento: mensal, adiantamento de 13º e folha de 13º salário (parcela final); * Permitir cálculo de folhas especiais (abonos,
+diferenças individuais e por grupos de servidores); * Permitir o comparativo de folhas de pagamento de competências diferentes;
+* Permitir elaboração automática do abono FUNDEB (média anual e salário atual); * Permitir emissão de guias de pagamentos
+como GEFIP e RAIS; * Permitir a elaboração de relatórios especiais para controle da previdência municipal, acompanhamento do
+plano de cargos e carreiras ou ainda elaborados pelo próprio usuário; * Possuir módulo especial de controle do setor de pessoal
+(pedidos  e  atendimentos  dos servidores);  * Permitir  integração  com  sistemas  de  controle  de  ponto  digital,  com  leitura  e
+lançamentos automáticos; * Permitir a geração de arquivos bancários digitais com informações financeiras para pagamento da
+folha, contemplando bancos públicos e privados; * Permitir a consignação com as redes bancárias e o controle do percentual
+permitido pelo município; * Oferecer módulo especial de acompanhamento do histórico funcional: férias, licenças, suspensões e
+eventos criados pelo usuário; * Oferecer recurso especial para registro de todas as alterações realizadas com o servidor: função,
+cargo, nível salarial, distrito, secretaria, setor, carga horária e outros; * Permitir o envio dos prestadores de serviço integrado ao
+e-Social;  * Oferecer módulo de BI (Business Intelligence)  que permita  a exploração do banco  de dados na elaboração de
+consultas dinâmicas, geração de relatórios, gráficos e exportação de dados para diversos formatos como CSV, Excel e outros; *
+Permitir integração ao sistema de recursos humanos por meio de API; * Permitir backup de forma manual ou automática; *
+Possuir módulo de segurança com controle de nível de acesso por usuário, com personalização individual ou por perfil de acesso.
+2. CLÁUSULA SEGUNDA – VIGÊNCIA
+2.1. O prazo de vigência deste Termo de Contrato é aquele fixado no Termo
+de  Referência,  com  início  na  data  de  ____/____/______  e  encerramento  em
+____/____/______, prorrogável na forma do art. 107 da Lei nº 14.133 de 2021.
+3. CLÁUSULA TERCEIRA – PREÇO
+3.1.  O  valor  do  presente  Termo  de  Contrato  é  de
+R$ ................................................ (................................................), conforme abaixo
+especificado:
+3.2. No valor acima estão incluídas todas as despesas ordinárias diretas e
+indiretas  decorrentes  da  execução  contratual,  inclusive  tributos  e/ou  impostos,
+encargos sociais, trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa
+de administração, frete, seguro e outros necessários ao cumprimento integral do
+objeto da contratação.
+4. CLÁUSULA QUARTA – DOTAÇÃO ORÇAMENTÁRIA
+4.1.  As  despesas  decorrentes  desta  contratação  estão  programadas  em
+dotação  orçamentária  própria,  prevista  no  orçamento  do(a)  Sec.  de  Planej.
+Administração  e  Finanças,  na  classificação  abaixo:  0301.04.122.0401.2.004  -
+Manutencao  da  Secretaria  Municipal  de  Administracao  e  Financas,  no(s)
+elemento(s) de despesa(s): 33904000 - Serviços de Tecnologia da Informação e
+Comunicação – Pessoa Jurídica; 
+5. CLÁUSULA QUINTA – PAGAMENTO
+5.1.  O  prazo  para  pagamento  e  demais  condições  a  ele  referentes
+encontram-se no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa
+Eletrônica nº  003.2026DL-03.
+6. CLÁUSULA SEXTA – REAJUSTE 
+6.1. Os preços inicialmente contratados são fixos e irreajustáveis no prazo de
+um ano contado da data do orçamento estimado.
+6.2.  Após  o  interregno  de  um  ano,  e  independentemente  de  pedido  do
+contratado,  os  preços  iniciais  serão  reajustados,  mediante  a  aplicação,  pelo
+contratante,  do  índice  do  IGPM,  exclusivamente para  as  obrigações  iniciadas  e
+concluídas após a ocorrência da anualidade.
+
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano
+será contado a partir dos efeitos financeiros do último reajuste.
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o
+contratante  pagará  ao contratado  a  importância  calculada  pela última  variação
+conhecida, liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s)
+índice(s) definitivo(s). 
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão),
+obrigatoriamente, o(s) definitivo(s).
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser
+extinto(s)  ou  de  qualquer  forma  não  possa(m)  mais  ser  utilizado(s),  será(ão)
+adotado(s), em substituição, o(s) que vier(em) a ser determinado(s) pela legislação
+então em vigor.
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes
+elegerão novo índice oficial, para reajustamento do preço do valor remanescente,
+por meio de termo aditivo. 
+6.8. O reajuste será realizado por apostilamento.
+7. CLÁUSULA SÉTIMA – GARANTIA DE EXECUÇÃO
+7.1.  Não  haverá  exigência  de  garantia  de  execução  para  a  presente
+contratação.
+8. CLÁUSULA OITAVA - ENTREGA E RECEBIMENTO DO OBJETO
+8.1. As condições de entrega e recebimento do objeto são aquelas previstas
+no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica
+nº .................................................
+9. CLAÚSULA NONA - FISCALIZAÇÃO
+9.1.  A  fiscalização  da  execução  do  objeto  será  efetuada  por
+Comissão/Representante designado pela CONTRATANTE, na forma estabelecida no
+Termo  de  Referência/Projeto  Básico,  Anexo  I  do  Aviso  de  Contratação  Direta
+nº  .................................................
+10.  CLÁUSULA  DÉCIMA  –  OBRIGAÇÕES  DA  CONTRATANTE  E  DA
+CONTRATADA
+10.1.  As  obrigações  da  CONTRATANTE  e  da  CONTRATADA  são  aquelas
+previstas no Termo de Referência/Projeto Básico, Anexo I do aviso de Contratação
+Direta nº  003.2026DL-03.
+11. CLÁUSULA DÉCIMA PRIMEIRA – SANÇÕES ADMINISTRATIVAS
+11.1. As sanções referentes à execução do contrato são aquelas previstas no
+Termo  de Referência/Projeto  Básico,  Anexo  I do  aviso  de Dispensa  Elrônica  de
+Licitação nº .................................................
+12. CLÁUSULA DÉCIMA SEGUNDA – EXTINÇÃO
+
+12.1. O presente Termo de Contrato poderá ser extinto nos termos dos arts.
+106 e 137, combinado com o art. 138 e 139 da Lei nº 14.133/2021.
+12.2.  Os  casos  de  rescisão  contratual  serão  formalmente  motivados,
+assegurando-se à CONTRATADA o direito à prévia e ampla defesa.
+12.3.  A  CONTRATADA  reconhece  os  direitos  da  CONTRATANTE  nos  casos
+previstas no art. 104 da Lei 14.133, de 2021.
+12.4.  O  termo  de  rescisão  será  precedido  de  Relatório  indicativo  dos
+seguintes aspectos, conforme o caso:
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente
+cumpridos;
+12.4.2. Relação dos pagamentos já efetuados e ainda devidos;
+12.4.3. Indenizações e multas.
+13. CLÁUSULA DÉCIMA TERCEIRA – VEDAÇÕES
+13.1.  É  vedado  à  CONTRATADA  interromper  o  fornecimento  dos
+bens/produtos sob alegação de inadimplemento por parte da CONTRATANTE, salvo
+nos casos previstos em lei.
+14. CLÁUSULA DÉCIMA QUARTA – ALTERAÇÕES
+14.1. Eventuais alterações contratuais reger-se-ão pela disciplina do art. 124
+da Lei nº 14.133, de 2021.
+14.2.  A  CONTRATADA  é  obrigada  a  aceitar,  nas  mesmas  condições
+contratuais, os acréscimos ou supressões que se fizerem necessários, até o limite
+de 25% (vinte e cinco por cento) do valor inicial atualizado do contrato, nos termos
+do art. 125 da Lei nº 14.133, de 2021.
+14.3.  As  supressões  resultantes  de  acordo  celebrado  entre  as  partes
+contratantes poderão exceder o limite de 25% (vinte e cinco por cento) do valor
+inicial atualizado do contrato, respeitado o art. 129 da Lei nº 14.133, de 2021..
+15. CLÁUSULA DÉCIMA QUINTA - DOS CASOS OMISSOS.
+15.1.  Os  casos  omissos  serão  decididos  pela  CONTRATANTE,  segundo  as
+disposições  contidas  na  Lei  nº  14.133,  de  2021  e  demais  normas  federais  de
+licitações e contratos administrativos e normas e princípios gerais dos contratos.
+16. CLÁUSULA DÉCIMA SEXTA – PUBLICAÇÃO
+16.1.  Incumbirá  à  CONTRATANTE  providenciar  a  publicação  deste
+instrumento,  por  extrato,  na  Imprensa  Oficial,  no  sitio  eletrônico  e  no  Portal
+Nacional  de Contratações  Públicas  (PNCP),  no prazo  previsto  no  art.  94  Lei  nº
+14.133, de 2021.
+17. CLÁUSULA DÉCIMA SÉTIMA – FORO
+17.1. É eleito o Foro da Comarca de Monsenhor Tabosa para dirimir os litígios
+que  decorrerem  da  execução  deste  Termo  de  Contrato  que  não  possam  ser
+compostos pela conciliação, conforme art. 151,  da Lei nº 14.133/2021.
+
+Para firmeza e validade do pactuado, o presente Termo de Contrato foi lavrado em
+duas (duas) vias de igual teor, que, depois de lido e achado em ordem, vai assinado
+pelos contraentes. 
+MONSENHOR TABOSA/CE, .......... de.......................................... de 20.....
+SEC. DE PLANEJ. ADMINISTRAÇÃO E FINANÇAS
+CNPJ/MF Nº 07.693.989/0001-05
+MARIA CÉLIA FRANCO DO NASCIMENTO MADEIRO
+Responsável legal da CONTRATANTE
+CONTRATADO
+CPF/CNPJ Nº XXXXXXXXXX
+Responsável legal da CONTRATADA
+TESTEMUNHAS:
+1.
+2.
+
+
+===== Aviso [Outros Documentos] =====
+AVISO DE CONTRATAÇÃO DIRETA
+ 
+A(O) SEC. DE PLANEJ. ADMINISTRAÇÃO E FINANÇAS, torna público que realizará as
+10:40,  do  dia  30  de  janeiro  de  2026,  no  endereço  eletrônico
+compras.m2atecnologia.com.br,  Dispensa  nº  003.2026DL-03.  Objeto:
+CONTRATAÇÃO  DE  SISTEMA  INFORMATIZADO  DE  FOLHA  DE  PAGAMENTO,  EM
+AMBIENTE WEB, DESTINADO À GESTÃO DE RECURSOS HUMANOS DO MUNICÍPIO,
+CONTEMPLANDO  O  CADASTRO  E  CONTROLE  FUNCIONAL  DE  SERVIDORES  E
+PRESTADORES  DE  SERVIÇO,  PROCESSAMENTO  E  CÁLCULO  DA  FOLHA  DE
+PAGAMENTO,  GERAÇÃO  DE  FOLHAS  ESPECIAIS,  ENCARGOS  E  OBRIGAÇÕES
+ACESSÓRIAS,  INTEGRAÇÃO  TOTAL  COM  O  E-SOCIAL,  SIM/TCE,  SISTEMAS
+BANCÁRIOS,  CONTROLE  DE  CONSIGNAÇÕES,  PONTO  ELETRÔNICO,  EMISSÃO  DE
+RELATÓRIOS  GERENCIAIS  E  LEGAIS,  MÓDULO  DE  BUSINESS  INTELLIGENCE  (BI),
+CONTROLE  DE  ACESSO  POR  PERFIL  DE  USUÁRIO,  INTEGRAÇÃO  VIA  API  COM
+OUTROS SISTEMAS CORPORATIVOS, BEM COMO MECANISMOS DE SEGURANÇA E
+BACKUP AUTOMÁTICO E MANUAL, VISANDO GARANTIR EFICIÊNCIA, CONFORMIDADE
+LEGAL, TRANSPARÊNCIA E APOIO À TOMADA DE DECISÃO ADMINISTRATIVA..   Aviso
+de Contratação Direta à disposição na Comissão de Contratação, no endereço: -- e
+no  endereço  eletrônico:  https://www.monsenhortabosa.ce.gov.br/;
+https://municipios-licitacoes.tce.ce.gov.br/index.php/licita.   Monsenhor  Tabosa/CE,
+27 de janeiro de 2026. 
+assinado eletronicamente
+Sandra Regina Barbosa Almeida
+AGENTE DE CONTRATAÇÃO
+Assinado via IntGest Sign – ID: 774-283-445 - Pág. 1/1 - Verificação: https://assinatura.intgest.com.br/774283445/auth/
+
+
+===== Termo de adjudicação [Outros Documentos] =====
+TERMO DE ADJUDICAÇÃO
+PROCESSO ADMINISTRATIVO Nº 00003.20251219/0001-64
+Após minuciosa análise dos resultados da Dispensa Eletrônica nº003.2026DL-03, e
+seguindo  a  Nota  Técnica  apresentada  pelo  Agente  de  Contratação,  o(a)  Sr(a).
+MARIA CÉLIA FRANCO DO NASCIMENTO MADEIRO, ORDENADOR(A) DE DESPESAS)
+da(o) SEC. DE PLANEJ. ADMINISTRAÇÃO E FINANÇAS, procede à adjudicação. Este
+processo foi meticulosamente conduzido em conformidade com o Art. 75, § 3º da
+Lei  nº  14.133/2021,  que  estabelece  a  obrigatoriedade  de  transparência  e
+competitividade por meio da publicação de avisos em sítio eletrônico oficial.
+Além disso, o processo seguiu o rito estabelecido no Art. 72 da Lei nº 14.133/2021,
+que requer que o processo de contratação direta seja instruído com os documentos
+necessários  para  a  formalização  da  demanda,  a  justificativa  da  escolha  do
+fornecedor, e a análise de compatibilidade dos preços com o mercado. Com base
+nesses  critérios  ADJUDICO ao(s)fornecedor(es)vencedor(es)  do(s)  respectivo(s)
+item(ns), conforme indicado no quadro, resultado da adjudicação.
+A  Nota  Técnica  detalha  e  justifica  a  escolha  baseando-se  nos  princípios  de
+eficiência, economicidade e conformidade com as diretrizes governamentais. Este
+documento assegura que o procedimento foi transparente, que as propostas foram
+analisadas  de  forma  equitativa  e  que  a  oferta  mais  vantajosa  foi  escolhida,
+refletindo  o  melhor  interesse  público  em  termos  de  valor  e  adequação  às
+necessidades operacionais e estratégicas.
+RESULTADO DA ADJUDICAÇÃO
+35.055.771/0001-60 - S & S INFORMATICA ASSESSORIA E CONSULTORIA 
+MUNIC LTDA
+ITEM DESCRIÇÃO MARCA QTD. UND. V. REF. V. UNIT. V. TOTAL
+1 SISTEMA DE FOLHA DE PAGAMENTO sistema 12,00 Mês 2.300,07 1.750,00 21.000,00
+VALOR TOTAL 21.000,00
+Adjudicado para S & S INFORMATICA ASSESSORIA E CONSULTORIA MUNIC LTDA inscrita no 
+CNPJ/MF: 35.055.771/0001-60, pelo melhor valor de R$ 21.000,00  (vinte e um mil reais), 
+em 02/02/2026.
+Assinado via IntGest Sign – ID: 184-708-1653 - Pág. 1/2 - Verificação: https://assinatura.intgest.com.br/1847081653/auth/
+
+assinado eletronicamente
+Maria Célia Franco Do Nascimento Madeiro
+ORDENADOR(A) DE DESPESAS
+Assinado via IntGest Sign – ID: 184-708-1653 - Pág. 2/2 - Verificação: https://assinatura.intgest.com.br/1847081653/auth/
+
+
+===== Termo de homologação [Outros Documentos] =====
+TERMO DE HOMOLOGAÇÃO
+PROCESSO ADMINISTRATIVO Nº 00003.20251219/0001-64
+Aos  dois  dias  do  mês  de  fevereiro  de  dois  mil  e  vinte  e  seis,  após  a  revisão
+detalhada  e  constatação  da  regularidade  de  todos  os  atos  procedimentais
+envolvidos, MARIA CÉLIA FRANCO DO NASCIMENTO MADEIRO, ORDENADOR(A) DE
+DESPESAS do(a) Sec. de Planej. Administração e Finanças, HOMOLOGA a Dispensa
+Eletrônica nº 003.2026DL-03, para que produza seus efeitos legais e jurídicos.
+Este processo foi conduzido em estrita conformidade com a Lei nº 14.133/2021,
+observando  rigorosamente  as  disposições  do  Art.  75,  §  3º,  que  exige  a
+transparência por meio da publicação de avisos em sítios eletrônicos oficiais. Além
+disso,  seguimos  as  diretrizes  do  Art.  72,  que  estipula  a  necessidade  de  uma
+documentação  completa  e adequada,  garantindo  a  aderência  aos  princípios  de
+eficiência e economicidade conforme as normas de contratação pública.
+RESULTADO DA HOMOLOGAÇÃO
+35.055.771/0001-60 - S & S INFORMATICA ASSESSORIA E CONSULTORIA 
+MUNIC LTDA
+ITEM DESCRIÇÃO MARCA QTD. UND. V. REF. V. UNIT. V. TOTAL
+1 SISTEMA DE FOLHA DE PAGAMENTO sistema 12,00 Mês 2.300,07 1.750,00 21.000,00
+VALOR TOTAL 21.000,00
+Homologado para S & S INFORMATICA ASSESSORIA E CONSULTORIA MUNIC LTDA inscrita 
+no CNPJ/MF: 35.055.771/0001-60, pelo melhor valor de R$ 21.000,00  (vinte e um mil reais),
+em 02/02/2026.
+ 
+assinado eletronicamente
+Maria Célia Franco Do Nascimento Madeiro
+ORDENADOR(A) DE DESPESAS
+Assinado via IntGest Sign – ID: 202-069-9188 - Pág. 1/1 - Verificação: https://assinatura.intgest.com.br/2020699188/auth/
+
+
+===== Proposta registrada [Outros Documentos] =====
+PROPOSTA REGISTRADA
+PROPOSTA REGISTRADA
+Dados do Processo
+Dados do Processo
+Dados do Fornecedor
+Dados do Fornecedor
+Dados das Declarações
+Dados das Declarações
+Município:
+Município:
+ 
+Monsenhor Tabosa / CE
+Unidade gestora: 
+Unidade gestora: 
+Secretaria de Administração e
+Finanças
+Número do processo:
+Número do processo:
+ 
+00003.20251219/0001-64
+Modalidade: 
+Modalidade: 
+Dispensa Eletrônica
+Número do certame:
+Número do certame:
+ 003.2026DL-03
+Data da abertura: 
+Data da abertura: 
+30/01/2026 às 
+10:40
+Razão social: 
+Razão social: 
+S & S INFORMATICA ASSESSORIA E
+CONSULTORIA MUNIC LTDA
+Telefone: 
+Telefone: 
+(85) 3252-1454 
+/ ****
+CNPJ/MF: 
+CNPJ/MF: 
+35.055.771/0001-60
+E-mail: 
+E-mail: 
+CONTRATOS@SSINFORMATICA.NET
+Endereço: 
+Endereço: 
+Rua Doutor José Vítor, 108, Fátima, -Fortaleza / CE - CEP: 60.040-630
+DECLARAÇÃO DE ANEXAÇÃO DE DOCUMENTOS
+DECLARAÇÃO DE ANEXAÇÃO DE DOCUMENTOS
+SIM
+SIM
+Declaro sob as penas da lei, que 
+anexei todos documentos solicitado para a minha habilitação no presente
+processo licitatório, ciente da obrigatoriedade de declarar ocorrências posteriores.
+Declaração de conhecimento de informações
+Declaração de conhecimento de informações
+SIM
+SIM
+Declaração do fornecedor atestando que conhece todas as informações e condições locais para o
+cumprimento das obrigações objeto da contratação.
+DECLARAÇÃO DE COTA DE APRENDIZAGEM
+DECLARAÇÃO DE COTA DE APRENDIZAGEM
+SIM
+SIM
+Declaro sob as penas da Lei, que cumpro a cota de aprendizagem nos termos estabelecidos no art. 429 da
+CLT.
+DECLARAÇÃO DE CUMPRIMENTO DO DISPOSTO DO INCISO XXXIII DO ART 7º DA CONSTITUIÇÃO
+DECLARAÇÃO DE CUMPRIMENTO DO DISPOSTO DO INCISO XXXIII DO ART 7º DA CONSTITUIÇÃO
+FEDERAL
+FEDERAL
+SIM
+SIM
+Declaro para fins do disposto no inciso VI do art. 68 da Lei nº 14.133, de abril de 2021, acrescido pela Lei nº
+9.854, de 27 de outubro de 1999, que não emprego menor de 18 (dezoito) anos em trabalho noturno,
+perigoso ou insalubre e não emprego menor de 16 (dezesseis) anos, salvo menor, a partir de 14 (quatorze)
+anos, na condição de aprendiz, nos termos do inciso XXXIII, do art. 7º da Constituição Federal.
+DECLARAÇÃO DE INEXISTÊNCIA DE FATOS IMPEDITIVOS
+DECLARAÇÃO DE INEXISTÊNCIA DE FATOS IMPEDITIVOS
+SIM
+SIM
+ S & S INFORMATICA ASSESSORIA E
+CONSULTORIA MUNIC LTDA
+35.055.771/0001-60
+Rua Doutor José Vítor, 108, Fátima, -Fortaleza / CE - CEP: 60.040-630.
+
+Declaro sob as penas da lei, que até a presente data inexistem fatos impeditivos para a minha habilitação
+no presente processo licitatório, ciente da obrigatoriedade de declarar ocorrências posteriores.
+DECLARAÇÃO DE NÃO TRABALHO FORÇADO E DEGRADANTE
+DECLARAÇÃO DE NÃO TRABALHO FORÇADO E DEGRADANTE
+SIM
+SIM
+Declaro que não possuo, em minha cadeia produtiva, empregados executando trabalho degradante ou
+forçado, observando o disposto nos incisos III e IV do art. 1º e no inc. III do art. 5º da Constituição Federal.
+DECLARAÇÃO DE RESERVA DE CARGOS
+DECLARAÇÃO DE RESERVA DE CARGOS
+SIM
+SIM
+Declaro, para os devidos fins de qualificação no certame licitatório conforme estabelecido no inciso IV do
+art. 63 
+da Lei nº 14.133/2021, que ESTAMOS DESOBRIGADO a reservar percentual de seus cargos para pessoas
+com deficiência ou beneficiários reabilitados pela Previdência Social, tendo em vista o não enquadramento
+na hipótese legal prevista no art. 93, caput, da Lei nº 8.213 de 1991. 
+Segundo o Art. 93, caput, da Lei nº 8.213/91,
+a obrigatoriedade de preenchimento de cargos com beneficiários reabilitados ou pessoas com deficiência
+é aplicável exclusivamente a empresas que contam com 100 ou mais empregados. 
+Afirmamos nosso
+compromisso contínuo com a promoção da inclusão e a manutenção de práticas de equidade no
+ambiente de trabalho, sempre em conformidade com a legislação aplicável. 
+Esta declaração é fornecida
+com plena consciência das suas implicações legais e assegura a precisão e a veracidade das informações
+apresentadas.
+DECLARAÇÃO ENQUADRAMENTO ME/EPP
+DECLARAÇÃO ENQUADRAMENTO ME/EPP
+NÃO
+NÃO
+Declaramos que , no ano-calendário de realização do certame licitatório, ainda não celebramos contratos
+com a Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins
+de enquadramento como empresa de pequeno porte.
+DECLARAÇÃO QUE CUMPRE PLENAMENTE OS REQUISITOS DE HABILITAÇÃO
+DECLARAÇÃO QUE CUMPRE PLENAMENTE OS REQUISITOS DE HABILITAÇÃO
+SIM
+SIM
+Declaro que estou ciente e concordo com as condições contidas no edital e seus anexos, bem como de que
+cumpro plenamente os requisitos de habilitação definidos no edital.
+DECLARAÇÃO RESERVA DE CARGOS
+DECLARAÇÃO RESERVA DE CARGOS
+SIM
+SIM
+Declaro que, conforme disposto no art. 93 a Lei nº 8.213, de 24 de julho de 1991, estou ciente do cumprimento
+da reserva de cargos prevista em lei para pessoas com deficiência ou para reabilitado da Previdência
+Social e que, se aplicado ao número de funcionários da minha empresa, atendo as regras de acessibilidade
+nos termos estabelecidos no art. 429 da CLT.
+DECLARAÇÃO DE ME/EPP
+DECLARAÇÃO DE ME/EPP
+NÃO
+NÃO
+Declaro, sob as penas da Lei, que cumpro os requisitos estabelecidos no Art. 3º da Lei Complementar 
+nº 123,
+de 14 de dezembro de 2006, alterada pela Lei nº 11.488, de 15 de junho de 2007, em seu 
+Art. 34, que essa
+Empresa/Cooperativa está apta a usufruir do tratamento favorecido estabelecido 
+nos artigos 42 ao 49 da
+referida Lei Complementar.
+ S & S INFORMATICA ASSESSORIA E
+CONSULTORIA MUNIC LTDA
+35.055.771/0001-60
+Rua Doutor José Vítor, 108, Fátima, -Fortaleza / CE - CEP: 60.040-630.
+
+Dados da Proposta de Preços
+Dados da Proposta de Preços
+Total geral da proposta: R$ 21.000,00 
+Total geral da proposta: R$ 21.000,00 
+(vinte e um mil reais)
+(vinte e um mil reais)
+Validade da Proposta
+Validade da Proposta
+Proposta válida por: 
+Proposta válida por: 
+90 dias
+Dados de Registro da Proposta
+Dados de Registro da Proposta
+Data de finalização do registro da proposta: 
+Data de finalização do registro da proposta: 
+27 de Janeiro de 2026 às 11:47
+Dados do Usuário:
+Dados do Usuário:
+1 
+1 
+- SISTEMA DE FOLHA DE PAGAMENTO
+- SISTEMA DE FOLHA DE PAGAMENTO
+Especificação:
+Especificação:
+ * Oferecer integração de todas as etapas do e-Social, atendendo todas as obrigações
+acessórias e emissão de relatórios comparativos; * Permitir a elaboração do arquivo mensal de servidores
+para o Sistema S.I.M do TCE; * Permitir cadastro dos servidores municipais com uso de imagens digitais,
+integrado com o sistema e-Social; * Permitir cálculo das folhas de pagamento: mensal, adiantamento de
+13º e folha de 13º salário (parcela final); * Permitir cálculo de folhas especiais (abonos, diferenças individuais
+e por grupos de servidores); * Permitir o comparativo de folhas de pagamento de competências diferentes;
+* Permitir elaboração automática do abono FUNDEB (média anual e salário atual); * Permitir emissão de
+guias de pagamentos como GEFIP e RAIS; * Permitir a elaboração de relatórios especiais para controle da
+previdência municipal, acompanhamento do plano de cargos e carreiras ou ainda elaborados pelo próprio
+usuário; * Possuir módulo especial de controle do setor de pessoal (pedidos e atendimentos dos
+servidores); * Permitir integração com sistemas de controle de ponto digital, com leitura e lançamentos
+automáticos; * Permitir a geração de arquivos bancários digitais com informações financeiras para
+pagamento da folha, contemplando bancos públicos e privados; * Permitir a consignação com as redes
+bancárias e o controle do percentual permitido pelo município; * Oferecer módulo especial de
+acompanhamento do histórico funcional: férias, licenças, suspensões e eventos criados pelo usuário; *
+Oferecer recurso especial para registro de todas as alterações realizadas com o servidor: função, cargo,
+nível salarial, distrito, secretaria, setor, carga horária e outros; * Permitir o envio dos prestadores de serviço
+integrado ao e-Social; * Oferecer módulo de BI (Business Intelligence) que permita a exploração do banco
+de dados na elaboração de consultas dinâmicas, geração de relatórios, gráficos e exportação de dados
+para diversos formatos como CSV, Excel e outros; * Permitir integração ao sistema de recursos humanos por
+meio de API; * Permitir backup de forma manual ou automática; * Possuir módulo de segurança com
+controle de nível de acesso por usuário, com personalização individual ou por perfil de acesso.
+Quantidade:
+Quantidade:
+ 12,0
+Unidade: 
+Unidade: 
+Mês
+Valor ofertado: 
+Valor ofertado: 
+R$ 1.750,00
+Valor total: 
+Valor total: 
+R$ 21.000,00
+Fabricante/Marca: 
+Fabricante/Marca: 
+sistema
+Modelo: 
+Modelo: 
+--
+Valor de referência: 
+Valor de referência: 
+R$ 2.300,07
+Usuário logado como:
+Usuário logado como:
+ 
+ 
+samoel moreira holanda
+samoel moreira holanda
+E-mail: 
+E-mail: 
+contratos@ssinformatica.net
+contratos@ssinformatica.net
+ S & S INFORMATICA ASSESSORIA E
+CONSULTORIA MUNIC LTDA
+35.055.771/0001-60
+Rua Doutor José Vítor, 108, Fátima, -Fortaleza / CE - CEP: 60.040-630.
+
+Usuário logado como:
+Usuário logado como:
+ 
+ 
+samoel moreira holanda
+samoel moreira holanda
+junior
+junior
+E-mail: 
+E-mail: 
+contratos@ssinformatica.net
+contratos@ssinformatica.net
+CPF/MF: 
+CPF/MF: 
+377.900.133-00
+377.900.133-00
+ S & S INFORMATICA ASSESSORIA E
+CONSULTORIA MUNIC LTDA
+35.055.771/0001-60
+Rua Doutor José Vítor, 108, Fátima, -Fortaleza / CE - CEP: 60.040-630.
+SAMOEL MOREIRA DE 
+HOLANDA 
+JUNIOR:37790013300
+Assinado de forma digital por 
+SAMOEL MOREIRA DE HOLANDA 
+JUNIOR:37790013300 
+Dados: 2026.01.27 11:47:04 -03'00'
+
+===== Ata do certame [Outros Documentos] =====
+ATA DE REALIZAÇÃO DA DISPENSA ELETRÔNICA N° 003.2026DL-03
+ATA DE REALIZAÇÃO DA DISPENSA ELETRÔNICA N° 003.2026DL-03
+PROCESSO ADMINISTRATIVO Nº 0000320251219000164
+PROCESSO ADMINISTRATIVO Nº 0000320251219000164
+Aos trinta dias do mês de janeiro de dois mil e vinte e seis, às dez horas e cinquenta e cinco
+minutos, reuniram-se o 
+Agente de Contratação da Prefeitura Municipal de Monsenhor
+Tabosa e respectivos membros da Equipe de Apoio, designados pela 
+Portaria nº
+380/2025/SEMGAP/PMMT, a >m de realizar os procedimentos da Sessão alusiva a
+contratação direta 
+acima mencionada, de acordo com o aviso de contratação e seus
+respectivos anexos, publicados aos vinte e sete dias do mês de janeiro de dois mil e vinte e
+seis, em atendimento às disposições contidas no Parágrafo Único do 
+Art. 72 Lei nº 14.133, de
+1º de abril de 2021.
+Modo de disputa:
+Modo de disputa:
+ Sem disputa
+Objeto:
+Objeto:
+ CONTRATAÇÃO DE SISTEMA INFORMATIZADO DE FOLHA DE PAGAMENTO, EM
+AMBIENTE WEB, DESTINADO À GESTÃO DE RECURSOS HUMANOS DO MUNICÍPIO,
+CONTEMPLANDO O CADASTRO E CONTROLE FUNCIONAL DE SERVIDORES E
+PRESTADORES DE SERVIÇO, PROCESSAMENTO E CÁLCULO DA FOLHA DE PAGAMENTO,
+GERAÇÃO DE FOLHAS ESPECIAIS, ENCARGOS E OBRIGAÇÕES ACESSÓRIAS, INTEGRAÇÃO
+TOTAL COM O E-SOCIAL, SIM/TCE, SISTEMAS BANCÁRIOS, CONTROLE DE CONSIGNAÇÕES,
+PONTO ELETRÔNICO, EMISSÃO DE RELATÓRIOS GERENCIAIS E LEGAIS, MÓDULO DE
+BUSINESS INTELLIGENCE (BI), CONTROLE DE ACESSO POR PERFIL DE USUÁRIO,
+INTEGRAÇÃO VIA API COM OUTROS SISTEMAS CORPORATIVOS, BEM COMO MECANISMOS
+DE SEGURANÇA E BACKUP AUTOMÁTICO E MANUAL, VISANDO GARANTIR EFICIÊNCIA,
+CONFORMIDADE LEGAL, TRANSPARÊNCIA E APOIO À TOMADA DE DECISÃO
+ADMINISTRATIVA.
+O Agente de Contratação, iniciou a Sessão Pública em atendimento às disposições contidas
+no aviso de contratação, divulgando 
+as propostas recebidas.
+PROPOSTA(S) RECEBIDA(S)
+PROPOSTA(S) RECEBIDA(S)
+CNPJ/CPF
+CNPJ/CPF
+FORNECEDOR
+FORNECEDOR
+ME/EPP
+ME/EPP
+VALOR (R$)
+VALOR (R$)
+DATA/HORA
+DATA/HORA
+35.055.771/0001-
+60
+S & S INFORMATICA ASSESSORIA E
+CONSULTORIA MUNIC LTDA
+NÃO
+21.000,00
+27/01/2026
+11:47:15
+DEMAIS MENSAGENS - CHAT
+DEMAIS MENSAGENS - CHAT
+RESPONSÁVEL
+RESPONSÁVEL
+MENSAGEM
+MENSAGEM
+DATA/HORA
+DATA/HORA
+Agente
+PREZADOS PARTICIPANTES, estamos iniciando nosso certame referente a
+Dispensa Eletrônica nº. 003.2026DL-03. Gostaria de agradecer a todos pela
+participação.
+30/01/2026
+10:55:48
+S & S INFORMATICA
+ASSESSORIA E
+CONSULTORIA
+MUNIC LTDA
+bom dia
+30/01/2026
+10:57:14
+Assinado via IntGest Sign – ID: 427-493-2619 - Pág. 1/2 - Verificação: https://assinatura.intgest.com.br/4274932619/auth/
+
+Informamos que o processo de contratação direta foi concluído de acordo com a legislação
+vigente, cumprindo 
+rigorosamente os princípios da transparência, legalidade e isonomia.
+Todos os procedimentos foram executados 
+com rigor técnico e e>ciência administrativa,
+garantindo que cada etapa fosse conduzida de maneira adequada e 
+responsável.
+Agradecemos a todos os envolvidos pelo compromisso e pela colaboração, essenciais para o
+bom 
+andamento e a conclusão bem-sucedida deste processo.
+MEMBRO(S)
+MEMBRO(S)
+FUNÇÃO
+FUNÇÃO
+MEMBRO
+MEMBRO
+ASSINATURA
+ASSINATURA
+Agente de
+contratação
+Sandra Regina Barbosa Almeida
+Assinado via IntGest Sign – ID: 427-493-2619 - Pág. 2/2 - Verificação: https://assinatura.intgest.com.br/4274932619/auth/
+
+
+===== Documentos do termo de convocação [Outros Documentos] =====
+CONVOCAÇÃO
+Monsenhor Tabosa/CE, 02 de fevereiro de 2026  
+Ao
+Representante legal da  S & S INFORMATICA ASSESSORIA E CONSULTORIA
+MUNIC LTDA
+  Prezado(a) senhor(a),
+Fica convocado o representante legal da S & S INFORMATICA ASSESSORIA E
+CONSULTORIA MUNIC LTDA inscrito(a)  no CNPJ/MF  Nº 35.055.771/0001-60, para
+comparecer à sede do(a) Secretaria de Administração e Finanças, no prazo de 05
+(cinco)  dias  úteis,  contado  da  data  do  recebimento  dessa  comunicação,  para
+assinatura do contrato decorrente da licitação na modalidade Dispensa, na forma
+Eletrônico  nº  003.2026DL-03,  parte  integrante  do  Processo  Administrativo  nº
+00003.20251219/0001-64 , o que poderá ser realizada da seguinte forma: 
+a. Por meio da plataforma eletrônica que aconteceu o certamente, onde já
+consta o contrato para assinatura, devendo o mesmo ser assinado nos termos do §
+2º do art. 12 da Lei nº 14.133 de 2021, mediante certificado digital emitido em
+âmbito da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil); ou 
+b. Comparecendo à sede do(a) Secretaria de Administração e Finanças, no
+prazo estipulado.
+Cumpre-nos  informar  que  a  convocação  foi  remetida  por  por  meio  do(s)
+endereço(s)  eletrônico(s)  indicado(s)  pelo(a)  proponente  na  plataforma  de
+realização da contratação,  nos termos do art.  246 da Lei nº 13.105 de 16 de
+Março de 2015 -  (CPC), e que sua desatenção injustificada acarretará as sanções
+prevista em lei.
+Sendo o que de momento se nos apresenta, subscrevemo-nos com apreço.
+MARIA CÉLIA FRANCO DO NASCIMENTO MADEIRO
+RESPONSÁVEL
+Assinado via IntGest Sign – ID: 291-078-8746 - Pág. 1/1 - Verificação: https://assinatura.intgest.com.br/2910788746/auth/
+
+
+===== Documentos do contrato [Outros Documentos] =====
+CONTRATO Nº 202602020001
+DISPENSA ELETRÔNICA DE LICITAÇÃO Nº 003.2026DL-03
+PROCESSO ADMINISTRATIVO Nº  00003.20251219/0001-64
+TERMO  DE  CONTRATO  QUE FAZEM  ENTRE SI O(A)
+SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS E S & S
+INFORMATICA  ASSESSORIA  E  CONSULTORIA  MUNIC
+LTDA. 
+O(A) SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS, com sede no(a)  --, inscrito(a)
+no  CNPJ/MF  sob  o  07.693.989/0001-05,  neste  ato  representado(a)  pelo(a)  Sr(a)
+MARIA  CÉLIA  FRANCO  DO  NASCIMENTO  MADEIRO,  doravante  denominada
+CONTRATANTE, e o(a) S & S INFORMATICA ASSESSORIA E CONSULTORIA MUNIC
+LTDA, inscrito(a) no CNPJ/MF Nº 35.055.771/0001-60, sediado(a) no(a) Rua Doutor
+José Vítor, 108, Fátima, -Fortaleza / CE - CEP: 60.040-630, doravante designada
+CONTRATADA,  neste  ato  representada  pelo(a)  Sr.(a)  SAMOEL  MOREIRA  DE
+HOLANDA JUNIOR, inscrito no CPF nº CPF/MF Nº 377.900.133-00, tendo em vista o
+que  consta  no  Processo  nº  00003.20251219/0001-64  e  em  observância  às
+disposições da Lei nº 14.133 de 1 de abril de 2021, resolvem celebrar o presente
+Termo de Contrato, decorrente da Dispensa Eletrônica de Licitação nº 003.2026DL-
+03,  mediante as cláusulas e condições a seguir enunciadas.
+1. CLÁUSULA PRIMEIRA – OBJETO
+1.1. O objeto do presente Termo de Contrato é CONTRATAÇÃO DE SISTEMA
+INFORMATIZADO DE FOLHA DE PAGAMENTO, EM AMBIENTE WEB, DESTINADO À
+GESTÃO DE RECURSOS HUMANOS DO MUNICÍPIO, CONTEMPLANDO O CADASTRO E
+CONTROLE  FUNCIONAL  DE  SERVIDORES  E  PRESTADORES  DE  SERVIÇO,
+PROCESSAMENTO E CÁLCULO DA FOLHA DE PAGAMENTO, GERAÇÃO DE FOLHAS
+ESPECIAIS, ENCARGOS E OBRIGAÇÕES ACESSÓRIAS, INTEGRAÇÃO TOTAL COM O E-
+SOCIAL, SIM/TCE, SISTEMAS BANCÁRIOS, CONTROLE DE CONSIGNAÇÕES, PONTO
+ELETRÔNICO,  EMISSÃO  DE  RELATÓRIOS  GERENCIAIS  E  LEGAIS,  MÓDULO  DE
+BUSINESS  INTELLIGENCE  (BI),  CONTROLE  DE ACESSO  POR PERFIL  DE  USUÁRIO,
+INTEGRAÇÃO  VIA  API  COM  OUTROS  SISTEMAS  CORPORATIVOS,  BEM  COMO
+MECANISMOS  DE  SEGURANÇA  E  BACKUP  AUTOMÁTICO  E  MANUAL,  VISANDO
+GARANTIR  EFICIÊNCIA,  CONFORMIDADE  LEGAL,  TRANSPARÊNCIA  E  APOIO  À
+TOMADA DE DECISÃO ADMINISTRATIVA., conforme especificações e quantitativos
+estabelecidos no Termo de Referência, anexo do Aviso de Contratação Direta. 
+1.2. Este Termo de Contrato vincula-se ao Aviso de Dispensa Eletrônica de
+Licitação, identificado no preâmbulo e à proposta vencedora, independentemente
+de transcrição.
+1.3. Discriminação do objeto:
+SEQ DESCRIÇÃO MARCA UND QTD V. UNIT V. TOTAL
+1 SISTEMA DE FOLHA DE PAGAMENTO sistema Mês 12.0 1.750,00 21.000,00
+Assinado via IntGest Sign – ID: 297-356-4698 - Pág. 1/5 - Verificação: https://assinatura.intgest.com.br/2973564698/auth/
+
+* Oferecer integração de todas as etapas do e-Social, atendendo todas as obrigações acessórias e emissão de relatórios comparativos; * Permitir  a
+elaboração do arquivo mensal de servidores para o Sistema S.I.M do TCE; * Permitir cadastro dos servidores municipais com uso de imagens digitais,
+integrado com o sistema e-Social; * Permitir cálculo das folhas de pagamento: mensal, adiantamento de 13º e folha de 13º salário (parcela final); * Permitir
+cálculo de folhas especiais (abonos, diferenças individuais e por grupos de servidores); * Permitir o comparativo de folhas de pagamento de competências
+diferentes; * Permitir elaboração automática do abono FUNDEB (média anual e salário atual); * Permitir emissão de guias de pagamentos como GEFIP e
+RAIS; * Permitir a elaboração de relatórios especiais para controle da previdência municipal, acompanhamento do plano de cargos e carreiras ou ainda
+elaborados pelo próprio usuário; * Possuir módulo especial de controle do setor de pessoal (pedidos e atendimentos dos servidores); * Permitir integração
+com sistemas de controle de ponto digital, com leitura e lançamentos automáticos; * Permitir a geração de arquivos bancários digitais com informações
+financeiras para pagamento da folha, contemplando bancos públicos e privados; * Permitir a consignação com as redes bancárias e o controle do percentual
+permitido pelo município; * Oferecer módulo especial de acompanhamento do histórico funcional: férias, licenças, suspensões e eventos criados pelo
+usuário; * Oferecer recurso especial para registro de todas as alterações realizadas com o servidor: função, cargo, nível salarial, distrito, secretaria, setor,
+carga horária e outros; * Permitir o envio dos prestadores de serviço integrado ao e-Social; * Oferecer módulo de BI (Business Intelligence) que permita a
+exploração do banco de dados na elaboração de consultas dinâmicas, geração de relatórios, gráficos e exportação de dados para diversos formatos como
+CSV, Excel e outros; * Permitir integração ao sistema de recursos humanos por meio de API; * Permitir backup de forma manual ou automática; * Possuir
+módulo de segurança com controle de nível de acesso por usuário, com personalização individual ou por perfil de acesso.
+Valor total: 21.000,00
+2. CLÁUSULA SEGUNDA – VIGÊNCIA
+2.1. O prazo de vigência deste Termo de Contrato é aquele fixado no Termo
+de Referência, com início na data de 02 de fevereiro de 2026 e encerramento em
+02 de fevereiro de 2027, prorrogável na forma do art. 107 da Lei nº 14.133 de
+2021.
+3. CLÁUSULA TERCEIRA – PREÇO
+3.1. O valor do presente Termo de Contrato é de R$ 21.000,00 (vinte e um
+mil reais).
+3.2. No valor acima estão incluídas todas as despesas ordinárias diretas e
+indiretas  decorrentes  da  execução  contratual,  inclusive  tributos  e/ou  impostos,
+encargos sociais, trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa
+de administração, frete, seguro e outros necessários ao cumprimento integral do
+objeto da contratação.
+4. CLÁUSULA QUARTA – DOTAÇÃO ORÇAMENTÁRIA
+4.1.  As  despesas  decorrentes  desta  contratação  estão  programadas  em
+dotação  orçamentária  própria,  prevista  no  orçamento  do(a)  Secretaria  de
+Administração  e  Finanças,  na  classificação  abaixo:  0301.04.122.0401.2.004  -
+Manutencao da Secretaria Municipal de Administracao e Financas, R$ 21.000,00 no
+elemento  de  despesa  33904000:  Serviços  de  Tecnologia  da  Informação  e
+Comunicação  –  Pessoa  Jurídica,  Serviços  de  Tecnologia  da  Informação  e
+Comunicação – Pessoa Jurídica - SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO E
+COMUNICAÇÃO  –  
+,  SERVIÇOS  DE  TECNOLOGIA  DA  INFORMAÇÃO  E  COMUNICAÇÃO  –  
+5. CLÁUSULA QUINTA – PAGAMENTO
+5.1.  O  prazo  para  pagamento  e  demais  condições  a  ele  referentes
+encontram-se no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa
+Eletrônica nº  003.2026DL-03.
+6. CLÁUSULA SEXTA – REAJUSTE 
+Assinado via IntGest Sign – ID: 297-356-4698 - Pág. 2/5 - Verificação: https://assinatura.intgest.com.br/2973564698/auth/
+
+6.1. Os preços inicialmente contratados são fixos e irreajustáveis no prazo de
+um ano contado da data do orçamento estimado.
+6.2.  Após  o  interregno  de  um  ano,  e  independentemente  de  pedido  do
+contratado,  os  preços  iniciais  serão  reajustados,  mediante  a  aplicação,  pelo
+contratante,  do  índice  do  IGPM,  exclusivamente para  as  obrigações  iniciadas  e
+concluídas após a ocorrência da anualidade.
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano
+será contado a partir dos efeitos financeiros do último reajuste.
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o
+contratante  pagará  ao contratado  a  importância  calculada  pela última  variação
+conhecida, liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s)
+índice(s) definitivo(s). 
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão),
+obrigatoriamente, o(s) definitivo(s).
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser
+extinto(s)  ou  de  qualquer  forma  não  possa(m)  mais  ser  utilizado(s),  será(ão)
+adotado(s), em substituição, o(s) que vier(em) a ser determinado(s) pela legislação
+então em vigor.
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes
+elegerão novo índice oficial, para reajustamento do preço do valor remanescente,
+por meio de termo aditivo. 
+6.8. O reajuste será realizado por apostilamento.
+7. CLÁUSULA SÉTIMA – GARANTIA DE EXECUÇÃO
+7.1.  Não  haverá  exigência  de  garantia  de  execução  para  a  presente
+contratação.
+8. CLÁUSULA OITAVA - ENTREGA E RECEBIMENTO DO OBJETO
+8.1. As condições de entrega e recebimento do objeto são aquelas previstas
+no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica nº
+003.2026DL-03.
+9. CLAÚSULA NONA - FISCALIZAÇÃO
+9.1.  A  fiscalização  da  execução  do  objeto  será  efetuada  por
+Comissão/Representante designado pela CONTRATANTE, na forma estabelecida no
+Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica de
+Licitação nº  003.2026DL-03.
+10.  CLÁUSULA  DÉCIMA  –  OBRIGAÇÕES  DA  CONTRATANTE  E  DA
+CONTRATADA
+10.1.  As  obrigações  da  CONTRATANTE  e  da  CONTRATADA  são  aquelas
+previstas no Termo de Referência/Projeto Básico, Anexo I do aviso de Contratação
+Direta nº  003.2026DL-03.
+11. CLÁUSULA DÉCIMA PRIMEIRA – SANÇÕES ADMINISTRATIVAS
+Assinado via IntGest Sign – ID: 297-356-4698 - Pág. 3/5 - Verificação: https://assinatura.intgest.com.br/2973564698/auth/
+
+11.1. As sanções referentes à execução do contrato são aquelas previstas no
+Termo de Referência/Projeto Básico, Anexo I do aviso de Contratação Direta nº
+003.2026DL-03.
+12. CLÁUSULA DÉCIMA SEGUNDA – EXTINÇÃO
+12.1. O presente Termo de Contrato poderá ser extinto nos termos dos arts.
+106 e 137, combinado com o art. 138 e 139 da Lei nº 14.133/2021.
+12.2.  Os  casos  de  rescisão  contratual  serão  formalmente  motivados,
+assegurando-se à CONTRATADA o direito à prévia e ampla defesa.
+12.3.  A  CONTRATADA  reconhece  os  direitos  da  CONTRATANTE  nos  casos
+previstas no art. 104 da Lei 14.133, de 2021.
+12.4.  O  termo  de  rescisão  será  precedido  de  Relatório  indicativo  dos
+seguintes aspectos, conforme o caso:
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente
+cumpridos;
+12.4.2. Relação dos pagamentos já efetuados e ainda devidos;
+12.4.3. Indenizações e multas.
+13. CLÁUSULA DÉCIMA TERCEIRA – VEDAÇÕES
+13.1.  É  vedado  à  CONTRATADA  interromper  o  fornecimento  dos
+bens/produtos sob alegação de inadimplemento por parte da CONTRATANTE, salvo
+nos casos previstos em lei.
+14. CLÁUSULA DÉCIMA QUARTA – ALTERAÇÕES
+14.1. Eventuais alterações contratuais reger-se-ão pela disciplina do art. 124
+da Lei nº 14.133, de 2021.
+14.2.  A  CONTRATADA  é  obrigada  a  aceitar,  nas  mesmas  condições
+contratuais, os acréscimos ou supressões que se fizerem necessários, até o limite
+de 25% (vinte e cinco por cento) do valor inicial atualizado do contrato, nos termos
+do art. 125 da Lei nº 14.133, de 2021.
+14.3.  As  supressões  resultantes  de  acordo  celebrado  entre  as  partes
+contratantes poderão exceder o limite de 25% (vinte e cinco por cento) do valor
+inicial atualizado do contrato, respeitado o art. 129 da Lei nº 14.133, de 2021..
+15. CLÁUSULA DÉCIMA QUINTA - DOS CASOS OMISSOS.
+15.1.  Os  casos  omissos  serão  decididos  pela  CONTRATANTE,  segundo  as
+disposições  contidas  na  Lei  nº  14.133,  de  2021  e  demais  normas  federais  de
+licitações e contratos administrativos e normas e princípios gerais dos contratos.
+16. CLÁUSULA DÉCIMA SEXTA – PUBLICAÇÃO
+16.1.  Incumbirá  à  CONTRATANTE  providenciar  a  publicação  deste
+instrumento,  por  extrato,  na  Imprensa  Oficial,  no  sitio  eletrônico  e  no  Portal
+Nacional  de Contratações  Públicas  (PNCP),  no prazo  previsto  no  art.  94  Lei  nº
+14.133, de 2021.
+17. CLÁUSULA DÉCIMA SÉTIMA – FORO
+Assinado via IntGest Sign – ID: 297-356-4698 - Pág. 4/5 - Verificação: https://assinatura.intgest.com.br/2973564698/auth/
+
+17.1. É eleito o Foro da Comarca de Monsenhor Tabosa para dirimir os litígios
+que  decorrerem  da  execução  deste  Termo  de  Contrato  que  não  possam  ser
+compostos pela conciliação, conforme art. 151,  da Lei nº 14.133/2021.
+Para firmeza e validade do pactuado, o presente Termo de Contrato foi lavrado em
+duas (duas) vias de igual teor, que, depois de lido e achado em ordem, vai assinado
+pelos contraentes. 
+MONSENHOR TABOSA/CE, 02 de fevereiro de 2026.
+SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS
+CNPJ/MF Nº 07.693.989/0001-05
+MARIA CÉLIA FRANCO DO NASCIMENTO MADEIRO
+Responsável legal da CONTRATANTE
+S & S INFORMATICA ASSESSORIA E CONSULTORIA MUNIC LTDA
+CNPJ/MF Nº 35.055.771/0001-60
+SAMOEL MOREIRA DE HOLANDA JUNIOR
+Responsável legal da CONTRATADA
+TESTEMUNHAS:
+1  _______________________________________ 
+2  _______________________________________
+Assinado via IntGest Sign – ID: 297-356-4698 - Pág. 5/5 - Verificação: https://assinatura.intgest.com.br/2973564698/auth/

@@ -1,0 +1,2794 @@
+
+
+===== Aviso de Contratação Direta [Aviso de Contratação Direta] =====
+AVISO DE DISPENSA ELETRÔNICA Nº 2026.02.05.02
+PROCESSO ADMINISTRATIVO Nº 00006.20260119/0001-20
+A(O) Fundo Municipal de Saúde, por intermédio do seu Agente de Contratação,
+torna público para conhecimento dos interessados que na data, horário e local
+indicados  fará  realizar  Dispensa  de  Licitação  sem  disputa,  com  critério  de
+julgamento pelo Menor Preço, Item, na hipótese do Art.  Art. 75, inciso II, nos termos
+da Lei nº 14.133, de 1º de abril de 2021, Lei Complementar nº 123, de 2006 e
+demais exigências previstas neste aviso de dispensa eletrônica e seus Anexos.
+DADOS DA SESSÃO PÚBLICA
+Data da sessão de julgamento das propostas: 
+10 de fevereiro de 2026 
+Link: 
+http://precodereferencia.m2atecnologia.com.br/usuario/login/certame/9a862b61-
+d85a-40a5-806d-eeded821f182/ 
+Horário de julgamento das propostas: 
+08:00 Hs 
+1. OBJETO DA CONTRATAÇÃO DIRETA
+1.1. O objeto da presente dispensa é a escolha da proposta mais vantajosa
+para a contratação por dispensa de licitação, conforme condições, quantidades e
+exigências estabelecidas neste Aviso de Contratação Direta e seus anexos.
+1.2. A contratação será dividida em Item, conforme tabela constante abaixo.
+ITEM DESCRIÇÃO QTD UND
+1 LICENÇA DE SOFTWARE DE GESTÃO PARA O HOSPITAL LUIZ ROBERTO PESSOA AIRES 12.0 Mês
+ Fornecimento licença de software de gestão em saúde para a unidade, abrangendo o fornecimento continuado da solução com
+disponibilização da plataforma online, manutenção, treinamento e suporte conforme especiNcações do termo de referência
+2  SOLUÇÃO DE SOFTWARE PARA REGULAÇÃO MUNICIPAL 12.0 Mês
+Fornecimento de licença de software de gestão de regulação para marcação de consultas, exames e procedimentos, abrangendo as
+necessidades de informatização da Central de Regulação, incluindo a implementação de rotinas de segurança de acesso e backup de
+dados, fornecimento de nuvem, conNguração e fornecimento de servidor, treinamento e suporte, conforme especificações do termo
+de referência.
+1.2.1.  Havendo  mais  de  um  Item  faculta-se  ao  fornecedor  a
+participação em quantos forem de seu interesse. 
+1.3.  O  critério  de  julgamento  adotado  será  o  Menor  Preço  por  Item,
+observadas as exigências contidas neste Aviso de Contratação Direta e seus Anexos
+quanto às especificações do objeto.
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+2. PARTICIPAÇÃO NA CONTRATAÇÃO DIRETA
+2.1. A participação na presente dispensa eletrônica se dará mediante Sistema
+de  Dispensa  Eletrônica,  disponível  no  endereço  eletrônico
+https://compras.m2atecnologia.com.br/.
+2.1.1. Os fornecedores deverão atender aos procedimentos previstos
+para  cadastro  no  link  https://compras.m2atecnologia.com.br/,  para  acesso  ao
+sistema e operacionalização.
+2.1.2. O fornecedor é o responsável por qualquer transação efetuada
+diretamente  ou por  seu representante no  Sistema  de  Dispensa  Eletrônica,  não
+cabendo ao provedor do Sistema ou ao órgão entidade promotor do procedimento a
+responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda
+que por terceiros não autorizados.
+2.2. Não poderão participar desta dispensa os fornecedores:
+2.2.1.  que  não  atendam  às  condições  deste  Aviso  de  Contratação
+Direta e seu(s) anexo(s);
+2.2.2. estrangeiros que não tenham representação legal no Brasil com
+poderes  expressos  para  receber  citação  e  responder  administrativa  ou
+judicialmente;
+2.2.3. que se enquadrem nas seguintes vedações:
+a)  autor  do  anteprojeto,  do  projeto  básico  ou  do  projeto
+executivo,  pessoa  física  ou  jurídica,  quando  a  contratação  versar  sobre  obra,
+serviços ou fornecimento de bens a ele relacionados;
+b) empresa, isoladamente ou em consórcio,  responsável pela
+elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor
+do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5%
+(cinco  por  cento)  do  capital  com  direito  a  voto,  responsável  técnico  ou
+subcontratado, quando a contratação versar sobre obra, serviços ou fornecimento
+de bens a ela necessários;
+c)  pessoa  física  ou  jurídica  que  se  encontre,  ao  tempo  da
+contratação, impossibilitada de contratar em decorrência de sanção que lhe foi
+imposta;
+d) aquele que mantenha vínculo de natureza técnica, comercial,
+econômica,  financeira,  trabalhista  ou  civil  com  dirigente  do  órgão  ou  entidade
+contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou
+parente em linha reta, colateral ou por afinidade, até o terceiro grau;
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+e) empresas controladoras, controladas ou coligadas, nos termos
+da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si;
+f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à
+divulgação do aviso, tenha sido condenada judicialmente, com trânsito em julgado,
+por exploração de trabalho infantil, por submissão de trabalhadores a condições
+análogas às de escravo ou por contratação de adolescentes nos casos vedados pela
+legislação trabalhista;
+2.2.3.1. Equiparam-se aos autores do projeto as empresas integrantes do
+mesmo grupo econômico;
+2.2.3.2. aplica-se o disposto na alínea “c” também ao fornecedor
+que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a
+efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou
+coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta
+da personalidade jurídica do fornecedor;
+2.2.4. organizações da Sociedade Civil de Interesse Público - OSCIP,
+atuando nessa condição (Acórdão nº 746/2014-TCU-Plenário);
+2.3. Será permitida a participação de cooperativas, desde que apresentem
+demonstrativo  de atuação  em regime cooperado,  com  repartição  de receitas  e
+despesas entre os cooperados e atendam ao art. 16 da Lei nº 14.133/21 e desde
+que pela natureza do serviço ou pelo modo como  é usualmente executado  no
+mercado em geral, não necessite de subordinação  jurídica entre o obreiro e o
+contratado, bem como de pessoalidade e habitualidade.
+2.3.1.  Em  sendo  permitida  a  participação  de  cooperativas,  serão
+estendidas a elas os benefícios previstos para as microempresas e empresas de
+pequeno porte quando elas atenderem ao disposto no art. 34 da Lei nº 11.488, de
+15 de junho de 2007.
+ 
+               
+3. INGRESSO NA CONTRATAÇÃO DIRETA E CADASTRAMENTO DA PROPOSTA
+INICIAL
+3.1.  O  ingresso  do  fornecedor  na  contratação  direta  se  dará  com  o
+cadastramento de sua proposta inicial, na forma deste item.
+3.2. O fornecedor interessado, após a divulgação do aviso de contratação
+direta, encaminhará, exclusivamente por meio do Sistema de Dispensa Eletrônica, a
+proposta com a descrição do objeto ofertado, a marca do produto, quando for o
+caso,  e o  preço,  até a data e o horário estabelecidos para abertura do
+procedimento.
+3.2.1.  A  proposta  também  deverá  conter  declaração  de  que
+compreende a integralidade dos custos para atendimento dos direitos trabalhistas
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais,
+nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes na data de entrega das propostas.
+3.3.  Todas  as  especificações  do  objeto  contidas  na  proposta,  em
+especial o preço, vinculam a Contratada.
+3.4.  Nos  valores  propostos  estarão  inclusos  todos  os  custos
+operacionais,  encargos  previdenciários,  trabalhistas,  tributários,  comerciais  e
+quaisquer outros que incidam direta ou indiretamente na prestação dos serviços;
+3.4.1.  Os  preços  ofertados  na  proposta  inicial,  serão  de  exclusiva
+responsabilidade do fornecedor, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+3.5. Se o regime tributário da empresa implicar o recolhimento de tributos
+em percentuais variáveis, a cotação adequada será a que corresponde à média dos
+efetivos recolhimentos da empresa nos últimos doze meses. 
+3.6. Independentemente do percentual de tributo inserido na planilha, no
+pagamento  serão  retidos  na  fonte  os  percentuais  estabelecidos  na  legislação
+vigente.
+3.7. A apresentação das propostas implica obrigatoriedade do cumprimento
+das disposições nelas contidas, em conformidade com o que dispõe o Termo de
+Referência,  Projeto  Básico  ou  Projeto  Executivo,  assumindo  o  proponente  o
+compromisso de executar  os serviços nos seus termos, bem como de fornecer os
+materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e
+qualidades  adequadas  à  perfeita  execução  contratual,  promovendo,  quando
+requerido, sua substituição.
+3.8. Uma vez enviada a proposta no sistema, os fornecedores poderão retirá-
+la,  substituí-la  ou  modificá-la,  até  a  data  e  o  horário  estabelecidos  para
+abertura do procedimento.
+3.9. No cadastramento da proposta inicial, o fornecedor deverá, também,
+assinalar “sim” ou “não” em campo próprio do sistema eletrônico, às seguintes
+declarações: 
+3.9.1.  que  inexistem  fatos  impeditivos  para  sua  habilitação  no
+certame, ciente da obrigatoriedade de declarar ocorrências posteriores;
+3.9.2.  que  cumpre  os  requisitos  estabelecidos  no  artigo  3°  da  Lei
+Complementar nº 123, de 2006, estando apto a usufruir do tratamento favorecido
+estabelecido em seus arts. 42 a 49;
+3.9.3. que está ciente e concorda com as condições contidas no Aviso
+de Contratação Direta e seus anexos;
+3.9.4.  que  assume  a  responsabilidade  pelas  transações  que  forem
+efetuadas no sistema, assumindo como firmes e verdadeiras;
+3.9.5. que cumpre as exigências de reserva de cargos para pessoa
+com deficiência e para reabilitado da Previdência Social, de que trata o art. 93 da
+Lei nº 8.213/91.
+3.9.6.  que  não  emprega  menor  de  18  anos  em  trabalho  noturno,
+perigoso ou insalubre e não emprega menor de 16 anos, salvo menor, a partir de 14
+anos, na condição de aprendiz, nos termos do artigo 7°, XXXIII, da Constituição.
+           
+4. JULGAMENTO DAS PROPOSTAS DE PREÇO
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+4.1. Na data e hor ário indicado para abertura e julgamento da contratação
+direta,  será verificada a conformidade da proposta classificada em primeiro lugar
+quanto  à  adequação  do  objeto  e  à  compatibilidade  do  preço  em  relação  ao
+estipulado para a contratação.
+4.2. No caso de o preço da proposta vencedora estar acima do estimado pela
+Administração, poderá haver a negociação de condições mais vantajosas.
+4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que
+tenha apresentado  o melhor preço, para que seja obtida melhor proposta  com
+preço compatível ao estimado pela Administração.
+4.2.2.  A  negociação  poderá  ser  feita  com  os  demais  fornecedores
+classificados,  respeitada a ordem de classificação,  quando o primeiro colocado,
+mesmo  após  a  negociação,  for  desclassificado  em  razão  de  sua  proposta
+permanecer acima do preço máximo definido para a contratação.
+4.2.3. Em qualquer  caso,  concluída  a  negociação,  o resultado  será
+registrado na ata do procedimento da contratação direta.
+4.3. Estando o preço compatível, será solicitado, se necessário, documentos
+complementares. 
+4.4. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a
+contar da data de sua apresentação.
+4.5. Será desclassificada a proposta vencedora que: 
+4.5.1. contiver vícios insanáveis;
+4.5.2. não obedecer às especificações técnicas pormenorizadas neste
+aviso ou em seus anexos;
+4.5.3.  apresentar  preços  inexequíveis  ou  permanecerem  acima  do
+preço máximo definido para a contratação;
+4.5.4. não tiverem sua exequibilidade demonstrada, quando exigido
+pela Administração;
+4.5.5. apresentar desconformidade com quaisquer outras exigências
+deste aviso ou seus anexos, desde que insanável.
+4.6. Quando o fornecedor não conseguir comprovar que possui ou possuirá
+recursos  suficientes  para  executar  a  contento  o  objeto,  será  considerada
+inexequível a proposta de preços que:
+4.6.1.  for  insuficiente  para  a  cobertura  dos  custos  da  contratação,
+apresente  preços  global  ou  unitários  simbólicos,  irrisórios  ou  de  valor  zero,
+incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos
+respectivos  encargos,  ainda  que  o  ato  convocatório  da  dispensa  não  tenha
+estabelecido limites mínimos, exceto quando se referirem a materiais e instalações
+de propriedade do próprio fornecedor, para os quais ele renuncie a parcela ou à
+totalidade da remuneração;
+4.6.2. apresentar um ou mais valores da planilha de custo que sejam
+inferiores àqueles fixados em instrumentos de caráter normativo obrigatório, tais
+como leis, medidas provisórias e convenções coletivas de trabalho vigentes.
+4.7. Se houver indícios de inexequibilidade da proposta de preço, ou em caso
+da  necessidade  de  esclarecimentos  complementares,  poderão  ser  efetuadas
+diligências, para que a empresa comprove a exequibilidade da proposta. 
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+4.8.  Erros  no  preenchimento  da  planilha  não  constituem  motivo  para  a
+desclassificação da proposta. A planilha poderá ser ajustada pelo fornecedor, no
+prazo indicado pelo sistema, desde que não haja majoração do preço.
+4.8.1. O ajuste de que trata este dispositivo se limita a sanar erros ou
+falhas que não alterem a substância das propostas;
+4.8.2.  Considera-se  erro  no  preenchimento  da  planilha  passível  de
+correção a indicação de recolhimento de impostos e contribuições na forma do
+Simples Nacional, quando não cabível esse regime.
+4.9.  Para  fins  de  análise  da  proposta  quanto  ao  cumprimento  das
+especificações  do  objeto,  poderá  ser  colhida  a  manifestação  escrita  do  setor
+requisitante do serviço ou da área especializada no objeto.
+4.10.  Se  a  proposta  vencedora  for  desclassificado,  será  examinada  a
+proposta subsequente, e, assim sucessivamente, na ordem de classificação.
+4.11.  Havendo  necessidade,  a  sessão  será  suspensa,  informando-se  no
+“chat” a nova data e horário para a sua continuidade.
+4.12. Encerrada a análise quanto à aceitação da proposta, se iniciará a fase
+de habilitação, observado o disposto neste Aviso de Contratação Direta.
+5. HABILITAÇÃO
+5.1.  Os  Os  licitantes  deverão  encaminhar,  nos  termos  deste  Aviso  de
+Contratação Direta, a documentação relacionada nos itens a seguir, para fins de
+habilitação:
+5.1.1. Habilitação Jurídica
+a)  no  caso  de  empresário  individual,  inscrição  no  Registro
+Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva sede;
+b)  Em  se  tratando  de  Microempreendedor  Individual  –  MEI:
+Certificado da Condição de Microempreendedor Individual - CCMEI, cuja aceitação
+ficará  condicionada  à  verificação  da  autenticidade  no  sítio
+www.portaldoempreendedor.gov.br;
+c) No caso de sociedade empresária ou empresa individual de
+responsabilidade limitada - EIRELI: ato constitutivo, estatuto ou contrato social em
+vigor,  devidamente  registrado  na  Junta  Comercial  da  respectiva  sede,
+acompanhado de documento comprobatório de seus administradores;
+d) inscrição  no Registro Público de Empresas  Mercantis  onde
+opera, com  averbação  no Registro  onde tem sede a matriz,  no caso  de ser o
+participante sucursal, filial ou agência;
+e) No caso de sociedade simples: inscrição do ato constitutivo no
+Registro Civil das Pessoas Jurídicas do local de sua sede, acompanhada de prova da
+indicação dos seus administradores;
+f)  decreto  de  autorização,  em  se  tratando  de  sociedade
+empresária estrangeira em funcionamento no País;
+g) Os documentos acima deverão estar acompanhados de todas
+as alterações ou da consolidação respectiva.
+5.1.2. Regularidade fiscal, social e trabalhista
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+a) prova de inscrição no Cadastro Nacional de Pessoas Jurídicas
+ou no Cadastro de Pessoas Físicas, conforme o caso;
+b)  prova  de  regularidade  fiscal  perante  a  Fazenda  Nacional,
+mediante apresentação  de certidão expedida conjuntamente pela Secretaria  da
+Receita  Federal  do  Brasil  (RFB)  e pela  Procuradoria-Geral  da  Fazenda  Nacional
+(PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União
+(DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social, nos
+termos da Portaria Conjunta nº 1.751, de 02/10/2014, do Secretário da Receita
+Federal do Brasil e da Procuradora-Geral da Fazenda Nacional;
+c) prova de regularidade com o Fundo de Garantia do Tempo de
+Serviço (FGTS);
+d)  prova  de  inexistência  de  débitos  inadimplidos  perante  a
+Justiça do Trabalho, mediante a apresentação de certidão negativa ou positiva com
+efeito de negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho,
+aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+e) prova de inscrição no cadastro de contribuintes estadual e/ou
+municipal, relativo ao domicílio ou sede do fornecedor, pertinente ao seu ramo de
+atividade e compatível com o objeto contratual; 
+f) prova de regularidade com a Fazenda Estadual e/ou Municipal
+do domicílio ou sede do fornecedor, relativa à atividade em cujo exercício contrata
+ou concorre; 
+g)  caso  o  fornecedor  seja  considerado  isento  dos  tributos
+estaduais ou municipais relacionados ao objeto contratual, deverá comprovar tal
+condição mediante a apresentação de declaração da Fazenda respectiva do seu
+domicílio ou sede, ou outra equivalente, na forma da lei;
+5.1.3. Qualificação Econômico-Financeira
+a) certidão negativa de falência expedida pelo distribuidor da
+sede do fornecedor.
+5.1.4. Qualificação Técnica
+a)  Comprovação  de  aptidão  compatível  em  características,
+quantidades e prazos com o objeto desta contratação, ou com o item pertinente,
+por meio da apresentação de atestados fornecidos por pessoas jurídicas de direito
+público ou privado. 
+a.1.  Os  atestados  deverão  referir-se  aos  bens/serviços
+fornecidos  no  âmbito  de  sua  atividade  econômica  principal  ou  secundária
+especificadas no contrato social vigente; 
+a.2.  O  fornecedor  disponibilizará  todas  as  informações
+necessárias à comprovação da legitimidade dos atestados, apresentando quando
+solicitado pela administração, dentre outros documentos, cópia do contrato que deu
+suporte  à  contratação,  endereço  atual  da  contratante  e  local  em  que  foram
+fornecidos os bens.
+b) Em relação às fornecedoras cooperativas será, ainda, exigida
+a seguinte documentação complementar:
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+b.1. A relação dos cooperados que atendem aos requisitos
+técnicos  exigidos  para  a  contratação  e  que  executarão  o  contrato,  com  as
+respectivas  atas  de  inscrição  e  a  comprovação  de  que  estão  domiciliados  na
+localidade da sede da cooperativa, respeitado o disposto nos arts. 4º, inciso XI, 21,
+inciso I e 42, §§2º a 6º da Lei n. 5.764 de 1971;
+b.2.  A  declaração  de  regularidade  de  situação  do
+contribuinte individual – DRSCI, para cada um dos cooperados indicados;
+b.3.  A  comprovação  do  capital  social  proporcional  ao
+número de cooperados necessários à prestação do serviço; 
+b.4. O registro previsto na Lei n. 5.764/71, art. 107;
+b.5. A comprovação de integração das respectivas quotas-
+partes por parte dos cooperados que executarão o contrato; e
+b.6.  Os  seguintes  documentos  para  a  comprovação  da
+regularidade jurídica da cooperativa: a) ata de fundação; b) estatuto social com a
+ata  da  assembleia  que  o  aprovou;  c)  regimento  dos  fundos  instituídos  pelos
+cooperados, com a ata da assembleia; d) editais de convocação das três últimas
+assembleias gerais extraordinárias; e) três registros de presença dos cooperados
+que executarão o contrato em assembleias gerais ou nas reuniões seccionais; e f)
+ata da sessão que os cooperados autorizaram a cooperativa a contratar o objeto da
+dispensa;
+b.7. A última auditoria contábil-financeira da cooperativa,
+conforme dispõe o art. 112 da Lei n. 5.764/71 ou uma declaração, sob as penas da
+lei, de que tal auditoria não foi exigida pelo órgão fiscalizador.
+5.2. Como condição prévia ao exame da documentação de habilitação do
+fornecedor detentor da proposta classificada em primeiro lugar, será verificado o
+eventual descumprimento das condições de participação, especialmente quanto à
+existência  de  sanção  que  impeça  a  participação  no  certame  ou  a  futura
+contratação, mediante a consulta aos seguintes cadastros: 
+a)  Registro  Cadastral  de  Fornecedores  do(a)   Fundo  Municipal  de
+Saúde; 
+b)  Cadastro  Nacional  de  Empresas  Inidôneas  e  Suspensas  -  CEIS,
+mantido  pela  Controladoria-Geral  da  União
+(www.portaldatransparencia.gov.br/ceis); (Acórdão n° 1.793/2011 – Plenário);
+c) Cadastro Nacional de Condenações Cíveis por Atos de Improbidade
+Administrativa,  mantido  pelo  Conselho  Nacional  de  Justiça
+(www.cnj.jus.br/improbidade_adm/consultar_requerido.php).  (Acórdão  n°
+1.793/2011 – Plenário);
+d) Lista de Inidôneos mantida pelo Tribunal de Contas da União - TCU. 
+5.2.1. Para a consulta de fornecedores pessoa jurídica poderá haver a
+substituição  das  consultas  das  alíneas  “b”,  “c”  e  “d”  acima  pela  Consulta
+Consolidada de Pessoa Jurídica do TCU (https://certidoesapf.apps.tcu.gov.br/); 
+5.2.2. A consulta aos cadastros será realizada em nome da empresa
+fornecedora e também de seu sócio majoritário, por força do artigo 12 da Lei n°
+8.429, de 1992, que prevê, dentre as sanções impostas ao responsável pela prática
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+de ato de improbidade administrativa, a proibição de contratar com o Poder Público,
+inclusive por intermédio de pessoa jurídica da qual seja sócio majoritário.
+5.2.2.1. Caso conste na Consulta de Situação do Fornecedor a
+existência de Ocorrências Impeditivas Indiretas, o gestor diligenciará para verificar
+se houve fraude por parte das empresas apontadas no Relatório de Ocorrências
+Impeditivas Indiretas.
+5.2.2.1.1. A tentativa de burla será verificada por meio
+dos vínculos societários, linhas de fornecimento similares, dentre outros;
+5.2.2.1.2. O fornecedor será convocado para manifestação
+previamente à sua desclassificação.
+5.2.3. Constatada a existência de sanção, o fornecedor será reputado
+inabilitado, por falta de condição de participação.
+5.3.  Caso  atendidas  as  condições  de  participação,  a  habilitação  dos
+fornecedores  será  verificada  por  meio  do  Cadastro  de  Fornecedores,  nos
+documentos por ele abrangidos.
+5.3.1. É dever do fornecedor atualizar previamente as comprovações
+constantes do Cadastro de Fornecedores para que estejam vigentes na data da
+abertura  da  sessão  pública,  ou  encaminhar,  quando  solicitado,  a  respectiva
+documentação atualizada.
+5.3.2. O descumprimento do subitem acima implicará a inabilitação do
+fornecedor,  exceto  se  a  consulta  aos  sítios  eletrônicos  oficiais  emissores  de
+certidões lograr êxito em encontrar a(s) certidão(ões) válida(s).
+5.4.  Havendo  a  necessidade  de  envio  de  documentos  de  habilitação
+complementares,  necessários  à  confirmação  daqueles  exigidos  neste  Aviso  de
+Contratação Direta e já apresentados, o fornecedor será convocado a encaminhá-
+los, em formato digital, após solicitação da Administração, sob pena de inabilitação.
+5.5. Somente haverá a necessidade de comprovação do preenchimento de
+requisitos mediante apresentação  dos documentos originais não-digitais quando
+houver dúvida em relação à integridade do documento digital.
+5.6.  O  fornecedor  enquadrado  como  microempreendedor  individual  que
+pretenda  auferir  os  benefícios  do  tratamento  diferenciado  previstos  na  Lei
+Complementar n. 123, de 2006, estará dispensado (a) da prova de inscrição nos
+cadastros de contribuintes estadual e municipal.
+5.7.  Havendo  necessidade  de  analisar  minuciosamente  os  documentos
+exigidos, a sessão será suspensa, sendo informada a nova data e horário para a sua
+continuidade.
+5.8. Será inabilitado o fornecedor que não comprovar sua habilitação, seja
+por  não  apresentar  quaisquer  dos  documentos  exigidos,  ou  apresentá-los  em
+desacordo com o estabelecido neste Aviso de Contratação Direta.
+5.8.1. Na hipótese de o fornecedor não atender às exigências para a
+habilitação,  o  órgão  ou  entidade  examinará  a  proposta  subsequente  e  assim
+sucessivamente, na ordem de classificação, até a apuração de uma proposta que
+atenda às especificações do objeto e as condições de habilitação.
+5.9. Constatado o atendimento às exigências de habilitação, o fornecedor
+será habilitado.
+6. CONTRATAÇÃO
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+6.1. Após a homologação e adjudicação, caso se conclua pela contratação,
+será firmado Termo de Contrato ou emitido instrumento equivalente.
+6.2.O adjudicatário terá o prazo de 05 (cinco) dias úteis , contados a
+partir da data de sua convocação, para assinar o Termo de Contrato ou aceitar
+instrumento  equivalente,  conforme  o  caso  (Nota  de  Empenho/Carta
+Contrato/Autorização), sob pena de decair do direito à contratação, sem prejuízo
+das sanções previstas neste Aviso de Contratação Direta. 
+6.2.1.  Alternativamente  à  convocação  para  comparecer  perante  o
+órgão ou entidade para a assinatura do Termo de Contrato, a Administração poderá
+encaminhá-lo  para  assinatura,  mediante  correspondência  postal  com  aviso  de
+recebimento (AR) ou meio eletrônico, para que seja assinado e devolvido no prazo
+de 03 (três) dias, a contar da data de seu recebimento. 
+6.2.2. O prazo previsto para assinatura do contrato ou aceitação da
+nota de empenho ou instrumento equivalente poderá ser prorrogado 1 (uma) vez,
+por  igual  período,  por  solicitação  justificada  do  adjudicatário  e  aceita  pela
+Administração.
+6.3. O prazo de vigência da contratação prorrogável conforme previsão nos
+anexos a este Aviso de Contratação Direta. 
+6.4. Na assinatura do contrato ou do instrumento equivalente será exigida a
+comprovação das condições de habilitação e contratação consignadas neste aviso,
+que deverão ser mantidas pelo fornecedor durante a vigência do contrato.
+7. SANÇÕES
+7.1. Comete infração administrativa o fornecedor que cometer quaisquer das
+infrações previstas no art. 155 da Lei nº 14.133, de 2021, quais sejam: 
+7.1.1. dar causa à inexecução parcial do contrato;
+7.1.2. dar causa à inexecução parcial do contrato que cause grave
+dano à Administração,  ao funcionamento dos serviços  públicos  ou ao interesse
+coletivo;
+7.1.3. dar causa à inexecução total do contrato;
+7.1.4. deixar de entregar a documentação exigida para o certame;
+7.1.5.  não  manter  a  proposta,  salvo  em  decorrência  de  fato
+superveniente devidamente justificado;
+7.1.6. não celebrar o contrato ou não entregar a documentação exigida
+para  a  contratação,  quando  convocado  dentro  do  prazo  de  validade  de  sua
+proposta;
+7.1.7. ensejar o retardamento da execução ou da entrega do objeto da
+licitação sem motivo justificado;
+7.1.8. apresentar declaração ou documentação falsa exigida para o
+certame ou prestar declaração falsa durante a dispensa eletrônica ou a execução
+do contrato;
+7.1.9.  fraudar  a  dispensa  eletrônica  ou  praticar  ato  fraudulento  na
+execução do contrato;
+7.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza;
+7.1.10.1. Considera-se comportamento inidôneo, entre outros, a
+declaração falsa quanto às condições de participação, quanto ao enquadramento
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+como  ME/EPP  ou  o  conluio  entre  os  fornecedores,  em  qualquer  momento  da
+contratação direta
+.
+7.1.11. praticar atos ilícitos com vistas a frustrar os objetivos deste
+certame;
+7.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de
+agosto de 2013.
+7.2. O fornecedor  que cometer  qualquer das  infrações  discriminadas  nos
+subitens anteriores ficará sujeito, sem prejuízo da responsabilidade civil e criminal,
+às seguintes sanções:
+a)  Advertência  pela  falta  do  subitem  7.1.1  deste  Aviso  de
+Contratação Direta, quando não se justificar a imposição de penalidade mais grave;
+b) Multa de 10% (dez por cento) sobre o valor estimado do(s)
+item(s) prejudicado(s) pela conduta do fornecedor, por qualquer das infrações dos
+subitens 7.1.1 a 7.1.12;.
+c)  Impedimento  de  licitar  e  contratar  no  âmbito  da
+Administração  Pública  direta e indireta do ente federativo que tiver aplicado  a
+sanção, pelo prazo máximo de 3 (três) anos, nos casos dos subitens 7.1.2 a 7.1.7
+deste  Aviso  de  Contratação  Direta,  quando  não  se  justificar  a  imposição  de
+penalidade mais grave;
+d)  Declaração  de  inidoneidade  para  licitar  ou  contratar,  que
+impedirá o responsável de licitar ou contratar no âmbito da Administração Pública
+direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e
+máximo de 6 (seis) anos, nos casos dos subitens 7.1.8 a 7.1.12, bem como nos
+demais casos que justifiquem a imposição da penalidade mais grave;
+7.3. Na aplicação das sanções serão considerados:
+7.3.1. a natureza e a gravidade da infração cometida;
+7.3.2. as peculiaridades do caso concreto;
+7.3.3. as circunstâncias agravantes ou atenuantes;
+7.3.4. os danos que dela provierem para a Administração Pública;
+7.3.5.  a  implantação  ou  o  aperfeiçoamento  de  programa  de
+integridade, conforme normas e orientações dos órgãos de controle.
+7.4. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor
+de pagamento eventualmente devido pela Administração ao contratado, além da
+perda  desse  valor,  a  diferença  será  descontada  da  garantia  prestada  ou  será
+cobrada judicialmente.
+7.5. A aplicação das sanções previstas neste Aviso de Contratação Direta, em
+hipótese  alguma,  a  obrigação  de  reparação  integral  do  dano  causado  à
+Administração Pública.
+7.6.  A  penalidade  de  multa  pode  ser  aplicada  cumulativamente  com  as
+demais sanções.
+7.7. A apuração e o julgamento das infrações administrativas, seguirão seu
+rito normal na unidade administrativa.
+7.8. O processamento do PAR - Processo de Apuração de Responsabilidade,
+não interfere no seguimento regular dos processos administrativos específicos para
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+apuração da ocorrência de danos e prejuízos à Administração Pública resultantes de
+ato lesivo cometido por pessoa jurídica, com ou sem a participação de agente
+público. 
+7.9.  A  aplicação  de  qualquer  das  penalidades  previstas  realizar-se-á  em
+processo  administrativo  que  assegurará  o  contraditório  e  a  ampla  defesa  ao
+fornecedor/adjudicatário, observando-se o procedimento previsto na Lei nº 14.133,
+de 2021, e subsidiariamente na Lei nº 9.784, de 1999.
+7.10.  As  sanções  por  atos  praticados  no  decorrer  da  contratação  estão
+previstas nos anexos a este Aviso.
+8. DAS DISPOSIÇÕES GERAIS
+8.1. O procedimento será divulgado no sítio eletrônico oficial do(a) Fundo
+Municipal de Saúde e no(s) endereço(s) eletrônico(s) www.piquetcarneiro.ce.gov.br.
+8.2.  No  caso  de  todos  os  fornecedores  restarem  desclassificados  ou
+inabilitados (procedimento fracassado), a Administração poderá:
+8.2.1. republicar o presente aviso com uma nova data;
+8.2.2. valer-se, para a contratação, de proposta obtida na pesquisa de
+preços que serviu de base ao procedimento, se houver, privilegiando-se os menores
+preços, sempre que possível, e desde que atendidas às condições de habilitação
+exigidas.
+8.2.2.1.  No  caso  do  subitem  anterior,  a  contratação  será
+operacionalizada fora deste procedimento.
+8.2.3. fixar prazo para que possa haver adequação das propostas ou da
+documentação de habilitação, conforme o caso.
+8.3. As providências dos subitens 8.2.1 e 8.2.2 acima poderão ser utilizadas
+se  não  houver  o  comparecimento  de  quaisquer  fornecedores  interessados,
+procedimento deserto.
+8.4. Havendo a necessidade de realização de ato de qualquer natureza pelos
+fornecedores, cujo prazo não conste deste Aviso de Contratação Direta, deverá ser
+atendido o prazo indicado pelo agente competente da Administração na respectiva
+notificação.
+8.5. Caberá ao fornecedor acompanhar as operações, ficando responsável
+pelo ônus decorrente da perda do negócio diante da inobservância de quaisquer
+mensagens emitidas pela Administração ou de sua desconexão.
+8.6. Não havendo expediente ou ocorrendo qualquer fato superveniente que
+impeça a realização do certame na data marcada, a sessão será automaticamente
+transferida para o primeiro dia útil subsequente, no mesmo horário anteriormente
+estabelecido, desde que não haja comunicação em contrário.
+8.7. Os horários estabelecidos na divulgação deste procedimento observarão
+o horário de Brasília-DF, inclusive para contagem de tempo e registro no Sistema e
+na documentação relativa ao procedimento.
+8.8. No julgamento das propostas e da habilitação, a Administração poderá
+sanar erros ou falhas que não alterem a substância das propostas, dos documentos
+e sua validade jurídica, mediante despacho fundamentado, registrado em ata e
+acessível a todos, atribuindo-lhes validade e eficácia para fins de habilitação  e
+classificação.
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+8.9.  As  normas  disciplinadoras  deste  Aviso  de  Contratação  Direta  serão
+sempre interpretadas  em favor da ampliação  da disputa entre os interessados,
+desde  que  não  comprometam  o  interesse  da  Administração,  o  princípio  da
+isonomia, a finalidade e a segurança da contratação. 
+8.10.  Os  fornecedores  assumem  todos  os  custos  de  preparação  e
+apresentação de suas propostas e a Administração não será, em nenhum caso,
+responsável por esses custos, independentemente da condução ou do resultado do
+processo de contratação.
+8.11. Em caso de divergência entre disposições deste Aviso de Contratação
+Direta e de seus anexos ou demais peças que compõem o processo, prevalecerá as
+deste Aviso.
+8.12. Da sessão pública será divulgada Ata no sistema eletrônico.
+8.13. Integram este Aviso de Contratação Direta, para todos os fins e efeitos,
+os seguintes anexos:
+8.13.1. ANEXO I – Termo de referência/Projeto Básico;
+8.13.2. ANEXO II – Minuta de Termo de Contrato.
+   
+         
+Piquet Carneiro/CE, 05 de fevereiro de 2026
+assinado eletronicamente
+Francisco Sarmento Do Vale
+SECRETARIO MUNICIPAL DE SAÚDE
+MATRICULA Nº 856.168.773-87
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+
+===== Estudo Técnico Preliminar [Estudo Técnico Preliminar] =====
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+Estudo Técnico Preliminar Estudo Técnico Preliminar
+Processo administrativo Nº 0000620260119000120
+Processo administrativo Nº 0000620260119000120
+Unidade responsável
+Fundo Municipal de Saúde
+Fundo Municipal de Saúde
+Prefeitura Municipal de Piquet Carneiro
+Data
+29/01/2026
+29/01/2026
+Responsável
+Comissão De Planejamento
+Comissão De Planejamento
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+A Prefeitura Municipal de Piquet Carneiro enfrenta atualmente desa0os signi0cativos
+na gestão do sistema de saúde municipal, devido à insu0ciência de recursos
+tecnológicos para atender a demanda crescente por serviços e0cientes e ágeis. A
+estrutura atual revela-se incompatível com os requisitos técnicos necessários para
+otimizar o prontuário eletrônico do cidadão, re;etindo diretamente na qualidade dos
+serviços de saúde prestados à comunidade. Este cenário já é respaldado por
+indicadores que apontam para a necessidade urgente de modernização e expansão
+da infraestrutura tecnológica, a 0m de assegurar a continuidade e e0ciência dos
+serviços oferecidos.
+A ausência de uma solução integrada de software adequada compromete a
+operacionalização dos serviços de saúde, podendo resultar na interrupção de
+atividades essenciais, não cumprimento de normativas legais e atraso na
+implementação de políticas públicas prioritárias. Sem a contratação proposta, há o
+risco de deterioração da qualidade dos serviços prestados, afetando signi0cativamente
+a população local, que depende de um sistema de saúde e0ciente e acessível. Além
+disso, a falta de infraestrutura tecnológica moderna impede o município de acessar
+recursos 0nanceiros adicionais que dependem do cumprimento de requisitos
+operacionais e tecnológicos regulatórios.
+Com a contratação de empresa especializada para fornecimento de solução de
+software, hospedagem em nuvem, suporte técnico e capacitação, o município objetiva
+a modernização e melhoria contínua do sistema de prontuário eletrônico. Esta ação
+está alinhada com os objetivos estratégicos da Administração de promover a eficiência
+dos serviços públicos, garantir a segurança das informações e otimizar os recursos
+operacionais disponíveis. A implementação da solução tecnológica proposta permitirá
+que o Sistema Municipal de Saúde opere de forma mais segura, escalável e e0ciente,
+respondendo à altura às demandas da população e às exigências legais vigentes.
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 1/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+Em resumo, a contratação é imprescindível para resolver o problema identi0cado e
+atingir os objetivos institucionais da Prefeitura de Piquet Carneiro, conforme os
+princípios da Lei nº 14.133/2021, particularmente no que tange à e0ciência, interesse
+público e economicidade citados no art. 5º. A adoção desta solução tecnológica visa
+garantir a continuidade e a melhoria dos serviços de saúde, promovendo um modelo
+de gestão pública mais transparente e e0caz, em consonância com os arts. 6º e 11, e
+cumprindo as diretrizes do art. 18, § 2º, reforçando a necessidade de planejamento
+adequado e integrado para o sucesso desta empreitada.
+2. ÁREA REQUISITANTE
+2. ÁREA REQUISITANTE
+Área requisitante
+Área requisitante
+Responsável
+Responsável
+Fundo Municipal de Saude
+Tatiane Cavalcante Pinheiro
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+A contratação solicitada visa atender à necessidade do Município de Piquet Carneiro
+em modernizar e otimizar o sistema de prontuário eletrônico para o Sistema Municipal
+de Saúde. A demanda foi identi0cada pela necessidade de assegurar um serviço mais
+e0ciente e menos oneroso, com melhor capacidade de armazenamento, segurança e
+acesso facilitado aos dados médicos. Essa necessidade se destaca pela crescente
+complexidade e demanda operacional no gerenciamento dos serviços de saúde,
+exigindo soluções ágeis e eficazes em tempo real.
+Os padrões mínimos de qualidade e desempenho para a solução proposta incluem a
+garantia de alta disponibilidade, segurança de dados, ;exibilidade e escalabilidade da
+solução integrada de software em nuvem. A infraestrutura como serviço (IaaS) deverá
+permitir o acesso remoto aos prontuários eletrônicos pelos servidores e prestadores de
+serviços de saúde, garantindo também suporte técnico especializado e treinamento
+contínuo para todas as partes envolvidas, conforme os princípios da e0ciência e
+economicidade previstos no art. 5º da Lei nº 14.133/2021.
+O uso do catálogo eletrônico de padronização foi analisado, mas identi0cado como
+inadequado devido à ausência de itens compatíveis com a especi0cidade técnica e
+operacional da solução integrada pretendida. Ressalta-se também que, conforme o
+art. 20, a solução requisitada não se enquadra como bem de luxo, mas sim como um
+serviço essencial para a saúde pública. Portanto, a especi0cação se manterá aberta
+para não restringir a competição.
+Nenhuma indicação de marcas ou modelos especí0cos se faz necessária, respeitando
+a regra de vedação para evitar qualquer percepção de direcionamento, e garantindo
+que todos os fornecedores potenciais tenham a oportunidade de participar do
+processo. Este procedimento assegura a competitividade, conforme orienta o art. 5º
+em relação ao princípio da competição.
+Com base nas estimativas das quantidades a serem contratadas, as exigências
+técnicas e operacionais incluem garantias de suporte e e0ciência na implementação e
+operação continuada do sistema, prevenindo custos administrativos excessivos.
+Critérios de sustentabilidade, como menor geração de resíduos digitais e a
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 2/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+possibilidade de reciclagem de materiais, serão considerados sempre que compatíveis,
+promovendo desenvolvimento sustentável.
+Os requisitos de0nidos orientam o levantamento de mercado, focando na
+identi0cação de fornecedores capazes de atender aos critérios técnicos mínimos com
+possibilidade de ;exibilização quando justi0cada, garantindo a adequação à
+necessidade. Tais requisitos fundamentam-se no Documento de Formalização de
+Demanda (DFD) e estão plenamente alinhados com a Lei nº 14.133/2021, formando a
+base técnica necessária para o levantamento de mercado para a escolha da solução
+mais vantajosa, conforme o art. 18.
+4. LEVANTAMENTO DE MERCADO
+4. LEVANTAMENTO DE MERCADO
+O levantamento de mercado é essencial no planejamento da contratação, conforme
+disposto no art. 18, §1º, inciso V da Lei nº 14.133/2021. Este levantamento visa prevenir
+práticas antieconômicas e garantir que a solução contratual para a necessidade
+descrita na seção "Descrição da Necessidade da Contratação" esteja alinhada aos
+princípios de legalidade, impessoalidade, moralidade, publicidade, e0ciência e
+interesse público, conforme expressamente delineado nos arts. 5º e 11 da mesma lei.
+Para determinar a natureza do objeto da contratação, identi0cou-se a necessidade de
+um serviço especializado em fornecimento de solução integrada de software, locação,
+instalação e manutenção de hospedagem em nuvem, além de suporte técnico e
+capacitação de servidores e prestadores de serviços no sistema de saúde do município.
+Esta identi0cação foi extraída das seções "Descrição da Necessidade da Contratação" e
+"Descrição dos Requisitos da Contratação", onde termos indicativos como "prestação
+de serviços de" foram fundamentais para caracterizar o objeto como um serviço.
+A pesquisa de mercado incluiu consultas a três fornecedores de serviços de
+computação em nuvem. Os resultados indicaram faixas de preços variando entre R$
+60.000 e R$ 70.000, com prazos de implementação em média de 60 dias. Analisou-se
+contratações similares por prefeituras de municípios de porte semelhante, com
+valores em torno de R$ 65.000. Fontes públicas como o Painel de Preços e o
+Comprasnet indicaram a média de mercado para serviços análogos, con0rmando a
+faixa estimada. Inovações identi0cadas incluem o uso de soluções de Inteligência
+Arti0cial para otimização de prontuários eletrônicos e tecnologias de segurança
+avançada para proteção de dados sensíveis.
+As alternativas identi0cadas variam entre a contratação direta de uma empresa
+especializada, adesão a Atas de Registro de Preços existentes e desenvolvimento
+interno das soluções. A análise comparativa considerou critérios técnicos e
+econômicos, com destaque para a e0ciência operacional e custo total de propriedade.
+A locação de serviços em nuvem mostrou-se vantajosa em ;exibilidade e
+escalabilidade, importantes para a dinâmica do sistema de saúde municipal.
+A alternativa mais vantajosa é a contratação direta de empresa especializada em
+serviços de nuvem, considerando a necessidade de infraestrutura robusta e segura
+para os dados de saúde. Esta opção foi justi0cada por sua e0ciência, economicidade e
+viabilidade operacional, conforme os Resultados Pretendidos. A solução proporcionará
+disponibilidade contínua, segurança de dados e suporte tecnológico avançado,
+alinhando-se às metas de modernização e otimização da gestão da saúde pública
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 3/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+municipal.
+Recomenda-se, portanto, a abordagem de contratação direta de uma empresa
+especializada em Cloud Computing para atender à necessidade atual. Esta
+recomendação é baseada no levantamento de mercado e garante competitividade e
+transparência, nos termos dos arts. 5º e 11 da Lei nº 14.133/2021, sem antecipar a
+modalidade de licitação, mas assegurando a melhor adequação às demandas e
+objetivos da administração pública.
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+A solução proposta consiste na contratação de uma empresa especializada para
+fornecer uma solução integrada de software, locação, instalação e manutenção de
+hospedagem em nuvem, juntamente com suporte técnico e capacitação de
+servidores e prestadores de serviços, especi0camente para aprimorar o Sistema
+Municipal de Saúde do município de Piquet Carneiro - CE. Essa solução busca
+responder à necessidade de modernização e otimização do sistema de prontuário
+eletrônico do cidadão, facilitando o acesso a informações em tempo real e apoiando a
+gestão e0ciente dos serviços de saúde. Ao adotar serviços de computação em nuvem,
+o município visa garantir uma infraestrutura de TI robusta e escalável, implementando
+a Infraestrutura como Serviço (IaaS) para assegurar que o sistema de prontuário
+eletrônico seja acessível de qualquer localidade, com um foco em segurança e
+eficiência no armazenamento e compartilhamento de dados médicos.
+A contratação abrangerá diversos elementos principais como a licença de software
+para gestão da saúde, solução de software para regulação municipal, hospedagem em
+nuvem, con0guração de servidores, além de treinamento contínuo para os envolvidos,
+garantindo que essas partes se integrem de forma coesa para otimizar o atendimento
+e a administração da saúde no município. A solução também prevê a implementação
+de rotinas de segurança, backup de dados e suporte técnico, fatores estes que juntos
+fortalecerão a infraestrutura de saúde do município, assegurando resultados de maior
+segurança, rapidez e e0ciência. O levantamento de mercado con0rma a viabilidade
+técnica e econômica da solução proposta, permitindo ao município acessar tecnologia
+de ponta com um equilíbrio sustentável em termos de custo-benefício.
+Conclui-se que a solução atende plenamente às necessidades identi0cadas,
+assegurando ao mesmo tempo a observância dos princípios de e0ciência, interesse
+público e economicidade conforme preconizados pela Lei nº 14.133/2021, garantindo
+que os resultados esperados sejam alcançados. A integração dos elementos elencados
+promoveu um modelo robusto e escalável que alinha-se idealmente ao escopo
+estabelecido e demonstrou ser a alternativa mais tecnicamente e economicamente
+adequada, conforme evidenciado pelo levantamento de mercado realizado. A
+contratação cumpre e0cazmente a demanda administrativa e promove o uso
+otimizado dos recursos disponíveis.
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 4/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+1
+LICENÇA DE SOFTWARE DE GESTÃO PARA O HOSPITAL LUIZ
+ROBERTO PESSOA AIRES
+12,000
+Mês
+2
+SOLUÇÃO DE SOFTWARE PARA REGULAÇÃO MUNICIPAL
+12,000
+Mês
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+V. UNIT (R$)
+V. UNIT (R$)
+V. TOTAL (R$)
+V. TOTAL (R$)
+1
+LICENÇA DE SOFTWARE DE GESTÃO PARA
+O HOSPITAL LUIZ ROBERTO PESSOA
+AIRES
+12,000
+Mês
+3.233,33
+38.799,96
+2
+SOLUÇÃO DE SOFTWARE PARA
+REGULAÇÃO MUNICIPAL
+12,000
+Mês
+2.116,67
+25.400,04
+Deste modo, como tendo como parâmetro as pesquisas de preços realizadas, temse
+que o valor médio estimado, conforme dados demonstrados acima, totalizam a monta
+de 
+R$ 64.200,00 (sessenta e quatro mil, duzentos reais)
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+A análise inicial do parcelamento do objeto, em conformidade com o art. 40, V, b
+da Lei nº 14.133/2021, visa ampliar a competitividade, conforme disposto no art. 11. Este
+parcelamento deve ser promovido quando viável e vantajoso para a Administração,
+sendo essa análise obrigatória no ETP, conforme art. 18, §2º. Na presente contratação, a
+divisão por itens, lotes ou etapas é tecnicamente possível, considerando a
+funcionalidade integrada do software e as operações do sistema de saúde municipal,
+alinhando-se com os critérios de eficiência e economicidade previstos no art. 5º.
+Avaliando a possibilidade de parcelamento, o objeto da contratação sugere
+divisão por itens ou lotes, conforme indicação prévia de execução por item no
+processo administrativo. O mercado dispõe de fornecedores especializados em
+diferentes partes do projeto, o que poderia possibilitar maior competitividade, de
+acordo com o art. 11, e habilitação proporcional baseada nos módulos de software e
+serviços individuais. A fragmentação pode facilitar o aproveitamento do mercado local
+e proporcionar ganhos logísticos, conforme dados da pesquisa de mercado e revisões
+técnicas.
+Entretanto, uma execução integral se apresenta como uma alternativa mais
+vantajosa, conforme descrito no art. 40, §3º. Esta solução absorve economia de escala e
+assegura uma gestão contratual e0ciente, ao mesmo tempo em que preserva a
+funcionalidade de um sistema único e integrado, atendendo a possíveis requisitos de
+padronização e exclusividade de fornecedor. A consolidação reduz riscos à integridade
+técnica e à responsabilidade, aspecto relevante em serviços de saúde, priorizando,
+assim, a execução integral, conforme avaliação comparativa e em alinhamento ao art.
+5º.
+Em termos de gestão e fiscalização, a execução consolidada oferece simplificação
+das atividades de gestão e preserva a responsabilidade técnica concentrada. Embora o
+parcelamento pudesse otimizar o acompanhamento das entregas descentralizadas,
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 5/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+resultaria na ampliação da complexidade administrativa, requerendo capacidade
+institucional robusta para gerenciamento de múltiplos contratos, além de considerar
+os princípios de eficiência listados no art. 5º.
+Diante das análises realizadas, recomenda-se a execução integral como a
+alternativa mais vantajosa à Administração. Esta abordagem é consistente com os
+resultados pretendidos, almejando maior economicidade e e0ciência, conforme
+descrito nos arts. 5º e 11, e alinhada aos critérios técnicos do art. 40. A recomendação é
+coerente com a ausência de um Plano de Contratação Anual especí0co para este
+processo administrativo.
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+O alinhamento da contratação com o Plano de Contratações Anual (PCA) e outros
+instrumentos de planejamento, como planejamento estratégico e plano de
+desenvolvimento institucional, é indispensável para antecipar demandas e otimizar
+orçamentos. Tal prática assegura coerência, e0ciência e economicidade conforme os
+artigos 5º e 11 da Lei nº 14.133/2021, com base na necessidade identi0cada na 'Descrição
+da Necessidade da Contratação'.
+Não há identificação de previsão desta contratação no PCA, o que reflete a ausência de
+um planejamento anual registrado para o processo administrativo em questão. Esta
+ausência pode ser justi0cada por demandas imprevistas e emergenciais que exigem
+celeridade na execução das atividades ou por dispensa legal, conforme estabelecido
+no artigo 75 da referida legislação. Para contornar essa limitação, sugere-se a
+implementação de ações corretivas, como a inclusão na próxima revisão do PCA ou a
+adoção de medidas de gestão de riscos para mitigar possíveis impactos no
+planejamento.
+O alinhamento pleno será buscado por meio de medidas corretivas, rea0rmando-se a
+contribuição desta contratação para a obtenção de resultados vantajosos e
+competitividade, conforme artigo 11, e garantindo transparência no planejamento,
+além de adequação aos 'Resultados Pretendidos'. Desta maneira, reforça-se o
+compromisso com a eficiência e economicidade da gestão pública.
+10. RESULTADOS PRETENDIDOS
+10. RESULTADOS PRETENDIDOS
+Os benefícios diretos esperados da contratação incluem a modernização e otimização
+dos serviços tecnológicos no sistema de saúde municipal de Piquet Carneiro, Ceará,
+re;etindo as necessidades identi0cadas na 'Descrição da Necessidade da Contratação'.
+Espera-se uma signi0cativa economicidade e melhor aproveitamento dos recursos
+humanos, materiais e 0nanceiros, conforme estabelecido nos arts. 5º e 18, §1º, inciso IX
+da Lei nº 14.133/2021. A implementação de uma solução integrada de software, com
+hospedagem em nuvem, visa reduzir custos operacionais ao eliminar a necessidade
+de manter uma infraestrutura física local, proporcionando assim uma economia
+0nanceira considerável. A resolução de problemas relacionados ao acesso de
+informação em tempo real também aumentará a e0ciência administrativa,
+diminuindo o retrabalho e otimizando processos críticos no atendimento à saúde
+pública.
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 6/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+Os pro0ssionais do munícipio, ao serem capacitados para utilizar e0cazmente a
+tecnologia contratada, verão aprimorado o uso dos recursos humanos, racionalizando
+tarefas por meio de um treinamento direcionado e contínuo. Isso permitirá minimizar
+o desgaste e aumentar a capacidade de resposta do sistema de saúde local. Além
+disso, em termos de recursos materiais, prevê-se uma diminuição signi0cativa de
+desperdício, assim como a máxima utilização das soluções tecnológicas integradas,
+garantindo que não haja subutilização dos sistemas implementados.
+Baseando-se na pesquisa de mercado e nos princípios da competitividade (art. 11), a
+contração permitirá a adoção de práticas inovadoras em saúde, bem como a
+efetividade na regulação de marcação de consultas e exames, reduzindo custos
+unitários e gerando ganhos de escala. Será implementado um Instrumento de
+Medição de Resultados (IMR) para monitorar e quanti0car indicadores, como a
+porcentagem de redução de custos operacionais e horas de trabalho economizadas.
+Isso assegurará a aferição dos ganhos estimados e fundamentará o relatório 0nal da
+contratação.
+Assim, os resultados pretendidos servirão para justi0car o dispêndio público,
+promovendo maior e0ciência no uso dos recursos, alinhando-se aos objetivos
+institucionais da saúde pública local e atendendo aos 'Resultados Pretendidos'
+delineados na norma. Caso a natureza exploratória da demanda impeça a
+determinação de estimativas precisas, serão oferecidas justi0cativas técnicas
+fundamentadas, mantendo a integridade e o alinhamento com o planejamento
+estratégico da administração municipal sob a égide do art. 11.
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+As providências internas antes da celebração do contrato, conforme art. 18, §1º, inciso X,
+serão essenciais ao ciclo de planejamento e governança da contratação, assegurando
+sua execução e0ciente e a consecução dos objetivos de 'Resultados Pretendidos',
+mitigando riscos e promovendo o interesse público, com base em 'Descrição da
+Necessidade da Contratação'. Essas medidas integrarão o planejamento e articularão
+com a de0nição da solução e o modelo de execução contratual. Os ajustes físicos,
+tecnológicos ou organizacionais necessários ao ambiente onde o objeto será
+executado, tais como a instalação de infraestrutura e a adequação de espaço físico,
+serão descritos, justi0cando sua relevância para viabilizar os benefícios esperados.
+Essas providências serão organizadas em um cronograma detalhado, especi0cando
+ações, responsáveis e prazos, a ser anexado ao ETP, seguindo a ABNT (NBR 14724:2011),
+destacando que a ausência desses ajustes poderá comprometer a execução, como
+riscos à segurança operacional ou instalação de equipamentos. A capacitação dos
+agentes públicos para gestão e 0scalização do contrato será abordada, justi0cando
+tecnicamente como o treinamento assegurará os resultados previstos, segmentada
+por per0s como gestor, 0scais e técnicos, conforme a complexidade da execução,
+subentendendo a metodologia e, se aplicável, utilizando listas ou cronogramas
+conforme ABNT (NBR 14724:2011). Essas providências integrarão o Mapa de Riscos
+como estratégias preventivas de mitigação, articulando-se com a unidade de gestão
+de riscos ou controle interno, quando houver, para evitar comprometer prazos,
+qualidade ou conformidade legal, garantindo os benefícios projetados. As ações
+preparatórias serão indispensáveis para viabilizar a contratação e assegurar os
+resultados esperados, otimizando recursos públicos e promovendo governança
+e0ciente, alinhadas a 'Resultados Pretendidos', sendo que, se não houver providências
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 7/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+especí0cas, a ausência será fundamentada tecnicamente no texto, considerando a
+simplicidade do objeto e a dispensa de ajustes prévios.
+12. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+12. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+A escolha entre o Sistema de Registro de Preços (SRP) e a contratação tradicional
+requer análise detalhada conforme parâmetros técnicos, econômicos, operacionais e
+jurídicos descritos na Lei nº 14.133/2021. A necessidade desta contratação visa a
+implementação de uma solução tecnológica integrada, incluindo o fornecimento de
+infraestrutura em nuvem, suporte técnico e capacitação, para o Sistema Municipal de
+Saúde de Piquet Carneiro, Ceará. Considerando a natureza do objeto, que envolve
+serviços contínuos e a oferta de uma solução completa em tecnologia da informação,
+o SRP apresenta-se como uma opção vantajosa sob o ponto de vista da
+economicidade e e0ciência. O SRP possibilita economia de escala, padronização e
+gestão centralizada, elementos que são consistentes com a necessidade contínua de
+atualizações e suporte técnico descritos na 'Solução como um Todo'.
+No entanto, é evidente a necessidade de uma infraestrutura tecnológica que seja ao
+mesmo tempo robusta e ;exível, permitindo adaptação em face de inovações
+tecnológicas e a integração de novos elementos à solução de saúde. A possibilidade de
+atendimento a quantidades incertas ou variáveis e a complexidade do objeto indicam
+um alinhamento mais apropriado com o SRP, que deveria estruturar as contratações
+futuras conforme o previsto no art. 18, §1º, inciso V. A implementação por meio de
+registro de preços também facilita a coordenação com eventuais ajustes regulatórios
+ou de padronização, conforme as necessidades periódicas do município.
+Ademais, a contratação tradicional oferece segurança jurídica imediata para atender
+demandas pontuais e bem de0nidas, sendo mais indicada quando as necessidades
+são especí0cas e isoladas, conforme dispositivo no art. 75 da Lei nº 14.133/2021.
+Contudo, ao considerar o interesse público e os resultados pretendidos, a continuidade
+e a escala da demanda pelo Sistema Municipal de Saúde favorecem o SRP. Embora
+não exista um Plano de Contratação Anual para este processo especí0co, a utilização
+do SRP pode servir de base para futuras contratações, integrando planejamento
+estratégico e e0ciência na aplicação dos recursos, conforme orientações no art. 5º. A
+solução integrada proposta não apresenta indicações de fragmentação que
+justi0quem a contratação direta. Portanto, a adoção do SRP é a modalidade mais
+adequada
+adequada
+ para otimizar recursos, assegurar e0ciência, agilidade e competitividade,
+em conformidade com os princípios e diretrizes estabelecidos pela Lei nº 14.133/2021,
+atendendo eficazmente ao interesse público.
+13. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE
+13. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE
+CONSÓRCIO
+CONSÓRCIO
+A análise da participação de consórcios na presente contratação parte da necessidade
+de compreender sua viabilidade e vantajosidade, em consonância com os critérios
+técnicos, operacionais, administrativos e jurídicos previstos nos arts. 5º e 18, §1º, inciso I
+da Lei nº 14.133/2021. Para a contratação de serviços especializados em fornecimento
+de solução integrada de software, locação, instalação e manutenção de hospedagem
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 8/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+em nuvem, suporte técnico e capacitação de servidores para o sistema municipal de
+saúde em Piquet Carneiro, a possibilidade de participação em consórcios deve ser
+considerada em função da complexidade e da amplitude do objeto.
+Embora a participação de consórcios seja uma prática admitida como regra, segundo
+o art. 15 da Lei nº 14.133/2021, a natureza especializada deste objeto, combinado ao
+fornecimento contínuo dos serviços, pode tornar a participação consorciada
+incompatível
+incompatível
+ com as necessidades especí0cas da Administração. A exigência de
+integração entre os diversos serviços prestados, desde a hospedagem em nuvem até o
+suporte técnico e a capacitação do pessoal, sugere que uma única empresa poderá
+assegurar maior e0ciência e simplicidade na gestão do contrato. A possibilidade de
+elevação na complexidade de gestão e 0scalização do contrato, que a formação de
+consórcios poderia implicar, contrapõe-se ao princípio da economicidade e e0ciência
+previstos pelos dispositivos legais citados.
+Adicionalmente, a análise do Levantamento de Mercado e Demonstração da
+Vantajosidade evidencia que a escolha por um fornecedor único poderá proporcionar
+maior segurança jurídica, facilitando o gerenciamento contratual e minimizando riscos
+que a formação de consórcios poderia introduzir. A responsabilidade solidária e demais
+obrigações impostas aos consórcios, como a necessidade de compromisso de
+constituição e de0nição de liderança, se comparadas à simplicidade de um fornecedor
+único, indicam que a vedação da participação de consórcios pode ser mais 
+adequada
+adequada
+para garantir a e0ciência e o cumprimento das exigências administrativas,
+principalmente considerando os Resultados Pretendidos da contratação.
+Dessa forma, fundados nos princípios estabelecidos nos arts. 5º, 15 e 18, §1º, inciso I da
+Lei nº 14.133/2021, conclui-se que a vedação à participação de consórcios na presente
+contratação revela-se uma opção 
+adequada
+adequada
+, visando atender aos critérios de
+economicidade, e0ciência, isonomia entre licitantes e segurança jurídica. Essa decisão
+está alinhada ao planejamento e aos resultados esperados, consolidando o interesse
+público como objetivo primordial.
+14. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+14. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+A análise das contratações correlatas e/ou interdependentes é essencial para garantir
+que a presente contratação para a solução integrada em nuvem para o Sistema
+Municipal de Saúde do Município de Piquet Carneiro/CE seja planejada de maneira
+e0ciente e economicamente vantajosa. Esta avaliação busca identi0car outras
+contratações da Administração que possuam objetos semelhantes ou
+complementares à solução pretendida, ou que potencialmente dependam dela ou
+in;uenciem-na. Com isso, visa-se evitar desperdícios, sobreposição de esforços ou
+falhas na execução, promovendo maior e0ciência e harmonização nos processos
+administrativos, em conformidade com os princípios estabelecidos nos artigos 5º e 18
+da Lei nº 14.133/2021.
+Durante a presente análise, não foram identi0cadas contratações passadas, atuais ou
+projetadas que se relacionem direta ou indiretamente com a solução tecnológica
+proposta em termos de requisitos técnicos, quantidade, logística ou operação. Não há,
+neste momento, contratos semelhantes que possam ser agregados para obter
+economia de escala ou oportunidade de padronização. Além disso, não foi identi0cada
+a necessidade de substituir ou ajustar contratos existentes, pois não há registros de
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 9/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+contratações correlatas em andamento nesse sentido. A solução estudada é
+independente e não depende de infraestrutura prévia ou serviços adicionais, como
+energia elétrica ou cabeamento, além dos já considerados nas providências de
+contratação do serviço em nuvem.
+Em conclusão, a análise revelou que a contratação da solução integrada não está
+vinculada a outras contratações correlatas ou interdependentes no município. Não são
+requeridas alterações nos quantitativos, requisitos técnicos ou na forma de contratar
+com base nas informações levantadas. Sendo assim, esta contratação se con0gura
+como uma necessidade independente e autônoma, alinhada com a boa prática de
+planejamento público, conforme previsto no §2º do art. 18 da Lei nº 14.133/2021. Não há
+necessidade de ajustes ou recomendações adicionais para a seção 'Providências a
+Serem Adotadas', garantindo que o processo avance sem necessidade de alterações
+estruturais.
+15. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+15. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+MITIGADORAS
+MITIGADORAS
+A contratação para a prestação de serviços especializados em fornecimento de solução
+integrada de software, hospedagem em nuvem, suporte técnico e capacitação para o
+Sistema Municipal de Saúde de Piquet Carneiro/CE pode gerar impactos ambientais
+durante seu ciclo de vida, como consumo de energia elétrica e geração de resíduos
+eletrônicos. Baseando-se na 'Descrição da Necessidade da Contratação', é essencial
+antecipar a implementação de soluções que minimizem esses impactos, assegurando
+a sustentabilidade conforme o art. 5º da Lei nº 14.133/2021. O consumo energético dos
+data centers será avaliado, visando o uso de fontes renováveis e a certi0cação
+energética, como o selo Procel A, para otimizar o desempenho ambiental. A análise do
+ciclo de vida, conforme levantamento de mercado, proporcionará insights sobre a
+emissão de gases e o uso de recursos, promovendo um planejamento sustentável em
+linha com o art. 12. Propostas sustentáveis, como a logística reversa de equipamentos e
+a preferência por insumos biodegradáveis, serão cuidadosamente consideradas,
+equilibrando economia e proteção ambiental. Tais medidas serão incorporadas ao
+termo de referência, conforme o art. 6º, inciso XXIII, garantindo competitividade e a
+proposta mais vantajosa, conforme art. 11, sem criar barreiras indevidas. A
+implementação administrativa dessas medidas, ou o planejamento de licenciamento
+ambiental, será fundamental para otimizar recursos e reduzir impactos, promovendo a
+sustentabilidade e a e0ciência, conforme art. 5º. Realçadas como 
+essenciais
+essenciais
+, essas
+ações assegurarão o cumprimento dos 'Resultados Pretendidos', ou sua ausência será
+tecnicamente fundamentada, caso os impactos sejam insigni0cantes, fortalecendo o
+compromisso com práticas eficientes e sustentáveis.
+16. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+16. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+RAZOABILIDADE DA CONTRATAÇÃO
+RAZOABILIDADE DA CONTRATAÇÃO
+A contratação proposta para a prestação de serviços especializados em fornecimento
+de solução integrada de software, hospedagem em nuvem, suporte técnico e
+capacitação de servidores para o Sistema Municipal de Saúde do Município de Piquet
+Carneiro - CE é declarada viável e vantajosa. Esta conclusão está fundamentada em
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 10/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+análises técnicas, econômicas e operacionais realizadas ao longo do Estudo Técnico
+Preliminar (ETP), atendendo aos princípios de e0ciência, economicidade e interesse
+público previstos no art. 5º da Lei nº 14.133/2021.
+O estudo de mercado destacou as soluções tecnológicas disponíveis que atendem às
+necessidades da administração, com base em práticas consolidadas e emergentes no
+setor de saúde pública. A proposta de contratação contempla uma solução integrada
+que otimiza a infraestrutura de TI, promove e0ciência operacional e garante a
+continuidade dos serviços de saúde, essenciais na gestão municipal. As quantidades
+estimadas e o valor da contratação foram de0nidos com precisão, embasados em
+dados atualizados e compatíveis com o mercado, assegurando o alinhamento com os
+objetivos do processo licitatório conforme art. 11 da Lei.
+Os aspectos jurídicos analisados reiteraram a conformidade da contratação com os
+dispositivos legais, como a obrigatoriedade de planejamento para o termo de
+referência, em consonância com os arts. 6º, inciso XXIII, e 18, §1º, inciso XIII. Considerou-
+se também a capacidade de adaptação e escalabilidade oferecida pela solução de
+nuvem, essencial para atender às demandas ;utuantes e otimizar recursos, alinhando-
+se ao planejamento estratégico municipal conforme o art. 40.
+Por 0m, a decisão de prosseguir com a contratação é apoiada pela perspectiva de
+inovação e melhoria nos serviços de saúde, cumprindo os resultados pretendidos. Não
+obstante, caso haja limitações ou dados insu0cientes, recomenda-se a implementação
+de ações corretivas para reforçar a pesquisa de mercado. Esta proposta de
+contratação, portanto, deverá ser incorporada ao processo formal para validação pela
+autoridade competente.
+Piquet Carneiro / CE, 29 de janeiro de 2026
+Piquet Carneiro / CE, 29 de janeiro de 2026
+EQUIPE DE PLANEJAMENTO
+EQUIPE DE PLANEJAMENTO
+assinado eletronicamente
+assinado eletronicamente
+ANTONIA SAMARA VITURIANO DE SOUSA
+ANTONIA SAMARA VITURIANO DE SOUSA
+PRESIDENTE
+PRESIDENTE
+assinado eletronicamente
+assinado eletronicamente
+ANDERSON FERREIRA FRANCO FERNANDES
+ANDERSON FERREIRA FRANCO FERNANDES
+MEMBRO
+MEMBRO
+assinado eletronicamente
+assinado eletronicamente
+FRANCISCO STENYSLAU ALVES DA SILVA
+FRANCISCO STENYSLAU ALVES DA SILVA
+MEMBRO
+MEMBRO
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 11/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+
+===== Projeto básico [Projeto Básico] =====
+ANEXO I - TERMO DE REFERÊNCIA 
+AVISO DE DISPENSA ELETRÔNICA DE LICITAÇÃO Nº 2026.02.05.02  
+PROCESSO ADMINISTRATIVO Nº 00006.20260119/0001-20 
+ 
+1 OBJETO: CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS DE FORNECIMENTO 
+MENSAL DE SOLUÇÃO INTEGRADA DE SOFTWARE, LOCAÇÃO, INSTALAÇÃO E 
+MANUTENÇÃO DE HOSPEDAGEM EM NUVEM, SUPORTE TÉCNICO E 
+CAPACITAÇÃO DE SERVIDORES E PRESTADORES DE SERVIÇOS PARA O SISTEMA 
+MUNICIPAL DA SAÚDE DO MUNICÍPIO DE PIQUET CARNEIRO - CE. 
+ 
+2 JUSTIFICATIVA DA NECESSIDADE DE CONTRATAÇÃO 
+ 
+Faz-se necessário a manutenção dos serviços dentro de padrões de qualidade e eficácia 
+mínimos e capazes de satisfazer as diversas demandas da população, observando, sempre, o 
+interesse público e o atendimento à legislação vigente, mas procurando a otimização da aplicação 
+dos recursos públicos, reduzindo o gasto público, fazendo assim com que a gestão dos serviços de 
+saúde nos municípios brasileiros tenha se tornado cada vez mais complexa e necessária, exigindo 
+dos gestores municipais mais conhecimento e acesso às informações em tempo hábil para tomada 
+de decisões e implementação de ajustes necessários. Além dos problemas asso ciados à gestão 
+própria de sua rede de saúde, os Munícipios também têm a obrigação de atender um conjunto de 
+normativos legais no âmbito federal e estadual, incluindo uso de ferramentas tecnológicas para o 
+fornecimento de dados sobre os serviços prestados com o fim de obter acesso aos recursos 
+financeiros disponibilizados. 
+ Destaca-se ainda que a gestão deve estar atenta ao surgimento de novas tecnologias e 
+utilizá-las para que a vida do cidadão seja facilitada, além de otimizar os atendimentos e sobretudo, 
+em políticas públicas essenciais como na garantia constitucional de assistência à saúde. Com o 
+apoio da tecnologia da informação há maneiras de otimizar estes atendimentos e até mesmo 
+minimizar, custos e consequentemente prestar um serviço com maior agili dade ao cidadão. É 
+necessário que o poder público esteja atento para que as políticas públicas possam ser executadas 
+com maior eficiência e eficácia.   
+ Vale ressaltar que a gestão dos serviços de saúde nos municípios brasileiros tem se tornado cada 
+vez mais complexa e necessária, exigindo dos gestores municipais mais conhecimento e acesso às 
+informações em tempo hábil para tomada de decisões e implementação de ajustes necessários. 
+Além dos problemas associados à gestão própria de sua rede de saúde, os Munícipios também têm 
+a obrigação de atender um conjunto de normativos legais no âmbito federal e estadual, incluindo 
+uso de ferramentas tecnológicas para o fornecimento de dados sobre os serviços prestado com o 
+fim de obter acesso aos recursos financeiros disponibilizados. 
+ Com o objetivo de modernizar e otimizar o sistema de prontuário eletrônico do cidadão no 
+município, propõe-se a contratação de uma empresa especializada em serviços de computação em 
+nuvem (Cloud Computing). Esse serviço contemplaria o forne cimento de ambiente virtual, 
+conhecido como Infraestrutura como Serviço (IaaS), permitindo que o sistema de prontuário 
+eletrônico possa ser acessado de qualquer lugar e em qualquer momento, a partir de uma conexão 
+com a internet. A contratação dessa empresa de Cloud Computing permite ao município ter acesso 
+a uma infraestrutura de TI mais robusta e escalável, com recursos tecnológicos modernos, além de 
+contar com a expertise de uma equipe especializada em serviços de nuvem. Dessa forma, o serviço 
+de prontuá rio eletrônico seria aprimorado, com mais segurança, rapidez e eficiência no 
+
+armazenamento e compartilhamento de informações médicas. Além disso, a solução de Cloud 
+Computing oferece outras vantagens, como a possibilidade de expansão ou redução do ambiente  
+virtual de acordo com as necessidades do município, permitindo que seja escalável, flexível e 
+econômica. Isso resultaria em um melhor gerenciamento dos custos, sem a necessidade de investir 
+em infraestrutura física e servidores. Em resumo, a contratação de uma empresa especializada em 
+serviços de Cloud Computing, contemplando o fornecimento de ambiente virtual (Infraestrutura 
+como Serviço – IaaS), é uma solução tecnológica moderna e eficiente para o município, permitindo 
+que o sistema de prontuário eletrôn ico possa ser aprimorado, mais seguro e com melhor custo -
+benefício. 
+ Para garantir a disponibilidade, o compartilhamento de prontuários, laudos, diagnósticos e 
+exames de forma segura e rápida dos atendimentos realizados rede de saúde municipal, 
+concluímos, que a implantação e manutenção de uma solução tecnológica, integrada e mantida 
+por um único fornecedor e composta por software de prontuário eletrônico integrado, tendo em 
+vista tratar-se de ser um serviço e não condiciona -lo a sua subdivisão em lotes, ne ste caso, se 
+demonstra técnica e economicamente viável e não tem a finalidade de reduzir o caráter 
+competitivo da licitação, visa, tão somente, assegurar a gerência segura da contratação, e 
+principalmente, assegurar, não só a mais ampla competição necessária em um processo licitatório, 
+mas também, atingir a sua finalidade e efetividade, que é a de atender a contento as necessidades 
+da Administração Pública, pois a atividade a ser desenvolvida poderia não lograr êxito tendo o seu 
+objeto fracionado, tudo isso associado ao treinamento continuado de todo o pessoal atuante nos 
+serviços de Saúde do município, é condição essencial para a obtenção dos resultados desejados e 
+maximizar a obtenção dos recursos financeiros com a maior eficiência possível, pois evitará a  
+suspensão, mesmo que parcial, dos serviços de saúde do município.  
+  
+3 DETALHAMENTO DOS SERVIÇOS: 
+ 
+3.1 Descrição e quantidade dos serviços; 
+ITEM DESCRIÇÃO ESPECIFICAÇÃO UND. QTD. 
+01 
+LICENÇA DE 
+SOFTWARE DE 
+GESTÃO PARA O 
+HOSPITAL LUIZ 
+ROBERTO PESSOA 
+AIRES  
+Fornecimento licença de software de 
+gestão em saúde para a unidade, 
+abrangendo o fornecimento continuado 
+da solução com disponibilização da 
+plataforma online, manutenção, 
+treinamento e suporte conforme 
+especificações do termo de referência. 
+12 MESES 
+02 
+SOLUÇÃO DE 
+SOFTWARE PARA 
+REGULAÇÃO 
+MUNICIPAL  
+Fornecimento de licença de software de 
+gestão de regulação para marcação de 
+consultas, exames e procedimentos, 
+abrangendo as necessidades de 
+informatização da Central de Regulação, 
+incluindo a implementação de rotinas de 
+segurança de acesso e backup de dados, 
+fornecimento de nuvem, configuração e 
+fornecimento de servidor, treinamento e 
+suporte, conforme especificações do 
+termo de referência. 
+12 MESES 
+ 
+ 
+
+ 
+4 DETALHAMENTO DOS SERVIÇOS QUE DEVERAM SER CONTEMPLADOS 
+ 
+4.1 Os serviços deverão ser prestados pela contratada conforme as especificações, as características, os 
+quantitativos e demais elementos caracterizadores e descritos neste Termo de Referência, para atender 
+as necessidades da secretaria de saúde da prefeitura de PIQUET CARNEIRO, com duração de 12 
+(doze) meses. 
+ 
+4.1.1 Licença do direito de uso do software de gestão em saúde, em plataforma WEB, disponibilizando 
+acesso a quantidade ilimitada de usuários/profissionais do município de PIQUET CARNEIRO, em 
+caráter não exclusivo, com toda a infraestrutura necessária para o funcionamento do mesmo. 
+4.1.2 Serviço de prontuário eletrônico, com registro eletrônico de datas e detalhes das consultas, 
+encaminhamentos, receitas e exames de forma integrada entre as unidades.  
+4.1.3 Prontuário eletrônico com ferramentas informatizadas que permita o atendimento, admissão, 
+encaminhamento, alta, transferência, evolução, aprazamento e checagem dos pacientes em 
+acompanhamento na clínica médica.  
+4.1.4 Serviço de envio de resultados de exa mes, no formado de imagem e laudos em pdf, por mensagens 
+pelo WhatsApp para os pacientes que foram atendidos nas unidades.  
+4.1.5 Funcionar em única plataforma com múltiplas unidades, permitindo que o usuário logado possa 
+acessar diversas unidades a qual lhe for permitido; 
+4.1.6 Controle de estoque da farmácia com alertas de vencimento e estoque baixo, cadastro de insumos: 
+material médico hospitalar, medicamentos, imunobiológicos e psicotrópicos, integrados a prescrição 
+médica e ao prontuário do paciente;  
+4.1.7 Workflow dinâmico com possibilidade de controle dos processos de trabalho de todos os profissionais 
+de acordo com a necessidade da unidade, geração de relatórios analíticos, dashboards em tempo real, 
+indicadores de desempenho, notas relativas aos atendimentos e pesquisa de satisfação. 
+4.1.8 Deverá registrar todas as ações dos profissionais de saúde realizadas nas unidades ( Log de 
+atendimentos), com vistas a suprir as necessidades de controle e planejamento do atendimento ao nível 
+local. 
+4.1.9 Deve gerar relatórios nominais de prod ução individual de cada profissional por setor da unidade  
+(BPA-I), detalhando as suas atividades. 
+4.1.10 As funcionalidades do Sistema de Gestão em Saúde devem contemplar todos os setores da unidade, 
+especificados, devendo ser mantidas em perfeito funcionamento e totalmente integradas.  
+4.1.11 Todos os módulos do sistema deverão ser desenvolvidos pela proponente e não será permitida, 
+parcialmente ou totalmente sua terceirização.   
+ 
+ 
+ 
+1 ESPECIFICAÇÃO ITEM 0 1 - LICENÇA DE SOFTWARE DE GESTÃO  PARA O 
+HOSPITAL LUIZ ROBERTO PESSOA AIRES 
+ 
+1.1 A descrição do Sistema de Gestão em Saúde, observando -se os requisitos de entrega prioritária, foi 
+dívida em módulos e as funcionalidades mínimas que o sistema deverá atender: 
+ 
+1.2 DAS FUNÇÕES DE OPERAÇÃO 
+ 
+1.2.1 O sistema deverá realizar a geração automatizada de arquivos a serem exportados para os sistemas 
+de informação do Ministério da Saúde;  
+1.2.2 CNES última versão– Importar arquivos XML do CNES; 
+1.2.3 SIGTAP – Importar o Sistema de Gerenciamento da Tabela de Procedimentos do SUS; 
+
+1.2.4 SIA – Exportar dados de produção para o SIA no formado de BPA individualizado.  
+1.2.5 O sistema deve garantir que as senhas dos profissionais que irão utilizar o sistema atendam 
+minimamente as seguintes condições: Permitir parametrização do tipo de caracteres utilizad o para 
+compor a senha (letras maiúsculas, minúsculas, números, caracteres especiais), permitir a 
+parametrização da quantidade mínima de caracteres para compor a senha, permitir a parametrização 
+do tempo de validade da senha após o cadastro. Para a apresent ação os parâmetros deverão ser 
+alterados e novas senhas geradas, verificando se os mesmos estão sendo respeitados.  
+1.2.6 Os acessos dos profissionais deverão respeitar suas categorias profissionais, impedindo que exista o 
+preenchimento de informações por profis sionais não qualificados (Ex.: acesso ao CID por 
+profissionais não qualificados, acessos a realização de procedimentos por profissionais que não 
+correspondam as regras estipuladas pelo ministério da Saúde).  
+1.2.7 O sistema deverá estar baseado em tecnologias es caláveis de “Clood Computing”, não havendo 
+limitações técnicas para sua utilização de forma eficiente pelos profissionais de saúde.  
+1.2.8 O sistema deve ser multiusuário, podendo mais de um usuário inserir informações, simultaneamente 
+numa mesma tarefa do módulo Registro Clínico, com total integridade dos dados, respeitando o perfil 
+de acesso.  
+1.2.9 Permitir a comunicação, envio e recebimento de dados através da internet, em qualquer tipo de 
+tecnologia (por exemplo:  banda larga, rede fixa, satélite, 3G e rádio). Em outros termos, o sistema 
+deverá funcionar estando os estabelecimentos de saúde conectados à rede através de uma conexão 
+permanente.  
+1.2.10 O sistema deverá importar todos os cadastros de pacientes, profissionais e famílias referentes aos 
+sistemas de base federal: CADSUS e e-SUS.  
+1.2.11 A solução deverá apresentar-se totalmente em português, como escrito no Brasil. 
+1.2.12 O sistema deve cumprir regras de backup com rotinas que garantam a segurança dos dados dos 
+pacientes no formato de cópia e também de forma replicada. 
+1.2.13 Deve ser possível a geração de pulseiras de identificação do paciente, por meio de impressão a pulseira 
+deve registrar as informações: Nome do paciente, data de nascimento, sexo, data de admissão, nome 
+da unidade de atendimento, código de identificação (po de ser código de barras ou Qr -code), após o 
+paciente ser atendido na classificação de risco a pulseira deve identificar o cor da classificação do 
+paciente. A impressão deve estar disponível para ser gerada e impressas nos setores: recepção e 
+classificação de risco.  
+ 
+1.3 SERVICE HELP DESK 
+1.3.1 Este serviço será destinado de apoio ao usuário final com problemas operacionais do software e deverá 
+apresentar as seguintes características:  
+ 
+1.3.2 Atendimento via chat (plataforma de comunicação) no próprio sistema, disponível e m qualquer 
+página por qualquer usuário esteja logado, onde disponibilize também o número da central de 
+atendimento, seguindo também de comprovação, validado e contabilizado pelo sistema de 
+atendimento;  
+1.3.3 Atendimento por e-mail;  
+1.3.4 Atendimento presencial;  
+1.3.5 A empresa atenderá aos chamados da coordenação da unidade de saúde, sempre que ela solicitar, 
+para resolver questões mais urgentes, que não possam aguardar a resposta por chat ou e-mail e não se 
+enquadrem como questões operacionais de software.   
+1.3.6 O serviço deve ficar disponível 7/7 (Sete dias por semana), no mínimo de 07 às 19 horas por dia; 
+1.3.7 Todas as despesas decorrentes destes deslocamentos são de responsabilidade do contratado, podendo 
+ser estabelecido a presença de uma vez por mês de forma presencial.  
+ 
+ 
+
+1.4 USABILIDADE 
+ 
+1.4.1 O sistema deve conter interface WEB e Cliente-servidor para todas as funcionalidades de prontuário 
+eletrônico, sem necessidade de utilização de servidor local;  
+1.4.2 Suportar todo o histórico de atendimento do cidadão, com registro longitudinal da condição de saúde 
+e intervenções, que devem ser visualizadas de forma cronológica. Suportar a apresentação de alertas, 
+lembretes e avisos, tais como alergias e resultados de exames, os quais deverão ser necessariamente 
+exibidos sempre que se abrir a ficha do cidadão.  
+1.4.3 Visualização do histórico clínico durante o atendimento. A qualquer momento durante o atendimento 
+deve ser possível visualizar o histórico clínico do paciente com as informações de todos os 
+atendimentos anteriores. 
+1.4.4 Em caso de solicitação de exames complementares deve ser possível acompanhar o status em que se 
+encontra o pedido. 
+1.4.5 O sistema deve conter e utilizar como padrão e obrigatória a Classificação Internacional de Doenças 
+- CID- 10. 
+1.4.6 Deverá utilizar o padrão de classificação de risco da Política Nacional  de Humanização, Humaniza 
+SUS. 
+ 
+1.5 SEGURANÇA 
+ 
+ 
+1.5.1 A solução deverá controlar o acesso e fornecer rastreabilidade através de “logs” de todos os acessos e 
+tentativas de acesso dos profissionais ao atendimento do paciente através de senha. 
+1.5.2 O sistema deverá garantir que cada profissional tenha login único, senha pessoal no acesso ao sistema 
+independente do módulo que esteja utilizando.  
+1.5.3 O sistema deverá gerenciar perfis de acesso que podem ser combinados para dar permissão especial 
+aos logins específicos do sistema. 
+1.5.4 O sistema deve permitir que o profissional utilize o mesmo login para acesso a mais de uma unidade 
+de saúde vinculada ao seu usuário. 
+1.5.5 Os acessos dos profissionais deverão respeitar suas categorias profissionais, impedindo que exista o 
+preenchimento de informações por profissionais não qualificados (Ex.: acesso ao CID por 
+profissionais não qualificados, acessos a realização de procedimentos por profissionais que não 
+correspondam as regras estipuladas pelo ministério da Saúde).  
+1.5.6 Deve permitir a desativação de profissionais que não fazem mais parte do quadro de funcionários da 
+unidade. 
+ 
+1.6 COMPATIBILIDADE 
+ 
+1.6.1 O Sistema Gerenciador de Banco de Dados deverá ser relacional de Grande porte, com garantia de 
+manutenção e evolução tecnológica, assim como escalabilidade;  
+1.6.2 O sistema deve ser multiusuário podendo mais de um usuário inserir informações, simultaneamente 
+numa mesma tarefa, com total integridade dos dados, respeitando o perfil de acesso;  
+1.6.3 O sistema deverá realizar geração automatizada de arquivos para serem importados com os sistemas 
+de informação do Ministério da Saúde: (Comprovação do atendimento por declaração do licitante) 
+SIA (BPA - Magnético) conforme layout da competência atual. 
+1.6.4 Exportar dados de produção em formato .txt. Antes de gerar o arquivo, deve ser possível verificar as 
+inconsistências relativas ao período desejado; 
+1.6.5 O sistema deverá conter e utilizar como padrão todos os procedimentos padronizados pelo Ministério 
+da Saúde pela tabela SIGTAP;  
+ 
+1.7 UNIDADES 
+
+ 
+1.7.1 Deve permitir o registro de dados de identificação da Unidade/Estabelecimento de Saúde, conforme 
+padrões do CNES.  
+1.7.2 Deve permitir o registro de dados de identificação dos equipamentos da Unidade/Estabelecimento 
+de Saúde, conforme padrões do CNES. 
+1.7.3 Deve permitir o registro de dados de identificação do subtipo da Unidade/Estabelecimento de Saúde, 
+conforme padrões do CNES.  
+1.7.4 Deve permitir o registro de dados de identificação das equipes de saúde, conforme padrões do CNES.  
+ 
+ 
+1.8 PROFISSIONAIS 
+ 
+1.8.1 Deve permitir o registro de dados de identificação  do profissional de saúde, conforme padrões do 
+CNES. 
+1.8.2  Deve permitir a vinculação do profissional nos estabelecimentos de saúde;   
+1.8.3 Deve permitir o registro do profissional de saúde com seu conselho, conforme padrões de cada 
+entidade;  
+1.8.4 Deve permitir o registro de dados de identificação dos profissionais das equipes de saúde, conforme 
+padrões do CNES;  
+a. CNS 
+b. CPF  
+c. Nome 
+d. Data de nascimento 
+e. CBO 
+f. Sexo 
+1.8.5 Deve permitir o registro de informações de contrato: 
+a. Contratado,  
+b. Concursado,  
+c. Efetivo, 
+d. Cooperado. 
+ 
+1.9  PROCEDIMENTOS 
+ 
+1.9.1 Deve permitir o registro de procedimentos seguindo padrão do SIGTAP; 
+1.9.2 Deve ser possível rastrear qual profissional solicitou e quem executou o procedimento para cada 
+paciente; 
+1.9.3 Deve existir regras para restringir os procedimentos de acordo com o CBO dos profissionais, evitando 
+assim inconsistências;  
+1.9.4 Deve permitir vincular o procedimento a um serviço/Classificação específico; 
+1.9.5 Deve ser possível registrar procedimentos tardios, fora do atendimento padrão; 
+1.9.6 Registro dos procedimentos médicos realizados: Deve permitir o registro da atividade realizada, 
+associando a um cidadão e contendo a identificação do profissional que realizou a atividade, a data, 
+o horário e o local de administração da medicação; 
+1.9.7 Permitir o registro de realização de proced imentos de enfermagem: Permitir o registro dos 
+procedimentos realizados, associando a um cidadão e contendo a identificação do profissional que 
+realizou a atividade, a data, o horário e o local de administração da medicação. 
+1.9.8 Permitir a inserção de observações e dados clínicos durante a realização de procedimento; 
+1.9.9 Deve exigir a vinculação do profissional solicitante do procedimento – contendo minimamente, 
+Nome do profissional, número do conselho profissional e data da solicitação; 
+
+1.9.10 Deve apresentar os dados antropométricos básicos medidos no último acolhimento do cidadão; 
+1.9.11 Deverá permitir confirmar a realização do procedimento sem a necessidade de novas pesquisas. No 
+momento da confirmação de realização deve permitir o registro de informações específicas  do 
+procedimento – laudo de conclusão; 
+1.9.12 Na tela de realização de procedimentos deve diferenciar de forma visual procedimentos que podem 
+ser realizados dentro da unidade de saúde; 
+1.9.13 Permitir a visualização de procedimentos prescritos como pendentes para profis sionais realizarem 
+(médicos, da equipe de enfermagem e outros); 
+1.9.14 Deve ser visualizado os pacientes que estão aguardando realização do procedimento e os que já 
+realizaram o procedimento solicitado. 
+ 
+1.10 CIDADÃO 
+ 
+1.10.1 Deve gerar automaticamente o número do prontuário do cidadão, que corresponde ao número 
+eletrônico do Prontuário do Cidadão; 
+1.10.2 Número de contato para emergência. O número e o nome da pessoa devem ser preenchidos de forma 
+obrigatória; 
+1.10.3 Nome completo sem abreviatura; 
+1.10.4 Nome social sem abreviatura, quando indicado um nome social o sistema deve sempre nas pesquisas 
+de cidadãos utilizar este nome e não mais ao nome oficial do cidadão. O nome oficial deve ser 
+mantido para fins legais; 
+1.10.5 Sexo (masculino / feminino);  
+1.10.6 Data de nascimento - Formato – dia/mês/ano  
+1.10.7 Nome da mãe completo sem abreviatura   
+1.10.8 Nome do pai completo sem abreviatura   
+1.10.9 Informar a raça/cor do cidadão  
+a. Branca  
+b. Negra  
+c. Amarela  
+d. Parda  
+e. Indígena  
+f. Sem informação   
+1.10.10 Contato: Número do celular e WhatsApp  
+1.10.11 Definir idade. Permitir o preenchimento, ideal que o sistema preencha automaticamente a partir da 
+data de aniversário; 
+1.10.12 Descrição do nome e código do município conforme padrão usado pelo DATASUS. Sigla da Unidade 
+Federativa. A seleção de estado e município de nascimento devem estar associadas, de modo a 
+impedir selecionar UF diferente daquela em que o município está localizado;  
+1.10.13 Data do cadastro do cidadão no sistema; 
+1.10.14 Profissão; 
+1.10.15 Tipo do Cartão Nacional de Saúde;  
+1.10.16 Número do Cartão Nacional de Saúde; 
+1.10.17 Deve indicar se o Cidadão está sem documento forte – sendo considerados como documentos fortes 
+RG ou CPF ou Certidões); 
+1.10.18 Deve ser preenchido automaticamente pela base nacional, caso cidadão tenha algum documento 
+forte; 
+1.10.19 Tipo de documento apresentado; 
+1.10.20 Carteira de identidade   
+1.10.21 Apresenta o número do CPF e digito verificador, fazendo validação, não permitindo a inserção de 
+CPF inválido ou repetidos; 
+
+1.10.22 E-mail do cidadão; 
+1.10.23 Deve permitir registrar mais de um telefone para o cidadão; 
+1.10.24 Deve permitir estabelecer DDD automático, podendo ser alterado caso o cidadão não more na  
+localidade; 
+1.10.25 Deve permitir o registro de um novo endereço, associando o cidadão; 
+1.10.26 Deve informar a Unidade básica de Saúde que o paciente é atendido. 
+ 
+1.11 RECEPÇÃO 
+ 
+1.11.1 Para efetuar um novo cadastro de cidadão na recepção, deve ser preenchido os campos citados 
+anteriormente de forma automática com os dados buscados pelo número de CNS, junto a base 
+nacional do DataSUS. 
+1.11.2 Permitir efetuar a pesquisa pelo nome do cidadão – exigindo no mínimo o primeiro nome com no 
+mínimo 5 caracteres.  
+1.11.3 Permitir otimizar a pesquisa utilizando do cidadão preenchendo a data de nascimento. 
+1.11.4 Permitir otimizar a pesquisa utilizando o nome da mãe. 
+1.11.5 Permitir efetuar a pesquisa do cidadão pelo número do Cartão nacional de Saúde – se o usuário 
+possuir mais de um cartão nacional o sistema deverá permitir localizar por qualquer um deles.  
+1.11.6 Deve permitir a escolha do destino do paciente, configurado para a unidade, podendo ser alterado 
+caso necessário.    
+1.11.7 O recepcionista deve ter a visualização do total de pacientes que está aguardando consulta e total de 
+pacientes aguardando classificação, deve ser listado com nome e tempo de espera. 
+1.11.8 Deve ser possível editar as informações de um paciente já cadastrado. 
+1.11.9 A recepção deve exibir a lista com todos os pacientes que estão em atendim ento na unidade, 
+informando o nome do paciente, o tempo de espera, o destino e o status dele. 
+1.11.10 Deve ser possível imprimir a ficha de atendimento do paciente na recepção. 
+1.11.11 Deve ser possível chamar o paciente pela senha informando no painel de chamados o númer o da 
+senha e o guichê que o paciente deve comparecer. 
+ 
+ 
+1.12 PRONTUÁRIO ELETRÔNICO  
+ 
+1.12.1 Deve registrar e reunir de forma eletrônica e online os dados inerentes aos atendimentos e/ou serviços 
+de saúde prestados ao paciente, na rede especializada, urgência e emergência e hospitalar deverão ser 
+contempladas, de forma integral, quanto às informações geradas através dos atendimentos prestados. 
+A sua integração entre as unidades, e deverá compor o Histórico de Saúde do paciente, dando ao 
+profissional de saúde e aos gesto res o conhecimento, dimensionamento e direcionamento para 
+execução das ações necessárias. 
+1.12.2 Deve possibilitar acessar o histórico de atendimentos do paciente através de visualização das 
+informações no formato de linha do tempo.  
+1.12.3 Deve possibilitar acessar o histórico de atendimentos do paciente do sistema e -SUS PEC, através de 
+visualização das informações no formato de linha do tempo.  
+1.12.4 Todas as informações de fichas, evolução, atestado, receitas, histórico, prescrições que compõem o 
+atendimento do paciente devem ser organizadas e visualizadas no prontuário do paciente. 
+1.12.5 Deve exibir além do histórico de atendimentos o histórico de medicação, onde exibirá os 
+medicamentos prescritos, dispensados, com quantidade, total, valor, profission al que dispensou, 
+profissional que checou, profissional que prescreveu para cada atendimento. Essa exibição deve ser 
+em formato de linha do tempo. 
+ 
+ 
+1.13 ORGANIZAÇÃO DE FILAS 
+
+ 
+1.13.1 Permitir estruturação do atendimento por filas, exibindo o nome, idade, classificação e tempo de 
+espera.  
+1.13.2 Permitir que as filas sejam agrupadas por tipo de atendimento. Quando ordenada para um 
+determinado tipo de atendimento deverá mostra a visualização da lista de pacientes aguardando para 
+aquele determinado setor, com a quantidade de pacientes e quando a fila for do consultório deve ser 
+exibido os pacientes que estão: Aguardando atendimento, em atendimento e aguardando reavaliação, 
+ao selecionada a fila desejada deve mostrar todos os pacientes que se encontram com o status 
+selecionado.  
+1.13.3 As filas de atendimentos de urgência e emergência deverão ser listadas respeitando a classificação por 
+cores conforme protocolo do humaniza SUS, onde o paciente da cor vermelha deve ficar em primeiro 
+da lista, o amarelo, verde a azul seguindo essa ordem deve ser listado. 
+1.13.4 Permitir que a seleção de pacientes na fila seja feita apenas pelo profissional que irá fazer o 
+atendimento (Ex. consulta agendada com um médico especialista só poderá ser atendida por ele).  
+1.13.5 Permitir da evasão ao paciente da fila de atendimento e retornar esse atendimento caso necessário. 
+ 
+1.14 PAINEL DE CHAMADO 
+ 
+1.14.1 A solução deverá disponibilizar ferramenta de Painel de chamadas apresentando o nome do paciente, 
+local onde ele deve se direcionar. 
+1.14.2 No momento do chamado deve ser emitido um sinal sonoro e após deve ser feita a leitura em voz do 
+nome completo do paciente e o local que ele deve comparecer; 
+1.14.3 O painel deve possibilitar a inclusão de vídeos, sem limite de quantidade de vídeos que devem 
+reproduzir de forma automática. Os vídeos devem ser reproduzidos no painel num tamanho maior 
+ou igual a 40% da tela. 
+1.14.4 Permitir acompanhar as chamadas já realizadas com a exibição de até quatro rótulos com informações 
+dos chamados recentes, apresentando o local que chamou o paciente. 
+1.14.5 Permitir o cadastro ilimitado de painéis que podem ser configurados para cada setor e para cada 
+estágio de atendimento especificando descrição para visualização. Possibilitar definir o painel 
+eletrônico utilizado para visualização. 
+1.14.6 Deve ser possível criar painéis independentes onde vai chamar somente os pacientes que aguardam 
+atendimento, outro para os pacientes do Centro de imagem e outro para os pacientes. 
+1.14.7 Deve ser possível criar um painel somente para chamar os pacientes que aguardam ser reavaliados 
+nas unidades anteriores. 
+ 
+1.15 FARMÁCIA 
+ 
+1.15.1 Permitir cadastrar medicamentos, material e itens utilizados na unidade com descrição de: Nome, 
+código de barra, categoria, concentração, unidade de medida, forma de dispensação, volume, 
+descrição, lote, validade e valor. 
+1.15.2 Deve ser possível cadastrar fornecedores; 
+1.15.3 Permitir controlar mais de um estoque de forma centralizada, com opções de dispensação por setores 
+e transferências dentro da mesma unidade de saúde. 
+1.15.4 Deve ser possível gerenciar medicamentos, imunobiológicos e insumos, dever á controlar de forma 
+online o recebimento por parte do setor competente, distribuição e administração, dispensação e 
+aplicação de forma individualizada, permitindo a gestão de estoque de forma segura, evitando 
+desperdícios. 
+1.15.5 Permitir a criação de vários estoques sem limitações, podendo cada um ser gerenciado por 
+profissionais autorizados. 
+
+1.15.6 Deve ser possível configurar as permissões que cada profissional autorizado pode efetuar no estoque 
+da farmácia, como: permissão para entradas, para saídas, para transferência, para gerar relatórios, 
+para visualizar estoques.  
+1.15.7 Permitir a dispensação de medicamentos a partir das prescrições médicas; registrando 
+obrigatoriamente o profissional emissor, com seu conselho profissional, medicamento, via de 
+administração, quantidade prescrita e posologia, somente poderá ser entregue para um paciente com 
+prescrição ativa.  
+1.15.8 Para a dispensação de medicamentos prescrito dentro da unidade deve estar totalmente integrado a 
+farmácia com todos os dados da prescrição, não sendo nec essário que se preencha informações no 
+momento da dispensação. Todas as informações devem ser originadas diretamente do atendimento 
+já realizado no consultório. 
+1.15.9 Deve ser possível dispensar itens pelo código de barras do produto; 
+1.15.10 Ao dispensar deve registrar  o nome do profissional que liberou a medicação com data e hora da 
+dispensação. 
+1.15.11 Ao dispensar deve ser possível registrar o nome de quem recebeu a medicação. 
+1.15.12 No momento da dispensação devem ser apresentados todos os lotes e validade, disponíveis no 
+estoque, para o produto escolhido, ordenados por data de validade para que o profissional possa 
+efetuar a entrega e registrar em cada lote a quantidade entregue, podendo numa mesma entrega serem 
+fornecidos medicamentos de lotes diferentes.  
+1.15.13 A soma das quantidades de medicamentos indicados por lote deve obrigatoriamente ser igual à 
+quantidade total registrada como entregue.  
+1.15.14 No momento da dispensação deve ser possível consultar toda a relação de medicamentos recebidos 
+anteriormente pelo usuário, sem a necessidade de pesquisas adicionais.  
+1.15.15 Deve existir diretamente na tela de dispensação a possibilidade de encaminhamento do paciente para 
+realização da administração do medicamento dentro da unidade.  
+1.15.16 Deve ser possível gerar inventário dos itens no estoque escolhido contendo nome do item, unidade de 
+medida, quantidade atual, entradas e saídas no período, podendo ser escolhido por dias, semanas, 
+mês e por horário. 
+1.15.17 Deve disponibilizar relatórios de entradas, com filtros por produto, fornecedor, número da nota, 
+estoque, categoria de produtos, por períodos podendo ser escolhido por dias, semanas, mês e por 
+horário. 
+1.15.18 Permitir movimentação administrativa de itens definindo o tipo de movimentação, como: Saída 
+coletiva, saída individual, perca, transferência, permuta, doação, empré stimo, ajuste de estoque e 
+transferência com as suas respectivas quantidades. Deve ser possível gerar relatórios com 
+possibilidade de filtros por produto, estoque, tipo de saída, destino, por períodos podendo ser 
+escolhido por dias, semanas, mês e por horário. 
+1.15.19 Permitir realizar pedidos de reposição de estoque, com visualização de média de consumo diário, 
+podendo ser configurado o período desejado para o cálculo da média.  
+1.15.20 Permitir realizar o recebimento dos itens transferidos, efetuando a entrada dos itens no estoque que 
+recebeu automaticamente.  
+1.15.21 Permitir controlar mais de um estoque de forma centralizada, com opções de dispensação por setores 
+dentro da mesma unidade de saúde. 
+1.15.22 Permitir gerar o relatório de posição de estoque dos itens em estoque, definindo o período desejado. 
+1.15.23 Os relatórios devem ser gerados em formato .pdf e excel obrigatoriamente.  
+1.15.24 Deve ser permitido configurar para cada produto cadastrado o seu estoque mínimo e a quantidade de 
+dias para alerta de vencimento. 
+1.15.25 Deve existir vinculo da prescriç ão médica aos medicamentos que estão no estoque habilitado, só 
+permitindo a prescrição de medicação que tem em estoque. 
+1.15.26 Deve ser possível configurar se o item pode ser prescrito ou não, assim mesmo o item estando em 
+estoque o médico não vai poder prescreve-lo. 
+1.15.27 Deve possibilitar a configuração se o item tem obrigatoriedade ou não de lote. 
+
+1.15.28 O tipo de dispensação individual deve permitir que o cidadão seja cadastrado e atendido diretamente 
+na dispensação, sem a necessidade de novas pesquisas ou de se colocar o usuário na fila  de 
+atendimento. 
+ 
+1.16 GESTÃO E LOGISTICA DE SUPRIMENTOS 
+ 
+1.16.1 Deve controlar, movimentar diversos locais de estoque nas unidades de saúde. 
+1.16.2 Possibilitar o controle de estoque de medicamentos, material de limpeza, insumos, material de 
+escritório e gênero alimentícios por lote do fabricante, data de vencimento ou quantidade; 
+1.16.3 Possibilitar a impressão de etiquetas para identificação de medicamentos e materiais; 
+1.16.4 Deve permitir o cadastro de fornecedores; 
+1.16.5 Estimar o consumo dos medicamentos co m base na demanda pelo cálculo da média de consumo 
+diário, onde o tempo de analise pode ser configurado de acordo com a necessidade da unidade; 
+1.16.6 Permitir a entrada, saída, transferências de materiais, medicamentos, insumos; 
+1.16.7  Permitir a realização de pedidos  a partir dos estoques mínimo e ideal definidos para cada local de 
+estoque. Gerar pedidos de compras e requisição de medicamentos. 
+1.16.8 Permitir configurar os perfis de acesso ao módulo de forma que cada operador tenha permissões ou 
+restrições de acordo com a necessidade do gestor. 
+1.16.9 Emitir alerta de produtos com vencimento próximo, onde a cada produto deve ser possível estimar 
+esse tempo. 
+1.16.10 Deve ser possível gerar inventário dos itens no estoque escolhido contendo nome do item, unidade de 
+medida, quantidade atual, entradas e saídas no período, podendo ser escolhido por dias, semanas, 
+mês e por horário. 
+1.16.11 Deve disponibilizar relatórios de entradas, com filtros por produto, fornecedor, número da nota, 
+estoque, categoria de produtos, por períodos podendo ser escolhido po r dias, semanas, mês e por 
+horário 
+ 
+1.17 SALA DE MEDICAÇÃO 
+ 
+1.17.1 Os profissionais que atuam na administração de medicação na emergência: técnicos de enfermagem, 
+auxiliar de enfermagem e enfermeiros devem ter acesso ao sistema para as seguintes atividades: 
+ 
+1.17.1.1 Visualizar os pacientes que estão com solicitação de medicação feita pelo consultório médico 
+em formato de fila, onde deve ser ordenada de acordo com cor da classificação de risco do paciente; 
+1.17.1.2 A fila deve exibir o nome do paciente, quantidade de medicação prescrita, cor da classificação 
+e tempo de espera; 
+1.17.1.3 O paciente deve permanecer na fila até a liberação do seu atendimento pelo profissional; 
+1.17.1.4 Deve ser possível visualizar o status que o paciente se encontra, como: Aguardando medicação, 
+aguardando checagem, aguardando liberação; 
+1.17.1.5 Visualizar todas as informações da prescrição realizada pelo médico;  
+1.17.1.6 Solicitar a medicação a farmácia; 
+1.17.1.7 Dispensar medicação disponível no seu estoque pelo código de barras do produto; 
+1.17.1.8 Visualizar o lote, validade e a quantidade dos medicamentos disponíveis para dispensar; 
+1.17.1.9 Fazer a checagem da medicação administrada de cada paciente de forma individual, 
+visualizando a medicação a posologia solicitada na prescrição; 
+1.17.1.10 Informar a via de administração que foi aplicada a medicação no paciente; 
+1.17.1.11 Liberar o paciente que finalizou a medicação e já está liberado; 
+1.17.1.12 Na liberação o sistema deve destinar automaticamente o paciente para reavaliação médica, caso 
+o médico tenha solicitado reavaliação e destinar para alta caso o médico tenha solicitado alta após a 
+medicação; 
+
+1.17.1.13 Deve ser possível os profissionais retornarem, a qualquer momento, o paciente para o 
+consultório médico em casos de reação alérgica, agravo do caso, falta de medicação, etc. Sempre com 
+justificativa; 
+1.17.1.14 O sistema deve possibi litar o registro de extravio da medicação dispensada e a devolução da 
+medicação em caso do paciente se recusar a tomar a medicação; 
+1.17.1.15 O sistema deve capturar os registros dos profissionais que realização a checagem de medicação, 
+liberação do pacientem, retorno do paciente e registro de extravio, informando o nome completo do 
+profissional, medicação checada, data, hora, número do registro de classe e via de administração; 
+1.17.1.16 Para garantir a integridade das informações os registros de checagem de medicação, libera ção 
+do pacientem, retorno do paciente e registro de extravio devem ser feitos pelo usuário e senha pessoal 
+do profissional ou por função de autenticação semelhante; 
+1.17.1.17 Deve gerar a ficha de atendimento com a checagem de medicação assinada digitalmente 
+utilizando o padrão ICP-Brasil. 
+ 
+1.18 SERVIÇO DE MENSAGEM POR WHATSAPP E E-MAIL  
+ 
+1.18.1 O sistema deverá fornecer plataforma de serviço de envio de mensagens de texto para aparelhos de 
+Smartfone com envio de alertas pelo Whatsapp informando o progresso do atendimento do paciente, 
+podendo o alertar ser enviado para o paciente ou seu responsável.  
+1.18.2 O sistema deve permitir o envio de mensagem, para o paciente, contendo os laudos de exames 
+laboratoriais em formato .pdf pelo número de Whatsapp cadastrado no sistema. 
+1.18.3 O sistema deve permitir o envio de mensagem, para o paciente, contendo as imagens de exames de 
+radiografia em formato .png pelo número de Whatsapp cadastrado no sistema. 
+1.18.4 Deverá enviar alertas de itens com de estoque baixo e co m vencimento próximo do tempo de alerta 
+de vencimento, de forma automática para os números cadastrados via e-mail e Whatsapp. 
+1.18.5 Deve ser possível configurar a frequência dos recebimentos das mensagens de alerta de estoque baixo 
+e com vencimento próximo, podendo ser: diário, semanal, mensal. 
+1.18.6 Esta solução deverá ser desenvolvida pela contratada, não será permitido terceirização deste serviço. 
+Reservando-se apenas da API com o próprio Whatsapp. 
+ 
+1.19 CLASSIFICAÇÃO DE RISCO 
+ 
+1.19.1 O sistema deve permitir a inserção das informações descritas abaixo: 
+1.19.1.1 Motivo do atendimento; 
+1.19.1.2 Pressão Arterial Sistólica Pressão Arterial Diastólica (Para ambas, o formato é: 000 mm Hg 
+(número inteiro) Mínimo: 0 mmHg Máximo: <350 mm Hg); 
+ 
+1.19.1.3 Valor da frequência cardíaca; 
+1.19.1.4 Valor da temperatura corporal mensurada. Formato: 00,0 ºC; 
+1.19.1.5 Frequência Respiratória: Formato: 000 irpm. O valor deste dado deve ser: Mínimo: = 20 irpm 
+Máximo: ≤ 250 irpm; 
+1.19.1.6 Peso (mínimo – 0,000 kg; máximo – 300 kg); 
+1.19.1.7 Altura/Estatura (mínimo – 0,0 cm; máximo – 30cm); 
+1.19.1.8 Cálculo do resultado da Escala de Coma de Glasgow: 
+a. Abertura Ocular 
+b. Resposta Verbal 
+c. Resposta Motora 
+1.19.1.9 Deve calcular o valor do escore final de forma automática de acordo com as respostas do 
+profissional; 
+1.19.1.10 Deve exibir o resultado como: Trauma leve, trauma moderado ou trauma grave. 
+1.19.1.11 Deve ser possível cadastrar alergias do paciente. 
+1.19.1.12 Deve registrar se paciente tem queixas de diarreia e se tem queixa de insuficiência das vias 
+aéreas superiores – IVAS; 
+
+1.19.1.13 Deve registrar se o paciente é pediátrico; 
+1.19.1.14 Deve ser possível o registro da cor da classificação de risco, podendo ser: azul, verde, amarela 
+ou vermelha, de acordo com o protocolo Humaniza SUS; 
+1.19.1.15 Deve ser possível informar prioridade para o atendimento do paciente, onde o sistema vai 
+indicar na fila do consultório qual o tipo de prioridade foi registrado na classificação de risco; 
+1.19.1.16 O profissional poderá encaminhar o paciente para destinos pré -configurados de acordo com a 
+necessidade da unidade, como: consultório, sala de procedimento, emergência, radiografia, 
+laboratório, etc. 
+ 
+ 
+1.20 CONSULTÓRIO MÉDICO  
+ 
+1.20.1 O médico para atendimento dos pacientes que estão na emergência/consultório, na sala vermelha ou 
+na observação, o sistema deve permitir a inserção das informações, descritas abaixo: 
+ 
+1.20.1.1 Campo discursivo para anamnese; 
+1.20.1.2 Campo discursivo para exame físico; 
+1.20.1.3 Campo discursivo para conduta; 
+1.20.1.4 Diagnóstico clinico com inserção do CID-10 deve ser obrigatório; 
+1.20.1.5 Deve utilizar pesquisa tanto pelo código quanto por qualquer parte do texto da descrição do 
+CID; 
+1.20.1.6 Deve permitir o registro de procedimento, trazendo uma relação dos procedimen tos possíveis 
+de serem realizados naquele atendimento, sem que seja necessária a pesquisa em toda a tabela 
+SIGTAP. 
+1.20.1.7 Deve ser possível o médico realizar as seguintes atividades de forma informatizada: 
+1.20.1.8 Permitir visualizar o prontuário do paciente sem a necess idade de sair da tela de atendimento 
+ou necessidade de pesquisas adicionais.  
+1.20.1.9 Deve ser apresentado de forma estruturada onde cada atendimento deve ser exibido com a 
+descrição: 
+1.20.1.10 Unidade do atendimento; 
+a) Descrição da consulta realizada; 
+b) Data e hora do atendimento; 
+c) Nome do profissional que atendeu; 
+d) Medicamentos prescritos; 
+e) Nome do profissional que prescreveu; 
+f) Procedimentos solicitados e realizados; 
+g) Encaminhamentos para especialistas ou para outras unidades de atendimento; 
+h) Laudos de exames, tanto laboratoriais quanto de radiografia; 
+i) Evoluções; 
+ 
+ 
+1.20.1.11 Permitir a criação de prescrições com solicitação de medicação que será administrada no 
+paciente, informando o nome da medicação, concentração, posologia (com atalho rápido para 
+posologia favorita), suspender item da prescrição, adicionar novos itens em prescrição finalizada, 
+editar prescrição, duplicar prescrição e agendar prescrição. 
+1.20.1.12 Deve permitir a criação de prescrições favoritas para cada profissional médico, onde ele pode 
+criar um nome para a prescrição e adicionar medicamentos e posologias que achar necessário.  
+1.20.1.13 Deve permitir solicitar a realização de procedimentos na prescrição, como também cuidados 
+gerais e orientações. 
+1.20.1.14 Deve ser possível imprimir a prescrição com as informações:  Nome do paciente, nome do 
+medicamento, concentração, posologia, data e hora da prescrição e da impressão, médico que 
+prescreveu e médico que editou (caso tenha sido editada). 
+1.20.1.15 Deve ser possível alterar a ordem dos itens prescritos de acordo com a necessidade do médico; 
+
+1.20.1.16 Deve ser exibid o a lista das prescrições do atendimento do paciente, onde elas devem ser 
+organizadas pela data da criação/edição. Deve estar sinalizada se é uma prescrição ativa ou expirada. 
+1.20.1.17 A prescrição é ativa pelo período de 24hrs a partir do horário que foi criada, a pós esse tempo 
+ela deve ser marcada como “expirada”, assim ela é suspensa e não pode ser editada, tendo que ser 
+feita uma nova prescrição. 
+1.20.1.18 Deve ser possível solicitar exames pelo o sistema, exibindo a relação de exames que são 
+realizados pela unidade, caso o exame não esteja na relação deve ser feita uma requisição a parte. Os 
+exames devem ser buscados pelo nome ou pelo apelido. 
+1.20.1.19 Deve ser possível sinalizar prioridade para cada exame solicitado, com: baixa ou alta. 
+1.20.1.20 Deve ser possível acompanhar o status da so licitação de exames, como: coletado, enviado, 
+disponível. 
+1.20.1.21 Deve ser possível visualizar o resultado do exame no atendimento do paciente, informando 
+qual está concluído e qual está aguardando resultado. 
+1.20.1.22 Deve ser possível visualizar as solicitações e resultados de exames anteriores do paciente; 
+1.20.1.23 Deve ser possível criar protocolos clínicos da unidade para a solicitação de exames para 
+problemas recorrentes apresentados pelos pacientes.  
+1.20.1.24 O médico deve ter possibilidade de criar solicitação de exames favoritos, ond e vai poder 
+nominar uma lista de exames que ao selecionar o nome da lista os exames que fazem parte da lista 
+serão solicitados automaticamente. 
+1.20.1.25 Deve ser possível o médico criar receituários, com informações do nome do paciente, posologia, 
+concentração, forma de uso, unidade de medica, quantidade e observações. 
+1.20.1.26 Deve possibilitar a criação de receituários do tipo “Comum” e do tipo “Controlada”, onde ao 
+imprimir deve ser gerada em layout especifico de cada tipo. 
+1.20.1.27 Deve ser possível criar receituários e assiná -los digitalmente a partir de certificado digital do 
+tipo A 1 do profissional, em conformidade com o Padrão ICP -  Brasil para autenticação das 
+assinaturas digitais. 
+1.20.1.28 Deve ter opção de criar “receitas favoritas”, onde o médico pode adicionar um, ou uma lista de 
+medicamentos, dando um nome a essa lista que pode ser salva sem limite de quantidade e atendendo 
+o tipo “Comum” ou “Controlada”. 
+1.20.1.29 As funções de prescrição favorita, exames favoritos e receita favorita, devem ser pessoais para 
+cada usuário médico, onde o profissional vai visualizar somente os favoritos criados pelo login dele. 
+1.20.1.30 Deve ser possível criar a ficha do GAL – Sistema Gerenciador de Ambiente Laboratorial, de 
+acordo com o padrão disponibilizado pelo Ministério da Saúde, deve ter dados pessoais do paciente, 
+informações da Unidade de atendimento, agravo da do ença, data dos sintomas e informações de 
+vacinação. 
+1.20.1.31 Deve ser possível imprimir a ficha do GAL no layout disponibilizado pelo Ministério da Saúde. 
+Os campos de informações da unidade e do paciente devem ser preenchidos automaticamente pelos 
+cadastros. 
+1.20.1.32 Deve permitir a criação de atestado, declaração de comparecimento, declaração de 
+acompanhante, laudo médico e declaração de recusa de atendimento. Deve ser possível imprimir em 
+modelo padrão e com campos para texto discursivo. 
+1.20.1.33 Deve ser possível a geração de fic ha de referência, com os campos de texto discursivo para 
+preenchimento do motivo do atendimento, resultado de exames, conduta já realizada, impressão de 
+diagnóstico, procedimento e unidade de destino.  
+1.20.1.34 A impressão da ficha de referência deve ser no modelo padrão do Ministério da Saúde com a 
+visualização dos campos para contra referência.  
+1.20.1.35 Deve ser possível criar a ficha de APAC- Autorização de Procedimento de Alto Custo, com os 
+campos para texto discursivo: Descrição do diagnóstico, observações, Cid -10 prin cipal, Cid -10 
+secundário, Cid-10 causas associadas, procedimento principal e procedimento secundário. 
+
+1.20.1.36 Deve ser possível a impressão da APAC no modelo padrão do Ministério da Saúde com a 
+visualização dos campos de autorização. 
+1.20.1.37 Os campos para preenchimento do CID-10 devem ser exibidos pela busca do código ou nome, 
+não sendo permitido informar um código ou nome que não faça parte da tabela CID-10; 
+1.20.1.38 Os campos de procedimento devem listar os procedimentos da tabele SIGTAP, podendo ser 
+buscado pelo nome do procedimento, não sendo permitido informar um procedimento que não faça 
+parte da tabela SIGTAP. 
+1.20.1.39 Ao visualizar o atendimento do paciente deve ser visualizado de forma objetiva se o paciente 
+tem alergias e deve ser possível visualizar quais são as alergias; 
+1.20.1.40 Deve ser possível cadastrar ou adicionar novas alergias ao paciente; 
+1.20.1.41 O profissional ao final do atendimento deve destinar o paciente para alta, observação ou 
+reavaliação. 
+1.20.1.42 Antes de finalizar o atendimento deve ser exibido o boletim de atendimento, com o registro das 
+informações do atendimento. Deve ter os campos dos dados pessoais do paciente: Número do 
+prontuário, nome, nome social, nome da mãe, CPF, CNS, data de nascimento, endereço, UBS, 
+telefone, sexo, raça, data e hora. Campo com as informações da classificaçã o de risco: Motivo do 
+atendimento, hora de início do atendimento, cor da classificação, profissional do atendimento, PA, 
+peso, altura, frequência respiratória, temperatura, frequência cardíaca, glicemia e pontuação da escala 
+de glasgow. Local com as inform ações do atendimento médico: Anamnese clínica, exame físico, 
+conduta, CID -10, destino, local, data e hora, campo para assinatura, com CRM. Local com 
+prescrição: medicação, concentração, posologia, prescritor, data e hora. Local com a solicitação de 
+exames: Nome do exame, tipo de prioridade e observações. 
+1.20.1.43 Todas as informações devem estar contidas no boletim, sendo que a cada novo atendimento ele 
+deve ser atualizado criando um histórico. 
+1.20.1.44 Deve ser possível imprimir o boletim de atendimento no momento do atendi mento e após o 
+encerramento do atendimento deve se possível buscar o boletim pelo nome do paciente. 
+1.20.1.45 Deve ter o campo de buscar atendimento para que de forma prática o médico possa encontrar 
+o paciente e atendê-lo independentemente do local e status que o paciente se encontra. 
+1.20.1.46 Deve exibir os pacientes que se encontram aguardando reavaliação, onde deve listar os 
+pacientes que o médico solicitou reavaliação e estão com medicação e exames finalizados;  
+1.20.1.47 Deve ser permitido o médico chamar no painel os pacientes que estão aguardando reavaliação. 
+1.20.1.48 Deve gerar a ficha de atendimento, receituário, atestado, declaração, prescrição e solicitação de 
+exames com assinatura digital no padrão ICP-Brasil. 
+ 
+ 
+1.20.2 LABORATÓRIO 
+1.20.2.1 O sistema deve ter o modulo de exames laboratoriais integrado ao fluxo de atendimento com 
+as seguintes funções: 
+ 
+1.20.2.2 Deve exibir a fila de solicitações de exames, onde vai ser listado os pacientes do dia atual pelo 
+nome, data de nascimento, profissional que solicitou, opção de atender, de remover e de chamar o 
+nome do paciente no painel. 
+1.20.2.3 Deve ser possível visualizar por meio de filtros atendimentos de datas antigas. 
+1.20.2.4 Deve sinalizar se o paciente é de atendimento eletivo, onde vai ser possível informar o nome 
+do profissional solicitante e os exames solicitados. 
+1.20.2.5 Deve ser possível atender o paciente, exibindo os exames solicitados nos consultórios, ou 
+listando todos os exames laboratoriais cadastrados na unidade para serem selecionados no caso de 
+atendimento eletivo. 
+1.20.2.6 Deve ser possível alterar o status do exame de solicitado para coletado, enviado ou concluído. 
+
+1.20.2.7 Ao mesmo momento que o profissional do laboratório alterar o status dos exames os outros 
+profissionais podem acompanhar a evolução da solicitação, deve ser possível os profissionais médico, 
+enfermeiro e técnico visualizarem o status dos exames. 
+1.20.2.8 Deve ser possível anexar os laudos dos exames no atendimento do paciente e também no 
+prontuário para consultas posteriores pelos profissionais.  
+1.20.2.9 O médico, enfermeiro ou técnico devem ter a visualização pelo o  sistema os laudos anexados 
+ao portuário do paciente.  
+1.20.2.10 Deve ser possível o profissional do laboratório enviar o laudo dos exames por mensagem de 
+WhatsApp, caso necessário e autorizado. 
+ 
+1.21 RADIOGRAFIA 
+ 
+1.21.1 O sistema deve ter o modulo de radiografia integrado ao f luxo de atendimento com as seguintes 
+funções: 
+ 
+1.21.2 Deve exibir a fila de solicitações de exames, onde vai ser listado os pacientes do dia atual pelo nome, 
+data de nascimento, profissional que solicitou, opção de atender, de remover e de chamar o nome do 
+paciente no painel de chamados. 
+1.21.3 Deve ser possível visualizar por meio de filtros atendimentos de datas antigas. 
+1.21.4 Deve sinalizar se o paciente é de atendimento eletivo, onde vai ser possível informar o nome do 
+profissional solicitante e os exames solicitados. 
+1.21.5 Deve ser possível atender o paciente, exibindo os exames solicitados nos consultórios, ou listando 
+todos os exames de radiografia cadastrados na unidade para serem selecionados no caso de 
+atendimento eletivo. 
+1.21.6 Deve ser possível alterar o status do exame de solicitado para concluído. 
+1.21.7 Ao mesmo momento que o profissional da radiografia alterar o status dos exames os outros 
+profissionais podem acompanhar a evolução da solicitação, deve ser possível os profissionais médico, 
+enfermeiro e técnico visualizarem o status dos exames. 
+1.21.8 Deve ser possível anexar a imagem dos exames no atendimento do paciente e também no prontuário 
+para consultas posteriores pelos profissionais.  
+1.21.9 O médico, enfermeiro ou técnico devem ter a visualização pelo o sistema a imagem anexadas ao 
+portuário do paciente. 
+1.21.10 Deve ser possível o profissional da radiografia enviar a imagem dos exames por mensagem de 
+WhatsApp, caso for possível, necessário e autorizado. 
+ 
+ 
+ 
+1.22 GERAÇÃO DE RELATÓRIOS ANALITICOS, DASHBORDS 
+1.22.1 O sistema deve fornecer visualização dos relatórios e painéis da seguinte forma: 
+ 
+1.22.2 Painel de monitoramento (DASHBOARD) para acompanhamento, em tempo real, dos atendimentos 
+da unidade, contendo: Número de atendimento médico do plantão diurno e noturno, quantidade de 
+pacientes aguardando classificação de risco, total de pacientes aguardando atendimento no 
+consultório (emergência), deve ser possível visualizar uma lista desses pacientes com o nome, idade, 
+tempo de espera e cor da classificação;  
+1.22.3 Painel com Dash Board para acompanhamento do total de atendimento, exibindo gráficos dinâmicos 
+que mostram de forma consolidada pelo período de tempo desejado pelo usuário de gestão:  O tempo 
+médio de atendimento da classificação e consultório, o tempo médio de espera para a classificação e 
+consultório, a média de total de atendimento por dia, a média de atendimento por hora, o total de 
+atendimento masculino, feminino e por faixa etária, o total de atendimentos na classificação, no 
+consultório, na sala vermelha, na observação, total de transferências para outras unidades, com nome 
+e quantidade, total e nome dos municípios de residência dos pacientes atendidos. 
+1.22.4 Painel com monitoramento de produtividade que exibe a lista nominal dos profissionais, projetando 
+informações do total de atendimento por cargo, nome do profissional e setor. Deve ser possível 
+
+visualizar o total de atendimentos geral e o total de atendimento por cada setor (Classificação de risco, 
+consultório, sala vermelha, observação, sala de medicação); 
+1.22.5 Painel de acompanhamento de indicadores: Deve aval iar o tempo médio de atendimento médico e 
+gerar nota de avaliação de acordo com o tempo máximo, determinado pela cor da classificação de 
+risco do humaniza SUS. Cor amarela: Tempo máximo - 60 minutos, cor verde: Tempo máximo - 120 
+minutos, cor azul: Tempo máximo - 240 minutos. 
+1.22.5.1 Nota 10:  0 a 5% dos pacientes atendidos dentro do tempo limite de espera. 
+1.22.5.2 Nota 09:  6 a 15% dos pacientes atendidos dentro do tempo limite de espera. 
+1.22.5.3 Nota 08:  16 a 25% dos pacientes atendidos dentro do tempo limite de espera. 
+1.22.5.4 Nota 07:  26 a 60% dos pacientes atendidos dentro do tempo limite de espera. 
+1.22.5.5 Nota 06:  >61% dos pacientes atendidos dentro do tempo limite de espera. 
+1.22.6 Painel com a quantidade e porcentagem de atendimentos realizados até o tempo máximo de espera, 
+quantidade e porcentagem de atendimentos realizados com tempo maior que o máximo de espera; 
+1.22.7 Painel com o total de atendimento por Unidade Básica de Saúde. 
+1.22.8 Painel com o total de atendimento da observação, lista com nome dos pacientes, data de admissão, 
+tempo de admissão, endereço e telefone; 
+1.22.9 Relatório com a lista dos pacientes com tempo de permanência em observação menor que 24 horas, 
+entre 24 horas e 48 horas e maior que 48 horas; 
+1.22.10 Relatório com lista dos pacientes que foram transferidos com menos de 24 horas, entre 24 e 48 horas 
+e com mais de 48 horas; 
+1.22.11 Relatório com o total de exames laboratoriais solicitados, com lista nominal dos exames de acordo 
+com a tabela SIGTAP. Deve exibir o total de exames solicitados e total de exames executados. Deve 
+ser feito o cálculo para medir a porcentagem do total de exames solicitados pelo total executado. 
+1.22.12 Relatório com o total de exames de radiografia solicitados, com lista nominal dos exames de acordo 
+com a tabela SIGTAP. Deve exibir o total de exames solicitados e total de exames executados. Deve 
+ser feito o cálculo para medir a porcentagem do total de exames solicitados pelo total executado. 
+1.22.13 Relatório nominal com o total de procedimentos gerados no período selecionado que serão 
+contabilizados no faturamento da unidade. 
+1.22.14 Relatório de atendimento por CID –10, exibindo os códigos com as descrições do código. Deve ser 
+visualizado o total de CID/Descrição por bairro, faixa etária, gênero, por UBS, além da lista com 
+Nome do paciente, endereço, UBS e telefone do CID e período selecionado. 
+1.22.15 Disponibilizar painel para auxiliar o acompanhamento de casos prováveis de pacientes com COVID-
+19, os pacientes devem ser adicionados conforme as regras do Protocolo de Tratamento do Novo 
+Coronavírus (2019 -nCo) disponibilizado pelo Ministério da Saúde. Apresentar gráficos e 
+totalizadores e permitir realizar filtros por data, bairro e unidade de atendimento. 
+1.22.16 Permitir imprimir a ficha de notificação do COVID-19. 
+1.22.17 Possibilitar a digitação da ficha de notificação do COVID -19 informando os dados do  paciente, 
+sintomas pre sentes, data dos primeiros sintomas, morbidades prévias, uso de medicamentos, 
+informações de internações, dados do laboratório coletor do exame, unidade de saúde e profissional 
+da notificação. 
+1.22.18 Disponibilizar relatórios quantitativos e qualitativos da Ficha do NOTIFICÃO COVID-19 contendo 
+informações do paciente, data da notificação, endereço e contato. 
+ 
+1.23 DAS FUNÇÕES E CONTROLES DO SISTEMA 
+ 
+1.23.1 Deve ser possível criar protocolos de solicitação de exames para doenças predefinida pela equipe 
+técnica da unidade, onde o médico ao verificar que o paciente apresenta uma doença onde a unidade 
+estabelece um protocolo, ele deve visualizar os protocolos com a lista de exames que estão 
+predefinidos e utiliza-lo, podendo acrescentar ou remover exames de acordo com a sua necessidade. 
+1.23.2 Dever ser possível realizar upload de imagem no formato .png para ser exibida em todas nas fichas 
+impressas do sistema (prescrição, receituário, atestado, declaração, solicitação de exames, APAC, 
+
+referência, boletim de atendimento, etc). Deve ser possível fazer upload de, pelo menos, duas imagens 
+(logos) para as fichas  de impressão geradas pelo o sistema. As imagens devem ficar localizadas na 
+parte superior esquerda e direta das fichas. 
+1.23.3 Deve ser possível criar textos de sugestões de poso logia, onde a equipe técnica pode a cada 
+medicamento descrever várias posologias. O médico no momento da prescrição ao selecionar o 
+medicamento e clicar no campo posologia deve apresentar a lista com as posologias cadastradas para 
+aquele medicamento.  
+1.23.4 Ao realizar login o sistema deve obrigar o usuário a escolher o setor que ele deseja visualizar, ao 
+confirmar deve ser exibido a lista dos pacientes de acordo com o setor que o paciente esteja destinado, 
+nessa mesma tela deve ser possível selecionar para reali zar o atendimento do paciente e visualizar o 
+seu prontuário. 
+1.23.5 Deve existir a configuração de gestão de leitos da unidade, onde vai ser possível cadastrar o número 
+do leito, tipo, descrição e local. 
+1.23.6 O paciente ao ser direcionado para observação ele deve ser admitido em um leito antes de ser 
+atendido; 
+1.23.7 Deve ser possível de forma fácil definir as nomenclaturas das salas que vão ser chamadas no painel, 
+podendo ser adicionadas novas e elas serem renomeadas de acordo com a necessidade da unidade.  
+ 
+1.23.8 Deve ser possível cadastrar as unidades de referência, onde ao realizar uma alta por transferência ou 
+criar uma ficha de referência deve listar essas unidades pelo nome e cidade que estão localizadas. 
+ 
+1.24 FATURAMENTO   
+ 
+1.24.1 Gerar automaticamente com base nos atendimentos realizados o arquivo magnético para BPA -i – 
+Boletim de produção ambulatorial individualizado conforme especificações do Ministério da Saúde. 
+1.24.2 Validar os registros a serem exportados quanto inconsistências nas normas e das vinculações do 
+profissional com a unidade de saúde, de acordo com o CNES – Cadastro nacional de estabelecimentos 
+de saúde. 
+1.24.3 O sistema deve dispor de ferramenta de visualização para contabilização de faturamento de produção, 
+onde deve ser possível visualizar: 
+ 
+1.24.4 Seleção do mês que deseja visualizar as informações; 
+1.24.5 Total de procedimentos registrados; 
+1.24.6 Total de procedimentos válidos; 
+1.24.7 Total de procedimentos invalidados por falta de documentação do paciente; 
+1.24.8 Total de procedimentos invalidados por erro de documentação do profissional; 
+1.24.9 Tabela com nome dos procedimentos válidos, com: quantidade total, valor unitário e valor total; 
+1.24.10 Tabela com nome dos procedimentos registrados, com: quantidade total, valor unitário e valor total; 
+1.24.11 Tabela com nome dos pacientes que não tem CNS cadastrado no sistema, com: Nome e contato; 
+1.24.12 Tabela com nome dos profissionais que não tem vínculo com a unidade, exibindo do profissional o 
+nome, CPF, CNS e CBO; 
+1.24.13 Tabela com os procedimentos que foram registrados por profissionais que o seu CBO não permite a 
+execução. Deve exibir o nome e código do procedimento, nome do profissional e CBO. 
+1.24.14 Deve ser disponibilizado o download do arquivo no formato .txt contendo os dados da produção no 
+padrão aceito pelo sistema do Ministério da Saúde “BPA - Magnético” 
+1.24.15 O arquivo de produção gerado pelo sistema deve ser atualizado de acordo com as correções realizadas 
+nos cadastros dos pacientes, profissionais e CNES da unidade. 
+1.24.16 Deve ser possível gerar o arquivo de produção em qualquer momento desejado pelo profissional 
+responsável, não interferindo no desempenho e no atendimento da unidade no momento da geração. 
+1.24.17 Ao gerar um arquivo ele deve ficar disponível para download mesmo que o usuário saia da página do 
+faturamento, exibido a data e a hora que o arquivo foi gerado no sistema. 
+ 
+ 
+1.25 PATRIMÔNIO  
+
+1.25.1 Para gestão de equipamentos da unidade o sistema deve dispor de solução integrada onde seja 
+possível:  
+1.25.2 Cadastrar um equipamento com nome e descrição; 
+1.25.3 Adicionar números de tombamento a esse equipamento; 
+1.25.4 Cada tombamento deve salvar o código do tombamento, localização do equipamento, data da 
+requisição e situação do equipamento; 
+1.25.5 Os tipos de situação do equipamento devem ser pelo menos: disponível, em uso, em manutenção e 
+danificado; 
+1.25.6 Visualização em lista de todos os equipamentos tombados organizados por nome; 
+1.25.7 Visualização em lista da quantidade de equipamentos com a sua devida situação; 
+1.25.8 Bloquear a modificação (edição) e exclusão de tombamentos salvos, como também a situação do 
+equipamento; 
+1.25.9 Buscar pelo nome do equipamento na lista de visualização.  
+ 
+1.26 APLICATIVO DO CIDADÃO 
+ 
+1.26.1 Deve ser disponibilizado um portal acessível por meio de navegador sem a necessidade de instalação 
+contendo as seguintes funções:  
+ 
+1.26.2 Criação de usuário por meio de busca dos dados na base do CNS; 
+ 
+1.26.3 Ao buscar deve realizar a visualização do nome completo, dat a de nascimento, ano de nascimento, 
+nome da mãe no momento que o usuário criar uma conta no aplicativo o cadastro dele deve ser 
+vinculado ao atendimento que esse mesmo cidadão teve na unidade de pronto atendimento. 
+ 
+1.26.4 Deve exibir os atendimentos realizados pelo usuário na unidade de pronto atendimento do município, 
+informando o nome da unidade, data, hora e nome do profissional que atendeu na classificação de 
+risco e consultório; 
+ 
+1.26.5 Deve ser possível avaliar cada atendimento iniciado com as opções: bom, regular, ruim ou péssimo; 
+ 
+1.26.6 Deve exibir a lista de exames solicitados na unidade (laboratorial e radiográficos), informando a data, 
+hora da solicitação, incluindo os status de cada um com nome e código do exame (pendente ou 
+concluído), como também o nome do profissional que solicitou; 
+ 
+1.26.7 Caso os exames laboratoriais e radiográficos estejam concluídos e o resultado anexado o usuário do 
+aplicativo poderá visualizar o resultado em formato .pdf ou  png, com possibilidade de salvar em seu 
+dispositivo. 
+ 
+1.26.8 Deve exibir o histórico de atendimento, com data e hora, incluindo a avaliação dos atendimentos e 
+informações do profissional; 
+ 
+1.26.9 Deve ser possível o usuário editar suas informações, como endereço e telefone do seu perfil; 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 ESPECIFICAÇÃO ITEM 02 - SOLUÇÃO DE SOFTWARE PARA REGULAÇÃO 
+MUNICIPAL 
+
+   
+1.1 DESCRIÇÃO DA SOLUÇÃO 
+1.1.1 Solução multiplataforma com implantação, treinamento, manutenção, acompanhamento e 
+atualização de software para o setor de regulação para controle e gestão dos serviços de saúde 
+necessário para marcação e acompanhamento de filas para consultas e exames da 
+SECRETARIA DE SAÚDE do Município com duração de 12 (doze) meses. 
+ 
+1.2 DETALHAMENTO TÉCNICOS SOFTWARE PARA REGULAÇÃO 
+1.2.1 Importação da tabela unificada de procedimentos SIGTAP - Sistema de Gerenciamento da 
+Tabela de Procedimentos do SUS. Todos os procedimentos e serviços devem ser vinculados 
+a um procedimento da tabela SIGTAP.  
+1.2.2 Importar lista de unidades e profissionais pela base do Cnes. Deve ser possível importar o 
+arquivo .XML para carregar todas as unidades e profissionais solicitantes. 
+1.2.3 Possibilidade de cadastro de serviços, que poderão ser vinculadas a múltiplas unidades de 
+destino e grupos de procedimentos.  
+1.2.4 O cadastro será feito a partir do nome do serviço, procedimento principal e procedimentos 
+secundários. 
+1.2.5 Deve integrar com o e -SUS PEC (Prontuário eletrônico do cidadão), sistema fornecido pelo 
+Ministério da saúde para buscar em tempo real os encaminhamentos de consulta e exames 
+dos pacientes com informações de data da solicitação, motivo, observações, especialidade ou 
+procedimento e tipo de prioridade, para automatizar a inclusão do pedido na fila de espera 
+municipal.  
+1.2.6 Deve haver o teto financeiro de cada unidade executante onde deverá ser exibido o 
+procedimento ou o serviço para que seja vinculado valores unitários, acompanhamento de 
+saldo com quantitativo de teto global da unidade, valor disponível, valor consumido, valor 
+reservado e valor disponível para realização de atendimentos.  
+1.2.7 Deve ser possível cadastrar TAGS para serem utilizadas no momento da criação de uma nova 
+requisição. 
+1.2.8 Área de cadastro de instruções de realização do procedimento, onde deverá ser listado todos 
+os exames cadastrados disponíveis para realização de marcação com o status (instrução 
+cadastrada, instrução não cadastrada) e o um botão para cadastrar, ou editar quando ainda 
+não houver cadastrado. Ao clicar em cadastrar/editar, deverá surgir uma tela para inserção 
+de texto discursivo para escrita das instruções. Nesta dela deverá ser possível formatar o texto, 
+bem como inserir emojis. 
+ 
+1.3  PROFISSIONAIS 
+ 
+1.3.1 Cadastro de profissional, com os seguintes campos obrigatório: 
+ 
+a. Nome Completo; 
+b. Sexo (Masculino, Feminino e Outros); 
+c. Data de Nascimento (dd/mm/aaaa); 
+d. Email; 
+e. CPF; 
+f. Data de Nascimento (dd/mm/aaaa); 
+g. CNS (Cartão do SUS do profissional); 
+h. Número do conselho; 
+i. Endereço (logradouro); 
+j. Número (00); 
+
+k. Bairro; 
+l. Estado (UF); 
+m. Cidade; 
+n. CEP (l00.000-000); 
+o. CBO (Código Brasileiro de Ocupação); 
+p. Telefone; 
+q. Unidade  
+ 
+1.3.2 Possibilidade de cadastro do profissional ca so não tenha sido feito pela importação do 
+cadastro das unidades de saúde e seus vínculos que estão contidos no CNES (Cadastro 
+Nacional de Estabelecimentos de Saúde). 
+ 
+1.4 UNIDADES 
+ 
+1.4.1 Entende-se como unidades SOLICITANTE o estabelecimento, onde dentro dos proces sos 
+estabelecidos, ela pode requisitar o agendamento de procedimentos/serviços. Pode ser 
+possível cadastrar várias unidades solicitantes tendo gerenciamento das demandas e filas de 
+espera por paciente, procedimento/serviço e por data.  
+1.4.2 Ao inativar a unidade SOLICITANTE não deverá ser mais vista na lista unidades solicitantes 
+em novas requisições e não deverá mais ser vista na lista de unidades com solicitação de 
+agendamentos. 
+1.4.3 Entende-se como unidades PRESTADORAS os estabelecimentos, onde dentro dos processos 
+estabelecidos, ela vai executar e confirmar a realização dos procedimentos/serviços 
+agendados. Pode ser possível cadastrar várias unidades prestadoras tendo gerenciamento das 
+listas de pacientes agendados e confirmados, por data e profissional. 
+1.4.4 Ao inativar a unidade PRESTADORA não deverá ser mais vista na lista unidades disponíveis 
+para agendamentos. 
+ 
+1.5 USUÁRIOS  
+ 
+1.5.1 Possibilidade de importação do cadastro do cidadão através de busca pelo número do CNS 
+(Cartão nacional de saúde) retornando as informações listadas abaixo: 
+ 
+1.5.1.1 Permitir listar os usuários existentes, permitir editar o usuário clicando na opção de e ditar 
+usuário. Todos os campos poderão ser editáveis, campos obrigatórios no cadastro também 
+deverão ser obrigatórios na edição.  
+1.5.1.2 Cadastrar usuários com as seguintes informações:  
+ 
+a) Nome Completo; 
+b) Sexo (Masculino, Feminino e Outros); 
+c) Data de Nascimento (dd/mm/aaaa); 
+d) E-mail; 
+e) CPF; 
+f) CNS (Cartão do SUS do profissional); 
+g) Unidade; 
+h) Perfil; 
+i) Senha e confirmar senha; 
+j) Função de desativar ou ativar; 
+ 
+1.6 CIDADÃO 
+
+1.6.1 Possibilidade de importação do cadastro do cidadão através de busca pelo número do CNS 
+(Cartão nacional de saúde) retornando as informações listadas abaixo. 
+1.6.2 Permitir listar os cidadãos cadastrados, permitir editar o cidadão clicando no bot ão: Editar 
+Cidadão. Todos os campos poderão ser editáveis, campos obrigatórios no cadastro também 
+deverão ser obrigatórios na edição.  
+1.6.3 Cadastrar cidadão com as seguintes informações: 
+a) Nome Completo; 
+b) Sexo (Masculino, Feminino e Outros); 
+c) Data de Nascimento (dd/mm/aaaa); 
+d) E-mail; 
+e) Nome da mãe; 
+f) CPF; 
+g) CNS (Cartão Nacional do SUS); 
+h) Unidade; 
+i) Endereço (Rua, número, bairro. estado e complemento) 
+j) Telefone 
+ 
+  
+1.7 GESTÃO DE FILA E NOVAS REQUISIÇÕES  
+ 
+1.7.1 Gestão de Filas 
+1.7.1.1 Possibilidade de selecionar um procedimento para filtrar um procedimento que está 
+aguardando agendamento, em formato de coluna ou lista com as seguintes informações:  
+ 
+a) Código do protocolo: Protocolo do item solicitado; 
+b) Data da solicitação: Data da solicitação do item; 
+c) Paciente: Nome do Paciente em CAIXA ALTA; 
+d) Unidade Solicitante: Nome da unidade de saúde solicitante (obtido na solicitação da 
+requisição); 
+e) Profissional Solicitante; 
+f) Tipo: Tipo do procedimento (Comum ou Alto Custo); 
+g) Prioridade: Prioridade da Solicitação (Normal, Baixa Média e Alta); 
+h) Visualizar o anexo documentos 
+i) Cancelar requisição 
+j) Imprimir comprovante de requisição 
+k) Agendar procedimento/serviço; 
+l) Sinalização na fila a TAG selecionada para cada a requisição. 
+ 
+ 
+1.7.2 Ações 
+ 
+ 
+1.7.2.1 Realizar Agendamento: Redireciona para página de agendamento do procedimento, com 
+visualização do calendário com as datas disponíveis para agendamento; 
+1.7.2.2 Informações da solicitação: Exibe modal de visualização com todos os dados da solicitação no 
+qual o item está inserido; 
+1.7.2.3 Posição na fila de espera para este procedimento, que deverá modificar -se a cada alteração na 
+fila (Prioridade, adição ou remoção de novo item acima na fila de espera); 
+1.7.2.4 Na tabela, ao exibir os resultados, deverá ter a possibilidade de pesquisa, p ara permitir buscar 
+o nome do paciente ou protocolo. 
+
+1.7.2.5 Ao criar uma nova requisição deve ser possível selecionar uma TAG para diferenciar os tipos 
+de requisição. 
+1.7.3 Gestão de Novas Requisições 
+1.7.3.1 Com o perfil de Gestor ou Recepcionista das unidades Solicitantes, p oderão estes incluir uma 
+nova requisição de Exame/Procedimento/Atendimento para isto ele deverá na tela da fila de 
+solicitações adicionar uma nova solicitação, em seguida deve preencher os campos da 
+solicitação, sendo eles:  
+a) Cidadão; 
+b) Unidade de origem; 
+c) Profissional; 
+d) Em seguida, inserir os procedimentos contendo: 
+e) Procedimento/serviço/Exame/Atendimento de Especialidade; 
+f) Tipo de Exame (Comum ou Alto Custo); 
+g) Prioridade 
+ 
+1.7.3.2 Caso o Procedimento/Exame/Atendimento de Especialidade, necessite de documentação, 
+permitir o upload de anexo indicando o nome e o arquivo anexado, podendo ser anexados no 
+formato JPG, PNG e PDF. Deve suportar arquivos de até 3 Megabytes , sem limite de 
+quantidade de arquivos por requisição. 
+1.7.3.3 Deverá ser exibido para impressão o comprovante de solicitação com as seguintes informações: 
+Dados do paciente, Unidade de Saúde Solicitante, Profissional solicitante, procedimento(s) 
+solicitado(s), data de solicitação, Status da Documentação Anexada (nome dos documentos 
+foram anexados). 
+1.7.3.4 Deve existir uma tabela que filtra por procedimento e listar os itens que são desse tipo de 
+procedimento/serviço de todas as requisições, sendo possível filtrar por prioridade, data inicial 
+e final e unidade solicitante.  A fila deve ser reordenada na medi da que o usuário aplicar os 
+filtros.  
+1.7.3.5 Para o perfil de Recepcionista das unidades de Destino: Somente deverão ser exibidos 
+Procedimento/Exame/Atendimento de Especialidade, que possuam agenda disponível. Após 
+selecionado o Procedimento/Exame/Atendimento de Especialidade, deverá ser possível 
+visualizar a opção para selecionar o dia, horário, e em caso de especialidade, o profissional e 
+realizar a confirmação da solicitação para cada um dos procedimentos que há agendamento.  
+1.7.3.6 Para Procedimento, que NÃO necessitam da análise da documentação, e possuam vagas para 
+agendamento automático, ele deverá realizar o agendamento, e emitir o comprovante de 
+agendamento para cada um dos procedimentos sendo cada folha separada por unidade 
+prestadora. O conteúdo deverá conter a s informações do paciente, Unidade de Saúde 
+Solicitante, Profissional solicitante, Unidade de Saúde Prestadora, Profissional Prestador, 
+procedimento(s) solicitado(s), data de solicitação, data de cadastro e data de atendimento.  
+1.7.3.7 Após uma requisição inserir itens na fila de espera, poderá a requisição ou o(s) item(s) ser(em) 
+removidos da fila de espera. Para remover o item da fila de espera. Ao remover, deverá ser 
+informado o motivo, em um campo com no máximo 200 caracteres. Ao sal var, deverá ficar 
+registrado o nome do usuário que realizou o cancelamento, juntamente com a data e a hora da 
+realização, após isso, deverá o item ficar visível na requisição para fins de histórico, indicando 
+o cancelamento. E, por fim, este item não dever á mais ser exibido na fila de espera por 
+procedimentos.  
+ 
+1.7.3.8 O usuário com permissão de Gestor o poderá realizar a gestão limite de solicitação pela unidade 
+solicitante, para isso ele deverá realizar os ajustes do seguinte modo: Em unidades Solicitantes 
+ao cl icar em editar, na aba Procedimentos Permitidos para solicitação, ele deve escolher 
+qual/quais o(s) procedimento(s) em seguida deve informar a quantidade de atendimentos 
+
+poderá solicitar. Poderá o Gestor realizar a adição de um novo procedimento igual a um  já 
+existente, quando o saldo do mesmo estiver 0 (zero) em ambas as unidades 
+ 
+1.7.3.9 Gestão de agenda, com a possibilidade de definição de agenda para uma única data, para um 
+intervalo de datas, por somente um horário ou por um intervalo pré-definido.  
+1.7.3.10 Na agenda,  deverá ser criado vaga do tipo serviço, onde poderão ser agendados 
+buscando o nome do serviço. 
+1.7.3.11 Deve ser possível criar agenda para auto agendamento, onde a unidade solicitante ao 
+inserir uma requisição já poderá selecionar a data disponível para marcação. 
+1.7.3.12 Deve ser possível criar agenda para um grupo de procedimentos, nessa opção os exames 
+laboratoriais será um grupo de procedimentos que vai ocupar somente uma vaga na agenda. 
+1.7.3.13 Ao realizar o agendamento deverão eles utilizarem apenas uma vaga da unidade de 
+destino. Caso a unidade não tenha teto ou todas as vagas estarem indisponíveis, deverá ser 
+informado aos usuários quais consultas/procedimentos não serão agendadas. 
+1.7.3.14 Como gestor ele deve possuir as atribuições para criação de disponibilidade de agenda 
+de procedimentos/exames/atendimentos, observado que ele só poderá escolher dias e horários, 
+disponíveis no horário de funcionamento da unidade prestadora.  
+1.7.3.15 Possibilidade que todos os campos de período, no processo de criar vagas para agenda 
+o usuário deverá escol her qual a unidade solicitante (UBS) que solicitou o 
+procedimento/serviço.  
+1.7.3.16 Como Gestor ele deverá informar o horário de funcionamento das Unidades de Destino 
+para isso, deverá em unidades de destino ter o horário de funcionamento, definir os horários de 
+abertura e fechamento para cada dia da semana.  
+1.7.3.17 Possibilidade de indicação de datas de feriados para evitar agendamento nestas datas.  
+1.7.3.18 Comprovante do agendamento através de um boleto de autorização com informações 
+do paciente, Código da autorização, unidade  de saúde solicitante, profissional solicitante, 
+unidade prestadora, profissional responsável, procedimento(s)/serviço(s) solicitado(s), data de 
+solicitação, data de cadastro, data de atendimento, hora do atendimento e código de barras. 
+1.7.3.19 Agendamento de consultas de retorno através de sinalização na lista de espera.  
+1.7.3.20 Modulo de Agendamento restrito onde uma Unidade Prestadora pode agendar, de 
+forma exclusiva, para ela mesma, respeitando um percentual de limite restrito definido no seu 
+teto e autorizado por um perfil de gestor.   
+1.7.3.21 Possibilidade de confirmação dos agendamentos atendidos pelas Unidades Prestadora 
+através de leitor óptico via código de barra, qrcode ou código de confirmação. Onde a 
+confirmação será autorizada no momento do horário previsto, sendo im possibilitado de 
+confirmar a presenta antes do horário agendado.  
+1.7.3.22 Geração de uma Fila de Espera de atendimento quando um paciente não obtiver vaga 
+para o(s) Procedimento(s) solicitado(s), inserindo um paciente na fila, definindo o critério de 
+encaminhamento, prioridade para atendimento, além de poder gerenciar o acesso a fila, definir 
+os níveis de prioridade de atendimento, agendar o Paciente que está na fila e poder, 
+automaticamente, buscar vagas disponíveis e agendar os Procedimento/serviço solicitados ao  
+Paciente.  
+1.7.3.23 Cadastro de Encaminhamento dos profissionais das Unidades Básicas de Saúde com o 
+registro dos procedimentos solicitados podendo restringir agendamentos destas Unidades a 
+encaminhamentos prévios agendados.  
+1.7.3.24 Modulo que permite envio de mensagens via WhatsApp para usuários/pacientes do 
+sistema com informações a seguir; 
+1.7.3.25 Notificação de confirmação de agendamento; 
+1.7.3.26 Notificação de solicitação de procedimento (fila de espera); 
+1.7.3.27 Notificação de lembrete de procedimento agendado de forma automática;  
+
+1.7.3.28 No comprovante de agendamento deve ser exibido as instruções para realização de 
+procedimento/serviço, de forma automática e personalizada para cada procedimento ou 
+serviço cadastrado anteriormente;   
+1.7.3.29 Possibilidade de classificação de Prioridade que devem s er informados na hora do 
+registro em Fila de Espera, esta funcionalidade deve existir no cadastro de indicações e sua 
+prioridade, todos associados a uma especialidade médica. Com isto, no momento de uma 
+pessoa/paciente for ser registrado na fila de espera para uma consulta médica, deve -se deixar 
+disponível para as indicações de prioridade.   
+1.7.3.30 Definição de parâmetros de calendário onde eu possa carregar a visualização da agenda 
+por mês, semana, dia, lista diária, lista semanal ou lista mensal;   
+1.7.3.31 Definição de quais perfil com autorização para solicitar determinados procedimentos 
+para serem agendados. 
+ 
+1.7.4 DASHBOARD 
+ 
+1.7.4.1 Deve exibir um painel de gestão com o rank dos procedimentos mais solicitados, com gráficos 
+exibindo a porcentagem de procedimentos/serviços concluídos, porcentagem de 
+agendamentos, porcentagem de cancelamento, gráfico de oferta x demanda, gráfico com 
+atendimentos por gênero e rank de unidades solicitantes. 
+ 
+ 
+ 
+2 DA QUALIFICAÇÃO TÉCNICA 
+ 
+2.1 Para a capacitação técnica operacional, a licitante deverá apresentar documentação referente ao 
+objeto licitado. 
+2.2 Comprovação de aptidão para desempenho de atividade pertinente e compatível em 
+características, quantidades e prazos com o objeto da licitação, sendo está feita mediante a 
+apresentação de atestado(s), fornecido(s) por pessoa(s) jurídica(s) de direito público ou privado; 
+2.3 Comprovação de aptidão para desempenh o de atividade pertinente e compatível em 
+características, quantidades e prazos com o objeto da licitação, sendo está feita mediante a 
+apresentação de atestado(s), fornecido(s) por pessoa(s) jurídica(s) de direito público ou privado; 
+Nos casos de atestado emitido por pessoa jurídica de direito privado, este deverá ser apresentado 
+com descrição completa dos serviços prestados, quantidades, prazos/vigência, número do processo 
+e contrato, nome do cargo da pessoa que assinou com firma devidamente reconhecida em cartório 
+competente ou acompanhado de documento de identificação do signatário para confrontação da 
+assinatura, comprovando boa qualidade dos serviços prestados, bem como se foram cumpridos os 
+prazos e obrigações assumidas 
+ 
+ 
+ 
+ 
+3 ENTREGA E CRITÉRIOS DE ACEITAÇÃO DO OBJETO 
+ 
+3.1 A empresa contratada deverá inicializar a implantação dos serviços conforme solicitação feita pela 
+Secretaria Municipal de Saúde através de autorização de Ordem de fornecimento acompanhada da 
+respectiva nota de Empenho, no prazo máximo de 10 (dez) dias úteis, nos quantitativos necessários, 
+sob as condições estipuladas e demais documentos integrantes deste termo, obedecendo 
+rigorosamente os prazos estipulados, podendo ser modificado, desde que plenamente justificado, 
+atendendo ao interesse e conveniência do Município.   
+ 
+3.2 O fornecimento do Objeto será realizado de forma PARCELADA, de acordo com a necessidade 
+do órgão gerenciador, por se tratar de serviços.  
+ 
+
+3.3 O serviço solicitado deverá ser fornecido conforme especificações apresentadas nes te Termo de 
+Referência. Caso seja verificada alguma falha no fornecimento, será feito registro formal a 
+CONTRATADA, para que proceda com a correção do serviço, no prazo de 10 (dez) dias corridos, 
+a partir da data de comunicação feita pelo Setor Responsável.  
+ 
+3.4 Os serviços a serem ofertados deverão ser de ótima qualidade e obedecer rigorosamente:  
+a) Às normas e especificações constantes deste termo de referência;   
+b) À Lei Federal, no que tange a proteção de dados do paciente e médicos envolvidos, 
+bem como demais dispositivos legais pertinentes.   
+c) Às normas do Conselho Federal de Medicina, em particular a Portaria 467 de 20 de 
+março de 2020, ou ato normativo ulterior que venha regulamentar o exercício da 
+Telemedicina no território nacional.   
+3.5 O fornecimento do serviço deverá obedecer rigorosament e à descrição e quantidades. Nos preços 
+cotados deverão estar inclusos todos os custos e quaisquer outras despesas para o fornecimento do 
+objeto.  
+ 
+3.6 A Secretaria Municipal de Saúde poderá requerer a correção de eventuais falhas ou irregularidades 
+que forem verificadas no fornecimento do objeto, no prazo máximo de 05 (cinco) dias úteis, sem 
+prejuízo para o disposto nos Artigos 441 a 446 do Código Civil de 2002.    
+ 
+3.7 Os profissionais médicos do quadro da CONTRATANTE realizarão o atendimento com 
+equipamentos próprios ou cedidos pela CONTRATANTE 
+ 
+ 
+ 
+ 
+ 
+ 
+4 PROVA DE CONCEITO 
+ 
+4.1 Anteriormente a Adjudicação do processo, a Unidade Gestora convocará a empresa arrematante 
+para a realização da prova de conceito do sistema, para comprovação e validação do sistema ao 
+termo de referência, sob pena de não ser contratado caso não apresente todas as condições exigidas 
+no referido termo.  
+ 
+4.2 Deve ser submetido a uma prova de conceito, para comprovação e validação do sistema ao s 
+critérios desse TR , anteriormente a adjudicação/homologaç ão do processo, sob pena de não ser 
+contratado caso não apresente as condições exigidas no referido termo de referência.  
+ 
+4.3 Caberá a Secretaria de Saúde, por comissão ou encarregado técnico de T.I criado ou indicado pelo 
+seu gestor, realizar a prova de conc eito e emitir parecer quanto ao atendimento às especificações 
+deste termo de referência.  
+ 
+4.4 Passarão para a execução dos requisitos contidos neste Termo de Referência  (ANEXO I) , as 
+licitantes, por ordem de classificação.  
+ 
+4.5 A prova de conceito, consiste na comprovação de todas as funcionalidades e qualidade sistêmica 
+descritas neste termo de referência, em até 02 (dois) dias úteis contados da data da convocação pela 
+contratante, no horário de 09h às 16h.   
+ 
+4.6 A prova de conceito abordará o atendimento às funções descritas e das funcionalidades previstas 
+neste Termo de Referência, inclusos os resp ectivos subitens, determinadas por comissão de 
+avaliação devidamente nomeada.   
+ 
+
+4.7 Deverá ser fornecida senha de acesso de administrador, que possibilite o uso de todas as 
+funcionalidades do sistema para análise de atendimento a todos os requisitos da prova de conceito.  
+ 
+ 
+4.8 A licitante convocada para prova de conceito deverá atender todos os requisitos do sistema de 
+gestão, apresentando as funcionalidades que a comissão de avaliação solicitar, em atendimento aos 
+requisitos presentes neste termo de referência.   
+ 
+4.9 Caso a licitante não atenda todos os requisitos da prova de conceito ou não compareça no prazo 
+limite após a convocação para apresentação da prova de conceito, será procedida à convocação da 
+próxima colocada, seguindo a ordem de classificação na licitação, assim por diante até a apuração 
+de uma licitante aprovada, que atenda a todos os requisitos.  
+ 
+4.10 A prova de conceito será iniciada e finalizada na mesma sessão não sendo admitidos qualquer 
+prorrogação de prazo para adequações técnicas, incluindo nenhuma funcionalidade nova por parte 
+das licitantes. 
+ 
+4.11 Caso o software oferecido não atenda aos requisitos funcionais, a vencedora será desclassificada 
+e passaremos a “Prova de conceito” para o software da próxima colocada.  
+ 
+ 
+Piquet Carneiro-CE, 05 de fevereiro de 2026 
+ 
+ 
+ 
+assinado eletronicamente  
+Luciezia Machado De Lima  
+RESPONSÁVEL PELA ELABORAÇÃO DO TERMO DE REFERÊNCIA  
+PORTARIA Nº 004/2026  
+ 
+ 
+ 
+APROVO o Projeto Básico elaborado, por entender que ele cumpre todos os requisitos 
+necessários para esta contratação.  
+ 
+ 
+FRANCISCO SARMENTO DO VALE  
+SECRETARIO MUNICIPAL DE SAÚDE 
+ 
+ 
+ 
+
+
+===== Minuta de contrato [Minuta do Contrato] =====
+ANEXO II – MINUTA DE CONTRATO
+Contratação Direta Nº 2026.02.05.02
+PROCESSO ADMINISTRATIVO Nº  00006.20260119/0001-20
+TERMO  DE  CONTRATO  QUE FAZEM  ENTRE SI O(A)
+FUNDO MUNICIPAL DE SAÚDE E ............................... 
+O(A) FUNDO MUNICIPAL DE SAÚDE, com sede no(a)  --, inscrito(a) no CNPJ/MF sob o
+--,  neste  ato  representado(a)  pelo(a)  Sr(a)  FRANCISCO  SARMENTO  DO  VALE,
+doravante  denominada  CONTRATANTE,  e  o(a)  ................................................,
+inscrito(a)  no  CPF/CNPJ  ................................................,  sediado(a)
+no(a)  ................................................, doravante designada CONTRATADA, neste ato
+representada  pelo(a)  Sr.(a)  ................................................,  inscrito  no  CPF
+nº  ................................................,  tendo  em  vista  o  que  consta  no  Processo  nº
+00006.20260119/0001-20 e em observância às disposições da Lei nº 14.133 de 1
+de abril de 2021, resolvem celebrar o presente Termo de Contrato, decorrente da
+Contratação Direta nº 2026.02.05.02,  mediante as cláusulas e condições a seguir
+enunciadas.
+1. CLÁUSULA PRIMEIRA – OBJETO
+1.1. O objeto do presente Termo de Contrato é CONTRATAÇÃO DE EMPRESA
+PARA PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS EM FORNECIMENTO DE SOLUÇÃO
+INTEGRADA  DE  SOFTWARE,  LOCAÇÃO,  INSTALAÇÃO  E  MANUTENÇÃO  DE
+HOSPEDAGEM EM NUVEM, SUPORTE TÉCNICO E CAPACITAÇÃO DE SERVIDORES E
+PRESTADORES DE SERVIÇOS PARA O SISTEMA MUNICIPAL DA SAÚDE DO MUNICÍPIO
+DE PIQUET CARNEIRO - CE, conforme especificações e quantitativos estabelecidos
+no Termo de Referência, anexo do Edital. 
+1.2.  Este  Termo  de  Contrato  vincula-se  ao  Aviso  de  Contratação  Direta,
+identificado  no  preâmbulo  e  à  proposta  vencedora,  independentemente  de
+transcrição.
+1.3. Discriminação do objeto:
+ITEM DESCRIÇÃO QTD UND V. UNIT V. TOTAL
+1
+LICENÇA  DE  SOFTWARE  DE  GESTÃO
+PARA  O  HOSPITAL  LUIZ  ROBERTO
+PESSOA AIRES 
+12.0 Mês
+ Fornecimento licença de software de gestão em saúde para a unidade, abrangendo o fornecimento continuado da solução com
+disponibilização da plataforma online, manutenção, treinamento e suporte conforme especiNcações do termo de referência
+2  SOLUÇÃO  DE  SOFTWARE  PARA
+REGULAÇÃO MUNICIPAL 12.0 Mês
+Fornecimento de licença de software de gestão de regulação para marcação de consultas, exames e procedimentos, abrangendo
+as necessidades de informatização da Central de Regulação, incluindo a implementação de rotinas de segurança de acesso e
+backup  de  dados,  fornecimento  de  nuvem,  conNguração  e  fornecimento  de  servidor,  treinamento  e  suporte,  conforme
+especificações do termo de referência.
+2. CLÁUSULA SEGUNDA – VIGÊNCIA
+2.1. O prazo de vigência deste Termo de Contrato é aquele fixado no Termo
+de  Referência,  com  início  na  data  de  ____/____/______  e  encerramento  em
+____/____/______, prorrogável na forma do art. 107 da Lei nº 14.133 de 2021.
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+3. CLÁUSULA TERCEIRA – PREÇO
+3.1.  O  valor  do  presente  Termo  de  Contrato  é  de
+R$ ................................................ (................................................), conforme abaixo
+especificado:
+3.2. No valor acima estão incluídas todas as despesas ordinárias diretas e
+indiretas  decorrentes  da  execução  contratual,  inclusive  tributos  e/ou  impostos,
+encargos sociais, trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa
+de administração, frete, seguro e outros necessários ao cumprimento integral do
+objeto da contratação.
+4. CLÁUSULA QUARTA – DOTAÇÃO ORÇAMENTÁRIA
+4.1.  As  despesas  decorrentes  desta  contratação  estão  programadas  em
+dotação  orçamentária  própria, prevista no orçamento  do(a) Fundo Municipal de
+Saúde,  na  classificação  abaixo:  0601.10.302.0635.2.064  -  Gerenciamento  e
+Manutenção do Hospital Mumcipal. Assegurar OS recursos financeiros necessarios
+ao, no(s) elemento(s) de despesa(s): 33903900 - Outros Serviços de Terceiros -
+Pessoa  Jurídica;  0601.10.122.0112.2.050  -  Gerenciamento  e  Hanutenção  da
+secretaria Municipal de Saude, no(s) elemento(s) de despesa(s): 33903900 - Outros
+Serviços de Terceiros - Pessoa Jurídica; 
+5. CLÁUSULA QUINTA – PAGAMENTO
+5.1.  O  prazo  para  pagamento  e  demais  condições  a  ele  referentes
+encontram-se no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa
+Eletrônica nº  2026.02.05.02.
+6. CLÁUSULA SEXTA – REAJUSTE 
+6.1. Os preços inicialmente contratados são fixos e irreajustáveis no prazo de
+um ano contado da data do orçamento estimado.
+6.2.  Após  o  interregno  de  um  ano,  e  independentemente  de  pedido  do
+contratado,  os  preços  iniciais  serão  reajustados,  mediante  a  aplicação,  pelo
+contratante,  do  índice  do  IGPM,  exclusivamente para  as  obrigações  iniciadas  e
+concluídas após a ocorrência da anualidade.
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano
+será contado a partir dos efeitos financeiros do último reajuste.
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o
+contratante  pagará  ao contratado  a  importância  calculada  pela última  variação
+conhecida, liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s)
+índice(s) definitivo(s). 
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão),
+obrigatoriamente, o(s) definitivo(s).
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser
+extinto(s)  ou  de  qualquer  forma  não  possa(m)  mais  ser  utilizado(s),  será(ão)
+adotado(s), em substituição, o(s) que vier(em) a ser determinado(s) pela legislação
+então em vigor.
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes
+elegerão novo índice oficial, para reajustamento do preço do valor remanescente,
+por meio de termo aditivo. 
+6.8. O reajuste será realizado por apostilamento.
+7. CLÁUSULA SÉTIMA – GARANTIA DE EXECUÇÃO
+7.1.  Não  haverá  exigência  de  garantia  de  execução  para  a  presente
+contratação.
+8. CLÁUSULA OITAVA - ENTREGA E RECEBIMENTO DO OBJETO
+8.1. As condições de entrega e recebimento do objeto são aquelas previstas
+no Termo de Referência/Projeto Básico, Anexo I do Aviso de Dispensa Eletrônica
+nº .................................................
+9. CLAÚSULA NONA - FISCALIZAÇÃO
+9.1.  A  fiscalização  da  execução  do  objeto  será  efetuada  por
+Comissão/Representante designado pela CONTRATANTE, na forma estabelecida no
+Termo  de  Referência/Projeto  Básico,  Anexo  I  do  Aviso  de  Contratação  Direta
+nº  .................................................
+10.  CLÁUSULA  DÉCIMA  –  OBRIGAÇÕES  DA  CONTRATANTE  E  DA
+CONTRATADA
+10.1.  As  obrigações  da  CONTRATANTE  e  da  CONTRATADA  são  aquelas
+previstas no Termo de Referência/Projeto Básico, Anexo I do aviso de Contratação
+Direta nº  2026.02.05.02.
+11. CLÁUSULA DÉCIMA PRIMEIRA – SANÇÕES ADMINISTRATIVAS
+11.1. As sanções referentes à execução do contrato são aquelas previstas no
+Termo  de Referência/Projeto  Básico,  Anexo  I do  aviso  de Dispensa  Elrônica  de
+Licitação nº .................................................
+12. CLÁUSULA DÉCIMA SEGUNDA – EXTINÇÃO
+12.1. O presente Termo de Contrato poderá ser extinto nos termos dos arts.
+106 e 137, combinado com o art. 138 e 139 da Lei nº 14.133/2021.
+12.2.  Os  casos  de  rescisão  contratual  serão  formalmente  motivados,
+assegurando-se à CONTRATADA o direito à prévia e ampla defesa.
+12.3.  A  CONTRATADA  reconhece  os  direitos  da  CONTRATANTE  nos  casos
+previstas no art. 104 da Lei 14.133, de 2021.
+12.4.  O  termo  de  rescisão  será  precedido  de  Relatório  indicativo  dos
+seguintes aspectos, conforme o caso:
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente
+cumpridos;
+12.4.2. Relação dos pagamentos já efetuados e ainda devidos;
+12.4.3. Indenizações e multas.
+13. CLÁUSULA DÉCIMA TERCEIRA – VEDAÇÕES
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+13.1.  É  vedado  à  CONTRATADA  interromper  o  fornecimento  dos
+bens/produtos sob alegação de inadimplemento por parte da CONTRATANTE, salvo
+nos casos previstos em lei.
+14. CLÁUSULA DÉCIMA QUARTA – ALTERAÇÕES
+14.1. Eventuais alterações contratuais reger-se-ão pela disciplina do art. 124
+da Lei nº 14.133, de 2021.
+14.2.  A  CONTRATADA  é  obrigada  a  aceitar,  nas  mesmas  condições
+contratuais, os acréscimos ou supressões que se fizerem necessários, até o limite
+de 25% (vinte e cinco por cento) do valor inicial atualizado do contrato, nos termos
+do art. 125 da Lei nº 14.133, de 2021.
+14.3.  As  supressões  resultantes  de  acordo  celebrado  entre  as  partes
+contratantes poderão exceder o limite de 25% (vinte e cinco por cento) do valor
+inicial atualizado do contrato, respeitado o art. 129 da Lei nº 14.133, de 2021..
+15. CLÁUSULA DÉCIMA QUINTA - DOS CASOS OMISSOS.
+15.1.  Os  casos  omissos  serão  decididos  pela  CONTRATANTE,  segundo  as
+disposições  contidas  na  Lei  nº  14.133,  de  2021  e  demais  normas  federais  de
+licitações e contratos administrativos e normas e princípios gerais dos contratos.
+16. CLÁUSULA DÉCIMA SEXTA – PUBLICAÇÃO
+16.1.  Incumbirá  à  CONTRATANTE  providenciar  a  publicação  deste
+instrumento,  por  extrato,  na  Imprensa  Oficial,  no  sitio  eletrônico  e  no  Portal
+Nacional  de Contratações  Públicas  (PNCP),  no prazo  previsto  no  art.  94  Lei  nº
+14.133, de 2021.
+17. CLÁUSULA DÉCIMA SÉTIMA – FORO
+17.1. É eleito o Foro da Comarca de Piquet Carneiro para dirimir os litígios
+que  decorrerem  da  execução  deste  Termo  de  Contrato  que  não  possam  ser
+compostos pela conciliação, conforme art. 151,  da Lei nº 14.133/2021.
+Para firmeza e validade do pactuado, o presente Termo de Contrato foi lavrado em
+duas (duas) vias de igual teor, que, depois de lido e achado em ordem, vai assinado
+pelos contraentes. 
+PIQUET CARNEIRO/CE, .......... de.......................................... de 20.....
+FUNDO MUNICIPAL DE SAÚDE
+CNPJ/MF Nº 07.738.057/0001-31
+FRANCISCO SARMENTO DO VALE
+Responsável legal da CONTRATANTE
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+CONTRATADO
+CPF/CNPJ Nº XXXXXXXXXX
+Responsável legal da CONTRATADA
+TESTEMUNHAS:
+1.
+2.
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
