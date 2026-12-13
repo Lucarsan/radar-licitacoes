@@ -59,7 +59,11 @@ def _textos(cnpj, ano, seq):
 
 def uma(r, pop, pasta):
     cnpj, ano, seq = r["cnpj"], int(r["ano"]), int(r["sequencial"])
-    c = pncp.get(f"{pncp.BASE}/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}") or {}
+    try:  # a rota /pncp/v1/... da compra responde 301; a de consulta é a pública
+        c = pncp.get(f"{pncp.BASE}/consulta/v1/orgaos/{cnpj}/compras/{ano}/{seq}", tentativas=3) or {}
+    except Exception as ex:  # noqa: BLE001
+        print(f"  {r['id_pncp']}: dados da compra falharam ({ex})", flush=True)
+        c = {}
     uo, oe = c.get("unidadeOrgao") or {}, c.get("orgaoEntidade") or {}
     itens = []
     try:
@@ -116,7 +120,7 @@ def rodar(entrada, saida):
         res = list(ex.map(lambda r: _seguro(r, pop, pasta), linhas))
     for nome, rows in (("compras", [c for c, _ in res]), ("itens", [i for _, its in res for i in its])):
         with open(f"{saida}_{nome}.csv", "w", newline="", encoding="utf-8-sig") as f:
-            w = csv.DictWriter(f, max((list(x.keys()) for x in rows), key=len), delimiter=";")
+            w = csv.DictWriter(f, max((list(x.keys()) for x in rows), key=len, default=["id_pncp"]), delimiter=";")
             w.writeheader()
             w.writerows(rows)
 
