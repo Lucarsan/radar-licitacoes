@@ -1,0 +1,2959 @@
+
+
+===== Aviso de Contratação Direta [Aviso de Contratação Direta] =====
+• 
+• 
+Santa 
+Quitéria PRErE I TURA 
+AVISO DE DISPENSA DE LICITAÇÃO N2 PCS-01.210526-IPESQ 
+Torna-se público que a Prefeitura Municipal de Santa Quitéria-CE, por meio do Instituto de Previdência dos 
+Servidores Públicos, realizará Dispensa de Licitação na forma Eletrônica, com critério de julgamento menor 
+prego, na hipótese do art. 75 e § 22 do referido artigo nos termos da Lei Federal n2 14.133, de 12 de abril 
+de 2021, da IN n° 67/2021, no Decreto n° 12.807/2025 de 29 de dezembro de 2025 e demais legislações 
+aplicáveis. 
+Data limite de envio da documentação: 08/06/2026 
+Hora limite de envio da documentação: 08:40 h 
+Link da Sessão: https://com pras.m2atecnologia.com.br/ 
+Exclusiva ME/EPP/Equiparadas: ( x ) SIM ( ) NÃO 
+Preferência Local/Regional: ( x ) SIM ( ) NÃO 
+Reserva de Cotas: ( ) SIM ( x ) NA() 
+Horário de Referência: HORÁRIO DE BRASÍLIA-DF 
+Duração do Envio de Lances: 06 (seis) horas 
+1. OBJETO DA CONTRATAÇÃO DIRETA 
+1.1. 0 objeto da presente dispensa é a escolha da proposta mais vantajosa para: CONTRATAÇÃO DOS 
+SERVIÇOS DE soLugAo INTEGRADA PARA 0 PLANO DE CONTRATAÇÕES ANUAL (PCA) 2027, 
+ABRANGENDO SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA, 
+LOCAÇÃO DE SISTEMA NA MODALIDADE SAAS (SOFTWARE AS A SERVICE) COM INTEGRAÇÃO 
+VIA WEB E SUPORTE ONLINE, TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO 
+PCA REFERENTE AO EXERCÍCIO DE 2027, VISANDO ATENDER As NECESSIDADES DO IPESQ - 
+INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA QUITÉRIA — 
+CE, conforme condições, quantidades e exigências estabelecidas Termo de Referência. 
+1.2. A licitação será dividida em itens, conforme tabela abaixo, facultando-se ao licitante a participação 
+em quantos itens forem de seu interesse. 
+1.3. 0 critério de julgamento adotado será o menor prep por Item, observadas as exigências contidas 
+neste Aviso de Contratação Direta e seus Anexos quanto às especificações do objeto. 
+2. PARTICIPAÇÃO NA DISPENSA ELETRÔNICA. 
+2.1. A participação na presente Dispensa de Licitação na forma Eletrônica dará mediante 
+Sistema de Dispensa Eletrônica integrante do Sistema de Compras do Governo Municipal, disponível 
+no endereço eletrônico: M2A. 
+2.1.1.0s fornecedores deverão atender aos procedimentos previstos no Manual do Sistema de 
+Dispensa Eletrônica, disponível no Portal do Sistema Eletrônico, para acesso ao sistema e 
+operacionalização. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, SO • Planalto da Piracicaba, Santa Quit6ria - CE 
+
+O 
+• 
+Santa 
+Quitéria PREFE ITURA 
+2.1.2.0 fornecedor é o responsável por qualquer transação efetuada diretame 
+representante no Sistema de Dispensa Eletrônica, não cabendo ao provedor 
+ao órgão entidade promotor do procedimento a responsabilidade por eventuait nos 
+decorrentes de uso indevido da senha, ainda que por terceiros não autorizados. 
+2.2. Não poderão participar desta dispensa os fornecedores: 
+2.2.1.que não atendam às condições deste Aviso de Contratação Direta e seu(s) anexo(s); 
+2.2.2.estrangeiros que não tenham representação legal no Brasil com poderes expressos para 
+receber citação e responder administrativa ou judicialmente; 
+2.2.3.que se enquadrem nas seguintes vedações: 
+a) autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou 
+jurídica, quando a contratação versar sobre obra, serviços ou fornecimento de bens a 
+ele relacionados; 
+b) empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico 
+ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, 
+controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com 
+direito a voto, responsável técnico ou subcontratado, quando a contratação versar 
+sobre obra, serviços ou fornecimento de bens a ela necessários; 
+c) fornecedor que se encontre, ao tempo da contratação, impossibilitada de contratar em 
+decorrência de sanção que lhe foi imposta; 
+d) aquele que mantenha vinculo de natureza técnica, comercial, econômica, financeira, 
+trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente 
+público que desempenhe função na licitação ou atue na fiscalização ou na gestão do 
+contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral 
+ou por afinidade, até o terceiro grau; 
+e) empresas controladoras, controladas ou coligadas, nos termos da Lei n2 6.404, de 15 de 
+dezembro de 1976, concorrendo entre si; 
+f) fornecedor que, nos 5 (cinco) anos anteriores à divulgação do aviso, tenha sido 
+condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, 
+por submissão de trabalhadores a condições análogas As de escravo ou por contratação 
+de adolescentes nos casos vedados pela legislação trabalhista; 
+2.2.3.1. Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo 
+econômico; 
+2.2.3.2. aplica-se o disposto na alínea "c" também ao fornecedor que atue em substituição 
+a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela 
+aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente 
+comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do 
+fornecedor; 
+2.2.4.organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição 
+(Acórdão n2 746/2014-TCU-Plenário); e 
+2.3. Será permitida a participação de cooperativas, desde que apresentem demonstrativo de 
+atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados e atendam 
+ao art. 16 da Lei n2 14.133/21. 
+2.3.1.Em sendo permitida a participação de cooperativas, serão estendidas a elas os benefícios 
+previstos para as microempresas e empresas de pequeno porte quando elas atenderem ao 
+disposto no art. 34 da Lei n° 11.488, de 15 de junho de 2007. 
+3. INGRESSO NA DISPENSA ELETRÔNICA E CADASTRAMENTO DA PROPOSTA INICIAL 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 • Planalto da Piracicaba, Santa Quitéria • CE 
+
+• 
+• 
+Santa 
+Quitéria PREFE I TURA 
+3.1. 0 ingresso do fornecedor na disputa da dispensa eletrônica se dará com o cadastramento 
+de sua proposta inicial, na forma deste item. 
+3.2. 0 fornecedor interessado, após a divulgação do aviso de contratação direta, encaminhará, 
+exclusivamente por meio do Sistema de Dispensa Eletrônica, a proposta com a descrição do objeto 
+ofertado, a marca do produto, quando for o caso, e o prego, até a data e o horário estabelecidos para 
+abertura do procedimento. 
+3.2.1.A proposta também deverá conter declaração de que compreende a integralidade dos custos 
+para atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis 
+trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de 
+ajustamento de conduta vigentes na data de entrega das propostas. 
+3.3. Todas as especificações do objeto contidas na proposta, em especial o prego, vinculam a 
+Contratada. 
+3.4. Nos valores propostos estarão inclusos todos os custos operacionais, encargos 
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou 
+indiretamente na prestação dos serviços; 
+3.4.1.0 prego ofertado, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva 
+responsabilidade do fornecedor, não lhe assistindo o direito de pleitear qualquer alteração, 
+sob alegação de erro, omissão ou qualquer outro pretexto. 
+3.5. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais 
+variáveis, a cotação adequada será a que corresponde à média dos efetivos recolhimentos da empresa 
+nos últimos doze meses. 
+3.6. Independentemente do percentual de tributo inserido na planilha, no pagamento serão 
+retidos na fonte os percentuais estabelecidos na legislação vigente. 
+3.7. A apresentação das propostas implica obrigatoriedade do cumprimento das disposições 
+nelas contidas, em conformidade com o que dispõe o Termo de Referência, assumindo o proponente 
+o compromisso de executar os serviços nos seus termos, bem como de fornecer os materiais, 
+equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades adequadas 
+perfeita execução contratual, promovendo, quando requerido, sua substituição. 
+3.8. Uma vez enviada a proposta no sistema, os fornecedores NÃO poderão retirá-la, substituf-
+la ou modificá-la; 
+3.9. No cadastramento da proposta inicial, o fornecedor deverá, também, assinalar "sim" ou 
+"não" em campo próprio do sistema eletrônico, às seguintes declarações: 
+3.9.1.que inexistem fatos impeditivos para sua habilitação no certame, ciente da obrigatoriedade 
+de declarar ocorrências posteriores; 
+3.9.2.que cumpre os requisitos estabelecidos no artigo 30 da Lei Complementar ng 123, de 2006, 
+estando apto a usufruir do tratamento favorecido estabelecido em seus arts. 42 a 49. A 
+assinalação do campo "não", nesse item, apenas produzirá o efeito de o fornecedor não ter 
+direito ao tratamento favorecido previsto na Lei Complementar ng 123, de 2006, mesmo que 
+microempresa, empresa de pequeno porte ou sociedade cooperativa; 
+3.9.3.que está ciente e concorda com as condições contidas no Aviso de Contratação Direta e seus 
+anexos; 
+3.9.4.que assume a responsabilidade pelas transações que forem efetuadas no sistema, assumindo 
+como firmes e verdadeiras; 
+Centro Administrativo Prefeito Luciano Lobo 
+R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+• 
+t Santa 
+Quitéria PREFE I TURA 
+3.9.5.que cumpre as exigências de reserva de cargos para pessoa com deficiência 
+da Previdência Social, de que trata o art. 93 da Lei n2 8.213/91. 
+3.9.6.que não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não 
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz, nos 
+termos do artigo 70, XXXII!, da Constituição. 
+3.10. Fica facultado ao fornecedor, ao cadastrar sua proposta inicial, a parametrização de valor 
+final minim, com o registro do seu lance final aceitável, conforme o caso. 
+3.10.1. Feita essa opção os lances serão enviados automaticamente pelo sistema, respeitados os 
+limites cadastrados pelo fornecedor e o intervalo mínimo entre lances previsto neste aviso. 
+3.10.1.1. Sem prejuízo do disposto acima, os lances poderão ser enviados manualmente, na 
+forma da seção respectiva deste Aviso de Contratação Direta; 
+3.10.2. 0 valor final mil-limo poderá ser alterado pelo fornecedor durante a fase de disputa, desde 
+que não assuma valor superior a lance já registrado por ele no sistema. 
+3.10.3. 0 valor mínimo parametrizado possui caráter sigiloso aos demais participantes do certame 
+e para o órgão ou entidade contratante. Apenas os lances efetivamente enviados poderão ser 
+conhecidos dos fornecedores na forma da seção seguinte deste Aviso. 
+4. FASE DE LANCES 
+4.1. A partir das 08:45:00h da data estabelecida neste Aviso de Contratação Direta, a sessão pública 
+será automaticamente aberta pelo sistema para o envio de lances públicos e sucessivos, 
+exclusivamente por meio do sistema eletrônico, sendo encerrado no horário de finalização de 
+lances também já previsto neste aviso. 
+4.2. Iniciada a etapa competitiva, os fornecedores deverão encaminhar lances exclusivamente por 
+meio de sistema eletrônico, sendo imediatamente informados do seu recebimento e do valor 
+consignado no registro. 
+4.2.1.0 lance deverá ser ofertado pelo critério disposto no preâmbulo do edital. 
+4.3. 0 fornecedor somente poderá oferecer valor inferior em relação ao último lance por ele ofertado 
+e registrado pelo sistema. 
+4.3.1.0 fornecedor poderá oferecer lances sucessivos iguais ou superiores ao lance que esteja 
+vencendo o certame, desde que inferiores ao menor por ele ofertado e registrado pelo 
+sistema, sendo tais lances definidos como "lances intermediários" para os fins deste Aviso de 
+Contratação Direta.0 intervalo mínimo de diferença entre os lances, que incidirá tanto em 
+relação aos lances intermediários quanto em relação ao que cobrir a melhor oferta é de R$ 
+0,05 (cinco centavos). 
+4.4. Havendo lances iguais ao menor já ofertado, prevalecerá aquele que for recebido e registrado 
+primeiro no sistema. 
+4.5. Caso o fornecedor não apresente lances, concorrerá com o valor de sua proposta. 
+4.6. Durante o procedimento, os fornecedores serão informados, em tempo real, do valor do menor 
+lance registrado, vedada a identificação do fornecedor. 
+4.7. Imediatamente após o término do prazo estabelecido para a fase de lances, haverá o seu 
+encerramento, com o ordenamento e divulgação dos lances, pelo sistema, em ordem crescente 
+de classificação. 
+4.7.1.0 encerramento da fase de lances ocorrerá de forma automática pontualmente no horário 
+indicado, sem qualquer possibilidade de prorrogação e não havendo tempo aleatório ou 
+mecanismo similar. 
+Centro Administrativo Prefeito Luciano Lobo 
+V) R. Profa. Ernestina Catunda, 50- Planalto da Piracicaba, Santa Quitéria • CE 
+r"" - 
+
+I A. 
+O 
+S 
+Santa 
+Quitéria PRErEITURA 
+5. JULGAMENTO DAS PROPOSTAS DE PREÇO 
+5.1. Encerrada a fase de lances, será verificada a conformidade da proposta classi 
+lugar quanto à adequação do objeto e à compatibilidade do prego em relação 
+a contratação. 
+5.2. No caso de o prego da proposta vencedora não atender ao estimado pela Administração, poderá 
+haver a negociação de condições mais vantajosas. 
+da em ptimeirgv 
+a %ipula .1ff 
+5.2.1.Neste caso, será encaminhada contraproposta ao fornecedor que tenha apresentado o 
+melhor oferta, para que seja obtida melhor proposta com prego compatível ao estimado pela 
+Administração. 
+5.2.2.A negociação poderá ser feita com os demais fornecedores classificados, respeitada a ordem 
+de classificação, quando o primeiro colocado, mesmo após a negociação, for desclassificado 
+em razão de sua proposta permanecer acima do prego estimado definido para a contratação. 
+5.2.3.Em qualquer caso, concluída a negociação, o resultado será registrado na ata do 
+procedimento da dispensa eletrônica. 
+5.3. Estando o prego compatível, será solicitado o envio da proposta e, se necessário, de documentos 
+complementares, adequada ao último lance. 
+5.4. 0 prazo de validade da proposta não será inferior a 90 (noventa) dias, a contar da data de sua 
+apresentação. 
+5.5. Será desclassificada a proposta vencedora que: 
+5.5.1.contiver vícios insanáveis; 
+5.5.2.não obedecer às especificações técnicas pormenorizadas neste aviso ou em seus anexos; 
+5.5.3.apresentar prego inexequível ou permanecerem acima do estimado definido para a 
+contratação; 
+5.5.4.não tiverem sua exequibilidade demonstrada, quando exigido pela Administração; 
+5.5.5.apresentar desconformidade com quaisquer outras exigências deste aviso ou seus anexos, 
+desde que insanável. 
+5.6. Quando o fornecedor não conseguir comprovar que possui ou possuirá recursos suficientes para 
+executar a contento o objeto, set-6 considerada inexequível a proposta de melhor lance que: 
+5.6.1.for insuficiente para a cobertura dos custos da contratação, apresente lance global ou 
+unitários simbólicos, irrisórios ou de valor zero, incompatíveis com os pregos dos insumos e 
+salários de mercado, acrescidos dos respectivos encargos, ainda que o ato convocatório da 
+dispensa não tenha estabelecido limites mínimos, exceto quando se referirem a materiais e 
+instalações de propriedade do próprio fornecedor, para os quais ele renuncie a parcela ou 
+totalidade da remuneração. 
+5.7. apresentar um ou mais valores da planilha de custo que sejam inferiores àqueles fixados em 
+instrumentos de caráter normativo obrigatório, tais como leis, medidas provisórias e convenções 
+coletivas de trabalho vigentes. 
+5.8. Se houver indícios de inexequibilidade da proposta de prego, ou em caso da necessidade de 
+esclarecimentos complementares, poderão ser efetuadas diligências, para que a empresa 
+comprove a exequibilidade da proposta. 
+5.9. Erros no preenchimento da proposta de pregos não constituem motivo para sua desclassificação. 
+A proposta poderá ser ajustada pelo fornecedor, no prazo indicado pelo sistema, desde que não 
+haja majoração do prego. 
+5.9.1.0 ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem a 
+substância das propostas; 
+Centro Administrativo Prefeito Luciano Lobo 
+R. Profa. Ernestina Catunda, 50. Planalto da Piracicaba, Santa Quitéria - CE 
+•nevemor,....p: 
+
+• 
+Santa 
+Quitéria PREFE I TURA 
+5.9.2.Considera-se erro no preenchimento da proposta passível de corre 
+recolhimento de impostos e contribuições na forma do Simples Nacional, 
+esse regime. 
+5.10. Para fins de análise da proposta quanto ao cumprimento das especificações o jeto, 
+poderá ser colhida a manifestação escrita do setor requisitante ou da área especializada no objeto. 
+5.11. Se a proposta ou lance vencedor for desclassificado, será examinada a proposta ou lance 
+subsequente, e, assim sucessivamente, na ordem de classificação. 
+5.12. Havendo necessidade, a sessão será suspensa, informando-se no "chat" a nova data e 
+horário para a sua continuidade. 
+5.13. Encerrada a análise quanto à aceitação da proposta, se iniciará a fase de habilitação, 
+observado o disposto neste Aviso de Contratação Direta. 
+6. HABILITAÇÃO 
+6.1. Os documentos a serem exigidos para fins de habilitação constam do ANEXO II —DOCUMENTAÇÃO 
+EXIGIDA PARA HABILITAÇÃO deste aviso e serão solicitados do fornecedor mais bem classificado 
+da fase de lances. 
+6.2. Como condição prévia ao exame da documentação de habilitação do fornecedor detentor da 
+proposta classificada em primeiro lugar, será verificado o eventual descumprimento das condições 
+de participação, especialmente quanto 5 existência de sanção que impeça a participação no 
+certame ou a futura contratação, mediante a consulta aos seguintes cadastros: 
+a) Cadastro Fornecedores Impedidos de Contratar com o Municipio — CADFIMP; 
+h) Cadastro Nacional de Empresas Inidemeas e Suspensas - CEIS, mantido pela Controladoria-
+Geral da União (www.portaldatransparencia.gov.briceis);
+c) Cadastro Nacional de Condenações Cíveis por Atos de Improbidade Administrativa, mantido 
+pelo Conselho Nacional de Justiça 
+(www.cni.ius.br/improbidade adm/consultar requerido.php). 
+d) Lista de Iniclôneos mantida pelo Tribunal de Contas da União - TCU; 
+6.2.1.Para a consulta de fornecedores pessoa jurídica poderá haver a substituição das consultas das 
+alíneas "b", "c" e "d" acima pela Consulta Consolidada de Pessoa Jurídica do TCU 
+(https://certidoesaptapps.tcu.gov.br/) 
+6.2.2.A consulta aos cadastros será realizada em nome da empresa fornecedora e também de seu 
+sócio majoritário, por força do artigo 12 da Lei n° 8.429, de 1992, que prevê, dentre as sanções 
+impostas ao responsável pela prática de ato de improbidade administrativa, a proibição de 
+contratar com o Poder Público, inclusive por intermédio de pessoa jurídica da qual seja sócio 
+majoritário. 
+6.2.2.1. Caso conste na Consulta de Situação do Fornecedor a existência de Ocorrências 
+Impeditivas Indiretas, o gestor diligenciará para verificar se houve fraude por parte das 
+empresas apontadas no Relatório de Ocorrências Impeditivas Indiretas. 
+6.2.2.1.1. A tentativa de burla será verificada por meio dos vínculos societários, linhas 
+de serviços similares, dentre outros. 
+6.2.2.1.2. 0 fornecedor será convocado para manifestação previamente à sua 
+desclassificação 
+6.2.3.Constatada a existência de sanção, o fornecedor será reputado inabilitado, por falta de 
+condição de participação. 
+6.3. Caso atendidas as condições de participação, a habilitação dos fornecedores poderá ser verificada 
+por meio do Cadastro de Fornecedores do Municipio - CRC, nos documentos por ele abrangidos. 
+Centro Administrativo Prefeito Luciano Lobo 
+R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+Santa 
+Quitéria PREFE I TUR A 
+6.3.11 dever do fornecedor atualizar previamente as comprovações constan 
+Fornecedores do Municipio - CRC para que estejam vigentes na data da a 
+pública, ou encaminhar, quando solicitado, a respectiva documentação atuali 
+6.3.2.0 descumprimento do subitem acima implicará a inabilitação do fornecedor, exceto se a 
+consulta aos sítios eletrônicos oficiais emissores de certidões lograr êxito em encontrar a(s) 
+certidão(ões) válida(s). 
+6.4. Havendo a necessidade de envio de documentos de habilitação complementares, necessários 
+confirmação daqueles exigidos neste Aviso de Contratação Direta e já apresentados, o fornecedor 
+será convocado a encaminhá-los, em formato digital, após solicitação da Administração, sob pena 
+de inabilitação. 
+6.5. Somente haverá a necessidade de comprovação do preenchimento de requisitos mediante 
+apresentação dos documentos originais não-digitais quando houver dúvida em relação 
+integridade do documento digital. 
+6.6. Havendo necessidade de analisar minuciosamente os documentos exigidos, a sessão será 
+suspensa, sendo informada a nova data e horário para a sua continuidade. 
+6.7. Será inabilitado o fornecedor que não comprovar sua habilitação, seja por não apresentar 
+quaisquer dos documentos exigidos, ou apresentá-los em desacordo com o estabelecido neste 
+Aviso de Contratação Direta. 
+6.7.1.Na hipótese de o fornecedor não atender às exigências para a habilitação, o órgão ou 
+entidade examinará a proposta subsequente e assim sucessivamente, na ordem de 
+classificação, até a apuração de uma proposta que atenda às especificações do objeto e as 
+condições de habilitação. 
+6.8. Constatado o atendimento às exigências de habilitação, o fornecedor será habilitado. 
+7. CONTRATAÇÃO 
+7.1. Após a homologação e adjudicação, caso se conclua pela contratação, será firmado Termo 
+de Contrato ou emitido instrumento equivalente. 
+7.2. 0 adjudicatário terá o prazo de 03 (três) dias úteis, contados a partir da data de sua 
+convocação, para assinar o Termo de Contrato ou aceitar instrumento equivalente, conforme o caso 
+(Nota de Empenho/Carta Contrato/Autorização), sob pena de decair do direito à contratação, sem 
+prejuízo das sanções previstas neste Aviso de Contratação Direta. 
+7.2.1.Alternativamente à convocação para comparecer perante o órgão ou entidade para a 
+assinatura do Termo de Contrato, a Administração poderá encaminhá-lo para assinatura, 
+mediante correspondência postal com aviso de recebimento (AR) ou meio eletrônico, para 
+que seja assinado e devolvido no prazo de 03 (três) dias úteis, a contar da data de seu 
+recebimento. 
+7.2.2.0 prazo previsto para assinatura do contrato ou aceitação da nota de empenho ou 
+instrumento equivalente poderá ser prorrogado 1 (uma) vez, por igual período, por solicitação 
+justificada do adjudicatário e aceita pela Administração. 
+7.3. 0 prazo de vigência da contratação é de 12 (doze) meses, contados da data da sua 
+assinatura. 
+7.4. Na assinatura do contrato ou do instrumento equivalente será exigida a comprovação das 
+condições de habilitação e contratação consignadas neste aviso, que deverão ser mantidas pelo 
+fornecedor durante a vigência do contrato. 
+8. SANÇÕES 
+Centro Administrativo Prefeito Luciano Lobo 
+R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria • CE 
+
+• 
+Santa 
+Quitéria PREFE ITURA 
+8.1. Comete infração administrativa o fornecedor que cometer quaisq 
+previstas no art. 155 da Lei n2 14.133, de 2021, quais sejam: 
+8.1.1.dar causa à inexecução parcial do contrato; 
+8.1.2.dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao 
+funcionamento dos serviços públicos ou ao interesse coletivo; 
+8.1.3.dar causa à inexecução total do contrato; 
+8.1.4.deixar de entregar a documentação exigida para o certame; 
+8.1.5.não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado; 
+8.1.6.não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando 
+convocado dentro do prazo de validade de sua proposta; 
+8.1.7. ensejar o retardamento da execução do objeto da licitação sem motivo justificado; 
+8.1.8.apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração 
+falsa durante a dispensa eletrônica ou a execução do contrato; 
+8.1.9.fraudar a dispensa eletrônica ou praticar ato fraudulento na execução do contrato; 
+8.1.10. comportar-se de modo inidemeo ou cometer fraude de qualquer natureza; 
+8.1.10.1. Considera-se comportamento inidifineo, entre outros, a declaração falsa quanto às 
+condições de participação, quanto ao enquadramento como ME/EPP ou o conluio entre 
+os fornecedores, em qualquer momento da dispensa, mesmo após o encerramento da 
+fase de lances. 
+8.1.11. praticar atos ilícitos com vistas a frustrar os objetivos deste certame. 
+8.1.12. praticar ato lesivo previsto no art. 52 da Lei n° 12.846, de 12 de agosto de 2013. 
+8.2. 0 fornecedor que cometer qualquer das infrações discriminadas nos subitens anteriores 
+ficará sujeito, sem prejuízo da responsabilidade civil e criminal, às seguintes sanções: 
+a) Advertência pela falta do subitem 8.1.1 deste Aviso de Contratação Direta, quando não se 
+justificar a imposição de penalidade mais grave; 
+b) Multa de 10% (dez por cento) sobre o valor estimado do(s) item(s) prejudicado(s) pela 
+conduta do fornecedor, por qualquer das infrações dos subitens 8.1.1 a 8.1.12; 
+c) Impedimento de licitar e contratar no âmbito da Administração Pública direta e indireta do 
+ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos, nos casos 
+dos subitens 8.1.2 a 8.1.7 deste Aviso de Contratação Direta, quando não se justificar a 
+imposição de penalidade mais grave; 
+d) Declaração de inidoneidade para licitar ou contratar, que impedirá o responsável de licitar ou 
+contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos, 
+pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos, nos casos dos subitens 8.1.8 a 
+8.1.12, bem como nos demais casos que justifiquem a imposição da penalidade mais grave; 
+8.3. Na aplicação das sanções serão considerados: 
+8.3.1.a natureza e a gravidade da infração cometida; 
+8.3.2.as peculiaridades do caso concreto; 
+8.3.3.as circunstâncias agravantes ou atenuantes; 
+8.3.4.os danos que dela provierem para a Administração Pública; 
+8.3.5.a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e 
+orientações dos órgãos de controle. 
+8.4. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de pagamento 
+eventualmente devido pela Administração ao contratado, além da perda desse valor, a diferença será 
+descontada da garantia prestada ou será cobrada judicialmente. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa, Ernestina Catunda, 50. Planalto da Piracicaba, Santa Quiteria • CE 
+
+S 
+Santa 
+Quitéria PREFE IT URA 
+8.5. A aplicação das sanções previstas neste Aviso de Contratação Direta, em 
+a obrigação de reparação integral do dano causado à Administração Pública. 
+p AGIIA 
+Y‘ótese al ma, 
+0 
+8.6. A penalidade de multa pode ser aplicada cumulativamente com as demais sanções. 
+8.7. Se, durante o processo de aplicação de penalidade, houver indícios de prática de infração 
+administrativa tipificada pela Lei n2 12.846, de 12 de agosto de 2013, como ato lesivo à administração 
+pública nacional ou estrangeira, cópias do processo administrativo necessárias à apuração da 
+responsabilidade da empresa deverão ser remetidas à autoridade competente, com despacho 
+fundamentado, para ciência e decisão sobre a eventual instauração de investigação preliminar ou 
+Processo Administrativo de Responsabilização — PAR. 
+8.8. A apuração e o julgamento das demais infrações administrativas não consideradas como 
+ato lesivo à Administração Pública nacional ou estrangeira nos termos da Lei n2 12.846, de 19 de agosto 
+de 2013, seguirão seu rito normal na unidade administrativa. 
+8.9. 0 processamento do PAR não interfere no seguimento regular dos processos 
+administrativos específicos para apuração da ocorrência de danos e prejuízos à Administração Pública 
+Federal resultantes de ato lesivo cometido por pessoa jurídica, com ou sem a participação de agente 
+público. 
+8.10. A aplicação de qualquer das penalidades previstas realizar-se-6 em processo administrativo 
+que assegurará o contraditório e a ampla defesa ao fornecedor/adjudicatário, observando-se o 
+procedimento previsto na Lei n2 14.133, de 2021, e subsidiariamente na Lei n° 9.784, de 1999. 
+8.11. As sanções por atos praticados no decorrer da contratação estão previstas nos anexos a 
+este Aviso. 
+9. DAS DISPOSIÇÕES GERAIS 
+9.1. 0 procedimento será divulgado no Sistema de Dispensa Eletrônica, no Portal Nacional de 
+Contratações Públicas - PNCP, e no Portal Eletrônico Oficial do Município. 
+9.2. No caso de todos os fornecedores restarem desclassificados ou inabilitados (procedimento 
+fracassado), a Administração poderá: 
+9.2.1.republicar o presente aviso com uma nova data; 
+9.2.2.valer-se, para a contratação, de proposta obtida na pesquisa de mercado que serviu de base 
+ao procedimento, se houver, privilegiando-se a(s) melhor(es) oferta(s), sempre que possível, 
+e desde que atendidas às condições de habilitação exigidas. 
+9.2.2.1. No caso do subitem anterior, a contratação será operacionalizada fora deste 
+procedimento. 
+9.2.3.fixar prazo para que possa haver adequação das propostas ou da documentação de 
+habilitação, conforme o caso. 
+9.3. As providências dos subitens 9.2.1 e 9.2.2 acima poderão ser utilizadas se não houver o 
+comparecimento de quaisquer fornecedores interessados (procedimento deserto) 
+9.4. Havendo a necessidade de realização de ato de qualquer natureza pelos fornecedores, cujo 
+prazo não conste deste Aviso de Contratação Direta, deverá ser atendido o prazo indicado pelo agente 
+competente da Administração na respectiva notificação. 
+9.5. Caberá ao fornecedor acompanhar as operações, ficando responsável pelo ônus decorrente 
+da perda do negócio diante da inobservância de quaisquer mensagens emitidas pela Administração ou 
+de sua desconexão. 
+9.6. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a 
+realização do certame na data marcada, a sessão sera automaticamente transferida para o primeiro 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Emestina Catunda, 50- Planalto da Piracicaba, Santa Quitéria • CE 
+
+S 
+Santa 
+Quitéria PREFE I TUR A 
+dia ail subsequente, no mesmo horário anteriormente estabelecido, desde que não 
+em contrário. 
+9.7. Os horários estabelecidos na divulgação deste procedimento e durante o envio ces 
+observarão o horário de Brasilia-DF, inclusive para contagem de tempo e registro no Sistema e na 
+documentação relativa ao procedimento. 
+9.8. No julgamento das propostas e da habilitação, a Administração poderá sanar erros ou falhas 
+que não alterem a substância das propostas, dos documentos e sua validade jurídica, mediante 
+despacho fundamentado, registrado em ata e acessível a todos, atribuindo-lhes validade e eficácia 
+para fins de habilitação e classificação. 
+9.9. As normas disciplinadoras deste Aviso de Contratação Direta serão sempre interpretadas 
+em favor da ampliação da disputa entre os interessados, desde que não comprometam o interesse da 
+Administração, o principio da isonomia, a finalidade e a segurança da contratação. 
+9.10. Os fornecedores assumem todos os custos de preparação e apresentação de suas propostas 
+e a Administração não será, em nenhum caso, responsável por esses custos, independentemente da 
+condução ou do resultado do processo de contratação. 
+9.11. Em caso de divergência entre disposições deste Aviso de Contratação Direta e de seus 
+anexos ou demais pegas que compõem o processo, prevalecerá as deste Aviso. 
+9.12. Da sessão pública será divulgada Ata no sistema eletrônico. 
+9.13. Integram este Aviso de Contratação Direta, para todos os fins e efeitos, os seguintes anexos: 
+9.13.1. ANEXO I — Termo de Referência; 
+9.13.2. ANEXO II — Planilha de Custos e Formação de Pregos; 
+9.13.3. ANEXO Ill — Minuta do Termo de Contrato. 
+Santa Quitéria-CE, 01 de junho de 2026. 
+Francisca Shelida Pessoa Altino 
+Diretora Presidente do Instituto de Previdência dos Servidores Públicos 
+Centro Administrativo Prefeito Luciano Lobo 
+R. Praia. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+Santa 
+Quitéria PREFE I TURA 
+TERMO DE REFERÊNCIA 
+1. DO OBJETO 
+1.1. CONTRATAÇÃO DOS SERVIÇOS DE SOLUÇÃO INTEGRADA PARA 0 PLANO DE CONTRATAÇÕES ANUAL 
+(PCA) 2027, ABRANGENDO SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA, 
+LOCAÇÃO DE SISTEMA NA MODALIDADE SAAS (SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E 
+SUPORTE ONLINE, TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PCA. REFERENTE AO 
+EXERCÍCIO DE 2027, VISANDO ATENDER As NECESSIDADES DO IPESQ - INSTITUTO DE PREVIDÊNCIA DOS 
+SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA QUITÉRIA — CE. 
+2. UNIDADE ADMINISTRATIVA: 
+• IPESQ - Instituto de Previdência dos Servidores Públicos do Município de Santa Quitéria 
+3. DA FUNDAMENTAÇÃO 
+3.1. Inciso II do art. 75 da Lei Federal n° 14.133 de 1g de abril de 2021. 
+4. DO CRITÉRIO DE JULGAMENTO 
+4.1. 0 presente processo será julgado pelo critério de menor valor global 
+5. DAS JUSTIFICATIVAS 
+5.1. DA CONTRATAÇÃO 
+Se faz necessário, uma vez que, o PCA é uma ferramenta estratégica fundamental para a Administração 
+Pública. Ele auxilia a administração na tomada de decisão, possibilita a articulação do planejamento das 
+contratações com a proposta orçamentária, e permite o uso racional dos recursos pública. 
+A contratação da solução integrada para elaboração, gestão e publicação do Plano de 
+Contratações Anual (PCA) 2027, abrangendo serviços técnicos de assessoria e consultoria e sistema na 
+modalidade SAAS (Software as a Service) com integração via web e suporte online, se justifica pela 
+necessidade de atender às exigências legais estabelecidas pela Lei Federal n° 14.133/2021, que institui o 
+novo regime jurídico das licitações e contratos administrativos. 
+O PCA é um instrumento essencial para a transparência, planejamento e eficiência na gestão 
+pública, pois estabelece, de forma consolidada, todas as contratações a serem realizadas pelo ente público 
+ao longo do exercício financeiro. A elaboração deste plano é obrigatória para assegurar a conformidade 
+das aquisições com as diretrizes do planejamento estratégico da Administração Pública, promovendo uma 
+execução orçamentária eficaz e o cumprimento dos princípios da legalidade, eficiência e transparência, 
+fundamentais 5 boa governança pública. 
+A Lei ng 14.133/2021 exige que os órgãos e entidades da administração pública 
+disponibilizem, de forma clara e acessível, o Plano de Contratação Anual, que deverá contemplar as 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Emestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+S 
+Santa 
+Quitéria PREFEITURA 
+contratações previstas para o ano seguinte, detalhando os objetos, as justificativas, os valo fon s 
+de recursos. 0 não cumprimento dessa obrigação pode resultar em penalidades, com jsktlef) 
+regularidade das licitações e prejudicar a transparência na gestão pública. 
+Nesse contexto, a contratação de solução integrada — composta por serviços técnicos de 
+assessoria e consultoria e locação de sistema na modalidade SAAS (Software as a Service) — permite que 
+o IPESQ- Instituto de Previdência dos Servidores Públicos do Município de Santa Quitéria — CE tenha acesso 
+a suporte especializado e a uma plataforma robusta, segura e de fácil utilização, garantindo a 
+conformidade com a legislação vigente, otimizando o processo de elaboração e gestão do PCA e 
+assegurando a transparência e a boa aplicação dos recursos públicos. 
+Além disso, a utilização de uma solução em nuvem oferece benefícios como a redução de 
+custos com infraestrutura de TI, a constante atualização do sistema com melhorias e adequações As novas 
+normativas, e a possibilidade de acesso remoto, o que facilita a gestão e o acompanhamento continuo das 
+contratações. 
+Portanto, a contratação dos serviços é uma medida estratégica que contribuirá para a 
+implementação eficaz das políticas públicas, no cumprimento da Lei n° 14.133/2021, garantindo a gestão 
+eficiente das contratações públicas e a adequada prestação de contas A sociedade. 
+5.2. JUSTIFICATIVA DE CONTRATAÇÃO POR DISPENSA DE LICITAÇÃO 
+00 valor apresentado na pesquisa de mercado enquadra-se no disposto no Art. 75, inciso II, da Lei 
+nci. 14.133/2021, referindo-se A dispensa de licitação para contratação do objeto demandado neste termo, 
+com pequena relevância econômica, diante da onerosidade de uma licitação. 0 Art. 75, inciso II, da Lei n.9. 
+14.133, de 1 de abril de 2021, dispõe que é DISPENSÁVEL a licitação para contratação que envolva valores 
+inferiores a R$ 65.492,11 (sessenta e cinco mil quatrocentos e noventa e dois reais e onze centavos), no 
+caso de outros serviços e compras 
+As aquisições e contratações públicas seguem, em regra, o principio do dever de licitar, previsto 
+no artigo 37, inciso XXI da Constituição. Porém, o comando constitucional já enuncia que a lei poderá 
+estabelecer exceções A regra geral, com a expressão "ressalvados os casos especificados na legislação". 
+0 fundamento principal que reza por esta iniciativa é o artigo 37 inciso XXI da Constituição Federal 
+de 1988, no qual determina que as obras, os serviços, compras e alienações devem ocorrer por meio de 
+licitações. 
+A licitação foi o meio trazido para a Administração Pública, via aprovação e sanção de lei na esfera 
+federal, para tornar isonômica a participação de interessados em procedimentos que visam suprir as 
+necessidades dos órgãos públicos acerca dos serviços disponibilizados por pessoas físicas e/ou pessoas 
+jurídicas nos campos mercadológicos distritais, municipais, estaduais e nacionais, e ainda procurar 
+conseguir a proposta mais vantajosa As contratações. 
+Para melhor entendimento, vejamos o que dispõe o inciso XXI do Artigo 37 da CF/1988: 
+(—) 
+XXI - ressalvados os casos especificados na legislação, as obras, 
+serviços, compras e alienações serão contratados mediante processo 
+de licitação pública que assegure igualdade de condições a todos os 
+concorrentes, com cláusulas que estabeleçam obrigações de 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+S 
+S 
+Santa 
+Quitéria PREFE I TURA 
+‘1.1 :47 
+pagamento, mantidas as condições efetivas da p el') ta, no er , 
+da lei, o qual somente permitirá as exigências de q ifitglOwe 
+e econômica indispensáveis à garantia do cum p o das 
+obrigações. 
+Portanto, a lei poderá criar hipóteses em que a contratação será feita de forma direta. 0 novo 
+regulamento geral das licitações, a Lei n° 14.133 de 01 de abril de 2021, a exemplo da Lei n° 8.666/93, 
+também prevê os casos em que se admite a contratação direta, podendo a licitação ser dispensável ou 
+inexigível. 
+A nova Lei de Licitações, sancionada no dia 01 de Abril de 2021, trouxe inovações diversas, inclusive 
+adequou os limites de dispensa de licitação em seu Art. 75, inciso II, que assim preconizou: 
+Da Dispensa de Licitação - Art. 75, inciso II 
+para contratação que envolva valores inferiores a R$ 65.492,11 
+(sessenta e cinco mil quatrocentos e noventa e dois reais e onze 
+centavos), no caso de outros serviços e compras. 
+6. DOS ITENS E ESPECIFICAÇÕES 
+6.1. DOS ITENS 
+ITEM DESCRIÇÃO UNIDADE QUANT VALOR UNITÁRIO VALOR TOTAL 
+1 
+CONTRATAÇÃO DE SOLUÇÃO 
+INTEGRADA PARA 0 PLANO DE 
+CONTRATAÇÕES ANUAL (PCA) 
+2027, ABRANGENDO: SERVIÇOS 
+TÉCNICOS DE ASSESSORIA E 
+CONSULTORIA ESPECIALIZADA E 
+LOCAÇÃO DE SISTEMA NA 
+MODALIDADE SAAS (SOFTWARE 
+AS A SERVICE) COM INTEGRAÇÃO 
+VIA WEB E SUPORTE ONLINE, 
+TODOS DESTINADOS A 
+ELABORAÇÃO, GESTÃO E 
+PUBLICAÇÃO DO PCA REFERENTE 
+AO EXERCÍCIO DE 2027, VISANDO 
+ATENDER AS NECESSIDADES DO 
+I PESO - INSTITUTO DE 
+PREVIDÊNCIA DOS SERVIDORES 
+POBLICOS DO MUNICÍPIO DE 
+SANTA QUITÉRIA - CE. 
+SERVIÇO 1 R$ 20.166,67 R$ 20.166,67 
+6.2. DA DESCRIÇÃO DOS DA SOLUÇÃO INTEGRADA PARA ELABORAÇÃO DO PCA 2027 (ASSESSORIA, 
+CONSULTORIA E SISTEMA SAAS) 
+Centro Administrativo Prefeito Luciano Lobo e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+S 
+• 
+Santa 
+Quitéria PREFE I TURA p 
+A contratação da assessoria técnica tem por objetivo prestar apoio especializado ao órgão c 614,Me) no 
+planejamento, organização, consolidação e acompanhamento das demandas de contratações bileg, 
+em conformidade com a Lei n° 14.133/2021, garantindo coerência entre as necessidades institucionais e 
+o Plano de Contratações Anual — PCA. 
+6.2.1— Escopo da Assessoria 
+A assessoria deverá abranger, no minim, as seguintes atividades: 
+a) Diagnóstico inicial das demandas de contratações junto a unidade administrativa do órgão 
+contratante; 
+b) Apoio na identificação, organização e priorização das demandas, considerando critérios de 
+necessidade, oportunidade, economicidade e viabilidade orçamentária; 
+c) Orientação técnica quanto h correta elaboração das demandas de contratação, incluindo 
+estimativas de valores, justificativas e enquadramento legal; 
+d) Apoio na consolidação do Plano de Contratações Anual — PCA, garantindo alinhamento com o 
+planejamento estratégico do órgão; 
+e) Acompanhamento técnico durante a execução do planejamento anual das contratações; 
+f) Suporte na revisão e adequação do PCA sempre que houver necessidade de ajustes ou 
+atualizações; 
+g) Orientação quanto à conformidade legal das informações inseridas no sistema e à publicação 
+do PCA nos meios oficiais; 
+h) Capacitaggo dos servidores envolvidos no processo de planejamento das contratações. 
+6.2.2 — Entregáveis da Assessoria 
+A assessoria deverá fornecer, obrigatoriamente, os seguintes entregáveis: 
+a) Relatório de diagnóstico inicial das demandas levantadas por setor; 
+b) Matriz de priorização das demandas, com critérios técnicos e justificativas; 
+c) Conjunto de modelos e templates orientativos (DFD, estimativas, justificativas, cronograma e 
+checklist de conformidade); 
+d) Plano de Contratações Anual consolidado e validado tecnicamente; 
+e) Relatórios periódicos de acompanhamento, contendo status das demandas, pendências e 
+recomendações técnicas; 
+f) Relatório final de conferência e validação do PCA para publicação; 
+g) Registro das capacitações realizadas, contendo carga horária, conteúdo ministrado e lista de 
+participantes. 
+6.2.3 — Critérios de Aceite da Assessoria 
+A assessoria será considerada devidamente executada mediante: 
+a) Entrega de todos os relatórios e documentos previstos nos itens anteriores; 
+b) Consolidação do PCA em conformidade com a legislação vigente; 
+c) Aprovação formal do órgão contratante quanto aos entregáveis apresentados. 
+6.3. DAS ESPECIFICAÇÕES TÉCNICAS DO SOFTWARE: 
+a) Planejamento do PCA: O software deverá reunir e organizar as demandas de cada secretaria em um 
+Plano de Contratações Anuais Consolidado do Órgão, permitindo o controle das requisições, priorizações 
+e consolidação de dados. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 • Planalto da Piracicaba, Santa Quitéria • CE 
+
+Santa 
+Quitéria PREFE I TURA 
+P-M 0 " • 0 4.'Cx• 1,
+Zli • e**70,C3ISP` P 
+7A $0 
+C.' 0.1
+b) Automação de Processos: A solução deve importar dados de contratações anterior 0 recorre 
+facilitando o preenchimento de demandas e agregando informações para unificar os 
+formalização. Deve incluir ferramentas de acompanhamento e atualização do Plano de Co es 
+Anuais (PCA), permitindo o monitoramento continuo e a integração das novas demandas ao plano. 
+c) Integração Prévia com o PNCP: 0 sistema deverá estar previamente integrado ao Portal Nacional de 
+Contratações Públicas (PNCP), comprovando experiência em sua integração e operação, para assegurar a 
+conformidade imediata com o padrão nacional de contratações e permitir o envio automatizado das 
+informações do PCA. 
+d) Personalização e Solicitações de Ajustes: 0 município poderá solicitar a elaboração, confecção ou 
+modificações no software visando otimizar o processo de elaboração do PCA. A empresa contratada 
+deverá verificar a conformidade dessas mudanças com a Lei n° 14.133/2021 antes da implementação. 
+e) Controle de Acesso e Segurança: 0 sistema deve permitir a criação de múltiplas credenciais para 
+usuários de diferentes secretarias, com criptografia de dados e controle de acesso seguro. Cada login 
+deverá ter acesso simultâneo único, garantindo a segurança e evitando acessos concorrentes em uma 
+mesma credencial. 
+f) Painel de Monitoramento: Deve possuir painel para monitoramento e visualização do progresso das 
+contratações, com indicadores e relatórios gerenciais. 
+g) Relatórios Customizáveis: Possibilidade de geração de relatórios e gráficos, permitindo análise dos 
+dados das contratações para fins de planejamento e execução. 
+h) Plataforma Web: 0 sistema deverá ser uma plataforma web-based, acessível por navegadores, 
+dispensando a necessidade de instalação local. 
+I) Banco de Dados Escalável: Deve suportar banco de dados escalável para acomodar o crescimento 
+continuo das informações de diversas secretarias, garantindo alta disponibilidade e desempenho. 
+j) Rotinas de Segurança e Backup: Implementação de rotinas robustas de segurança para proteção dos 
+dados, incluindo controle de acesso, criptografia, autenticação de múltiplos fatores e auditoria de logs. 
+Backups regulares deverão ser realizados para evitar perda de informações, com política de retenção e 
+recuperação de dados em caso de falha. 
+6.4. IMPLANTAÇÃO E TREINAMENTO PARA USO DO SISTEMA 
+es 
+6.4.1. A implantação do sistema de elaboração, gestão e publicação do Plano de Contratação Anual (PCA) 
+deverá ser realizada conforme o cronograma acordado entre as partes, com as seguintes eta pas e prazos: 
+a) Etapa 1 — Planejamento e Análise de Requisitos: Levantamento das necessidades especificas da IPESQ - 
+Instituto de Previdência dos Servidores Públicos do Município de Santa Quitéria - CE, realização de reuniões 
+com as secretarias para detalhamento das demandas e personalizações necessárias no sistema. 
+b) Etapa 2 — Instalação e Configuração Inicial: Instalação do sistema em ambiente de nuvem, configuração 
+das funcionalidades básicas, integração com os sistemas internos existentes (se necessário), e ajuste de 
+configurações para adequação ao Plano de Contratação Anual. 
+c) Etapa 3 — Personalização do Sistema: Customização do sistema conforme as especificações solicitadas 
+pelo Município, incluindo a adaptação do software para atender às particularidades locais de cada 
+secretaria. 
+d) Etapa 4 — Testes de Conformidade: Realização de testes internos de funcionalidade do sistema, 
+verificação de conformidade com as especificações acordadas, e ajustes finais. Durante essa fase, será 
+realizada a validação da integração com o PNCP. 
+e) Etapa 5 — Treinamento e Capacitação: Realização de treinamento prático e teórico com os usuários das 
+diversas secretarias da IPESQ - Instituto de Previdência dos Servidores Públicos do Município de Santa 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+8 
+t Santa 
+Quitéria PREFE I TURA 
+pii. 0
+(?3-
+,„..•••11 :70 
+Quitéria - CE. O treinamento deve abranger todos os módulos do sistema, incluindo a cria a* de dem 
+controle de contratações, geração de relatórios, e monitoramento do PCA. 4‘iisf0 
+6.4.2. Após a conclusão das etapas anteriores, será realizada a entrega formal do sistema a pielTi to, 
+com a devida documentação técnica e treinamento completo. O Município terá um prazo de até 10 (dez) 
+dias corridos para avaliar o funcionamento do sistema e fornecer feedback, validando a conclusão da 
+implantação. 
+6.5. DO SUPORTE E MANUTENÇÃO DO SISTEMA 
+6.5.1. Durante o período contratual, a empresa contratada deverá disponibilizar suporte técnico remoto 
+para atendimento das diversas secretarias da IPESQ - Instituto de Previdência dos Servidores Públicos do 
+Município de Santa Quitéria - CE. 0 suporte deverá abranger: 
+a) Atendimento remoto via e-mail, chat ou telefone, disponível em horário comercial (das 8h às 17h, de 
+segunda a sexta-feira), para resolução de problemas técnicos, dúvidas operacionais e orientações gerais 
+sobre o uso do sistema. 
+b) Prioridade no atendimento em caso de falhas criticas ou interrupção do sistema, com prazo máximo de 
+4 (quatro) horas para resposta inicial e 24 (vinte e quatro) horas para resolução completa do problema. 
+6.5.2. A manutenção do sistema incluirá os seguintes serviços: 
+a) Atualizações regulares do sistema, incluindo melhorias de performance, correção de bugs, novas 
+funcionalidades, ajustes e adequações às novas normativas legais, em especial à Lei n2 14.133/2021. 
+b) Atualizações de segurança, com implementação de patches e correções de vulnerabilidades, conforme 
+necessário para garantir a segurança dos dados e a conformidade com as normas de proteção de 
+informações sensíveis. 
+c) Melhorias continuas com base no feedback do IPESQ, visando a otimização do sistema para atender 
+melhor às demandas das diversas secretarias. 
+6.5.3. 0 Município poderá solicitar ajustes adicionais ou personalizações no sistema para atender novas 
+necessidades ou melhorar processos. A empresa contratada deverá fornecer um orçamento para as 
+modificações solicitadas, que será analisado e aprovado pelo Município antes da execução. A execução das 
+modificações estará condicionada à verificação de conformidade com a Lei n2 14.133/2021. 
+6.5.4. A empresa contratada deverá fornecer relatórios periódicos sobre o status da manutenção do 
+sistema, incluindo: 
+a) Relatórios de desempenho do sistema, com indicadores de disponibilidade, tempo de resposta e número 
+de incidentes resolvidos. 
+b) Relatórios sobre atualizações realizadas, melhorias implementadas e conformidade com as novas 
+exigências legais ou operacionais. 
+6.5.5. 0 Município terá acesso a esses relatórios a qualquer momento, permitindo o acompanhamento 
+continuo da operação e manutenção do sistema. 
+6.6. DA COMPOSIÇÃO DA EQUIPE TÉCNICA 
+6.6.1. Para a plena execução da solução integrada objeto desta contratação, abrangendo os serviços 
+técnicos de assessoria e consultoria e a locação do sistema especializado para elaboração, gestão e 
+publicação do Plano de Contratações Anuais (PCA) 2027, o fornecedor deverá disponibilizar uma equipe 
+técnica composta, no minim, por 02 (dois) profissionais qualificados na área de análise de sistemas e/ou 
+tecnologia da informação, com formação de nível superior ou técnico. 
+6.6.2. A equipe técnica deverá incluir os seguintes profissionais: 
+6.6.2.1. Analista de Sistemas / Suporte Técnico (Responsável Técnico 1) 
+Centro Administrativo Prefeito Luciano Lobo 
+R. Profa. Ernestina Catunda, 50 • Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+S 
+Santa 
+Quitéria PREFE I T URA 
+6.6.2.1.1. Qualificação: Nível superior ou técnico em Análise de Sistemas, Tecnologia 
+áreas correlatas. 
+6.6.2.1.1.1. Responsabilidades: 
+a) Realizar o suporte técnico remoto, prestando auxilio continuo à IPESQ - Instituto de Previdência dos 
+Servidores Públicos do Município de Santa Quitéria no uso do software. 
+b) Garantir a configuração e adequação do sistema para atender as especificações técnicas exigidas, como 
+o planejamento e a automação de processos do PCA. 
+c) Realizar o controle de acesso e a segurança dos dados, conforme as diretrizes definidas para criptografia, 
+autenticação e prevenção de acessos concorrentes. 
+d) Manter a integração do sistema com o Portal Nacional de Contratações Públicas (PNCP), assegurando a 
+conformidade com a legislação vigente. 
+6.6.2.2. Desenvolvedor / Especialista em Customização e Integração (Responsável Técnico 2) 
+6.6.2.2.1. Qualificação: Nível superior ou técnico em Desenvolvimento de Sistemas, Engenharia de 
+Software, Tecnologia da Informação ou áreas afins. 
+6.6.2.2.2. Responsabilidades: 
+a) Realizar a personalização do software e ajustes técnicos específicos, conforme as solicitações da 
+administração municipal, garantindo a conformidade com a Lei ng 14.133/2021 antes da implementação. 
+b) Desenvolver rotinas de segurança e backup, incluindo controle de acesso, criptografia e auditoria de logs, 
+assegurando a proteção das informações. 
+c) Monitorar o desempenho do banco de dados escalável e aplicar rotinas de backup para preservar a 
+integridade e recuperação dos dados. 
+d) Criar e adaptar relatórios e gráficos customizáveis conforme as necessidades das secretarias, gerando 
+indicadores e painéis de monitoramento para análise do progresso e planejamento do PCA. 
+6.6.3. A presença desses profissionais é imprescindível para garantir a conformidade técnica e operacional 
+da solução integrada contratada, considerando a complexidade dos serviços de assessoria, consultoria e do 
+sistema às necessidades do IPESQ - Instituto de Previdência dos Servidores Públicos do Município de Santa 
+Quitéria. A equipe técnica será responsável por assegurar a eficiência e continuidade do processo de 
+elaboração do PCA, com suporte continuo e capacidade de resolução de problemas em tempo hábil, 
+promovendo a confiabilidade, segurança e cumprimento das diretrizes legais em vigor para as contratações 
+públicas. 
+6.7. DOS VALORES 
+.M7 44, 
+1 ( ,,„ • • 
+f OP: I;0 %Cit71 
+s5:57A1 () 3 
+6.7.1. 0 Setor de Compras realizou ampla pesquisa de mercado levando-se em consideração todos os 
+detalhes que envolvem o objeto a ser adquirido, e anexa-se ao processo os valores apurados compilados 
+em relatório, que visa subsidiar o valor de Referência no montante de R$ 20.166,67 (Vinte mil, cento e 
+sessenta e seis reais e sessenta e sete centavos), que norteará as decisões do Agente de Contratação 
+designado para a realização da Dispensa Eletrônica de Licitação, quanto à aceitabilidade das propostas. 
+7. PROVA DE CONCEITO - AVALIAÇÃO TÉCNICA DO SISTEMA: 
+7.1. DA JUSTIFICATIVA: 
+A exigência de prova de conceito (PoC - Proof of Concept) em um processo de licitação para a 
+locação de sistemas é uma prática fundamental para assegurar a qualidade, a eficácia e a adequação das 
+soluções oferecidas às necessidades especificas do órgão licitante. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa QuitOria • CE 
+
+O 
+S 
+Santa 
+Quitéria PREFE ITURA 
+grA• iv., 
+0,GIN 73
+0 
+O § 39 do art. 17 da Lei ns? 14.133/2021 dispõe sobre a possibilidade de exigência trggsitor3s _oços..„
+de prova de conceito como critério de julgamento nas licitações. Esse dispositivo estabelece q 
+Art. 17 [...] 
+§ 32 Desde que previsto no edital, na fase a que se refere o inciso IV 
+do caput deste artigo, o órgão ou entidade licitante poderá, em relação ao 
+licitante provisoriamente vencedor, realizar análise e avaliação da 
+conformidade da proposta, mediante homologação de amostras, exame de 
+conformidade e prova de conceito, entre outros testes de interesse da 
+Administração, de modo a comprovar sua aderência às especificações 
+definidas no termo de referência ou no projeto básico. 
+A prova de conceito permite verificar se o sistema proposto atende de forma satisfatória às 
+especificações e funcionalidades previstas no termo de referência. Em casos de locação de sistemas, é 
+essencial garantir que a solução tecnológica oferecida seja compatível com as necessidades da 
+administração pública, evitando a contratação de um produto inadequado que comprometa a execução 
+dos serviços. 
+A exigência de prova de conceito possibilita a avaliação da compatibilidade do sistema com a 
+infraestrutura tecnológica já existente na administração pública. Isso é particularmente relevante em 
+processos de locação de sistemas, onde a integração com outros softwares e a adequação ao ambiente 
+tecnológico do órgão são fundamentais para o sucesso do projeto. 
+A prova de conceito reduz o risco de falhas na fase de implantação do sistema, uma vez que 
+permite testar antecipadamente as funcionalidades e identificar possíveis problemas ou limitações técnicas 
+que poderiam comprometer a execução do contrato. 
+Ao exigir prova de conceito, a administração pública assegura que todos os licitantes apresentem 
+soluções que efetivamente atendam aos requisitos técnicos, promovendo maior transparência e 
+competitividade no processo licitatório. Isso evita a contratação de sistemas que, apesar de serem 
+teoricamente adequados, não se mostram eficientes na prática. 
+A exigência de prova de conceito é respaldada pelo § 32 do art. 17 da Lei n9 14.133/2021, que 
+permite essa medida sempre que justificada a necessidade de verificar a conformidade do objeto com as 
+especificações exigidas. Assim, é legitimo o uso desse critério de julgamento quando há elementos que 
+indiquem a importância de testar previamente as funcionalidades e a adequação técnica do sistema 
+proposto. 
+Portanto, a exigência de prova de conceito no processo de licitação para locação de sistema é 
+uma medida que visa assegurar a contratação de uma solução eficiente e adequada às necessidades da 
+administração, conforme autorizado pela legislação vigente. 
+7.2. Após decorrido a análise e classificação das propostas, o licitante classificado provisoriamente em 
+primeiro lugar deverá passar por uma avaliação prática (prova de conceito), no prazo de 02 (dois) dias úteis 
+contados a partir do primeiro dia útil subsequente â convocação realizada pela agente de contratação, sem 
+Centro Administrative Prefeito Luciano Lobo 
+Q' R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quit6ria • CE 
+
+O 
+S 
+Santa 
+Quitéria PREFE I TURA 
+t7-7 
+14-A 
+pi1G1144
+'4 ; 41
+hipotese de prorrogação, sob pena de desclassificação, em local, dia e horário de inicio da gsent 549_0;b 
+' S/Pi 0 definidos na convocação. 
+7.3. A Prova de Conceito consistirá na demonstração das funcionalidades e qualidades sistêmicas para fins 
+de comprovação de compatibilidade com as especificações deste termo de referência. 
+7.4. 0 atendimento dos itens deverá estar plenamente convergente com o detalhamento constante das 
+respectivas especificações constantes no Termo de referencia. 
+7.5. A prova de conceito será acompanhada, examinada e avaliada pela Comissão Técnica de Avaliação, 
+designados pela administração. 
+7.5.1. A apresentação das funcionalidades e especificações do sistema deverão ser realizadas 
+presencialmente nas instalações da contratante. 
+7.6. A prova de conceito abordará o atendimento às funções descritas e das funcionalidades previstas no 
+Termo de Referência e no questionário de avaliação, inclusos os respectivos subitens, determinadas por 
+comissão de avaliação devidamente nomeada para esse fim, indicados pela administração municipal, no 
+momento da realização da prova. 
+7.6.1. Questionário de avaliação: 
+1. INTEGRAÇÃO COM 0 PNCP 
+1.1 0 sistema é capaz de enviar o PCA para o Portal Nacional de Contratações Públicas (PNCP) 
+automaticamente? 
+El Sim El Não 
+1.2 0 envio de dados ao PNCP é realizado sem erros e em conformidade com as exigências do portal? 
+El Sim CI Não 
+1.3 0 sistema mantém a sincronização constante com o PNCP para garantir a atualização continua dos 
+dados? 
+o Sim O Não 
+1.4 0 processo de integração foi testado em diferentes cenários e com dados de diferentes secretarias? 
+o Sim O Não 
+2. FUNCIONALIDADE DO SISTEMA 
+2.1 0 sistema permite a consolidação das demandas de todas as secretarias no PCA de forma centralizada? 
+O Sim O Não 
+2.2 0 sistema permite importar dados de contratações anteriores e recorrentes de forma eficiente? 
+O Sim O Não 
+2.3 0 sistema tem ferramentas automatizadas para acompanhamento e atualização do PCA? 
+O Sim O Não 
+2.4 0 sistema gera relatórios gerenciais detalhados e customizáveis? 
+El Sim El Não 
+3. USABILIDADE E ACESSIBILIDADE 
+3.1. A interface do sistema é clara, intuitiva e fácil de navegar para os usuários? 
+o Sim O Não 
+3.2. As funcionalidades são acessíveis em poucos cliques, sem complexidade excessiva? 
+O Sim O Não 
+3.3. 0 sistema é acessível via dispositivos moveis (se aplicável)? 
+o Sim O Não 
+3.4. 0 treinamento oferecido é suficiente para capacitar os usuários sem dificuldades? 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+I 
+• 
+Santa 
+Quitéria PREFEITUPA 
+0 Sim 0 Não 
+4. SEGURANÇA E CONTROLE DE ACESSO 
+4.1 0 sistema permite a criação de múltiplas credenciais de acesso para diferentes setores? 
+0 Sim O Não 
+4.2 0 controle de acesso é baseado em permissões configuráveis por setores ou usuário? 
+0 Sim O Não 
+4.3. Os dados são criptografados durante o armazenamento e a transmissão? 
+O Sim O Não 
+4.4. Existe um sistema de auditoria de logs que registre os acessos e modificações feitas no sistema? 
+O Sim O Não 
+5. DESEMPENHO E ESTABILIDADE 
+5.10 sistema apresenta bom desempenho em ambientes de grande volume de dados e tráfego de usuários 
+simultâneos? 
+0 Sim O Não 
+5.2 0 sistema funciona de maneira estável durante o uso continuo e em horários de pico? 
+0 Sim O Não 
+5.3 0 tempo de resposta do sistema é adequado (tempo de carregamento das páginas e resposta ao 
+usuário)? 
+O Sim O Não 
+6. BACKUP E RECUPERAÇÃO DE DADOS 
+6.1. 0 sistema implementa rotinas automáticas de backup? 
+O Sim O Não 
+6.2. 0 sistema permite a recuperação de dados de forma eficiente em caso de falhas? 
+O Sim O Não 
+6.3. A política de retenção de backups está clara e é eficaz para prevenir a perda de dados? 
+0 Sim O Não 
+7. DOCUMENTAÇÃO E SUPORTE 
+7.1A documentação técnica fornecida pelo fornecedor é clara e detalha todos os processos operacionais e 
+de manutenção? 
+O Sim O Não 
+7.2. 0 suporte técnico é oferecido de forma eficiente e dentro dos prazos estipulados? 
+O Sim 0 Não 
+7.3. 0 sistema oferece recursos de autoajuda, como tutoriais ou FAQs? 
+O Sim O Não 
+7.7. A IPESQ - Instituto de Previdência dos Servidores Públicos do Município de Santa Quitéria — CE, por 
+meio da comissão técnica avaliará cada item acima com base nos testes realizados e nas demonstrações 
+fornecidas pela empresa contratada. A prova de conceito será considerada bem-sucedida se o sistema 
+atender a, no minim, 90% dos critérios avaliados de forma satisfatória. 
+Centro Administrativo Prefeito Luciano Lobo 
+0 R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria • CE 
+- - 
+
+• 
+Santa 
+Quitéria PREFE ITURA 
+C.; pilGit4^ 
+$.3.3
+7.8. A Comissão Técnica de Avaliação apresentará relatório técnico que demonstre o fu 8,9namen 
+sistema e evidencie o atendimento dos requisitos funcionais exigidos. Esse relatório conte a-kr..,onc - thr 03 
+final de APROVAÇÃO ou REPROVAÇÃO. 
+7.8.1. No caso da REPROVAÇÃO, o relatório técnico deverá apresentar as justificativas que fundamentaram 
+a decisão, identificando as especificações e critérios objetivos definidos no instrumento convocatório que 
+não foram atendidos. 
+7.9. As demais licitantes poderão participar, na qualidade de observadores, do processo de prova de 
+conceito das outras licitantes. Para isso, deverão indicar apenas um profissional representante para 
+acompanhar. Os representantes das empresas participantes não poderão interromper a prova de conceito 
+de nenhum modo, sendo-lhes permitido, apenas, fazer constar um breve pronunciamento ao final da 
+apresentação, se for o caso 
+7.10. Caso a licitante não atenda aos requisitos da prova de conceito, será procedida a convocação da 
+próxima colocada, seguindo a ordem de classificação na licitação, assim por diante até a apuração de uma 
+licitante aprovada, que atenda a todos os requisitos. 
+8. DO PRAZO PARA A EXECUÇÃO DOS SERVIÇOS E CRITÉRIOS DE ACEITAÇÃO DO OBJETO. 
+4^4RoAc.-vir 
+8.1. Prazo e execução: 
+8.1.1. 0 prazo de execução dos serviços é de 12 (doze) meses, contados do recebimento da Nota de 
+Empenho, Contrato ou Instrumento equivalente. 
+8.1.2. Cumprida a obrigação, o objeto da licitação será recebido: 
+8.1.2.1. Mediante termo, os serviços serão recebidos PROVISORIAMENTE, pelo(s) servidor (es) 
+responsável(eis) designado pelo(a) IPESO - Instituto de Previdência dos Servidores Públicos do Município 
+de Santa Quitéria para acompanhamento e fiscalização, mediante termo circunstanciado, assinado pelas 
+partes em até 10 (dez) dias úteis da prestação do serviço. 
+8.1.2.2. DEFINITIVAMENTE, mediante termo, em até (dois) dias úteis da emissão do Termo de Recebimento 
+Provisório, pelo(s) servidor (es) responsável(eis) designado(s) pelo(a) Secretaria de Administração e 
+Finanças, mediante termo circunstanciado, assinado pelas partes, após o decurso do prazo de observação 
+ou vistoria que com prove a adequação do objeto aos termos contratuais. 
+8.1.2.2.1. 0 prazo para recebimento definitivo poderá ser estendido de forma a garantir maior possibilidade 
+ao contratante de verificação da adequação do serviço contratado. 
+8.1.2.2.2. 0 referido prazo pode ficar suspenso, ou mesmo ser prorrogado, em eventual discordância das 
+condições de prestação e validação, de modo que a CONTRATADA faça os ajustes necessários de correção, 
+ou apresente As justificativas pertinentes a avaliação realizada. 
+8.1.3. A Administração rejeitará, no todo ou em parte, o(s) serviço(s) executado(s) em desacordo com os 
+termos do Projeto Básico. 
+8.1.4. Se no ato da execução do(s) serviços a nota fiscal/fatura não for aceita pela Administração, devido a 
+irregularidades em seu preenchimento, será procedida a sua devolução para as necessárias correções. 
+Somente após a reapresentação do documento, devidamente corrigido, e observado outros 
+procedimentos, se necessários, procederá a Administração ao recebimento provisório do(s) serviço(s). 
+9. DAS OBRIGAÇÕES DA CONTRATANTE 
+9.1. São obrigações da Contratante: 
+9.1.1. Nomear Gestor e Fiscais do Contrato para acompanhar e fiscalizar sua execução; 
+9.1.2. Encaminhar formalmente as demandas de serviços, de acordo com os critérios estabelecidos neste 
+Projeto Básico; 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+Santa 
+Quitéria PREFE I TURA 
+9.1.3. Receber o objeto prestado pela CONTRATADA que esteja em conformidade com a p 
+conforme inspeções realizadas; 
+9.1.4. Supervisionar a execução do objeto do Contrato, exigindo presteza na execução e correção das as 
+eventualmente detectadas; 
+9.1.5. Aplicar à CONTRATADA as sanções administrativas regulamentares e contratuais cabíveis; 
+9.1.6. Liquidar o empenho e efetuar o pagamento a CONTRATADA, dentro dos prazos preestabelecidos em 
+Contrato; 
+9.1.7. Comunicar à CONTRATADA todas e quaisquer ocorrências relacionadas com a prestação dos serviços; 
+9.1.8. Prestar as informações e os esclarecimentos pertinentes que venham a ser solicitados pelo 
+representante da CONTRATADA; 
+9.1.9. Disponibilizar para a equipe técnica da CONTRATADA os recursos necessários para cumprimento do 
+objeto do Contrato; 
+9.1.10. Assistir a equipe técnica da CONTRATADA na indicação dos locais de execução dos serviços, como 
+forma de prevenir a ocorrência de danos de qualquer natureza; 
+9.1.11. Registrar as ocorrências que estejam em desacordo com as condições estabelecidas neste Projeto 
+Básico, solicitando a CONTRATADA a pronta regularização; 
+9.1.12. Permitir acesso dos empregados da CONTRATADA as suas dependências para a execução dos 
+serviços; 
+9.1.13. Proceder com a avaliação dos serviços e ateste das respectivas faturas decorrentes. 
+9.2. A Administração não responderá por quaisquer compromissos assumidos pela Contratada com 
+terceiros, ainda que vinculados à execução do presente Projeto Básico, bem como por qualquer dano 
+causado a terceiros em decorrência de ato da Contratada, de seus empregados, prepostos ou subordinados. 
+10. DAS OBRIGAÇÕES DA CONTRATADA 
+10.1. São obrigações da Contratada: 
+10.1.1. Indicar formalmente preposto apto a representá-la junto à CONTRATANTE, que deverá responder 
+pela fiel execução do contrato; 
+10.1.2. Atender prontamente quaisquer orientações e exigências do fiscal do contrato, inerentes 
+execução do objeto contratual; 
+10.1.3. Sujeitar-se à mais ampla e irrestrita fiscalização por parte da CONTRATANTE, prestando todos os 
+esclarecimentos solicitados e atendendo prontamente as reclamações formuladas; 
+10.1.4. Tomar todas as providências necessárias à fiel execução dos serviços objeto do Contrato; 
+10.1.5. Reparar quaisquer danos diretamente causados à CONTRATANTE ou a terceiros por culpa ou dolo 
+de seus representantes legais, prepostos ou empregados, em decorrência da relação contratual, não 
+excluindo ou reduzindo a responsabilidade da fiscalização ou o acompanhamento da execução dos serviços 
+pela CONTRATANTE; 
+10.1.6. Propiciar todos os meios e facilidades necessárias à fiscalização dos serviços pela CONTRATANTE, 
+cujo representante terá poderes para sustar o fornecimento, total ou parcialmente, em qualquer tempo, 
+sempre que considerar a medida necessária; 
+10.1.7. Manter durante toda a vigência do contrato, em compatibilidade com as obrigações assumidas, 
+todas as condições de habilitação e qualificação exigidas no aviso de dispensa eletrônica de licitação; 
+10.1.8. Providenciar que seus contratados portem documento de identificação quando da execução do 
+objeto à CONTRATANTE; 
+10.1.9. Promover a execução dos serviços dentro dos parâmetros e rotinas estabelecidas, em observância 
+as normas legais e regulamentares aplicáveis e as recomendações aceitas pela boa técnica; 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, SO- Planalto da Piracicaba, Santa Quitéria - CE 
+
+Santa 
+Quitéria PREFE I TURA pj,GINA r0 
+• F. C " 
+10.1.10. Ceder os direitos de propriedade intelectual e direitos autorais sobre os diver sOArtefato e 
+.4‘•• produtos produzidos ao longo do contrato, incluindo relatórios e documentação técnica à Ad • &row; .00 
+10.1.11. Prestar todas as informações e esclarecimentos solicitados pela CONTRATANTE, TOS 
+necessários à boa gestão do contrato; 
+10.1.12. Cumprir com os prazos, disposições e especificações estabelecidas no Projeto Básico; 
+10.1.13. Repassar aos fiscais do Contrato, em tempo hábil, quaisquer justificativas de situações especificas 
+que envolvam impedimento do cumprimento dos termos do Contrato, por razões alheias ao controle da 
+CONTRATADA; 
+10.1.14. Comunicar a contratante quaisquer ocorrências que impeçam, mesmo que temporariamente, a 
+execução dos serviços; 
+10.1.15. Manter identificados todos os materiais e equipamentos de sua propriedade, de forma a não 
+serem confundidos com similares de propriedade da CONTRATANTE; 
+10.1.16. Apresentar a CONTRATANTE, sempre que exigido pela equipe de fiscalização do contrato, 
+relatórios e outros documentos inerentes à execução dos serviços; 
+10.1.17. Manter sigilo de todos os dados ou informações da CONTRATANTE obtidas em função da execução 
+dos serviços; 
+10.1.18. Submeter seus empregados, durante o tempo de permanência nas dependências da 
+CONTRATANTE, aos regulamentos de segurança e disciplina por este instituído, mantendo-os devidamente 
+identificados; 
+10.1.19. Orientar-se pelo sigilo do teor de todos os documentos produzidos e abster-se de transferir 
+responsabilidade a outrem; 
+10.1.20. Assumir a responsabilidade por todos os encargos previdenciários e obrigações sociais previstos 
+na legislação social e trabalhista em vigor, obrigando-se a saldá-los na época própria, uma vez que seus 
+empregados não manterão nenhum vinculo empregaticio com a CONTRATANTE; 
+10.1.21. Assumir a responsabilidade por todas as providências e obrigações estabelecidas na legislação 
+especifica de acidentes de trabalho, quando, em ocorrência da espécie, forem vitimas os seus empregados 
+quando da execução do objeto ou em conexão com ele, ainda que acontecido nas dependências da 
+CONTRATANTE, inclusive por danos causados a terceiros; 
+10.1.22. Abster-se de remanejar ou desativar equipamentos ou recursos sem prévia autorização da 
+CONTRATANTE; 
+10.1.23. Fornecer à sua equipe técnica todos os materiais necessários para a prestação dos serviços; 
+10.1.24. Responder por quaisquer acidentes de que possam sofrer os seus empregados, quando em serviço 
+nas dependências da CONTRATANTE; 
+10.1.25. Adotar práticas de sustentabilidade ambiental na execução dos serviços, quando couber, nos 
+termos das legislações em vigor; 
+10.1.26. Abster-se de veicular publicidade acerca do contrato, salvo mediante prévia autorização da 
+CONTRATANTE. 
+10.1.27. Facilitar a ação da FISCALIZAÇÃO na inspeção dos serviços, prestando, prontamente, os 
+esclarecimentos que forem solicitados pela CONTRATANTE; 
+10.1.37. Os empregados da contratada não manterão nenhum vinculo empregaticio com a contratante, 
+sendo de sua inteira responsabilidade as obrigações sociais, previdenciárias e trabalhistas relativas aos seus 
+empregados ou contratados, inclusive no que tange ao seguro de acidente de trabalho, desligamento, horas 
+extras, diárias, quaisquer despesas com alimentação, locomoção, não cabendo à contratante qualquer tipo 
+de responsabilidade nem encargos de qualquer natureza. 
+11. DA SUBCONTRATAÇÃO/SUBLOCAÇÃO 
+Centro Administrativo Prefeito Luciano Lobo R. Profa. Ernestina Catunda, 50- Planalto da Piracicaba, Santa Quitéria CE 
+
+• 
+Santa 
+Quitéria PREFEI TURA 
+11.1. Não será admitida a subcontratação/sublocação para o objeto a ser contratado. 
+12. ALTERAÇÃO SUBJETIVA 
+12.1. É admissivel a fusão, cisão ou incorporação da contratada com/em outra pessoa jurídica, desde que 
+sejam observados pela nova pessoa jurídica todos os requisitos de habilitação exigidos na licitação original; 
+sejam mantidas as demais cláusulas e condições do contrato; não haja prejuízo à execução do objeto 
+pactuado e haja a anuência expressa da Administração à continuidade do contrato. 
+13. CONTROLE DA EXECUÇÃO 
+13.1. Nos termos do art. 117 Lei n2 14.133, de 2021, será designado representante para acompanhar e 
+fiscalizar a execução do(s) serviço(s) contratado(s), anotando em registro próprio todas as ocorrências 
+relacionadas com a execução e determinando o que for necessário à regularização de falhas ou defeitos 
+observados. 
+13.2. A fiscalização de que trata este item não exclui nem reduz a responsabilidade da Contratada, inclusive 
+perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios 
+redibitórios, e, na ocorrência desta, não implica em co-responsabilidade da Administração ou de seus 
+agentes e prepostos, de conformidade com o § 22 do art. 140 da Lei n2 14.133, de 2021. 
+13.3. 0 representante da Administração anotará em registro próprio todas as ocorrências relacionadas com 
+a execução do contrato, indicando dia, mês e ano, bem como o nome dos funcionários eventualmente 
+envolvidos, determinando o que for necessário 5 regularização das falhas ou defeitos observados e 
+encaminhando os apontamentos 5 autoridade competente para as providências cabíveis. 
+14. DO PAGAMENTO 
+14.1. 0 pagamento dos serviços será efetuado em moeda corrente nacional, por meio de emissão de Ordem 
+Bancária, para crédito em conta corrente da CONTRATADA em até 30 (trinta) dias após apresentação da(s) 
+Nota(s) Fiscal(is) atestada(s) pela Administração, na forma e prazo estabelecido neste Projeto Básico. 
+14.2. 0 pagamento somente será autorizado depois de efetuado o "atesto" pelo servidor competente, 
+condicionado este ato 5 verificação da conformidade da Nota Fiscal/Fatura apresentada em relação aos 
+serviços efetivamente prestados. 
+14.3. Havendo erro na apresentação da Nota Fiscal ou dos documentos pertinentes à contratação, ou, 
+ainda, circunstância que impeça a liquidação da despesa, como, por exemplo, obrigação financeira 
+pendente, decorrente de penalidade imposta ou inadimplência, o pagamento ficará sobrestado até que a 
+Contratada providencie as medidas saneadoras. Nesta hipótese, o prazo para pagamento iniciar-se-6 após 
+a comprovação da regularização da situação, não acarretando qualquer ônus para a Contratante. 
+14.4. Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para 
+pagamento. 
+14.5. Antes de cada pagamento à contratada, será realizada consulta ao Cadastro de Fornecedores para 
+verificar a manutenção das condições de habilitação exigidas no aviso de dispensa eletrônica de licitação. 
+14.6. Constatando-se, a situação de irregularidade da contratada, será providenciada sua advertência, por 
+escrito, para que, no prazo de 5 (cinco) dias, regularize sua situação ou, no mesmo prazo, apresente sua 
+defesa. 0 prazo poderá ser prorrogado uma vez, por igual período, a critério da contratante. 
+14.7. Não havendo regularização ou sendo a defesa considerada improcedente, a contratante deverá 
+comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal quanto à inadimplência da 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+.—..... 
+
+• 
+Santa 
+Quitéria PR E F E IT URA 
+contratada, bem como quanto 6 existência de pagamento a ser efetuado, para que seja 
+meios pertinentes e necessários para garantir o recebimento de seus créditos. 
+14.8. Persistindo a irregularidade, a contratante deverá adotar as medidas necessárias 6 rescisão contratual 
+nos autos do processo administrativo correspondente, assegurada 6 contratada a ampla defesa. 
+14.9. Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até que se 
+decida pela rescisão do contrato, caso a contratada não regularize sua situação junto ao Cadastro de 
+Fornecedores. 
+14.10. A Contratada regularmente optante pelo Simples Nacional, nos termos da Lei Complementar n2 123, 
+de 2006, não sofrerá a retenção tributária quanto aos impostos e contribuições abrangidos por aquele 
+regime. No entanto, o pagamento ficara condicionado a apresentação de comprovação, por meio de 
+documento oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei 
+Complementar. 
+14.11. Nos casos de eventuais atrasos de pagamento, desde que a Contratada não tenha concorrido, de 
+alguma forma, para tanto, fica convencionado que a taxa de compensação financeira devida pela 
+Contratante, entre a data do vencimento e o efetivo adimplemento da parcela, é calculada mediante a 
+aplicação da seguinte fórmula: EM =IxNx VP, sendo: 
+EM = Encargos moratórios; 
+N = Número de dias entre a data prevista para o pagamento e a do efetivo pagamento; 
+VP = Valor da parcela a ser paga. 
+I = Índice de compensação financeira = 0,00016438, assim apurado: 
+I = (TX) ( 6 / 100 ) I = 0,00016438 
+365 TX = Percentual da taxa anual = 6% 
+15. DAS SANÇÕES ADMINISTRATIVAS 
+15.1. Comete infração administrativa nos termos do art. 155 da Lei n° 14.133, de 2021, a Contratada que: 
+15.1.1. Der causa a inexecução parcial do contrato; 
+15.1.2. Der causa a inexecução parcial do contrato que cause grave dano a Administração, ao 
+funcionamento dos serviços públicos ou ao interesse coletivo; 
+15.1.3. Der causa a inexecução total do contrato; 
+15.1.4. Deixar de entregar a documentação exigida para o certame; 
+15.1.5. Não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado; 
+15.1.6. Não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando 
+convocado dentro do prazo de validade de sua proposta; 
+15.1.7. Ensejar o retardamento da execução ou da entrega do objeto da dispensa eletrônica de licitação 
+sem motivo justificado; 
+15.1.8. Apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa 
+durante a dispensa eletrônica de licitação ou a execução do contrato; 
+15.1.9. Fraudar a dispensa eletrônica de licitação ou praticar ato fraudulento na execução do contrato; 
+15.1.10. Comportar-se de modo iniclôneo ou cometer fraude de qualquer natureza; 
+15.1.11. Praticar atos ilícitos com vistas a frustrar os objetivos da dispensa eletrônica de licitação; 
+15.1.12. Praticar ato lesivo previsto no art. 52 da Lei n° 12.846, de 19 de agosto de 2013. 
+15.2. A Contratada que cometer qualquer das infrações discriminadas no subitem acima ficará sujeita, sem 
+prejuízo da responsabilidade civil e criminal, às seguintes sanções: 
+15.2.1. Advertência por faltas leves, assim entendidas aquelas que não acarretem prejuízos significativos 
+para a Contratante; 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+• 
+Santa 
+Quitéria PREFE I TURA 
+15.2.2. Multa de 0,33% (trinta e três centésimos por cento) por dia de atraso, na exec 
+calculado sobre o valor correspondente A parte inadimplente, até o limite de 9,9% (nove la no e_ 
+cento), que corresponde até 30 (trinta) dias de atraso; 
+15.2.3. Multa de 0,66% (sessenta e seis centésimos por cento) por dia de atraso, na execução dos serviços, 
+calculado, desde o primeiro dia de atraso, sobre o valor correspondente A parte inadimplente, em caráter 
+excepcional, e a critério do órgão contratante, quando o atraso ultrapassar 30 (trinta) dias; 
+15.2.4. Multa de 5% (cinco por cento) sobre o valor total do contrato/nota de empenho, por 
+descumprimento do prazo de entrega, sem prejuízo de demais sanções; 
+15.2.5. Multa de 15% (quinze por cento) em caso de recusa injustificada do adjudicatário em assinar o 
+contrato ou retirar o instrumento equivalente e/ou entrega da garantia contratual, dentro do prazo 
+estabelecido pela administração, recusa parcial ou total na entrega do material, recusa na conclusão do 
+serviço, ou rescisão do contrato/nota de empenho, calculado sobre a parte inadimplente; e 
+15.2.6. 20% (vinte por cento) sobre o valor do contrato/nota de empenho, pela inexecução total do 
+contrato. 
+15.3. Também ficam sujeitas As penalidades do art. 156, 111 e IV da Lei n° 14.133, de 2021, as empresas e os 
+profissionais que: 
+15.3.1. tenham sofrido condenação definitiva por praticar, por meio dolosos, fraude fiscal no recolhimento 
+de quaisquer tributos; 
+15.3.2. tenham praticado atos ilícitos visando a frustrar os objetivos da licitação; 
+15.3.3. demonstrem não possuir idoneidade para contratar com a Administração em virtude de atos ilícitos 
+praticados. 
+15.4. A aplicação de qualquer das penalidades previstas realizar-se-6 em processo administrativo que 
+assegurará o contraditório e a ampla defesa A Contratada, observando-se o procedimento previsto na Lei 
+n° 14.133, de 2021, e subsidiariamente a Lei n° 9.784, de 1999. 
+15.5. A autoridade competente, na aplicação das sanções, levará em consideração a gravidade da conduta 
+do infrator, o caráter educativo da pena, bem como o dano causado à Administração, observado o principio 
+da proporcionalidade. 
+15.6. As penalidades serão obrigatoriamente registradas no Cadastro de Fornecedores. 
+16. CRITÉRIOS DE SUSTENTABILIDADE AMBIENTAL 
+16.1. A empresa CONTRATADA deverá garantir, no que couber, o descarte correto e seguro de todos os 
+insumos/itens que forem removidos em manutenções, adotando práticas de sustentabilidade ambiental 
+na execução do objeto. 
+16.2. A CONTRATADA deverá contribuir para a promoção do desenvolvimento nacional sustentável no 
+cumprimento de diretrizes e critérios de sustentabilidade ambiental de acordo com o art. 225 da 
+Constituição Federal de 1988. 
+16.3. A empresa contratada deverá adotar medidas a orientar seus empregados para adotarem condutas e 
+técnicas para redução de consumo de energia elétrica, de consumo de água e redução de produção de 
+resíduos sólidos, observadas e respeitadas as normas ambientais vigentes. 
+16.4. É dever da contratada, observar entre outras: o menor impacto sobre recursos naturais como flora, 
+fauna, ar, solo e água; preferência para materiais, tecnologias e matérias-primas de origem local; maior 
+eficiência na utilização de recursos naturais como água e energia; maior geração de empregos, 
+preferencialmente com mão de obra local; uso de inovações que reduzam a pressão sobre recursos 
+naturais; e origem ambientalmente regular dos recursos naturais utilizados nos serviços. 
+17. DOTAÇÃO ORÇAMENTARIA 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa QuitOria - CE 
+
+41,1 
+S 
+Trn -ok 
+opt *. 
+174A, 
+PREFE I TURA 14),( 310 
+Santa 
+Quitéria 
+17.1. As despesas decorrentes da presente contratação correrão à conta de re iips espe 
+consignados no Orçamento, nas seguintes dotações: S/1403 
+a) 32.12.01.09.122.0402.2007, no seguinte elemento de despesas: 3.3.90.39.00 Outros-4s-ef.v.içoeae 
+terceiros - Pessoa Jurídica, na seguinte fonte de Recurso: 1802000000. 
+17.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após aprovação da Lei 
+Orçamentária respectiva e liberação dos créditos correspondentes, mediante apostilamento. 
+APROVO o Projeto Básico elaborado, por entender que ele cumpre todos os requisitos necessários para 
+esta contratação. 
+SANTA QUITÉ RIA/CE, 20 de maio de 2026. 
+Teo ias Paiva 
+Responsável Pelo Setor de Planejamento 
+Centro Administrativo Prefeito Luciano Lobo 
+q, R. Profa, Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+O 
+Santa 
+Quitéria PREFE I TURA 
+ANEXO I —TERMO DE REFERENCIA 
+1. Habilitação jurídica: 
+1.1. no caso de empresário individual, inscrição no Registro Público de Empresas Mercantis, a cargo 
+da Junta Comercial da respectiva sede; 
+1.2 Em se tratando de Microempreendedor Individual — MEI: Certificado da Condição de 
+Microempreendedor Individual - CCMEI, cuja aceitação ficará condicionada à verificação da 
+autenticidade no sitio www.portaldoempreendedor.gov.br; 
+1.3 No caso de sociedade empresária ou empresa individual de responsabilidade limitada - EIRELI: 
+ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado na Junta 
+Comercial da respectiva sede, acompanhado de documento comprobat6rio de seus 
+administradores; 
+1.4 inscrição no Registro Público de Empresas Mercantis onde opera, com averbação no Registro 
+onde tem sede a matriz, no caso de ser o participante sucursal, filial ou agência; 
+1.5 No caso de sociedade simples: inscrição do ato constitutivo no Registro Civil das Pessoas 
+Jurídicas do local de sua sede, acompanhada de prova da indicação dos seus administradores; 
+1.6 decreto de autorização, em se tratando de sociedade empresária estrangeira em 
+funcionamento no Pais; 
+1.7 Os documentos acima deverão estar acompanhados de todas as alteragbes ou da consolidação 
+respectiva. 
+2. Regularidade fiscal, social e trabalhista: 
+2.1 prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ou no Cadastro de Pessoas Físicas, 
+conforme o caso; 
+2.2 prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de certidão 
+expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e pela 
+Procuradoria-Geral da Fazenda Nacional (PGFN), referente a todos os créditos tributários 
+federais e à Divida Ativa da União (DAU) por elas administrados, inclusive aqueles relativos 
+Seguridade Social, nos termos da Portaria Conjunta ng 1.751, de 02/10/2014, do Secretário da 
+Receita Federal do Brasil e da Procuradora-Geral da Fazenda Nacional. 
+2.3 prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS); 
+2.4 prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante a 
+apresentação de certidão negativa ou positiva com efeito de negativa, nos termos do Titulo 
+VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei n° 5.452, de 12 de 
+dezembro de 1943; 
+2.5 prova de inscrição no cadastro de contribuintes municipal, relativo ao domicilio ou sede do 
+fornecedor, pertinente ao seu ramo de atividade e compatível com o objeto contratual; 
+2.6 prova de regularidade com a Fazenda Estadual do domicilio ou sede do fornecedor, relativa 
+atividade em cujo exercício contrata ou concorre; 
+2.7 prova de regularidade com a Fazenda Municipal do domicilio ou sede do fornecedor, relativa 
+atividade em cujo exercício contrata ou concorre; 
+2.8 caso o fornecedor seja considerado isento dos tributos municipais relacionados ao objeto 
+contratual, deverá comprovar tal condição mediante a apresentação de declaração da Fazenda 
+Centro Administrativo Prefeito Luciano Lobo 
+0 R. Profa. Ernestina Catunda, 50- Planalto da Piracicaba, Santa QuitOria • CE 
+
+O 
+• 
+Santa 
+Quitéria PREFE ITURA 
+respectiva do seu domicilio ou sede, ou outra equivalente, na forma da lei; 
+3. Qualificação Econômico-Financeira: 
+3.1 certidão negativa de falência expedida pelo distribuidor da sede do fornecedor; 
+3.2 balanço patrimonial, demonstração de resultado de exercício e demais demonstrações 
+contábeis dos 2 (dois) últimos exercícios sociais; 
+3.3 As empresas criadas no exercício financeiro da dispensa deverão atender a todas as exigências 
+da habilitação e poderão substituir os demonstrativos contábeis pelo balanço de abertura. 
+3.4 Os documentos referidos acima limitar-se-So ao último exercício no caso de a pessoa jurídica 
+ter sido constituída há menos de 2 (dois) anos. 
+3.5 Caso o fornecedor seja cooperativo, tais documentos deverão ser acompanhados da última 
+auditoria contábil-financeira, conforme dispõe o artigo 112 da Lei n9. 5.764, de 1971, ou de 
+uma declaração, sob as penas da lei, de que tal auditoria não foi exigida pelo órgão fiscalizador; 
+4. A QUALIFICAÇÃO TÉCNICA 
+4.1. A qualificação técnica será comprovada mediante a apresentação de documentos que 
+demonstrem a aptidão da licitante para execução de serviços compatíveis com o objeto desta 
+contratação, abrangendo serviços técnicos especializados de assessoria e consultoria e locação de 
+sistema na modalidade SAAS (Software as a Service), voltados à elaboração, gestão e publicação do 
+Plano de Contrações Anual — PCA, conforme especificações constantes no item 6.6 deste Termo de 
+Referência. 
+4.2. A licitante deverá apresentar declaração de que tomou conhecimento de todas as informações e 
+das condições necessárias para o cumprimento das obrigações objeto da contratação. 
+4.2.1. A declaração acima poderá ser substituida por declaração formal assinada pelo responsável 
+técnico da licitante, atestando o pleno conhecimento das condições e peculiaridades inerentes 
+execução do objeto. 
+4.3. A licitante deverá comprovar aptidão técnica mediante apresentação de atestado(s) ou 
+certidão(ifies) de capacidade técnica emitido(s) por pessoa jurídica de direito público ou privado, que 
+demonstre(m) a execução satisfatória de serviços compatíveis com o objeto desta contratação, 
+especialmente relacionados a: 
+a) serviços de assessoria e consultoria técnica em planejamento de contratações públicas; 
+b) implantação, locação, manutenção ou suporte de sistemas informatizados na modalidade SAAS; 
+c) integração de sistemas via web; 
+d) suporte técnico, customização e manutenção de sistemas; 
+e) soluções relacionadas ao Plano de Contratações Anual — PCA ou instrumentos correlatos da Lei n° 
+14.133/2021. 
+4.4. Para fins de comprovação da capacidade técnico-operacional, os atestados deverão demonstrar 
+que a licitante executou serviços com características, quantidades e complexidade compatíveis com o 
+objeto desta contratação, permitindo aferir a capacidade operacional e tecnológica da empresa. 
+Centro Administrativo Prefeito Luciano Lobo 
+'ç) R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+Santa 
+Quitéria PREFE )TURA 
+4.5. A licitante deverá comprovar a disponibilidade de equipe técnica minima, conf 
+item 6.6 deste Termo de Referência, composta por, no minim), 02 (dois) profissional 
+área de tecnologia da informação e/ou análise de sistemas, mediante apresentação de: 
+a) declaração de disponibilidade da equipe técnica; 
+b) documentos com probatórios da formação técnica ou superior dos profissionais indicados; 
+c) comprovação de vinculo profissional com a empresa, por meio de contrato social, carteira de 
+trabalho, contrato de prestação de serviços ou outro documento equivalente. 
+4.5.1. A equipe técnica minima deverá contemplar: 
+a) 01 (um) Analista de Sistemas / Suporte Técnico; 
+b) 01 (um) Desenvolvedor / Especialista em Customização e Integração. 
+4.6. Os atestados de capacidade técnica poderão ser apresentados em nome da matriz ou da filial da 
+licitante. 
+4.7. 0 fornecedor disponibilizará todas as informações necessárias à comprovação da legitimidade dos 
+atestados ou certidões apresentados, podendo a Administração solicitar, a qualquer tempo: 
+a) cópia do contrato correspondente; 
+b) notas fiscais; 
+c) documentos complementares; 
+d) endereço da contratante; 
+e) demais elementos comprobatórios da execução do objeto. 
+4.8. Somente serão aceitos atestados de capacidade técnica emitidos após a conclusão do contrato ou 
+após decorrido, no minim), 01 (um) ano do inicio de sua execução, exceto quando o contrato houver 
+sido firmado para execução em prazo inferior. 
+4.9. Os atestados ou certidões que não apresentarem informações suficientes para análise poderão ser 
+objeto de diligência pela Administração. 
+5. DAS DECLARAÇÕES COMPLEMENTARES 
+5.1. Além dos documentos de habilitação exigidos, a licitante deverá apresentar as seguintes 
+declarações, sob pena de inabilitação: 
+a) Declaração de que atende aos requisitos de habilitação e de que responderá pela veracidade das 
+informações prestadas, na forma da lei, conforme art. 63, inciso I, da Lei rig 14.133/2021; 
+b) Declaração de que cumpre as exigências de reserva de cargos para pessoa com deficiência e para 
+reabilitado da Previdência Social, previstas em lei e em outras normas especificas, conforme art. 63, 
+inciso IV, da Lei ns! 14.133/2021; 
+c) Declaração de que a proposta econômica apresentada compreende a integralidade dos custos 
+necessários ao atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis 
+trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de 
+ajustamento de conduta vigentes na data de entrega da proposta, conforme art. 63, §12, da Lei n° 
+14.133/2021 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+O 
+• 
+Santa 
+Quitéria PREFE ITURA 
+ANEXO II 
+PLANILHA DE CUSTOS E FORMAÇÃO DE PREÇOS 
+A Prefeitura Municipal de Santa Quitéria-CE. 
+Prezado Agente de Contratação Administrativa, 
+Apresento nossa proposta de pregos referente à Dispensa de Licitação na forma Eletrônica N2 PCS-
+01.210526-IPESQ, que versa sobre a CONTRATAÇÃO DOS SERVIÇOS DE SOLUÇÃO INTEGRADA PARA 0 
+PLANO DE CONTRATAÇÕES ANUAL (PCA) 2027, ABRANGENDO SERVIÇOS TÉCNICOS ESPECIALIZADOS DE 
+ASSESSORIA E CONSULTORIA, LOCAÇÃO DE SISTEMA NA MODALIDADE SAAS (SOFTWARE AS A SERVICE) 
+COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E 
+PUBLICAÇÃO DO PCA REFERENTE AO EXERCÍCIO DE 2027, VISANDO ATENDERAS NECESSIDADES DO IPESQ 
+- INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA QUITÉRIA — CE, 
+Conforme se segue. 
+Informo inteira submissão ás cláusulas e condições existentes no aviso de Dispensa de Licitação na 
+forma Eletrônica e Termo de Referência, como também aos ditames das Leis e Decretos que regem este 
+procedimento administrativo. 
+2 
+Valor global da Proposta:  
+Validade da Proposta: 
+Razão Social: 
+CNPJ e Inscrição Municipal: 
+Endereço Comercial: 
+Telefone/E-mail: 
+Banco, Agência e n2 da Conta: 
+Nome do Representante: 
+CPF/RG: 
+Declaro que os pregos contidos nesta proposta incluem todos os custos e despesas, tais como e sem 
+se limitar a: custos diretos e indiretos, tributos incidentes, taxas de administração, materiais, serviços, 
+encargos sociais, seguros, bem como todos os encargos trabalhistas, previdenciários, fiscais, comerciais, 
+fretes e quaisquer outros que incidam direta ou indiretamente na execução do objeto desta Dispensa de 
+Licitação. 
+FIS pleno acordo com todas as condições estabelecidas neste aviso e seus anexos. 
+Local/data 
+(assinatura do representante legal) 
+(Nome do Signatário) 
+(Cargo ou Função) 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+_ 
+
+• 
+Santa 
+Quitéria PREFE I TURA 
+.M. 04. 
+;5.1. \ 13_\•,,,00* 
+.00`,70,04P' 
+ANEXO III 
+MINUTA CONTRATUAL 
+TERMO DE CONTRATO N2 QUE FAZEM ENTRE SI 0 
+MUNICÍPIO DE SANTA QUITÉRIA-CE, ATRAVÉS DO INSTITUTO 
+DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS, COM (RAZÃO 
+SOCIAL DA CONTRATADA), PARA 0 FIM QUE A SEGUIR SE 
+DECLARA. 
+0 Instituto de Previdência dos Servidores Públicos, com sede no endereço a Rua: Padre Francisco Pinto n2
+25 - Centro, Santa Quitéria-CE, inscrita no CNPJ/MF ns? 07.879.030/0001-69, através da Instituto de 
+Previdência dos Servidores Públicos, representada, nesse caso, pelo Diretora Presidente do Instituto de 
+Previdência dos Servidores Públicos, tendo como autoridade competente o Sra. Francisca Shelida Pessoa 
+Altino, portador do CPF n.12 048.5769.533-74, doravante denominada CONTRATANTE, com (Razão Social 
+da Contratada), situada no endereço: (descrever endereço completo), inscrita no CNPJ/MF n.9
+doravante denominada de CONTRATADA, nesse ato representada por (nome do 
+representante legal da contratada), portador(a) do CPF/MF n.2 resolvem celebrar o presente 
+Termo de Contrato, mediante as cláusulas e condições a seguir enunciadas. 
+1. CLAUSULA PRIMEIRA — OBJETO (art. 92, I e II) 
+1.1. 0 objeto do presente instrumento é a contratação de CONTRATAÇÃO DOS SERVIÇOS DE 
+SOLUÇÃO INTEGRADA PARA 0 PLANO DE CONTRATAÇÕES ANUAL (PCA) 2027, ABRANGENDO 
+SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA, LOCAÇÃO DE SISTEMA NA 
+MODALIDADE SAAS (SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, 
+TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PCA REFERENTE AO EXERCÍCIO DE 
+2027, VISANDO ATENDER As NECESSIDADES DO IPESQ - INSTITUTO DE PREVIDÊNCIA DOS 
+SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA QUITÉRIA — CE, nas condições estabelecidas no 
+Termo de Referência. 
+ITEM DESCRIÇÃO UNIDADE QUANT VALOR UNITÁRIO VALOR TOTAL 
+1 
+CONTRATAÇÃO DE SOLUÇÃO 
+INTEGRADA PARA 0 PLANO DE 
+CONTRATAÇÕES ANUAL (PCA) 
+2027, ABRANGENDO: 
+SERVIÇOS TÉCNICOS DE 
+ASSESSORIA E CONSULTORIA 
+ESPECIALIZADA E LOCAÇÃO 
+DE SISTEMA NA MODALIDADE 
+SAAS (SOFTWARE AS A 
+SERVICE) COM INTEGRAÇÃO 
+VIA WEB E SUPORTE ONLINE, 
+TODOS DESTINADOS A 
+ELABORAÇÃO, GESTÃO E 
+PUBLICAÇÃO DO PCA 
+REFERENTE AO EXERCÍCIO DE 
+2027, VISANDO ATENDER As 
+NECESSIDADES DO IPESQ - 
+SERVIÇO 1 R$ R$ 
+Centro Administrativo Prefeito Luciano Lobo 
+0 R. Profa. Ernestina Catunda, SO. Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+• 
+Santa 
+Quitéria PREFE I TURA 
+INSTITUTO DE PREVIDÊNCIA (..A •:, 
+DOS SERVIDORES PÚBLICOS
+DO MUNICÍPIO DE SANTA 
+QUITÉRIA - CE. 
+1.2. São anexos a este instrumento e vinculam esta contratação, independentemente de transcrição: 
+1.2.1. 0 Termo de Referência que embasou a contratação; 
+1.2.2. Aviso de Dispensa de Licitação na forma Eletrônica n° PCS-01.210526-IPESQ e a 
+Autorização de Contratação Direta; 
+1.2.3. A Proposta do Contratado; e 
+1.2.4. Eventuais anexos dos documentos supracitados. 
+2. CLAUSULA SEGUNDA — VIGÊNCIA E PRORROGAÇÃO. 
+2.1. 0 prazo de vigência da contratação é de 12 (doze) meses contados da data da sua assinatura. 
+3. CLAUSULA TERCEIRA — MODELOS DE EXECUÇÃO E GESTÃO CONTRATUAIS (art. 92, IV, VII e XVIII) 
+3.1. 0 regime de execução contratual, o modelo de gestão, assim como os prazos e condições de 
+conclusão, entrega, observação e recebimento definitivo constam no Termo de Referência, anexo a 
+este Contrato. 
+4. CLAUSULA QUARTA - SUBCONTRATAÇÃO 
+4.1. Não será admitida a subcontratação do objeto contratual. 
+5. CLAUSULA QUINTA — PAGAMENTO (art. 92, V e VI) 
+5.1. PREÇO 
+5.1.1. 0 valor total da contratação é de R$ ( ) 
+5.1.2. No valor acima estão incluidas todas as despesas ordinárias diretas e indiretas decorrentes da 
+execução do objeto, inclusive tributos e/ou impostos, encargos sociais, trabalhistas, previdenciários, 
+fiscais e comerciais incidentes, taxa de administração, frete, seguro e outros necessários ao 
+cumprimento integral do objeto da contratação. 
+5.2. FORMA DE PAGAMENTO 
+5.2.1. 0 pagamento será realizado por meio de cartão de pagamento, com divulgação do extrato no 
+Portal Nacional de Contratações Públicas (PNCP) ou será realizado através de ordem bancária, para 
+crédito em banco, agência e conta corrente indicados pelo contratado. 
+5.2.2. Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para 
+pagamento. 
+5.3. PRAZO DE PAGAMENTO 
+5.3.1. 0 pagamento será efetuado no prazo máximo de até 30 (trinta) dias, contados do recebimento 
+da Nota Fiscal/Fatura. 
+5.3.2. Considera-se ocorrido o recebimento da nota fiscal ou fatura quando o órgão contratante atestar 
+a execução do objeto do contrato. 
+5.3.3. No caso de atraso pelo Contratante, os valores devidos ao contratado serão atualizados 
+monetariamente entre o termo final do prazo de pagamento até a data de sua efetiva realização, 
+mediante aplicação do índice IGP-M de correção monetária. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+• 
+Santa 
+Quitéria PRErE I TURA 
+5.4. CONDIÇÕES DE PAGAMENTO 
+5.4.1. A emissão da Nota Fiscal/Fatura será precedida do recebimento definitivo '4 a 
+contratação, conforme disposto neste instrumento e/ou no Termo de Referência. 
+5.4.2. Quando houver glosa parcial do objeto, o contratante deverá comunicar a empresa para que 
+emita a nota fiscal ou fatura com o valor exato dimensionado. 
+5.4.3. 0 setor competente para proceder o pagamento deve verificar se a Nota Fiscal ou Fatura 
+apresentada expressa os elementos necessários e essenciais do documento, tais como: 
+a) o prazo de validade; 
+b) a data da emissão; 
+c) os dados do contrato e do órgão contratante; 
+d) o período respectivo de execução do contrato; 
+e) o valor a pagar; e 
+f) eventual destaque do valor de retenções tributárias cabíveis. 
+5.4.4. Havendo erro na apresentação da Nota Fiscal/Fatura, ou circunstância que impeça a liquidação 
+da despesa, o pagamento ficará sobrestado até que o contratado providencie as medidas saneadoras. 
+Nessa hipótese, o prazo para pagamento iniciar-se-6 após a comprovação da regularização da situação, 
+não acarretando qualquer ônus para o contratante; 
+5.4.5. A Nota Fiscal ou Fatura deverá ser obrigatoriamente acompanhada da comprovação da 
+regularidade fiscal, ou mediante consulta aos sítios eletrônicos oficiais ou à documentação mencionada 
+no art. 68 da Lei n° 14.133/2021. 
+5.4.6. Previamente â emissão de nota de empenho e a cada pagamento, a Administração deverá: a) 
+verificar a manutenção das condições de habilitação exigidas no edital; b) identificar possível razão que 
+impeça a participação em licitação, no âmbito do órgão ou entidade, proibição de contratar com o Poder 
+Público, bem como ocorrências impeditivas indiretas. 
+5.4.7. Constatando-se, a situação de irregularidade do contratado, será providenciada sua notificação, 
+por escrito, para que, no prazo de 5 (cinco) dias úteis, regularize sua situação ou, no mesmo prazo, 
+apresente sua defesa. 0 prazo poderá ser prorrogado uma vez, por igual período, a critério do 
+contratante. 
+5.4.8. Não havendo regularização ou sendo a defesa considerada improcedente, o contratante deverá 
+comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal quanto à inadimplência do 
+contratado, bem como quanto à existência de pagamento a ser efetuado, para que sejam acionados os 
+meios pertinentes e necessários para garantir o recebimento de seus créditos. 
+5.4.9. Persistindo a irregularidade, o contratante deverá adotar as medidas necessárias à rescisão 
+contratual nos autos do processo administrativo correspondente, assegurada ao contratado a ampla 
+defesa. 
+5.4.10. Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até que 
+se decida pela rescisão do contrato, caso o contratado não regularize sua situação. 
+5.4.11. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável. 
+5.4.11.1. Independentemente do percentual de tributo inserido na planilha, no 
+pagamento serão retidos na fonte os percentuais estabelecidos na legislação vigente. 
+5.4.12. 0 contratado regularmente optante pelo Simples Nacional, nos termos da Lei Complementar n° 
+123, de 2006, não sofrerá a retenção tributária quanto aos impostos e contribuições abrangidos por 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+• 
+Santa 
+Quitéria PREFE I T URA 
+aquele regime. No entanto, o pagamento ficará condicionado A apresentação de compr 
+de documento oficial, de que faz jus ao tratamento tributário favorecido previsto .rNfend 
+S/1403 Complementar. 
+6. CLAUSULA SEXTA - REAJUSTE (art. 92, V) 
+6.1. Os pregos inicialmente contratados são fixos e irreajustáveis no prazo de um ano contado da data do 
+orçamento estimado. 
+6.2. Após o interregno de um ano, e independentemente de pedido do Contratado, os pregos iniciais serão 
+reajustados, mediante a aplicação, pelo Contratante, do índice IGP-M, exclusivamente para as obrigações 
+iniciadas e concluídas após a ocorrência da anualidade 
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será contado a partir dos 
+efeitos financeiros do último reajuste. 
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o Contratante pagará ao 
+Contratado a importância calculada pela última variação conhecida, liquidando a diferença correspondente 
+tão logo seja(m) divulgado(s) o(s) índice(s) definitivo(s). 
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão), obrigatoriamente, o(s) 
+definitivo(s). 
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser extinto(s) ou de qualquer forma 
+não possa(m) mais ser utilizado(s), será(ão) adotado(s), em substituição, o(s) que vier(em) a ser 
+determinado(s) pela legislação então em vigor. 
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo índice oficial, para 
+reajustamento do prego do valor remanescente, por meio de termo aditivo. 
+6.8. 0 reajuste será realizado por apostilamento. 
+7. CLAUSULA SÉTIMA - OBRIGAÇÕES DO CONTRATANTE (art. 92, X, XI e XIV) 
+7.1. São obrigações do Contratante: 
+7.1.1. Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo com 
+o contrato e seus anexos; 
+7.1.2. Receber o objeto no prazo e condições estabelecidas no Termo de Referência; 
+7.1.3. Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções verificadas no 
+objeto fornecido, para que seja por ele substituído, reparado ou corrigido, no total ou em 
+parte, As suas expensas; 
+7.1.4. Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações pelo 
+Contratado; 
+7.1.5. Efetuar o pagamento ao Contratado do valor correspondente A execução do objeto, no 
+prazo, forma e condições estabelecidos no presente Contrato; 
+7.1.6. Aplicar ao Contratado sanções motivadas pela inexecução total ou parcial do Contrato; 
+7.1.7. Cientificar o órgão de representação judicial da administração para adoção das medidas 
+cabíveis quando do descumprimento de obrigações pelo Contratado; 
+7.1.8. Explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas A 
+execução do presente Contrato, ressalvados os requerimentos manifestamente 
+impertinentes, meramente protelatórios ou de nenhum interesse para a boa execução do 
+ajuste. 
+7.1.8.1. Concluída a instrução do requerimento, a Administração terá o prazo de até 15 
+(quinze) dias úteis para decidir, admitida a prorrogação motivada por igual período. 
+Centro Administrativo Prefeito Luciano Lobo 
+9 R. Profa, Ernestina Catunda, 50 • Planalto da Piracicaba, Santa Quit6ria - CE 
+
+• 
+• 
+Santa 
+Quitéria PREFE I TURA 
+7.2. A Administração não responderá por quaisquer compromissos assumidos pelo 
+terceiros, ainda que vinculados à execução do contrato, bem como por qualquer dan 
+terceiros em decorrência de ato do Contratado, de seus empregados, prepostos ou subordinado 
+8. CLAUSULA OITAVA - OBRIGAÇÕES DO CONTRATADO (art. 92, XIV, XVI e XVII) 
+8.1. 0 Contratado deve cumprir todas as obrigações constantes deste Contrato, em seus anexos, 
+assumindo como exclusivamente seus os riscos e as despesas decorrentes da boa e perfeita execução 
+do objeto, observando, ainda, as obrigações a seguir dispostas: 
+8.1.1. Manter, quando sugerido, preposto aceito pela Administração no local do serviço para 
+representá-lo na execução do contrato. 
+8.1.1.1. A indicação ou a manutenção do preposto da empresa poderá ser recusada pelo 
+órgão ou entidade, desde que devidamente justificada, devendo a empresa designar 
+outro para o exercício da atividade. 
+8.1.2. Atender às determinações regulares emitidas pelo fiscal do contrato ou autoridade 
+superior (art. 137, II); 
+8.1.3. Alocar os empregados necessários, com habilitação e conhecimento adequados, ao 
+perfeito cumprimento das cláusulas deste contrato, fornecendo os materiais, equipamentos, 
+ferramentas e utensílios demandados, cuja quantidade, qualidade e tecnologia deverão 
+atender às recomendações de boa técnica e a legislação de regência; 
+8.1.4. Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em 
+parte, no prazo fixado pelo fiscal do contrato, os serviços nos quais se verificarem vícios, 
+defeitos ou incorreções resultantes da execução ou dos materiais empregados; 
+8.1.5. Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, bem como 
+por todo e qualquer dano causado 6 Administração ou terceiros, não reduzindo essa 
+responsabilidade a fiscalização ou o acompanhamento da execução contratual pelo 
+Contratante, que ficará autorizado a descontar dos pagamentos devidos ou da garantia, caso 
+exigida no edital, o valor correspondente aos danos sofridos; 
+8.1.6. Não contratar, durante a vigência do contrato, cônjuge, companheiro ou parente em 
+linha reta, colateral ou por afinidade, até o terceiro grau, de dirigente do contratante ou do 
+Fiscal ou Gestor do contrato, nos termos do artigo 48, parágrafo único, da Lei n2 14.133, de 
+2021; 
+8.1.7. A empresa contratada deverá entregar ao setor responsável pela fiscalização do 
+contrato, junto com a Nota Fiscal para fins de pagamento, os seguintes documentos: 1) prova 
+de regularidade relativa A Seguridade Social; 2) certidão conjunta relativa aos tributos federais 
+e 6 Divida Ativa da União; 3) certidões que comprovem a regularidade perante a Fazenda 
+Estadual ou Distrital do domicilio ou sede do contratado; 4) Certidão de Regularidade do FGTS 
+— CRF; e 5) Certidão Negativa de Débitos Trabalhistas — CNDT; 
+8.1.8. Responsabilizar-se pelo cumprimento das obrigações previstas em Acordo, Convenção, 
+Dissídio Coletivo de Trabalho ou equivalentes das categorias abrangidas pelo contrato, por 
+todas as obrigações trabalhistas, sociais, previdenciárias, tributárias e as demais previstas em 
+legislação especifica, cuja inadimplência não transfere a responsabilidade ao Contratante; 
+8.1.9. Comunicar ao Fiscal do contrato, no prazo de 24 (vinte e quatro) horas, qualquer 
+ocorrência anormal ou acidente que se verifique no local dos serviços. 
+8.1.10. Prestar todo esclarecimento ou informação solicitada pelo Contratante ou por seus 
+prepostos, garantindo-lhes o acesso, a qualquer tempo, ao local dos trabalhos, bem como aos 
+documentos relativos à execução do empreendimento. 
+Centro Administrativo Prefeito Luciano Lobo I  R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quit4ria • CE 
+
+• 
+Santa 
+Quitérin PREFE I TURA 
+8.1.11. Paralisar, por determinação do Contratante, qualquer atividade q 
+executada de acordo com a boa técnica ou que ponha em risco a segura 
+bens de terceiros. 
+8.1.12. Promover a guarda, manutenção e vigilância de materiais, ferramentas, e tudo o que 
+for necessário à execução do objeto, durante a vigência do contrato. 
+8.1.13. Conduzir os trabalhos com estrita observância às normas da legislação pertinente, 
+cumprindo as determinações dos Poderes Públicos, mantendo sempre limpo o local dos 
+serviços e nas melhores condições de segurança, higiene e disciplina. 
+8.1.14. Submeter previamente, por escrito, ao Contratante, para análise e aprovação, 
+quaisquer mudanças nos métodos executivos que fujam às especificações do memorial 
+descritivo ou instrumento congênere. 
+8.1.15. Não permitir a utilização de qualquer trabalho do menor de dezesseis anos, exceto na 
+condição de aprendiz para os maiores de quatorze anos, nem permitir a utilização do trabalho 
+do menor de dezoito anos em trabalho noturno, perigoso ou insalubre; 
+8.1.16. Manter durante toda a vigência do contrato, em compatibilidade com as obrigações 
+assumidas, todas as condições exigidas para habilitação na licitação, ou para qualificação, na 
+contratação direta; 
+8.1.17. Guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento do 
+contrato; 
+8.1.18. Arcar com o ônus decorrente de eventual equivoco no dimensionamento dos 
+quantitativos de sua proposta, inclusive quanto aos custos variáveis decorrentes de fatores 
+futuros e incertos, devendo complementá-los, caso o previsto inicialmente em sua proposta 
+não seja satisfatório para o atendimento do objeto da contratação, exceto quando ocorrer 
+algum dos eventos arrolados no art. 124, II, d, da Lei n° 14.133, de 2021. 
+8.1.19. Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou municipal, 
+as normas de segurança do Contratante; 
+oão estej 
+&1' 5.14703 a-94b
+9. CLAUSULA NONA — OBRIGAÇÕES PERTINENTES À LGPD 
+9.1 As partes deverão cumprir a Lei n° 13.709, de 14 de agosto de 2018 (LGPD), quanto a todos os 
+dados pessoais a que tenham acesso em razão do certame ou do contrato administrativo que 
+eventualmente venha a ser firmado, a partir da apresentação da proposta no procedimento de 
+contratação, independentemente de declaração ou de aceitação expressa. 
+9.2 Os dados obtidos somente poderão ser utilizados para as finalidades que justificaram seu acesso 
+e de acordo com a boa-fé e com os princípios do art. 6g da LGPD. 
+9.3 e vedado o compartilhamento com terceiros dos dados obtidos fora das hipóteses permitidas em 
+Lei. 
+9.4 A Administração deverá ser informada no prazo de 5 (cinco) dias úteis sobre todos os contratos de 
+suboperagdo firmados ou que venham a ser celebrados pelo Contratado. 
+9.5 Terminado o tratamento dos dados nos termos do art. 15 da LGPD, é dever do contratado eliminá-
+los, com exceção das hipóteses do art. 16 da LGPD, incluindo aquelas em que houver necessidade 
+de guarda de documentação para fins de comprovação do cumprimento de obrigações legais ou 
+contratuais e somente enquanto não prescritas essas obrigações. 
+9.6 É dever do contratado orientar e treinar seus empregados sobre os deveres, requisitos e 
+responsabilidades decorrentes da LGPD. 
+9.7 0 Contratado deverá exigir de suboperadores e subcontratados o cumprimento dos deveres da 
+presente cláusula, permanecendo integralmente responsável por garantir sua observância. 
+Centro Administrativo Prefeito Luciano Lobo 
+0' R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria • CE 
+
+Santa 
+Quitéria PRCFE 1 TURA 
+9.8 0 Contratante poderá realizar diligência para aferir o cumprimento dessa cláu 
+Contratado atender prontamente eventuais pedidos de comprovagtio formulados. 
+9.9 0 Contratado deverá prestar, no prazo fixado pelo Contratante, prorrogável justificai. rite, 
+quaisquer informações acerca dos dados pessoais para cumprimento da LGPD, inclusive quanto a 
+eventual descarte realizado. 
+9.10 Bancos de dados formados a partir de contratos administrativos, notadamente aqueles que se 
+proponham a armazenar dados pessoais, devem ser mantidos em ambiente virtual controlado, 
+com registro individual rastreável de tratamentos realizados (LGPD, art. 37), com cada acesso, 
+data, horário e registro da finalidade, para efeito de responsabilização, em caso de eventuais 
+omissões, desvios ou abusos. 
+9.10.1 Os referidos bancos de dados devem ser desenvolvidos em formato interoperável, a fim 
+de garantir a reutilização desses dados pela Administragdo nas hipóteses previstas na 
+LGPD. 
+9.110 contrato está sujeito a ser alterado nos procedimentos pertinentes ao tratamento de dados 
+pessoais, quando indicado pela autoridade competente, em especial a ANPD por meio de opiniões 
+técnicas ou recomendações, editadas na forma da LGPD. 
+9.12 Os contratos e convênios de que trata o § 12 do art. 26 da LGPD deverão ser comunicados 
+autoridade nacional. 
+10. CLAUSULA DÉCIMA — GARANTIA DE EXECUÇÃO (art. 92, XII e XIII) 
+10.1. Não haverá exigência de garantia contratual da execução. 
+11. CLAUSULA DÉCIMA PRIMEIRA — INFRAÇÕES E SANÇÕES ADMINISTRATIVAS (art. 92, XIV) 
+11.1. Comete infração administrativa, nos termos da Lei n2 14.133, de 2021, o Contratado que: 
+a) der causa à inexecução parcial do contrato; 
+b) der causa à inexecução parcial do contrato que cause grave dano à Administração ou ao 
+funcionamento dos serviços públicos ou ao interesse coletivo; 
+c) der causa à inexecução total do contrato; 
+d) deixar de entregar a documentação exigida para o certame; 
+e) não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado; 
+não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando 
+convocado dentro do prazo de validade de sua proposta; 
+g) ensejar o retardamento da execução ou da entrega do objeto da contratação sem motivo 
+justificado; 
+h) apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração 
+falsa durante a dispensa eletrônica ou execução do contrato; 
+i) fraudar a contratação ou praticar ato fraudulento na execução do contrato; 
+j) comportar-se de modo inid6neo ou cometer fraude de qualquer natureza; 
+k) praticar atos ilícitos com vistas a frustrar os objetivos da contratação; 
+I) praticar ato lesivo previsto no art. 52 da Lei n2 12.846, de 1° de agosto de 2013. 
+11.2. Serão aplicadas ao responsável pelas infrações administrativas acima descritas as seguintes 
+sanções: 
+I) Advertência, quando o Contratado der causa à inexecução parcial do contrato, sempre que não 
+se justificar a imposição de penalidade mais grave (art. 156, §22, da Lei); 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50- Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+• 
+Santa 
+Quitéria PREFE ITURA 
+ii) Impedimento de licitar e contratar, quando praticadas as condutas des itas nas all o . d, e, f e g do subitem acima deste Contrato, sempre que não se justifi pp 
+penalidade mais grave (art. 156, §42, da Lei);
+iii) Declaração de inidoneidade para licitar e contratar, quando praticadas as condutas descritas 
+nas alit-leas h, i, j, k e I do subitem acima deste Contrato, bem como nas alíneas b, c, d, e, f e g, 
+que justifiquem a imposição de penalidade mais grave (art. 156, §52, da Lei) 
+iv) Multa: 
+(1) moratória de 1% (um por cento) por dia de atraso injustificado sobre o valor da parcela 
+inadimplida, até o limite de 30 (trinta) dias; 
+(2) compensatória de 10% (dez por cento) sobre o valor total do contrato, no caso de 
+inexecução total do objeto; 
+A aplicação das sanções previstas neste Contrato não exclui, em hipótese alguma, a obrigação de 
+reparação integral do dano causado à Contratante (art. 156, §99) 
+11.3. Todas as sanções previstas neste Contrato poderão ser aplicadas cumulativamente com a multa 
+(art. 156, §79). 
+11.3.1. Antes da aplicação da multa será facultada a defesa do interessado no prazo de 15 
+(quinze) dias Citeis, contado da data de sua intimação (art. 157) 
+11.3.2. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do pagamento 
+eventualmente devido pelo Contratante ao Contratado, além da perda desse valor, a diferença 
+será descontada da garantia prestada ou será cobrada judicialmente (art. 156, §89). 
+11.3.3. Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida 
+administrativamente no prazo máximo de 30 (trinta) dias, a contar da data do recebimento da 
+comunicação enviada pela autoridade competente. 
+11.4. A aplicação das sanções realizar-se-6 em processo administrativo que assegure o contraditório e 
+a ampla defesa ao Contratado, observando-se o procedimento previsto no caput e parágrafos do art. 
+158 da Lei n9 14.133, de 2021, para as penalidades de impedimento de licitar e contratar e de 
+declaração de inidoneidade para licitar ou contratar. 
+11.5. Na aplicação das sanções serão considerados (art. 156, §12) : 
+a) a natureza e a gravidade da infração cometida; 
+b) as peculiaridades do caso concreto; 
+c) as circunstâncias agravantes ou atenuantes; 
+d) os danos que dela provierem para o Contratante; 
+e) a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e 
+orientações dos órgãos de controle. 
+11.6. Os atos previstos como infrações administrativas na Lei n2 14.133, de 2021, ou em outras leis de 
+licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei 
+n9 12.846, de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito 
+procedimental e autoridade competente definidos na referida Lei (art. 159) 
+11.7. A personalidade jurídica do Contratado poderá ser desconsiderada sempre que utilizada com 
+abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos neste Contrato 
+ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à pessoa 
+jurídica serão estendidos aos seus administradores e sócios com poderes de administração, à pessoa 
+jurídica sucessora ou à empresa do mesmo ramo com relação de coligação ou controle, de fato ou de 
+direito, com o Contratado, observados, em todos os casos, o contraditório, a ampla defesa e a 
+obrigatoriedade de análise jurídica prévia (art. 160) 
+' Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+Santa 
+Quitéria PREFE ITURA 
+11.8. 0 Contratante deverá, no prazo máximo 15 (quinze) dias úteis, contado da data de 
+sanção, informar e manter atualizados os dados relativos às sanções por ela aplicadas, para fins de 
+publicidade no Cadastro Nacional de Empresas Iniclôneas e Suspensas (Ceis) e no Cadastro Nacional de 
+Empresas Punidas (Cnep), instituidos no âmbito do Poder Executivo Federal. (Art. 161) 
+11.9. As sanções de impedimento de licitar e contratar e declaração de inidoneidade para licitar ou 
+contratar são passíveis de reabilitação na forma do art. 163 da Lei n° 14.133/21. 
+12. CLAUSULA DÉCIMA SEGUNDA — DA EXTINÇÃO CONTRATUAL (art. 92, XIX) 
+12.1. 0 contrato se extingue quando cumpridas as obrigações de ambas as partes, ainda que isso 
+ocorra antes do prazo estipulado para tanto. 
+12.2. Se as obrigações não forem cumpridas no prazo estipulado, a vigência fi cará prorrogada até a 
+conclusão do objeto, caso em que deverá a Administração providenciar a readequagdo do crono grama 
+físico-financeiro. 
+12.2.1. Quando a não conclusão do contrato referida no item anterior decorrer de culpa do 
+contratado: 
+a) ficará ele constituído em mora, sendo-lhe aplicáveis as respectivas sanções 
+administrativas; e 
+b) poderá a Administração optar pela extinção do contrato e, nesse caso, adotará as 
+medidas admitidas em lei para a continuidade da execução contratual. 
+12.3. 0 contrato pode ser extinto antes de cumpridas as obrigações nele estipuladas, ou antes do 
+prazo nele fixado, por algum dos motivos previstos no artigo 137 da NLLC, bem como amigavelmente, 
+assegurados o contraditório e a ampla defesa. 
+12.3.1. Nesta hipótese, aplicam-se também os artigos 138 e 139 da mesma Lei. 
+12.3.2. A alteração social ou modificação da finalidade ou da estrutura da empresa não 
+ensejará rescisão se não restringir sua capacidade de concluir o contrato. 
+12.3.2.1. Se a operação implicar mudança da pessoa jurídica contratada, deverá ser 
+formalizado termo aditivo para alteração subjetiva. 
+12.4. 0 termo de rescisão, sempre que possível, será precedido: 
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente cumpridos; 
+12.4.2. Relação dos pagamentos já efetuados e ainda devidos; 
+12.4.3. Indenizações e multas. 
+13. CLAUSULA DÉCIMA TERCEIRA — DOTAÇÃO ORÇAMENTARIA (art. 92, VIII) 
+13.1. As despesas decorrentes da presente contratação correrão â conta de recursos específicos 
+consignados no Orçamento Geral da Prefeitura Municipal de Santa Quitéria - CE deste exercício, na 
+dotação abaixo discriminada: 
+DOTAÇÃO ORÇAMENTARIA 
+Dotação: 32.12.01.09.122.0402.2007 
+Elemento de despesas: 3.3.90.39.00 - Outros serviços de terceiros - Pessoa Jurídica 
+Fonte de Recurso: 1802000000. 
+13.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após aprovação da Lei 
+Orçamentária respectiva e liberação dos créditos correspondentes, mediante apostilamento. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50. Planalto da Piracicaba, Santa Quitéria - CE 
+
+• 
+Santa 
+Quitôtla PREFE 1 T URA 
+ff s-3.9,1-i. 04, 
+0 -
+;5.r. 
+14. CLAUSULA DÉCIMA QUARTA— DOS CASOS OMISSOS (art. 92, III) o 
+14.1. Os casos omissos serão decididos pelo CONTRATANTE, segundo as disposições conti 21
+14.133, de 2021 e demais normas federais aplicáveis e, subsidiariamente, segundo as disposições 
+contidas na Lei n2 8.078, de 1990 — Código de Defesa do Consumidor — e normas e princípios gerais 
+dos contratos. 
+15. CLAUSULA DÉCIMA QUINTA — ALTERAÇÕES 
+15.1. Eventuais alterações contratuais reger-se-ão pela disciplina dos arts. 124 e seguintes da Lei n2
+14.133, de 2021. 
+15.2. 0 CONTRATADO é obrigada a aceitar, nas mesmas condições contratuais, os acréscimos ou 
+supressões que se fizerem necessários, até o limite de 25% (vinte e cinco por cento) do valor inicial 
+atualizado do contrato. 
+15.3. As, supressões resultantes de acordo celebrado entre as partes contratantes poderão exceder o 
+limite de 25% (vinte e cinco por cento) do valor inicial atualizado do termo de contrato. 
+15.4. Registros que não caracterizam alteração do contrato podem ser realizados por simples apostila, 
+dispensada a celebração de termo aditivo, na forma do art. 136 da Lei n2 14.133, de 2021. 
+16. CLAUSULA DÉCIMA SEXTA — PUBLICAÇÃO 
+16.1. Incumbirá à CONTRATANTE providenciar a.publicagão deste instrumento nos termos e condições 
+previstas na Lei n2 14.133/21. 
+17. CLAUSULA DÉCIMA SÉTIMA — FORO (art. 92, §12) 
+17.1. É eleito o Foro da Comarca Judicial da sede do Contratante para dirimir os litígios que decorrerem 
+da execução deste Termo de Contrato que não possam ser compostos pela conciliação, conforme art. 
+92, §12 da Lei n2 14.133/21. 
+ /CE, de de 20 . 
+(assinatura do representante legal da contratante) 
+(Nome do Signatário) 
+(Cargo ou Função) 
+CONTRATANTE 
+(assinatura do(S) representante(s) legal(s) da empresa con tratadal 
+(Nome do Signatário) 
+(razão social da empresa contratada) 
+CONTRATADA 
+TESTEMUNHA 
+NOME 
+CPF: 
+TESTEMUNHA 
+NOME 
+CP F: 
+Centro Administrativo Prefeito Luciano Lobo 
+0" R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa QuitOria - CE 
+
+
+===== Ata [Outros Documentos] =====
+ESTADO DO CEARA 
+PREFEITURA MUNICIPAL DE SANTA QuntRIA 
+ATA DE REALIZAÇÃO DA DISPENSA N° PCS-01.210526-IPESQ 
+Aos oito dias do mês de junho de dois mil e vinte e seis, às nove horas , reuniram-se o Agente de 
+Contratação do(a) INST. DE PREV.DOS SERV.DE SANTA QUITERIA e respectivos membros da Equipe 
+de Apoio, designados pela Portaria n° 001/2026, a fim de realizar os procedimentos da Sessão de 
+Dispensa Eletrônica de Licitação acima mencionada, de acordo com o Aviso de Dispensa Eletrônica e 
+seus respectivos anexos, publicados aos um dias do mês de junho de dois mil e vinte e seis, em 
+atendimento às disposições contidas na Lei n° 14. 133 de 1 de abril de 2021, referente ao Processo 
+Administrativo n° 00012.20260515/0001-28, para realizar os procedimentos relativos Dispensa Eletrônica 
+n° PCS-01.210526-IPESQ. 
+Objeto: CONTRATAÇÃO DOS SERVIÇOS DE soLuÇÃo INTEGRADA PARA 0 PLANO DE 
+CONTRATAÇÕES ANUAL (PCA) 2027, ABRANGENDO SERVIÇOS TÉCNICOS ESPECIALIZADOS 
+DE ASSESSORIA E CONSULTORIA, LOCAÇÃO DE SISTEMA NA MODALIDADE SAAS 
+(SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, TODOS 
+VOLTADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PCA REFERENTE AO EXERCÍCIO DE 
+2027, VISANDO ATENDER As NECESSIDADES DO IPESQ - INSTITUTO DE PREVIDÊNCIA DOS 
+SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA QUITÉRIA - CE 
+0 Agente de Contratação abriu a Sessão Pública em atendimento às disposições contidas no aviso de 
+dispensa eletrônica de licitação, passando a análise das propostas recebidas, via sistema de dispensa 
+eletrônica. 
+PROPOSTAS RECEBIDAS 
+CNPJ/CPF FORNECEDOR 
+' 42.058.542/0001-65 LIMA TECIIISERVICES LTDA 
+ME/EPP i VALOR (RS) 1 DATA/TIORA 
+SIM 19.500,00 1 05/06/2026 
+17:07:15 
+Abriu-se em seguida a fase de lances para classificação dos licitantes relativamente aos lances 
+ofertados. 
+item 1- CONTRATAÇÃO DE SOLUÇÃO INTEGRADA PARA 0 PLANO DE 
+CONTRATAÇÕES ANUAL (PCA) 2027, ABRANGENDO: SERVIÇOS TÉCNICOS DE 
+ASSESSORIA E CONSULTORIA ESPECIALIZADA E LOCAÇÃO DE SISTEMA NA 
+MODALIDADE SAAS (SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E 
+SUPORTE ONLINE, TODOS DESTINADOS À ELABORAÇÃO, GESTÃO E PU 
+Proposta: Participaram deste item as empresas abaixo relacionadas, com suas respectivas propostas. 
+11111.11111111111111111111111111111111MINittnor 
+Rua Professora Ernestina Catunda, n° 50 - Bairro Piracicaba, 
+Santa Quitéria - Ceara - CEP 62280-000 - CNPJ: 07.725.138/0001-05 
+
+ESTADO DO CEARA 
+PREFEITURA MUNICIPAL DE SANTA QUITERIA 
+CNPJ/CPF 
+42.058.542/0001-65 
+FORNECEDOR 
+LIMA TECHSERVICES LTDA 
+PORTE 
+ME/EPP 
+SIM 
+DECLARAÇÃO 
+ME/EPP/COOP 
+SIM 
+QTD 
+1.0 
+NI.UNTT(RS) 
+19.500,00 
+V.TOTAL(RS) 
+19.500,00 
+DATA/ 
+HORA 
+05/06/2026 
+17:07:15 
+Marca: b'Propria' 
+Fabricante: --
+Modelo / Versão: --
+Descrição Detalhada do Objeto Ofertado: CONTRATAÇÃO DE SOLUÇÃO INTEGRADA PARA 0 PLANO DE CONTRATAÇÕES 
+ANUAL (PCA) 2027, ABRANGENDO: SERVIÇOS TÉCNICOS DE ASSESSORIA E CONSULTORIA ESPECIALIZADA E LOCAÇÃO 
+DE SISTEMA NA MODALIDADE SAAS (SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, 
+TODOS DESTINADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PCA REFERENTE AO EXERCÍCIO DE 2027, VISANDO 
+ATENDER AS NECESSIDADES DO IPESQ - INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE 
+SANTA QUITARIA - CE. 
+EVENTO OBSERVAÇÕES ClkIPPCPF VALOR DATA/HORA 
+08/06/2026 
+Encerramento Encerrada a fase de lances 09:05:36 
+Proposta aceita para a participante LIMA TECHSERVICES LTDA inscrito no CNPJ/MF IV* 08/06/2026 
+Proposta aceita 42.058.542/0001-65, no valor de R$ 19.500,00 (dezenove mil, quinhentos reais) 09:15:06 
+08/06/2026 
+Habilitado Habilitada a participante LIMA TECHSERVICES LTDA inscrito no CNPJ/MF N° 42.058.542/0001-65 09:57:00 
+Declarado vencedor a participante LIMA TECFISERVICES LTDA inscrito no CNPJ/MF N" 08/06/2026 
+Declarado vencedor 42.058,542/0001-65, no valor de RS 19.590,00 (dezenove mil, quinhentos reais) n9:57:11 
+DO(S) LICITANTE(S) DECLARADO(S) VENCEDOR(ES) 
+Evento Observação Data/Hora 
+Declarado vencedor Declarado vencedor a 
+42.058.542/0001-65 
+participante LIMA TECHSERVICES LTDA inscrito no CNPJ/MF N° 08/06/2026 09:57:11 
+DEMAIS MENSAGENS - CHAT 
+Data Mensagem • 
+Agente 08/06/2026 09:05:35 PREZADOS PARTICIPANTES, estamos iniciando nosso certame referente a Dispensa Eletrônica
+PCS-01.210526-IPESQ. Gostaria de agradecer a todos pela participação. 
+Agente 08/06/2026 09:23:52 
+0(A) Agente de contratação solicita a participante LIMA TECHSERVICES LTDA inscrita no 
+42058542000165, os seguintes documentos complementares: Sr. Licitante, 
+Solicitamos o envio do Balanço Patrimonial referente ao exercício de 2025, devidamente registrado e 
+acompanhado das demonstrações contábeis pertinentes, para fins de analise e instrução processual. 
+Pedimos a gentileza de encaminhar a documentação no prazo estabelecido, a fim de evitar prejuízos ao 
+andamento do processo. 
+Certos de sua atenção e colaboração, permanecemos A disposição para quaisquer esclarecimentos., a serem 
+anexados no sistema até a data: 08/06/2026 as 11:30. 
+Sistema 08/06/2026 09:27:24 A participante LIMA TECHSERVICES LTDA inscrita no 42058542000165, anexou o documento 
+complementar: Sr. Licitante, 
+Solicitamos o envio do Balanço Patrimonial referente ao exercício de 2025, devidamente registrado e 
+acompanhado das demonstrações contábeis pertinentes, para fins de análise e instrução processual. 
+Pedimos a gentileza de encaminhar a documentação no prazo estabelecido, a fim de evitar prejuízos ao 
+andamento do processo. 
+Rua Professora Ernestina Catunda, n° 50 - Bairro Piracicaba, 
+Santa Quitéria - Ceara - CEP 62280-000 - CNPJ: 07.725.138/0001-05 
+
+t ESTADO DO CEARA 
+PREFEITURA MUNICIPAL DE SANTA QUETÉRIA 
+Certos de sua aten0o e colaboraçao, permanecemos a disposiçâo para quaisquer esclarecimentos.. 
+Agente 08/06/2026 09:57:11 
+Participante LIMA TECHSERV10ES LTDA inscrita no CNPJ/MF TNT' 42.058.542/0001-65 foi declarada 
+vencedora do(s) Item 1 - CONTRATAÇÃO DE SOLUÇÃO INTEGRADA PARA 0 PLANO DE 
+CONTRATAVAS ANUAL (PCA) 2027, ABRANGENDO: SERVIÇOS TÉCNICOS DE ASSESSORIA 
+E CONSULTORIA ESPECIALIZADA E LocAÇA0 DE SISTEMA NA MODALIDADE SAAS 
+(SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, TODOS 
+DESTINADOS A ELABORAÇÃO, GESTÃO E PU. 
+Após encerramento da Sessão Pública, os licitantes melhores classificados foram declarados 
+vencedores dos respectivos itens. Foi divulgado o resultado da Sessão Pública e foi concedido o prazo 
+recursal nos termos da legislação vigente. Nada mais havendo a declarar, foi encerrada a sessão aos 
+oito dias do mês de junho de dois mil e vinte e seis, cuja ata foi lavrada e assinada pelo Agente de 
+Contratação e Equipe de Apoio. 
+NOME 
+LIVIA MARIA FARIAS FARIAS DE MESQUITA 
+DEYVID JOSÉ RIBEIRO MUNIZ 
+Josilene Oliveira dos Santos 
+CARGO 
+Agente de contrata0o 
+Equipe de apoio 
+Equipe de apoio 
+Rua Professora Ernestina Catunda, n° 50 - Bairro Piracicaba, 
+Santa Quitéria - Ceara - CEP 62280-000 - CNPJ: 07.725.138/0001-05 
+
+
+===== Justificafiva [Outros Documentos] =====
+S 
+TERMO JUSTIFICATIVO DE DISPENSA DE LICITAÇ 
+A Prefeitura do Município de Santa Quitéria/CE, através da IPESQ 
+PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE SANTA QUI 
+justificar o procedimento de dispensa de licitação, nos termos adiante. 
+Santa 
+Quitéria F U R A 
+.D s, 
+V 
+C 
+CWSTITU 040 
+11445,-
+Dispensa de Licitação Eletrônica n.o PCS-01.210526-IPESQ 
+Objeto: CONTRATAÇÃO DOS SERVIÇOS DE SOLUÇÃO INTEGRADA PARA 0 PLANO DE 
+CONTRATAÇÕES ANUAL (PCA) 2027, ABRANGENDO SERVIÇOS TÉCNICOS 
+ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA, LOCAÇÃO DE SISTEMA NA 
+MODALIDADE SAAS (SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E 
+SUPORTE ONLINE, TODOS VOLTADOS ik ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO 
+PCA REFERENTE AO EXERCÍCIO DE 2027, VISANDO ATENDER its NECESSIDADES DO 
+IPESQ - INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO 
+DE SANTA QUITÉRIA - CE. 
+1 - JUSTIFICATIVA DA NECESSIDADE DA CONTRATACÃO 
+A presente contratação se faz necessária em razão da obrigatoriedade de elaboração, gestão 
+e publicação do Plano de Contratações Anual (PCA) 2027, conforme disposições da Lei Federal 
+no 14.133/2021, que institui normas gerais de licitações e contratos administrativos. 
+O PCA constitui instrumento essencial para o planejamento das contratações públicas, 
+permitindo à Administração Pública consolidar as demandas de aquisições e serviços previstos 
+para o exercício financeiro, promovendo maior eficiência administrativa, racionalização dos 
+recursos públicos, transparência e alinhamento com o planejamento orçamentário 
+institucional. 
+Nesse contexto, o IPESQ - Instituto de Previdência dos Servidores Públicos do Município de 
+Santa Quitéria/CE necessita de solução integrada composta por serviços técnicos 
+especializados de assessoria e consultoria, bem como sistema na modalidade SAAS (Software 
+as a Service), com integração via web e suporte técnico, visando assegurar a correta 
+elaboração, consolidação, acompanhamento e publicação do PCA 2027. 
+A contratação da solução permitirá maior eficiência operacional no gerenciamento das 
+demandas de contratação, padronização dos procedimentos, integração das informações 
+entre os setores envolvidos, além de garantir conformidade com as exigências legais e 
+operacionais estabelecidas pela Nova Lei de Licitações. 
+Além disso, a utilização de sistema em nuvem proporcionará maior segurança das 
+informações, acessibilidade, atualização continua da plataforma e redução de custos 
+relacionados à infraestrutura tecnológica, assegurando suporte adequado às atividades de 
+planejamento das contratações públicas do órgão. 
+Portanto, a contratação pretendida é indispensável para garantir o adequado planejamento 
+das contratações do exercício de 2027, promovendo eficiência administrativa, segurança 
+operacional e conformidade legal no âmbito do IPESQ. 
+2 - JUSTIFICATIVA DA DISPENSA DE LICITACÃO: 
+A supremacia do interesse público fundamenta a exigência como regra geral de 
+licitação para contratação da Administração Pública. No entanto existem hipóteses em que a 
+licitação formal seria impossível ou frustraria a própria consecução dos interesses públicos. 
+Obviamente, nesses casos, a realização da licitação viria tão somente sacrificar o interesse 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+(pjllv.. -C• 
+
+Santa 
+Quitéria PRLFE I IURA 
+público, motivo pelo qual o legislador concede 
+certame nos casos expressamente previstos. 
+Assim, é de se concluir que, em se trata rato administrativo, a dispensa 
+deve ser a exceção, ocorrendo apenas nos restritos casos autorizados pela lei. Essa previsão 
+é plenamente justificável quando a hipótese se encaixar nos cânones legais enunciados nos 
+distintos casos em que o contrato a ser travado pode ser concretizado independentemente de 
+licitação. 
+faculdade de dispensar o 
+Em razão, de os serviços essenciais não poderem sofrer situação de continuidade, 
+e entre esses o serviço pretendido é imprescindível, de uso, que se destina especialmente a 
+execução dos serviços públicos para fruição e manutenção do desenvolvimento do 
+conhecimento desejado. 
+3 - FUNDAMENTO JURÍDICO: 
+Como é sabido, a licitação para contratação de obras, serviços, compras e 
+alienações é uma exigência constitucional, para toda Administração Pública, conforme 
+ditames do artigo 37, XXI da CF/88, e da Lei Federal no 14.133/21, ressalvados os casos em 
+que a administração pode ou deve deixar de realizar licitação, tornando-a dispensada, 
+dispensável e inexigível. 
+"Art. 37 - A administração pública direta e indireta de 
+qualquer dos poderes da União, dos Estados, do Distrito 
+Federal e dos Municípios obedecerá aos princípios de 
+legalidade, impessoalidade, moralidade, publicidade e 
+eficiência." E também, a seguinte: 
+L.L.2 
+XXI - ressalvados os casos especificados na 
+legislação, as obras, servi cos, compras e alienações serão 
+contratados mediante processo de licitação pública que 
+assegure igualdade de condições a todos os concorrentes, 
+com cláusulas que estabeleçam obrigações de pagamento, 
+mantidas as condições efetivas da proposta, nos termos da 
+lei, o qual somente permitirá as exigências de qualifica cão 
+técnica e econômica indispensável a garantia do 
+cumprimento das obrigações." 
+(Grifado para destaque) 
+4 - FUNDAMENTAÇÃO DA DISPENSA: 
+0 caso em questão se enquadra perfeitamente no dispositivo em que a lei classifica 
+como licitação dispensável, pois a justificativa da contratação já delineada no Termo de 
+Referência, parte integrante deste processo administrativo, fica caracterizada como tal. 
+Segundo a Lei Federal n° 14.133/21, em hipóteses tais, a administração pode 
+efetivamente realizar a contratação direta para o serviço pretenso, mediante dispensa de 
+licitação, conforme artigo 75, II do referido diploma, in verbis: 
+"Art. 75. É dispensável a licitacão: 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - PlanaIto da Piracicaba, Santa Quitéria - CE 
+P ,t 
+
+• 
+#0 6 A 
+›\ (-) 
+cZ ope 10. C vs,>\ 
+J. 9 4.
+II ara c ata 5o e* volva valores inferiores 
+a ,—Kmgnrmr 
+outros serf,' o 
+Santa 
+Quitéria pRi„.„„RA 
+mil reais no caso de 
+(Grifado para destaque) 
+0 valor em destaque acima sofreu atualização através do disposto no Art. 10, do 
+Decreto n.o 12.807, de 29 de dezembro de 2025, passando a prevalecer o valor de 
+R$ 65.492,11 (sessenta e cinco mil quatrocentos e noventa e dois reais e onze 
+centavos). E para o presente processo o melhor valor proposto se concentrou dentro da 
+margem estabelecida. 
+Por tudo exposto, resta sobejamente provado que a Dispensa de Licitação para o 
+serviço pretendido, mostra-se indispensável. 
+Desse modo, a hipótese tratada apresenta-se como um dos casos em que a 
+administração pode (e deve) efetivamente dispensar o processo licitatório, realizando a 
+contratação direta, conforme estabelece o artigo 75, inciso II, da Lei Federal no 14.133/21 e 
+alterações posteriores. 
+5— RAZÃO DA ESCOLHA DA CONTRATADA: 
+A escolha recaiu sobre o fornecedor: LIMA TECHSERVICES LTDA, inscrito no 
+CNPJ sob o no 42.058.542/0001-65. 
+Considerando as cotações de pregos, comprova-se que a contratação se dá 
+considerando os pregos praticados no mercado, para que não haja prejuízo à Administração. 
+V8-se, pois, que a administração contrata a empresa que oferece a proposta mais 
+vantajosa, conforme os ditames da Lei Federal no 14.133/21. No presente caso, fora a 
+empresa supracitada, sobre a qual recaiu a contratação, apresentando o menor prego, 
+justificando proposta mais vantajosa para a Administração. 
+6 — JUSTIFICATIVA DO PRECO: 
+A responsabilidade e o eficiente emprego dos recursos do Erário Municipal deve 
+ser meta permanente de qualquer administração. 
+Como se sabe, tendo em vista que o objetivo dos procedimentos licitatórios é 
+selecionar a proposta mais vantajosa à administração, e considerando o caráter excepcional 
+das ressalvas de licitação, sendo a justificativa do prego um dos requisitos indispensáveis 
+formalização desses processos, a teor do inciso VII, do Art. 72 da lei de licitações. 
+Tratando-se de licitação dispensável, ou seja, quando em tese há a possibilidade 
+de competição, mostra-se pertinente a realização de pesquisa de prego colimando apurar o 
+valor de mercado da referida contratação. 
+Através de coletas de preços, restou devidamente comprovado que os valores a 
+serem pagos ao possível contratado encontram-se em conformidade com a média do mercado 
+especifico, segundo Termo de Referência constante dos autos. Assim, vale ressaltar que o 
+prego a ser pago encontra-se em conformidade com o menor prego do mercado especifico, e 
+que o valor total do serviço será de R$ 19.500,00 (dezenove mil, quinhentos reais). 
+7 — DOTACÃO ORCAMENTARIA E FONTE DE RECURSOS: 
+Centro Administrativo Prefeito Luciano Lobo 
+0 R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+SL, jt 
+
+Os recursos necessários ao custe 
+contratação encontram-se devidamente alocad 
+conta da classificação abaixo discriminada: 
+Santa 
+Quitéria PREFEI IURA 
+nda com a presente 
+unicipal e correrão por 
+DOTAÇÃO ORÇAMENTARIA 
+Dotação: 32.12.01.09.122.0402.2007 
+Elemento de despesas: 3.3.90.39.00 - Outros serviços de terceiros - Pessoa Jurídica 
+Fonte de Recurso: 1802000000. 
+Pelo exposto, submeto o presente Processo Administrativo de Dispensa de 
+Licitação e anexos à devida autorização. 
+Santa Quitéria/CE, 08 de junho de 2026. 
+• 
+Francisca Shelida Pessoa Altino 
+Diretora Presidente do Instituto de Previdência dos Servidores Públicos 
+O 
+Centro Administrativo Prefeito Luciano Lobo 
+R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+- 
+
+• 
+• 
+AUTORIZAÇÃO DE DISPENSA DE LICITAÇÃO 
+Diretora Presidente do Instituto de Previdência dos Servidores 
+subscrita, no uso das atribuições legais que lhe são conferidas pela legis 
+vigente, em especial o disposto no Art. 72, Inciso VIII da Lei Federal no 14.133/21, 
+vem AUTORIZAR o procedimento de contratação direta por DISPENSA DE 
+LICITAÇÃO ELETRôNICA, tombada sob o n° PCS-01.210526-IPESQ, nos 
+termos do Art. 75, Inciso II da Lei Federal no 14.133/21. OBJETO: CONTRATAÇÃO 
+DOS SERVIÇOS DE SOLUÇÃO INTEGRADA PARA 0 PLANO DE CONTRATAÇõES 
+ANUAL (PCA) 2027, ABRANGENDO SERVIÇOS TÉCNICOS ESPECIALIZADOS DE 
+ASSESSORIA E CONSULTORIA, LOCAÇÃO DE SISTEMA NA MODALIDADE SAAS 
+(SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, 
+TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PCA REFERENTE 
+AO EXERCÍCIO DE 2027, VISANDO ATENDER As NECESSIDADES DO IPESQ - 
+INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE 
+SANTA QUITÉRIA - CE. 
+cr 
+Li 
+Santa 
+Quitéria PREFE I TUPA 
+o ft :41.4 
+DOTAÇÃO ORÇAMENTARIA 
+Dotação: 32.12.01.09.122.0402.2007 
+Elemento de despesas: 3.3.90.39.00 - Outros serviços de terceiros - Pessoa 
+Jurídica 
+Fonte de Recurso: 1802000000. 
+FAVORECIDA: LIMA TECHSERVICES LTDA., inscrita no CNPJ no 
+42.058.542/0001-65, situada no endereço: Rua Doutor Moreira da Rocha, 
+955, ANDAR SALA 101, Centro, Crateús / CE - CEP: 63.700-085, E-mail: 
+limaempreendeservicos@gmail.com, Telefone: (88) 9962-6002 / (88) 
+9962-6002, Representado por Joao Victor Pimentel Lima, inscrito no CPF no 
+472.250.628-08. VALOR: R$ 19.500,00 (dezenove mil, quinhentos reais). 
+0 presente ato de autorização será divulgado e mantido à disposição do 
+público em sitio eletrônico oficial, através das informações transcritas no extrato do 
+contrato, consoante o disposto no Parágrafo Onico do Art. 72 da Lei Federal no 
+14.133/21. Em seguida, CONVOCAR a favorecida para assinatura do Termo 
+Contratual no prazo estabelecido no Aviso de Dispensa de Licitação, em 
+conformidade com o disposto no Art. 90 da Lei Federal no 14.133/21. 
+Santa Quitéria/CE, 08 de junho de 2026. 
+Francisca Shelida Pessoa Altino 
+Diretora Presidente do Instituto de Previdência dos Servidores Públicos 
+o .C 
+.4\
+Centro Administrativo Prefeito Luciano Lobo 
+T) R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitèria - CE 
+A /Al 
+
+
+===== Autorização [Outros Documentos] =====
+• 
+• 
+Santa 
+Quitéria PREFE ITUPA 
+AUTORIZAÇÃO DE DISPENSA DE LICITAÇÃO 
+o Diretora Presidente do Instituto de Previdência dos Servidores 
+subscrita, no uso das atribuições legais que lhe são conferidas pela legis 
+vigente, em especial o disposto no Art. 72, Inciso VIII da Lei Federal no 14.133/21, 
+vem AUTORIZAR o procedimento de contratação direta por DISPENSA DE 
+LicrrAgiio ELETRôNICA, tombada sob o n° PCS-01.210526-IPESQ, nos 
+termos do Art. 75, Inciso II da Lei Federal no 14.133/21. OBJETO: CONTRATAÇÃO 
+DOS SERVIÇOS DE SOLUÇÃO INTEGRADA PARA 0 PLANO DE CONTRATAOES 
+ANUAL (PCA) 2027, ABRANGENDO SERVIÇOS TÉCNICOS ESPECIALIZADOS DE 
+ASSESSORIA E CONSULTORIA, LOCAÇÃO DE SISTEMA NA MODALIDADE SAAS 
+(SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, 
+TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PCA REFERENTE 
+AO EXERCÍCIO DE 2027, VISANDO ATENDER As NECESSIDADES DO IPESQ - 
+INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE 
+SANTA QUITÉRIA - CE. 
+DOTAÇÃO ORÇAMENTARIA 
+Dotação: 32.12.01.09.122.0402.2007 
+Elemento de despesas: 3.3.90.39.00 Outros serviços de terceiros - Pessoa 
+Jurídica 
+Fonte de Recurso: 1802000000. 
+FAVORECIDA: LIMA TECHSERVICES LTDA., inscrita no CNN no 
+42.058.542/0001-65, situada no endereço: Rua Doutor Moreira da Rocha, 
+955, ANDAR SALA 101, Centro, CrateCis / CE - CEP: 63.700-085, E-mail: 
+limaempreendeservicos@gmail.com, Telefone: (88) 9962-6002 / (88) 
+9962-6002, Representado por Joao Victor Pimentel Lima, inscrito no CPF no 
+472.250.628-08. VALOR: R$ 19.500,00 (dezenove mil, quinhentos reais). 
+0 presente ato de autorização sera divulgado e mantido à disposição do 
+público em sitio eletrônico oficial, através das informações transcritas no extrato do 
+contrato, consoante o disposto no Parágrafo Onico do Art. 72 da Lei Federal no 
+14.133/21. Em seguida, CONVOCAR a favorecida para assinatura do Termo 
+Contratual no prazo estabelecido no Aviso de Dispensa de Licitação, em 
+conformidade com o disposto no Art. 90 da Lei Federal no 14.133/21. 
+Santa Quitéria/CE, 08 de junho de 2026. 
+Francisca Shelida Pessoa Altino 
+Diretora Presidente do Instituto de Previdência dos Servidores Públicos 
+o C 
+.4` 
+Centro Administrativo Prefeito Luciano Lobo 
+(9 R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+
+===== Termo de homologação [Outros Documentos] =====
+Santa 
+Quitéria TUPA 
+ADJUDICAÇÃO E HOMOLOGAÇÃO DE DISPENSA DE LICITA 
+Diretora Presidente do Instituto de Previdência dos Servidores Pu 
+subscrita, no uso das atribuições legais que lhe são conferidas pela legislação 
+vigente, em especial o disposto no Art. 71, Inciso IV da Lei Federal no 14.133/21, 
+vem ADJUDICAR E HOMOLOGAR o procedimento de contratação direta por 
+DISPENSA DE LICITAÇÃO ELETRÔNICA, tombada sob o n° PCS-01.210526-
+IPESQ, nos termos do Art. 75, Inciso II da Lei Federal no 14.133/21, e suas 
+alterações. OBJETO: CONTRATAÇÃO DOS SERVIÇOS DE SOLUÇÃO INTEGRADA 
+PARA 0 PLANO DE CONTRATAÇÕES ANUAL (PCA) 2027, ABRANGENDO SERVIÇOS 
+TÉCNICOS ESPECIALIZADOS DE ASSESSORIA E CONSULTORIA, LOCAÇÃO DE 
+SISTEMA NA MODALIDADE SAAS (SOFTWARE AS A SERVICE) COM INTEGRAÇÃO 
+VIA WEB E SUPORTE ONLINE, TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E 
+PUBLICAÇÃO DO PCA REFERENTE AO EXERCÍCIO DE 2027, VISANDO ATENDER As 
+NECESSIDADES DO IPESQ - INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES 
+PÚBLICOS DO MUNICÍPIO DE SANTA QUITÉRIA - CE. 
+DOTAÇÃO ORÇAMENTARIA 
+Dotação: 32.12.01.09.122.0402.2007 
+Elemento de despesas: 3.3.90.39.00 Outros serviços de terceiros - Pessoa 
+Jurídica 
+Fonte de Recurso: 1802000000. 
+FAVORECIDA: LIMA TECHSERVICES LTDA - inscrita no CNPJ no 
+42.058.542/0001-65. VALOR: R$ 19.500,00 (dezenove mil, quinhentos 
+reais). 
+Santa Quitéria/CE, 08 de junho de 2026. 
+Francisca Shelida Pessoa Altino 
+Diretora Presidente do Instituto de Previdência dos Servidores Públicos 
+Centro Administrativo Prefeito Luciano Lobo í . Po!. i 1.., nesttria Colunda. '2,0 PlanaIto da Piractcabo. soma Qtlitel a CT 
+.140W L J tive4Pwas Afiekkolwito-
+
+
+===== CONTRATO [Outros Documentos] =====
+• 
+Santa 
+Quitéria PRErE l URA 
+TERMO CONTRATUAL 
+TERMO DE CONTRATO No 01.090626-IPESQ, QUE 
+FAZEM ENTRE SI 0 MUNICÍPIO DE SANTA QUITÉRIA-
+CE, ATRAVÉS DO INSTITUTO DE PREVIDÊNCIA DOS 
+SERVIDORES PÚBLICOS, COM LIMA TECHSERVICES 
+LTDA, PARA 0 FIM QUE A SEGUIR SE DECLARA. 
+0 Instituto de Previdência dos Servidores Públicos, com sede no endereço a Rua: Padre 
+Francisco Pinto no 25 - Centro, Santa Quitéria-CE, inscrita no CNPJ/MF no 07.879.030/0001-
+69, através da Instituto de Previdência dos Servidores Públicos, representada, nesse caso, pelo 
+Diretora Presidente do Instituto de Previdência dos Servidores Públicos, tendo como autoridade 
+competente o Sra. Francisca Shelida Pessoa Altino, portador do CPF n.o 048.5769.533-74, 
+doravante denominada CONTRATANTE, com LIMA TECHSERVICES LTDA, situada no 
+endereço: Rua Doutor Moreira da Rocha, 955, ANDAR SALA 101, Centro, Crateús / CE 
+- CEP: 63.700-085, E-mail: limaempreendeservicos@gmail.com, Telefone: (88) 9962-
+6002 / (88) 9962-6002, inscrita no CNPJ/MF n.o 42.058.542/0001-65, doravante 
+denominada de CONTRATADA, nesse ato representada por João Victor Pimentel Lima, 
+portador(a) do CPF/MF n.o 472.250.628-08, resolvem celebrar o presente Termo de 
+Contrato, mediante as cláusulas e condições a seguir enunciadas. 
+1. CLAUSULA PRIMEIRA — OBJETO (art. 92, I e II) 
+1.1. 0 objeto do presente instrumento é a contratação de CONTRATAÇÃO DOS 
+SERVIÇOS DE soLuçÃo INTEGRADA PARA 0 PLANO DE CONTRATAÇõES ANUAL 
+(PCA) 2027, ABRANGENDO SERVIÇOS TiCNICOS ESPECIALIZADOS DE 
+ASSESSORIA E CONSULTORIA, LOCAÇÃO DE SISTEMA NA MODALIDADE SAAS 
+(SOFTWARE AS A SERVICE) COM INTEGRAÇÃO VIA WEB E SUPORTE ONLINE, 
+TODOS VOLTADOS A ELABORAÇÃO, GESTÃO E PUBLICAÇÃO DO PCA REFERENTE 
+AO EXERCÍCIO DE 2027, VISANDO ATENDER As NECESSIDADES DO IPESQ - 
+INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE 
+SANTA QUITÊRIA — CE, nas condições estabelecidas no Termo de Referência. 
+ITEM DESCRIÇÃO UNIDADE QUANT VALOR UNITÁRIO VALOR TOTAL 
+1 
+CONTRATAÇÃO DE SOLUÇÃO 
+INTEGRADA PARA 0 PLANO DE 
+CONTRATAÇÕES ANUAL (PCA) 
+2027, ABRANGENDO: 
+SERVIÇOS TÉCNICOS DE 
+ASSESSORIA E CONSULTORIA 
+ESPECIALIZADA E LOCAÇÃO 
+DE SISTEMA NA MODALIDADE 
+SAAS (SOFTWARE AS A 
+SERVICE) COM INTEGRAÇÃO 
+VIA WEB E SUPORTE ONLINE, 
+TODOS DESTINADOS A 
+ELABORAÇÃO, GESTÃO E 
+PUBLICAÇÃO DO PCA 
+REFERENTE AO EXERCÍCIO DE 
+2027, VISANDO ATENDER As 
+NECESSIDADES DO IPESQ - 
+INSTITUTO DE PREVIDÊNCIA 
+SERVIÇO 1 R$ 19.500,00 R$ 19.500,00 
+Centro Administrativo Prefeito Luciano Lobo I R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Qult6ria - CE 
+www.sa uiteria.c .gov.br E-rifold• 
+
+• 
+Santa 
+Quitéria PREFE l iU12.5 
+DOS SERVIDORES PÚBLICOS 
+DO MUNICÍPIO DE SANTA 
+, 
+- SSIW 01
+QUITÉRIA - CE. 
+1.2. São anexos a este instrumento e vinculam esta contratação, independentemente de 
+transcrição: 
+1.2.1. 0 Termo de Referência que embasou a contratação; 
+1.2.2. Aviso de Dispensa de Licitação na forma Eletrônica no PCS-01.210526-
+IPESQ e a Autorização de Contratação Direta; 
+1.2.3. A Proposta do Contratado; e 
+1.2.4. Eventuais anexos dos documentos supracitados. 
+2. CLAUSULA SEGUNDA — VIGÊNCIA E PRORROGAÇÃO. 
+2.1. 0 prazo de vigência da contratação é de 12 (doze) meses contados da data da sua 
+assinatura. 
+3. CLAUSULA TERCEIRA — MODELOS DE EXECUÇÃO E GESTÃO CONTRATUAIS (art. 92, 
+IV, VII e XVIII) 
+3.1. 0 regime de execução contratual, o modelo de gestão, assim como os prazos e 
+condições de conclusão, entrega, observação e recebimento definitivo constam no Termo 
+de Referência, anexo a este Contrato. 
+4. CLAUSULA QUARTA - SUBCONTRATAÇÃO 
+4.1. Não será admitida a subcontratação do objeto contratual. 
+5. CLAUSULA QUINTA — PAGAMENTO (art. 92, V e VI) 
+5.1. PREÇO 
+5.1.1. 0 valor total da contratação é de R$ R$ 19.500,00 (dezenove mil, quinhentos 
+reais). 
+5.1.2. No valor acima estão incluídas todas as despesas ordinárias diretas e indiretas 
+decorrentes da execução do objeto, inclusive tributos e/ou impostos, encargos sociais, 
+trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa de administração, frete, 
+seguro e outros necessários ao cumprimento integral do objeto da contratação. 
+5.2. FORMA DE PAGAMENTO 
+5.2.1. 0 pagamento será realizado por meio de cartão de pagamento, com divulgação do 
+extrato no Portal Nacional de Contratações Públicas (PNCP) ou será realizado através de 
+ordem bancária, para crédito em banco, agência e conta corrente indicados pelo contratado. 
+5.2.2. Será considerada data do pagamento o dia em que constar como emitida a ordem 
+bancária para pagamento. 
+5.3. PRAZO DE PAGAMENTO 
+5.3.1. 0 pagamento será efetuado no prazo máximo de até 30 (trinta) dias, contados do 
+recebimento da Nota Fiscal/Fatura. 
+5.3.2. Considera-se ocorrido o recebimento da nota fiscal ou fatura quando o órgão 
+contratante atestar a execução do objeto do contrato. 
+5.3.3. No caso de atraso pelo Contratante, os valores devidos ao contratado serão 
+atualizados monetariamente entre o termo final do prazo de pagamento até a data de sua 
+efetiva realização, mediante aplicação do índice IGP-M de correção monetária. 
+5.4. CONDIÇÕES DE PAGAMENTO 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+S»flt terta.Ce.gQ, Cf**17,20. 
+
+• 
+Santa 
+Quitéria PQE F E I , URA 
+DE 
+P —  
+9  
+OA 4), 0 :: %, c 
+A 
+9 
+NIX Ab 
+5.4.1. A emissão da Nota Fiscal/Fatura será precedida do recebimento defini o obje o; °' 
+da contratação, conforme disposto neste instrumento e/ou no Termo de Referê .5Slt401
+5.4.2. Quando houver glosa parcial do objeto, o contratante deverá comunicar a e •esa 
+para que emita a nota fiscal ou fatura com o valor exato dimensionado. 
+5.4.3. 0 setor competente para proceder o pagamento deve verificar se a Nota Fiscal ou 
+Fatura apresentada expressa os elementos necessários e essenciais do documento, tais 
+como: 
+a) o prazo de validade; 
+b) a data da emissão; 
+c) os dados do contrato e do órgão contratante; 
+d) o período respectivo de execução do contrato; 
+e) o valor a pagar; e 
+f) eventual destaque do valor de retenções tributárias cabíveis. 
+5.4.4. Havendo erro na apresentação da Nota Fiscal/Fatura, ou circunstância que impeça a 
+liquidação da despesa, o pagamento ficará sobrestado até que o contratado providencie as 
+medidas saneadoras. Nessa hipótese, o prazo para pagamento iniciar -se-6 após a 
+comprovação da regularização da situação, não acarretando qualquer ônus para o 
+contratante; 
+5.4.5. A Nota Fiscal ou Fatura deverá ser obrigatoriamente acompanhada da comprovação 
+da regularidade fiscal, ou mediante consulta aos sítios eletrônicos oficiais ou à documentação 
+mencionada no art. 68 da Lei no 14.133/2021. 
+5.4.6. Previamente â emissão de nota de empenho e a cada pagamento, a Administração 
+deverá: a) verificar a manutenção das condições de habilitação exigidas no edital; b) 
+identificar possível razão que impeça a participação em licitação, no âmbito do órgão ou 
+entidade, proibição de contratar com o Poder Público, bem como ocorrências impeditivas 
+indiretas. 
+5.4.7. Constatando-se, a situação de irregularidade do contratado, será providenciada sua 
+notificação, por escrito, para que, no prazo de 5 (cinco) dias úteis, regularize sua situação 
+ou, no mesmo prazo, apresente sua defesa. 0 prazo poderá ser prorrogado uma vez, por 
+igual período, a critério do contratante. 
+5.4.8. NS() havendo regularização ou sendo a defesa considerada improcedente, o 
+contratante deverá comunicar aos órgãos responsáveis pela fiscalização da regularidade 
+fiscal quanto à inadimplência do contratado, bem como quanto à existência de pagamento 
+a ser efetuado, para que sejam acionados os meios pertinentes e necessários para garantir 
+o recebimento de seus créditos. 
+5.4.9. Persistindo a irregularidade, o contratante deverá adotar as medidas necessárias 
+rescisão contratual nos autos do processo administrativo correspondente, assegurada ao 
+contratado a ampla defesa. 
+5.4.10. Havendo a efetiva execução do objeto, os pagamentos serão realizados 
+normalmente, até que se decida pela rescisão do contrato, caso o contratado não regularize 
+sua situação. 
+5.4.11. Quando do pagamento, será efetuada a retenção tributária prevista na legislação 
+aplicável. 
+5.4.11.1. Independentemente do percentual de tributo inserido na 
+planilha, no pagamento serão retidos na fonte os percentuais estabelecidos 
+na legislação vigente. 
+5.4.12. 0 contratado regularmente optante pelo Simples Nacional, nos termos da Lei 
+Complementar no 123, de 2006, não sofrerá a retenção tributária quanto aos impostos e 
+contribuições abrangidos por aquele regime. No entanto, o pagamento ficará condicionado 
+apresentação de comprovação, por meio de documento oficial, de que faz jus ao 
+tratamento tributário favorecido previsto na referida Lei Complementar. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quit4ria - CE 
+
+S 
+Santa 
+Ottitéria PR ,F I TURA 
+6. CLAUSULA SEXTA - REA3USTE (art. 92, V) 
+6.1. Os pregos inicialmente contratados são fixos e irreajustáveis no prazo de um ano con ado 
+da data do orçamento estimado. 
+6.2. Após o interregno de um ano, e independentemente de pedido do Contratado, os pregos 
+iniciais serão reajustados, mediante a aplicação, pelo Contratante, do índice IGP-M, 
+exclusivamente para as obrigações iniciadas e concluídas após a ocorrência da anualidade 
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será contado a 
+partir dos efeitos financeiros do último reajuste. 
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o Contratante 
+pagará ao Contratado a importância calculada pela última variação conhecida, liquidando a 
+diferença correspondente tão logo seja(nn) divulgado(s) o(s) índice(s) definitivo(s). 
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão), obrigatoriamente, 
+o(s) definitivo(s). 
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser extinto(s) ou de 
+qualquer forma não possa(m) mais ser utilizado(s), será(ão) adotado(s), em substituição, o(s) 
+que vier(em) a ser determinado(s) pela legislação então em vigor. 
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo índice 
+oficial, para reajustamento do prego do valor remanescente, por meio de termo aditivo. 
+6.8. 0 reajuste será realizado por apostilamento. 
+7. CLAUSULA SÉTIMA - OBRIGAÇÕES DO CONTRATANTE (art. 92, X, XI e XIV) 
+7.1. São obrigações do Contratante: 
+7.1.1. Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de 
+acordo com o contrato e seus anexos; 
+7.1.2. Receber o objeto no prazo e condições estabelecidas no Termo de 
+Referência; 
+7.1.3. Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções 
+verificadas no objeto fornecido, para que seja por ele substituído, reparado ou 
+corrigido, no total ou em parte, às suas expensas; 
+7.1.4. Acompanhar e fiscalizar a execução do contrato e o cumprimento das 
+obrigações pelo Contratado; 
+7.1.5. Efetuar o pagamento ao Contratado do valor correspondente à execução do 
+objeto, no prazo, forma e condições estabelecidos no presente Contrato; 
+7.1.6. Aplicar ao Contratado sanções motivadas pela inexecução total ou parcial do 
+Contrato; 
+7.1.7. Cientificar o órgão de representação judicial da administração para adoção 
+das medidas cabíveis quando do descunnprimento de obrigações pelo Contratado; 
+7.1.8. Explicitamente emitir decisão sobre todas as solicitações e reclamações 
+relacionadas à execução do presente Contrato, ressalvados os requerimentos 
+manifestamente impertinentes, meramente protelatórios ou de nenhum interesse 
+para a boa execução do ajuste. 
+7.1.8.1. Concluída a instrução do requerimento, a Administração terá o prazo 
+de até 15 (quinze) dias úteis para decidir, admitida a prorrogação motivada 
+por igual período. 
+7.2. A Administração não responderá por quaisquer compromissos assumidos pelo 
+Contratado com terceiros, ainda que vinculados à execução do contrato, bem como por 
+qualquer dano causado a terceiros em decorrência de ato do Contratado, de seus 
+empregados, prepostos ou subordinado • 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quit4ria - CE 
+
+• 
+Santa 
+Quitéria PREFE ITURA 
+,9•14. ° Es,:
+\X +A 
+1- • (0 °  GI
+>o 
+:3 0 
+'Pt 
+-4•8. CLAUSULA OITAVA - OBRIGAOES DO CONTRATADO (art. 92, XIV, XVI N(II) 
+8.1. 0 Contratado deve cumprir todas as obrigações constantes deste Contrat , 
+anexos, assumindo como exclusivamente seus os riscos e as despesas decorrentes soa 
+e perfeita execução do objeto, observando, ainda, as obrigações a seguir dispostas: 
+8.1.1. Manter, quando sugerido, preposto aceito pela Administração no local do 
+serviço para representá-lo na execução do contrato. 
+8.1.1.1. A indicação ou a manutenção do preposto da empresa poderá ser 
+recusada pelo órgão ou entidade, desde que devidamente justificada, devendo 
+a empresa designar outro para o exercício da atividade. 
+8.1.2. Atender às determinações regulares emitidas pelo fiscal do contrato ou 
+autoridade superior (art. 137, II); 
+8.1.3. Alocar os empregados necessários, com habilitação e conhecimento 
+adequados, ao perfeito cumprimento das cláusulas deste contrato, fornecendo os 
+materiais, equipamentos, ferramentas e utensílios demandados, cuja quantidade, 
+qualidade e tecnologia deverão atender às recomendações de boa técnica e a 
+legislação de regência; 
+8.1.4. Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no 
+total ou em parte, no prazo fixado pelo fiscal do contrato, os serviços nos quais se 
+verificarem vícios, defeitos ou incorreções resultantes da execução ou dos materiais 
+empregados; 
+8.1.5. Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, 
+bem como por todo e qualquer dano causado à Administração ou terceiros, não 
+reduzindo essa responsabilidade a fiscalização ou o acompanhamento da execução 
+contratual pelo Contratante, que ficará autorizado a descontar dos pagamentos 
+devidos ou da garantia, caso exigida no edital, o valor correspondente aos danos 
+sofridos; 
+8.1.6. Não contratar, durante a vigência do contrato, cônjuge, companheiro ou 
+parente em linha reta, colateral ou por afinidade, até o terceiro grau, de dirigente 
+do contratante ou do 
+Fiscal ou Gestor do contrato, nos termos do artigo 48, parágrafo único, da Lei no 
+14.133, de 2021; 
+8.1.7. A empresa contratada deverá entregar ao setor responsável pela fiscalização 
+do contrato, junto com a Nota Fiscal para fins de pagamento, os seguintes 
+documentos: 1) prova de regularidade relativa à Seguridade Social; 2) certidão 
+conjunta relativa aos tributos federais e à Divida Ativa da União; 3) certidões que 
+comprovem a regularidade perante a Fazenda Estadual ou Distrital do domicilio ou 
+sede do contratado; 4) Certidão de Regularidade do FGTS - CRF; e 5) Certidão 
+Negativa de Débitos Trabalhistas - CNDT; 
+8.1.8. Responsabilizar-se pelo cumprimento das obrigações previstas em Acordo, 
+Convenção, Dissídio Coletivo de Trabalho ou equivalentes das categorias abrangidas 
+pelo contrato, por todas as obrigações trabalhistas, sociais, previdenciárias, 
+tributárias e as demais previstas em legislação especifica, cuja inadimplência não 
+transfere a responsabilidade ao Contratante; 
+8.1.9. Comunicar ao Fiscal do contrato, no prazo de 24 (vinte e quatro) horas, 
+qualquer ocorrência anormal ou acidente que se verifique no local dos serviços. 
+8.1.10. Prestar todo esclarecimento ou informação solicitada pelo Contratante ou 
+por seus prepostos, garantindo-lhes o acesso, a qualquer tempo, ao local dos 
+trabalhos, bem como aos documentos relativos à execução do empreendimento. 
+8.1.11. Paralisar, por determinação do Contratante, qualquer atividade que não 
+esteja sendo executada de acordo com a boa técnica ou que ponha em risco a 
+segurança de pessoas ou bens de terceiros. 
+Centro Administrativo Prefeito Luciano Lobo 
+e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+Viwatallt ,4tiitetia.ce,g v.to 
+
+O 
+Santa 
+Quitéria PREFE I IURA 
+8.1.12. Promover a guarda, manutenção e vigilância de materiais, ferram 
+tudo o que for necessário à execução do objeto, durante a vigência do contrato. 
+8.1.13. Conduzir os trabalhos com estrita observância as normas da legislação 
+pertinente, cumprindo as determinações dos Poderes Públicos, mantendo sempre 
+limpo o local dos serviços e nas melhores condições de segurança, higiene e 
+disciplina. 
+8.1.14. Submeter previamente, por escrito, ao Contratante, para análise e 
+aprovação, quaisquer mudanças nos métodos executivos que fujam as 
+especificações do memorial descritivo ou instrumento congênere. 
+8.1.15. Não permitir a utilização de qualquer trabalho do menor de dezesseis anos, 
+exceto na condição de aprendiz para os maiores de quatorze anos, nem permitir a 
+utilização do trabalho do menor de dezoito anos em trabalho noturno, perigoso ou 
+insalubre; 
+8.1.16. Manter durante toda a vigência do contrato, em compatibilidade com as 
+obrigações assumidas, todas as condições exigidas para habilitação na licitação, ou 
+para qualificação, na contratação direta; 
+8.1.17. Guardar sigilo sobre todas as informações obtidas em decorrência do 
+cumprimento do contrato; 
+8.1.18. Arcar com o emus decorrente de eventual equivoco no dimensionamento 
+dos quantitativos de sua proposta, inclusive quanto aos custos variáveis 
+decorrentes de fatores futuros e incertos, devendo complementá-los, caso o 
+previsto inicialmente em sua proposta não seja satisfatório para o atendimento do 
+objeto da contratação, exceto quando ocorrer algum dos eventos arrolados no art. 
+124, II, d, da Lei no 14.133, de 2021. 
+8.1.19. Cumprir, alem dos postulados legais vigentes de âmbito federal, estadual 
+ou municipal, as normas de segurança do Contratante; 
+9. CLAUSULA NONA — OBRIGAÇÕES PERTINENTES À LGPD 
+9.1 As partes deverão cumprir a Lei n 0 13.709, de 14 de agosto de 2018 (LGPD), quanto 
+a todos os dados pessoais a que tenham acesso em razão do certame ou do contrato 
+administrativo que 
+eventualmente venha a ser firmado, a partir da apresentação da proposta no 
+procedimento de contratação, independentemente de declaração ou de aceitação 
+expressa. 
+9.20s dados obtidos somente poderão ser utilizados para as finalidades que justificaram 
+seu acesso e de acordo com a boa-fé e com os princípios do art. 6° da LGPD. 
+9.3 É vedado o compartilhamento com terceiros dos dados obtidos fora das hipóteses 
+permitidas em Lei. 
+9.4A Administração deverá ser informada no prazo de 5 (cinco) dias úteis sobre todos os 
+contratos de suboperação firmados ou que venham a ser celebrados pelo Contratado. 
+9.5 Terminado o tratamento dos dados nos termos do art. 15 da LGPD, é dever do 
+contratado eliminá-los, com exceção das hipóteses do art. 16 da LGPD, incluindo 
+aquelas em que houver necessidade de guarda de documentação para fins de 
+comprovação do cumprimento de obrigag5es legais ou contratuais e somente enquanto 
+não prescritas essas obrigações. 
+9.6 É dever do contratado orientar e treinar seus empregados sobre os deveres, requisitos 
+e responsabilidades decorrentes da LGPD. 
+9.70 Contratado deverá exigir de suboperadores e subcontratados o cumprimento dos 
+deveres da presente cláusula, permanecendo integralmente responsável por garantir 
+sua observância. 
+9.80 Contratante poderá realizar diligência para aferir o cumprimento dessa cláusula, 
+devendo o Contratado atender prontamente eventuais pedidos de comprovação 
+formulados. 
+Centro Administrativo Prefeito Luciano Lobo e R. Profa. Ernestine Catunda, 50 - Planalto da Piracicaba, Santa Quit4ria - CE 
+
+• 
+Santa 
+Quitéria P:4F FE I ['URA 
+9.90 Contratado deverá prestar, no ,prazo fixado pelo Contratante, 
+justificadamente, quaisquer informações acerca dos dados pessoais para cumpr1TrTnto 
+da LGPD, inclusive quanto a eventual descarte realizado. 
+9.10 Bancos de dados formados a partir de contratos administrativos, notadamente 
+aqueles que se proponham a armazenar dados pessoais, devem ser mantidos em 
+ambiente virtual controlado, com registro individual rastreável de tratamentos 
+realizados (LGPD, art. 37), com cada acesso, data, horário e registro da finalidade, 
+para efeito de responsabilizagao, em caso de eventuais omissões, desvios ou abusos. 
+9.10.1 Os referidos bancos de dados devem ser desenvolvidos em formato 
+interoperável, a fim de garantir a reutilização desses dados pela Administração 
+nas hipóteses previstas na LGPD. 
+9.11 0 contrato está sujeito a ser alterado nos procedimentos pertinentes ao 
+tratamento de dados pessoais, quando indicado pela autoridade competente, em 
+especial a ANPD por meio de opiniões técnicas ou recomendações, editadas na forma 
+da LGPD. 
+9.12 Os contratos e convênios de que trata o § 1 0 do art. 26 da LGPD deverão ser 
+comunicados à autoridade nacional. 
+10. CLAUSULA DÉCIMA — GARANTIA DE EXECUÇÃO (art. 92, XII e XIII) 
+10.1. Não haverá exigência de garantia contratual da execução. 
+11. CLAUSULA DÉCIMA PRIMEIRA — INFRAÇÕES E SANÇÕES ADMINISTRATIVAS (art. 
+92, XIV) 
+11.1. Comete infração administrativa, nos termos da Lei no 14.133, de 2021, o Contratado 
+que: 
+a) der causa à inexecução parcial do contrato; 
+b) der causa à inexecução parcial do contrato que cause grave dano à Administração 
+ou ao funcionamento dos serviços públicos ou ao interesse coletivo; 
+c) der causa à inexecução total do contrato; 
+d) deixar de entregar a documentação exigida para o certame; 
+e) não manter a proposta, salvo em decorrência de fato superveniente devidamente 
+justificado; 
+f) não celebrar o contrato ou não entregar a documentação exigida para a 
+contratação, quando convocado dentro do prazo de validade de sua proposta; 
+ensejar o retardamento da execução ou da entrega do objeto da contratação sem 
+motivo justificado; 
+h) apresentar declaração ou documentação falsa exigida para o certame ou prestar 
+declaração falsa durante a dispensa eletrônica ou execução do contrato; 
+i) fraudar a contratação ou praticar ato fraudulento na execução do contrato; 
+j) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza; 
+k) praticar atos ilícitos com vistas a frustrar os objetivos da contratação; 
+I) praticar ato lesivo previsto no art. 50 da Lei no 12.846, de lo de agosto de 2013. 
+11.2. Serão aplicadas ao responsável pelas infrações administrativas acima descritas as 
+seguintes sanções: 
+i) Advertência, quando o Contratado der causa à inexecução parcial do contrato, 
+sempre que não se justificar a imposição de penalidade mais grave (art. 156, §20, 
+da Lei); 
+ii) Impedimento de licitar e contratar, quando praticadas as condutas descritas nas 
+alíneas b, c, d, e, f e g do subitem acima deste Contrato, sempre que não se justificar 
+a imposição de penalidade mais grave (art. 156, §40, da Lei); 
+g) 
+Centro Administrativo Prefeito Luciano Lobo Q' R. Profa. Ernestina Catunda, 50 - Planalto da Piracicabo, Santa Quitéria - CE 
+WWwa1taqtiiteria.ce.gov.hr alPtet 410 6;014* 
+
+• 
+• 
+Santa 
+Quitéria PRE FE I 1URA 
+iii) Declaração de inidoneidade para licitar e contratar, quando p 
+condutas descritas nas alíneas h, i, j, k e I do subitem acima deste Cont 
+como nas alíneas b, c, d, e, f e g, que justifiquem a imposição de penalidade mats 
+grave (art. 156, §50, da Lei) 
+iv) Multa: 
+(1) moratória de 1% (um por cento) por dia de atraso injustificado sobre o valor da 
+parcela inadimplida, até o limite de 30 (trinta) dias; 
+(2) compensatória de 10% (dez por cento) sobre o valor total do contrato, no caso 
+de inexecução total do objeto; 
+A aplicação das sanções previstas neste Contrato não exclui, em hipótese alguma, a obrigação 
+de reparação integral do dano causado à Contratante (art. 156, §90) 
+11.3. Todas as sanções previstas neste Contrato poderão ser aplicadas cumulativamente 
+com a multa (art. 156, §70). 
+11.3.1. Antes da aplicação da multa será facultada a defesa do interessado no 
+prazo de 15 (quinze) dias úteis, contado da data de sua intimação (art. 157) 
+11.3.2. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor 
+do pagamento eventualmente devido pelo Contratante ao Contratado, além da 
+perda desse valor, a diferença será descontada da garantia prestada ou será 
+cobrada judicialmente (art. 156, §80). 
+11.3.3. Previamente ao encaminhamento à cobrança judicial, a multa poderá ser 
+recolhida administrativamente no prazo máximo de 30 (trinta) dias, a contar da 
+data do recebimento da comunicação enviada pela autoridade competente. 
+11.4. A aplicação das sanções realizar -se-6 em processo administrativo que assegure o 
+contraditório e a ampla defesa ao Contratado, observando-se o procedimento previsto no 
+caput e parágrafos do art. 158 da Lei no 14.133, de 2021, para as penalidades de 
+impedimento de-licitar e contratar e de declaração de inidoneidade para licitar ou contratar. 
+11.5. Na aplicação das sanções serão considerados (art. 156, §10) : 
+a) a natureza e a gravidade da infração cometida; 
+b) as peculiaridades do caso concreto; 
+c) as circunstâncias agravantes ou atenuantes; 
+d) os danos que dela provierem para o Contratante; 
+e) a implantação ou o aperfeiçoamento de programa de integridade, conforme 
+normas e orientações dos órgãos de controle. 
+11.6. Os atos previstos como infrações administrativas na Lei no 14.133, de 2021, ou em 
+outras leis de licitações e contratos da Administração Pública que também sejam tipificados 
+como atos lesivos na Lei no 12.846, de 2013, serão apurados e julgados conjuntamente, 
+nos mesmos autos, observados o rito procedimental e autoridade competente definidos na 
+referida Lei (art. 159) 
+11.7. A personalidade jurídica do Contratado poderá ser desconsiderada sempre que 
+utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos 
+previstos neste Contrato ou para provocar confusão patrimonial, e, nesse caso, todos os 
+efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores 
+e sócios com poderes de administração, à pessoa jurídica sucessora ou à empresa do 
+mesmo ramo com relação de coligação ou controle, de fato ou de direito, com o Contratado, 
+observados, em todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de 
+análise jurídica prévia (art. 160) 
+11.8. 0 Contratante deverá, no prazo máximo 15 (quinze) dias úteis, contado da data de 
+aplicação da sanção, informar e manter atualizados os dados relativos às sanções por ela 
+aplicadas, para fins de publicidade no Cadastro Nacional de Empresas Iniclôneas e 
+Suspensas (Ceis) e no Cadastro Nacional de Empresas Punidas (Cnep), instituidos no 
+âmbito do Poder Executivo Federal. (Art. 161) 
+Centro Administrativo Prefeito Luciano Lobo / R. Proia, Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+
+S 
+O 
+Santa 
+uitéria PRF E I ORA 
+11.9. As sanções de impedimento de licitar e contratar e declaração de mi 
+licitar ou contratar são passíveis de reabilitação na forma do art. 163 da Lei n 
+12. CLAUSULA DÉCIMA SEGUNDA - DA EXTINÇÃO CONTRATUAL (art. 92, XIX) 
+12.1. 0 contrato se extingue quando cumpridas as obrigações de ambas as partes, ainda 
+que isso ocorra antes do prazo estipulado para tanto. 
+12.2. Se as obrigações não forem cumpridas no prazo estipulado, a vigência ficará 
+prorrogada até a conclusão do objeto, caso em que deverá a Administração providenciar a 
+readequação do crono grama físico-financeiro. 
+12.2.1. Quando a não conclusão do contrato referida no item anterior decorrer de 
+culpa do contratado: 
+a) ficará ele constituído em mora, sendo-lhe aplicáveis as respectivas sanções
+administrativas; e 
+b) poderá a Administração optar pela extinção do contrato e, nesse caso, 
+adotará as medidas admitidas em lei para a continuidade da execução 
+contratual. 
+12.3. 0 contrato pode ser extinto antes de cumpridas as obrigações nele estipuladas, ou 
+antes do prazo nele fixado, por algum dos motivos previstos no artigo 137 da NLLC, bem 
+como amigavelmente, assegurados o contraditório e a ampla defesa. 
+12.3.1. Nesta hipótese, aplicam-se também os artigos 138 e 139 da mesma Lei. 
+12.3.2. A alteração social ou modificação da finalidade ou da estrutura da empresa 
+não ensejará rescisão se não restringir sua capacidade de concluir o contrato. 
+12.3.2.1. Se a operação implicar mudança da pessoa jurídica contratada, 
+deverá ser formalizado termo aditivo para alteração subjetiva. 
+12.4. 0 termo de rescisão, sempre que possível, será precedido: 
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente cumpridos; 
+12.4.2. Relação dos pagamentos já efetuados e ainda devidos; 
+12.4.3. Indenizações e multas. 
+13. CLAUSULA DÉCIMA TERCEIRA - DOTAÇÃO ORÇAMENTARIA (art. 92, VIII) 
+13.1. As despesas decorrentes da presente contratação correrão à conta de recursos 
+específicos consignados no Orçamento Geral da Prefeitura Municipal de Santa Quiteria - CE 
+deste exercício, na dotação abaixo discriminada: 
+DOTAÇÃO ORÇAMENTARIA 
+Dotação: 32.12.01.09.122.0402.2007 
+Elemento de despesas: 3.3.90.39.00 - Outros serviços de terceiros - Pessoa Jurídica 
+Fonte de Recurso: 1802000000. 
+13.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após 
+aprovação da Lei Orçamentária respectiva e liberação dos créditos correspondentes, 
+mediante apostilamento. 
+14. CLAUSULA DECIMA QUARTA - DOS CASOS OMISSOS (art. 92, III) 
+14.1. Os casos omissos serão decididos pelo CONTRATANTE, segundo as disposições 
+contidas na Lei no 14.133, de 2021 e demais normas federais aplicáveis e, 
+subsidiariamente, segundo as disposições 
+contidas na Lei no 8.078, de 1990 - Código de Defesa do Consumidor - e normas e 
+princípios gerais dos contratos. 
+Centro Administrativo Prefeito Luciano Lobo e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quit6ria - CE 
+_ 
+
+e 
+• 
+Santa 
+Quitéria PREF E E 4.1 it A 
+15. CLAUSULA DÉCIMA QUINTA — ALTERAÇÕES 
+15.1. Eventuais alterações contratuais reger-se-ão pela disciplina dos arts. 124 e seguintes 
+da Lei no 14.133, de 2021. 
+15.2. 0 CONTRATADO é obrigada a aceitar, nas mesmas condições contratuais, os 
+acréscimos ou supressões que se fizerem necessários, até o limite de 25% (vinte e cinco 
+por cento) do valor inicial atualizado do contrato. 
+15.3. As supressões resultantes de acordo celebrado entre as partes contratantes poderão 
+exceder o limite de 25% (vinte e cinco por cento) do valor inicial atualizado do termo de 
+contrato. 
+15.4. Registros que não caracterizam alteração do contrato podem ser realizados por 
+simples apostila, dispensada a celebração de termo aditivo, na forma do art. 136 da Lei n° 
+14.133, de 2021. 
+16. CLAUSULA DÉCIMA SEXTA — PUBLICAÇÃO 
+16.1. Incumbirá à CONTRATANTE providenciar a publicação deste instrumento nos termos 
+e condições previstas na Lei no 14.133/21. 
+17. CU . USULA DÉCIMA SÉTIMA — FORO (art. 92, §1 0) 
+17.1. É eleito o Foro da Comarca Judicial da sede do Contratante para dirimir os litígios 
+que decorrerem da execução deste Termo de Contrato que não possam ser compostos pela 
+conciliação, conforme art. 92, §10 da Lei no 14.133/21. 
+Santa Quitéria/CE, 08 de junho de 2026. 
+Francisca Shelida Pessoa Altino 
+Diretora Presidente do Instituto de Previdência dos Servidores Públicos 
+CONTRATANTE 
+„ Assinado de forma digital por 
+LIMA TECHSERVICES LIMA TECHSERVICES 
+LTDA:42058542000165 LTDA:42058542000165 
+Dados: 2026.06.09 10:01:46 -0300' 
+-kb\ti rA l —
+TESTEMUNHA 
+NOME 
+CPF: o
+João Victor Pimentel Lima 
+LIMA TECHSERVICES LTDA 
+CONTRATADA 
+TES MUNHA 
+NOME 
+CPF:gt3,10A_ S6- la 
+Centro Administrativo Prefeito Luciano Lobo e R. Profa. Ernestina Catunda, 50 - Planalto da Piracicaba, Santa Quitéria - CE 
+3§. 

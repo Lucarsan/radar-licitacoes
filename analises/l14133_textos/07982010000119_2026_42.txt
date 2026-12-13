@@ -1,0 +1,3225 @@
+
+
+===== Aviso de Contratação Direta [Aviso de Contratação Direta] =====
+DE PARTAMENTO
+
+F GOVERNO MUNICIPAL DE
+
+4 dis Era
+“ste: “BB: NOVO ORIENTE 4 O EX
+
+AVISO DE CONTRATAÇÃO DIRETA
+
+A(O) SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS, torna público que realizará as
+11:00, do dia 22 de janeiro de 2026, no endereço eletrônico
+compras.m2atecnologia.com.br, Dispensa nº 01.001/2026. Objeto: CONTRATAÇÃO
+DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇO DE LICENÇA DE USO DE
+PLATAFORMA WEB PARA REALIZAÇÃO DE PESQUISA DE PREÇO PARA
+LEVANTAMENTO DE VALOR ESTIMADO PARA CONTRATAÇÕES PÚBLICAS E
+ELABORAÇÃO DE ESTUDOS TÉCNICOS PRELIMINARES - ET? PARA ATENDER AS
+NECESSIDADES DA SECRETARIA DE ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE
+NOVO ORIENTE, ESTADO DO CEARÁ.. Aviso de Contratação Direta à disposição na
+Comissão de Contratação, no endereço: -- e no endereço eletrônico: . Novo
+Oriente/CE, 19 de janeiro de 2026.
+
+AVE V. Vs BÃO
+Sabrinny Eodrigues E Coutinho
+
+AGENTE DE CONTRATAÇÃO
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 Ggrnail.com
+
+(NAL “a
++ fá
+hd e
+s//
+X Le
+
+
+
+===== Estudo Técnico Preliminar [Estudo Técnico Preliminar] =====
+%
+HTAMENTO É GOVERNO MUNICIPAL DE
+AÇÕES E
+ç
+
+= *
+Er ) :
+CONTRATOS a
+
+(q
+
+— Estudo Técnico Preliminar
+
+Processo administrativo Nº 01.001/2026
+
+Unidade responsável
+m Secretaria de Administracao e Financas
+Prefeitura Municipal de Nor
+
+afite
+
+Data
+08/01/2026
+
+Responsável
+Comissão De Planejamento
+
+| 1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+
+A Administração enfrenta um desafio significativo devido à insuficiência de sistemas
+próprics para realização de pesquisas de preços, análise de mercado e elaboração os
+Estudos Técnicos Preliminares (ETP) exigidos pela Lei nº 14.133/2021. Com o aumento
+das demandas e as exigências legais de planejamento e transparência r
+contratações públicas, foi identificado um déficit na infraestrutura atual que n
+corresponde aos requisitos técnicos atualizados, resultando em possíveis riscos
+eficiência e legalidade dos processos licitatórios. Essa lacuna é evidenciaca po
+registros objetivos que demonstrar atrasos e dificuldades nas etapas de
+contratação, comprometendo, assim, o interesse público e a eficiência dos serviços
+públicos municipais.
+
+A ausência de uma piataforma tecnológica adequada tem impactos instituciors:
+diretos e preocupantes. A não contratação de uma solução especializada poder:
+resultar em interrupções significativas nos serviços administrativos essenciais, falh:
+no atendimento às exigências dos órgãos de controle, como o Tribunal de Contas do
+Estado do Ceará, e na não conformidade com as obrigações legais, prejudicando o
+alcance das metas institucionais de governança e gestão pública. Os efeitos sociais
+não atendimento a essa demanda incluem a falta de segurança jurídica na definiç
+de valores estimados para contratações, aumentando os riscos de sobrepreço =
+superfaturamento. Dado isso, a contratação de uma plataforma web é justificada
+como medida de interesse público, uma vez que garantirá as condições necessér'=:
+para a continuidade e legalidade das atividades administrativas.
+
+Corn a contratação pretendida, é possível esperar uma série de resultados estratégic
+alinhados aos objetivos da Administração, como a rodernização dos processos
+automatização e padronização de documentos técnicos, a otimização co tempo e cc
+recursos humanos, além da facilitação da elaboração, organização e armazenamento
+de ETPs. Tais melhorizs são essenciais não apenas para manter a conformidade legs!
+
+ais
+
+3
+S
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 E gmail.com
+
+
+
+Ei
+
+MENTO Ê 3 GOVERNO MUNICIPAL DE
+ces ND: NOVO ORIENTE
+
+mas também para elevar a cualidade e a confiabilidade dos estudos e pesquis.
+realizados. Consequentemente, a contratação reflete diretamente no fortalecimento
+da governança pública e na melhoria da gestão dos recursos públicos do Município dz
+Novo Criente.
+
+Conclui-se, com base na análise integrada do processo administrativo consolidado,
+que a aquisição da licença de uso de uma plataforma web é imprescincível para sana
+a incompatibilidade atua! da estrutura administrativa com os requisitos técnicos
+legais, conforme estabelece os princípios e objetivos contidos nos arts. 5º, 69,112 18,62º
+da Lei nº 14.133/2021. Esta contratação emerge como uma solução estratégica
+necessária para mitigar riscos, assegurar a legalidade e eficiência nas contratações «
+contribuir significativamente para o planejamento e governança municipal eficazes.
+
+| 2. ÁREA REQUISITANTE
+
+Área reguisitante Responsável
+
+Secretaria de Administracao e Financas Dágela Vieira Araújo Caivão
+
+| 3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+
+A Secretaria de Administração/Finanças do Município de Novo Oriente, Ceará,
+identificou a necessidade de contratar uma pessoa jurídica para a prestação de serviço
+de ticença de uso de plataforma web. Esta plataforma destina-se à realização ve
+pesquisas de preço e elaboração de Estudos Técnicos Preliminares (ETP), conforrr
+exigido pela Lei nº 14.133/2021. A plataforma deve oferecer uma base de dados
+atualizada e abrangente, que permita a coleta e análise eficazes de informações
+mercado. Esta necessidade decorre da obrigatoriedade legal de planejamento prév
+detalhado nas contratações públicas, assegurando assim eficiência, transparência e
+economicidade em conformidade com os princípios do art. 5º dz referida (ei.
+Especificamente, o sistema deve garantir a rastreabilidade dos dacos e a pacroniza
+dos cocumentos écnico-acministrativos, elementos esses cruciais para o
+cumprimento dos objetivos estratégicos da administração municipa' e demand:
+operacionais diárias.
+
+O objeto da contratação deverá observar padrões mínimos de cualidade
+desemoenho, incluindo a capacidade de gerar relatórios customizáveis e a integraçã
+com outros sisternas acministrativos já existentes. As métricas objetivas de qualid
+prevista para a plataforma estabelecem que ela deve assegurar a atualiza
+automática dos dados de mercado no mínimo mensalmente. Embora a presen
+contratação não se enquadre em categorias de bens de luxo, conforme c art. 20 da Lei
+nº 14133/202], os serviços solicitados devem atender a critérios rigorosos ce
+sustentabilidade, preferindo soluções com menor pegada de carbono e cue
+fomentem a economia circular, como o uso ce servidores eficientes do ponto ds vis
+energético.
+
+Destaca-se que não se aplicou o catélogo eletrônico de padronização n
+contratação devido à ausência de itens compatíveis com as necessidades específi
+do Município. Adicionalmente, a contratação não prevê a especificação de marcas
+modelos de software para não restringir a competitividade, mantendo-se, pcrém, =
+Depariamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prino.2022 Ggrnail.com
+
+
+
+GOVERNO MUNICIPAL DE
+
+* NOVO ORIENTE 1 O GÊ
+
+(a
+
+exigência de que o sistema fornecido satisfaça todas as funcionalidades técnic:
+requeridas. Solicita-se a possibilidade de amostra ou prova de conceito da plataforrma
+antes da adjudicação, assegurando que o sistema escolhido seja totalmente
+compatível com os requisitos da administração municipal.
+
+Portanto, a descrição aqui delineadas pavimenta o passo subsequente
+levantamento de mercado, que avaliará a capacidade dos fornecedores em atencer
+aos requisitos técnicos mínimos estabelecidos, sem ainda definir a solução iécnic
+final. Esta abordagem assegura que os requisitos expressam fielmente a necessideo
+pública delineada no Documento de Formalização da Demanda e se ajustam
+dispositivos legais previstos nos arts. 5º e 18 da Lei nº 14133/202], estabelecendo à
+alicerce técnico para uma contratação vantajosa e alinhada ao interesse público.
+
+4. LEVANTAMENTO DE MERCADO
+
+O levantamento de mercaco, conforme art. 18, 81º, inciso V da Lei nº 14123/2021
+desempenha um pape! crucial no planejamento da contratação do objexo descrito
+'Descrição ca Necessidade da Contratação. Este processo visa prevenir prática
+antieconômicas e embasar a solução contratual, alinhando-se aos princípios dos arts.
+5º e Ti, de forma neutra e sistemática.
+
+Daca a necessidade estabelecida pela Secretaria de Administração/Finanças co
+Município de Novo Oriente, a natureza do objeto da contratação é caracterizada corno
+prestação de serviços, rnais especificamente, serviço de licença de uso de plataforma
+web para pesquisa de preços e elaboração de estudos técnicos preliminares.
+
+Na pesquisa de mercado realizada, foram consultados diversos fornecedores do se
+obtendo dados sobre faixa de preços e prazos de entrega, preservando = identifica
+das empresas. Contratações similares realizadas por outros órgãos também foram
+analisadas, buscando identificar valores e modelos de atendimento. Adicionalrnert
+fontes públicas confiáveis como o Painel de Preços e o Comprasnet foram utilizadas
+possibilitando a comparação dos dados cbtidos.
+
+Anélises identificaram inovações relevantes, como o uso de inteligência artifici
+otimizar processos, facilitando a elaboração e manutenção de estudos
+preiiminares. Alternativas comparadas incluem aquisição direta da licença de uso à
+plataforma ou adesão a Atas de Registro de Preços.
+
+Dentre as alternativas apresentadas, a aquisição direta da licença de uso destacou
+como a solução mais vantajosa. Esta escolha foi justificada por sua eficiê
+operacional, economicidade e viabilidade, refletindo o alinhamento aos result
+pretendidos. Critérios como custo total de propriedade, disponibilidade no rmercade
+potencial de inovação foram considerados prioritários.
+
+Com base no levantamento realizado, recomenda-se a abordagem de aquisição direta
+da licença de uso da plataforma web, assegurando competitividade, transparência
+alinhamento às necessidades da Secretaria de Administração/Finanças, de ecorco
+com os princípios estabelecicos nos arts. 5º e Ml da Lei nº 14.133/2021.
+
+| 5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 Qgrmail.com
+
+
+GOVERNO MUNICIPAL DE
+
+“BB: NOVO ORIENTE
+
+A solução proposta envoive a contratação de uma pessoa jurídica para prestar ssrviços
+de licença de uso de uma plataforma web especializada. Esta plataforma será u !
+para realizar pesquisas de preços necessárias ao levantamento de valores estimaci
+em contratações públicas, além de auxiliar na elaboração de Estudos ni
+Preliminares (ETP), conforme recuisitos legais. Diante das necessidades da Secreter
+de Administração/Finanças do Município de Novo Oriente, essa solução se apresenta
+como a mais indicada para aprimorar a qualidade e confiabilidade desszs pesquisa
+baseando-se em dados de mercado amplos e atualizados, conforme estipulado na ..
+nº 14.133/2021.
+
+O desenvolvimento da solução considera a integração de ferramentas específicas q
+facilitem a pesquisa de cotações, análise de mercado e aperfeiçoamento do proz
+de formulação dos ETPs. A plataforma incluirá a utilização de inteligência artificial p
+agilizar o levantamento de dados e a organização das informações de forma
+transparente e rastreável. A escolha tecnológica fo! arnparada pelo levantamento de
+mercado que assegurou viabilidade e adequação à situação do mercado atual, orcie
+inovações constantes são uma realidade, garantindo segurança jurídica, eficiência c
+economia de recursos. Além disso, a proposta inclui treinamento e suporte contínuo
+para assegurar o uso eficaz do sistema por parte dos servidores envolvidos.
+
+Em conclusão, essa solução atende plenamente à descrição da necessidac':
+identificada e aos requisitos técnicos exigidos, estando alinhada aos princípios
+eficiência, economicidade e planejamento conforme estabelecido na Lei nº 14.153/2021.
+Com a alternativa escolhida, espera-se otimizar recursos, atender às normativas cos
+órgãos de controle e garantir maior precisão nos processos de contratações públicas
+do município, promovendo uma governança pública mais robusta. A escolha cio
+modelo de licitação é justificada pela complexidade técnica envolvida, necessitando
+de solução diferenciada para cobrir as demandas da Administração Municipal.
+
+| 6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+
+EM DESCRIÇÃO QTD. UND.
+
+LICENÇA DE USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE
+QUISA DE PREÇOS PARA LEVANTAMENTO PRÉVIO ESTIMADO
+
+L DOS VALORES DAS CONTRATAÇÕES PÚBLICAS, NOS TERMOS DO ART toco Ediso
+23 DA LEI Nº14133 DE 1º DE ABRIL DE 2071.
+PLATAFOMRA WEB PARA ELABORAÇÃO TÉCNICOS PRELIMINARES
+, COM UTILIZAÇÃO DE INTELIGÊNCIA ARTIFICIAL, CONTEMPLANDO OS Boo sariEs
+à ELEMENTOS ABAIXO RELACIONADOS, ESTABELECIDOS NO 1º DO ] vi
+ART. 18 DA LEI FEDERAL Nº4:133 DE 1º DE ABRIL DE 2021.
+| 7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+| a v. UNIT ”
+EM DESCRIÇÃO qro. UND. ns V.TOTAL (R$)
+LICENÇA DE USO DE PLATAFORMA WEB
+PARA REALIZAÇÃO DE PESQUISA DE PREÇOS
+PARA LEVANTAMENTO PRÉVIO ESTIMADO 12000 Serviço 756,67 9.080,04
+
+DOS VALORES DAS CONTRATAÇÕES
+PÚBLICAS, NOS TERMOS DO ART 23 DA LE!
+N974133 DE 1º DE ABRIL DE 2021.
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 Ggrnail.com
+
+
+
+de
+mento É * GOVERNO MUNICIPAL DE
+AÇÕES E jp ; É
+CONTRATOS q s | TE é
+E, (a
+TEM DESCRIÇÃO qro. UND. Ro V.TOTAL (R$)
+
+PLATAFOMRA WEB PARA ELABORAÇÃO
+
+TÉCNICOS PRELIMINARES COM UTILIZAÇÃO
+
+DE INTELICÊNCIA ARTIFICIAL,
+
+CONTEMPLANDO OS ELEMENTOS ABAIXO 12.000 Serviço 83323 s.899,30
+RELACIONADOS, ESTABEL=CIDOS NO 1º DO
+
+ART.1B DA LEI FEDERAL N94.133 DE 1º DE
+
+ABRIL DE 202].
+
+N)
+
+Deste modo, como tendo como parâmetro as pesquisas de preços realizadas, tem=e
+que o valor médio estimado, conforme dados demonstrados acima, totalizam = monta
+de R$ 19.080,00 (dezenove mil e oitenta reais)
+
+| 8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+
+O parcelamento do objeto de contratação é uma abordagem que visa ampliar 3
+competitividade, conforme disposto no art. 40, V, b da Lei nº 141133/202], e pode ser
+promovido quando viável e vantajoso para a Administração, sendo esta =ná
+obrigatória no ETP, de acordo com o art. 18, 82º. A divisão por itens, lotes ou etap
+deve ser tecnicamente possível e eficiente, conforme analisado na 'Seção 4 - Soluç
+como um Todo! sempre considerando os critérios de eficiência e economicidac
+estabelecidos no art. 5º.
+
+A possibilidade de parcelamento do objeto foi avaliada segundo o 82º do art.
+utilizando as indicações do processo administrativo, que sugere realização em
+único como orientador. O mercado dispõe de fornecedores especializados para ca
+distintas, o que poderia aumentar a competitividade, conforme o art. 1. No entant
+unificação em lote assegura que os requisitos de habilitação sejam proporcionais
+dernandas dos setores envolvidos, conforme a pesquisa de mercado e revist
+técnicas disponíveis.
+
+Comparando com a execução integral, a preferência por uma solução unificada
+poce garantir economia de escala e eficiência ne gestão contratual, conforme
+mencionado no art. 40, 83º. A consolidação assegura & funcionalidade de um s
+único e integrado, preserva a padronização e minimiza riscos à integridaoe té
+elementos críticos para a solução pretendida. A avaliação comparativa apontou que =
+execução integral após análise é vantajosa, especialmente para manter a
+funcionalidade desejada, alinhada aos princípios do art. 5º.
+
+A decisão de não parcelar reflete-se favoravelmente na gestão e fiscalização co
+contrato. Uma execução consolidada simplifica os processos de controle e preserva &
+responsabilidade técnica, enquanto o parcelamento aumentaria a complexidade
+administrativa e exigiria maior cepacidade institucional para gerenciamento
+descentralizado, além de possivelmente comprometer princípios de eficiência como c
+estipulado no art. 5º.
+
+Após a análise, recomenda-se que a Administração adote a execução integral do
+objeto de contratação. Esta abordagem revela-se como a mais vantajosa, alinhada a
+'Seção 10 - Resultados Pretendidos!, maximizando não apenas a econornicidade mas
+também a competitividace, conforme os arts. 5º e 1, respeitando ainda os critérios
+estabelecidos no art. 40.
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 Ggmail.com
+
+
+
+*
+4 5 GOVERNO MUNICIPAL DE
+
+“58 AB NOVO ORIENTE “mo E '
+
+| 9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+
+O alinhamento da contratação ao Plano de Contratações Anual (PCA), conforms o ar
+
+12 da Lei nº 14133/202], é essencial para antecipar demandas e otimizar o orçamento
+assegurando coerência, eficiência e economicidace em alinhamento aos princípos
+dos arts. 5º e 11. No presente caso, a contratação de serviço de licença de us
+plataforma web para pesquisa de preços e elaboração de Estudos Té
+Preliminares não foi prevista no PCA, conforme a indicação prévia no proc
+administrativo. Esta ausência se justifica por demandas imprevistas e emergencl
+que exigirarn rápida adaptação, em conformidade com as dispensas legais do
+Pare mitigar essa lacuna, serão adotadas ações corretivas, como a inclusão «
+contratação na próxima revisão do PCA e a implementação de gestão de riscos que
+garantam a economicidade e competitividade futuras, conforme art. 5º A
+disponibilidade da plataforma é estratégica e alinhada aos 'Resultados Pretendidos!
+contribuindo significativamente para a melhoria da qualidade e da confiabilidade d
+pesquisas de preços e otimização dos recursos humanos, assegurando, assim,
+transparência no planejamento e a adequação aos objetivos de economicicace e cz
+competitividade estadelecidos no art. "1.
+
+| 10. RESULTADOS PRETENDIDOS
+
+Os benefícios diretos esperados da contratação da licença de uso de plataforma
+web são evidentes, destacando ganhos em economicidade e aproveitamento a
+recursos institucionais. Fundamentados nos arts. 5º e 18, 81º, inciso IX da Lei r
+14133/202], os resultados estão diretaments ligados à necessidade pública icentíficeca
+e à solução escolhida, servindo de base para o termo de referência nos termos do ari
+6º, inciso XXI. Um dos principais resultados esperados é a significativa redução ces
+custos operacionais, devido à orimização do processo de pesquisa de preços, que será
+realizado de forma mais ágil e confiável. isto, aliado ao aumento da eficiência
+elaboração de Estudos Técricos Preliminares (ETP), diminui retrabalhos e gararte
+maior segurança na definição do valor estimado das contratações. A plataforma
+proporcionará a racionalização das tarefas dos recursos humanos envolvicos, 3º
+automatizar procedimentos padrão e iiverar tempo para atividades analíticas e de
+gestão.
+
+o
+
+o
+
+Além disso, prevê-se menor desperdício de recursos materiais através de um
+sistema centralizado que facilita a organização e o acesso às informações, alinhado zo
+princípio da competitividade previsto no art. 11. Quanto aos recursos financeiros, =
+contratação possibilitará a redução de custos unitários e ganhos de escaiz
+aproveitando bases atualizadas para pesquisas de mercado. A introdução vo
+Instrumento de Medição de Resultados (IMR) permitirá monitorar continuamente
+resultados alcançados, utilizando indicadores quantificáveis, como percentual ce
+economia e redução ce horas trabalhadas, comprovando os ganhos projetados =
+servindo ce suporte para o relatório final da implementação.
+
+o)
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prino.2022 Ggrmail.com
+
+
+X
+GOVERNO MUNICIPAL DE
+
+|* NOVO ORIENTE
+
+Esses resultados, por sua vez, iegitimarão o dispêndio público, promovendo =
+eficiência e o melhor uso dos recursos, conforme exigido pelos objetivos institucio
+e os 'Resultados Pretendicos' delineados no art. 11. Caso a demanda não permi
+estimativas precisas devido à sua natureza exploratória, será incluída uma justifica
+técnica fundamentada, assegurando a razoabilidade ca contratação. Assim, a solu
+tecnológica adotada fortalecerá a governança pública e contribuirá para s melnoria ca
+gestão dos recursos municipais.
+
+AEE
+
+| 1. PROVIDÊNCIAS A SEREM ADOTADAS
+
+As providências internas antes da celebração do contrato, conforme art. 13, 81º, inciso X,
+serão essenciais ao ciclo de planejamento e governança da contratação, assegurando
+sua execução eficiente e a consecução dos objetivos de resultados pretendidos,
+mitigando riscos e promovendo o interesse público (art. 5º), com base na descrição c'a
+necessidade da contratação. Essas medidas integrarão o planejamento e articularão
+com a definição da solução e o modelo de execução contratual. Os ajustes 1
+tecrológicos ou organizacionais necessários ao ambiente onde o obje
+executado serão descritos, justificando sua relevância para viabilizar os venafic«
+esperados. Essas providências serão organizadas em um cronograrra deta had
+especificando ações, responsáveis e prazos, a ser anexado ao ETP, seguindo = ABNT
+(NER 14724:201), destacando que a ausência desses ajustes poderá comprometer =
+execução, como riscos à segurança operacional ou instalação de equipamentos. À
+capacitação dos agentes públicos para gestão e fiscalização do contrato (art. 116) será
+abordada, justificando tecnicamente como o treinamento assegurará os resultecic
+previstos (art. 11), segmentada por perfis como gestor, fiscais e técnicos, conforme a
+complexidade da execução, subentendendo a metodologia e, se aplicável, utiiizanco
+listas ou cronogramas conforme ABNT (NBR 14724:207]). Essas providências integra
+o Mapa de Riscos corno estratégias preventivas de mitigação, articulendo-se com a
+unidade de gestão ce riscos ou controle interno, quando houver, para evitar
+comprometer prazos, qualicade ou conformidade legal, garantindo os benefícios
+projetados. As ações preparatórias serão indispensáveis para viabilizar a contratação «
+assegurar os resultados esperados, otimizando recursos públicos e promovenco
+governança eficiente (art. 5º), alinhadas a resultados pretendidos, sendo que, se rn
+houver providências específicas, a ausência será fundamentada tecnicamente
+texto
+
+se
+
+| 12. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+
+A análise sobre a adoção do Sistema de Registro de Preços (SRP) para a contratação
+de licença de uso de plataforma web para realização de pesquisa de preço <
+eiaboração de Estudos Técnicos Preliminares (ETP) evidencia que a decisão deve ser
+
+administração pública, conforme estabelecico nos arts. 5º e 11 ca Lei nº 1415 [2027
+Considerando a demanda da Secretaria de Administração/Finanças do Município
+Novo Oriente e a inexistência de um Plano de Contratação Anual, a flexibilicade
+pacronização oferecidas pelo SRP podem proporcionar uma estrutura vantajosa par
+atender às necessidades contínuas « incertas relacionadas à pesquisa de preços
+
+vs o
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 Ggrnail.com
+
+
+
+economicidade. O SRP pode oferecer economia de escala, preços consistentemen
+negociados e compartilhar despesas administrativas, contribuindo para o
+aprimoramento da eficiência, que são critérios avaliados no art. 5º da mesma lai. Em
+contrapartida, a contratação tradicional esté ligada à segurança jurídica irmediars
+como delineado no art. 1, especialmente quando as demandas são fixas e já defini
+A consideração técnica, pautada nos aspectos de previsibilidade e continuidade &
+dernanda, sugere que a utilização do SRP pode ser adequada para garantir
+flexibilidade operacional! e alinhamento com 'Resultados Pretendicos' Porérn,
+ausência de um planejamento mais elaborado, como um Plano de Contratação Art
+e o enquadramento em uma necessidade específica ou urgente podem sugerir qu
+contratação tradicional seria mais viével. Conclui-se que ambas zs mocalidades tê
+mérito, mas, para demancas frequentes e de natureza padronizada, c SAP
+apresenta como uma solução adequada, atendendo aos princípios e aos resultados
+esperados, enquanto a contratação tracicional pode ser a opção preferível pera
+situações onde o tempo e a especificidade são críticos.
+
+3
+a
+a
+
+13. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE
+CONSÓRCIO
+
+A participação de consórcios na contratação é admitida conforms disposto no art.
+da Lei nº 14.133/202], exceto quando houver vedação fundamentada no Estudo Técni
+Preliminar (ETP), conforme art. 18, 81º, inciso |. No contexto desta contrata
+específica, a análise leva em conta critérios técnicos, operacionais, administrativos =
+jurícicos, conforme os arts. 5º e 18, 81º, inciso |, para atender à “Descrição «
+Necessidade cia Contratação". Considerando a natureza do objeto da contratação, q
+envolve a licenciatura de uma plataforma web destinada a padronização e eficiênc
+na realização de pesquisas de preços e eiaboração de ETPs, a compatibilidade com
+consórcios deve ser analisada. A natureza indivisível e a simplicidade do serviço
+ofertado indicam que a participação consorciada pode ser considerada incompatível,
+jé que um único fornecedor especializado é capaz de atender às demandas previstas.
+
+Os impactos na execução e eficiência, de acordo com o 'Levantamento de Mercado
+Demonstração da Vantajosicade', mostram que a simplicidade e a economicidade ds
+se contratar um único fornecedor suoeram os potenciais benefícios de capacida
+financeira que a participação de consórcios poderia oferecer, uma vez que não se trat
+de um objeto que exija somatório de capacidades ou especialidades múltiplas, com
+previsto para obras complexas ou serviços que demandem a junção de expertis
+diversas. Os dispositivos legais preveem que a participação de consórcios exige ur
+compromisso rigoroso de constituição, escolha de empresa líder e responsabilidade
+solidária, conforme art. 15, mas também alertam para a necessidade de vedar tai
+participação se comprometer a segurança jurídica, a isonomia entre licitantes ou =
+execução eficiente do contrato, o que é o caso presente.
+
+Portanto, com base nas análises realizadas e considerando os 'Resultados Pretendidos
+a vedação ca participação de consórcios na presente contratação se mostra m
+adequada, assegurando os princípios de eficiência, economicidade e segurar
+jurídica previstos no art. 5º. Assim, a decisão está tecnicamente fundamentada no E?
+e sustentada nos dispositivos do art. 15, compatibilizando-se inteiramente com à
+desenho contratual recomendado para atingir os objetivos pretendidos pe'a
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 Ggrmail.com
+
+e. PAL E
+
+13
+
+- | GOVERNO MUNICIPAL DE ( Ê / &
+“ese (Bob! NOVO ORIENTE um o E
+elaboração de ETP, contempland entregas fracionadas e manter St
+
+
+Ro
+
+t
+
+CONTRATOS 4
+8
+
+Eai
++
+
+VAENTO H GOVERNO MUNICIPAL DE ”
+TAÇÕES Ep Ê [E]
+
+NOVO ORIENTE
+
+e
+
+Administração.
+
+| 14. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+
+A análise de contratações correlatas e interdependentes é essencial para o
+planejamento eficaz de aquisições no âmbito público. Esse exame permite identificar
+oportunidades para sinergia, evitando a duplicidade e sobreposição de esforços,
+assegurando que os recursos públicos sejam utilizados de maneira eficiente c
+econôrnica. Considerar essas relações contribui ainda para uma melhor coordena
+das atividades administrativas, alinhando processos e prazos de forma a mirimi
+riscos de inconsistências e atrasos na execução dos contratos, conforme preceituam cs
+princípios da economicidade e planejamento previstos no art. 5º da Lei nº 14.133/202'
+
+Para a contratação ern análise, não foram identificadas contratações anteriores ou em
+ancamento que se relacionem diretamente de forma técnica ou logística com: a
+solução proposta. A análise das seções 'Descrição dos Requisitos da Contratação!
+'Descrição da Solução como um Todo; 'Estimativa das Quantidades' e 'Providências 2
+Serem Adotadas' revela que a solução de plataforma web proposta é um elemento
+autossuficiente dentro do escopo das necessidades atuais da Secretaria os
+Administração/Finanças do Município de Novo Oriente. Não houve necessidace
+identificada de consolidação com outros objetos contratuais similares, pois nãc foram
+detectadas instâncias cue demandem substituição ou ajuste de contratos vigentes ou
+transições complexas.
+
+Conforme a avaliação realizada, a solução proposta para contratação não se encontra
+técnica ou operacionalmente dependente de outras contratações em curso ou
+planejadas. Desta forma, e análise não indicou a necessidade de ajustes em
+quantitativos, requisitos técnicos ou na forma de contratação prevista. Esta fato
+reforça a independência e especificidade da necessidade identificada, permitindo cue
+a Administração prossiga com o planejamento e execução da contratação com f
+direto na eficiência e resultados pretendidos. As providências a serem acotacias
+pocem, assim, seguir os caminhos já delineados nas seções respectivas, com atenção
+pricritária à maximização do alinhamento estratégico e operacional dentro cos
+parâmetros legais estabelecidos pelo 52º do art. 18 da Lei nº 14.133/2021.
+
+15. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+MITIGADORAS
+
+Na contratação ce pessoa jurídica para concessão de licença de uso ce platafor
+web destinada à realização de pesquisa de preço e elaboração de estudos técnicos
+preliminares, os potenciais impactos ambientais incluem, principalmente, o consumo
+de energia pelos servidores que sustentam a plataforma e o ciclo de vida cos
+equipamentos utilizados para acesso remoto, como computadores e reces. Conforme
+art. 18, 81º, inciso XII da Lei nº 14133/202], e levando em conta o levantamento ce
+mercado, a administração deve assegurar que a solução selecionada tenha uma
+abordagem sustentável ao longo ce toda a sue vida útil, utilizanco framewor«s
+tecnológicos que minimizem o uso de energia ou optem por fontes rencváveis
+sempre que possível. A plataforma contratada deve ser hospedada em data centers
+
+Depariamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prino.2022 Ggrnail.com
+
+
+GOVERNO MUNICIPAL DE
+
+ÇÕES E é ;
+CONTRATOS + ;
+
+que possuam certificações de sustentabilidade, como ISO 1400], e utilizem energia
+renovável para mitigar a emissão de gases de efeito estufa, alinhando-se com o
+planejamento sustentável estabelecido no art. 12 da Lei.
+
+As medidas mitigadoras propostas devem conter requisitos de baixo consumo as
+energia verificáveis, como a certificação Procel A para equipamentos ce TI utilizados
+Além disso, recomenda-se fortemente a adoção de práticas de logística reversa para &
+desfazimento de componentes eletrônicos ao término de sua vida útil, atendendo 2
+pacrões ambientais e sociais de responsabilidade, conforme previsto no Guia Nscion
+de Contratações Sustentáveis. A ausência de um plano de contratação anual pars
+presente processo não isenta a avaliação preliminar dos possíveis impactos, reit
+a economia de recursos materiais e humano no tratamento de
+tecnologicamente obsoletos sem comprometer as necessidades operacionsa
+previstas na 'Descrição da Necessidade da Contratação!
+
+Essas medidas sãoessencizis para otimizar o uso de recursos e a eficiê
+administração pública, alinhando procedimentos com boas práticas internacionais e
+promovendo um ambiente de governança pautado pela sustentabilidade. A busca por
+uma solução que balanceie as dimensões econômica, social e ambiental atenderá sos
+resultados pretendidos, sem criar barreiras indevidas e impulsionando
+competitividade, conforme art. 11. A precaução com os impactos ambientais deve ser
+entendida não apenas como medida de conformidade legal, mas como elemento
+crucial de planejamento e desenvolvimento sustentável.
+
+16. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE: E
+RAZOABILIDADE DA CONTRATAÇÃO
+
+A análise dos elementos técnicos, econômicos, operacionais e jurídicos apresentados
+neste Estudo Técnico Preliminar revela que a contratação de uma pessoa jurídica para
+a prestação de serviço de licença de uso de plataforma web é não apenas viáv
+também indispensável para a consecução dos objetivos estabelecidos sela Secretaria
+de Administração/Finanças do Município de Novo Oriente, Ceará. Este posicionamento
+é amparado pelas diretrizes estabelecidas no art. 18, 81º, inciso XIII da Lei nº 14.133/207]
+que determina a preparação cuidadosa do planejamento contratual e orienta a
+elaboração co Termo de Referência (art. 6º, inciso XXIII).
+
+A proposta analisada se alinha integralmente com os princípios de economicidac:
+legalidade e eficiência previstos nos arts. 5º e 1] da referida Lei, destacando-se pela s
+capacidade de otimizar o processo de pesquisa de preços e a elaboração de Estuc!
+Técnicos Preliminares (ETP), garantindo maior segurança jurídica e transparência n
+procedimentos licitatórios. A integração de inteligência artificial na plataforrm=
+proposta representa urna solução inovadora, coerente com a evolução tecnológica cio
+mercado e essencial para atender às expectativas dos órgãos de controle e cas
+diretrizes de governança pública
+
+n
+
+Ainda, o estudo de mercado conduzido demonstrou que não há disponibilidade de
+sistema próprio na Administração que reúna as ferramentas específicas necessárias, o
+que legitima a busca por uma solução especializada. Mesmo sem um Plano cis
+Contratação Anual, a decisão pela contratação baseia-se na vantagem clara de
+adotar uma plataforma que atenda as necessidades sem acarretar custos adiciona
+significativos, conforme estimativas de valor e quantidades analisadas.
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.932.010/0001-19. E-mail: prmno.2022 Egrnail.com
+
+
+
+GOVERNO MUNICIPAL DE
+
+b4
+z á
+- HD: NOVO ORIENTE
+
+Diante dessas considerações, recomenda-se fortemente a continuidace do proce
+de contratação conforme planejado, atendendo às normas legais em vigo
+assegurando aderência ao olanejamento estratégico do Município e reforçendo o
+compromisso com a eficiência e transparência na administração dos recursos públicos
+(art. 40). Caso surjam obstéculos ou riscos não previstos, a realização de ajustes
+opcrtunos no planejamento será crucial para garantir o sucesso do processo.
+
+Novo Oriente / CE, 8 de janeiro de 2026
+
+QUIPE DE PLANEJAMENTO
+
+Fipe Rodrigues'safes
+BRESIDENTE
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmmno.2022 Ggrnail.com
+
+
+
+VERNO MUNICIPAL DE
+
+H [cjo)
+é NOVO ORIENTE
+
+MAPA DE RISCOS
+
+IDENTIFICAÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+
+Trata-se de uma importante demanda para a CONTRATAÇÃO DE PESSOA JURÍDICA PARA
+PRESTAÇÃO DE SERVIÇO DE LICENÇA DE USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE
+PESQUISA DE PREÇO PARA LEVANTAMENTO DE VALOR ESTIMADO PARA CONTRATAÇÕES
+PÚBLICAS E ELABORAÇÃO DE ESTUDOS TÉCNICOS PRELIMINARES - ETP PARA ATENDER AS
+NECESSIDADES DA SECRETARIA DE ADMINISTRAÇÃO/FINANÇAS DO MUNIC ÍPIO DE NOVO
+ORIENTE, ESTADO DO CEARÁ.
+
+FASE DE ANÁLISE
+
+X Planejamento da Contratação e Seleção do Fornecedor
+
+Gestão do Contrato
+
+| RISCO 01
+
+Selecionar, equipe ii inadequada Para realizar o planejamento da contratação
+
+X | Baixa Média | = Alta
+| Baixa Média x Alta
+À AN A me ES E
+E Realizar estudo falho, à incomple eto ou impr reciso, podendo ocasionar r prejuízos na contrat ratação
+1d E E
+
+Ação Preventiva ql Responsável |
+|
+|
+
+Escolher equipe com conhecimen os suficientes para os estudos |
+
+isitant / or e
+1. em tempo hábil para que não haja prejuízos durante a fase de | Setor Requisitante / Set E
+
+planejamento. | Licitações
+E ETREa a EN -
+“Ação de Contingência EE Responsável
+1 Substituir membros da equipe planejamento que não estejam | Setor | “Requisi ante / “Setor de
+. apresentando bom rendimento. | Licitações
+, " ' E . / tor de
+2 Capacitar os servidores escolhidos para o planejamento. metor Requissente / Sem
+
+| Licitações
+
+| Setor Requisitante / Setor de
+| Licitações
+
+us
+
+Designar membros com mais experiência em contratações.
+
+"RISCO 02
+
+Valores estimados ou preços] de refer
+
+ie para a contratação inferiores aos praticados no mercado.
+Probabilidade: | Baixa Média X Alta
+
+Baixa Média 0X Alta
+
+Dano
+
+
+
+GOVERNO MUNICIPAL DE
+
+NOVO ORIENTE
+
+DEPARTAMENTO
+DE LICITAÇÕES
+
+crepe
+
+Dificuldade na verificação da proposta mais vantajosa em detrimento aos preços efetivamente prati
+1. no mercado, trazendo o limite de contratação a valores ínfimos, ocasionando inclusive o frac.
+icitação, ou a contratação de produto/serviço com 1 qualidade abaixo do esperado.
+
+acdos
+o da
+
+Ação Preventiva | Responsável
+
+Realizar as pesquisas de preços em sistema eletrônico, buscando |
+das bases de preços de contratações de outros órgãos da
+1. Administração Pública, principalmente realizados por órgãos Setor de Cotação de Preços
+com a semelhança deste, sob os aspectos da regionalidade, prazo |
+máximo de! 06 (seis) meses, e idade populacional.
+
+|
+E = Ea
+
+Id | Ação de Contingência Responsável
+
+Realizar de forma complementar cotações de preços em |
+empresas especializadas no mercado, de modo a ratificar a
+compatibilidade de preços das cotações eletrônicas. Justificar a
+escolha das empresas requericas.
+
+Valores estimados ou preços | de referência para a contratação superiores a aos praticados no mercado.
+
+Setor de Cotação de Preços
+
+Probabilidade Baixa Média X Alta
+impacto: Baixa Média x Alta
+Dano
+
+Prejuízo: ao erário, tendo em vista 0 gasto com valores superiores a! aos s praticados n no mercado.
+
+Ação Preventiva Responsável
+
+Realizar as pesquisas de preços em sistema eletrônico, buscando |
+das bases de preços de contratações de outros órgãos da |
+
+1. Administração Pública, principalmente realizados por órgãos | Setor de Cotação de Preços
+com a semelhança deste, sob os aspectos da regionalidade, prazo |
+máximo o de 06 (seis) meses, e de: idade populacional.
+
+BERRO, Ea e ans DR
+
+ao | Ação de Contingência | Responsável
+
+Realizar de forma complementar cotações de preços em
+1 empresas especializadas no mercado, de modo a ratificar a
+. compatibilidade de preços das cotações eletrônicas. Justificar a |
+escolha das empresas re queridas.
+
+Setor de Cotações de Preços
+
+Conferir junto à vencedora, através de documentos hábeis como
+2 nota fiscal, os valores de mercado, juntamente com a composição | Agente de Contratação / Comi
+E de preços dos produtos, contendo todos os valores incidentes na | Contratação
+comercialização /prestação do objeto.
+
+É RISCO 04 ME
+
+ejamen to precário.
+
+- Probabilidade:
+
+ode
+
+x Baixa Média | Alta
+
+Baixa Média x Alta
+
+Dano
+
+
+*
+GOVERNO MUNICIPAL DE
+
+| NOVO ORIENTE
+
+DE LICITAÇO)
+CONTRATOS
+
+aee
+“E %
+
+Não atendimento ao p
+EN desconformidade com às necessi idades da unidade administrativa; impossibilidade ou atraso
+“Contratação.
+
+E a E a
+
+Ação Preventiva |
+
+“d
+
+Justificar a necessidade dos requisitos técnicos exigidos,
+alinhando-se as necessidades da contratação, principalmente
+quando implicarem, em redução da competitividade do processo
+de: seleção do fornecedor;
+
+Elaborar termo de referência com especificações vem detalhadas
+e consistentes previamente ao envio dos autos para elaboração da Ordenador de Despesas
+pesquisa mercado logica de preços; |
+
+Eca
+
+Avaliar se os requisitos exigidos são os, estritamente necessários |
+e justifica viés para o atendimento das expectativas da
+contratação proposta.
+
+| Não a Contingência Responsável
+
+Supressão dos critérios restritivos e elaboração “de novo
+planejamento e promover uma nova contratação;
+
+Aperfeiçoar a elaboração dos documentos de planejamento da
+contratação exigindo apenas os, requisitos estritamente |
+necessários e justificáveis para o atendimento das expectativas da |
+contratação proposta.
+
+Substituição de itens ou adequação destes, aos produtos |
+disponibilizados no mercado;
+
+Equipe de Planejamento / Ords
+de Despesas
+
+RISCO 05
+
+trição Ilegal à Competitividáte:
+
+Probabilidade: Baixa Média 0X Alta
+impacto: Baixa Média | X ita
+do Dano
+
+l, imitação da Competitividade, afástaridos a Administração de um mdos oi etivos sedã processo dec contr
+4 que é a seleção da proposta com o melhor resultado de contratação; Dano ao erário, pois com ob
+ilegais à a partici ação
+
+Respo nsável
+
+Ação, Plsengva
+
+Conhecer previamente o mer:
+de verificar existência ou não d
+
+lo fornecedor do objeto, comofim
+fornecedor exclusivo;
+
+Estabelecer requisitos de habilitação com especificações precisas
+e correlatas com o objeto,
+
+Adotar sempre que possível a padronização do objeto através do |
+1. catálogo eleito pelo órgão, assim como promover a padronização |
+das minutas, reforçando a prática de atos administrativos coma |
+necessária impessoalidade.
+
+Equipe de Planejamento / Ordenador
+
+do Despesas
+
+No caso de restrições legais necessárias, nos autos do processo, |
+apresentar justificativas expondo os motivos que demandaram
+tal situação, demonstrando ainda a existência da conveniência
+administrativa.
+
+
+
++
+
+E PART o t GOVERNO MUNICIPAL DE Fi
+etc: MS NOVO ORIENTE O)
+
+Ação de Contingência | es ponságel |
+
+Encaminhar à correção o ato administrativo impe rfeito, de iodo |
+
+que nele se assegure a presença da legalidade, impessoalidade,
+
+motivação, interesse público e publicidade. Agente de Contratação / Comi
+16
+
+Contratação.
+
+» de
+
+cimento das |
+
+Republicar as eventuais alterações pa
+partes:
+
+RISCO 06
+
+Seleção i isonômica e objetiva | da melhor proposta.
+Rappa
+
+| Probabilidade: Baixa x Média Alta
+O Impacto: Ea Média | X Alta
+Dano
+
+Macular a legal idade do julgamento do processo, desatendendo aos Princípios norteadores das lic ,
+ER assim como o desatendimento das normas estabelecidas no edital, tornando nulo o processo licitatório «
+toda | despesa | futura que deie decorr er.
+
+Responsável —
+
+Id | Ação Preventiva
+
+Garantir uma interpretação das normas d o de forma que |
+o objetivo da licitação esteja em ênfase, não mitindo que o |
+di edital seja afastado do julgamento e que aliado às normas do
+! al necessárias |
+
+Agente de Contratação / Coraissão de
+
+Contratação.
+
+Id | Ação de Contingência | “Responsável
+
+Após o curso da licitação, no momento da homologação,
+
+promover a revisão da fase de juigamento de modo a observar se | ordenddor deDespesas
+
+foram atendidos os critério e princípios, caso contrário, promover | . Epa
+a retificação dos atos administrativos eivados de ilegalidade.
+
+FASE DE ANÁLISE
+
+Planejamento da Contratação e Seleção do Fornecedor
+
+X | Gestão do Contrato
+
+* RISCO 01
+
+y não cumprimento ou descumpri pnento de cláusulas contratuais pela parte contratante,
+
+Baixa x Média Alta
+| Baixa x Média | Alta
+a nn , Ed EEE: SNS nie
+1. Desperdício de recursos públicos = x E
+
+pa Soiução de Continuidade.
+
+
+CONTRATOS
+
+DEPARTAMENTO + É H GOVERNO MUNICIPAL DE ei
+eee AMD: NOVO ORIENTE mo
+
+NA
+13
+Ser,
+Na
+Id | Ação Preventiva | “Responsável
+! Fiscalizar de forma efetiva o cumprimento das obrigações
+dl avençadas, inclusive na qualidade do objeto a ser, Fiscal Go Contrato
+entregue/prestado. |
+Manter durante toda execução contratual, uma comunicação |
+2. eficiente com a parte contratada, de forma que toda imprevisão Fiscal do Contrato
+seja devidamente c comunicado com a necessária antecipação.
+id | “Ação de Contingência E] Responsável
+Aplicação das sanções previstas de forma preventiva, de modo a
+1. coibir inexecuções e prejuízos ao erário na tomada dos Ordenador de Despesas
+serviços /produtos.
+2. Aplicação das sanções previstas de forma preventiva, de modo a Ordenador de Despesas
+
+coibir descontinuidade das atividades administrativas.
+
+RISCO 02
+
+Entrega de produto/serviço c com qualidade inferior à pretendida e constante do processo.
+
+x Média Alta
+x Média . po Alta
+mermo ERR SN SONS co =
+id Prejuízo ao erário, ; l
+PAR | Não atendimej to da riecessidade ública. EA
+a e O pa |] |]
+
+iscalizar de forma efetiva o cumprimento das obeigações |
+
+als avençadas, inclusive na qualidade do objeto a ser Fiscal co Contrato
+
+entregue /prestado.
+
+Buscar conhecer com detalhe os produtos/serviços então |
+
+Zi contratados, a fim de identificar eventuais divergências daqueles Fiscal do Contrato
+
+que deveriam ser entregues. |
+Ação de Contingência Responsável
+
+Aplicação dass] sanções previstas de forma prevent ra, de modo a |
+
+1. coibir inexecuções e prejuízos ao erário na tomada dos Ordenador de Despesas
+serviços /produtos.
+Não recebimento e notificação da contratada para que dentro de
+
+2. | prazo hábil faça a substituição do objeto visando cumprir com a Fiscal do Contrato
+
+| obrigação qualitativa.
+
+É lia o
+
+x Média | Alta
+Média CX Ana
+
+Dano
+
+1. rejuízo ao erário.
+
+
+
+x
+DEPARTAMENTO É t GOVERNO MUNICIPAL DE
+
+DE LICITAÇÕES E é E
+CONTRATOS & Ma
+*
+
+E = a e pain E ri = ii
+Id | Ação Preventiva Responsável
+Acompanhar de perto a execução do contrato, como devido rigor, Fiscal do Contrato
+anotando em diário, os prazos a serem cumpridos.
+Id ] Ação de Contingência | Responsável
+aa ii Eis. di já és dd red ce EE ERR a JE £ mtadai BSS
+il; Notificação para o atendimento dos prazos. Fiscal o Contrato
+| Persistindo, abertura do devido processo administrativo visando : SN |
+2. | as E a ur a Fiscal o Contrato |
+ja aplicação das penalidades previstas na Lei nº 14.133/21.
+= |
+
+Novo Oriente, 08 de janeiro de 2026.
+
+EQUIPE DE PLANEJAMENTO:
+
+PRESIDENTE
+
+
+===== Projeto básico [Projeto Básico] =====
+Eua: da
++ e
+EPA E j GOVERNO MUNICIPAL DE Sh ç
+ITADI ES E po
+“ese (aB! NOVO ORIENTE ER) E *
+Pura Ed
+ANEXO | - PROJETO BÁSICO
+AVISO DE DISPENSA ELETRÔNICA DE LICITAÇÃO Nº 01.001/2026
+PROCESSO ADMINISTRATIVO Nº 01.001/2026
+
+1. DO OBJETO
+
+1.1. CONTRATAÇÃO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVICO DE
+LICENÇA DE USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE PESQUISA DE Fi
+PARA LEVANTAMENTO DE VALOR ESTIMADO PARA CONTRATAÇÕES PÚBLICAS
+ELABORAÇÃO DE ESTUDOS TÉCNICOS PRELIMINARES - ETP PARA ATENDER AS
+NECESSIDADES DA SECRETARIA DE ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE
+NOVO ORIENTE, ESTADO DO CEARÁ.
+
+1.2. A contratação será divida em Lote(s), conforme tabela constante abzixo:
+
+LOTE UNICO
+
+ITEM DESCRIÇÃO QTD END
+| LICENÇA DE USO DE PLATAFORMA WEE PARA REALIZAÇÃO DE PESQUISA DE PREÇOS
+1 | PARA LEVANTAMENTO PRÉVIO ESTIMADO DOS VALORES DAS CONTRATAÇÕES 12.0 Serviço
+
+PÚBLICAS, NOS TERMOS DO ART 23 DA LEI Nº14.133 DE 1º DE ABRIL DE 2021.
+
+Especificação: LICENÇA DE USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE PESQUISA DE PREÇOS PARA LEVANTAMEN
+ESTIMADO DOS VALORES DAS CONTRATAÇÕES PÚBLICAS, NOS TERMOS DO ART 23 DA LEI Nº14.133 DE 2.º DE ABRIL DE
+| PLATAFOMRA WEB PARA ELABORAÇÃO TÉCNICOS PRELIMINARES COM UTILIZAÇÃO DE
+INTELIGÊNCIA ARTIFICIAL, CONTEMPLANDO OS ELEMENTOS ABAIXO RELACIONADOS,
+ESTABELECIDOS NO 1º DO ART. 18 DA LEI FEDERAL Nº14.133 DE 1º DE ABRIL DE
+2021.
+
+Especificação: PLATAFOMRA WEB PARA ELABORAÇÃO TÉCNICOS PRELIMINARES COM UTILIZAÇÃO DE INTELIGÊNCIA ARTIFICIAL
+CONTEMPLANDO OS ELEMENTOS ABAIXO RELACIONADOS, ESTABELECIDOS NO 1º DO ART. 18 DA LEI FEDERAL Nº14,13' 1º DE
+ABRIL DE 2022.
+
+z
+
+12.0 Serviço
+
+2, DA PESQUISA DE PREÇO
+
+2.1. O Setor de Compras realizou ampla pesquisa de mercado levando-sa em
+consideração todos os detalhes que envolvem o objeto a ser adquirido, e anexa-se
+ao processo os valoras apurados compilados em relatório, que visa subsidiar o
+Valcr de Referência no montante de R$ R$ 19.080,00 (dezenove mil 2 citenta
+reais), que norteará as decisões do Agente de Contratação designado para a
+realização da Dispensa Eletrônica de Licitação, quanto à aceitabilidade das
+propostas.
+
+3. JUSTIFICATIVA DA CONTRATAÇÃO
+
+3.1. A Secretaria Municipal de Administração e Finanças do Município de Novo
+Oriente, Estado do Ceará, apresenta a presente justificativa para = contratação de
+pessoa jurídica para prestação de serviço de licença de uso de plataforma web,
+destinada à realização de pesquisas de preços para levantamento de vaores
+estimados em contratações públicas, bem como para a elaboração de Estudos
+Técnicos Preliminares (ETP), em atendimento às necessidades administrativas e
+lagais do Município.A utilização de plataforma eletrônica especializada torna-se
+imprescindível diante das exigências trazidas peia Lei Federal nº 14.133/2021 (Nova
+Lei de Licitações e Contratos Administrativos), que estabelece a obrigatorisdade de
+planejamento prévio das contratações públicas, com a elaboração de estucos
+técnicos fundamentados, pesquisas ce mercado adequadas e definição precisa dos
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 Ggmail.com
+
+
+b
+
+valores estimados, assegurando a legalidade, transparência e economicidace dos
+processos licitatórios.A contratação do serviço justifica-se pela necessidade
+de:Aprimorar a qualidade e a confiabilidade das pesquisas de preços, por meio de
+base de dados atualizada, ampla e compatível com a realidade do mercado;Gerart'r
+maior segurança jurídica na definição do valor estimado das contratações,
+reduzindo riscos de sobrepreço, superfaturamento ou impugnações em
+procedimentos licitatórios;Atender às exigências dos órgãos de controle,
+especialmente do Tribunal de Contas de Estado do Ceará - TCEJCE, quanto à
+formalização e fundamentação das contratações;Otimizar o tempo e os recursos
+humanos da Administração, automatizando procedimentos e padronizando
+documentos técnicos;Facilitar a elaboração, organização e armazenamento cos
+Estudos Técnicos Preliminares (ETP), garantindo rastreabilidade e transparência das
+informações.Ressalta-se que a Administração Municipal não dispõe de sistema
+próprio que reúna, de forma integrada, ferramentas específicas para pesquisa de
+preços, análise de mercado e elaboração de ETP, o que torna necessária a
+contratação de solução tecnológica especializada, capaz de atender às demandas
+de todas as secretarias e setores envolvidos nas contratações públicas.Dessa
+forma, a contratação da licença de uso da plataforma web é medida necessária,
+estratégica e alinhada aos princípios da eficiência, economicidade, planejamento e
+transparência, contribuindo diretamente para o fortalecimento da governança
+pública e para a melhoria de gestão dos recursos públicos do Município de Novo
+Oriente.
+
+4. JUSTIFICATIVA DE CONTRATAÇÃO POR DISPENSA DE LICITAÇÃO
+
+4.1. O valor apresentado na pesquisa de mercado enquadra-se no disposto
+no Art. 75, inciso Il, da Lei nº. 14.133/2021, referindo-se à dispensa de licitação para
+contratação do objeto cemandado neste termo, com pequena ralavência
+econômica, diante da onsrosidade de uma licitação. O Art. 75, inciso Il, da Lei nº.
+14.133, de 1 de abril de 2021, dispõe que é DISPENSÁVEL a licitação O art. 75,
+inciso Il, da Lei nº 14.133/2021 permite a contratação direta, por dispensa de
+licitação, para outros serviços e compras cujo valor seja inferior ao limite
+estabelecido em regulamento. Com a publicação do Decreto nº 12.807, de 239 de
+dezembro de 2025, os valores da Nova Lei de Licitações foram atualizados,
+passando o limite do art. 75, inciso il, a ser de R$ 65.492,11, (sessenta e cinco mil,
+quatrocentos e noventa e dois reais e onze centavos).
+
+4.2. As aquisições e contratações públicas seguem, em regra, o princípio do
+dever de licitar, previsto no artigo 37, inciso XXI da Constituição. Porém, o comando
+constitucional já enuncia que a lei poderá estabelecer exceções à regra geraí, corn
+a expressão "ressalvados os casos especificados na legislação”.
+
+O fundamento principa! que reza por esta iniciativa é o artigo 37 inciso XXI da
+Constituição Federal de 1988, no qua! determina que as obras, os serviços, compras
+e aliegnações devem ocorrer por meio de licitações.
+
+A licitação foi o meio trazido para a Administração Pública, via aprovação e
+sanção de lei na esfera federal, para tornar isonômica a participação de
+interessados em procedimentos que visam suprir as necessidades dos érgãos
+públicos acerca dos serviços disponibilizados por pessoas físicas e/ou pesscas
+jurídicas nos campos mercadológicos distritais, municipais, estaduais e nacionais, e
+ainda procurar conseguir a proposta mais vantajosa às contratações.
+
+Para melhor entendimento, vejamos o que dispõe o inciso XXI do Artigo 37 da
+CF/1988:
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 Ggmail.com
+
+erasTaMeNTO 3 GOVERNO MUNICIZAL DE qn E
+imo BD NOVO ORIENTE Ota
+NT E
+
+
+d s/6%
+
+mento É % GOVERNO MUNICIPAL DE nn Leg
+88 (NOVO ORIENTE OE
+MEM ao
+(...)
+XXI - ressalvados os casos especificados
+
+legislação, as obras, serviços, compras e alienaçõ
+serão contratados mediante processo de lic:
+pública que assegure igualdade de condições a
+os concorrentes, com cláusulas cue estabel
+obrigações de pagamento, mantidas as cond
+efetivas da proposta, nos termos da lei, c qual
+somente permitirá as exigências de qualificação
+técnica e econômica indispensáveis à garantia do
+cumprimento das obrigações.
+
+Portanto, a lei poderá criar hipóteses em que a contratação será feirz de
+forma direta. O novo regulamento geral das licitações, a Lei nº 14.133 de de
+abril de 2021, a exemplo da Lei nº 8.666/93, também prevê os casos em gue se
+admite a contratação direta, podendo a licitação ser dispensável ou inexigível.
+
+A nova Lei de Licitações, sancionada no cia 01 de Abril de 2021, trouxe
+inovações diversas, inclusive adeguou os limites de dispensa de licitação em seu
+Art. 75, inciso Il, que assim preconizou:
+
+Da Dispensa de Licitação - Art. 75, inciso Il
+
+O art. 75, inciso Ii, da Lei nº 14.133/2021 permite a
+contratação direta, por dispensa de licitação, para
+outros serviços e compras cujo valor seja inferior ao
+limite estabelecido em regulamento. Ccm a
+publicação do Decreto nº 12.807, de 29 de dezembro
+de 2025, os valores da Nova Lei de Licitações foram
+atualizados, passando o limite do art. 75, incisu |l, a
+ser de R$ 65.492,11, (sessenta e cincc mil,
+quatrocentos e noventa e dois reais e onze cantavos).
+
+5. ENTREGA E CRITÉRIOS DE ACEITAÇÃO DO OBJETO.
+5.1. Prazo e execução:
+5.1.1. O prazo de execução dos serviços é de 12 meses, contados do
+recebimento da Nota de Empenho, Contrato ou Instrumento equivalente.
+5.1.2. Cumprida a obrigação, o objeto da licitação será recebico:
+5.1.2.1. Mediante termo, os serviços serão recebidos
+PROVISORIAMENTE, pelo(s) servidor(es) responsável(eis) designado pelo(a)
+Secretaria de Administração e Finanças para acompanhamento e fiscalização,
+mediante termo circunstanciado, assinado pelas partes em até 10 (dezs) dias úteis
+da prestação do serviço.
+5.1.2.2. DEFINITIVAMENTE, mediante termo, em até 15 (QUINZE)
+dias úteis da emissão do Termo de Recebimento Provisório, peio(s) servicortes)
+responsável(eis) designado(s) pelo(a) Secretaria de Administração e Finanças,
+meciante termo circunstanciado, assinado pelas partes, após o decurso do prazo de
+observação ou vistoria que comprove a adequação do objeto aos tarmos
+contratuais.
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: omno.2022 EG gmail.com
+
+
+GOVERNO MUNICIPAL DE
+
+BEN: NOVO ORIENTE
+
+5.1.2.2.1. O prazo para recebimento definitivo poda in
+estendido de forma a garantir maior possibilidade ao contratante de verificação da
+adequação do serviço contratado.
+
+5.1.2.2.2. O referido prazo pode ficar suspenso, ou
+mesmo ser prorrogado, em aventual discordância das condições de pra
+validação, de modo que a CONTRATADA faça os ajustes necessários de correção
+apresente as justificativas pertinentes a avaliação realizada.
+
+5.1.3. A Administração rejeitará, no todo ou em parte, o(s) serviço(s)
+executado(s) em desacordo com os termos co Projeto Básico.
+
+5.1.4, Se no ato da entrega do(s) serviços a nota fiscal/fatura não for aceita
+pela Administração, devido a irregularidades em seu preenchimento, será procedida
+a sua devolução para as necessárias correções. Somente após a reapresenta do
+documento, devidamente corrigido, e observados outros procedimentos, se
+necessários, procederé a Acministração ao recebimento provisório co(s) serviço(s).
+
+6. DAS OBRIGAÇÕES DA CONTRATANTE
+
+6.1. São obrigações da Contratante:
+
+6.1.1. Nomear Gestor e Fiscais do Contrato para acompantzr e
+fiscalizar sua execução;
+
+6.1.2. Encaminhar formalmente as demandas de serviços, ce acordo
+com os critérios estabelecidos neste Projeto Bésico;
+
+6.1.3. Receber o objeto prestado pela CONTRATADA que este'z em
+conformidade com a proposta aceita, conforme inspeções realizadas;
+
+6.1.4. Supervisionar a execução do objeto do Contrato, exigindo
+presteza na execução e correção das falhas eventualmente detectadas;
+
+6.1.5. Aplicar à CONTRATADA as sanções  administ
+regulamentares e contratuais cabíveis;
+
+6.1.6. Liguicar oc empenho e efetuar o pagamento à CONTRATADA,
+dentro dos prazos preestabelecidos em Contrato;
+
+6.1.7. Comunicar à CONTRATADA todas e quaisquer ocorrências
+relacionadas com a prestação dos serviços;
+
+6.1.8. Prestar as informações e os esclarecimentos pertinentes que
+venham a ser solicitados pelo representante da CONTRATADA;
+
+6.1.9. Disponibilizar para a equipe técnica da CONTRATADA os recursos
+necessários para cumprimento do cbjeto do Contrato;
+
+6.1.10. Assistir a equipe técnica da CONTRATADA na indicação cos
+locais de execução dos serviços, como forma de prevenir a ocorrência de danos de
+qualquer natureza;
+
+6.1.11. Registrar as ocorrências que estejam em desacordo com as
+condições estabelecidas nesta Projeto Básico, solicitando a CONTRATADA 3 pronta
+regularização;
+
+6.1.12. Permitir acesso dos empregados da CONTRATADA às suas
+dependências para a execução dos serviços;
+
+6.1.13. Proceder com a avaliação dos serviços e ateste das respectivas
+faturas decorrentes.
+
+6.2. A Administração não responderá por quaisquer compromissos assumidos
+pela Contratada com terceiros, ainda que vinculados à execução do presente
+Projeto Básico, bem como por qualquer dano causado a terceiros em decorrência de
+ato da Contratada, de seus empregados, prepostos ou subordinados.
+
+ives
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 grnail.com
+
+
+GOVERNO MUNICIZAL DE
+
+* NOVO ORIENTE
+
+da OBRIGAÇÕES DA CONTRATADA
+
+7.1. A Contratada deve cumprir todas as obrigações constantes no Frosjto
+Básico e sua proposta, assumindo como exclusivamente seus os riscos « as
+despesas decorrantes da bca e perfeita execução do objeto e, ainda:
+
+7.1.1. Indicar formalmente preposto apto a representá-la junto à
+CONTRATANTE, que deverá responder pela fiel execução do contrato;
+
+7.1.2. Atender prontamente quaisquer orientações e exigências do
+fiscal do contrato, inerentes à execução do objeto contratual;
+
+7.1.3. Sujeitar-se à mais ampla e irrestrita fiscalização por parte da
+CONTRATANTE, prestando todos os esclarecimentos solicitados e atendando
+prontamente às reclamações formuladas;
+
+7.1.4. Tomar todas as provicências necessárias à fiel execução dos
+serviços objeto do Contrato;
+
+7.1.5. Reparar quaisquer daros diretamente causados à CONTRATANTE
+ou a terceiros por culpa ou dolo de seus representantes legais, prepostos
+empregados, em decorrência da relação contratual, não excluindo ou redu
+responsabilidade da fiscalização ou o acompanhamento da execução dos serviços
+pela CONTRATANTE;
+
+7.1.6. Propiciar todos os meios e facilidades necessárias à fiscalização
+dos serviços peia CONTRATANTE, cujo representante terá poderes para s ro
+fornecimento, total ou parciaiments, em qualquer tempo, sempre que corsidarar a
+mecida necessária;
+
+7.1.7. Manter durante toda a vigência do contrato, em compatibiiidade
+com as obrigações assumidas, todas as condições de habilitação e qualificação
+exigidas no aviso de dispensa eletrônica de licitação;
+
+7.1.8. Providenciar que seus contratados portem documento de
+identificação quando da execução do objeto à CONTRATANTE;
+
+7.1.9. Promover a execução dos serviços dentro dos parâmetros e
+rotinas estabelecidas, em observância às normas legais e regulamentares
+aplicáveis e às recomendações aceitas pela boa técnica;
+
+7.1.10. Ceder os direitos de propriedade intelectual e direitos autorais
+sobre os diversos artefatos e produtos produzidos ao longo do contrato, incivindo
+relatórios e documentação técnica à Administração;
+
+7.111. Prestar todas as informações e esclarecimentos solicitados vela
+CONTRATANTE, julgados necessários à Soa gestão do contrato;
+
+7.1.12. Cumprir com os prazes, disposições e especificações
+estabelecidas neste Projeto Básico;
+
+7.1.13. Repassar aos fiscais do Contrato, em tempo hábil, quaisquer
+justificativas de situações específicas que envolvam impedimento do cumprimento
+dos termos do Contrato, por razões alheias ao controle da CONTRATADA;
+
+7.1.14. Comunicar a contratante quaisquer ocorrências que impsçam,
+rnesmo que temporariamente, a execução dos serviços;
+
+7.1.15. Manter identificados todos os materiais e equisamentos ce sua
+propriedade, de forma a não serem confundidos com similares de propriadacs da
+CONTRATANTE;
+
+7.1.16. Apresentar a CONTRATANTE, sempre que exigido peia equipe
+de fiscalização do contrato, relatórios e outros documentos inerentes à execução
+dos serviços
+
+7.1.17. Manter sigilo de todos os dados ou informações da
+CONTRATANTE obtidas em função da execução dos serviços;
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: omno.2022 Ggrnail.com
+
+
+FAMENTO E E GOVERNO MUNICIZAL DE o Sim
+see (BE NOVO ORIENTE 90 Ra.
+
+7.1.18. Submeter seus empregados, durante o tempo de permanência
+nas dependências da CONTRATANTE, aos regulamentos de segurança e disciplina
+por este instituído, mantendo-os devidamente identificados;
+
+7.1.19. Orientar-se pelo sigilo do teor de todos os documentos
+produzidos e abster-se de transferir responsabilidade a outrem;
+
+7.1.20. Assumir a responsabilidade por todos os encargos
+previdenciários e obrigações sociais previstos na legislação social e trabalhista
+vigor, obrigando-se a saldá-los na época própria, uma vez que seus empregados
+não manterão nenhum vínculo empregatício com a CONTRATANTE;
+
+7.1.21. Assumir a responsabilidade por todas as providênci:
+obrigações estabelecidas na legislação específica de acidentes de trabalho, q
+em ocorrência da espécie, forem vítimas os seus empregados quando da execução
+do objeto ou em conexão com ele, ainda que acontecido nas dependências da
+CONTRATANTE, inclusive por danos causados a terceiros;
+
+7.1.22. Abster-se de rernanejar ou desativar equipamentos ou recursos
+sem prévia autorização da CONTRATANTE;
+
+7.1.23. Fornecer à sua equipe técnica todos os materiais necessérios
+para a prestação dos serviços;
+
+7.1.24. Responder por quaisquer acidentes de que possam sofrer os
+seus empregados, quando em serviço nas dependências da CONTRATANTE;
+
+7.1.25. Adotar práticas de sustentabilidade ambiental na execução dos
+serviços, quando couber, nos termos das legislações em vigor;
+
+7.1,26. Abster-se de veicular publicidade acerca do contrato, salvo
+rmeciante prévia autorização da CONTRATANTE.
+
+8. DA SUBCONTRATAÇÃO
+8.1. Não será admitida a subcontratação do objeto licitatório.
+
+9. ALTERAÇÃO SUBJETIVA
+
+9.1. É admissível a fusão, cisão ou incorporação da contratada com/em outra
+pessoa jurídica, desde que sejarn observados pela nova pessoa jurídica todos os
+requisitos de habilitação exigidos na licitação original; sejam mantidas as demais
+cláusulas e condições do contrato; não haja prejuízo à execução dc objeto pactuado
+e haja a anuência expressa da Administração à continuidade do contrato.
+
+10. CONTROLE DA EXECUÇÃO
+
+10.1. Nos termos do art. 117 Lei nº 14.133, de 2021, será cesignado
+representante vara acompanhar e fiscalizar a execução do(s) serviço(s)
+contratado(s), anotando em registro próprio todas as ocorrências relacionadas corn
+a execução e determinando o que for necessário à regularização de falhas ou
+defeitos observados.
+
+10.2. A fiscalização de que trata este item não exclui nem reduz a
+responsabilidade da Contratada, inclusive perante terceiros, por quaicuer
+irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitérios,
+e, na ocorrência desta, não implica em co-responsabilidade da Administração ou de
+seus agentes e prepostos, de conformidade com o 5 2º do art. 140 ca Lei nº 14.133,
+de 2021.
+
+10.4. O representante de Administração anotará em registro próprio todas as
+ocorrências relacionadas com a execução do contrato, indicando dia, mês e ano,
+bem como o nome dos funcionários eventualmente envolvidos, determinando o que
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.932.010/0001-19. E-mail: pmno.2022 Ggrnail.com
+
+
+e
+4 GOVERNO MUNICIPAL DE
+
+>
+MENTO j z
+” Sae $
+TOS & Fã
+É, ds
+
+for necessário à regularização das falhas ou defeitos observados e encaminhando
+os apontamentos à autoridade competente para as providências cabíveis.
+
+11. DO PAGAMENTO
+
+11.1. O pagamento dos serviços será efetuado em moeda ccrrente nacional,
+por meio de emissão de Ordem Bancária, para crédito em conta correrta da
+CONTRATADA em até 30 (trinta) dias após apresentação da(s) Nota(s) Fiscallis)
+atestada(s) pela Administração, na forma e prazo estabelecido neste Projeto Bésico.
+
+11.2. O pagamento somente será autorizado depois de efetuado o “atest
+pelo servidor competente, condicionado este ato à verificação da conformidace da
+Nota Fiscal/Fatura apresentada em relação aos serviços efetivamente prestados.
+
+11.3. Havendo erro na apresentação da Nota Fiscal ou dos documentos
+pertinentes à contratação, ou, ainda, circunstância que impeça a liquidação da
+despesa, como, por exemplo, obrigação financeira pendente, decorrente de
+penalidade imposta ou inadimplência, o pagamento ficará sobrestado até que a
+Contratada providencie as medidas saneadoras. Nesta hipótese, o prazo para
+pagamento iniciar-se-á após a comprovação da regularização da situação, não
+acarretando qualquer ônus para a Contratante.
+
+11.4. Será considerada data do pagamento o dia em que constar como
+emitida a ordem bancária para pagamento.
+
+11.5. Antes de cada pagamento à contratada, será realizada consuitz ao
+Cadastro de Fornecedores para verificar a manutenção das condições de habilitação
+exigidas no aviso de dispensa eletrônica de licitação.
+
+11.6. Constatando-se, a situação de irregularidade da contratada, será
+providenciada sua advertência, por escrito, para que, no prazo de 5 (cinco) dias,
+regularize sua situação ou, no mesmo prazo, apresente sua defesa. O prazo poderá
+ser prorrogado uma vez, por igual período, a critério da contratante.
+
+11.7. Não havendo regularização ou sendo a defess considerada
+improcedente, a contratante deverá comunicar aos órgãos responsáveis pela
+fiscalização da regularidade fiscal quanto à inadimplência da contratada, bem como
+quanto à existência de pagamento a ser efetuado, para que sejam acionados os
+meios pertinentes e necessários para garantir o recebimento de seus créditos.
+
+11.8. Persistindo a irregularicade, a contratante deverá adotar as mecicas
+necessárias à rescisão contratual nos autos do processo administrativo
+correspondente, assegurada à contratada a ampla defesa.
+
+11.9. Havendo a efetiva execução dc objeto, os pagamentos serão realizados
+normalmente, até que se decida pela rescisão do contrato, caso a contratada não
+reguiarize sua situação junto ao Cadastro de Fornecedores.
+
+11.10. A Contratada regularmente optante pelo Simples Nacional, nos termos
+da Lei Complementar nº 123, de 2006, não sofrerá a retenção tributária quanto aos
+impostos e contribuições abrangidos por aquele regime. No entanto, o pagamento
+ficará condicionado à apresentação de comprovação, por meio de documento
+oficiai, de que faz jus ac tratamento tributário favorecido previsto na referida Lei
+Complementar.
+
+11.11. Nos casos de eventuais atrasos de pagamento, desce que a
+Contratada não tenha concorrido, de alguma forma, para tanto, fica convencionado
+que a taxa de compensação financeira devida pela Contratante, antre a data do
+vencimento e o efetivo adimplemento da parcela, é calculada mediante a aplicação
+da seguinte fórmula: EM = |x N x VP, sendo:
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmna.2022 Ggmail.com
+
+
+ESE a
+od A
+
+a o
+
+fZ g
+ke E led
+y
+
+Ê % GOVERNO MUNICIPAL DE Am E
+- ABB NOVO ORIENTE 4 O São
+
+EM = Encargos moratórios;
+N = Número de dias entre a data prevista para o pagamento e a co efetivo
+pagamento;
+VP = Valor da parcela a ser paga.
+| = Índice de compensação financeira = 0,00016438, assim apurado:
+[=(TX) (6/100) != 0,00016438
+365 TX = Percentual da taxa anual = 6%
+
+12. DAS SANÇÕES ADMINISTRATIVAS
+
+12.1. Comete infração administrativa nos termos do art. 155 ca Lei nº
+14.133, de 2021, a Contratada que:
+
+12.1.1. der causa à inexecução parcial do contrato;
+
+12.1.2. der causa à inexecução parcial do contrato que cause grave
+danc à Administração, ao funcionamento dos serviços públicos ou ao interesse
+coletivo;
+
+12.1.3. der causa à inexecução total do contrato;
+
+12.1.4. deixar de entregar a documentação exigida para o certame
+
+12.1.5. não manter a proposta, salvo em decorrência de fato
+superveniente devidamente justificado;
+
+12.1.6. não celebrar o contrato ou não entregar a documentação
+exigida para a contratação, cuando convocado dentro do prazo de validade ce sua
+proposta;
+
+12.1.7. ensejar o retardamento da execução ou da entrega do objeto
+da cispensa eletrônica de licitação sem motivo justificado;
+
+12.1.8. apresentar declaração ou documentação falsa exigica para o
+certame ou prestar declaração falsa durante a dispensa eletrônica de licitação ou a
+execução do contrato;
+
+12.1.9. fraudar a dispersa eletrônica de licitação ou praticar ato
+fraudulento na execução do cantrato;
+
+12.1.10. comportar-se de modo inidôneo ou cometer fraude de
+qualquer natureza;
+
+12.1.11. praticar atos ilícitos com vistas a frustrar os objetivos da
+dispensa eletrônica de licitação;
+
+12.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, ce 1º
+de agosto de 2013.
+
+12.2. A Contratada que cometer qualquer das infrações discriminadas no
+subitem acima ficará sujeita, sem prejuízo da responsabilidade civil e criminal, às
+seguintes sanções:
+
+12.2.1. advertência por faltas leves, assim entendidas aquelas que não
+acarretem prejuízos significativos para a Contratante;
+
+12.2.2. Multa de 0,33% (trinta e três centésimos por cento) por dia de
+atraso, na execução dos serviços, calculado sobre o valor correspondente à parte
+inadimplente, até o limite de 9,9% (nove vírgula nove por cento), que corresponde
+até 30 (trinta) dias de atraso;
+
+12.2.3. Muita ce 0,66% (sessenta e seis centésimos por cento) por dia
+de atraso, na execução dos serviços, calculado, desde o primeiro dia de atraso,
+sobre o valor correspondente à parte inadimplente, em caráter excepcional, e a
+critério do órgão contratante, quando o atraso ultrapassar 30 (trinta) dias;
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prnno.2022 Ggrnail.com
+
+
+“CONTRATOS
+
+H GOVERNO MUNICIPAL DE
+$
+
+12.2.4. Multa ce 5% (cinco por cento) sobre o valor tota! do
+contrato/nota de empenho, por descumprimento do prazo de entrega, sem prejuízo
+de demais sanções;
+
+12.2.5. Multa de 15% (quinze por cento) em caso ce recusa
+injustificada do adjudicatário em assinar o contrato ou retirar o instrumento
+equivalente e/ou entrega da garantia contratual, dentro do prazo estabelecido pela
+administração, recusa parcial ou total na entrega do material, recusa na concisão
+do serviço, ou rescisão do contrato/nota de empenho, calculado sobre a varte
+inadimplente; e
+
+12.2.6. 20% (vinte por cento) sobre o valor do contratu/nota de
+empenho, pela inexecução total do contrato.
+
+12.3. Também ficam sujeitas às penalidades do art. 156, ll e IV da isi nº
+214.133, de 2021, as empresas e os profissionais que:
+
+12.3.1. tenham sofrido condenação definitiva por praticar, por meio
+dolosos, fraude fiscal no recolhimento de quaisquer tributos;
+
+12.3.2. tenham praticado atos ilícitos visando a frustrar os objetivos da
+
+licitação;
+12.3.3. demonstrem não possuir idoneidade para contratar com a
+Administração em virtude de atos ilícitos praticados.
+
+12.4. A aplicação de qualquer das penalidades previstas realizar-se-éí em
+processo administrativo que assegurará o contraditório e a ampla defesa à
+Contratada, observando-se o procedimento previsto na Lei nº 14.133, de 2021, e
+subsidiariamente a Lei nº 9.784, de 1999.
+
+12.5. A autoridade competente, na aplicação das sanções, levará em
+consideração a gravidade da conduta co infrator, o caráter educativo da pane, bern
+como oc dano causado à Administração, observado o princípio da proporcionalicade.
+
+12.6. As penalidades serão obrigatoriamente registradas no Cadastro de
+Forencedores.
+
+13. CRITÉRIOS DE SUSTENTABILIDADE AMBIENTAL
+
+13.1. A empresa CONTRATADA deverá garantir, no que couber, o descart
+correto e seguro de todos 0s insumos/itens que forem removidos em manutenções
+adotando práticas de sustentabilidade ambiental na execução do objeto.
+
+13.2. A CONTRATADA deveré contribuir para a promoção do desenvolvimento
+nacional sustentável no cumprimento de diretrizes e critérios de sustentabilidade
+ambiental de acordo com o art. 225 da Constituição Federal de 1986 .
+
+13.3. A empresa contratada deverá adotar medidas a orientar seus
+empregados para adotarem condutas e técnicas para redução de consumo de
+energia elétrica, de consumo de água e redução de produção de resíduos sóiidos,
+observadas e respeitadas as normas ambientais vigentes,
+
+13.4. É dever da contratada, observar entre outras: o menor impacto sobre
+recursos naturais como flora, fauna, ar, solo e água; preferência para materiais,
+tecnologias e matérias-primas de origem local; maior eficiência na utiliza
+recursos naturais como égua e energia; raior geração de empregos,
+prefarencialmente com mão ce obra local; uso de inovações que reduzam a pressão
+sobre recursos naturais; e origem ambientalmente regular dos recursos naturais
+utilizados nos serviços.
+
+24. DOTAÇÃO ORÇAMENTÁRIA
+
+Departamento de Licitações e Coniratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 Ggrnail.com
+
+* NOVO ORIENTE Moe Mp
+
+
+% Ee
+* * GOVERNO MUNICIPAL DE q
+ma: » (8%
+WB NOVO ORIENTE 0 es
+14.1. As despesas correrão a corta de dotações específica do orçame
+do(a) Secretaria de Administração = Finanças, na classificação econ
+0101.04.122.0100.2.001 - Gerenciamento Administrativo e Estrategi co da
+Secretaria de Administracao e Fina, no(s) elemento(s) de despesa(s): 339032999 -
+
+Outros Serviços de Terceiros - Pessoa Jurídica, R$ 19.080,00 (dezenove mi: e citenta
+reais);.
+
+Novo Oriente/CE, --
+
+Dágela Vieira Araújo Galvão
+RESPONSÁVEL PELA ELABORAÇÃO DO TERMO DE REFERÊNCIA
+
+APROVO o Projeto Básico eiaborado, por entender que ele cumpre todos os
+requisitos necessários para esta contratação.
+
+bágeia Vieira Araújo Galvão
+ORDENADOR(A) DE DESPESAS
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 Ggrmail.com
+
+
+
+GENPAL Ep
+fo s
+Ê s
+
+Jos
+GOVERNO MUNICIPAL DE
+
+|* NOVO ORIENTE TER 4
+
+7
+
+ED RIO
+
+%
+
+y
+MENTO
+Ê E db
+
+conTRATOS À
+
+ANEXO H - MINUTA DE CONTRATO
+Contratação Direta Nº 01.001/2026
+PROCESSO ADMINISTRATIVO Nº 01.001/2026
+
+TERMO DE CONTRATO QUE FAZEM ENTRE S! O(A)
+SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS
+E iemoeames amena Crua ra és ini
+
+O(A) SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS, com sede no(a) --, inscrito(a)
+no CNPJ/MF sob o --, neste ato representado(a) pelo(a) Sr(a) Dágela Vieira Araújo
+Galvão, doravante denominada CONTRATANTE, e
+Co) (| RENO E inscrito(a) no
+
+CPF/CNP) pç ra e Ei oe a ER Ee sediado(a)
+no(a) ansnsmannenêreniranças , doravante designada CONTRATADA, neste ato
+representada pelo(a) Sr inscrito no CPF
+RR onça , tendo em vista o que consta no Processo nº
+
+01.001/2026 e em observância às disposições da Lei nº 14.133 ce 1 de abr
+2021, resolvem celebrar o presente Termo de Contrato, decorrente da Contrataç
+Direta nº 01.001/2026, mediante as cláusulas e condições a seguir enunciadas.
+
+1. CLÁUSULA PRIMEIRA - OEJETO
+
+1.1. O objeto do presente Termo de Contrato é CONTRATAÇÃO DE PESSOA
+JURÍDICA PARA PRESTAÇÃO DE SERVIÇO DE LICENÇA DE USO DE PLATAFORMA WEB
+PARA REALIZAÇÃO DE PESQUISA DE PREÇO PARA LEVANTAMENTO DE VALOR
+ESTIMADO PARA CONTRATAÇÕES PÚBLICAS E ELABORAÇÃO DE ESTUDOS TÉCNICOS
+PRELIMINARES - ETP PARA ATENDER AS NECESSIDADES DA SECRETARIA DE
+ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE NOVO ORIENTE, ESTADO DO CEARÁ.,
+conforme especificações e cuantitativos estabelecidos no Termo de Referência,
+anexo do Edital.
+
+1.2. Este Termo de Contrato vincula-se ao Aviso de Contratação Direta,
+identificado no preâmbulo e à proposta vencedora, independentemente de
+transcrição.
+
+1.3. Discriminação do objeto:
+
+TTEM DESCRIÇÃO QTD UND V. UNIT v. TOTAL
+LICENÇA DE USO DE PLATAFORMA WEB
+PARA REALIZAÇÃO DE PESQUISA DE
+PREÇOS PARA LEVANTAMENTO PRÉVIO
+1 ESTIMADO DOS VALORES DAS 12.0 Serviço
+CONTRATAÇÕES PÚBLICAS, NOS TERMOS
+DO ART 23 DA LEI Nº14.133 DE 1º DE
+ABRILDE 2021.
+LICENÇA DE USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE PESQUISA DE PREÇOS PARA LEVANTAMENTO 2RÉV:O ESTIMADO
+DOS] VALORES DAS CONTRATAÇÕES PÚBLICAS, NOS TERMOS DO ART 23 DA LEI Nº14,133 DE 1º DE ABRIL DE 2021.
+PLATAFOMRA WEB PARA ELABORAÇÃO
+TÉCNICOS PRELIMINARES com
+UTILIZAÇÃO DE INTELIGÊNCIA ARTIFICIAL,
+2 CONTEMPLANDO OS ELEMENTOS ABAIXO 12.0 Serviço
+RELACIONADOS, ESTABELECIDOS NO 1º
+DO ART. 18 DA LEI FEDERAL Nº14.133 DE
+1º DE ABRIL DE 2021.
+
+PLATAFOMRA WEB PARA ELA3ORAÇÃO TÉCNICOS PRELIMINARES COM UTILIZAÇÃO DE INTELIGÊNCIA ARTISICIAL,
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNP): 07.982.010/0001-19. E-mail: prmno.2022 Egrnail.com
+
+
+
+*
+DEPARTAMENTO GOVERNO MUNICIPAL DE
+
+.
+“ace BBB! NOVO ORIENT
+CONTRATOS A, 3
+
+CONTEMPLANDO OS ELEMENTOS ABAIXO RELACIONADOS, ESTABELECIDOS NO 1º DO ART. 18 DA LEI FEDERAL Nº14.13 DE 1
+DE ABRIL DE 2021.
+
+2. CLÁUSULA SEGUNDA - VIGÊNCIA
+
+2.1. O prazo de vigência deste Termo de Contrato é aquele fixado no Termo
+de Referência, com início na data de 1 e encerramento em
+PS prorrogável na forma do art. 107 da Lei nº 14.133 de 2021.
+
+3. CLÁUSULA TERCEIRA - PREÇO
+
+Bed (6) valor co presente Termo de Contrato é de
+RO as DS DES e ), conforme abaixo
+especificado:
+
+3.2. No valor acima estão incluídas todas as despesas orcinárias diretas e
+indiretas decorrentes da execução contratual, inclusive tributos e/ou impostos,
+encargos sociais, trabalhistas, orevidenciários, fiscais e comerciais incidentes, taxa
+de administração, frete, seguro e outros necessários ao cumprimento integra! do
+objeto da contratação.
+
+4. CLÁUSULA QUARTA - DOTAÇÃO ORÇAMENTÁRIA
+
+4.1. As despesas decorrentes cesta contratação estão programadas
+dotação orçamentária própria, prevista no orçamento do(a) Secreta de
+Administração e Finanças, na classificação abaixo: 0101.04.122.0100.2.001 -
+Gerenciamento Administrativo e Estrategi co da Secretaria de Administracao e Fina,
+no(s) elemento(s) de despesa(s): 32903999 - Outros Serviços de Terceiros - Pessoa
+jurídica;
+
+em
+
+5. CLÁUSULA QUINTA - PAGAMENTO
+
+5.1. O prazo para pagamento e demais condições a ele raferentes
+encontram-se no Termo de Referência/Projeto Básico, Anexo | do Aviso de Dispersa
+Eletrônica nº 01.001/2026.
+
+6. CLÁUSULA SEXTA - REAJUSTE
+
+6.1. Os preços inicialmente contratados são fixos e irreajustáveis no prazo de
+um ano contado da data do orçamento estimado.
+
+6.2. Após O interregno de um ano, e independentemente ds pedido do
+contratado, os preços iniciais serão reajustados, mediante a aplicação, pelo
+contratante, do índice do IGPM, exclusivamente para as obrigações iniciadas e
+concluídas após a ocorrência da anualidade.
+
+6.3. Nos reajustes subsequentes ao primeiro, o interregno mínimo ce um ano
+será contado a partir dos efeitos financeiros do Último reajuste.
+
+6.4. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento,
+contratante pagará ao contratado a importância calculada pela última variação
+conhecida, liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s)
+índice(s) definitivo(s).
+
+6.5. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste seráião),
+obrigatoriamente, o(s) definitivo(s).
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNP): 07.982.010/0001-19. E-mail: pmno.2022 gmail.com
+
+
+
+GOVERNO MUNICIPAL DE
+
+6.6. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser
+extinto(s) ou de qualquer forma não possa(m) mais ser utilizado(s), será(ão)
+adotado(s), em substituição, o(s) que vier(em) a ser determinado(s) pela legisiação
+então em vigor.
+
+6.7. Na ausência de previsão legal quanto ao índice substituto, as partes
+elegerão novo índice oficial, para reajustamento do preço do valor remanescente,
+por meio de termo aditivo.
+
+6.8. O reajuste será realizado por apostilamento.
+
+7. CLÁUSULA SÉTIMA - GARANTIA DE EXECUÇÃO
+7.1. Não haverá exigência de garantia de execução para a presente
+contratação.
+
+&. CLÁUSULA OITAVA - ENTREGA E RECEBIMENTO DO OBJETO
+
+&.1. As condições de entrega e recebimento do objeto são aquelas previstas
+no Termo de Referência/Projato Básico, Anexo | do Aviso de Dispensa Eletrônica
+NO anesemmeamaameninres cninraninaro secs
+
+9. CLAÚSULA NONA - FISCALIZAÇÃO
+
+9.1. A fiscalização da execução do objeto será efetuada por
+Comissão/Representante designado pela CONTRATANTE, na forma estabelecida no
+Termo de Referência/Projeto Básico, Anexo | do Aviso de Contratação Direta
+
+10. CLÁUSULA DÉCIMA - OBRIGAÇÕES DA CONTRATANTE E DA
+CONTRATADA
+
+10.1. As obrigações da CONTRATANTE e da CONTRATADA são aquelas
+previstas no Termo de Referência/Projeto Básico, Anexo | do aviso de Contratação
+Direta nº 01.001/2026.
+
+11, CLÁUSULA DÉCIMA PRIMEIRA - SANÇÕES ADMINISTRATIVAS
+
+11.1. As sanções referentes à execução do contrato são aquelas previsies no
+Termo de Referência/Projeto Básico, Anexo | do aviso de Dispensa Elrônica de
+Licitação AS Fpssndorata do era o
+
+12, CLÁUSULA DÉCIMA SEGUNDA - EXTINÇÃO
+
+12.1. O presente Termo de Contrato poderá ser extinto nos termos dos arts.
+106 e 137, combinado com o art. 133 e 139 da Lei nº 14.133/2021.
+12.2. Os casos de rescisão contratual serão formalmente motivados,
+assegurando-se à CONTRATADA o direito à prévia e ampla defesa.
+12.3. A CONTRATADA reconhece os direitos da CONTRATANTE nos casos
+previstas no art. 104 ca Lei 14.133, de 2021.
+12.4. O termo de rescisão seré precedido de Relatório indicativo dos
+seguintes aspectos, conforme o caso:
+12.4.1. Balanço dos eventos contratuais já cumpridos ou parcialmente
+cumpridos;
+12.4.2. Relação cos pagamentos já efetuados e ainda devidos;
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022Egrnail.com
+
+% ; is. FL né $
+|* NOVO ORIENTE DOR
+
+
+?
+bica
+
+Eae b * GOVERNO MUNICIPAL DE , , p4 e
+
+ces E * NOVO ORIENTE o q eng Ê
+
+12.4.3. indenizações e multas.
+
+13. CLÁUSULA DÉCIMA TERCEIRA - VEDAÇÕES
+
+13.1. É vedado à CONTRATADA interromper o fornecimento cos
+bens/produtos sob alegação de inadimplemento por parte da CONTRATANTE, salvo
+nos casos previstos em lei.
+
+14, CLÁUSULA DÉCIMA QUARTA - ALTERAÇÕES
+
+14.1. Eventuais alterações contratuais reger-se-ão pela disciplina do art. 124
+da Lei nº 14.133, de 2021.
+
+14.2. A CONTRATADA é obrigada a aceitar, nas mesmas condições
+contratuais, os acréscimos ou supressões que se fizerem necessários, até o limite
+de 25% (vinte e cinco por cento) do valor inicial atualizado do contrato, nos termos
+do art. 125 da Lei nº 14.133, de 2021.
+
+14.3. As supressões resultantes de acordo celebrado entre as vartes
+contratantes poderão exceder o limite de 25% (vinte e cinco por cento) do valor
+inicial atualizado do contrato, respeitado o art. 129 da Lei nº 14.133, de 2021.
+
+15. CLÁUSULA DÉCIMA QUINTA - DOS CASOS OMISSOS.
+
+5.1. Os casos omissos serão decididos pela CONTRATANTE, segundo as
+disposições contidas na Lei nº 14.133, de 2021 e demais normas federais de
+licitações e contratos administrativos e normas e princípios gerais dos contratos.
+
+16. CLÁUSULA DÉCIMA SEXTA - PUBLICAÇÃO
+
+16.1. Incumbirá à CONTRATANTE providenciar a publicação ceste
+instrumento, por extrato, na Imprensa Oficial, no sitio eletrônico e no Portal
+Nacional de Contratações Públicas (PNCP), no prazo previsto no art. 94 Lei nº
+14,133, de 2021.
+
+17, CLÁUSULA DÉCIMA SÉTIMA - FORO
+
+17.1. É eleito o Foro da Comarca de Novo Oriente para dirimir os litígios que
+decorrerem da execução deste Termo de Contrato que não possam ser compostos
+pela conciliação, conforme art. 151, da Lei nº 14.133/2021.
+
+Para firmeza e validade do pactuado, o presente Termo de Contrato foi lavrado em
+duas (duas) vias de igual teor, que, depois de lido e achado em ordem, va! assinado
+pelos contraentes.
+
+NOVO ORIENTE/CE, .......... (q E eee gueto ore me de 20....
+
+SECRETARIA DE ADMINISTRAÇÃO E FINANÇAS
+CNPJ/MF Nº 07.982.010/0001-19
+DÁGELA VIEIRA ARAÚJO GALVÃO
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.932.010/0001-19. E-mail: omno.2022 Ggrnail.com
+
+
+%
+E GOVERNO MUNICIPAL DE
+Responsável! lega! da CONTRATANTE
+CONTRATADO
+CPF/CNP) Nº XXXXXXXXXX
+Responsável legal da CONTRATADA
+TESTEMUNHAS:
+
+E)
+
+LS)
+
+Depariamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 Ggmail.com
+
+EAD
+
+ENA p
+
+OO Eua ss
+
+E)
+
+Drug of
+
+
+===== Certidão [Outros Documentos] =====
+H - E GOVERNO MUNICIPAL DE
+* BD NOVO ORIENTE
+
+CERTIDÃO DE ENVIO DE PUBLICAÇÃO
+
+CERTIFICAMOS que, foi divulgado no(s) sítio(s) eletrônico , o aviso de Dispensa nº
+01.001/2026, na forma do 8 3º do Art. 75, da Lei Federal nº 14.133 de 1 de abril de
+2021, combinado com o inciso IV do 8 1º do Art. 8º da Lei Federal nº 12.527 cio 18
+de novembro de 2011, nos termos abaixo:
+
+AVISO DE DISPENSA ELETRÔNICA - A(O) SECRETARIA DE ADMINISTRAÇÃO E
+FINANÇAS, torna público que realizaré as 11:00 do dia 22 de janeiro de 2026 , no
+endereço eletrônico compras.m2atecnologia.com.br, Dispensa nº 01,001/2026.
+Objeto: CONTRATAÇÃO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇO DE
+LICENÇA DE USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE PESQUISA DE PREÇO
+PARA LEVANTAMENTO DE VALOR ESTIMADO PARA CONTRATAÇÕES PÚBLICAS E
+ELABORAÇÃO DE ESTUDOS TÉCNICOS PRELIMINARES - ET? PARA ATENDER AS
+NECESSIDADES DA SECRETARIA DE ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE
+NOVO ORIENTE, ESTADO DO CEARÁ. . Aviso de Dispensa Eletrônica à disposição na
+Comissão de Contratação, no endereço: -- e no endereço eletrônico: . Informações
+pelo email --.
+
+Novo Criente/CE, 19 de janeiro de 2026
+
+Sabrinny Rodrigues Coutinho
+AGENTE DE CONTRATAÇÃO
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022grnail.com
+
+
+
+===== Ata [Outros Documentos] =====
+k
+DEPARTAMENTO É GOVERNO MUNICIPAL DE
+
+*
+4 $ Pre
+DE LICITAÇÕES E É 4 FAS
+CONTRATOS 4 HH Nil
+a Ç
+
+ATA DE REALIZAÇÃO DA DISPENSA Nº 01.001/2026
+
+Aos vinte e dois dias do mês de janeiro de dois mil e vinte e seis, às onza roras ,
+reuniram-se o Agente de Contratação do(a) SECRETARIA DE ADMINISTRAÇÃO E
+FINANÇAS e respectivos membros da Equipe de Apoio, designados pela Portaria nº
+001/2025, a fim de realizar os procedimentos da Sessão de Dispensa Eletrônica ce
+Licitação acima mencionada, de acordo com o Aviso de Dispensa Eletrônica seu
+respectivos anexos, publicados 2os dezenove dias do mês de janeiro de dois mil e
+vinte e seis, em atendimento às disposições contidas na Lei nº 14. 133 de 2 abr!
+de 2021, referente ao Processo Administrativo nº 01.001/2026, para realizar 05
+vrocedimentos relativos Dispensa Eletrônica nº 01.001/2026.
+
+Objeto: CONTRATAÇÃO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE
+SERVICO DE LICENÇA DE USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE
+PESQUISA DE PREÇO PARA LEVANTAMENTO DE VALOR ESTIMADO PARA
+CONTRATAÇÕES PÚBLICAS E ELABORAÇÃO DE ESTUDOS TÉCNICOS
+PRELIMINARES - ETP PARA ATENDER AS NECESSIDADES DA SECRETARIA DE
+ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE NOVO ORIENTE, ESTADO DO
+CEARÁ.
+
+O Agente de Contratação abriu a Sessão Pública em atendimento às di
+contidas no aviso de dispensa eletrônica de licitação, passando a en
+propostas recebidas, via sistema de dispensa eletrônica.
+
+PROPOSTAS RECEBIDAS
+CNPJ/CPF FORNECEDOR ME/EPP VALOR (R$) DAT |
+E '
+18.530.643/0001-02 | SYNTERIS TECNOLOGIA E SERVICOS SIM 18.959,00 19 |
+
+LTDA
+
+20.301.708/0001-90  AC2B TECNOLOGIA Ei NÃO BORA
+
+Abriu-se em seguida a fase de lances para classificação dos licitantes relativamente
+aos lances ofertados.
+
+lote 1 - LOTE ÚNICO
+
+Proposta: Participaram deste item as empresas abaixo relacionadas, com suas respectiva
+f í T AÇÃO
+
+E T E DECI V LOTE (R$)
+
+cnpycrr | FORNECEDOR | Ao de VLOTE (R$) . =
+| SYNTERIS TECNOLOGIA E | -
+| 18,520.643/0001+ n 18.960,00 197012026 à
+| 18,530,6430001-02 | coros LTDA SIM
+| | | - 7 =
+[20.301.708/0001-90 | AGZB TECNOLOGIA EIRELI sm | NÃO 19.032,00 2UODUIo |
+
+| | ease
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNP): 07.982.010/0001-19. E-mail: pmnno.2022€ gmail.com
+
+
+
+X
+
+RTAMENTO GOVERNO MUNICIPAL DE
+TAÇÕES E
+
++ +
+se UM: NOVO ORIENTE
+
+LANCES
+
+OBSERVAÇÕES CNPYCPI VALOR
+
+EVENTO
+
+Encerramento Encerrada a fase de lances
+
+Aberta negociação cora pardcipanie SYNTERIS TECNOLOGIA E SERVICOS LTDA inscrito ro.
+
+Negociação iniciado CNPJ/ME Nº 18.530.643/0001-02
+
+Negociação encerrada
+
+l
+[ Finalizando negociação com participante SYNTERIS TECNOLOGIA E SERVICOS LTDA inscrito no
+: CNPJ/ME Nº 18.530.643/0001-02, sem registro de lances.
+
+l
+FED TT Proposta aceita para a participante SYNTERIS TECNOLOGIA E SERVICOS LTDA insaito n9
+REOPOStA A  CNPJIME Nº 18.530.643/0001-02, no valor de R$ 13.960,00 (dezoito mil, novecentos e sessenta reais)
+
+Habilitada a participante SYNTERIS TECNOLOGIA E SERVICOS LTDA inscrito no CNP. IME Nº
+18.536.643/0001-02
+
+| Eabilitado i
+
+SYNTERIS TECNOLOGIA E SERVICOS LTDA inscriso
+a valur de R$ 18.960,09 (dezoito mil, novecentos e sessenta reais)
+
+Declarado vencedor = participar
+CNPJ/ME Nº 18.530,643/0001-02
+
+| Declarado vencedor
+
+espia fe
+
+DO(S) LICITANTE(S) DECLARADO(S) VENCEDOR(ES)
+
+Evento Observação | Data/Hora
+
+| 22/01/2025 16.39:5
+
+Declarado vence:
+CNPJ/ME Nº 18.5
+
+r a participante SYNTERIS TECNOLOGIA E SERVICOS LTDA inscrito no
+43/0001-02
+
+Declarado v
+
+DEMAIS MENSAGENS - CHAT
+
+Data Mensagem
+
+PREZADOS PARTICIPANTES, estamos iniciando nosso certame referente é
+
+| Ageme 22/01/2024 :48
+o 01.001 de agradecer a :odos pela participação.
+| Ii
+1 Agemte | 22/01/2026 11:48:17 Bom dia, senhores licitantes
+Agente [22/01/2026 1 iremos iniciar a fase de negociação. 7
+
+| 22/01/2026 : anie SYNTERIS 1E
+
+| , Tase de negociação do(s) Joe 1 - LOTE ÚNICO com a paric
+
+| ii SERVICOS LTDA foi iniciada.
+
+| j RE d
+[Fomecedor [22/01/2026 1 Boa tarde, nosso menor lance já foi ofertado
+
+Es ERES Fase de negociação do(s) lote 1 - LOTE ÚNICO com a panicipanie SYNTERIS
+
+SERVICOS LTDA foi finalizada.
+
+| O(A) Agen IDA
+
+contratação solicia a paricipante SYNTERIS TECNOLO
+
+02 foi declarada vencedora do(s) lote 1 - LOTE UNICO.
+
+! Agente | 22/01/2026 14:36:28 inscrita no CNPJ/ME Nº 18.520.643/0001-02, os documentos babilitet 165 às
+| 6:37
+|
+i ' a Par nte SYNTERIS TEC LOGI ES] k LTDA inscrita no Ch IME Nº 18.530.6:
+Agende ESA Penicipante SYNTERIS TECNOLOGIA E SERVICOS LTDA inscrita no CNPJ/MF 30.64
+
+Após encerramento da Sessão Pública, os licitantes melhores ciassi
+declarados vencedores dos respectivos itens. Foi divulgado o resuitedo da &
+Pública e foi concedido o prazo recursal nos termos da legislação vigente. pr
+
+ficados foram
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 43.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prono.2022& gmail.com
+
+
+
+*
+
+DEPARTAMENTO É GOVERNO MUNICIPAL DE
+DE LICITAÇÕES E
+
+be
+
+E)
+
+t 5
+
+CONTRATOS +
+q (I
+
+mais havendo a declarar, foi encerrada a sessão aos vinte e dois dias do mês de
+
+janeiro de dois mil e vinte e seis, cuja ata foi lavrada e assinada pelo Agente de
+Contratação e Equipe de Apoio.
+
+e — MM sa
+anoal Tavares do e Ao Neto
+MEMBROS DE APOIO
+
+auf o F- Sorri
+Antônio Sérgio Fernandes Sampaio
+MEMBROS DE APOIO
+
+SODA VAR P. BBIBSS VS
+Sabrinny Rodrigues Coutinho
+
+AGENTE DE CONTRATAÇÃO
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prono.2022(0
+
+gmail.com
+
+
+
+===== Justificafiva [Outros Documentos] =====
+Es
+DEPARTAMENTO É GOVERNO MUNICIPAL DE
+
++
+DE LICITAÇÕES E 4 $ a (dj
+CONTRATOS + F po
+
+! 3
+
+PROCESSO ADMINISTRATIVO Nº 01.001/2026
+DISPENSA ELETRÔNICA DE LICITAÇÃO Nº 01.001/2026
+
+A Comissão de Contratação da Secretaria de Administração e Finanças, consoante
+autorização do(a) Ilustríssimo(a) Senhor(a) Dégela Vieira Araújo Galvão, Orcdenador
+de Despesas da Secretaria de Administração e Finanças, vem apresentar
+
+justificativas concernente à dispensa eletrônica de licitação, para atendimento do
+objeto demandado no Processo Administrativo supracitado.
+
+|- DA NECESSIDADE DO OBJETO
+
+Trata os presentes autos de procedimento que tem por ocbisto a
+CONTRATAÇÃO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇO DE LICENÇA DE
+USO DE PLATAFORMA WEB PARA REALIZAÇÃO DE PESQUISA DE PREÇO PARA
+LEVANTAMENTO DE VALOR ESTIMADO PARA CONTRATAÇÕES PÚBLICAS E
+ELABORAÇÃO DE ESTUDOS TÉCNICOS PRELIMINARES - ETP PARA ATENDER AS
+NECESSIDADES DA SECRETARIA DE ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE
+NOVO ORIENTE, ESTADO DO CEARÁ,, junto à SYNTERIS TECNOLOGIA E SERVICOS
+LTDA.
+
+Após análise da proposta apresentada eletronicamente pela incigitada
+proponente, verificamos que atende as necessidades do(a) Secretaria c
+Administração e Finanças, visando atender a demanda da edilidade, restando,
+portanto, caracterizada a oportunidade, conveniência e necessidade ca presente
+contratação.
+
+(D
+
+1i - DA DISPENSA DE LICITAÇÃO
+
+O Processo administrativo de dispensa de licitação está devidamente
+instruído e autuado com os elementos necessários à sua instauração, incluindo:
+
+a) Exposição de motivos firmada atestando as necessidades ce
+contratação, acompanhada do termo de referência/projeto bésico;
+
+b) Documentos comprovando a habilitação jurídica, regularidace fisca!
+e trabalhista do futuro contratado;
+
+c) Estimava de despesas;
+
+d) Pesquisa de preços;
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 43.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prono.20226 gmail.com
+
+
+És
+DEPARTAMENTO VERNO MUNICIPAL DE
+
++ + so
+DE LICITAÇÕES E 4, : Nei
+CONTRATOS 4 sã 4
+
+“
+
+e) demonstração da compatibilidade da previsão
+orçamentários com o compromisso a ser assumido;
+
+f) comprovação de que o contratado preenche os
+habilitação e qualificação mínima necessária;
+
+9) Razão da escolha do fornecedor;
+h) Justificativa do preço.
+
+À partir daí passamos a mencionar as razões para que a presente dispersa
+de licitação seja formalizada nos termos da Lei.
+
+NOÇÕES GERAIS
+
+As aquisições e contratações públicas seguem, em regra, o princípio do dever
+de licitar, previsto no artigo 37, inciso XXi da Constituição. Porém, o comando
+constitucional já enuncia que a lei poderá estabelecer exceções à regra geral, corn
+a expressão “ressalvados os casos especificados na legislação".
+
+O fundamento principal que reza por esta iniciativa é o artigo 37 inciso XXI Ga
+Constituição Federal de 1988, no qual determina que as obras, os serviços, comaras
+e alienações devem ocorrer por meio de licitações.
+
+A licitação foi o meio trazido para a Administração Pública, via aprovação e
+sanção de lei na esfera federal, para tornar isonômica a participação de
+interessados em procedimentos que visam suprir as necessidades dos órgãos
+oúblicos acerca dos serviços disponibilizados por pessoas físicas e/ou p
+jurídicas nos campos mercadológicos distritais, municipais, estaduais e naciona:
+ainda procurar conseguir a proposta mais vantajosa às contratações.
+
+Para melhor entendimento, vejamos o que dispõe o inciso XXI do Artigo 37
+cr/1988:
+
+Xxt - ressalvados os casos especificados ra
+legislação, as obras, serviços, compras e alienações
+serão contratados mediante processo ce licit
+pública que assegure igualdade de condições a todos
+os concorrentes, com cláusulas que estabeleçam
+
+obrigações de pagamento, mantidas as condições
+efetivas da proposta, nos termos da is, o quai
+somente permitirá as exigências de ualificaç
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 gmail.com
+
+
+qo
+
+OVERNO MUNICIPAL DE
+
+OVO ORIENTE [EMO
+
+técnica e econômica indispensáveis à
+cumprimento das obrigações.
+
+Portanto, a lei poderá criar hipóteses em que a contratação será faite ce
+forma direta. O novo regulamento geral das licitações, a Lei nº 14.133 de 01 cs
+abril de 2021, a exemplo da Lei nº 8.666/93, também prevê os casos em que sc
+admite a contratação direta, podendo a licitação ser dispensével cu inexigíve!.
+
+A nova Lei de Licitações, sancionada no dia 01 de Abril de 20
+inovações diversas, inclusive adequou os limites de dispensa de licitação em seu
+artigo 75, inciso Ii, que assim preconizou:
+
+Da Dispensa de Licitação
+
+O art. 75, inciso Il, da Lei nº 14.133/2021 per
+contratação direta, por dispensa de licitação
+
+outros serviços e compras cujo valor seja inferior zo
+limite estabelecido em regulamento. Cor a
+publicação do Decreto nº 12.807, de 29 de dezemaro
+de 2025, os valores da Nova Lei de Licitações foram
+atualizados, passando c limite do art. 75, inciso I!, a
+ser de RS 65.492,11, (sessenta e cinco mi,
+quatrocentos e noventa e dois reais e onze centaves)
+
+Essa atualização, prevista no art. 182 da Lei nº 14.133/2021, é obrigatoriamente
+divulgada no Portal Nacional de Contratações Públicas (PNCP), garantindo qua os
+órgãos e entidades da acministração pública utilizem os valores corrigidos em suas
+contratações diretas.
+
+Dessa forma, qualquer contratação de outros serviços e compras dentro desse
+limite poderé ser realizada por dispensa de licitação, desde que observados os
+princípios da impessoalidade, moralidade e eficiência, bem como a vantajosidece
+para a administração pública.
+
+REALIZAÇÃO DE LICITAÇÃO NAS HIPÓTESES EM QUE É PERMITIDA &
+CONTRATAÇÃO DIRETA
+
+Configurada a permissão legislativa de se contratar diretamente, cade 20
+gestor & livre escolha de se realizar ou não o certame licitatório. Ainda que se
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: ommno.2022 gmail.com
+
+
+*
+
+GOVERNO MUNICIPAL DE
+
+| NOVO ORIENTE o ad
+
+justifique que a licitação seria o meio mais adequado a resguardar a isonomia e
+esa na contratação, cumpre ressalvar que, apesar de viável, o processo
+icitatório possui um aito custo administrativo (até por ser maia mais
+demorado, sendo improvável que a economia a ser obtida seja suficiente para
+cobri-lo, além de ser um procedimento mais demorado.
+
+” +
+DELICITAÇÕES E 4
+ONTRATOS +
+
+Por fim, aprofundando-se a análise, não constitui a licitação um fim em 5!
+mesmo, de forma que o dever de licitar precisa ser aplicado em consonência com
+os demais princípios aplicáveis à Administração. A Lei nº 14.133 de 1 de abril ce
+201 traz grande quantidade de novos princípios para reger as licitações e os
+contratos administrativos. Os novos princípios estão grifados abaixo, no trecho co
+artigo 5º do seu texto:
+
+Art. 5º Na aplicação desta Lei, serão cbsarvados os
+princípios da legalidade, da impessoalidade, «
+moralidade, da publicidade, da eficârca, co
+interesse público, ca probidade administrativa,
+igualdade, co planejamento, da transparência,
+eficácia, da segregação de funções, da motivação,
+vinculação ao edital, do julgamento objetivo
+segurança jurídica, da razoabilidade,
+competitividade, da proporcionalidade, da celeridade
+da economicidade e co desenvolvimento nacional
+sustentável, assim como as disposições do Decreto-
+Lei nº 4,657, de 4 de setembro de 1942 (:
+introdução às Normas do Direito Brasileiro).
+
+| ce
+
+Os objetivos da ticitação, que na Lei nº 8.666/93 são chamados de finalizades
+da licitação, atualmente, pela Lei nº 14.133/2021, são os que seguem: ,
+
+a) Garantir a observância do princípio constitucional da isonornia;
+
+b) Seleção da proposta mais vantajosa para a administra
+
+c) Promoção do desenvolvimento nacional sustentável.
+
+q) A Nova Lei de Licitações mantém a mesma ideia e traz dois novos
+objetivos
+
+e) Assegurar a seleção da proposta apta a gerar o resultado cs
+contratação mais vantajoso;
+
+f) Assegurar tratamento isonômico;
+
+9) Incentivar a inovação e o desenvolvimento nacional sustentável
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prnno.2022G gmail.com
+
+
+Es
+GOVERNO MUNICIPAL DE
+
+É NOVO ORIENTE
+
+h) Justa competição;
+
+DE LICITAÇÕES E
+CONTRATOS +
+
+DEPARTAMENTO: há
+4
+
+i) Evitar contratações com sobrepreço, com preços manifestamente
+inexeguíveis e superfaturamento.
+
+Portanto, para que não afronte outros princípios aplicáveis à gestão púolic
+deve o administrador, nas hipóteses de dispensa de licitação, selacionar a mel!
+proposta, utilizando-se de outras formas capazes de resguardar a isonomia
+impessoalidade da contratação
+
+Deve o administrador observar o princípio da anuaiidade do orçamento.
+“Logo, não pode o agente público justificar o fracionamento da despesa com várias
+contratações no mesmo exercício, sob modalidade de licitação inferior
+exigida peio total da despesa no ano, quando isto for decorrente ca falta ce
+planejamento.” - Manual TCU.
+
+Cumpre destacar que esses limites não devem ser considerados
+isoladamente para cada contratação. Ao contrário, devem ser somadas va
+um mesmo objeto e objetos de mesma natureza, sendo que no caso de obr
+serviços, aqueles executados no mesmo local. A nova Lei tenta conferir maior
+segurança jurídica ao gestor, dando um norte quanto ao período a ser considerado
+e ao conceito de objetos de mesma natureza, consoante previsão do art. 75,5:º,
+
+Esta orientação abaixo foi consagrada também em publicação oficial do TCU
+intitulada Licitações e Contratos - Orientações Básicas, Brasília. Vejamos:
+
+“É vedado o fracionamento de despesa para ado
+de dispensa de licitação ou modalidade de
+menos rigorosa que a determinada para a to
+do valor dc objeto a ser licitado. Lembre-se
+fracionamento refere-se à despesa."
+
+“atente para o fato de que, atingindo o iimite
+legalmente fixado para dispensa ce licitação, Es
+demais contratações para serviços da mesma
+natureza deverão observar a obrigatoriedadsa ca
+realização de certame licitatório, evitanoo
+ocorrência de fracionamento de despesa."
+
+73/2003 - Segunda Câmara.
+
+conju )
+potenciais fornecedores seijam os mesmo, de “oiria a
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.20226 gmail.com
+
+
+DEPARTAMENTO
+
+CONTRATOS
+
+x
+VERNO MUNICIPAL DE
+
+É NOVO ORIENTE ad 6
+
+racionalizá-las e evitar a fuga da mood
+licitatória prevista no regulamento orépri
+fragmentação de despesas" Acórdão 407/20CE
+Primeira Câmara.
+
+ÇÕES E
+
+sete
+
+DISPENSA DE LICITAÇÃO NOS TERMOS DA LEI FEDERAL 14.133/2021 de
+01/04/2021, PARA COMPRAS E SERVIÇOS
+
+Conforme a Lei Federal acima mencionada ficou alterado o valor pa:
+dispensa de licitação O art. 75, inciso |l, da Lei nº 14.133/2021 permite
+contratação direta, por dispensa de licitação, para outros serviços e compras cujo
+valor seja inferior ao limite estabelecido em regulamento. Com & publicação co
+Decreto nº 12.807, de 29 de dezembro de 2025, os valores da Nova Lei ce
+Licitações foram atualizados, passando o limite do art. 75, inciso Ii, a ser ce R$
+65.492,11, (sessenta e cinco mil, quatrocentos e noventa e dois reais e onze
+centavos)., cabendo registrar que os referidos valores serão cuplicados pars
+compras, obras e serviços contratados por consórcio público ou por autarquia ou
+fundação qualificadas como agências executivas na forma da lei.
+
+Trata-se da hipótese de dispensa de licitação mais comum na rotina co
+administrador público, sendo um importante instrumento de gestão, pois permite
+atender às demandas de caráter e eventual, muitas vezes urgentes.
+
+A correta caracterização da dispensa em razão do valor pressupõe uma rica e
+criteriosa pesquisa de preços no mercado, como forma de combater a tencência de
+os preços se aproximarem do valor limite da contratação ou, em outras galavras,
+evitando que o procedimento, por ser menos formalista, induza o sobrepraço.
+
+De fato, os fornecedores, ao vislumbrarem a possibilidade de se ob
+ganhos maiores em um processo no quai a competição é mais limitada,
+inflar suas propostas, induzindo a administração a uma contratação antieconômica
+
+erem
+
+Nas palavras do doutor Marçal Justen Filho (2004, p. 236)1,
+
+“A pequena relevância econômica da contratac
+não justifica gastos com uma licitação comum.
+distinção legislativa entre concorrência,
+preços e convite se fila não só a
+econômica do conírato. A lei determinou q
+formalidades prévias deverão ser proporcionai
+peculiaridades do interesse e da rnacess
+pública. Por isso, tanto mais simples sera
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022 gmail.com
+
+
+
+DEPARTAMENTO É VERNO MUNICIPAL DE
+
+“es MD: NOVO ORIENTE O O fado 5
+(a É À 7
+
+“
+
+formalidades e mais rápido o procecima NÃ
+licitatório, quanto menor for o valor a ser despenaico
+pela Administração Pública."
+
+Por fim, na inteligência de jorge Ulisses Jacoby Fernandes, em Contratação
+Direta sem licitação, Ed. Brasília jurídica, 5a Edição, p. 289:
+
+“Para que a situação possa implicar dispensa
+licitação, deve o fato concreto enquadrar-se ro
+dispositivo legal, preenchendo todos os requisitos
+Não é permitido qualquer exercício de criatividade ao
+administrador, encontrando-se as higóteses co
+licitação dispensével previstas expressamente na lei,
+numerus dausus, no jargão jurídico, querendo
+significar que são aquelas hipóteses que o lagislader
+expressamente indicou que comportam dispensa ds
+licitação”.
+
+A lei autoriza a contratação direta quando o valor envolvido for de pequera
+relevância econômica para se iniciar um processo licitatório e sendo assim presente
+contratação atende ao disposto no Art. 75, inciso Il da Lei Federal 14.133/2021.
+
+REQUISITOS MÍNIMOS PARA UM PROCESSO DE DISPENSA DE LICITAÇÃO
+!- ELABORAÇÃO DO TERMO DE REFERÊNCIA E/OU PROJETO BÁSICO
+
+Apesar de menos formalista, em comparação com o processo licitatório, o
+processo administrativo para compra e/ou contratação por dispensa ce lic
+possui vários requisitos essenciais ao alcance de suas finalidades de forma efi
+e econômica.
+
+ente
+
+Na verdade, o processo de dispensa de licitação neste caso, mui
+assemelha à fase interna de uma licitação. A elaboração das especifi )
+técnicas do objeto e das condições da contratação ou fornecimento constitui
+elemento essencial na condução de qualquer processo administrativo para
+
+contratação.
+
+A sua importância está assim definida na nova Lei de Licitações, capitulo
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prmno.2022 gmail.com
+
+
+
+*
+GOVERNO MUNICIPAL DE
+
+BB: NOVO ORIENTE a
+
+H - Fase Preparatória, artigo 18, o qual dentre diversos incisos, descreva
+alguns, serão vejamos:
+
+DEPARTAMENTO
+DE LIC) E
+CONTRATOS
+
+Lei nº 14,133/2021
+
+CAPÍTULO il - DA FASE PREPARATÓRIA
+
+Seção ! - Da instrução do Processo Licitatório
+(use)
+
+ll - a definição do objeto para o atercimento ca
+[) necessidade por meio de termo qe
+
+referência, "anteprojeto, projeto vásico ou projeto
+
+executivo, conforme o caso;
+
+ll - a definição das condições de execução
+
+pagamento, das garantias exigidas e ofertadas e das
+
+condições de recebimento;
+
+Iv - o orçamento estimado, com as composições dos
+preços utilizados para sua formação;
+
+Vi - a elaboração de minuta de contraio, cuenco
+necessária, que constará obrigatoriamente como
+anexo do edital de licitação;
+
+O) Vil - o regime de fornecimento de bens, de presi
+
+de serviços ou de execução de obras e servicos ca
+
+engenharia, observados os potenciais de economia
+
+de escala;
+
+(..)
+
+isso se deve ao fato de que o termo de referência (ou projeto básico) c
+as principais informações referentes ao objeto, as quais servirão de parâmetro
+tanto para o julgamento das propostas (e escolna da proposta mais vantajosa,
+
+quanto para a formalização e execução do contrato ou fornecimento.
+
+ontér
+
+JUSTIFICATIVA DA AQUISIÇÃO E/OU CONTRATAÇÃO
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022G gmail.com
+
+
+Ed
+DEPARTAMENTO GOVERNO MUNICIPAL DE
+
+ES:
+DE LICITAÇÕES E H $ i É
+CONTRATOS + : -
+D Cd E
+
+A justificativa da contratação, elaborada pela unidada recuisitante,
+especificou as razões de fato e de direito que fundamentam a demanda ca
+contratação que se pretende contratar, apontando claramente os benefícios «
+serem aicançados pela contratação.
+
+Portanto, a justificativa apresentada, cemonstrou que a contratação se
+encontra plenamente adequada ao seu objetivo, além de evidenciar que o
+dispensa de licitação seria a melhor (ou única) solução capaz ce satisfaz
+necessidades do(a) Secretaria de Administração e Finanças.
+
+Esse mesmo suporte fático de que utiliza oc gestor para justi
+contratação também servirá de base para a caracterização da hipótese de di
+ou inexigibilidade verificada no caso concreto, a exemplo da contr
+fundamentada no Art. 75, inciso il da Lei Federal 14.133 de 1 de abril de 2021
+
+DA RAZÃO DA ESCOLHA DO FORNECEDOR OU EXECUTANTE
+
+A proponente SYNTERIS TECNOLOGIA E SERVICOS LTDA foi salacio
+através de dispensa eletrônica de licitação, apresentando sua progosta compai
+com a realidade dos preços praticados no mercado em se tratando de produto ou
+serviço similar, , tendo inclusive a proponente comprovado de que preenche cs
+requisitos de habilitação e qualificação mínima necessária. Portanto, peceré a
+Administração adguirílo sem qualquer afronta à lei de regência dos certames
+licitatórios.
+
+JUSTIFICATIVA DO PREÇO
+
+Procedeu-se a dispensa de licitação na forma eletrônica, concluindo 20 fna!
+da sessão pública que a proposta mais vantajosa foi apresentada gelole)
+proponente SYNTERIS TECNOLOGIA E SERVICOS LTDA, inscrita no CNPj/MF Nº
+18.530.643/0001-02, com o valor de R$ RS 18.960,00 (dezoito mil, novecentos &
+sessenta reais).
+
+DECLARAÇÃO DE DISPENSA DE LICITAÇÃO
+
+A Comissão de Contratação do(a) Secretaria de Administração e Finanças, no uso
+de suas atribuições legais e, considerando o que consta deste processo
+administrativo, vem emitir a presente Declaração de Dispensa de Licitação
+fundamentada no Art. 75, inciso Il da Lei Federal 14.133 de 1 de abril de 2021, parz
+a contratação pretendida através da proponente SYNTERIS TECNOLOS
+SERVICOS LTDA, inscrita no CNPJ/MF Nº 18.530.643/0001-02. E, sendo ass'm
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.2022G gmail.com
+
+
+
+%
+DEPARTAMENTO GOVERNO MUNICIPAL DE
+
+Sat +
+
+cem UM: NOVO ORIENTE
+CONTRATOS + +
+a (3
+
+comunicamos à(a) Srta) Dágeia Vieira Araújo Galvão, autoridade competente, que =
+presente Declaração acompanha a nota técnica consolidada para análise
+entenda pela correção dos procedimentos adotados, solicitamos a adjudicação co
+objeto à proponente e a homologação do processo, nos termos do art. 72, Vil, ca
+Lei n£ 14.133/2021, e emissão da autorização competentecom posterior publicaçã
+
+no Portal Nacional de Contratações Públicas (PNCP), garantindo a publicicacs
+exigida.
+
+fa)
+
+Novo Oriente/CE, 22 de janeiro de 2026
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 62.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-rnail: prnno.2022 gmail.com
+
+
+===== Termo de adjudicação [Outros Documentos] =====
+GOVERNO MUNICIPAL DE
+
+E: NOVO ORIENTE E)
+
+DEPARTAMENTO
+AÇÕES E
+NTRATOS
+
+TERMO DE ADJUDICAÇÃO
+PROCESSO ADMINISTRATIVO Nº 01.001/2026
+
+Após minuciosa análise dos resultados da Dispensa Eletrônica n£01,001/2025, &
+seguindo a Nota Técnica apresentada pelo Agente de Contratação, o(a) Sría).
+Dágela Vieira Araújo Galvão, ORDENADOR(A) DE DESPESAS) da(o) SECRETARIA DE
+ADMINISTRAÇÃO E FINANÇAS, procede à adjudicação. Este processo fo!
+meticulosamente conduzido em conformidade com o Art. 75, 8 3º da Lei nº
+14.133/2021, que estabelece a obrigatoriedade de transparência e competitivic
+por meio da publicação de avisos em sítio eletrônico oficial.
+
+Além disso, o processo seguiu o rito estabelecido no Art. 72 da Lei nº 14.133/20
+gue requer que o processo de contratação direta seja instruído com os documen
+necessários para a formalização da demanda, a justificativa da esc
+fornecedor, e a análise de compatibilidade dos preços com o mercado. Com
+nesses critérios ADJUDICO ao(s)fornecedor(es)vencedor(es) do(s) respectivols)
+item(ns), conforme indicado no quadro, resultado da adjudicação.
+
+A Nota Técnica detalha e justifica a escolha baseando-se nos princípios
+eficiência, economicidade e conformidade com as diretrizes governamentais. :
+documento assegura que o procedimento foi transparente, que as propostas foram
+analisadas de forma equitativa e que a oferta mais vantajosa foi escí
+refletindo o melhor interesse público em termos de valor e adequação às
+necessidades operacionais e estratégicas.
+
+RESULTADO DA ADJUDICAÇÃO
+
+18.530.643/0001-02 - SYNTERIS TECNOLOGIA E SERVICOS LTDA
+
+1 - LOTE ÚNICO
+
+eee arT
+
+ITEM DESCRIÇÃO MARCA QTD. M, UNIT. | = Ni TOTAL
+
+— LICENÇA DE USO DE PLATAFORMA . |
+WEB PARA REALIZAÇÃO DE |
+PESQUISA DE PREÇOS PARA |
+LARES Das CONTRATAÇÕES | - Própria 1200 Serviço 15667 75009) 3.990,00
+PÚBLICAS, NOS TERMOS DO ART 23 | |
+
+!Nº14,133 DE 1º DE ABRIL DE
+
+2021.
+PLATAFOMBA WEB PARA
+ELABORAÇÃO TÉCNICOS
+AINARES COM UTILIZAÇÃO DE |
+NCIA ARTIFICIAL, | |
+2 CONTEMPLANDO OS ELEMENTOS propria 12,00 Servico 833,33 835,09 | 3,5€0,60 |
+ABAIXO RELACIONADOS, |
+ESTABELECIDOS NO 1º DO ART. 18 |
+DA LEI RAL Nº14.133 DE 2º DE | |
+- ABRIL DE 2021. |
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: 2022 gmail.com
+
+
+
+X
+DEPARTAMENTO É GOVERNO MUNICIPAL DE
+DE Licitações E
+
++
+H
+
+cneos EBD: NOVO ORIENTE
+> (A
+
+VALOR TOTAL |
+
+28,6C0,00 |
+
+Adjudicado para SYNTERIS TECNOLOGIA E SERVICOS LTDA inscrita no CNPJ/MF:
+
+18.530.643/0001-02, pelo melhor valor de R$ 18.960,00 (dezoito mil, novecentos &
+sessenta reais), em 23/01/2026.
+
+gela Vieira Araújo Galvão
+ORDENADOR(A) DE DESPESAS
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prnno.2022G gmail.com
+
+
+*
+GOVERNO MUNICIPAL DE
+
+NOVO ORIENTE O
+
+DEPARTAMENTO
+DE LICITAÇÕES E
+RATOS
+
++
+1
++
+Y
+
+Ema
+
+&
+
+TERMO DE HOMOLOGAÇÃO
+PROCESSO ADMINISTRATIVO Nº 01.001/2026
+
+Aos vinte e três dias do mês de janeiro de dois mil e vinte e seis, após a re
+detalhada e constatação da regularidade de todos os atos procedimenta
+envolvidos, Dágeia Vieira Araújo Galvão, ORDENADOR(A) DE DESPESAS do(a,
+Secretaria de Adrninistração e Finanças, HOMOLOGA a Dispensa Eletrônica nº
+01.001/2026, para que produza seus efeitos legais e jurídicos.
+
+Este processo foi conduzido em estrita conformidade com a Lei nº 14,133/2027
+observando rigorosamente as disoosições do Art. 75, 8 3º, que exiga
+transparência por meio da publicação de avisos em sítios eletrônicos oficiais. Além
+disso, seguimos as diretrizes do Art. 72, que estipula a necessidate de ui
+documentação completa e adequada, garantindo a aderência aos princívios os
+eficiência e economicidade conforme as normas de contratação pública.
+
+RESULTADO DA HOMOLOGAÇÃO
+
+18,530.643/0001-02 - SYNTERIS TECNOLOGIA E SERVICOS LTDA
+
+1 - LOTE ÚNICO
+
+ITEM DESCRIÇÃO MARCA aro. UND. V. REF. M UNIT.
+“É LICENÇA DE USO DE PLATAFORMA . RA i a di |
+WEB PARA REALIZAÇÃO DE i !
+PESQUISA DE PREÇOS PARA | |
+A 2 da AÇÕES propria 12,00 serviço 756,57 750,00 | 3.000,00
+PÚBLICAS, NOS TERMOS DO ART 23 | |
+DA LEI Nº14.133 DE 1º DE ABRIL DE
+
+V. TOTAL
+
+ATAFOMRA. WEB
+
+ELABORAÇÃO TÉCNI
+
+INARES COM UTILIZAÇÃO DE
+
+INTELIGÊNCIA ARTIFICIAL, |
+
+2 CONTEMPLANDO OS ELEMENTOS propria 12,00 servico 833,33 830,00 | 3.980,00
+ABAIXO RELACIONADOS, | |
+ESTABELECIDOS NO 1º DO ART. 18 | |
+DA LEI FEDERAL Nº14,133 DE 1º DE | |
+ABRIL DE 2021. |
+
+VALOR TOTAL
+
+Homologado para SYNTERIS TECNOLOGIA E SERVICOS LTDA inscrita no CNPJ/MF:
+18.530.643/0001-02, pelo melhor valor de R$ 18.960,00 (dezoito mil, novecentos e
+sessenta reais), em 23/01/2026.
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prnno.2022G gmail.com
+
+
+
+%
+DEPARTAMENTO VERNO MUNICIPAL DE
+
+F t co
+DE LICITAÇÕES E + $
+CONTRATOS dl Fi
+
+( x
+Dágela Vieira Aráújo Galvã
+
+ORDENADOR(A) DE DESPESAS
+
+Departamento de Licitações e Contratos. Rua Deccleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: pmno.20228 gmail.com
+
+
+===== Autorização contratação direta [Ato que autoriza a Contratação Direta] =====
+E
+
+DEPARTAMENTO É GOVERNO MUNICIPAL DE
+í
+“
+
+HE NOVO ORIENTE
+
+AUTORIZAÇÃO DE DISPENSA Nº 01.001/2026
+PROCESSO ADMINISTRATIVO Nº 01.001/2026
+
+CONSIDERANDO os elementos contidos no presente processo de contratação
+direta de licitação, que foi devidamente justificado, tanto pela razão da escolha co
+fornecedor/prestador de serviços, quanto pela justificativa dos preços, vez que
+proponente apresentou a proposta mais vantajosa;
+
+pau
+
+CONSIDERANDO que o processo foi instruído com os documentos e requis
+que comprovam que o contratado preenche os requisitos de habilitaçã
+qualificação mínima necessária para celebrar o contrato, conforme preconizado no
+inciso V do artigo 72 da Lei Federal 14.133/2021;
+
+CONSIDERANDO que a JUSTIFICTIVA apresentada pela Comissão de
+Contratação que prevê que a Dispensa de Licitação está em conformidade com o
+Art. 75, inciso li da Lei Federal 14.133 de 1 de abril de 2021, O art. 75, inciso Ii, da
+Lei nº 14.133/2021 permite a contratação direta, por dispensa de licitação, pars
+outros serviços e compras cujo valor seja inferior ao limite estabelecido em
+regulamento. Com a publicação do Decreto nº 12.807, de 29 de dezembro de 2025,
+os valores da Nova Lei de Licitações foram atualizados, passando o limite do art. 15,
+inciso Il, a ser de R$ 65.492,11, (sessenta e cinco mil, quatrocentos e noventa e
+dois reais e onze centavos).
+
+CONSIDERANDO que o processo de contratação direta foi corduzico em
+estrita conformidade com o Art. 75, 5 3º da Lei nº 14.133/2021, o qual enfatiza 2
+importância de transparância e competitividade através da publicação de avisos em
+sítio eletrônico oficial do órgão, visando atrair propostas competitivas mesmo
+cenários de limitada competição;
+
+CONSIDERANDO que a seleção do fornecedor foi realizada com base num
+análise detalhada que confirmou a proposta mais vantajosa para a adininistraçã
+pública, cumprindo os princípios de economicidade, eficiência e adequação &
+necessidades do órgão, conforme demonstrado pelas justificações robustas
+documentação completa apresentadas no processo;
+
+o)
+
+Du o
+
+CONSIDERANDO que, embora tenham sido recebidas propostas adicionais, o
+processo de seleção manteve sua integridade e objetividade, garantindo que todas
+as etapas foram conduzidas com transparência e que a oferta selecionada estava
+em alinhamento com os preços de mercado e os interesses públicos;
+
+CONSIDERANDO que a adjudicação e homologação do contrato estã e
+acordo com os requisitos legais estabelecidos no inciso Vil do Art. 72 da Lei rº
+
+Departamentc de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: proro.20226 gmail.com
+
+
+
+GOVERNO MUNICIPAL DE
+
+* NOVO ORIENTE
+
+14
+
+14.133/2021, que exige a autorização da autoridade competente para = conciusão
+do processo de contratação;
+
+AUTORIZO a Dispensa de Licitação nº 01.001/2026, nós terms
+descritos abaixo:
+
+OBJETO A SER CONTRATADO: CONTRATAÇÃO DE PESSOA JURÍDICA PARA
+PRESTAÇÃO DE SERVIÇO DE LICENÇA DE USO DE PLATAFORMA WEB PARA
+REALIZAÇÃO DE PESQUISA DE PREÇO PARA LEVANTAMENTO DE VALOR ESTIMADO
+PARA CONTRATAÇÕES PÚBLICAS E ELABORAÇÃO DE ESTUDOS TECNICOS
+PRELIMINARES - ETP PARA ATENDER AS NECESSIDADES DA SECRETARIA DF
+ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE NOVO ORIENTE, ESTADO DO CEARA.
+PROPONENTE:SYNTERIS TECNOLOGIA E SERVICOS LTDA
+
+PRAZO DE VIGÊNCIA: 12 meses.
+
+VALOR TOTAL: R$ R$ 18.960,00 (dezoito mil, novecentos e sessenta reais)
+
+Diante do exposto, o(a) ORDENADOR(A) DE DESPESAS, RATIFICA a DIS
+DE LICITAÇÃO, com fulcro no Art. 75, inciso il da Lei nº 14.133/2021, .
+
+DETERMINO, ainda, que seja divulgado e mantido à disposição do púbico
+em sítio eletrônico oficial, este ato e o extrato decorrente do contrato, arm
+atendimento aos preceitos estabelecidos no artigo 72, parágrafo único ca Lei
+14.133 de 1 de abril de 2021.
+
+Novo Oriente/CE, 23 de janeiro de 2026
+
+Dágela Vieira Araújo Galvão
+
+ORDENADOR(A) DE DESPESAS
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNPJ: 07.982.010/0001-19. E-mail: prnno.2022€ gmail.com
+
+
+
+===== Extrato [Outros Documentos] =====
+GOVERNO MUNICIPAL
+
+“E (Ba! NOVO ORIENTE
+
+EXTRATO DE CONTRATAÇÃO DIRETA
+
+Processo nº 01.001/2026 - Objeto: CONTRATAÇÃO DE PESSOA JURÍDICA ZARA
+PRESTAÇÃO DE SERVIÇO DE LICENÇA DE USO DE PLATAFORMA WEB PARA
+REALIZAÇÃO DE PESQUISA DE PREÇO PARA LEVANTAMENTO DE VALOR ES )
+PARA CONTRATAÇÕES PÚBLICAS E ELABORAÇÃO DE ESTUDOS TÉCNICOS
+PRELIMINARES - ETP PARA ATENDER AS NECESSIDADES DA SECRETARIA DE
+ADMINISTRAÇÃO/FINANÇAS DO MUNICÍPIO DE NOVO ORIENTE, ESTADO DO CEARÁ...
+Fundamento Legal: Art. 75, inciso Il da Lei nº 14.133 de 01/04/2021. Declaração da
+Dispensa em 23 de janeiro de 2026. DÁGELA VIEIRA ARAÚJO GALVÃO.
+ORDENADOR(A) DE DESPESAS. Proponente: SYNTERIS TECNOLOGIA E SERVICOS
+LTDA. CNPJ/MF Nº 18.530.643/0001-02. Valor Global: R$ 18.960,00 (dezoito mm!
+novecentos e sessenta reais).
+
+Departamento de Licitações e Contratos. Rua Deocleciano Aragão, 15 - Centro.
+CEP 63.740-000. Ceará. CNP): 07.982.010/0001-19. E-mail: ormno.2022G gmail.com
+

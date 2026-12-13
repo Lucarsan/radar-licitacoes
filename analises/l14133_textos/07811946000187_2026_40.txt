@@ -1,0 +1,1588 @@
+
+
+===== DISPENSA SEM CONCORRENCIA [Aviso de Contratação Direta] =====
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página1de41
+DISPENSAELETRÔNICASEMDISPUTA-N°041301/2026
+PROCESSOADMINISTRATIVON°G0GJYMZ488T4DH
+A(O) PREFEITURA MUNICIPAL DE SABOEIRO, torna público para o conhecimento dos interessados, que fará
+realizar,farárealizarProcessodeContrataçãoDireta,comfulcronaLei14.133/2021,
+DADOSDOPROCESSO
+ÓRGÃOGERENCIADOR SECRETARIAMUNICIPALDEFINANÇAS
+OBJETO
+CONTRATAÇÃO DE SOLUÇÃO DE SOFTWARE, EM AMBIENTE WEB, DE
+ASSINATURA DIGITAL E GESTÃO ELETRÔNICA DOS PROCESSOS DE
+CONTRATAÇÃO REGIDOS PELA LEI Nº 14.133/2021, VISANDO APOIAR A
+AUTUAÇÃO,TRAMITAÇÃO,ASSINATURADEACORDOCOMASDEMANDASDA
+PREFEITURAMUNICIPALDESABOEIRO.
+VALORTOTALESTIMADO R$64.800,00(sessentaequatromileoitocentosreais)
+PORTALUTILIZADO SILGOV
+ENDEREÇOPORTAL https://app.silgov.com.br/portal/prefeitura-
+saboeiro/processes/g0gjymz488t4dh/enrollment
+DATA 17/04/2026
+HORÁRIO 09:00
+E-MAIL licitacaosaboeiro6@gmail.com
+AGENTEDECONTRATAÇÃO MATHEUSBATISTABRAGABRITO
+AUTORIDADECOMPETENTE FRANCISCOCLODOALDODELIMA
+CRITÉRIOSESPECÍFICOSDACONTRATAÇÃO
+CRITÉRIODEJULGAMENTO MENORPREÇO
+FORMADEADJUDICAÇÃO GLOBAL
+MODODEDISPUTA SEMDISPUTA
+INTERVALOENTREOSLANCES R$0,01
+REGIMEDEEXECUÇÃO EMPREITADAPORPREÇOUNITÁRIO
+APRESENTAÇÃODEAMOSTRAS NÃO
+EXIGÊNCIADEGARANTIADEPROPOSTA NÃO
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página2de41
+1.1 O objeto do presente Processo de Contratação Direta é a escolha da proposta mais vantajosa para
+CONTRATAÇÃO DE SOLUÇÃO DE SOFTWARE, EM AMBIENTE WEB, DE ASSINATURA DIGITAL E GESTÃO
+ELETRÔNICA DOS PROCESSOS DE CONTRATAÇÃO REGIDOS PELA LEI Nº 14.133/2021, VISANDO APOIAR A
+AUTUAÇÃO, TRAMITAÇÃO, ASSINATURA DE ACORDO COM AS DEMANDAS DA PREFEITURA MUNICIPAL DE
+SABOEIRO., conforme condições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta
+eseusanexos.
+1.1.1EmcasodediscordânciaexistenteentreasespecificaçõesdesteAvisodeContrataçãoDiretaeàquelas
+descritas na Plataforma da Dispensa Eletrônica, serão consideradas como válidas as deste Aviso de
+Contratação Direta, sendo estas a que os interessados deverão se ater no momento da elaboração da
+proposta.
+2.1AsinformaçõessobreosrecursosorçamentáriossãoasconstantesnoTermodeReferência.
+3.1 Poderão participar deste procedimento de contratação os fornecedores estabelecidos no País, que
+satisfaçamascondiçõesedisposiçõescontidasnesteAvisodeContrataçãoDiretaenosseusAnexos,inclusive
+quanto à documentação, que desempenhem atividade pertinente e compatível com o objeto deste
+procedimentodecontratação.
+3.2 FicamimpedidosdeparticipardesteProcessodeContrataçãoDireta:
+3.2.1 EmpresasquenãoatenderemàscondiçõesdesteAvisodeContrataçãoDireta;
+3.2.2 Empresasqueestejamemprocessodedissolução,liquidação,falênciaouconcursodecredores;
+3.2.3 Empresas que tenham sido suspensas ou declaradas inidôneas para contratar por órgão da
+administração pública, direta ou indireta, federal, estadual, municipal ou do Distrito Federal, enquanto
+perdurarem os motivos determinantes da punição. Igualmente não poderão participar as empresas
+suspensas ou declaradas inidôneas para participar de licitações e/ou contratar com a PREFEITURA
+MUNICIPALDESABOEIRO;
+3.2.4 Servidor de qualquer órgão ou entidade vinculada a PREFEITURA MUNICIPAL DE SABOEIRO, bem
+assimaempresadaqualtalservidorsejaempresário,sócio,dirigenteouresponsáveltécnico.
+3.2.5 Empresas estrangeiras que não tenham representação legal no Brasil com poderes expressos para
+recebercitaçãoeresponderadministrativaejudicialmente;
+EXIGÊNCIADEGARANTIADECONTRATO NÃO
+PERMITEPARTICIPAÇÃODECONSÓRCIO NÃO
+HAVERÁINVERSÃOAFASEDEHABILITAÇÃO NÃO
+PRAZODEVALIDADEDAPROPOSTA 90DIAS
+1.OBJETODALICITAÇÃO
+2.RECURSOORÇAMENTÁRIO
+3.CONDIÇÕESPARAPARTICIPAÇÃO
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página3de41
+3.2.6 Empresas que possuam empresário, sócio(s), dirigente(s), responsável (eis) técnico(s), e/ou
+qualqueroutro(s)responsável(eis),independentedadenominação,comparticipaçãoentreasmesmas;
+3.2.7 Empresas cujos proprietários e/ou sócios exerçam mandato eletivo capaz de ensejar os
+impedimentosprevistosnosarts.29,incisoIXcom54,I,"a"eII,"a",daConstituiçãoFederal.
+3.2.8 OrganizaçõesdaSociedadeCivildeInteressePúblico-OSCIP,atuandonessacondição(Acórdãonº
+746/2014-TCU-Plenário);
+3.3 A simples apresentação da proposta implica, por parte do fornecedor, de que inexistem fatos que
+impeçamasuaparticipaçãonopresenteProcessodeContrataçãoDireta.
+4.1Osfornecedoresinteressadosdeverãoapresentarsuaspropostasexclusivamentepormeiodaplataforma
+eletrônicaSILGOV,pormeiodolinkindicadonopreâmbulodopresenteinstrumento,atéadataeohorário
+previamente estabelecidos para a abertura do procedimento. A proposta deverá conter a descrição
+detalhadadoobjetoofertado,comaindicaçãodasquantidades,dospreçosunitáriosetotais,bemcomoda
+marca,quandoaplicável,emconformidadecomascondiçõesprevistasnesteinstrumento.
+4.1.1 Deverá ser consignado na proposta declaração de que compreende a integralidade dos custos para
+atendimentodosdireitostrabalhistasasseguradosnaConstituiçãoFederal,nasleistrabalhistas,nasnormas
+infralegais,nasconvençõescoletivasdetrabalhoenostermosdeajustamentodecondutavigentesnadata
+deentregadaspropostas.
+4.2 O fornecedor deverá consignar, na forma expressa que no valor de sua proposta, já estão considerados
+einclusostodosostributos,fretes,tarifasedemaisdespesasdecorrentesdaexecuçãodoobjeto.
+4.2.1Ospreçosofertados,serãodeexclusivaresponsabilidadedofornecedor,nãolheassistindoodireitode
+pleitearqualqueralteração,sobalegaçãodeerro,omissãoouqualqueroutropretexto.
+4.3Todasasespecificaçõesdoobjetocontidasnaproposta,emespecialopreço,vinculamaContratada.
+4.4Ofornecedordeverádeclarar,quenãoempregamenoresdedezoitoanosemtrabalhonoturno,perigoso
+ouinsalubre,nemmenoresdedezesseisanosemqualquertrabalho,salvonacondiçãodeaprendiz,apartir
+dosquatorzeanos.
+4.5 As Microempresas e Empresas de Pequeno Porte deverão encaminhar a documentação de habilitação,
+aindaquehajaalgumarestriçãoderegularidadefiscaletrabalhista,nostermosdoart.43,§1ºdaLCnº123,
+de2006.
+5.1 Encerrado prazo para encaminhamento das propostas, será verificada a conformidade da proposta
+classificada em primeiro lugar quanto à adequação do objeto e à compatibilidade do preço em relação ao
+estipuladoparaacontratação.
+5.2 Dasessãoqueanalisaraspropostas,serálavradaatadereuniãoquedeveráconstararelaçãodetodas
+aspropostasapresentadasetodasasinformaçõesedecisões.
+5.3 No caso de o preço da proposta vencedora estar acima do estimado pela Administração, poderá haver
+anegociaçãodecondiçõesmaisvantajosas.
+5.3.1 Neste caso, será encaminhada contraproposta ao fornecedor que tenha apresentado o melhor
+preço,paraquesejaobtidaamelhorpropostacompreçocompatívelaoestimadopelaAdministração.
+4.DAAPRESENTAÇÃODAPROPOSTA
+5.JULGAMENTODASPROPOSTASDEPREÇO
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página4de41
+5.3.2 A negociação poderá ser feita com os demais fornecedores classificados, respeitada a ordem de
+classificação, quando o primeiro colocado, mesmo após a negociação, for desclassificado em razão de sua
+propostapermaneceracimadopreçomáximodefinidoparaacontratação.
+5.3.3 Em qualquer caso, concluída a negociação, o resultado será registrado na ata do procedimento da
+dispensaeletrônica.
+5.4 O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data de sua
+apresentação.
+5.5Serádesclassificadaapropostaque.
+5.5.1Contivervíciosinsanáveis;
+5.5.2Nãoobedeceràsespecificaçõestécnicaspormenorizadasnesteavisoouemseusanexos;
+5.5.3Apresentarpreçosinexequíveisoupermaneceremacimadopreçomáximodefinidoparaacontratação;
+5.5.4Nãotiveremsuaexequibilidadedemonstrada,quandoexigidopelaAdministração;
+5.5.5 Apresentar desconformidade com quaisquer outras exigências deste aviso ou seus anexos, desde que
+insanável
+5.6Quandoofornecedornãoconseguircomprovarquepossuioupossuirárecursossuficientesparaexecutar
+acontentooobjeto,seráconsideradainexequívelapropostadepreçosque:
+5.6.1 For insuficiente para a cobertura dos custos da contratação, apresente preços global ou unitários
+simbólicos, irrisórios ou de valor zero, incompatíveis com os preços dos insumos e salários de mercado,
+acrescidos dos respectivos encargos, ainda que o ato convocatório da dispensa não tenha estabelecido
+limitesmínimos,excetoquandosereferiremamateriaiseinstalaçõesdepropriedadedoprópriofornecedor,
+paraosquaiselerenuncieaparcelaouàtotalidadedaremuneração.
+5.6.2 Apresentar um ou mais valores da planilha de custo que sejam inferiores àqueles fixados em
+instrumentos de caráter normativo obrigatório, tais como leis, medidas provisórias e convenções coletivas
+detrabalhovigentes
+5.7 Em contratação de obras ou serviços de engenharia, além das disposições acima, a análise de
+exequibilidadeesobrepreçoconsideraráoseguinte:
+5.7.1 Para efeito de avaliação da exequibilidade e de sobrepreço, serão considerados o preço global, os
+quantitativos e os preços unitários tidos como relevantes, observado o critério de aceitabilidade de preços
+unitário e global a ser fixado neste Aviso de Contratação Direta, conforme as especificidades do mercado
+correspondente;
+5.7.2Serãoconsideradasinexequíveisaspropostascujosvaloresforeminferioresa75%(setentaecincopor
+cento)dovalororçadopelaAdministração.
+5.7.3Seráexigidagarantiaadicionaldofornecedorvencedorcujapropostaforinferiora85%(oitentaecinco
+por cento) do valor orçado pela Administração, equivalente à diferença entre este último e o valor da
+proposta,semprejuízodasdemaisgarantiasexigíveisdeacordocomaLei
+5.8 Se houver indícios de inexequibilidade da proposta de preço, ou em caso da necessidade de
+esclarecimentos complementares, poderão ser efetuadas diligências, para que a empresa comprove a
+exequibilidadedaproposta.
+5.9 Erros no preenchimento da planilha não constituem motivo para a desclassificação da proposta. A
+planilhapoderá serajustadapelofornecedor,desdequenãohajamajoraçãodopreço.
+5.9.1Oajustedequetrataestedispositivoselimitaasanarerrosoufalhasquenãoalteremasubstânciadas
+propostas;
+5.9.2 Considera-se erro no preenchimento da planilha passível de correção a indicação de recolhimento de
+impostosecontribuic ̧õesnaformadoSimplesNacional,quandonãocabívelesseregime
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página5de41
+5.10 Para fins de análise da proposta quanto ao cumprimento das especificações do objeto, poderá ser
+colhidaamanifestaçãoescritadosetorrequisitantedoserviçooudaáreaespecializadanoobjeto
+5.11 Se a proposta vencedora for desclassificada, será examinada a proposta subsequente, e, assim
+sucessivamente,naordemdeclassificação.
+5.12 Havendo necessidade, a sessão será suspensa, informando-se no “chat” a nova data e horário para a
+suacontinuidade.
+5.13 Encerrada a análise quanto à aceitação da proposta, se iniciará a fase de habilitação, observado o
+dispostonesteAvisodeContrataçãoDireta
+6.1 O licitante que deixar de assinalar o campo da “Declaração de ME/EPP” não terá direito a usufruir do
+tratamentofavorecidoprevistonaLeiComplementarnº123,de2006,mesmoquemicroempresa,empresa
+depequenoporteeequiparadas.
+6.1.1 Será concedido tratamento favorecido para as microempresas e empresas de pequeno porte, para as
+sociedades cooperativas mencionadas no artigo 34 da Lei nº 11.488, de 2007, para o agricultor familiar, o
+produtor rural pessoa física e para o microempreendedor individual – MEI, nos limites previstos da Lei
+Complementarnº123,de2006,enostermosestabelecidosnopreâmbulodopresenteinstrumento.
+6.2Apósafasedelances,seapropostamaisbemclassificadanãotiversidoapresentadapormicroempresa
+e empresa de pequeno porte, e houver proposta de microempresa ou empresa de pequeno porte que seja
+igualouaté5%(cincoporcento)superioràpropostamaisbemclassificada,proceder-se-ádaseguinteforma:
+6.2.1 A microempresa ou a empresa de pequeno porte mais bem classificada poderá, no prazo de 5 (cinco)
+minutos, contados do envio da mensagem automática pelo sistema, apresentar uma última oferta,
+obrigatoriamente inferior à proposta do primeiro colocado, situação em que, atendidas as exigências
+habilitarias e observado o valor estimado para a contratação, será adjudicado em seu favor o objeto deste
+procedimento.
+6.2.2Nãosendovencedoraamicroempresaouaempresadepequenoportemaisbemclassificada,naforma
+da subcondição anterior, o sistema, de forma automática, convocará as licitantes remanescentes que
+porventura se enquadrem na situação descrita nesta condição, na ordem classificatória, para o exercício do
+mesmodireito.
+6.2.3 No caso de equivalência dos valores apresentados pelas microempresas ou empresas de pequeno
+porte que se encontrem no intervalo estabelecido nesta condição, o sistema fará um sorteio eletrônico,
+definindo e convocando automaticamente a vencedora para o encaminhamento da oferta final do
+desempate.
+6.2.4 A convocada que não apresentar proposta dentro do prazo de 05 (cinco) minutos, controlados pelo
+Sistema,decairádodireitoprevistonosartigos44e45daLeiComplementarn.º123/2006.
+6.2.5Nahipótesedenãocontrataçãonostermosprevistosnesteitem,oprocedimentolicitatórioprossegue
+comasdemaislicitantes.
+6.3No preâmbulo do presente instrumento constam todos os benefícios específicos que serão aplicados às
+microempresas e empresas de pequeno porte, e conforme cada benefício seguirão regras específicas,
+conformeestabelecidonositenssubsequentes.
+6.4 Quando aplicado o benefício de itens/lotes destinados à participação exclusiva para MEI/ME/EPP, com
+valorestotaisatéR$80.000,00(oitentamilreais), proceder-se-ádaseguinteforma:
+6.DOSCRITÉRIOSPARAAPLICAÇÃODEBENEFÍCIOSÀSME/EPPs
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página6de41
+6.4.1Ematendimentoaodispostonoartigo48,I,daLeiComplementarnº123,de14dedezembrode2006,
+todos os itens/lotes cujo valor total seja de até R$ 80.000,00 (oitenta mil reais), serão destinados
+exclusivamenteàparticipaçãodemicroempresaseempresasdepequenoporte.
+6.5 Quando aplicado o benefício de Itens/Lotes com reserva de cotas destinados a participação
+exclusivamenteparaMEI/ME/EPP?, proceder-se-ádaseguinteforma:
+6.5.1Ematendimentoaodispostonoartigo48,III,daLeiComplementarnº123,de14dedezembrode2006,
+todosositens/lotescujovalortotalsejasuperioraR$80.000,00(oitentamilreais),serãodivididosemcotas
+para participação exclusiva de microempresas e empresas de pequeno porte, conforme percentual
+estabelecidonopreâmbulodesteinstrumento.
+6.5.2Paraacotareservadaparamicroempresaseempresasdepequenoporte,apropostacomercialdeverá
+serapresentadaseparadamente,paracadaitem/lote,conformeitensrelacionadosnoTermodeReferência.
+6.5.3Nãohavendovencedorparaacotareservada,estapoderáseradjudicadaaovencedordacotaprincipal,
+oudiantedesuarecusa,aoslicitantesremanescentes,desdequepratiquempreçodoprimeirocolocado.
+6.5.3.1 Se a mesma licitante vencer a cota reservada e a cota principal, a contratação se dará pelo NÃO
+APLICÁVELofertado.
+6.6 Quando aplicado o benefício de prioridade de contratação para MEI/ME/EPP sediadas local ou
+regionalmente,atéolimitede10%(dezporcento)domelhorpreçoválido, proceder-se-ádaseguinteforma:
+6.6.1Apósafasedelances,seapropostamaisbemclassificadanãotiversidoapresentadapormicroempresa
+ou empresa de pequeno sediada no âmbito local ou regional, e houver proposta de microempresa ou
+empresadepequenoportesediadalocalmenteouregionalmente,quesejaigualouaté10%(dezporcento)
+superior à proposta mais bem classificada, será dada PRIORIDADE de contratação da microempresa ou
+empresadepequenoportesediadalocalmenteouregionalmente,comadeclaraçãodevencedordoitem.
+6.6.2 No preâmbulo deste instrumento convocatório está definido se o presente benefício será aplicado
+somenteemâmbitolocalouregional.
+6.7 A participação nos itens/lotes expressamente reservados às microempresas e empresas de pequeno
+porte,porlicitantequenãoseenquadranadefiniçãolegalreservadaaessascategorias,configurafraudeao
+certame, sujeitando a mesma à aplicação de penalidade de impedimento de licitar e contratar com esta
+PrefeituraMunicipal,semprejuízodasmultasprevistasnesteEditaledasdemaiscominaçõeslegais.
+7.1Anegociaçãoserárealizadapormeiodosistema,podendoseracompanhadapelosdemaislicitantes.
+7.2 O Agente de Contratação poderá encaminhar contraproposta diretamente à licitante que tenha
+apresentado o lance mais vantajoso, observado o critério de julgamento e o valor estimado para a
+contratação.
+7.3 Na hipótese da proposta do primeiro colocado permanecer acima do preço máximo ou inferior ao
+descontodefinidoparaacontratação,oAgentedeContrataçãopoderánegociarcondiçõesmaisvantajosas,
+apósdefinidooresultadodojulgamento.
+7.3.1Anegociaçãopoderáserfeitacomosdemaislicitantes,segundoaordemdeclassificaçãoinicialmente
+estabelecida, quando o primeiro colocado, mesmo após a negociação, for desclassificado em razão de sua
+propostapermaneceracimadopreçomáximodefinidopelaAdministração.
+7.4Oresultadodanegociaçãoserádivulgadoatodososlicitanteseanexadoaosautosdoprocessolicitatório.
+7.5 A licitante classificada provisoriamente em primeiro lugar deverá encaminhar a proposta de preço
+adequadaaoúltimolancenoprazomínimode2h(duashoras),acompanhada,seforocaso,dosdocumentos
+7.DANEGOCIAÇÃO
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página7de41
+complementares,quandonecessáriosàconfirmaçãodaquelesexigidosnesteEdital,contadodaconvocação
+efetuadapeloAgentedeContratação.
+7.5.1OprazoestabelecidopoderáserprorrogadopeloAgentedeContrataçãoporsolicitaçãojustificadado
+licitante,formuladaantesdofimdoprazo,eformalmenteaceita.
+7.5.2 A licitante que abandonar o certame, deixando de enviar a documentação indicada nesta seção, será
+desclassificadaesujeitar-se-áàssançõesprevistasnesteEdital.
+7.6 Após a negociação do preço, o Agente de Contratação iniciará a fase de aceitação e julgamento da
+proposta.
+8.1.Apósadjudicaçãoehomologação,casoseconcluapelacontratação,estaPrefeituraMunicipalconvocará
+o detentor do menor preço para assinar o Termo de Contrato ou aceitar/retirar o instrumento equivalente
+(Nota deEmpenho/CartaContrato/OrdemdeFornecimentoeServiço)quedeveráocorrerematé05(cinco)
+dias úteis, prazo este que poderá ser prorrogado uma vez, por igual período, quando solicitado pelo
+fornecedor vencedor durante o seu transcurso e desde que ocorra motivo justificado, aceito por esta
+PrefeituraMunicipal.
+8.2.Aassinaturadeveráserfeita,preferencialmente,pessoalmentepelorepresentantelegaldafornecedor
+nasededaPrefeituraMunicipal
+8.2.1. Alternativamente à convocação para comparecer à Prefeitura Municipal para a assinatura, a
+Administração poderá encaminhá-la para assinatura via endereço eletrônico de e-mail, que deverá ser
+devolvida em original, com reconhecimento da firma do representante em cartório, mediante
+correspondênciapostalcomavisoderecebimento(AR)paraoendereçoconstantedorodapédopresente.
+8.2.2 Poderá ainda ser assinada eletronicamente através de certificado digital, por processo de certificação
+disponibilizadapelaICP-Brasil,nostermosdaMedidaProvisórianº2.200-2,de24deagostode2001,serão
+recebidosepresumidosverdadeirosemrelaçãoaossignatários.
+8.2.3Considerar-se-á,parafinsdecontagemdoprazodaassinatura,adatadapostagemdoContrato.
+8.3. O Aceite da Nota de Empenho ou do instrumento equivalente, emitida à empresa adjudicada, implica
+noreconhecimentodeque:
+8.3.1 Referida Nota está substituindo o contrato, aplicando-se à relação de negócios ali estabelecida as
+disposiçõesdaLeinº14.133,de2021;
+8.3.2 A contratada se vincula à sua proposta e às previsões contidas no Aviso de Contratação Direta e seus
+anexos;
+8.3.3Acontratadareconhecequeashipótesesderescisãosãoaquelasprevistasnosartigos137e138daLei
+nº14.133/21ereconheceosdireitosdaAdministraçãoprevistosnosartigos137a139damesmaLei.
+8.4 A recusa injustificada da beneficiária da ata de registro de preços em assinar o Termo de Contrato ou
+aceitar/retirar o instrumento equivalente (Nota de Empenho/Carta Contrato/Ordem de Fornecimento e
+Serviço), dentro do prazo estabelecido lhe sujeitará, além das demais penalidades previstas em lei, as do
+presenteinstrumento.
+8.5Por ocasião da assinatura do contrato, verificar-se-á se o fornecedor vencedor mantém as condições de
+habilitação.
+8.DACONTRATAÇÃO
+9.DASINFRAÇÕESADMINISTRATIVASESANÇÕES
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página8de41
+9.1. O(A) licitante ou o(a) Contratado(a) será responsabilizada administrativamente pelas seguintes
+infrações:
+9.1.1.dercausaàinexecuçãoparcialdocontratoadministrativo;
+9.1.2.dercausaàinexecuçãoparcialdocontratoadministrativoquecausegravedanoaoContratanteouao
+funcionamentodosserviçospúblicosouaointeressecoletivo;
+9.1.3.dercausaàinexecuçãototaldocontratoadministrativo;
+9.1.4.deixardeentregaradocumentaçãoexigidaparaocertame;
+9.1.5.nãomantiveraproposta,salvoemdecorrênciadefatosupervenientedevidamentejustificado;
+9.1.6. não celebrar o contrato administrativo ou não entregar a documentação exigida para a contratação
+administrativa,quandoconvocadodentrodoprazodevalidadedesuaproposta;
+9.1.7. ensejar o retardamento da execução ou da entrega do objeto da contratação administrativa sem
+motivojustificado;
+9.1.8. apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa
+duranteoprocessodeInexigibilidadeouexecuçãodocontratoadministrativo;
+9.1.9.fraudaralicitaçãopúblicaoupraticaratofraudulentonaexecuçãodocontratoadministrativo;
+9.1.10.comportar-sedemodoinidôneooucometerfraudedequalquernatureza;
+9.1.11.praticaratosilícitoscomvistasafrustrarosobjetivosdocertame;
+9.1.12.praticaratolesivoprevistonoart.5ºdaLeinº12.846/2013.
+9.2.Serãoaplicadasaoresponsávelpelasinfraçõesadministrativasacimadescritasasseguintessanções:
+9.2.1. Advertência: quando o(a) Contratado(a) der causa à inexecução parcial do contrato administrativo,
+semprequenãosejustificaraimposiçãodepenalidademaisgrave(§2ºdoart.156daLeinº.14.133/2021);
+9.2.2.Impedimentodelicitarecontrataradministrativamente:quandopraticadasascondutasdescritasnas
+alíneas 9.1.2, 9.1.3, 9.1.4, 9.1.5, 9.1.6 e 9.1.7 do subitem acima deste contrato administrativo, sempre que
+nãosejustificaraimposiçãodepenalidademaisgrave(§4ºdoart.156daLeinº.14.133/2021);
+9.2.3. Declaração de inidoneidade para licitar e contratar administrativamente: quando praticadas as
+condutas descritas nas alíneas 9.1.8, 9.1.9, 9.1.10, 9.1.11 e 9.1.12 do subitem acima deste Contrato, bem
+como nas alíneas 9.1.2, 9.1.3, 9.1.4, 9.1.5, 9.1.6 e 9.1.7, que justifiquem a imposição de penalidade mais
+grave(§5ºdoart.156daLeinº.14.133/2021)
+9.3.Multa:
+9.3.1.moratóriade5%(cincoporcento)pordiadeatrasoinjustificadosobreovalordaparcelainadimplida,
+atéolimitede30(trinta)dias;
+9.3.1.1. O atraso superior a 30 (trinta) dias autoriza ao Contratante a promover a rescisão do contrato
+administrativopordescumprimentooucumprimentoirregulardesuascláusulas,conformedispõeoincisoI
+doart.137daLein.14.133/2021.
+9.3.2. compensatória de 10% (dez por cento) sobre o valor total do contrato administrativo, no caso de
+inexecuçãototaldoobjeto;
+9.4. A aplicação das sanções previstas neste contrato administrativo não exclui, em hipótese alguma, a
+obrigaçãodereparaçãointegraldodanocausadoaoContratante(§9ºdoart.156daLeinº.14.133/2021)
+9.5. Todas as sanções previstas neste contrato administrativo poderão ser aplicadas cumulativamente com
+amulta(art.156,§7ºdaLeinº.14.133/2021).
+9.6. Antes da aplicação da multa será facultada a defesa da Contratante no prazo de 15 (quinze) dias úteis,
+contadodadatadesuaintimação(art.157daLeinº.14.133/2021)
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página9de41
+9.7.Seamultaaplicadaeasindenizaçõescabíveisforemsuperioresaovalordopagamentoeventualmente
+devido pelo Contratante o(a) Contratado(a), além da perda desse valor, a diferença será descontada da
+garantiaprestadaouserácobradajudicialmente(§8ºdoart.156daLeinº.14.133/2021).
+9.8.Previamenteaoencaminhamentoàcobrançajudicial,amultapoderáserrecolhidaadministrativamente
+no prazo máximo de 15 (quinze) dias, a contar da data do recebimento da comunicação enviada pela
+autoridadecompetente.
+9.9.Aaplicaçãodassançõesrealizar-se-áemprocessoadministrativoqueassegureocontraditórioeaampla
+defesa a(o) Contratado(a), observando-se o procedimento previsto no caput e parágrafos do art. 158 da Lei
+nº14.133/2021,paraaspenalidadesdeimpedimentodelicitarecontratarededeclaraçãodeinidoneidade
+paralicitaroucontratar.
+9.10.Naaplicaçãodassançõesserãoconsiderados(§1ºdoart.156daLeinº.14.133/2021):
+9.10.1.anaturezaeagravidadedainfraçãocometida;
+9.10.2.aspeculiaridadesdocasoconcreto;
+9.10.3.ascircunstânciasagravantesouatenuantes;
+9.10.4.osdanosquedelaprovieremparaoContratante;
+9.10.5. a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações
+dosórgãosdecontrole.
+9.11.OsatosprevistoscomoinfraçõesadministrativasnaLeinº14.133/2021,ouemoutrasleisdelicitações
+econtratosdaAdministraçãoPúblicaquetambémsejamtipificadoscomoatoslesivosnaLeinº12.846/2013
+serãoapuradosejulgadosconjuntamente,nosmesmosautos,observadosoritoprocedimentaleautoridade
+competentedefinidosnareferidaLei(art.159daLeinº.14.133/2021).
+9.12. A personalidade jurídica do(a) Contratado(a) poderá ser desconsiderada sempre que utilizada com
+abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos neste contrato
+administrativoouparaprovocarconfusãopatrimonial,e,nessecaso,todososefeitosdassançõesaplicadas
+àpessoajurídicaserãoestendidosaosseusadministradoresesócioscompoderesdeadministração,àpessoa
+jurídicasucessoraouàempresadomesmoramocomrelaçãodecoligaçãooucontrole,defatooudedireito,
+como(a)Contratado(a),observados,emtodososcasos,ocontraditório,aampladefesaeaobrigatoriedade
+deanálisejurídicaprévia(art.160daLeinº.14.133/2021).
+9.13.OContratantedeverá,noprazomáximo15(quinze)diasúteis,contadodadatadeaplicaçãodasanção,
+informar e manter atualizados os dados relativos às sanções por ela aplicadas, para fins de publicidade no
+CadastroNacionaldeEmpresasInidôneaseSuspensas–CEIS–enoCadastroNacionaldeEmpresasPunidas
+–CNEP–,instituídosnoâmbitodoPoderExecutivoFederal(art.161daLeinº.14.133/2021).
+9.14.Assançõesdeimpedimentodelicitarecontrataredeclaraçãodeinidoneidadeparalicitaroucontratar
+sãopassíveisdereabilitaçãonaformadoart.163daLeinº14.133/2021.
+9.15.O(A)contratado(a)quedeixardecumpriràsexigênciasdesteeditaldecredenciamentoedoscontratos
+administrativos firmados com a Administração será descredenciado para a execução de qualquer objeto,
+semprejuízodassançõesprevistasnositensacima.
+10.1 O procedimento será divulgado no Sítio Oficial da PREFEITURA MUNICIPAL DE SABOEIRO descrito no
+rodapédopresenteAvisodeContrataçãoDiretaenoPortalNacionaldeContrataçõesPúblicas-PNCP.
+10.2Nocasodetodososfornecedoresrestaremdesclassificadosouinabilitados(procedimentofracassado),
+aAdministraçãopoderá:
+10.2.1Republicaropresenteavisocomumanovadata.
+10.DISPOSIÇÕESGERAIS
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página10de41
+10.2.2 Valer-se, para a contratação, de proposta obtida na pesquisa de preços que serviu de base ao
+procedimento, se houver, privilegiando-se os menores preços, sempre que possível, e desde que atendidas
+àscondiçõesdehabilitaçãoexigidas.
+10.3.3 Fixar prazo para que possa haver adequação das propostas ou da documentação de habilitação,
+conformeocaso
+10.3.4 As providências dos subitens acima poderão ser utilizadas se não houver o comparecimento de
+quaisquerfornecedoresinteressados(procedimentodeserto)
+10.3 Havendo a necessidade de realização de ato de qualquer natureza pelos fornecedores, cujo prazo não
+constedesteAvisodeContrataçãoDireta,deveráseratendidooprazoindicadopeloagentecompetenteda
+Administraçãonarespectivanotificação.
+10.4 Caberá ao fornecedor acompanhar as operações, ficando responsável pelo ônus decorrente da perda
+do negócio diante da inobservância de quaisquer mensagens emitidas pela Administração ou de sua
+desconexão.
+10.5 Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do
+certamenadatamarcada,asessãoseráautomaticamentetransferidaparaoprimeirodiaútilsubsequente,
+nomesmohorárioanteriormenteestabelecido,desdequenãohajacomunicaçãoemcontrário.
+10.6 No julgamento das propostas e da habilitação, a Administração poderá sanar erros ou falhas que não
+alterem a substância das propostas, dos documentos e sua validade jurídica, mediante despacho
+fundamentado, registrado em ata e acessível a todos, atribuindo-lhes validade e eficácia para fins de
+habilitaçãoeclassificação.
+10.7 As normas disciplinadoras deste Aviso de Contratação Direta serão sempre interpretadas em favor da
+ampliação da disputa entre os interessados, desde que não comprometam o interesse da Administração, o
+princípiodaisonomia,afinalidadeeasegurançadacontratação.
+10.8 Os fornecedores assumem todos os custos de preparação e apresentação de suas propostas e a
+Administração não será, em nenhum caso, responsável por esses custos, independentemente da condução
+oudoresultadodoprocessodecontratação.
+10.9EmcasodedivergênciaentredisposiçõesdesteAvisodeContrataçãoDiretaedeseusanexosoudemais
+peçasquecompõemoprocesso,prevaleceráasdesteAviso.
+10.10 Os licitantes ficam informados sobre os termos da Lei n.º 12.846, de 1º de agosto de 2013 (Lei
+Anticorrupção), que dispõe sobre a responsabilização administrativa e civil de pessoas jurídicas pela prática
+de atos lesivos contra a Administração Pública, em especial, ao constante no art. 5.º, inciso IV,
+correspondenteaosprocedimentoslicitatórios,indicandoquequalquerindíciodeconluio,oudeoutraforma
+defraudeaocertame,implicaráaosenvolvidosaspenalidadesprevistasnomencionadodiplomalegal.
+AnexoI TermodeReferência
+AnexoII ModelodePropostadePreços
+AnexoIII MinutadoTermodeContrato
+SABOEIRO-CE,13DEABRILDE2026
+11.ANEXOS
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página11de41
+________________________________________
+FRANCISCOCLODOALDODELIMA
+ORDENADOR(A)DEDESPESAS
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página12de41
+ANEXOI-TERMODEREFERÊNCIA
+1.1 O presente Termo de Referência tem como objeto da contratação CONTRATAÇÃO DE SOLUÇÃO DE
+SOFTWARE, EM AMBIENTE WEB, DE ASSINATURA DIGITAL E GESTÃO ELETRÔNICA DOS PROCESSOS DE
+CONTRATAÇÃO REGIDOS PELA LEI Nº 14.133/2021, VISANDO APOIAR A AUTUAÇÃO, TRAMITAÇÃO,
+ASSINATURADEACORDOCOMASDEMANDASDAPREFEITURAMUNICIPALDESABOEIRO..
+2.ESTIMATIVADECONSUMO
+ESPECIFICAÇÕESEESTIMATIVADACONTRATAÇÃO
+Item Descrição Unidade Qnt. Valor Total
+1
+CONTRATAÇÃO DE SOLUÇÃO DE SOFTWARE, EM
+AMBIENTE WEB, DE ASSINATURA DIGITAL E GESTÃO
+ELETRÔNICA DOS PROCESSOS DE CONTRATAÇÃO
+REGIDOS PELA LEI Nº 14.133/2021, VISANDO APOIAR A
+AUTUAÇÃO, TRAMITAÇÃO, ASSINATURA DE ACORDO
+COM AS DEMANDAS DA PREFEITURA MUNICIPAL DE
+SABOEIRO.
+Mês 12 R$5.400,00 R$64.800,00
+CONTRATAÇÃO DE SOLUÇÃO DE SOFTWARE, EM AMBIENTE WEB, DE ASSINATURA DIGITAL E GESTÃO ELETRÔNICA DOS PROCESSOS DE CONTRATAÇÃO REGIDOS PELA LEI
+Nº14.133/2021,VISANDOAPOIARAAUTUAÇÃO,TRAMITAÇÃO,ASSINATURADEACORDOCOMASDEMANDASDAPREFEITURAMUNICIPALDESABOEIRO.
+ValorTotal R$64.800,00
+3.DESCRIÇÃODAJUSTIFICATIVADACONTRATAÇÃOEFUNDAMENTAÇÃO
+A ausência de uma solução informatizada para a gestão eletrônica dos processos de contratação pública
+dificulta o controle, a transparência e a celeridade das atividades administrativas do órgão, especialmente
+considerando as exigências da Lei nº 14.133/2021. Os procedimentos manuais ou parcialmente digitalizados
+aumentamoriscodeextraviodedocumentos,perdadeprazos,inconsistênciaseretrabalho,alémdedificultar
+o acompanhamento integral das etapas e a rastreabilidade dos atos praticados. Isso impacta negativamente
+tanto a eficiência operacional quanto a governança dos processos, comprometendo a prestação de contas, a
+segurança jurídica e o atendimento às demandas de auditoria e controle externo.,A implementação de uma
+soluçãodesoftwareemambienteweb,especializadaemassinaturasdigitaisegestãoeletrônicadosprocessos
+de contratação, visa suprir tais lacunas, promovendo a automação, padronização e integridade dos dados.
+1.DASCONDIÇÕESGERAISDACONTRATAÇÃO
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página13de41
+Comadigitalizaçãocompletadosfluxos,serápossívelgarantirmaiortransparência,agilidadeeconformidade
+normativa desde a autuação até a assinatura dos instrumentos contratuais, inclusive permitindo a atuação
+remota dos agentes envolvidos. A solução proposta proporcionará ainda economia de recursos, redução de
+errosemaiorcapacidadederespostaàsdemandasdaadministraçãoedasociedade,alinhando-seàsmelhores
+práticas de governança pública.,Caso a contratação não seja realizada, persistirão as dificuldades no
+gerenciamento eficiente dos processos de contratação, expondo a administração a riscos de não
+conformidade,atrasos,aumentodecustosoperacionaisepossíveisquestionamentosdosórgãosdecontrole,
+alémdeprejudicaramodernizaçãoeoatendimentocélereàsdemandasdointeressepúblico.
+4.DESCRIÇÃODASOLUÇÃOCOMOUMTODO
+A contratação proposta consiste na implementação de uma solução de software em ambiente web,
+especializada em assinatura digital e gestão eletrônica dos processos de contratação pública, com aderência
+integral às exigências da Lei nº 14.133/2021. O sistema deverá permitir a autuação, tramitação, assinatura
+digital e acompanhamento de todos os processos licitatórios e contratuais da Prefeitura Municipal de
+Saboeiro, desde a fase inicial até a formalização dos instrumentos, promovendo automação, padronização e
+integridadedosdados.
+A solução deverá contemplar funcionalidades como controle de acesso por perfil, trilhas de auditoria,
+armazenamento seguro em nuvem, autenticação robusta, integração com outros sistemas administrativos e
+suporte a assinaturas digitais com validade jurídica reconhecida, preferencialmente conforme padrões ICP-
+Brasil. O acesso remoto e a responsividade do sistema são essenciais para garantir a atuação eficiente dos
+agentespúblicos,inclusiveemsituaçõesdeteletrabalho.
+Paraaexecuçãoadequada,énecessárioqueofornecedorasseguretreinamentoaosusuários,suportetécnico
+contínuo, atualizações para adequação normativa e mecanismos de backup automático. A manutenção
+preventiva e corretiva do sistema, bem como a assistência técnica, devem estar previstas contratualmente,
+garantindoadisponibilidadeeoplenofuncionamentodasolução.
+A escolha dessa solução está alinhada ao interesse público, pois proporciona maior transparência, agilidade,
+segurança jurídica e capacidade de resposta às demandas de auditoria e controle externo. Além disso,
+contribui para a modernização da gestão pública, redução de custos operacionais e mitigação de riscos
+associadosàgestãomanualouparcialmentedigitalizadadosprocessosdecontratação.
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página14de41
+A adoção do software especializado viabiliza o atendimento célere e eficiente das demandas administrativas
+edasociedade,promovendoaconformidadenormativa,arastreabilidadedosatospraticadoseagovernança
+dosprocessosdecontratação,emconsonânciacomasmelhorespráticasdegestãopúblicaeosprincípiosda
+administração.
+5.GARANTIADACONTRATAÇÃO
+Nãohaveráexigênciadagarantiadacontrataçãodosartigos96eseguintesdaLeinº14.133,de2021.
+6.DASUBCONTRATAÇÃO
+6.1Nãoéadmitidaasubcontrataçãodoobjetocontratual:
+A vedação à subcontratação na presente contratação de solução de software para gestão eletrônica e
+assinatura digital dos processos de contratação pública fundamenta-se na necessidade de controle direto
+sobre a execução do objeto, dada a natureza estratégica, a criticidade e a confidencialidade das informações
+processadas.
+A execução unitária do serviço é essencial para garantir a integridade, a segurança da informação e a
+responsabilizaçãodiretadocontratado,evitandoriscosdefragmentação,inconsistênciastécnicaseexposição
+a vulnerabilidades. A subcontratação poderia comprometer a padronização dos fluxos, dificultar a gestão
+contratual e aumentar os riscos operacionais, especialmente em relação à proteção de dados sensíveis e à
+conformidadenormativa.
+Aopçãoporvedarasubcontrataçãoestáemconsonânciacomoart.122daLeinº14.133/2021eobservaos
+princípios da motivação e da transparência (art. 5º), sendo proporcional à complexidade e à relevância do
+objeto. Tal medida não compromete a competitividade do certame, pois o mercado dispõe de fornecedores
+aptos a executar integralmente o serviço, assegurando o atendimento eficiente e seguro das demandas da
+administração.
+7.DASMICROEPEQUENASEMPRESAS
+7.1JustificativaparanãoAplicaçãodoTratamentoDiferenciadoàsME/EPP
+NopresentecasoanaturezadoobjetodalicitaçãoéincompatívelcomosbenefíciosprevistosnaLC123/00.
+Conforme indicado por Joel de Menezes Niebuhr no capítulo 8 do livro "Licitação Pública e Contrato
+Administrativo", há cenários em que o tratamento diferenciado pode ser desvantajoso em função da
+complexidade ou sofisticação do objeto licitado. Se anteriormente, em licitações semelhantes, as propostas
+maisvantajosasforamapresentadasporempresasdemaiorporte,pode-seinferirqueafastaressasempresas
+poderiacomprometeraobtençãodasmelhorescondiçõesparaaadministração(NIEBUHR,2024,Capítulo8).
+Considerandooobjetodapresentelicitação,verifica-sequeanaturezatécnicaeoperacionaldofornecimento
+é claramente indivisível, impossibilitando a fragmentação em cotas reservadas ou exclusivas para
+microempresas e empresas de pequeno porte (ME/EPP). A execução contratual exigeinteroperabilidade
+entreosdiversoscomponentes,padronizaçãotecnológicaecoordenaçãoúnica ,oqueimpedeaatuaçãode
+diferentes fornecedores em partes isoladas do serviço, sob pena de comprometimento da qualidade, da
+segurançaedaintegridadedoresultadofinal.
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página15de41
+Alémdisso,adivisãodoobjetogeraria riscosoperacionaissignificativos ,comoproblemasdecompatibilidade
+entreosequipamentos,atrasosdecorrentesdafaltadeintegraçãoentreprestadoresedificuldadesdegestão
+contratual pela Administração Pública. A centralização da responsabilidade em um único contratado é
+fundamentalparaassegurar arastreabilidadetécnica,ocumprimentodeprazoseagarantiadedesempenho
+contínuo e satisfatório. Dessa forma, a segmentação da execução representaria medida economicamente
+desvantajosaetecnicamenteinviável.
+Por fim, a decisão administrativa encontrapleno respaldo legalno §3º do art. 48 da Lei Complementar nº
+123/2006,queafastaaobrigatoriedadedecotasreservadasparaME/EPPnoscasosdeobjetosconsiderados
+indivisíveis,bemcomonoart.40,incisoXI,daLeinº14.133/2021,quepermiteanãodivisãodoobjetoquando
+tal medida for incompatível com a natureza do serviço ou contrária ao interesse público. Assim, a
+Administração adota solução que privilegia a eficiência, a segurança técnica e a adequada execução
+contratual.
+7.2. Na licitação, deverá ser assegurada, como critério de desempate, preferência de contratação para as
+microempresaseempresasdepequenoporte,queofertarlanceaté5%(cincoporcento)superioraomelhor
+lance,nostermosdo§2ºdoart.44daLC123/2006;
+8.DAVIGÊNCIACONTRATUAL
+8.1Oprazodevigênciadacontrataçãoéde 12Meses,contadodoiníciodavigênciadescritonoinstrumento
+contratual,conformedispõeoart.105daLeinº14.133,de1ºdeabrilde2021.
+9.MODELOSDEEXECUÇÃOCONTRATUAL
+CondiçõesdeExecução
+9.1Aexecuçãodoobjetoseguiráaseguintedinâmica:
+Iníciodaexecuçãodoobjeto:1diasdaassinaturadocontratooudaemissãodaordemdeserviço;
+9.2 A fiscalização da contratação, decorrente desta DISPENSA ELETRÔNICA SEM DISPUTA de licitação, será
+acompanhada e fiscalizada por servidor da Administração, especialmente designados, nos termos do artigo
+117daLeiFederal14.133/2021.
+9.3 A contratante deverá indiciar um responsável legal, através de documento encaminhado, indicando os
+respectivos contatos (e-mail, celular e WhatsApp), com poderes para representá-lo na execução do contrato
+decorrente,objetodestetermodereferência.
+9.4Descriçãodetalhadadosmétodos,rotinas,etapas,tecnologias,procedimentos,frequênciaeperiodicidade
+deexecuçãodotrabalho:
+ A solução consiste em um software de apoio à gestão eletrônica dos processos de contratação,
+disponibilizado em ambiente web, com módulo de assinatura digital e serviços correlatos (implantação,
+parametrização, suporte, manutenção e treinamento), destinado a apoiar a autuação, tramitação,
+produção, assinatura, armazenamento e gestão dos processos e documentos relacionados às contratações
+públicasregidaspelaLeinº14.133/2021,especialmente:
+a)formalizaçãodademanda,planejamento,seleçãodofornecedor,contrataçãoeexecuçãocontratual;
+b)instruçãoeletrônicadeprocessosdelicitaçãoecontrataçãodireta;
+c)geração,assinaturadigital,guardaerecuperaçãodedocumentosepeçasprocessuais;
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página16de41
+d) comunicação eletrônica com unidades internas e, quando aplicável, com fornecedores e demais
+interessados.
+Asoluçãodevecontemplarosseguinteselementos:
+a)Softwarecomoserviço(SaaS),acessívelvianavegador,emambientewebseguro;
+b)Serviçosdeimplantação,parametrizaçãoecustomização,paraadequaçãoàrealidadedoórgão;
+c)Serviçosdesuportetécnico,manutençãocorretiva,adaptativaeevolutiva;
+d)Capacitaçãoinicialecontínuadosusuários;
+e)Módulosderelatóriosepainéisgerenciaisparaacompanhamentodosprocessosdecontratação;
+f) Funcionalidades para produção, assinatura digital, guarda e recuperação de documentos eletrônicos,
+preservandoautenticidade,integridade,confidencialidadeerastreabilidade;
+g) Permitir a autuação eletrônica dos processos de contratação, com numeração única, identificação do
+objeto,unidadedemandante,interessadoseresponsáveis;
+h) Permitir o registro e a organização dos documentos por fases do processo (planejamento, seleção do
+fornecedor,contratação,execução,encerramento);
+i) Permitir a elaboração, juntada e gerenciamento de documentos em meio eletrônico (despachos, notas
+técnicas,pareceres,relatórios,atas,minutasdeeditalecontrato,decisões,notificações,entreoutros);
+j) Controlar o fluxo de tramitação eletrônica entre unidades e usuários, com registro de remetente,
+destinatário,dataehoradecadamovimentação;
+k)Disponibilizarmódulodeassinaturadigital,paraassinaturadedocumentosdoprocessodecontratação;
+l)Permitiraassinaturamúltipladeummesmodocumentopordiferentesperfis(porexemplo,parecerista,
+gestor,autoridadecompetente),conformeparametrizaçãodoórgão;
+m) Disponibilizar mecanismo de verificação da autenticidade e integridade dos documentos assinados
+digitalmente,inclusiveapósodownload;
+n) Permitir o registro de tarefas, prazos e responsáveis, com avisos e alertas de vencimento associados às
+etapasdoprocesso;
+o)Permitiroarmazenamentoearecuperaçãodeprocessosedocumentoseletrônicos,commecanismosde
+pesquisapornúmerodoprocesso,objeto,unidade,interessado,tipodedocumento,período,entreoutros
+filtros;
+p) Permitir o registro e a guarda de comunicações eletrônicas relacionadas ao processo (notificações,
+intimações, convites, pedidos de esclarecimento, respostas), com associação automática ao processo
+correspondente;
+q) Disponibilizar trilhas de auditoria contendo histórico de acessos, alterações, assinaturas, inclusões,
+exclusõesemovimentaçõesdoprocesso;
+r) Permitir, quando tecnicamente viável, a integração com sistemas corporativos do órgão (protocolo,
+gestão de pessoas, compras, contratos, PNCP, entre outros), para compartilhamento de dados e
+documentos;
+s) Gerar relatórios gerenciais sobre a situação dos processos (quantitativo por fase, por unidade, por tipo
+decontratação,porsituação–emelaboração,emanálise,concluídoetc.);
+t) Permitir o encerramento eletrônico do processo de contratação, com registro do despacho final e
+definiçãodeprazosdeguarda,conformeregrasarquivísticasaplicáveis.
+FUNCIONALIDADESDOSISTEMADEASSINATURADIGITALEPROCESSOELETRÔNICODECONTRATAÇÃO
+Asoluçãodeveráincorporar,nomínimo,asseguintesfuncionalidadesespecíficas:
+a)Assinaturadigitaldedocumentos:
+a.1)Permitiraassinaturadigitaldedocumentosporusuáriosinternos;
+a.2) Permitir a assinatura digital por mais de um signatário em um mesmo documento, com ordem de
+assinaturaconfigurável;
+a.3)Registrardatadaassinatura,bemcomoaidentificaçãoinequívocadosignatário;
+a.4)Assegurarquequalqueralteraçãoposterioraodocumentoassinadoinvalideaassinatura,preservando
+aintegridadedoconteúdo;
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página17de41
+a.5) Permitir a verificação da validade das assinaturas digitais, inclusive por partes externas ao órgão,
+quandoodocumentoforexportado.
+b)Gestãoeletrônicadoprocessodecontratação:
+b.1) Permitir a autuação eletrônica de processos de contratação, com geração automática de número de
+processoeregistrodosdadosbásicos;
+b.2) Permitir a inclusão, organização e classificação de documentos por tipo e por fase, com controle de
+versões;
+b.3) Controlar a tramitação eletrônica entre unidades e usuários, com registro de movimentações, prazos
+eresponsáveis;
+b.4) Permitir a vinculação entre documentos correlatos (por exemplo, parecer jurídico vinculado à minuta
+deedital;decisãodeadjudicaçãovinculadaaorelatóriodejulgamento);
+b.5) Permitir a juntada de documentos provenientes de outros sistemas (por exemplo, atas de sessões de
+pregão eletrônico, documentos do sistema de dispensas, relatórios extraídos de plataformas externas),
+preservandometadadosdeorigem.
+c)Comunicaçãoeintimaçõeseletrônicas:
+c.1) Permitir o envio de comunicações eletrônicas a unidades internas e, quando aplicável, a fornecedores
+edemaisinteressados,comregistrodeenvioerecebimento;
+c.2)Permitiroregistrodeciênciaeletrônica,quandohouveressemecanismo,ouocontroledeprazospara
+ciênciapresumida;
+c.3)Associarautomaticamenteascomunicaçõesexpedidaseseuscomprovantesaoprocessoeletrônicode
+contrataçãocorrespondente.
+d)Painéiserelatóriosdeacompanhamento:
+d.1) Disponibilizar painéis de controle para acompanhamento dos processos em tramitação, por unidade,
+porresponsáveleporfase;
+d.2) Permitir a extração de relatórios em formatos abertos (por exemplo, planilhas) para apoio à gestão,
+monitoramentoeprestaçãodecontas;
+d.3)Permitiraconfiguraçãodeindicadoresbásicos(porexemplo,quantidadedeprocessosporfase,tempo
+médioemcadaetapa,processosematraso).
+e)Trilhasdeauditoriaeregistrosdeacesso:
+e.1) Manter registros de acesso aos processos e documentos, com identificação do usuário, data, hora e
+operaçãorealizada;
+e.2)Permitiraemissãoderelatóriosdeauditoriaparaapoiaratividadesdecontroleinternoeexterno;
+e.3)Protegerosregistrosdeauditoriacontraalteraçõesnãoautorizadas.
+SERVIÇOSDEIMPLANTAÇÃO,SUPORTEECAPACITAÇÃO
+Ocontratadodeveráprestar,nomínimo:
+a) Implantação e parametrização inicial, incluindo configuração de perfis, fluxos de trabalho, tipos e
+modelosdedocumentos,bemcomointegraçõesprevistascomsistemascorporativosdoórgão;
+b) Migração ou cadastro inicial de modelos de documentos e, quando aplicável, de processos em curso,
+conformecritériosaseremdefinidospeloórgão;
+c) Treinamento inicial para usuários-chave e demais perfis, com material didático (manuais, vídeos ou
+trilhasdeaprendizagem)emlínguaportuguesa;
+d) Suporte técnico durante a vigência contratual, por canal remoto, em dias e horários a serem
+especificados,comprazosmáximosderespostaesoluçãoconformeníveisdecriticidadedoschamados;
+e) Atualizações corretivas, adaptativas e evolutivas do sistema, inclusive quanto a alterações normativas
+relevantes em matéria de processos eletrônicos, licitações e contratos, sem ônus adicional quando
+compatíveiscomoescopocontratado.
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página18de41
+10.GESTÃOEFISCALIZAÇÃOCONTRATUAL
+10.1 O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as
+normas da Lei nº 14.133, de 1º de abril de 2021, respondendo cada parte pelas consequências de sua
+inexecuçãototalouparcial.
+10.2 Em caso de impedimento, ordem de paralisação ou suspensão do contrato por iniciativa da
+Administração, o cronograma de execução será automaticamente prorrogado por prazo equivalente,
+mediantesimplesanotaçãoporapostila,nostermosdoart.124daLeinº14.133/2021.
+10.3AscomunicaçõesentreaAdministraçãocontratanteeacontratadaserãofeitasporescrito,inclusivepor
+meio eletrônico com certificação de autenticidade, quando necessário, ou conforme endereço eletrônico
+indicadopelacontratadaemsuapropostacomercial.
+10.4 A Administração poderá convocar o representante da contratada a qualquer momento para adoção de
+providênciasimediatasrelativasàexecuçãodocontrato.
+10.5Apósaassinaturadocontrato,poderáserconvocadareuniãoinicialcomorepresentantedacontratada
+paraapresentaçãodoplanodefiscalização,queconterá:
+a)obrigaçõescontratuais;
+b)mecanismosdefiscalização;
+c)estratégiasdeexecuçãodoobjeto;
+d)planocomplementardeexecução(quandohouver);
+e)métododeaferiçãoderesultados;
+f)sançõesaplicáveis;
+g)canaisdecomunicaçãocomogestorefiscaisdocontrato.
+PrepostodaContratada
+10.6Acontratadadeverádesignarformalmente,antesdoiníciodaexecução,umprepostocompoderespara
+representá-lanaexecuçãodocontrato,cujasatribuiçõesconstarãoexpressamentedotermodedesignação.
+10.7Oprepostodeverápermanecernolocaldaexecuçãodoobjetoduranteavigênciadacontratação,salvo
+motivojustificadoaceitopelaAdministração.
+10.8 A Administração poderá, mediante justificativa formal, recusar a designação ou a permanência do
+prepostoindicado,devendoacontratadaindicaroutroprofissional,semônusadicional.
+FiscalizaçãodoContrato(art.117daLeinº14.133/2021)
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página19de41
+10.9 A execução contratual será acompanhada e fiscalizada por um ou mais fiscais designados formalmente
+pela autoridade competente, com atribuições específicas conforme a natureza da fiscalização: técnica ou
+administrativa.
+FiscalizaçãoTécnica
+10.10 Compete ao fiscal técnico verificar o cumprimento das condições contratuais, assegurando a
+conformidadedaexecuçãocomospadrõesdequalidadeexigidos.
+10.10.1 O fiscal técnico deverá registrar, no histórico de gerenciamento do contrato, todas as ocorrências
+relevantes,descrevendoeventuaisfaltasoudefeitoseasmedidascorretivasnecessárias(art.117,§1º).
+10.10.2 O fiscal técnico notificará a contratada sempre que verificar irregularidades, fixando prazo para
+correção.
+10.10.2.1 Quando a irregularidade ultrapassar sua competência, deverá comunicar o gestor do contrato em
+tempohábilparaadoçãodasprovidênciascabíveis.
+10.10.3 Ocorrências que possam comprometer o cronograma contratual deverão ser comunicadas de
+imediatoaogestor.
+10.10.4 O término da execução contratual será comunicado pelo fiscal técnico ao gestor, visando subsidiar
+eventualprorrogaçãoounovacontratação.
+FiscalizaçãoAdministrativa
+10.11Ofiscaladministrativoéresponsávelporacompanhar:
+amanutençãodascondiçõesdehabilitaçãodacontratada;
+oempenhoepagamento;
+garantiascontratuais;
+glosas;
+apostilaseaditivos.
+10.11.1 Em caso de descumprimento contratual, deverá atuar tempestivamente e comunicar o gestor para
+quedelibereasmedidascabíveis.
+GestãodoContrato
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página20de41
+10.12Ogestordocontratocoordenarátodasasaçõesdefiscalização,manteráatualizadososregistrosformais
+de execução e elaborará relatórios sobre o cumprimento do objeto, conforme art. 117, § 2º da Lei nº
+14.133/2021.
+10.13 Caberá ao gestor consolidar as informações dos fiscais, avaliar riscos e informar, quando necessário, à
+autoridadesuperiorsobresituaçõesqueexijamdeliberaçãoestratégicaoumedidasdisciplinares.
+10.14 Deverá também acompanhar a regularidade fiscal e trabalhista da contratada e controlar pendências
+queimpactemaliquidaçãoeopagamentocontratual.
+10.15 O gestor emitirá parecer sobre o desempenho da contratada, com base em indicadores objetivos
+definidosnoTR,incluindohistóricodepenalidadesecumprimentodasobrigaçõescontratuais.
+10.16 Na hipótese de infrações contratuais, o gestor dará início ao processo administrativo de
+responsabilização,conformeprevistonoart.158daLeinº14.133/2021.
+10.17 Ao final do contrato, deverá elaborar relatório conclusivo, registrando o cumprimento dos objetivos
+pactuados,comrecomendaçõesparaaprimoramentodascontrataçõesfuturas.
+10.18 O gestor é responsável por remeter à unidade competente os documentos necessários à liquidação e
+pagamento,novaloraferidopelafiscalizaçãocontratual.
+11.CRITÉRIODESELEÇÃO
+O fornecedor será selecionado por meio da realização de procedimento deLICITAÇÃO, na modalidade
+DISPENSAELETRÔNICASEMDISPUTA ,comadoçãodocritériodejulgamentopelo MENORPREÇO.
+Formadefornecimento
+OserviçoobjetoseráCONTINUADO.
+12.DAPARTICIPAÇÃODECONSÓRCIOS
+12.1 É vedada a participação de licitantes sob a forma de consórcio, nos termos do art. 15, §§ 1º a 5º da Lei
+nº14.133/2021.
+12.2 A participação de consórcios no presente procedimento foi vedada por decisão discricionária da
+Administração,conformeprevistonoart.15 daLeinº14.133/2021.Taldecisãofundamenta-senaanáliseda
+conveniência e oportunidade administrativas, observando as peculiaridades do objeto licitado e os riscos
+contratuaisenvolvidos.
+Sobre o tema, Marçal Justen Filho (Comentários à lei de licitações e contratos administrativos, 12. ed., São
+Paulo:Dialética,p.410)assevera:
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página21de41
+Oatoconvocatórioadmitiráounãoaparticipaçãodeempresasemconsórcio.Trata-
+se de escolha discricionária da Administração Pública, o que evidentemente não
+significaautorizaçãoparadecisõesarbitráriasouimotivadas.
+Eassimconclui:
+Admitir ou negar a participação de consórcios é o resultado de um processo de
+avaliação do mercado em face do objeto a ser licitado e da ponderação dos riscos
+inerentes à atuação de uma pluralidade de sujeitos associados para a execução do
+objeto.
+A jurisprudência do Tribunal de Contas da União (TCU), a exemplo do Acórdão nº 2813/2004 – 1ª Câmara,
+respalda a prerrogativa da Administração de avaliar, conforme o caso concreto, os riscos e benefícios da
+atuação de empresas consorciadas, especialmente no que se refere à responsabilidade solidária dos
+consorciados em obrigações trabalhistas, previdenciárias e contratuais, o que pode comprometer a regular
+execuçãodocontrato,verbis:
+26. O art. 33 da Lei de Licitações expressamente atribui à Administração a
+prerrogativa de admitir a participação de consórcios. Está, portanto, no âmbito da
+discricionaridade da Administração. Isto porque, ao nosso ver, a formação de
+consórcio tanto pode se prestar a fomentar a concorrência (consórcio de empresas
+menores que, de outra forma, não participariam do certame), quanto a cerceá-la
+(associação de empresas que, caso contrário, concorreriam entre si). Com os
+exemplos fornecidos pelo Bacen, vemos que é prática comum a não-aceitação de
+consórcios.
+Considerando, ainda, a existência de empresas com plena capacidade técnica e operacional individual para
+executar o objeto licitado, avedação àparticipação de consórcios não representaafrontaàcompetitividade,
+tampoucocomprometeosprincípiosdaeconomicidadeemoralidadeadministrativa.
+Dessa forma, a decisão de vedar a participação de consórcios encontra-se devidamente motivada, alinhada
+aos parâmetros legais e jurisprudenciais vigentes, e amparada em juízo técnico da Administração quanto à
+adequaçãodamedidaaosinteressespúblicosenvolvidos.Trata-se,portanto,deescolhalegítima,proporcional
+e coerente com os objetivos do certame, garantindo a ampla competitividade entre empresas aptas, sem
+comprometerasegurançajurídica,aeficiênciacontratualeosprincípiosqueregemacontrataçãopública.
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página22de41
+13.HABILITAÇÃO
+13.1 HABILITAÇÃOJURÍDICA
+13.1.1 No caso de empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo da
+JuntaComercialdarespectivasede;
+13.1.2 Em se tratando de microempreendedor individual – MEI: Certificado da Condição de
+MicroempreendedorIndividual–CCMEI,cujaaceitaçãoficarácondicionadaàverificaçãodaautenticidadeno
+sítiowww.portaldoempreendedor.gov.br;
+13.1.3Nocasodesociedadeempresária,atoconstitutivo,estatutooucontratosocialemvigor,devidamente
+registradonaJuntaComercialdarespectivasede;
+13.1.4 No caso de ser o participante sucursal, filial ou agência, inscrição no Registro Público de Empresas
+Mercantisondeopera,comaverbaçãonoRegistroondetemsedeamatriz;
+13.1.5 No caso de sociedade simples: inscrição do ato constitutivo no Registro Civil das Pessoas Jurídicas do
+localdesuasede,acompanhadadeprovadaindicaçãodosseusadministradores;
+13.1.6 No caso de cooperativa: ata de fundação e estatuto social em vigor, com a ata da assembleia que o
+aprovou, devidamente arquivado na Junta Comercial ou inscrito no Registro Civil das Pessoas Jurídicas da
+respectivasede,bemcomooregistrodequetrataoart.107daLeinº5.764,de1971;
+13.1.7NocasodeempresaousociedadeestrangeiraemfuncionamentonoPaís:decretodeautorização;
+13.1.8 No caso de atividade adstrita a uma legislação específica: ato de registro ou autorização para
+funcionamentoexpedidopeloórgãocompetente.
+13.1.9 Os documentos acima deverão estar acompanhados de todas as alterações ou da consolidação
+respectiva.
+13.2Habilitaçãofiscal,socialetrabalhista
+13.2.1ProvadeinscriçãonoCadastroNacionaldePessoaJurídica(CNPJ);
+13.2.2 Prova de inscrição no Cadastro de Contribuintes Estadual, comprovando possuir Inscrição Habilitada
+nocadastrodecontribuintesestadual,ouProvadeInscriçãonoCadastrodeContribuintesMunicipalquando
+setratardeprestadordeserviço.
+13.2.3ProvaderegularidadefiscalperanteaFazendaNacional,medianteapresentaçãodecertidãoexpedida
+conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da Fazenda
+Nacional (PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União (DAU) por elas
+administrados, inclusive aqueles relativos à Seguridade Social, nos termos da Portaria Conjunta nº 1.751, de
+02/10/2014,doSecretáriodaReceitaFederaldoBrasiledaProcuradora-GeraldaFazendaNacional.
+13.2.4 Prova de regularidade com a Fazenda Estadual, relativa ao domicílio ou sede do licitante, mediante a
+CertidãoNegativaouPositivacomEfeitosdeNegativadeDébitoseCertidãoNegativaouPositivacomEfeitos
+deNegativadeDébitosdaDívidaAtiva,expedidapelaSecretariadaFazendaEstadual;
+13.2.5ProvaderegularidadecomaFazendaMunicipal,relativaaodomicílioousededolicitante,mediantea
+CertidãoNegativaouPositivacomEfeitosdeNegativa,deDébitoseCertidãoNegativaouPositivacomEfeitos
+deNegativadeDébitosdaDívidaAtiva,expedidapelaSecretariadaFazendaMunicipal;
+13.2.6ProvaderegularidadecomoFundodeGarantiadoTempodeServiço(FGTS);
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página23de41
+13.2.7Declaração de que não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+empregamenorde16anos,salvomenor,apartirde14anos,nacondiçãodeaprendiz,nostermosdoartigo
+7°,XXXIII,daConstituição;
+13.2.8ProvadeinexistênciadedébitosinadimplidosperanteaJustiçadoTrabalho,medianteaapresentação
+de certidão negativa ou positiva com efeito de negativa, nos termos do Título VII-A da Consolidação das Leis
+doTrabalho,aprovadapeloDecreto-Leinº5.452,de1ºdemaiode1943;
+13.2.9Ofornecedorenquadradocomomicroempreendedorindividualquepretendaauferirosbenefíciosdo
+tratamento diferenciado previstos na Lei Complementar n. 123, de 2006, estará dispensado da prova de
+inscriçãonoscadastrosdecontribuintesestadualemunicipal.
+13.3QualificaçãoTécnica
+13.3.1 Comprovação de aptidão técnica-operacional para execução de serviço de complexidade tecnológica
+e operacional equivalente ou superior com o objeto desta contratação, ou com o item pertinente, por meio
+daapresentaçãodecertidõesouatestados,porpessoasjurídicasdedireitopúblicoouprivado.
+13.3.2 Os atestados de capacidade técnica poderão ser apresentados em nome da matriz ou da filial do
+licitante.
+13.3.3 O fornecedor disponibilizará todas as informações necessárias à comprovação da legitimidade dos
+atestados ou certidões, apresentando, quando solicitado pela Administração, cópia do contrato que deu
+suporte à contratação, endereço atual da CONTRATANTE e local em que foi executado o objeto contratado,
+dentreoutrosdocumentos.
+13.3.4Somentepoderãoseraceitosatestadosdecapacidadetécnicaexpedidosapósaconclusãodocontrato
+ou se decorrido, no mínimo, um ano do início de sua execução, exceto se houver sido firmado para ser
+prestadoemprazoinferior.
+13.3.5Osatestadosoucertidõesquenãopossuíremasinformaçõesmínimasparaasuaanáliseserãoobjeto
+dediligência.
+14.RECEBIMENTODOOBJETO
+14.1Osserviçoscontratadosserãorecebidosemduasetapas,conformeoart.140,I,daLei14.133/2021:
+a) provisoriamente, por termo de recebimento provisório lavrado pelos fiscais técnico, administrativo ou
+setorial,noatodaaferiçãodaetapaoudaparcelaexecutada;
+b)definitivamente,apósatestedeconformidade,apósaaceitaçãoformalpelaAdministração.
+14.1.1 Orecebimentoprovisórioocorrerámediante:
+14.1.2 apresentação da nota fiscal ou documento de cobrança equivalente acompanhada do relatório
+técnicodacontratada;
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página24de41
+14.1.2VerificadadesconformidadecomoTermodeReferênciaouaproposta,oserviçopoderáserrejeitado
+total ou parcialmente, inclusive antes do recebimento provisório. A contratada deverá corrigir ou refazer o
+serviçoematé5(cinco)diasúteiscontadosdanotificação,semprejuízodassançõescabíveis.
+14.1.3Concluídaaverificaçãodaconformidadetécnica,administrativaecontratual,orecebimentodefinitivo
+seráformalizadoematé10(dez)diasúteisacontardorecebimentoprovisório/notafiscal.
+14.1.4 O prazo do subitem anterior poderá ser prorrogado, uma única vez e por igual período, mediante
+justificativa formal do gestor quando forem necessárias diligências técnicas adicionais para comprovar o
+atendimentodasexigênciascontratuais.
+14.1.5 Havendo controvérsia quanto à dimensão, qualidade ou quantidade do serviço executado, aplicar-se-
+áoart.143daLei14.133/2021:aparcelaincontroversapoderáserfaturadaepaga,permanecendosuspenso
+opagamentodapartecontrovertidaatésoluçãodadivergência.
+14.1.6 Os prazos previstos nos subitens 14.1.3 e 14.1.4 ficarão suspensos enquanto a contratada corrigir
+inconsistênciasapontadasnaexecuçãodoserviçoounadocumentaçãofiscal.
+14.1.7Orecebimentoprovisóriooudefinitivonãoeximeacontratadadaresponsabilidadecivilpelasolideze
+segurança dos serviços nem da responsabilidade ético-profissional pela execução perfeita, nos termos do §
+2ºdoart.140daLei14.133/2021.
+15.CRITÉRIOSDEPAGAMENTO
+15.1 O pagamento à contratada será condicionado à execução regular do objeto contratual e ocorrerá
+mediante apresentação daNota Fiscal ou documento de cobrança equivalente, que será submetido ao
+processo de liquidação, nos termos dos arts. 63 da Lei nº 4.320/64 e 68 da Lei nº 14.133, de 1º de abril de
+2021.
+15.2 Recebido o documento fiscal,correrá o prazo de até 10 (dez) dias úteis para a liquidação da despesa,
+prorrogávelporigualperíodo,desdequedevidamentejustificadoeregistradonoprocesso.
+15.3 Para fins de liquidação, o setor competente verificará se o documento fiscal contém, no mínimo, os
+seguinteselementos:
+a)prazodevalidadedodocumento;
+b)datadeemissão;
+c)dadosdocontratoedoórgãocontratante;
+d)períodoaqueserefereaexecuçãocontratual;
+e)valorbrutoelíquidoapagar;
+f)destaquedetributoseretençõescabíveis.
+15.4 A nota fiscal ou instrumento equivalentedeverá estar acompanhada das certidões de regularidade
+fiscaletrabalhistajuntoaosseguintesórgãos:
+ ReceitaFederaldoBrasil(inclusivePrevidênciaSocial),
+ JustiçadoTrabalho(CNDT),
+ FGTS(CEF),
+ FazendaEstadualeMunicipal(tributosedívidaativa).
+15.5 Em caso de erro, omissão ou ausência de documentos necessários à liquidação, a despesa ficará
+sobrestadaatéqueacontratadaregularizeasituação, semônusparaaAdministração ,reiniciando-seoprazo
+apósacomprovaçãodaregularização.
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página25de41
+15.6 Verificada situação deirregularidade fiscal da contratada, a Administração notificará a empresa para
+que,ematé5(cinco)diasúteis ,regularizesuasituaçãoouapresentedefesa.Esteprazopoderáserprorrogado
+umaúnicavez,porigualperíodo,acritériodaAdministração.
+15.7Casoacontratadanãoregularizeasituaçãoouadefesasejaconsideradaimprocedente,ocontratante:
+a)comunicaráofatoaosórgãosfiscalizadorescompetentes;
+b)informarásobreaexistênciadepagamentoaserrealizado;
+c)adotará,senecessário,medidaspararescisãocontratual,asseguradoocontraditórioeaampladefesa.
+15.8 Caso o objeto tenha sidoefetivamente executado, os pagamentos serão realizados normalmente até
+decisãoadministrativaquantoàrescisão,casoairregularidadefiscalpersista.
+15.9 O pagamento será efetuadoem até 30 (trinta) diascontados dafinalização da liquidação da despesa,
+pormeiode ordembancária,emcontacorrenteinformadapreviamentepelacontratada.
+15.10Considera-secomodatadopagamentoaquelaemquea ordembancáriaforemitida .
+15.11 No ato do pagamento, será efetuada aretenção dos tributos e contribuições previstos na legislação
+vigente,inclusiveaquelasincidentessobreserviços(INSS,IRRF,CSLL,PIS,COFINS,ISSetc.).
+15.11.1 Independentemente do que conste na planilha de preços,serão retidos os tributos com base nos
+percentuaislegaisvigentes ,conformeanaturezadoserviçooufornecimento.
+15.12 A contratada optante pelo Simples Nacional, nos termos da Lei Complementar nº 123/2006,não
+sofrerá retençõesrelativas aos tributos abrangidos por esse regime,desde que comprove formalmente sua
+condição,mediantedocumentooficialválidonomomentodopagamento
+16.DISPONIBILIDADEORÇAMENTÁRIA
+16.1As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados
+no Orçamento Geral da PREFEITURA MUNICIPAL DE SABOEIRO deste exercício, na dotação abaixo
+discriminada:
+AdotaçãorelativaaosexercíciosfinanceirossubsequentesseráindicadaapósaprovaçãodaLeiOrçamentária
+respectivaeliberaçãodoscréditoscorrespondentes,medianteapostilamento.
+DOTAÇÃOORÇAMENTÁRIA
+UNIDADE CLASS.PROGRAMÁTICA NATUREZADADESPESA
+0501 SECRETARIA MUNICIPAL DE
+FINANÇAS
+04 123 0002 2.007 GERENCIAMENTO E
+MANUTENÇÃO DA SECRETARIA DE
+FINANÇAS
+3.3.90.39.00 OUTROS SERVIÇOS DE
+TERCEIROS-PESSOAJURÍDICA
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página26de41
+DISPENSAELETRÔNICASEMDISPUTA-ELETRÔNICANº041301/2026
+PrezadosSenhores,
+Pelo presente, submetemos à apreciação de V. Sra. a nossa proposta relativa à licitação em epígrafe,
+assumindo inteira responsabilidade por quaisquer erros ou omissões que venham a ser verificados na
+preparação.
+1. PROPOSTADEPREÇOS
+ITEM DESCRIÇÃO MARCA QUANT. V.UNITÁRIO V.TOTAL
+VALORGLOBALR$____(POREXTENSO)
+2. PROPONENTE
+RAZÃOSOCIAL:
+CNPJ:
+ENDEREÇO:
+TELEFONE:
+FAX:
+E-MAIL:
+3. REPRESENTANTELEGALQUEASSINARÁAATADEREGISTRODEPREÇOSE/OUOCONTRATO
+NOME:
+CPF:
+RG:
+NACIONALIDADE:
+ESTADOCIVIL:
+PROFISSÃO:
+ENDEREÇOCOMPLETO:
+ANEXOII-MODELOCARTAPROPOSTA
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página27de41
+4. PRAZODEVALIDADEDAPROPOSTA
+5. DADOSBANCÁRIOSDAEMPRESA
+Declaramos que estamos ciente e concordamos com as condições contidas no edital e seus anexos,
+bemcomodequeapropostaapresentadacompreendeaintegralidadedoscustosparaatendimento
+dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas
+infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes
+nadatadesuaentregaemdefinitivoequecumpreplenamenteosrequisitosdehabilitaçãodefinidos
+noinstrumentoconvocatório.
+Localedata
+Nomeeassinaturadorepresentantelegaldaempresa
+(Nºdaidentidadedodeclarante)
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página28de41
+ANEXO III - MINUTA DO CONTRATO
+CONTRATO N° ________ /____
+PROCESSO DE ORIGEM
+Modalidade da Contratação
+DISPENSA ELETRÔNICA SEM DISPUTA
+Processo Administrativo Número
+G0GJYMZ488T4DH
+ProcessoLicitatórioNúmero
+041301/2026
+Contrato Número
+CONTRATANTE
+Unidade Administrativa
+undefined
+Endereço
+Travessa Senador Miguel 15 - Centro,
+Saboeiro/CE
+Responsável
+FRANCISCO CLODOALDO DE LIMA
+VIGÊNCIA CONTRATUAL
+Início
+Término
+Tipo de Contrato
+CONTRATADO
+RazãoSocial
+Endereço
+Representante
+DISPOSIÇÕESPRELIMINARES
+O presente contrato rege-se pela legislação
+vigente, especialmente pela Lei nº
+14.133/2021, pelo edital e demais
+documentosqueointegram.
+VALOR DO CONTRATO
+GESTOR DE CONTRATO FISCAL DE CONTRATO
+OBJETO CONTRATUAL
+PREÂMBULO
+PREFEITURAMUNICIPALDESABOEIRO
+SECRETARIAMUNICIPALDEFINANÇAS
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página29de41
+PREFEITURA MUNICIPAL DE SABOEIRO, inscrita no CNPJ nº 07.811.946/0001-87 sediada
+na Travessa Senador Miguel 15 - Centro, Saboeiro/CE, neste caso representada pelo
+representante legal do(a) undefined o(a) Sr(a). FRANCISCO CLODOALDO DE LIMA ,
+doravante designadoCONTRATANTE e a empresaXXXXX inscrita no CNPJ nºXXXXX,
+com sede naXXXXX neste ato representado porXXXXX, inscrito no CPF nºXXXXX,
+doravante denominado CONTRATADO(A), em observância às disposições da Lei nº
+14.133, de 1º de abril de 2021, acordam em assinar o presenteTERMO DE CONTRATO,
+decorrente do Processo de Contratação em epígrafe, mediante as cláusulas e condições
+a seguir enunciadas.
+CLÁUSULA PRIMEIRA – DO OBJETO E DA VINCULAÇÃO (art. 92, I e II)
+1.1 – O presente instrumento tem por objetoXXXXX, de acordo com as especificações e
+condições definidas no Termo de Referência e em conformidade com a proposta de preço
+apresentada pelaCONTRATADA.
+CLÁUSULA SEGUNDA – DO PREÇO (art. 92, V)
+2.1 – O valor do presente Contrato é de, em conformidade com a proposta apresentada
+pela CONTRATADA, conforme quadro abaixo:
+Item Unidade Qnt. Preço Unit. Total
+2.2 – No valor acima estão incluídas todas as despesas ordinárias diretas e indiretas
+decorrentes da execução do objeto, inclusive tributos e/ou impostos, encargos sociais,
+trabalhistas,previdenciários,fiscaisecomerciaisincidentes,taxadeadministração,frete,
+seguro e outros necessários ao cumprimento integral do objeto da contratação.
+2.3 – O valor acima é meramente estimativo, de forma que os pagamentos devidos ao
+contratado dependerão dos quantitativos efetivamente executados.
+2.3 – São anexos a este instrumento e vinculam esta contratação, independentemente de
+transcrição:
+2.3.1 – O Termo de Referência que embasou a contratação, em especial as cláusulas
+específicas quanto a forma de execução do objeto;
+2.3.2 – Edital de Licitação e/ou Aviso de Contratação Direta, conforme o caso;
+2.3.3 – A Proposta do Contratado;
+2.3.4 – Eventuais anexos dos documentos supracitados.
+CLÁUSULA TERCEIRA – DO PRAZO DE VIGÊNCIA DO CONTRATO
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página30de41
+3.1 - O prazo de vigência da contratação terá início na data de undefined e encerramento
+em undefined, podendo ser prorrogado sucessivamente, respeitada a vigência máxima
+decenal, nos termos do art. 107 da Lei n° 14.133, de 2021.
+3.2 - O objeto deste Termo de Referência caracteriza-se como serviço ou fornecimento
+contínuo, nos termos dos arts. 106, 107 e 108 da Lei nº 14.133/2021, compreendendo
+atividades cuja interrupção comprometeria a regularidade, eficiência e continuidade das
+operações administrativas, demandando execução sucessiva e periódica durante o
+período de vigência contratual.
+3.3 - A prorrogação será formalizada por termo aditivo ou, quando envolver apenas
+atualização de valores, por apostila, conforme regulamentação municipal.
+3.4 - Nos termos do art. 106 da Lei nº 14.133/2021, visando garantir a continuidade da
+prestação,acontratadaobriga-seamanterosserviçosoufornecimentosseminterrupção,
+mesmoduranteeventuaistransiçõescontratuais,atéquenovaempresaassumaoobjeto,
+sem prejuízo da remuneração correspondente ao período efetivamente executado.
+CLÁUSULA QUARTA – MODELOS DE EXECUÇÃO E GESTÃO CONTRATUAIS (art.
+92, IV, VII e XVIII)
+4.1 – O regime de execução contratual, os modelos de gestão e de execução, assim como
+os prazos e condições de conclusão, entrega, observação e recebimento do objeto
+constam no Termo de Referência, anexo a este Contrato.
+CLÁUSULA QUINTA – DAS CONDIÇÕES DE PAGAMENTO (art. 92, V e VI)
+5.1 – O prazo para pagamento ao contratado e demais condições a ele referentes
+encontram-se definidos no Termo de Referência, parte integrante a este Contrato.
+CLÁUSULA SEXTA – DO REAJUSTE (art. 92, V)
+6.1 – Os preços inicialmente contratados são fixos e irreajustáveis no prazo de um ano
+contado da data do orçamento estimado constante do processo administrativo que deu
+origem ao presente termo de contrato.
+6.2 – Após o interregno de um ano, os preços iniciais serão reajustados, mediante a
+aplicação, peloCONTRATANTE, do Índice Geral de Preços de Mercado – IGP-M.
+6.2.1 – Tratando-se de contratação por escopo, exclusivamente para as obrigações
+iniciadas e concluídas após a ocorrência da anualidade.
+6.2.2 – Tratando-se de obras e serviços de engenharia, o índice a ser aplicado,
+exclusivamente,será o Índice Nacional de Custo da Construção – INCC.
+6.3–Nosreajustessubsequentesaoprimeiro,ointervalomínimodeumanoserácontado
+a partir dos efeitos financeiros do último reajuste.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página31de41
+6.4 – No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o
+CONTRATANTE pagará ao Contratado a importância calculada pela última variação
+conhecida, liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s)
+índice(s) definitivo(s).
+6.5 – Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão),
+obrigatoriamente, o(s) definitivo(s).
+6.6 – Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser extinto(s) ou
+de qualquer forma não possa(m) mais ser utilizado(s), será(ão) adotado(s), em
+substituição, o(s) que vier(em) a ser determinado(s) pela legislação então em vigor.
+6.7 – Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo
+índice oficial, para reajustamento do preço do valor remanescente, por meio de termo
+aditivo.
+6.8 – O reajuste será realizado por apostilamento.
+CLÁUSULA SÉTIMA – DO OBRIGAÇÕES PERTINENTES À LGPD
+7.1 – Quando o presente instrumento tratar de informações pessoais, as partes deverão
+cumpriraLeinº13.709,de14deagostode2018(LGPD),quantoatodososdadospessoais
+a que tenham acesso em razão deste contrato administrativo, independentemente de
+declaração ou de aceitação expressa.
+7.2–Osdadosobtidossomentepoderãoserutilizadosparaasfinalidadesquejustificaram
+seu acesso e de acordo com a boa-fé e com os princípios do art. 6º da LGPD.
+7.3 – É vedado o compartilhamento com terceiros dos dados obtidos fora das hipóteses
+permitidas em Lei.
+7.4 – A Administração deverá ser informada no prazo de 5 (cinco) dias úteis sobre todos
+os contratos de sub-operação firmados ou que venham a ser celebrados pelo
+CONTRATADO.
+7.5 – Terminado o tratamento dos dados nos termos do art. 15 da LGPD, é dever do
+contratado eliminá-los, com exceção das hipóteses do art. 16 da LGPD, incluindo aquelas
+em que houver necessidade de guarda de documentação para fins de comprovação do
+cumprimento de obrigações legais ou contratuais e somente enquanto não prescritas
+essas obrigações.
+7.6 – É dever do contratado orientar e treinar seus empregados sobre os deveres,
+requisitos e responsabilidades decorrentes da LGPD.
+7.7 – OCONTRATADOdeverá exigir de sub operadores e subcontratados o cumprimento
+dos deveres da presente cláusula, permanecendo integralmente responsável por garantir
+sua observância.
+7.8 – O CONTRATANTE poderá realizar diligência para aferir o cumprimento dessa
+cláusula, devendo o CONTRATADO atender prontamente eventuais pedidos de
+comprovação formulados.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página32de41
+7.9 – OCONTRATADOdeverá prestar, no prazo fixado peloCONTRATANTE, prorrogável
+justificadamente,quaisquerinformaçõesacercadosdadospessoaisparacumprimentoda
+LGPD, inclusive quanto a eventual descarte realizado.
+7.10–Bancosdedadoseventualmenteformadosapartirdedesteinstrumentocontratual,
+notadamente aqueles que se proponham a armazenar dados pessoais, devem ser
+mantidos em ambiente virtual controlado, com registro individual rastreável de
+tratamentos realizados (LGPD, art. 37), com cada acesso, data, horário e registro da
+finalidade, para efeito de responsabilização, em caso de eventuais omissões, desvios ou
+abusos.
+7.10.1–Osreferidosbancosdedadosdevemserdesenvolvidosemformatointeroperável,
+a fim de garantir a reutilização desses dados pela Administração nas hipóteses previstas
+na LGPD.
+7.11–Ocontratoestásujeitoaseralteradonosprocedimentospertinentesaotratamento
+dedadospessoais,quandoindicadopelaautoridadecompetente,emespecialaANPDpor
+meio de opiniões técnicas ou recomendações, editadas na forma da LGPD.
+7.12 – Os contratos e convênios de que trata o § 1º do art. 26 da LGPD deverão ser
+comunicados à autoridade nacional.
+CLÁUSULA OITAVA – DA DOTAÇÃO ORÇAMENTÁRIA (art. 92, VIII)
+8.1 – As despesas decorrentes da presente contratação correrão à conta de recursos
+específicos consignados no Orçamento Geral da PREFEITURA MUNICIPAL DE SABOEIRO
+deste exercício, na dotação abaixo discriminada:
+DOTAÇÃO ORÇAMENTÁRIA
+ÓRGÃO PROGRAMA-DESCRIÇÃO ELEMENTO DE DESPESA
+8.2 – A dotação relativa aos exercícios financeiros subsequentes será indicada após
+aprovação da Lei Orçamentária respectiva e liberação dos créditos correspondentes,
+mediante apostilamento.
+CLÁUSULA NONA – DAS OBRIGAÇÕES DO CONTRATANTE (art. 92, X, XI e XIV)
+9.1 – Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo
+com o contrato e seus anexos;
+9.2 – Receber o objeto no prazo e condições estabelecidas no Termo de Referência.
+9.3 – Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções verificadas
+no objeto fornecido, para que seja por ele substituído, reparado ou corrigido, no total ou
+em parte, às suas expensas.
+9.4 – Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações
+pelo Contratado.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página33de41
+9.5 – Efetuar o pagamento ao Contratado do valor correspondente ao fornecimento do
+objeto, no prazo, forma e condições estabelecidos no presente Contrato e no Termo de
+Referência.
+9.6 – Aplicar ao Contratado as sanções previstas na lei e neste Contrato.
+9.7 – Cientificar o órgão de representação judicial da Procuradoria desta administração
+para adoção das medidas cabíveis quando do descumprimento de obrigações pelo
+Contratado.
+9.8–Explicitamenteemitirdecisãosobretodasassolicitaçõesereclamaçõesrelacionadas
+à execução do presente Contrato, ressalvados os requerimentos manifestamente
+impertinentes, meramente protelatórios ou de nenhum interesse para a boa execução do
+ajuste.
+9.8.1 – A Administração terá o prazo de 30 (trinta) dias, a contar da data do protocolo do
+requerimento para decidir, admitida a prorrogação motivada, por igual período.
+9.9 – Responder eventuais pedidos de restabelecimento do equilíbrio econômico-
+financeiro feitos pelo contratado no prazo máximo de 30 (trinta) dias.
+9.10 – Notificar os emitentes das garantias quanto ao início de processo administrativo
+para apuração de descumprimento de cláusulas contratuais, nos termos do §4º, do art.
+137, da Lei nº 14.133, de 2021.
+9.11 – A Administração não responderá por quaisquer compromissos assumidos pelo
+Contratado com terceiros, ainda que vinculados à execução do contrato, bem como por
+qualquer dano causado a terceiros em decorrência de ato do Contratado, de seus
+empregados, prepostos ou subordinados.
+CLÁUSULA DÉCIMA – DAS OBRIGAÇÕES DO CONTRATADO (art. 92, XIV, XVI e
+XVII)
+10.1–OContratadodevecumprirtodasasobrigaçõesconstantesdesteContratoeTermo
+de Referência, parte integrante a este Contrato, assumindo como exclusivamente seus os
+riscoseasdespesasdecorrentesdaboaeperfeitaexecuçãodoobjeto,observando,ainda,
+as obrigações a seguir dispostas.
+10.2 – Em casos de fornecimento de equipamentos, entregar o objeto acompanhado do
+manual do usuário, com uma versão em português, e da relação da rede de assistência
+técnica autorizada.
+10.3 – Responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com os
+artigos 12, 13 e 17 a 27, do Código de Defesa do Consumidor (Lei nº 8.078, de 1990).
+10.4 – Comunicar aoCONTRATANTE, no prazo máximo de 24 (vinte e quatro) horas que
+antecede a data da execução, os motivos que impossibilitem o cumprimento do prazo
+previsto, com a devida comprovação.
+10.5 – Atender às determinações regulares emitidas pelo fiscal ou gestor do contrato ou
+autoridade superior (art. 137, II) e prestar todo esclarecimento ou informação por eles
+solicitados.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página34de41
+10.6 – Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou
+em parte, no prazo fixado pelo fiscal do contrato, os bens nos quais se verificarem vícios,
+defeitos ou incorreções resultantes da execução ou dos materiais empregados.
+10.7 – Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, bem
+comoportodoequalquerdanocausadoàAdministraçãoouterceiros,nãoreduzindoessa
+responsabilidade a fiscalização ou o acompanhamento da execução contratual pelo
+CONTRATANTE, que ficará autorizado a descontar dos pagamentos devidos ou da
+garantia, caso exigida, o valor correspondente aos danos sofridos.
+10.8 – A empresaCONTRATADA deverá entregar ao setor responsável pela fiscalização
+do contrato, junto com a Nota Fiscal para fins de pagamento, os seguintes documentos
+relacionados na Ordem de Fornecimento/Serviço.
+10.9 – Responsabilizar-se pelo cumprimento das obrigações previstas em Acordo,
+Convenção, Dissídio Coletivo de Trabalho ou equivalentes das categorias abrangidas pelo
+contrato, por todas as obrigações trabalhistas, sociais, previdenciárias, tributárias e as
+demais previstas em legislação específica, cuja inadimplência não transfere a
+responsabilidade aoCONTRATANTE;
+10.10 – Comunicar ao Fiscal do contrato, no prazo de 24 (vinte e quatro) horas, qualquer
+ocorrênciaanormalouacidentequeseverifiquenolocaldaexecuçãodoobjetocontratual.
+10.11–Paralisar,pordeterminaçãodo CONTRATANTE,qualqueratividadequenãoesteja
+sendo executada de acordo com a boa técnica ou que ponha em risco a segurança de
+pessoas ou bens de terceiros.
+10.12 – Manter durante toda a vigência do contrato, em compatibilidade com as
+obrigações assumidas, todas as condições exigidas para habilitação na licitação, ou para
+qualificação, na contratação direta;
+10.13 – Cumprir, durante todo o período de execução do contrato, a reserva de cargos
+previstaemleiparapessoacomdeficiência,parareabilitadodaPrevidênciaSocialoupara
+aprendiz, bem como as reservas de cargos previstas na legislação (art. 116);
+10.14 – Comprovar a reserva de cargos a que se refere a cláusula acima, no prazo fixado
+pelo fiscal do contrato, com a indicação dos empregados que preencheram as referidas
+vagas (art. 116, parágrafo único);
+10.15–Guardarsigilosobretodasasinformaçõesobtidasemdecorrênciadocumprimento
+do contrato;
+10.16 – Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos
+quantitativos de sua proposta, inclusive quanto aos custos variáveis decorrentes de
+fatores futuros eincertos, devendo complementá-los, caso o previsto inicialmenteemsua
+proposta não seja satisfatório para o atendimento do objeto da contratação, exceto
+quando ocorrer algum dos eventos arrolados no art. 124, II, d, da Lei nº 14.133, de 2021.
+10.17 – Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou
+municipal, as normas de segurança doCONTRATANTE.
+10.18 – Alocar os empregados necessários, com habilitação e conhecimento adequados,
+ao perfeito cumprimento das cláusulas deste contrato, fornecendo os materiais,
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página35de41
+equipamentos, ferramentas e utensílios demandados, cuja quantidade, qualidade e
+tecnologia deverão atender às recomendações de boa técnica e a legislação de regência.
+10.19 – Orientar e treinar seus empregados sobre os deveres previstos na Lei nº 13.709,
+de 14 de agosto de 2018, adotando medidas eficazes para proteção de dados pessoais a
+que tenha acesso por força da execução deste contrato.
+10.20–Conduzirostrabalhoscomestritaobservânciaàsnormasdalegislaçãopertinente,
+cumprindo as determinações dos Poderes Públicos, mantendo sempre limpo o local da
+execução do objeto e nas melhores condições de segurança, higiene e disciplina.
+10.21–Submeterpreviamente,porescrito,ao CONTRATANTE,paraanáliseeaprovação,
+quaisquer mudanças nos métodos executivos que fujam às especificações do memorial
+descritivo ou instrumento congênere.
+10.22–Nãopermitirautilizaçãodequalquertrabalhodomenordedezesseisanos,exceto
+na condição de aprendiz para os maiores de quatorze anos, nem permitir a utilização do
+trabalho do menor de dezoito anos em trabalho noturno, perigoso ou insalubre.
+CLÁUSULA DÉCIMA PRIMEIRA – DA EXTINÇÃO CONTRATUAL (art. 92, XIX)
+11.1 – Para os contratos por escopo, assim considerados os contratos nos quais se impõe
+ao CONTRATADO o dever de realizar a execução de objeto específico em um período
+predeterminado, a extinção contratual se dará nos seguintes termos:
+11.1.1– Quandocumpridasasobrigaçõesdeambasaspartes,aindaqueissoocorraantes
+do prazo estipulado para tanto.
+11.1.2 – Se as obrigações não forem cumpridas no prazo estipulado, a vigência ficará
+prorrogada até a conclusão do objeto, caso em que deverá a Administração providenciar
+a readequação do cronograma fixado para o contrato:
+11.1.2.1–Quandoanãoconclusãodocontratoreferidanoitemanteriordecorrerdeculpa
+do CONTRATADO;
+a) ficará ele constituído em mora, sendo-lhe aplicáveis as respectivas sanções
+administrativas;
+b) poderá a Administração optar pela extinção do contrato e, nesse caso, adotará as
+medidas admitidas em lei para a continuidade da execução contratual.
+11.2 – Em se tratando de objeto de natureza contínua a extinção se dará quando vencido
+o prazo nele estipulado, independentemente de terem sido cumpridas ou não as
+obrigações de ambas as partes contraentes.
+11.2.1 – O contrato pode ser extinto antes do prazo nele fixado, sem ônus para o
+CONTRATANTE, quando esta não dispuser de créditos orçamentários para sua
+continuidade ou quando entender que o contrato não mais lhe oferece vantagem.
+11.2.2 – A extinção nesta hipótese ocorrerá na próxima data de aniversário do contrato,
+desde que haja a notificação do contratado peloCONTRATANTEnesse sentido com pelo
+menos 2 (dois) meses de antecedência desse dia.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página36de41
+11.2.3 – Caso a notificação da não-continuidade do contrato de que trata este subitem
+ocorracommenosde2(dois)mesesdadatadeaniversário,aextinçãocontratualocorrerá
+após 2 (dois) meses da data da comunicação.
+11.3 – O contrato pode ser extinto antes de cumpridas as obrigações nele estipuladas, ou
+antes do prazo nele fixado, por algum dos motivos previstos no artigo 137 da Lei nº
+14.133/21, bem como amigavelmente, assegurados o contraditório e a ampla defesa.
+11.3.1 – Nesta hipótese, aplicam-se também os artigos 138 e 139 da mesma Lei.
+11.3.2–Aalteraçãosocialouamodificaçãodafinalidadeoudaestruturadaempresanão
+ensejará a rescisão se não restringir sua capacidade de concluir o contrato.
+11.3.2.1 – Se a operação implicar mudança da pessoa jurídica contratada, deverá ser
+formalizado termo aditivo para alteração subjetiva.
+11.4 – O termo de rescisão, sempre que possível, será precedido:
+11.4.1 – Balanço dos eventos contratuais já cumpridos ou parcialmente cumpridos;
+11.4.2 – Relação dos pagamentos já efetuados e ainda devidos;
+11.4.3 – Indenizações e multas.
+11.5 – A extinção do contrato não configura óbice para o reconhecimento do desequilíbrio
+econômico-financeiro, hipótese em que será concedida indenização por meio de termo
+indenizatório (art. 131, caput, da Lei n.º 14.133, de 2021).
+11.6 – O contrato poderá ser extinto caso se constate que oCONTRATADO mantém
+vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com
+dirigente do órgão ou entidade contratante ou com agente público que tenha
+desempenhado função na licitação ou atue na fiscalização ou na gestão do contrato, ou
+que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade,
+até o terceiro grau (art. 14, inciso IV, da Lei n.º 14.133, de 2021).
+CLÁUSULA DÉCIMA SEGUNDA – DAS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+(art. 92, XIV)
+12.1–Cometeinfraçãoadministrativa,nostermosdaLeinº14.133,de2021,oContratado
+que:
+a) der causa à inexecução parcial do contrato;
+b) der causa à inexecução parcial do contrato que cause grave dano à Administração ou
+ao funcionamento dos serviços públicos ou ao interesse coletivo;
+c) der causa à inexecução total do contrato;
+d) ensejar o retardamento da execução do objeto da contratação sem motivo justificado;
+e) apresentar documentação falsa ou prestar declaração falsa durante a execução do
+contrato;
+f) praticar ato fraudulento na execução do contrato;
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página37de41
+g) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+h) praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+12.2 – Serão aplicadas ao responsável pelas infrações administrativas acima descritas as
+seguintes sanções:
+i)Advertência, quando o contratado der causa à inexecução parcial do contrato, sempre
+quenãosejustificaraimposiçãodepenalidademaisgrave(art.156,§2º,daLeinº14.133,
+de 2021);
+ii) Impedimento de licitar e contratar, quando praticadas as condutas descritas nas
+alíneas “b”, “c” e “d” do subitem acima deste Contrato, sempre que não se justificar a
+imposição de penalidade mais grave (art. 156, § 4º, da Lei nº 14.133, de 2021);
+iii) Declaração de inidoneidade para licitar e contratar, quando praticadas as
+condutas descritas nas alíneas “e”, “f”, “g” e “h” do subitem acima deste Contrato, bem
+como nas alíneas “b”, “c” e “d”, que justifiquem a imposição de penalidade mais grave
+(art. 156, §5º, da Lei nº 14.133, de 2021).
+b) Multade:
+i)Moratóriade1%(umporcento)pordiadeatrasoinjustificadosobreovalordaparcela
+inadimplida, até o limite de 30 (trinta) dias;
+ii) Moratória de 0,07% (sete centésimos por cento) do valor total do contrato por dia de
+atraso injustificado, até o máximo de 2% (dois por cento), pela inobservância do prazo
+fixado para apresentação, suplementação ou reposição da garantia, quando exigida no
+Termo de Referência, parte integrante a este Contrato.
+a. O atraso superior a 30 (trinta) dias autoriza a Administração a promover a extinção do
+contrato por descumprimento ou cumprimento irregular de suas cláusulas, conforme
+dispõe o inciso I do art. 137 da Lei n. 14.133, de 2021.
+iii)Compensatória,paraasinfraçõesdescritasnasalíneas“e”a“h”dosubitem12.1,de
+20% a 30% do valor do Contrato.
+iv) Compensatória, para a inexecução total do contrato prevista na alínea "a", "b", “c”
+e "d" do subitem 12.1, de 1% a 30% do valor do Contrato.
+12.3 – A aplicação das sanções previstas neste Contrato não exclui, em hipótese alguma,
+a obrigação de reparação integral do dano causado aoCONTRATANTE (art. 156, §9º, da
+Lei nº 14.133, de 2021).
+12.4–TodasassançõesprevistasnesteContratopoderãoseraplicadascumulativamente
+com a multa (art. 156, §7º, da Lei nº 14.133, de 2021).
+12.4.1 – Antes da aplicação da multa será facultada a defesa do interessado no prazo de
+15 (quinze) dias úteis, contado da data de sua intimação (art. 157, da Lei nº 14.133, de
+2021).
+12.5 – Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do
+pagamento eventualmente devido pelo CONTRATANTE ao CONTRATADO, além da
+perda desse valor, a diferença será descontada da garantia prestada, quando exigida, ou
+será cobrada judicialmente (art. 156, §8º, da Lei nº 14.133, de 2021).
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página38de41
+12.6 – Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida
+administrativamentenoprazomáximode30(trinta)dias,acontardadatadorecebimento
+da comunicação enviada pela autoridade competente.
+12.5 – A aplicação das sanções realizar-se-á em processo administrativo que assegure o
+contraditórioeaampladefesaao CONTRATADO,observando-seoprocedimentoprevisto
+no caput e parágrafos do art. 158 da Lei nº 14.133, de 2021, para as penalidades de
+impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou
+contratar.
+12.5 – Na aplicação das sanções serão considerados (art. 156, §1º, da Lei nº 14.133, de
+2021):
+a) a natureza e a gravidade da infração cometida;
+b) as peculiaridades do caso concreto;
+c) as circunstâncias agravantes ou atenuantes;
+d) os danos que dela provierem para oCONTRATANTE;
+e) a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e
+orientações dos órgãos de controle.
+12.7 – Os atos previstos como infrações administrativas na Lei nº 14.133, de 2021, ou em
+outras leis de licitações e contratos da Administração Pública que também sejam
+tipificados como atos lesivos na Lei nº 12.846, de 2013, serão apurados e julgados
+conjuntamente, nos mesmos autos, observados o rito procedimental e autoridade
+competente definidos na referida Lei (art. 159).
+12.8–Apersonalidadejurídicado CONTRATADOpoderáserdesconsideradasempreque
+utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos
+ilícitos previstos neste Contrato ou para provocar confusão patrimonial, e, nesse caso,
+todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus
+administradores e sócios com poderes de administração, à pessoa jurídica sucessora ou
+à empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito,
+com oCONTRATADO, observados, em todos os casos, o contraditório, a ampla defesa e
+a obrigatoriedade de análise jurídica prévia (art. 160, da Lei nº 14.133, de 2021).
+12.9–O CONTRATANTEdeverá,noprazomáximo15(quinze)diasúteis,contadodadata
+de aplicação da sanção, informar e manter atualizados os dados relativos às sanções por
+ela aplicadas, para fins de publicidade no Cadastro Nacional de Empresas Inidôneas e
+Suspensas (Ceis) e no Cadastro Nacional de Empresas Punidas (Cnep), instituídos no
+âmbito do Poder Executivo Federal. (Art. 161).
+12.10 – As sanções de impedimento de licitar e contratar e declaração de inidoneidade
+para licitar ou contratar são passíveis de reabilitação na forma do art. 163 da Lei nº
+14.133/21.
+12.11 – Os débitos do CONTRATADO para com a Administração CONTRATANTE,
+resultantes de multa administrativa e/ou indenizações, não inscritos em dívida ativa,
+poderão ser compensados, total ou parcialmente, com os créditos devidos pelo referido
+órgão decorrentes deste mesmo contrato ou de outros contratos administrativos que o
+contratado possua com o mesmo órgão ora contratante.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página39de41
+CLÁUSULA DÉCIMA TERCEIRA – DA GARANTIA DE EXECUÇÃO (art. 92, XII)
+13.1 – As regras acerca da prestação de garantia na presente contratação são as
+estabelecidas no Termo de Referência, parte integrante a este Contrato.
+CLÁUSULA DÉCIMA QUARTA – ALTERAÇÕES
+14.1 – Eventuais alterações contratuais reger-se-ão pela disciplina dos arts. 124 e
+seguintes da Lei nº 14.133, de 2021.
+14.2 – O Contratado é obrigado a aceitar, nas mesmas condições contratuais, os
+acréscimos ou supressões que se fizerem necessários, até o limite de 25% (vinte e cinco
+por cento) do valor inicial atualizado do contrato.
+14.3 – As alterações contratuais deverão ser promovidas mediante celebração de termo
+aditivo, submetido à prévia aprovação da consultoria jurídica daCONTRATANTE, salvo
+nos casos de justificada necessidade de antecipação de seus efeitos, hipótese em que a
+formalizaçãodoaditivodeveráocorrernoprazomáximode1(um)mês(art.132daLeinº
+14.133, de 2021).
+14.4 - Alterações qualitativas indispensáveis à adequação técnica do serviço também
+poderão ser determinadas pela Administração, mediante termo aditivo, desde que não
+desfigurem o objeto originalmente contratado.
+14.5 - Registros que não caracterizam alteração do contrato podem ser realizados por
+simplesapostila,dispensadaacelebraçãodetermoaditivo,naformadoart.136daLeinº
+14.133, de 2021.
+14.6 - Na forma do art. 108, o contrato poderá ser revisto para fins de restabelecimento
+do equilíbrio econômico-financeiro, sempre que comprovado:
+a) fato imprevisível ou previsível de consequências incalculáveis;
+b) caso fortuito ou força maior;
+c) alteração de tributos ou encargos legais que impactem os custos da execução;
+d) variações extraordinárias de preços.
+14.7 - A solicitação de reequilíbrio econômico-financeiro deverá ser formalmente
+apresentada pela contratada, acompanhada de documentação comprobatória idônea que
+demonstre, de forma clara e objetiva, a ocorrência dos fatos que motivam o pedido.
+Poderãoserutilizados,entreoutroselementos:sérieshistóricasdepreços,índicesoficiais,
+publicações técnicas especializadas, notícias veiculadas na imprensa que evidenciem
+impactos inflacionários, alterações de alíquotas tributárias ou quaisquer outros
+documentos que comprovem a variação extraordinária dos custos. A Administração, por
+sua vez, realizará pesquisa de preços atualizada (IN SEGES/ME Nº 65, DE 7 DE JULHO DE
+2021)edemaisanálisestécnicasnecessáriasparaverificaraconsistênciadasinformações
+apresentadas e decidir pela aceitação, total ou parcial, do pedido de reequilíbrio.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página40de41
+14.8 - O reequilíbrio será formalizado por termo aditivo, mediante apresentação de
+demonstração analítica e documentação comprobatória.
+14.9-Acontratadadeverágarantiraprestaçãocontínuaemconformidadecomospadrões
+de qualidade definidos no Termo de Referência, sujeitando-se à fiscalização permanente
+da Administração, que poderá determinar ajustes, substituições, reforço operacional ou
+outras medidas necessárias para assegurar a adequada execução do objeto.
+14.10 - A interrupção injustificada dos serviços ou fornecimentos, a interrupção por culpa
+da contratada ou o descumprimento das obrigações contratuais sujeitarão a empresa às
+penalidades previstas no contrato e na Lei nº 14.133/2021, sem prejuízo da
+responsabilidade civil e da eventual rescisão contratual.
+CLÁUSULA DÉCIMA QUINTA – DOS CASOS OMISSOS
+15.1 – Os casos omissos serão decididos peloCONTRATANTE, segundo as disposições
+contidas na Lei nº 14.133, de 2021, e demais normas federais aplicáveis e,
+subsidiariamente, segundo as disposições contidas na Lei nº 8.078, de 1990 – Código de
+Defesa do Consumidor – e normas e princípios gerais dos contratos.
+CLÁUSULA DÉCIMA SEXTA – SUBCONTRATAÇÃO
+16.1–Asregrasparasubcontrataçãodoobjetodesteinstrumentodecontratoconstamno
+Termo de Referência, parte integrante deste Contrato.
+CLÁUSULA DÉCIMA SÉTIMA – GESTÃO E FISCALIZAÇÃO
+17.1 - A disciplina inerente ao controle e fiscalização da execução contratual será
+desempenhada pelo(a) servidor públicoSr(a). XXXXXXX,devidamente designado neste
+ato.
+17.2 - A disciplina inerente à gestão contratual será desempenhada pelo(a) servidor
+público Sr(a). XXXXXX,devidamente designado neste ato.
+CLÁUSULA DÉCIMA OITAVA – DAS DISPOSIÇÕES FINAIS
+18.1 – O presente contrato é regido pela Lei 14.133/21 e demais diplomas legais.
+18.2 – Incumbirá aoCONTRATANTE divulgar o presente instrumento no Portal Nacional
+deContrataçõesPúblicas(PNCP),naformaprevistanoart.94daLei14.133,de2021,bem
+comonorespectivosítiooficialnaInternet,ematençãoaoart.91,caput,daLein.º14.133,
+de 2021, e ao art. 8º, §2º, da Lei n. 12.527, de 2011.
+18.3 – Fica eleito o Foro da Comarca de SABOEIRO, para dirimir os litígios que decorrerem
+da execução deste Termo de Contrato que não puderem ser compostos pela conciliação,
+conforme art. 92, §1º, da Lei nº 14.133/21.
+PREFEITURAMUNICIPALDESABOEIRO–CE|CNPJ:07.811.946/0001-87
+TravessaSenadorMiguel15-Centro,Saboeiro/CE
+Página41de41
+ASSINATURAS
+PELA CONTRATANTE PELA CONTRATADA
+ORDENADOR DE DESPESAS
+undefined
+CNPJ Nº07.811.946/0001-87
+FRANCISCO CLODOALDO DE LIMA
+RESPONSÁVEL LEGAL DA CONTRATANTE
+XXXXX
+CNPJ Nº
+XXXXXX
+RESPONSÁVEL LEGAL DA CONTRATADA

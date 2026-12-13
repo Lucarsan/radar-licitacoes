@@ -1,0 +1,668 @@
+
+
+===== AVISO_DE_CONTRATAO_DIRETA [Ato que autoriza a Contratação Direta] =====
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+ 
+AVISO DE CONTRATAÇÃO DIRETA  
+DISPENSA DE LICITAÇÃO Nº 2026.03.13.01 
+PROCESSO ADMINISTRATIVO N° 2026.03.13.01 
+ 
+PROJETO BÁSICO 
+ 
+1. DO OBJTO:  LOCAÇÃO DE SOFTWARE PARA GERENCIAMENTO DE PESQUISA DE PREÇOS, E 
+GERENCIAMENTO E ELABORAÇÃO DO FLUXO DE CONTRATAÇÕES, INTEGRAÇÃO AO PNCP, ENVIO 
+DE PCA. VISA NDO O APRIMORAMENTO DOS SERVIÇOS DO SETOR DE COMPRAS DA ENTIDADE 
+BEM COMO ATENDIMENTO À NLLC – LEI 14.133/2021. 
+ 
+2. DA ESPECIFICACÃO DO OBJETO: 
+ 
+2.1. DOS SERVIÇOS:  LOCAÇÃO DE SOFTWARE PARA GERENCIAMENTO DE PESQUISA DE PREÇOS, 
+E GERENCIAMENTO E ELABORAÇÃO DO FLUXO DE CONTRATAÇÕES, INTEGRAÇÃO AO PNCP, 
+ENVIO DE PCA. VISAN DO O APRIMORAMENTO DOS SERVIÇOS DO SETOR DE COMPRAS DA 
+ENTIDADE BEM COMO ATENDIMENTO À NLLC – LEI 14.133/2021, a saber: 
+ 
+2.1.1. DA UNIDADE ADMINISTRATIVA/PODER LEGISLATIVO MUNICIPAL: 
+ 
+CÂMARA MUNICIPAL DE BREJO SANTO/CE - PODER LEGISLATIVO 
+ 
+2.1.2. JUSTIFICATIVA E DAS ESPECIFICAÇÃO DOS SERVIÇOS: 
+ 
+A contratação do software para gerenciamento de pesquisa de preços e fluxo de 
+contratações se faz necessária  para modernizar e otimizar os processos do setor de 
+compras da entidade. Com a integração ao PNCP e envio de  PCA, será possível atender 
+de forma mais eficiente e ágil às exigências da NLLC – Lei 14.133/202 1, garantindo a  
+transparência e a conformidade com a legislação vigente.  
+ 
+Além disso, a utilização do software permitirá uma maior organização e controle 
+das informações, facilitando a tomada de decisões estratégicas e a gestão eficaz dos 
+recursos públicos. Com a automatização de tarefas e a  padronização de processos, será 
+possível reduzir cust os e tempo, garantindo uma gestão mais eficiente e  transparente 
+para a entidade e para a sociedade como um todo. 
+ 
+É notório que nos procedimentos  de dispensa e de ine xigibilidade, não existe a 
+obrigatoriedade de cumprimento de todas a s etapas formali zadas na Lei  e q ue são 
+fundamentais em um procedimento normal de licitação. Mesmo assim, devemos atentar 
+para os princípios constitucionais da legalidade, impessoalidade, m oralidade, igualdade, 
+publicidade e probidade administrativa , impostos à Administraç ão Pública, conforme 
+ensina Antônio Roque Citadini: 
+"Conquanto esteja desobrigado de cumprir 
+tais etapas formais, não estará o a dministrador 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+desobrigado da obediência aos princípios básicos da 
+contratação impostos à Administração Pública. 
+Assim, será sempr e cobrada ao  administrador a 
+estrita obediência aos princ ípios: da legalidade (a 
+dispensa deverá ser prevista em lei e não fruto  de 
+artimanha do administrador para eliminar  a 
+disputa); da impessoalidade (a contratação direta, 
+ainda que prev ista, não deverá  ser objeto de 
+protecionismo a um ou outro fornecedor); d a 
+moralidade (a não realização das etapas de licitação 
+não elimina a pr eocupação com o gasto 
+parcimonioso dos recur sos públicos, que deve 
+nortear a ação do administrador); da igualdad e (a 
+contratação direta não significa o estabelecimento 
+de privilégio de um ou outro ente privado perante a 
+Administração); da publicidade (embo ra restrita, a 
+contratação direta não será c landestina ou inacessível, 
+de m odo que venha a impedir que dela conh eçam os 
+outros fornecedores, bem como os cidadãos em geral); e 
+da probida de administrativa (que é o zelo com que a 
+Administração deve agir ao co ntratar obras, serviços ou 
+compras)". 
+Dentro destes princípios é que deve s e nortear o presente processo de disp ensa de licitaçã o, 
+sendo que  todos os esforços para se obter um valor jus to e uma empresa idônea foram 
+observados. 
+ 
+DETALHAMENTO DOS SERVIÇOS 
+LOCAÇÃO DE SOFTWARE PARA GERENCIAMENTO DE PESQUISA DE PREÇOS - 
+CMBREJOSANTO 1.0 - DFD (DOCUMENTO DE FORMALIZAÇÃO DE DEMANDA) • INCLUSÃO 
+DA DFD • DESCRIÇÃO DA DFD • RESPONSÁVEL PELA DEMANDA DFD • SECRETARIA DA 
+DFD • ORDENADOR DA DFD • CATEGORIA DA DFD • DEMANDA IMEDIATA • DEMANDA 
+COMUM • DEMANDA ANTERIOR • DEMANDA PARA PCA • GRAU DE PRIORIDADE • 
+OBJETO • JUSTIFICATIVA DA CONTRATAÇÃO • VINCULAÇÃO DE ITENS A DFD • 
+IMPRESSÃO DA DFD • FORNECE UMA INTERAÇÃO COM O USUÁRIO POR MEIO DE 
+JANELAS (PADRÃO WINDOWS); • DISPONIBILIZAR AI (ARTIFICIAL INTELLIGENCE) 
+INTEGRADA PARA TEXTOS DA DFD 2.0 - ETP (ESTUDO TÉCNICO PRELIMINAR) • INCLUSÃO 
+DA ETP • DESCRIÇÃO DA ETP • RESPONSÁVEL PELO ETP • DESCRIÇÃO DA NECESSIDADE 
+• PREVISÃO • REQUISITOS • MERCADO • SOLUÇÃO • PARCELAMENTO • ALINHAMENTO 
+• RESULTADOS • IMPACTOS AMBIENTAIS • VIABILIDADE • IMPRESSÃO DA ETP • 
+VINCULAÇÃO DAS DFDS • FORNECE UMA INTERAÇÃO COM O USUÁRIO P OR MEIO DE 
+JANELAS (PADRÃO WINDOWS); • DISPONIBILIZAR AI (ARTIFICIAL INTELLIGENCE) 
+INTEGRADA PARA TEXTOS DA ETP 3.0 - MR (MATRIZ DE RISCO) • INCLUSÃO DA MR • 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+DESCRIÇÃO DA MR • RESPONSÁVEL PELO MR • VINCULAÇÃO DE IMPACTO • 
+VINCULAÇÃO DE FASE • VINCULAÇÃO DE  PROBABILIDADE • VINCULAÇÃO DE DANOS • 
+VINCULAÇÃO DE AÇÕES PREVENTIVAS • VINCULAÇÃO DE AÇÕES DE CONTINGÊNCIA • AI 
+(ARTIFICIAL INTELLIGENCE) PARA CAUSA DO RISCO • AI (ARTIFICIAL INTELLIGENCE) PARA 
+DANOS • AI (ARTIFICIAL INTELLIGENCE) PARA AÇÕES PREVENTIVAS • AI (ARTIFICIAL 
+INTELLIGENCE) PARA AÇÕES PREVENTIVAS • IMPRESSÃO DE RELATÓRIO DA MR ( (CAPA, 
+EXPLICAÇÃO E OUTROS) 4.0 - TR (TERMO DE REFERÊNCIA) • INCLUSÃO DA TR • 
+DESCRIÇÃO DA TR • RESPONSÁVEL PELO TR • PARAMETRIZAÇÃO DOS TÓPICOS DO TR • 
+POSSIBILITAR A I (ARTIFICIAL INTELLIGENCE) PARA OS TÓPICOS • TIPO DE TÓPICO • 
+IMPRESSÃO DE RELATÓRIO DO TR 5.0 - INTEGRAÇÃO AO PNCP SISTEMA DE 
+GERENCIAMENTO INTEGRAÇÃO AO PNCP 5.1 - ESPECIFICAÇÕES TÉCNICAS E 
+COMPATIBILIDADE • BANCO DE DADOS HOSPEDADO EM SERVIDOR EM NUVEM ; • SER 
+INSTALADO NOS COMPUTADORES DA CONTRATANTE; • FORNECE UMA INTERAÇÃO COM 
+O USUÁRIO POR MEIO DE JANELAS (PADRÃO WINDOWS); OFERECER ATUALIZAÇÃO 
+AUTOMÁTICA DE VERSÃO. AO INICIAR O SISTEMA VERIFICAR AS NOVAS VERSÕES 
+DISPONÍVEIS REMOTAMENTE E ATUALIZAR AUTOMATICAMENTE; • OFERECER 
+INSTALAÇÃO VIA INTERNET; • TODOS OS ARQUIVOS REFERENTES AOS DOCUMENTOS 
+GERADOS PELO SISTEMA, DEVERÃO ESTAR GRAVADOS DENTRO DO BANCO DE DADOS 
+PARA MAIOR SEGURANÇA; • DISPONIBILIZAR QUAISQUER APRIMORAMENTOS, 
+ADEQUAÇÕES E INOVAÇÕES  SOLICITADAS PELA CONTRATANTE; 5.2 RECURSOS DO 
+SISTEMA • TER VALIDAÇÃO DE INTEGRAÇÃO AO PNCP (PORTAL NACIONAL DE COMPRAS 
+PÚBLICAS) • FERRAMENTA DE CADASTRO DE ITENS DO PNCP • FERRAMENTA DE 
+CONFIGURAÇÃO DE ITENS • FERRAMENTA DE CONFIGURAÇÃO DO PCA FERRAMENTA DE 
+ENVIO DO PCA PARA O PNCP • FERRAMENTA DE ENVIO DE LICITAÇÕES PARA O PNCP • 
+FERRAMENTA DE ENVIO DE DISPENSAS PARA O PNCP • FERRAMENTA DE ENVIO DE 
+CONTRATOS PARA O PNCP • FERRAMENTA DE ENVIO DE AVISO DE CONTRATAÇÃO 
+DIRETA PARA O PNCP 6.0 - COTAÇÃO DE PR EÇOS 6.1 - ESPECIFICAÇÕES TÉCNICAS E 
+COMPATIBILIDADE • BANCO DE DADOS HOSPEDADO EM SERVIDOR EM NUVEM; • SER 
+INSTALADO NOS COMPUTADORES DA CONTRATANTE; • FORNECE UMA INTERAÇÃO COM 
+O USUÁRIO POR MEIO DE JANELAS (PADRÃO WINDOWS); • OFERECER ATUALIZAÇÃO 
+AUTOMÁTICA DE VERSÃO. AO INICIAR O SISTEMA VERIFICAR AS NOVAS VERSÕES 
+DISPONÍVEIS REMOTAMENTE E ATUALIZAR AUTOMATICAMENTE; • OFERECER 
+INSTALAÇÃO VIA INTERNET; • TODOS OS ARQUIVOS REFERENTES AOS DOCUMENTOS 
+GERADOS PELO SISTEMA, DEVERÃO ESTAR GRAVADOS DENTRO DO BA NCO DE DADOS 
+PARA MAIOR SEGURANÇA; RAMENTOS, ADEQUAÇÕES E INOVAÇÕES SOLICITADAS PELA 
+CONTRATANTE; 6.2 RECURSOS DO SISTEMA • CADASTRO DA COTAÇÃO • CADASTRO DE 
+SECRETÁRIOS/EQUIPE DE GOVERNO; • CADASTRO DO SETOR DE COMPRAS; • CADASTRO 
+DE SOLICITAÇÕES DE COMPRAS • BUSCA AVANÇADA DE ITEM PRATICADOS EM OUTROS 
+ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA (TCECE) • SOLICITAÇÕES DE COLETAS 
+(PRESENCIAL) • SOLICITAÇÕES DE COLETAS (EMAIL) • SOLICITAÇÕES DE COLETAS (PREÇO 
+JÁ PRATICADO) • PERMITIR COTAR ATRAVÉS DE (LINK DA INTERNET ) • CONSULTAS 
+AUTOMÁTICAS DE PROCESSOS LICITATÓRIOS • EMISSÃO AUTOMÁTICA DO CRC 
+(CERTIFICADO DE REGISTRO CADASTRAL) • CONTROLE CRC • EMISSÃO DE CRC • AI 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+(ARTIFICIAL INTELLIGENCE) JUSTIFICATIVA 6.3 DISPONIBILIZAÇÃO DOS BANCOS • 
+COMPRAS DO GOV FEDERAL • SAUD E FEDERAL • COMPRAS DO GOV ESTADUAL • TCE – 
+CE. 
+ 
+3. DO PRAZO DE VIGÊNCIA: 
+3.1. O contrato terá o prazo de vigência de até 12 (doze) meses, contados da data de emissão da 
+ordem de serviço, podendo ser prorrogado nos casos e f ormas previstos no art. 111, da Lei n o 
+14.133, de 1º de abril de 2021. 
+ 
+4. DAS DOTAÇÕES ORÇAMENTÁRIAS: 
+4.1. As despesas resultante s dos contratos correrã o por conta das se guintes dotações 
+orçamentárias e respectivos elementos de despesas: 
+ 
+PODER LEGISLATIVO MUNICIPAL Dotação Orçamentária Elemento de 
+Despesa 
+CÂMARA M UNICIPAL DE BREJO 
+SANTO/CE - PODER LEGISLATIVO 
+0101.01.031.0043.2.001 33.90.39.00 
+ 
+5. DO REAJUSTE DOS VALORES CONTRATADOS: 
+5.1. Os preços somente poderão ser reajustados após o período de 12 (doze) meses, a contar da 
+data da apresentação das propostas, com base na variação percentual acumulada no período sob 
+análise, do IGP-M (Índice Geral de Preços do Mercado), ou outro equivalente caso este venha a 
+ser extinto ou substituído. 
+ 
+6. DAS OBRIGAÇÕES DA CONTRATANTE: 
+6.1. A CONTRATANTE se o briga a proporcionar ao(à)  CONTRATADO(a) todas as condições 
+necessárias ao pleno cumprimento das obrigações decorrentes do Termo Contratual, consoante 
+estabelece a Lei no 14.133, de 1º de abril de 2021; 
+6.2. Fiscalizar e acompanhar a execução do objeto contratual; 
+6.3. Comunicar ao(à) CONTRATADO(a) toda e qualquer oc orrência relacionada com a execu ção 
+do objeto contratual, diligenciando nos casos que exigirem providências corretivas; 
+6.4. Prov idenciar os p agamentos a o(à) CONTRATADO(a) à vista das Notas Fisc ais/Faturas 
+devidamente atestadas pelo Setor Competente. 
+7. DAS OBRIGAÇÕES DA CONTRATADA: 
+7.1. Executar o objeto do Contrato, de conformidade com as cond ições e prazos estabelecidos 
+neste processo, no Termo Contratual e na proposta vencedora; 
+7.2. Manter d urante t oda a e xecução do objeto contr atual, em compatibilidad e com as 
+obrigações assumidas, t odas as c ondições de h abilitação e qualificação exigidas na  Lei de 
+Licitações; 
+7.3. Todas as desp esas envolvid as na e xecução dos serviços,  sobretudo, com transpor te, 
+hospedagem e alimentação, correrão inteira e exclusivamente por conta do(a) CONTRATADO(A); 
+7.4. Utilizar profissionais devidamente habilitados, substituindo-os nos caso s de impedimentos 
+fortuitos, de maneira que não se prejudiquem o bom andamento e a boa prestação dos serviços; 
+7.5. Facili tar a a ção da fiscalizaç ão na inspeção dos serviços, pre stando, p rontamente, o s 
+esclarecimentos que forem solicitados pelo(a) CONTRATANTE; 
+7.6. Responder, perante as leis vi gentes, pelo sigilo d os documentos manuseados , sendo que 
+ao(à) CONTRATA DO(a) não de verá, m esmo após o térmi no do Contrato, sem consentiment o 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+prévio por e scrito d o(a) CONTRATA NTE, fazer u so de quaisq uer d ocumentos ou i nformações 
+especificadas no parágrafo anterior, a não ser para fins de execução do Contrato; 
+7.7. Providenciar a imediata correção das deficiência s e/ ou irregularidades apontada s pelo(a) 
+CONTRATANTE; 
+7.8. Arcar com eventuais prejuízos causados ao(à) CONTRATANTE e/ou terceiros, provocados por 
+ineficiência ou irregu laridade cometida por se us e mpregados e /ou prepost os envolvido s na 
+execução do objeto contratual, inclusive, respondendo pecuniariamente; 
+7.9. Pagar seus empregados no prazo previsto em lei, sendo também de sua responsabilidade o 
+pagamento de todos os trib utos que, direta ou indi retamente, incidam sobre a  prestação dos 
+serviços contratados, inclusive, as contribuições pre videnciárias fiscais e parafiscais, FGTS, PIS, 
+emolumentos, seguros de acidentes de trabalho, etc, ficando excluída qualquer solidariedade da 
+CÂMARA MUNICIPAL DE BREJO SA NTO/CE - PODER LEG ISLATIVO por eventuais autuações 
+administrativas e/ou judiciais uma vez q ue a in adimplência do(a) CON TRATADO(A), com 
+referência às s uas obrigações, não se transfere à CÂMARA MUNICIPAL DE BREJO SANTO/CE - 
+PODER LEGISLATIVO; 
+7.10. Disponibilizar, a qualquer tempo, toda documentação referente ao pagamento dos tributos, 
+seguros, encargos sociais, trabalhistas e previdenciários relacionados com o objeto do contrato; 
+7.11. Respeitar as normas de segurança e medicina do trabalho, previstas na Consolidação das 
+Leis do Trabalho e legislação pertinente. 
+8. DAS SANÇÕES ADMINISTRATIVAS: 
+8.1. Pela inexecução total ou  parcial das obrigações as sumidas, gar antidas a prévia de fesa, a 
+Administração poderá aplicar ao(à) Contratado(a), as seguintes sanções: 
+a) Advertência. 
+b) Multas de: 
+b.1) 10% (dez por cento) sobre o valor contratado, em caso de recusa da empresa vencedora em 
+assinar o Contrato dentro do prazo de 05 (cinco) dias úteis, contados da data da notificação feita 
+pelo(a) CONTRATANTE; 
+b.2) 0,3% (três décimos por cento) por dia de atraso na execução dos serviços, até o limite de 30 
+(trinta) dias; 
+b.3) 2 % (dois por c ento) cumulativos sobre o valor d a par cela não c umprida d o Contrat o e 
+rescisão do pacto, a critério da CONTRATANTE, em cas o de atraso d os serviços superior a 30 
+(trinta) dias. 
+b.4) O valor da multa referida nesta cláusula será descontada “ex-offício” do(a) CONTRATADO(A), 
+mediante subtração a ser efetuada em qualquer fatura de crédito em seu favor que mantenha 
+junto à CONTRATANTE, independente de notificação ou interpelação judicial ou extrajudicial; 
+c) suspensão temporária do direito de participar de licitação e impedimento de contratar com a 
+Administração, pelo prazo de até 02 (dois) anos; 
+d) Declaração de inidoneidade para licitar ou contratar com a Administração Pública, enquanto 
+perdurarem os motivos determinantes da puniç ão ou até q ue a CONTRATANTE prom ova sua 
+reabilitação. 
+9. DAS EXIGÊNCIAS PARA HABILITAÇÃO: 
+9.1. HABILITAÇÃO JURÍDICA: 
+9.1.1. Cédula de identidade com foto e CPF do responsável legal ou signatário da proposta; 
+9.1.2. Ato constitutivo, estatuto ou contrato s ocial em vi gor e todos os aditiv os, devidamente 
+registrados, em se  tratando de so ciedades comerciais ou o Regist ro Comerc ial em c aso de 
+empresa individual, e no caso de  sociedade por ações, acompanhado da ata da assembleia que 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+elegeu seus atuais administra dores. Em s e tratando de socieda des civis, inscrição do ato  
+constitutivo, acompanhado de prova da diretoria em exercício. 
+9.1.3. Prova de inscrição na: 
+a) Fazenda Federal (CNPJ); 
+b) Fazenda Municipal (Cartão de Inscrição do ISS); 
+9.2. REGULARIDADE FISCAL: 
+9.2.1. Prova de regularidade para com a Fazenda Federal, E stadual e Municipal do domicílio ou 
+sede do licitante. 
+a) A comprovação de quitação para com a Fazenda Federal deverá ser feita através da Certidão 
+Negativa de Débitos relativos aos Tributos Federais e à Dívida Ativa da União, emitida nos moldes 
+da Portaria Conjunta PGFN/RFB nº 1.751, de 02.10.2014; 
+b) A comp rovação de regularidade para com a Faze nda Estadual dev erá ser feit a através d e 
+Certidão Consolidada Negativa de Débitos inscritos na Dívida Ativa Estadual; 
+c) A comprovação  de regularidade para com a F azenda Municipal deverá ser feita através  de 
+Certidão Consolidada Negativa de Débitos inscritos na Dívida Ativa Municipal; 
+9.2.2. Prova de si tuação regular perante o Fu ndo de Garantia por Tempo de Serviço - FGTS, 
+através de Certificado de Regularidade de Situação – CRS, e 
+9.2.3. Certidão Negativa de Débitos Trabalhista (CNDT) emitida pela Justiça do Trabalho. 
+9.3. QUALIFICAÇÃO TÉCNICA 
+9.3.1. Apresentação de no mínimo 01 (um) Atestado de Capacidade Técnica de fornecimento 
+executados, obrigatoriamente pertinente e co mpatível com o objeto desta licit ação, expedido 
+por entid ade p ública ou pr ivado, usuária dos equipame ntos em ques tão, c omprovando q ue 
+forneceu, satisfatoriamente, o objeto deste edital ou outro semelhante, bem como prova de 
+atendimento de requisitos previs tos em lei espe cial, quando for o  caso. Soment e serão 
+considerados válidos os atestados com timbre da  entidade expedidora e com identificação do 
+nome completo d o emitente. O atestado deverá ser datado e assinado por pessoa física 
+identificada pelo nome e c argo exercido n a entidade, estand o às informaç ões sujeita s à 
+conferência. 
+ 
+9.4. QUALIFICAÇÃO ECONÔMICO–FINANCEIRA: 
+9.4.1. Balanço patrimonial, demonstração de r esultado de exercício  e demais demonstrações 
+contábeis dos 02 (dois) últimos exercícios sociais devidamente registrado no órgão competente; 
+a) A documentação exigida acima estará restrita ao último exercício social, no caso de empresas 
+constituídas há menos de dois anos  
+b) No caso de empresa constituída no exercício social  vigente, admite -se a apres entação de 
+balanço patrimonial de abertura referentes ao período de existência da sociedade, devidamente 
+registrados ou aute nticados na Junta Comercial do domic ílio da Licitante, assinado pelo sócio -
+gerente ou diretor e pelo contador ou outro profissional equivalente, devidamente registrado no 
+Conselho Regional de Contabilidade. 
+c) É admissível o balanço intermediário, se decorrer de lei ou contrato/estatuto social. 
+d) Fica dispensada de apresentar Balanço Patrimonial Microempresas ou empresas de pequeno 
+porte que optar p ela fruição dos be nefícios da L ei Compleme ntar Federal nº 1 23/06, Lei 
+Complementar nº 147/2014, quando optante pelo Simples nacional e ou ME/EPP e apresentando 
+comprovante dessa opção. 
+9.4.2. Certidão negativa de falência ou concordata expedida pelo distribuidor da sede da pessoa 
+jurídica. 
+9.5. OUTRAS EXIGÊNCIAS 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+9.5.1. Declaração expressa, de que atende ao inciso XXXIII do art. 7o da Constituição Federal. 
+ 
+10. DA PROPOSTA DE PREÇOS: 
+ 
+10.1. As propostas de preços deverão, ainda, conter: 
+ 
+a) A razão social, local da sede e o número de inscrição no CNPJ da empresa; 
+b) Assinatura do Representante Legal; 
+c) Indicação do p razo de validade das propostas, não inferior a 60 (sessenta) dias, contados da 
+data da apresentação das mesmas; 
+d) Valor mensal e to tal proposto, cotado em moeda nacional, em alg arismos e p or extenso, já 
+consideradas, no m esmo, todas as despesas incidentes direta ou i ndiretamente no  objeto 
+constante deste processo; 
+10.2. Correrão por conta do(a) proponente todos os custos que porventur a deixar de explicitar 
+em sua proposta; 
+ 
+10.3. Ocorrendo divergência entre os valores propostos, prevalecerão os descritos por extenso 
+e, no caso de incompatibilidade entre os valores mensal e total, prevalecerá o valor mensal. 
+ 
+10.4. As propostas deverão ser apresentadas de acordo com a planilha abaixo: 
+ 
+ITEM ESPECIFICAÇÃO QTDE UNID VALOR – R$ 
+UNIT TOTAL 
+`1 
+LOCAÇÃO DE SOFTWARE PARA 
+GERENCIAMENTO DE PESQUISA DE PREÇOS, 
+E GERENCIAMENTO E ELABORAÇÃO DO 
+FLUXO DE CONTRATAÇÕES, INTEGRAÇÃO AO 
+PNCP, ENVIO DE PCA. VISANDO O 
+APRIMORAMENTO DOS SERVIÇOS DO SETOR 
+DE COMPRAS DA ENTIDADE BEM COMO 
+ATENDIMENTO À NLLC – LEI 14.133/2021  - 
+LOCAÇÃO DE SOFTWARE PARA 
+GERENCIAMENTO DE PESQUISA DE 
+PREÇOS - CMBREJOSANTO 1.0 - DFD 
+(DOCUMENTO DE FORMALIZAÇÃO DE 
+DEMANDA) • INCLUSÃO DA DFD  • 
+DESCRIÇÃO DA DFD • RESPONSÁVEL PELA 
+DEMANDA DFD • SECRETARIA DA DFD • 
+ORDENADOR DA DFD • CATEGORIA DA 
+DFD • DEMANDA IMEDIATA • DEMANDA 
+COMUM • DEMANDA ANTERIOR • 
+DEMANDA PARA PCA • GRAU DE 
+PRIORIDADE • OBJETO • JUSTIFICATIVA 
+DA CONTRATAÇÃO • VINCULAÇÃO DE 
+ITENS A DFD • IMPRESSÃO DA DFD • 
+FORNECE UMA INTERAÇÃO COM O 
+MÊS 12   
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+USUÁRIO POR MEIO DE JANELAS 
+(PADRÃO WINDOWS); • DISPONIBILIZAR 
+AI (ARTIFICIAL INTELLIGENCE) 
+INTEGRADA PARA TEXTOS DA DFD 2.0 - 
+ETP (ESTUDO TÉCNICO PRELIMINAR) • 
+INCLUSÃO DA ETP • DESCRIÇÃO DA ETP • 
+RESPONSÁVEL PELO ETP • DESCRIÇÃO DA 
+NECESSIDADE • PREVISÃO • REQUISITOS 
+• MERCADO • SOLUÇÃO • 
+PARCELAMENTO • ALINHAMENTO • 
+RESULTADOS • IMPACTOS AMBIENTAIS • 
+VIABILIDADE • IMPRESSÃO DA ETP • 
+VINCULAÇÃO DAS DFDS • FORNECE UMA 
+INTERAÇÃO COM O USUÁRIO P OR MEIO 
+DE JANELAS (PADRÃO WINDOWS); • 
+DISPONIBILIZAR AI (ARTIFICIAL 
+INTELLIGENCE) INTEGRADA PARA TEXTOS 
+DA ETP 3.0 - MR (MATRIZ DE RISCO) • 
+INCLUSÃO DA MR • DESCRIÇÃO DA MR • 
+RESPONSÁVEL PELO MR • VINCULAÇÃO 
+DE IMPACTO • VINCULAÇÃO DE FASE • 
+VINCULAÇÃO DE  PROBABILIDADE • 
+VINCULAÇÃO DE DANOS • VINCULAÇÃO 
+DE AÇÕES PREVENTIVAS • VINCULAÇÃO 
+DE AÇÕES DE CONTINGÊNCIA • AI 
+(ARTIFICIAL INTELLIGENCE) PARA CAUSA 
+DO RISCO • AI (ARTIFICIAL INTELLIGENCE) 
+PARA DANOS • AI (ARTIFICIAL 
+INTELLIGENCE) PARA AÇÕES 
+PREVENTIVAS • AI (ARTIFICIAL 
+INTELLIGENCE) PARA AÇÕES 
+PREVENTIVAS • IMPRESSÃO DE 
+RELATÓRIO DA MR ((CAPA, EXPLICAÇÃO E 
+OUTROS) 4.0 - TR (TERMO DE 
+REFERÊNCIA) • INCLUSÃO DA TR • 
+DESCRIÇÃO DA TR • RESPONSÁVEL PELO 
+TR • PARAMETRIZAÇÃO DOS TÓPICOS DO 
+TR • POSSIBILITAR A I (ARTIFICIAL 
+INTELLIGENCE) PARA OS TÓPICOS • TIPO 
+DE TÓPICO • IMPRESSÃO DE RELATÓRIO 
+DO TR 5.0 - INTEGRAÇÃO AO PNCP 
+SISTEMA DE GERENCIAMENTO 
+INTEGRAÇÃO AO PNCP 5.1 - 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+ESPECIFICAÇÕES TÉCNICAS E 
+COMPATIBILIDADE • BANCO DE DADOS 
+HOSPEDADO EM SERVIDOR EM NUVEM ; 
+• SER INSTALADO NOS COMPUTADORES 
+DA CONTRATANTE; • FORNECE UMA 
+INTERAÇÃO COM O USUÁRIO POR MEIO 
+DE JANELAS (PADRÃO WINDOWS); 
+OFERECER ATUALIZAÇÃO AUTOMÁTICA 
+DE VERSÃO. AO INICIAR O SISTEMA 
+VERIFICAR AS NOVAS VERSÕES 
+DISPONÍVEIS REMOTAMENTE E 
+ATUALIZAR AUTOMATICAMENTE; • 
+OFERECER INSTALAÇÃO VIA INTERNET; • 
+TODOS OS ARQUIVOS REFERENTES AOS 
+DOCUMENTOS GERADOS PELO SISTEMA, 
+DEVERÃO ESTAR GRAVADOS DENTRO DO 
+BANCO DE DADOS PARA MAIOR 
+SEGURANÇA; • DISPONIBILIZAR 
+QUAISQUER APRIMORAMENTOS, 
+ADEQUAÇÕES E INOVAÇÕES  
+SOLICITADAS PELA CONTRATANTE; 5.2 
+RECURSOS DO SISTEMA • TER VALIDAÇÃO 
+DE INTEGRAÇÃO AO PNCP (PORTAL 
+NACIONAL DE COMPRAS PÚBLICAS) • 
+FERRAMENTA DE CADASTRO DE ITENS DO 
+PNCP • FERRAMENTA DE 
+CONFIGURAÇÃO DE ITENS • 
+FERRAMENTA DE CONFIGURAÇÃO DO 
+PCA FERRAMENT A DE ENVIO DO PCA 
+PARA O PNCP • FERRAMENTA DE ENVIO 
+DE LICITAÇÕES PARA O PNCP • 
+FERRAMENTA DE ENVIO DE DISPENSAS 
+PARA O PNCP • FERRAMENTA DE ENVIO 
+DE CONTRATOS PARA O PNCP • 
+FERRAMENTA DE ENVIO DE AVISO DE 
+CONTRATAÇÃO DIRETA PARA O PNCP 6.0 
+- COTAÇÃO DE PR EÇOS 6.1 - 
+ESPECIFICAÇÕES TÉCNICAS E 
+COMPATIBILIDADE • BANCO DE DADOS 
+HOSPEDADO EM SERVIDOR EM NUVEM; 
+• SER INSTALADO NOS COMPUTADORES 
+DA CONTRATANTE; • FORNECE UMA 
+INTERAÇÃO COM O USUÁRIO POR MEIO 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+DE JANELAS (PADRÃO WINDOWS); • 
+OFERECER ATUALIZAÇÃO AUTOMÁ TICA 
+DE VERSÃO. AO INICIAR O SISTEMA 
+VERIFICAR AS NOVAS VERSÕES 
+DISPONÍVEIS REMOTAMENTE E 
+ATUALIZAR AUTOMATICAMENTE; • 
+OFERECER INSTALAÇÃO VIA INTERNET; • 
+TODOS OS ARQUIVOS REFERENTES AOS 
+DOCUMENTOS GERADOS PELO SISTEMA, 
+DEVERÃO ESTAR GRAVADOS DENTRO DO 
+BANCO DE DADOS PARA MAIOR 
+SEGURANÇA; RAMENTOS, ADEQUAÇÕES 
+E INOVAÇÕES SOLICITADAS PELA 
+CONTRATANTE; 6.2 RECURSOS DO 
+SISTEMA • CADASTRO DA COTAÇÃO • 
+CADASTRO DE SECRETÁRIOS/EQUIPE DE 
+GOVERNO; • CADASTRO DO SETOR DE 
+COMPRAS; • CADASTRO DE 
+SOLICITAÇÕES DE COM PRAS • BUSCA 
+AVANÇADA DE ITEM PRATICADOS EM 
+OUTROS ÓRGÃOS DA ADMINISTRAÇÃO 
+PÚBLICA (TCECE) • SOLICITAÇÕES DE 
+COLETAS (PRESENCIAL) • SOLICITAÇÕES 
+DE COLETAS (EMAIL) • SOLICITAÇÕES DE 
+COLETAS (PREÇO JÁ PRATICADO) • 
+PERMITIR COTAR ATRAVÉS DE (LINK DA 
+INTERNET) • CONSULTAS AUTOMÁTICAS 
+DE PROCESSOS LICITATÓRIOS • EMISSÃO 
+AUTOMÁTICA DO CRC (CERTIFICADO DE 
+REGISTRO CADASTRAL) • CONTROLE CRC 
+• EMISSÃO DE CRC • AI (ARTIFICIAL 
+INTELLIGENCE) JUSTIFICATIVA 6.3 
+DISPONIBILIZAÇÃO DOS BANCOS • 
+COMPRAS DO GOV FEDERAL • SAUD E 
+FEDERAL • COMPRAS DO GOV ESTADUAL 
+• TCE – CE. 
+ 
+VALOR GLOBAL = R$ 
+ 
+ 
+10.5. As proposta s deverão ser  entregues, em original, na CÂMARA MUNICIPAL DE BREJO 
+SANTO/CE - PODER LEGISLATIVO, com sede na RUA MANOEL LEITE DE MOURA, 1011 - CENTRO - 
+BREJO SANTO/CE - CEP: 63.260-000, ou enviadas por e -mail, devidamente ass inadas e 
+digitalizadas, no formato PDF, para o seguinte endereço eletrônico: cmbrejosanto@gmail.com. 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+BREJO SANTO-CE, 13 DE MARCO DE 2026. 
+ 
+RANILSON TAVARES NEVES JUNIOR 
+Presidente da CÂMARA MUNICIPAL DE BREJO SANTO/CE - PODER LEGISLATIVO. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                                
+            
+                    E-mail: cmbrejosanto@gmail.com 
+ 
+ 
+ 
+PUBLICAÇÃO – DISPENSA N.2026.03.13.01 
+ 
+ESTADO D O CEARÁ – CÂMARA MUNICIPAL DE BREJO SANTO /CE - PODER LEGISLATIVO –, 
+LOCALIZADA RUA MANOEL LEITE DE MOURA, 1011 - CENTRO- BREJO SANTO/CE, COMUNICA AOS 
+INTERESSADOS QUE NO PRAZO DE 03 (TR ÊS) DIAS ÚTEIS, do dia 1 7/03/2026 a 20/03/2026, A 
+CONTAR DA DA TA D A PUB LICAÇÃO, REC EBENDO PROPOSTAS DE PREÇO PARA O O BJETO:  
+LOCAÇÃO DE SOFTWARE PARA GERENCIAMENTO DE PESQUISA DE PREÇOS, E 
+GERENCIAMENTO E ELABORAÇÃO DO FLUXO DE CONTRATAÇÕES, INTEGRAÇÃO AO PNCP, 
+ENVIO DE PCA. VISAND O O APRIMORAMENTO DOS SERVIÇOS DO SETOR DE COMPRAS DA 
+ENTIDADE BEM COMO ATENDIMENTO À NLLC – LEI 14.133/2021. AS PROPOSTAS DEVERÃO SER 
+ENTREGUES, EM ORIGINAL , NO SETOR ADMINISTRATIVO DA CAMARA MUNICI PAL DE BREJO 
+SANTO/CE, LOCALIZADO RUA MANOEL LEITE DE MOURA, 1011 – CENTRO- BREJO SANTO/CE, OU 
+ENVIADAS POR E-MAIL, DEVIDAMENTE ASSINADAS E DIGITALIZADAS, NO FORMATO PDF, PARA O 
+SEGUINTE ENDEREÇO ELETRÔNICO:  cmbrejosanto@gmail.com. A PARTIR  DA DATA DESTA 
+PUBLICAÇÃO, NO HORÁR IO DE ATENDIMENTO  AO PÚBLI CO, DE 08:0 0 ÀS 12:00H. BREJO 
+SANTO/CE, 13 DE MARCO DE 2026. 
+ 
+ 
+BREJO SANTO-CE, 13 DE MARCO DE 2026. 
+ 
+ 
+ 
+RANILSON TAVARES NEVES JUNIOR 
+PRESIDENTE DA CAMARA MUNICIPAL DE BREJO SANTO/CE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
