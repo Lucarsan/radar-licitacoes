@@ -1,0 +1,40 @@
+name: Varredura de sistemas (PNCP)
+
+on:
+  workflow_dispatch:
+    inputs:
+      de:
+        description: "Data inicial (AAAA-MM-DD)"
+        required: false
+  push:
+    branches: [claude/project-thread-s3o9hr]
+    paths: ["radar/varredura_sistemas.py", ".github/workflows/varredura-sistemas.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: varredura-sistemas
+  cancel-in-progress: true
+
+jobs:
+  varrer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Varrer o PNCP
+        run: python -m radar.varredura_sistemas --de "${{ github.event.inputs.de || '2026-01-01' }}"
+      - name: Guardar o resultado no ramo
+        run: |
+          git config user.name "varredura"
+          git config user.email "varredura@users.noreply.github.com"
+          git add analises
+          git commit -qm "varredura de sistemas: resultado" || exit 0
+          git pull -q --rebase || true
+          git push -q
