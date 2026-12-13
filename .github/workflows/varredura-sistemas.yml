@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/project-thread-s3o9hr]
-    paths: ["radar/varredura_sistemas.py", ".github/workflows/varredura-sistemas.yml"]
+    paths: [".github/workflows/varredura-sistemas.yml"]
 
 permissions:
   contents: write

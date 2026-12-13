@@ -190,6 +190,13 @@ def juntar(pasta, saida, ini, fim):
     _escrever(saida, ini, fim, sum(por_mod.values()), por_mod, linhas, pulos, seg)
 
 
+_ILEGAL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
+def _limpo(v):
+    return _ILEGAL.sub(" ", v) if isinstance(v, str) else v
+
+
 def _xlsx(caminho, cols, linhas):
     from openpyxl import Workbook
     wb = Workbook()
@@ -197,7 +204,7 @@ def _xlsx(caminho, cols, linhas):
     ws.title = "Sistemas"
     ws.append(cols)
     for r in linhas:
-        ws.append([r[c] for c in cols])
+        ws.append([_limpo(r[c]) for c in cols])
     ws.auto_filter.ref = ws.dimensions
     ws.freeze_panes = "A2"
     for col, larg in zip("ABCDEFGHIJKLMNOP", (26, 22, 11, 16, 30, 70, 18, 14, 14, 14, 34, 18, 12, 8, 60, 40)):
