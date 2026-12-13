@@ -1,0 +1,945 @@
+
+
+===== Aviso de Contratação Direta =====
+ 
+ 
+AVISO DE DISPENSA ELETRÔNICA Nº DLE 013/2026-CMC 
+PROCESSO ADMINISTRATIVO Nº 00001.20260513/0001-60 
+ 
+A Câmara Municipal de Croatá, por intermédio do seu Agente de Contratação, torna público para 
+conhecimento dos interessados que na data, horário e local i ndicados fará realizar Dispensa de 
+Licitação sem disputa, com critério de julgamento pelo Menor Pr eço, Item, na hipótese do 
+Art. Art. 75, inciso II, nos termos da Lei nº 14.133, de 1º de abril de 20 21, Lei Complementar 
+nº 123, de 2006 e demais exigências previstas neste aviso de dispensa eletrônica e seus Anexos. 
+ 
+DADOS DA SESSÃO PÚBLICA 
+Data da sessão de julgamento das propostas: 02 de junho de 2026  
+Link: http://precodereferencia.m2atecnologia.com.br/usuario/login/certame/48ac5dcb-d4e1-
+45e3-9fac-d8186fa93b97/  
+Horário de julgamento das propostas: 09h00min 
+ 
+1. OBJETO DA CONTRATAÇÃO DIRETA 
+1.1. O objeto da presente dispensa é a escolha da proposta mais vant ajosa para a 
+contratação por dispensa de licitação, conforme condições, quantidades e exigências 
+estabelecidas neste Aviso de Contratação Direta e seus anexos. 
+1.2. A contratação será dividida em itens, conforme tabela constante abaixo. 
+ 
+ITEM DESCRIÇÃO QTD UND 
+1 LICENÇA DE USO (LOCAÇÃO) DE SISTEMA INFORMATIZADO (SOFTWARE) DE CONTABILIDADE PÚBLICA 12.0 Mês 
+SIAFIC - REQUISITOS MÍNIMOS (DECRETO FEDERAL Nº 10.540/2020) 
+ 
+1. Padrão mínimo de qualidade para sistemas de contabilidade: 
+ 
+1.1. Deverá controlar e evidenciar as operações realizadas pelos Poderes e órgãos e os seus efeitos sobre bens, direitos, obrigações, receitas e despesas 
+orçamentárias ou patrimoniais do ente federativo. (art. 1º, §1º, I). 
+1.2. Deverá controlar e evidenciar os recursos dos orçamentos, das alterações decorrentes de créditos adicionais, das receitas previstas e arrecadadas e 
+das despesas empenhadas, liquidadas e pagas à conta desses recursos e das respectivas disponibilidades (art. 1º, §1º, II). 
+1.3. Deverá controlar e evidenciar perante a Fazenda Pública a situação daqueles que arrecadem receitas, efetuem despesas e administrem ou guardem 
+bens a elas pertencentes ou confiados (art. 1º, §1º, III). 
+1.4. Deverá controlar e evidenciar a situação patrimonial do ente público e a sua variação efetiva ou potencial, observada a legislação e normas aplicáveis 
+(art. 1º, §1º, IV). 
+1.5. Deverá controlar e evidenciar a aplicação dos recursos pelo s entes federativos, agrupados por ente federativo benefici ado, incluído o controle de 
+convênios, de contratos e de instrumentos congêneres. (art. 1º, §1º, VI). 
+1.6. Deverá controlar e evidenciar as operações de natureza fin anceira não compreendidas na execução orçamentária das quais resultem d ébitos e 
+créditos. (art. 1º, §1º, VII). 
+1.7. Deverá emitir relatórios do Diário, Razão e Balancete Contábil, individuais ou consolidados, gerados em conformidade com o Plano de Contas Aplicado 
+ao Setor Público estabelecido pelas normas gerais de consolidação das contas públicas a que se refere o § 2º do art. 50 da LC no 101/2000. (art. 1º, §1º, 
+VIII). 
+1.8. Deverá permitir a emissão das demonstrações contábeis e dos relatórios e demonstrativos fiscais, orçamentários, patrimoniais, econômicos e 
+financeiros previstos em lei ou em acordos nacionais ou internacionais, com disponibilização das informações em tempo real (art. 1º, §1º, IX). 
+1.9. Deverá controlar e evidenciar as operações intragovername ntais, com vistas à exclusão de duplicidades na apuração de limites e na consolidação 
+das contas públicas (art. 1º, §1º, X). 
+1.10. Deverá controlar e evidenciar a origem e destinação dos recursos legalmente vinculados à finalidade específica (art. 1º, §1º, XI). 
+ 
+2. Requisitos de procedimentos contábeis: 
+ 
+2.1. Deverá observar as normas de consolidação das contas públicas, em razão da Lei de Responsabilidade Fiscal (art. 3º). 
+2.2. Deverá processar e centralizar o registro contábil dos atos e fatos que afetam ou podem afetar o patrimônio da entidade (art. 4º). 
+2.3. Os registros contábeis realizados no SIAFIC deverão estar em conformidade com o mecanismo de débitos e créditos em partidas dobradas, ou seja, 
+para cada lançamento a débito há outro lançamento a crédito de igual valor (art. 4º, §1º, I). 
+2.4. Registros contábeis deverão ser efetuado em idioma e correntes nacionais (art. 4º, § 1º, II) 
+2.5. Registros contábeis deverão ser efetuados de forma analíti ca e refletir a transação com base em documentação de suporte que  assegure o 
+cumprimento da característica qualitativa da verificabilidade. O SIAFIC somente deve permitir lançamentos contábeis em contas analíticas. (art. 4º, §4º). 
+2.6. Requisitos mínimos para lançamentos contábeis: O registro contábil deverá conter, no mínimo, os seguintes elementos: (art. 4º, §6º). 
+2.6.1. A data da ocorrência da transação; 
+2.6.2. A conta debitada; 
+2.6.3. A conta creditada; 
+2.6.4. O histórico da transação, com referência à documentação  de suporte, de forma descritiva ou por meio do uso de código de histórico 
+padronizado; 
+2.6.5. O valor da transação; e 
+2.6.6. O número de controle dos registros eletrônicos que integrem um mesmo lançamento contábil. 
+2.7. No SIAFIC, o registro dos bens, dos direitos e das obri gações deverá possibilitar a indicação dos elementos necessários à sua  caracterização e 
+identificação (art. 4º, §7º). 
+2.8. Deverá contemplar requisitos de segurança, preservação e disponibilidade dos documentos e dos registros Contábeis (art. 4º, § 8º). 
+2.9. Deverá vedar (art. 4o, §10): 
+2.9.1. Acumulação periódica de saldos sem a individualização de cada fato contábil (contabilização apenas na exportação de dados). 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 1/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+2.9.2. Alterações em base de dados que modifiquem a essência do fato contábil. Utilização de ferramentas que refaçam lançamentos contábeis após 
+o fato registrado. 
+2.10. Deverá conter rotina que permita correções ou anulaçõe s por meio de novos registros, preservando o histórico origi nal dos fatos anteriormente 
+registrados. (art. 5º) 
+2.11. A escrituração contábil deverá representar integralmente  o fato ocorrido e observar a tempestividade necessária para que a i nformação contábil 
+gerada não perca a sua utilidade. O SIAFIC assegurará a inalterabilidad e das informações originais, impedindo alteração ou exclusão de lançamentos 
+contábeis realizados (art. 4º, §1º). 
+2.12. O SIAFIC deverá conter rotinas para a realização de correções ou de anulações por meio de novos registros, de forma a preservar o registro histórico 
+dos atos (art. 5º). 
+2.13. O SIAFIC deverá ficar disponível até o vigésimo quinto dia do mês para a inclusão de registros necessários à elaboração de balancetes relativos ao 
+mês imediatamente anterior. (art. 6º, I). 
+2.14. O SIAFIC deverá impedir a realização de lançamentos após o dia 25 do mês subsequente (art. 6º, I c/c §1º). 
+2.15. O SIAFIC deverá ficar disponível até trinta de janei ro para o registro dos atos de gestão orçamentária e financeira  relativos ao exercício 
+imediatamente anterior, inclusive para a execução das rotinas de inscrição e cancelamento de restos a pagar. (Art. 6º, II). 
+2.16. O SIAFIC deverá impedir a realização de lançamentos após o dia 30 de janeiro (art. 6º, II) 
+2.17. O SIAFIC deverá ficar disponível até o último dia do  mês de fevereiro para outros ajustes necessários à elaboração d as demonstrações contábeis 
+do exercício imediatamente anterior e para as informações com p eriodicidade anual a que se referem o § 2º do art. 48 e o  art. 51 da LC nº 101/2000. 
+(art. 6º, III) 
+2.18. O SIAFIC deverá impedir a realização de lançamentos após o último dia do mês de fevereiro. (art. 6º, III). 
+ 
+ 
+3. Requisitos de transparência da informação: 
+ 
+3.1. O SIAFIC deverá disponibilizar, em meio eletrônico e de forma pormenorizada, as informações sobre a execução orçamentária e financeira, em tempo 
+real (até o primeiro dia útil subsequente à data do registro contábil. (art. 7º, §1º). 
+3.2. Deverá facilitar o compartilhamento e dados abertos, permissão dos dados por meio eletrônico. (art. 7º, §3º, I). 
+3.3. Deverá observar requisitos de acessibilidade de governo eletrônico. (art. 7º, §3º, II). 
+3.4. Deverá disponibilizar em meio eletrônico de acesso público e observará os requisitos estabelecidos na Lei Geral de Proteção de Dados Pessoais. (art. 
+7º, §3º, III). 
+3.5. O SIAFIC, diretamente ou por intermédio de integraçã o com outros sistemas estruturantes, deverá disponibilizar as in formações relativas aos atos 
+praticados pela unidade gestora ou executoras dos dados referentes ao empenho, à liquidação e ao pagamento (art. 8º, I, a). 
+3.6. O SIAFIC, diretamente ou por intermédio de integraçã o com outros sistemas estruturantes, deverá disponibilizar as in formações relativas aos atos 
+praticados pela unidade gestora ou executora do número do processo que instruir a execução orçamentária da despesa, quando for o caso. (art. 8º, I,  
+3.7. O SIAFIC, diretamente ou por intermédio de integraçã o com outros sistemas estruturantes, deverá disponibilizar as in formações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados referentes à classificação orçamentária, com a especificação da unidade orçamentária, da função, 
+da subfunção, da natureza da despesa, do programa e da ação e da fonte dos recursos que financiou o gasto. (art. 8º, I, c). 
+3.8. O SIAFIC, diretamente ou por intermédio de integraçã o com outros sistemas estruturantes, deverá disponibilizar as in formações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados referentes aos desembolsos independentes da execução orçamentária. (art. 8º, I, d). 
+3.9. O SIAFIC, diretamente ou por intermédio de integraçã o com outros sistemas estruturantes, deverá disponibilizar as in formações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados referentes à pessoa física ou jurídica beneficiária do pagamento, com seu respectivo número de 
+inscrição no CPF ou no CNPJ, inclusive quanto aos desembolsos de oper ações independentes da execução orçamentária, exceto na hipótese de folha de 
+pagamento de pessoal e de benefícios previdenciários. (art. 8º, I, e). 
+3.10. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados referen tes aos convênios realizados, com o número do processo corresponde nte, o nome e 
+identificação por CPF ou CNPJ do convenente, o objeto e o valor. (art. 8º, I, f). 
+3.11. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora, quanto à despesa, dos dados referentes ao procedimento licitatório realizado, ou  a sua dispensa ou 
+inexigibilidade, quando for o caso, com o número do respectivo processo. (art. 8º, I, g). 
+3.12. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora, quanto à despesa, dos dados referentes à descrição do bem ou do serviço adquiri do, quando for o caso. 
+(art. 8º, I, h). 
+3.13. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados e valores relativos à previsão da receita na lei orçamentária anual. (art. 8º, II, a). 
+3.14. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora, quanto à receita, dos dados e valores relativos ao lançamento, resguardado o sigilo fiscal na forma da 
+legislação, quando for o caso (art. 8º, II, b). 
+3.15. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados e valores relativos à arrecadação, inclusive referentes a recursos extraordinários. (art. 8º, II, c). 
+3.16. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados e valores referentes ao recolhimento. (art. 8º, II, d). 
+3.17. O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes, deverá disponibilizar as informações relativas aos atos 
+praticados pela unidade gestora ou executora dos dados e valores referentes à classificação orçamentária, com a especificação da natureza da receita e 
+da fonte de recurso. (art. 8º, II, e) 
+ 
+4. Requisitos tecnológicos: 
+ 
+4.1. O SIAFIC deverá permitir o armazenamento, a integração, a importação e a exportação de dados, observados o formato, a periodicidade e o sistema 
+estabelecidos pelo órgão central de contabilidade da União. (art. 9º, I). 
+4.2. Deverá conter mecanismos que garantam a integridade, confiabilidade, auditabilidade e disponibilidade dos dados. (art. 9º, II). 
+4.3. Deverá conter, no documento contábil que gerou o registro, a identificação do sistema e do seu desenvolvedor. (art. 9º, III). 
+4.4. Deverá atender, preferencialmente, a arquitetura dos Padrões de Interoperabilidade de Governo Eletrônico – ePING (art. 10) 
+4.5. Deverá ter controle de acesso baseado na segregação de funções. (art. 11, caput). 
+4.6. Deverá ter Acesso ao sistema somente por usuários previament e cadastrados por meio de CPF ou certificado digital e codificação própria e 
+intransferível. O SIAFIC deverá impedir a criação de usuários sem a indicação de CPF ou certificado digital. (art. 11, §1º). 
+4.7. O SIAFIC deverá manter controle da concessão e da revogação das senhas de acesso ao sistema (art. 11, §4º). 
+4.8.  O SIAFIC deverá arquivar os documentos referentes ao cadastramento e à habilitação de cada usuário e os manter em boa guarda e conservação, 
+em arquivo eletrônico centralizado, que permita a consulta p or órgãos de controle interno e externo e por outros usu ários. (Fundamentação: art. 11, 
+§5º). 
+4.9. O registro das operações de inclusão, exclusão ou alteração de dados efetuadas pelos usuários deverá ser mantido no SIAFIC e conterá, no mínimo 
+(art. 12): 
+4.9.1. O código CPF do usuário; 
+4.9.2. A operação realizada; e 
+4.9.3. A data e a hora da operação. 
+4.10. O SIAFIC deverá manter o registro das operações efetuadas no sistema. (art. 13). 
+4.11. Deverá conter mecanismos de proteção contra acesso direto à base de dados não autorizados.  (art. 14). 
+4.12. Deverá vedar a manipulação da base de dados e registrar cada operação realizada em histórico gerado por logs. (art. 14, §2º). 
+4.13. Deverá ocorrer backups de segurança, preferencialmente diários - verificar o que ficou definido em contrato – (art. 15). 
+ 
+SOFTWARE DE CONTABILIDADE 
+ 
+1. Deverá gerar os arquivos magnéticos (SIM) conforme as normas do Tribunal de Contas de Estado do Ceará – TCE/CE; 
+2. Deverá exportar as informações contábeis e financeiras para a pl anilha do Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro 
+(SICONFI) do Relatório Resumido da Execução Orçamentária (RREO); 
+3. Deverá exportar as informações contábeis e financeiras para a pl anilha do Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro 
+(SICONFI) do Relatório de Gestão Fiscal (RGF); 
+4. Deverá exportar as informações contábeis para a planilha do Sistema de Informações Contábeis e Fiscais do Setor Público Br asileiro (SICONFI) da 
+Declaração de Contas Anuais (DCA); 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 2/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+5. Deverá ser compatível com ambiente multiusuário, permitindo a realização de tarefas concorrentes; 
+6. Deverá funcionar em rede sob um dos sistemas operacionais Windows 2000, Unix ou compatíveis, OS/2 Server, Novell N etware ou OS/400, com as 
+estações de trabalho rodando sob sistema operacional compatível com a Solução de Tecnologia da Informação; 
+7. Deverá ter o controle efetivo do uso dos sistemas, oferecendo segurança contra a violação dos dados ou acessos indevidos às informações, por meio do 
+uso de senhas; 
+8. Deverá possuir atualização on-line dos dados de entrada, permitindo acesso às informações logo após o término da transação; 
+9. Deverá fazer e desfazer as ações executadas pelos sistemas aplicativos. 
+10. Deverá possuir rotinas de backup e restore; 
+11. Deverá permitir a visualização dos relatórios em tela, bem como a gravação opcional dos mesmos em arquivos, com saída em pen drive ou disco rígido, 
+e a seleção da impressora da rede desejada; 
+12. Deverá permitir consulta às tabelas do sistema, sem perder as informações já registradas na tela corrente e permitindo recu perar dados nela contidos 
+para preenchimento automático de campos; 
+13. Deverá assegurar a integração de dados de cada sistema garantindo que a informação seja alimentada uma única vez; 
+14. Deverá utilizar a língua portuguesa para toda e qualquer comunicação dos sistemas aplicativos com os usuários; 
+15. Deverá apresentar feedback imediato na seleção de: opções de menu, ícones, botões e preenchimento de campos; 
+16. Deverá permitir identificar o formato dos campos de entrada de dados; 
+17. Deverá bloquear a digitação quando o número de caracteres ultrapassar o número máximo permitido para os campos de entrada de dados; 
+18. Deverá exibir mensagens de advertência ou mensagens de aviso de erro informando ao usuário um determinado risco ao executar funções e solicitando 
+sua confirmação; 
+19. Deverá contabilizar as dotações orçamentárias e demais atos de execução orçamentária e financeira para órgão, fundo, despesas obrigatórias ou entidade 
+da administração direta, autárquica e fundacional, inclusive empresa pública dependente; 
+20. Deverá permitir que os empenhos ordinário, global e estimativo sejam passíveis de anulação parcial ou total; 
+21. Deverá permitir que ao final do exercício os empenhos que apresentarem saldo possam ser inscritos em restos a pagar de acord o com a legislação, 
+posteriormente liquidados ou cancelados; 
+22. Deverá possibilitar o controle de restos a pagar em contas separadas por exercício financeiro, para fins de controle e cancelamento, quando for o caso. 
+23. Deverá permitir iniciar mês ou ano, mesmo que não tenh a ocorrido o fechamento contábil do exercício anterior, atu alizando saldos e mantendo a 
+consistência dos dados; 
+24. Deverá permitir o vínculo com as ferramentas das institu ições bancárias de centralização de saldos das contas correntes, na usabilid ade do módulo de 
+tesouraria através das conciliações bancárias automáticas e pagamentos on-line; 
+25. Deverá gerar arquivos, lote bancário, em meios eletrônicos no formato exigido pelos bancos oficiais contendo dados detalhados de todos os pagamentos 
+a serem efetivados pelo sistema bancário de acordo com o Decreto Federal no 7.507/2011; 
+26. Deverá emitir, ao gerar o lote bancário, “Relação de Ordens Bancária de Crédito a serem pagas”, para envio ao banco após assinatura do Ordenador de 
+Despesa; 
+27. Deverá realizar a conciliação bancária através do processamento  do arquivo em formato .OFX ou .OFC, recebido diariamente do banco, contendo o 
+movimento de entrada e saída do dia e saldo final das contas cor rentes mantidas pelo órgão no banco, efetuando a conciliação bancária e promovendo, 
+automaticamente o controle financeiro; 
+28. Deverá permitir o lançamento automático de receitas e transferências direto do extrato bancário via importação do arquivo em formato .OFX ou .OFC; 
+29. Deverá permitir a rotina para emissão de cheques, quando for o caso; 
+30. Deverá gerar relatórios e arquivos em meios eletrô nicos solicitados na Lei Complementar 101/2000 (LRF) com vist as a atender aos Artigos 52 e 53 
+(Relatório Resumido da Execução Orçamentária), Artigos 54 e 55 (Relatório da Gestão Fiscal) e Artigo 72 (Despesas com Serviços de Terceiros), observada 
+a Portaria 471 da Secretaria do Tesouro Nacional, de 27/09/2000 e a Lei 9755/98; 
+31. Deverá permitir a transferência automática para o exercício seguinte de saldos de balanço no encerramento do exercício; 
+32. Deverá imprimir dados básicos do empenho e seu interessado para identificação de processos de despesa; 
+33. Deverá, no cadastramento do empenho, incluir quando cabível, informações sobre processo licitatório (número do processo), fonte de recursos, código 
+da obra, código do Convênio; 
+34. Deverá permitir o controle de saldo de itens dos cont ratos, através da integração entre o sistema de licitações e contabi lidade, dando condições que a 
+Entidade não faça aquisições que extrapolem o valor licitado. 
+35. Deverá permitir a contabilização de retenções na emissão do pagamento do empenho. 
+36. Deverá emitir, sob solicitação, relatórios da despesa orçame ntária e extraorçamentária, permitindo seleção pelo usuário de opções por número de 
+empenho, por data, por credor, por dotação e por modalidade de licitação até menor nível de detalhamento: 
+36.1. Empenhada; 
+36.2. Liquidada; 
+36.3. Paga; 
+36.4. A pagar; 
+36.5. Modalidade de Licitação e seus detalhamentos. 
+37. Deverá emitir, sob solicitação, os relatórios: 
+37.1. Demonstração de Saldos Bancários; 
+37.2. Boletim Diário da Tesouraria; 
+37.3. Demonstrativo Financeiro do Caixa; 
+37.4. Relatórios das Receitas Orçamentárias e Despesas Orçamentárias; 
+37.5. Restos a pagar que apresente, por exercício, os restos a pagar processados, os restos a pagar não processados, por fornecedor ou por dotação; 
+37.6. Posição Atual das Dotações quanto à situação da Despesa (empenhada e liquidada); 
+37.7. Livro razão das contas contábeis; 
+37.8. Diário do movimento orçamentário e extraorçamentário. 
+37.9. Demonstrativo do excesso de arrecadação pela tendência do exercício. 
+38. Deverá emitir relatórios conforme as Instruções Normativas do TCE-CE. 
+39. Deverá emitir relatórios conforme Resolução do Senado Federal 78/98 com a Síntese da Execução Orçamentária, compreendendo os seguintes relatórios 
+da Lei 4320/64 e suas atualizações posteriores: 
+39.1. Anexo 16 – Demonstração da Dívida Fundada Interna; 
+39.2. Anexo 17 – Demonstração da Dívida Flutuante; 
+40. Deverá emitir demonstrativo das dotações comprometidas com despesas correntes e de capital em relação ao saldo das dotações; 
+41. Deverá permitir a contabilização utilizando o conceito de eventos associados a roteiros contábeis e partidas dobradas; 
+42. Deverá permitir que, nos lançamentos contábeis, as contas do último nível de desdobramento possam ser detalhadas em contas correntes; (receitas e 
+despesas); 
+43. Deverá atender ao PCASP – Plano de Contas Aplicado ao Setor Público, permitindo o detal hamento no nível exigido para consolidação das contas 
+nacionais. 
+44. Deverá emitir, sob solicitação, o Balancete de Verificação e o relatório Razão da movimentação do PCASP. 
+45. Deverá emitir os Demonstrativos DCASP conforme o Manual de Contabilidade Aplicada ao Setor Público (MCASP). 
+46. Deverá emitir demonstrativo das dotações comprometidas com despesas correntes e de capital em relação ao saldo das dotações; 
+47. Deverá permitir utilizar tabela que define igualdades contábeis entre contas ou grupo de contas, para auxiliar na apuração de impropriedades contábeis; 
+48. Deverá disponibilizar rotina que permita ao usuário a atualização do Plano de Contas, dos eventos e de seus roteiros contábeis; 
+49. Deverá tratar separadamente o movimento mensal das contas, e também, o movimento de apuração do resultado do exercício, além do movimento de 
+apropriação deste resultado ao patrimônio municipal; 
+50. Deverá admitir a utilização de históricos padronizados e históricos com texto livre; 
+51. Deverá disponibilizar relatório ou consulta de inconsistência na contabilização diária; 
+52. Não deverá permitir exclusão ou cancelamento de lançamento s contábeis quando já registrados em meios informatizados e en viados aos Tribunais de 
+Contas; 
+53. Deverá permitir estornos de lançamentos, nos casos em que se apliquem; 
+54. Deverá disponibilizar consultas à movimentação e saldo de contas de qualquer período do exercício corrente e do exercício anterior; 
+55. Deverá emitir relatórios, sob solicitação: 
+57.1. Balancete Mensal; 
+57.2. Diário e Razão; 
+56. Deverá emitir todos os relatórios da Contabilidade previstos na Lei 4320/64, atendendo ao inciso III do Artigo 50 da Lei Complementar 101/2000 (LRF). 
+57. Deverá ser integrado ao Portal da Transparência facilitando a ex portação dos dados contábeis em tempo real, sem a necessidade de interrupção dos 
+serviços contábeis no momento da transferência das informações; 
+58. Deverá atender a Portaria STN n° 549 de 2018 que estabelece a obrigatoriedade e o leiaute do envio da MSC mensal no formato “.XBRL”. 
+59. Deverá emitir relatórios de críticas, a qualquer momento, antes da geração das remessas para o TCE/CE e SICONFI. 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 3/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+60. Deverá integrar com o sistema de folha de pagamento, d isponibilizando checagens de inconsistências dos arquivos para prest ação de contas mensal 
+junto ao Tribunal de Contas do Estado. 
+61. Deverá integrar com o sistema de licitações, permitindo o empenho automático das despesas licitadas, conforme ordens de compras/serviços. 
+62. Deverá integrar com o sistema de gestão de nota fiscal facil itando a exportação dos dados de notas fiscais em tempo real, sem a necessidade de 
+interrupção dos serviços contábeis no momento da transferência das  informações em acordo com a Ação 4/2018 da Estratégia Nacional d e Combate à 
+Corrupção e à Lavagem de Dinheiro(ENCCLA) e vinculada à Secretaria Nacional de Justiça do Ministério da Justiça e Segurança Pública – MJSP. 
+63. Deverá possibilitar que as diárias digitadas no sistema de con tabilidade sejam posteriormente, através da integração, expor tadas para o Sistema de 
+Folha de pagamento, evitando-se erros de digitação em função do grande número de informações que são mais usadas no sistema de contabilidade. 
+64. Deverá permitir uma configuração específica no sistema de contabilidade para que as diárias sejam digitadas por pessoas do setor de pessoal. 
+65. Deverá permitir o registro no sistema de contabilidade, dos dados da folha de pagamento inerentes aos ordenadores de despesas e seus substitutos. 
+66. Deverá possibilitar, na fase de liquidação da despesa, o fechamento dos valores da folha de pagamento com os valores contabilizados especificando as 
+remunerações orçamentárias e extraorçamentárias, evitando-se erros de checagens pelo Tribunal de Contas. 
+67. Deverá possibilitar que toda folha de pagamento seja liquidada dentro do próprio mês, sendo enviada ao setor de contab ilidade de forma integral e de 
+uma só vez, para não apresentar inconsistência e rejeição junto a remessa ao Tribunal de Contas. 
+68. Deverá permitir, através da integração entre o siste ma de folha de pagamento, a checagem antecipada entre a liq uidação da folha no sistema de 
+contabilidade com os dados de pessoal, detalhamento de itens r emuneratórios, desconto e valor, além dos tipos de proven tos/descontos: orçamentário e 
+extraorçamentário, para evitar erro entre a despesa liquidada e total dos proventos orçamentários da folha de pagamento a serem enviados ao Tribunal de 
+Contas. 
+69. Deverá permitir, através da integração entre sistemas, a checagem dos arquivos gerados pelo sistema de contabilidade com  os arquivos gerados pelo 
+sistema de folha de pagamento. 
+70. Deverá permitir, com a integração dos sistemas de folha de  pagamento e o sistema de contabilidade, a constatação de forma aut omática de possíveis 
+problemas relacionados com a contabilização de diárias, gestores/substitutos, órgãos e unidades orçamentárias. 
+71. Deverá permitir, com a integração entre o sistema de folha com o sistema contábil, antecipar o relatório de crítica do Tribunal de Contas, para que seja 
+corrigida antecipadamente alguma inconsistência, evitando-se rejeição junto ao TC. 
+ 
+SOFTWARE DE ORÇAMENTO PÚBLICO 
+ 
+1. Deverá gerar a proposta orçamentária para o ano seguinte utili zando o orçamento do ano em execução, e Deverá permitir a  atualização do conteúdo e 
+da estrutura da proposta gerada; 
+2. Deverá disponibilizar, ao início do exercício, o orçament o aprovado para a execução orçamentária. Em caso de, ao início do exercício, não se ter o 
+orçamento aprovado, disponibiliza dotações conforme dispuser a legislação municipal; 
+3. Deverá permitir atualização total ou seletiva dos valores da proposta orçamentária através da aplicação de percentuais ou índices; 
+4. Deverá armazenar os dados do orçamento e disponibilizar consulta global ou detalhada por órgão, fundo ou entidade da administração direta, autárquica 
+e fundacional, inclusive empresa pública dependente, ou Unidades Gestoras, conforme a Estrutura Administrativa da Entidade Pública. 
+5. Deverá permitir a gerência e a atualização da tabela d e Classificação Econômica da Receita e da Despesa, da tabela de comp onentes da Classificação 
+Funcional Programática e da tabela de Fontes de Recursos especificadas nos anexos da Lei 4.320/64 e suas atualizações posteriores, em especial a Portaria 
+42, de 14/04/99, do Ministério do Orçamento e Gestão, e demais Portarias da Secretaria do Tesouro Nacional – STN; 
+6. Deverá permitir incluir as informações oriundas das propostas orçamentárias dos órgãos de administração indireta (autarquia, fundação e empresa pública 
+dependente) para consolidação na proposta orçamentária do municíp io, observando o dispositivo no artigo 50 inciso III da Lei Co mplementar 101/2000 
+(LRF); 
+7. Deverá permitir abertura de Créditos Adicionais, exigin do informação da legislação de autorização e resguardando o h istórico das alterações durante a 
+execução orçamentária e financeira; 
+8. Deverá emitir relatório da proposta orçamentária municipal consolidada (administração direta e indireta) conforme exigido pela Lei 4320/64, Constituição 
+Federal e Lei Complementar 101/2000 (LRF); 
+9. Deverá emitir todos os anexos de Orçamento, global e por órgão, fundo ou entidade da administração direta, autárquica e fundacional, inclusive empresa 
+pública dependente, exigidos pela Lei 4320/64, pela Lei Complementar 101/2000 (LRF) e legislação municipal: 
+9.1. Anexo 1 – Demonstração da Receita e Despesa Segundo as Categorias Econômicas; 
+9.2. Anexo 2 – Receita Segundo as Categorias Econômicas e Natureza da Despesa Segundo as Categorias Econômicas; 
+9.3. Anexo 6 – Programa de Trabalho; 
+9.4. Anexo 7 – Demonstrativo de Funções, Programas e Subprogramas por Projetos e Atividades (adequado ao disposto na Portaria 42/99 do MOG); 
+9.5. Anexo 8 – Demonstrativo da Despesa por Funções Programas e Subprogramas conforme o vínculo com os Recursos (adequado ao disposto na 
+Portaria 42/99 do MOG); 
+9.6. Anexo 9 – Demonstrativo da Despesa por Órgãos e Funções (adequado ao disposto na Portaria 42/99 do MOG). 
+10. Deverá gerar os arquivos magnéticos exigidos pelos Tri bunais de Contas, em obediência às Instruções Normativas dos Órg ãos de Controle Externo 
+Estaduais; 
+11. Deverá ser compatível com ambiente multiusuário, permitindo a realização de tarefas concorrentes; 
+12. Deverá funcionar em rede sob um dos sistemas operacionais Wi ndows 2000, Unix ou compatíveis, OS/2 Server, Novell Net ware ou OS/400, com as 
+estações de trabalho rodando sob sistema operacional compatível com a Solução de Tecnologia da Informação; 
+13. Deverá utilizar ano com quatro algarismos; 
+14. Deverá possuir o controle efetivo do uso dos sistemas, oferecendo segurança contra a violação dos dados ou acessos indevidos às informações, através 
+do uso de senhas; 
+15. Deverá permitir a visualização dos relatórios em tela, bem como a gravação opcional dos mesmos em arquivos, com saída em pen drive ou disco rígido, 
+e a seleção da impressora da rede desejada; 
+16. Deverá ser parametrizável pelo usuário, em tabelas de fácil compreensão; 
+17. Deverá assegurar a integração de dados de cada sistema garantindo que a informação seja alimentada uma única vez; 
+18. Deverá utilizar a língua portuguesa para toda e qualquer comunicação dos sistemas aplicativos com os usuários; 
+19. Deverá exibir mensagens de advertência ou mensagens de aviso de erro informando ao usuário um determinado risco ao executar funções e solicitando 
+sua confirmação; 
+20. Deverá respeitar padronização de cor, tamanho e nomenclatura nas telas e campos. 
+ 
+SOFTWARE GERADOR DE RELATÓRIO 
+ 
+1. Deverá gerar relatórios 100% web com dados integrados ao sistema contábil e portal da transparência. 
+2. Deverá gerar relatórios de despesas (empenhadas, liquidadas, pagas, restos a pagar/pagos e extraorçamentárias/pagas). 
+3. Deverá gerar relatórios personalizados de receitas (orçamentária arrecadada, extraorçamentária, prevista e arrecadada). 
+4. Deverá filtrar dados contábeis conforme exercício, unidade gestora, credor e período do ano. 
+5. Deverá realizar a montagem de relatórios com ordenação e agrupamento de colunas. 
+6. Deverá realizar a personalização de cabeçalho e rodapé dos relatórios exportados. 
+7. Deverá exportar os relatórios em diferentes formatos (csv, excel, pdf). 
+ 
+SOFTWARE GERADOR DE INDICADORES E GRÁFICOS 
+ 
+1. Deverá gerar indicadores e gráficos 100% web com dados integrados ao sistema contábil. 
+2. Deverá fornecer dados e indicadores detalhados da gestão como um todo. 
+3. Deverá realizar a visualização de repasses e transferências federais recebidas pelo município. 
+4. Deverá auxiliar a gestão de gastos com o Setor Pessoal. 
+5. Deverá acessar às receitas e despesas de acordo com cada Setor. 
+6. Deverá realizar o detalhamento e evolução da receita municipal por exercício, permitindo a exibição por classificação econômica de forma acumulada ou 
+por quadrimestre. 
+7. Deverá realizar o acompanhamento diário das despesas desde a sua autorização até o pagamento, podendo ser visualizado de forma agrupada por órgão, 
+função, subfunção e programas. 
+ 
+2 LICENÇA DE USO (LOCAÇÃO) DE SISTEMA INFORMATIZADO (SOFTWARE) DE LICITAÇÃO 12.0 Mês 
+CARACTERÍSTICAS GERAIS 
+ 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 4/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+1. Deverá gerar os arquivos magnéticos exigidos pelos Tribuna is de Contas, em obediência às Instruções Normativas dos Órgãos de Controle Externo 
+Estaduais; 
+2. Deverá ser compatível com ambiente multiusuário, permitindo a realização de tarefas concorrentes; 
+3. Deverá funcionar em rede sob um dos sistemas operacionais Windows 2000, Unix ou compatíveis, OS/2 Server, Novell N etware ou OS/400, com as 
+estações de trabalho rodando sob sistema operacional compatível com a Solução de Tecnologia da Informação; 
+4. Deverá utilizar ano com quatro algarismos; 
+5. Deverá possuir o controle efetivo do uso dos sistemas, ofe recendo segurança contra a violação dos dados ou acessos indevidos às infor mações, através 
+do uso de senhas; 
+6. Deverá permitir atualização on-line dos dados de entrada, permitindo acesso às informações atualizadas imediatamente após o término da transação; 
+7. Deverá possuir opção de fazer e desfazer as ações executadas pelos sistemas aplicativos. 
+8. Deverá possuir padronização do uso de teclas de função, em todos os sistemas, de forma a facilitar o seu aprendizado e operação; 
+9. Deverá possuir rotinas de backup e restore claras para facilitar os procedimentos relativos à segurança dos dados e que alerte ao usuário sobre prazos 
+de efetivação das cópias; 
+10. Deverá permitir a visualização dos relatórios em tela, bem como a gravação opcional dos mesmos em arquivos, com saída em pen drive ou disco rígido, 
+e a seleção da impressora da rede desejada; 
+11. Deverá ser parametrizável pelo usuário, em tabelas de fácil compreensão; 
+12. Deverá permitir consulta às tabelas do sistema, sem perda das informações já registradas na tela corrente e permitindo recuperar dados nela contidos 
+para preenchimento automático de campos. 
+13. Deverá assegurar a integração de dados de cada sistema garantindo que a informação seja alimentada uma única vez; 
+14. Deverá possuir teste de consistência dos dados de entrada. Por exemplo, validade de datas, campos com preenchimento numérico, etc.; 
+15. Deverá utilizar a língua portuguesa para toda e qualquer comunicação dos sistemas aplicativos com os usuários; 
+16. Deverá apresentar feedback imediato na seleção de: opções de menu, ícones, botões e preenchimento de campos; 
+17. Deverá permitir identificar o formato dos campos de entrada de dados; 
+18. Deverá bloquear a digitação quando o número de caracteres ultrapassar o número máximo permitido para os campos de entrada de dados; 
+19. Deverá exibir mensagens de advertência ou mensagens de aviso de erro informando ao usuário um determinado risco ao executar funções e solicitando 
+sua confirmação; 
+20. Deverá respeitar padronização de cor, tamanho e nomenclatura nas telas e campos. 
+ 
+FUNÇOES ESPECÍFICAS 
+ 
+1. Deverá gerenciar processos licitatórios realizados por Tomada de Preços, Concorrência, Pregão, Concurso, Leilão, Regime Difere nciado de Contratações 
+– RDC e Parcerias firmadas entre a Administração Pública e as Organizações da Sociedade Civil – OSC. Deverá ser possível cadastrar materiais, equipamentos, 
+fornecedores, comissões de licitação/contratação, solicitações de despe sas, processos licitatórios e de contratações diretas e seus contratos e aditivos; 
+registrar coletas de preços e uma série de outras operações cadastrais; 
+2. Deverá gerenciar processos de contratações diretas através de dispensa e inexigibilidade de licitação; 
+3. Deverá gerenciar processos de alienação de bens através das modalidades leilão. 
+4. Deverá gerenciar processos de concessão de direito real de uso através da modalidade concorrência. 
+5. Deverá permitir a inclusão de processos licitatórios que sigam regras de organismos internacionais, como por exemplo o BIRD. 
+6. Deverá manter o cadastro com modelos de documentos: editais de pregão, concorrência e leilão, permitindo maior flexibilidade e rapidez na emissão dos 
+mesmos; 
+7. Deverá possibilitar a geração automática do Projeto Básico Simplificado. 
+8. Deverá gerar todos os documentos necessários a um processo licitató rio ou a uma contratação direta. O sistema deverá gerar de for ma totalmente 
+automática os documentos necessários ao processo. Caso se faça necessária a alteração de algum documento, como por exemplo o edital, o sistema disporá 
+de um editor de textos onde o cliente poderá alterar o documento conforme sua necessidade; 
+9. Deverá manter interligação com o cadastro de fornecedores dos Sistemas de Contabilidade e Almoxarifado, que é mantido atua lizado através de 
+informações cadastrais, jurídica e fiscal, entre outras, com a finalidade de apoiar quando da escolha do fornecedor; 
+10. Deverá possuir total integração com o sistema de contabilidade, possibilitando a importação de dados entres os sistemas, evitando a redigitação de itens 
+em empenhos, liquidações e ordens de fornecimento. Com isso evita-se que: 
+10.1. Sejam empenhados bens ou serviços que não passaram pelo devido processo licitatório e contratual; 
+10.2. Sejam empenhadas e liquidadas quantidades superiores às estabelecidas em contratos e aditivos. 
+10.3. Seja contratado mais do que foi licitado para a Unidade Gestora, Órgão ou Unidade Orçamentária; 
+10.4. Sejam empenhados bens e/ou serviços em dotações diferentes das que foram informadas nas licitações e nos contratos. 
+11. Deverá gerenciar saldos impedindo que: 
+11.1. Seja contratado mais do que foi licitado; 
+11.2. Que seja solicitado mais do que foi contratado; 
+11.3. Que seja ordenado mais do que foi contratado. 
+12. Deverá efetuar a escolha automática dos vencedores da licitação por menor preço do item. Quando o CRC do fornecedor estiver atualizado no sistema, 
+deverá emitir aviso quando algum documento estiver com vigência expirada; 
+13. Deverá emitir planilha eletrônica a ser preenchida pelo fornecedor. Visando agilizar o processo, o sistema dispõe de ferramentas de geração de planilhas 
+onde o fornecedor deverá digitar sua proposta, seja para cotação ou para a participação em processo licitatório. Posteriormente estas planilhas poderão ser 
+importadas para o sistema evitando a redigitação dos valores ofertados; 
+14. Deverá permitir a emissão de mapas comparativos de preços, informando os itens vencidos pelos fornecedores; 
+15. Deverá permitir o registro da pesquisa de mercado no sistema, gerenciar cotações de preços permitindo o controle de preço através das últimas compras 
+e de pesquisa junto a fornecedores (mapa de cotação); deverá possibilitar o cálculo automático do preço médio de mercado e a indicação dos fornecedores 
+com o menor preço para cada item; 
+16. Deverá gerenciar os processos de parceria com organizações da socie dade civil, possibilitando o estabelecimento de parceria atravé s chamamento 
+público, dispensa ou inexigibilidade de chamamento. 
+17. Deverá emitir o registro geral de preços através da média da última compra efetuada. 
+18. Deverá controlar os documentos a serem exigidos dos licitantes: 
+19. Deverá permitir a informação de feriados locais impedindo que estes sejam considerados dias úteis na contagem dos prazos processuais. 
+20. Deverá gerenciar Atas de Registro de Preços; 
+21. Deverá dar opção de gerar Atas de Registro de Preços por fornecedor ou gerar apenas uma ARP consolidando todos os fornecedores e suas propostas. 
+22. Deverá gerenciar processos de adesões a Atas de Registro de Preços (Carona); 
+23. Deverá gerenciar Comissões de Contratação e Pregoeiro e Equipe de Apoio, possibilitando a substituição de um membro pelo seu suplente e impedindo 
+o uso de comissões fora de sua vigência. 
+24. Deverá gerenciar cadastro de fornecedores e suas atividades econômicas (CNAE); 
+25. Deverá emitir Certificado de Registro Cadastral com informações sobre documentos de habilitação e suas vigências; 
+26. Deverá exportar planilha de itens do processo para ser usada nos portais de pregões eletrônico; 
+27. Deverá gerenciar fases de lances por valor ou por percentual de desconto; 
+28. Deverá gerenciar a emissão de contratos e aditivos, gerando os documentos legalmente exigidos; 
+29. Deverá permitir o gerenciamento do Fiscal do Contrato emitindo o seu termo de designação. 
+30. Deverá estar adaptado ao tratamento diferenciado previsto na Lei Complementar 123/2006 e suas alterações; 
+30.1. Avisa quando uma ME ou EPP está em empate ficto; 
+30.2. Deverá permitir a realização processo licitatório destinado exclusivamente à participação de microempresas e empresas de pequeno porte; 
+30.3. Deverá permitir o estabelecimento de cota de até 25 % (vinte e cinco por cento) do objeto para a contratação de m icroempresas e empresas de 
+pequeno porte. 
+31. Deverá emitir relatórios de processo evidenciando todos os processos de contratação de seus respectivos contratos, podendo filtrá-los por período, por 
+fornecedor, por dotação ou por órgão licitante/contratante. At ravés destes relatórios o gestor pode, dentre muitas info rmações, saber quantos e quais 
+processos foram realizados em determinado período, quais foram os participantes destes processos e quais foram os contratados. 
+32. Deverá emitir relatório evidenciando os saldos dos pro cessos e contratos podendo filtrá-los por período, por forne cedor, por dotação ou por órgão 
+licitante/contratante. O Sistema de Licitações e Contratos disporá de relatórios que permitem o total gerenciamento dos sal dos, evidenciando os valores e 
+as quantidades licitadas, contratadas, acrescidas e/ou reduzidas, empenhadas, liquidadas e anuladas. 
+33. Deverá emitir relatório evidenciando o final da vig ência de Atas de Registro de Preços e Contratos podendo fil trá-los por período, por fornecedor, por 
+dotação ou por órgão licitante/contratante. 
+34. Deverá emitir solicitação de empenho a ser enviada ao setor contábil, com informações sobre fornecedor, contrato, dotações e i tens a serem 
+empenhados; 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 5/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+35. Deverá emitir ordem de fornecimento a ser enviada ao contratado com informações básicas sobre o contrato, os itens a serem fornecidos, local e prazo 
+para o fornecimento, forma de pagamento e etc.  
+36. Deverá executar outras atividades previstas na legislação referente à Licitações e Contratos. 
+37. Deverá possuir integração com sistemas de Pregão Eletrônico,  possibilitando a exportação dos processos lançados no Sistema de Lici tação e contratos 
+para sistemas externos onde a fase de lances será realizada. 
+38. Deverá emitir documentos, sob solicitação: 
+38.1. Referentes aos fornecedores: 
+38.1.1. CRC – Certificado de Registro Cadastral do fornecedor; 
+38.1.2. Ficha cadastral do fornecedor; 
+38.2. Referentes aos processos de contratações: 
+38.2.1. Capa do Processo; 
+38.2.2. Despacho para realização de pesquisa de preços; 
+38.2.3. Previsão de recursos orçamentários; 
+38.2.4. Portaria de designação da Comissão e/ou Pregoeiro; 
+38.2.5. Autorização de Início do Processo; 
+38.2.6. Termo de Autuação; 
+38.2.7. Minutas de Editais e Contratos 
+38.2.8. Despacho enviando à apreciação jurídica; 
+38.2.9. Editais e seus anexos; 
+38.2.10. Aviso de licitação a ser publicado; 
+38.2.11. Atas de habilitação, de julgamento de propostas e de Registro de Preços; 
+38.2.12. Mapa comparativo de fornecedores; 
+38.2.13. Termos de adjudicação e homologação; 
+38.2.14. Outros relatórios e documentos configurados pelo usuário. 
+38.3. Referentes aos contratos: 
+38.3.1. Convocação para assinatura do contrato; 
+38.3.2. Contrato; 
+38.3.3. Extrato de contrato; 
+38.3.4. Termos de aditivos; 
+38.3.5. Certidão de afixação do extrato do contrato. 
+38.3.6. Termo de designação do fiscal do contrato; 
+38.3.7. Solicitação de empenho dos contratos; 
+38.3.8. Ordem de fornecimento dos itens contratados. 
+39. Deverá permitir a exportação de dados dos processos licitatórios para o Portal Nacional de Contratações Públicas – PNCP. 
+ 
+3 LICENÇA DE USO (LOCAÇÃO) DE SISTEMA INFORMATIZADO (SOFTWARE) DE PATRIMÔNIO 12.0 Mês 
+1. Deverá permitir o controle dos bens patrimoniais; 
+2. Deverá possibilitar a escolha do Modelo de Valoração – Reavaliação ou Custo; 
+3. Deverá permitir definir a Data de Corte para a realização do Ajuste Inicial; 
+4. Deverá permitir informar a Forma de Redução no Potencial de Benefícios Futuros – Amortização, Depreciação e Sem Redução, esta última, para bens que 
+não sofrem depreciação; 
+5. Deverá permitir inclusão da Vida Útil e Valor Residual de acordo com Ato Normativo de cada Ente; 
+6. Deverá permitir a realização do Ajuste Inicial dos bens i ndividuais, múltiplos e/ou automático, adquiridos anterior  à Data de Corte; VPA – Variação 
+Patrimonial Aumentativa e VPD – Variação Patrimonial Diminutiva; 
+7. Deverá permitir o tombamento de forma manual ou automática, individual ou múltipla; 
+8. Deverá permitir o registro dos bens informando o código do tombamento, descrição e localização; 
+9. Deverá permitir o tombamento de bens por faixa de tombamento; 
+10. Deverá permitir o cadastro das comissões patrimoniais e seus membros, além de seus substitutos; 
+11. Deverá permitir o registro dos responsáveis pelo bem, localização, baixas e da conformidade ao inventário; 
+12. Deverá permitir o controle dos bens recebidos ou cedidos em comodato a outros órgãos da administração pública; 
+13. Deverá codificar os bens permanentes de forma a agrupá-los por natureza e conta patrimonial; 
+14. Deverá codificar os bens patrimoniais por tipo de: código de grupo, subgrupo, classe, subclasse e item; 
+15. Deverá possuir tabela com os Programas de Recursos; 
+16. Deverá permitir a procura aos bens por diversos critérios: número de tombamento, descrição, fornecedor, número do empenho, número da nota fiscal 
+e código do item; 
+17. Deverá permitir a Desafetação de bem individualizada e múltipla; 
+18. Deverá permitir incluir novo Estado de Conservação; 
+19. Deverá permitir informar o bem quando em Reparo; 
+20. Deverá permitir informar o bem quando inservível; 
+21. Deverá permitir a transferência dos Órgãos, Área de Localização e bens de forma automática de um exercício para outro; 
+22. Deverá permitir a transferência e baixa de bens de  forma individual ou múltipla, além de registrar através  de histórico toda e qualquer movimentação 
+dos bens; 
+23. Deverá permitir transferência de bens de forma individual ou múltipla por cessão ou concessão, e por recolhimento do bem ou motivo; 
+24. Deverá permitir a transferência pela comissão de inventário de bens localizados, mas pertencentes a outro setor, durante o inventário; 
+25. Deverá permitir o controle da destinação dos bens patrimoniais em desuso (alienação, cessão e baixa); 
+26. Deverá possuir rotinas de ajuste inicial, custo subsequente , reavaliação, depreciação automática, baixa e incorporação de ben s utilizando tabelas 
+parametrizáveis, onde couber; 
+27. Deverá permitir a realização de Reavaliação de todos os bens de um mesmo subgrupo/classe; 
+28. Deverá permitir a revisão da vida útil econômica e valor residual dos bens; 
+29. Deverá permitir a geração da Depreciação mensal de forma automática dos bens Móveis, Imóveis e Intangíveis; 
+30. Deverá permitir o registro da abertura e do fechamento do inventário, através da geração dos Movimentos Patrimoniais mensais e anuais, bloqueando 
+a movimentação de bens no período já encerrado; 
+31. Deverá possuir informações cadastrais de bens móveis, imóve is e intangíveis próprios, locados e em comodato, com os dado s necessários ao controle 
+patrimonial, inclusive identificação do setor ou pessoa responsável; 
+32. Deverá manter histórico dos bens patrimoniais pela sua situação (em uso ou em desuso) e seus desdobramentos; 
+33. Deverá manter o controle do responsável e da localização dos bens patrimoniais de forma histórica; 
+34. Deverá possuir formulários padronizados para auxiliar a comissão responsável no cadastramento de bens por implantação; 
+35. Deverá emitir formulários padronizados para auxiliar a comissão responsável no cadastramento de bens por implantação; 
+36. Deverá emitir e registrar Termo de Guarda e Responsabilidade, individual ou coletivo (setorial) dos bens; 
+37. Deverá emitir relatório do inventário dos bens por unidade administrativa, por setor e por responsável; 
+38. Deverá emitir o termo de Reparo; 
+39. Deverá emitir a listagem dos procedimentos patrimoniais de forma sintética mensalmente para a Contabilidade; 
+40. Deverá emitir a relação dos bens por Unidade Gestora, Órgão e Área de Localização, compreendendo bens tombados, baixados, desafetados, forma de 
+aquisição, fonte de recursos e valores individuais; 
+41. Deverá emitir a visualização e impressão do Livro de Inventário anual ou do período; 
+42. Deverá emitir relatório mensal e anual de balancete dos  bens informando: saldo anterior, entradas, baixas por Unidad e Gestora, Órgão e Área de 
+Localização; 
+43. Deverá emitir relatório de bens informando: a Posse e Posse/Propriedade; 
+44. Deverá emitir relatórios das manutenções preventivas e corretivas dos bens para auxiliar na gestão patrimonial; 
+45. Deverá possuir integração com o Sistema Integrado de Admi nistração Orçamentária e Financeira para contabilização automática da li quidação de 
+despesas, da destinação, da depreciação e da reavaliação de bens; 
+46. Deverá permitir informar e controlar os feriados anuais. 
+47. Deverá permitir a listagem dos bens que realizaram Ajuste Inicial. 
+48. Deverá permitir incluir, controlar e listar os custos subsequentes. 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 6/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+49. Deverá permitir incluir, controlar e listar a redução a valor recuperável (impairment) e as reversões de perda por r edução a valor recuperável 
+(impairment). 
+50. Deverá possibilitar informar nos bens imóveis: endereço completo, distrito/localidade, coordenada de latitude e longitude, matrícula do registro, dentre 
+outras informações. 
+51. Deverá permitir a inclusão de características adicionais dos bens, sejam eles móveis, imóveis ou intangíveis. 
+52. Deverá permitir excluir movimentações individuais e múltiplas. 
+ 
+4 LICENÇA DE USO (LOCAÇÃO) DE SISTEMA INFORMATIZADO (SOFTWARE) DE ALMOXARIFADO 12.0 Mês 
+1. Deverá permitir cadastrar entrada de material por: Implant ação, Compra de material, Devolução ao almoxarifado, Ajuste inv entário – entrada, entrada 
+por doação e Transferência de outro almoxarifado. 
+2. Deverá permitir registrar o recebimento parcial ou total dos materiais relativos a uma requisição de compra, efetuando o atendimento das requisições de 
+materiais pendentes; 
+3. Deverá processar as requisições de material; 
+4. Deverá efetuar a baixa automática no estoque pelo fornecimento de material; 
+5. Deverá permitir consultas ao catálogo de materiais por código ou descrição de item; 
+6. Deverá permitir o cadastro e controle de fornecedores – informando os tipos de bens e serviços ofertados, além de fi ltrar as entradas de materiais de 
+cada Fornecedor; 
+7. Deverá permitir a transferência de Órgãos e Áreas de consumo de forma automática de um exercício para outro; 
+8. Deverá permitir o cadastro de materiais e consulta de toda a movimentação dos itens em ordem alfabética, numérica e por Almoxarifado; 
+9. Deverá permitir o recálculo dos saldos dos itens nos almoxarifados; 
+10. Deverá possuir controle da localização física do material em estoque (almoxarifado, depósito, estante e prateleira); 
+11. Deverá utilizar o conceito de Centros de Custo na distribuição de materiais, para apropriação e controle do consumo; 
+12. Deverá permitir o gerenciamento integrado dos estoques de materiais existentes nos diversos almoxarifados, informando também quantidades em fase 
+de aquisição, além de realizar a média ponderada dos materiais em estoque; 
+13. Deverá registrar os dados necessários ao controle de estoques (mínimo, médio e máximo), ponto de reposição, prazo de validade e movimentação; 
+14. Deverá permitir consultas ao estoque por código e descrição de item; 
+15. Deverá registrar e deverá permitir consulta do movimento analítico por material (entradas, saídas, devoluções e transferências). 
+16. Deverá permitir o registro da abertura e do fechamento do inventário bloqueando a movimentação durante sua realização; 
+17. Deverá controlar o preço de cada item de material utilizando este valor na distribuição e na apropriação de custo aos Centros de Custo; 
+18. Deverá registrar os materiais informando código, descrição e unidade de fornecimento; 
+19. Deverá possuir integração com o Sistema Integrado de Ad ministração Orçamentária e Financeira, contabilizando automaticamen te a liquidação da 
+despesa, destinação e transferências de materiais entre almoxarifados; 
+20. Deverá fornecer dados para a contabilização da liquidação da despesa, destinação e transferências de materiais entre almoxarifados; 
+21. Deverá emitir o relatório Curva ABC – avaliar a importância de cada item do almoxarifado; 
+22. Deverá emitir relatórios de consumo e, quando ocorrer atendimento parcial de requisição, relatório de demanda reprimida por Centro de Custo; 
+23. Deverá emitir requisição de compra dos materiais; 
+24. Deverá emitir relatório mensal e anual da movimentação, por almoxarifado e consolidado; 
+25. Deverá emitir demonstrativo dos materiais sem movimentação por um determinado período; 
+26. Deverá emitir relatório de materiais com saldo insuficientes; 
+27. Deverá emitir formulário de requisição de material; 
+28. Deverá emitir relatório de inventário por almoxarifado e geral; 
+29. Deverá emitir catálogo de materiais identificando se este é mantido em estoque ou não; 
+5 LICENÇA DE USO (LOCAÇÃO) DE SISTEMA INFORMATIZADO (SOFTWARE) DE FROTA 12.0 Mês 
+1. Deverá gerar automaticamente todos os arquivos referentes aos veículos, exigidos no Sistema de Informações Municipais – SIM do TCE-CE;   
+2. Deverá integrar às soluções de Contabilidade, Licitação e Patrimônio;   
+3. Deverá permitir o cadastro dos veículos, máquinas e equipamentos consumidores de combustíveis;   
+4. Deverá permitir o cadastro das informações relevantes dos v eículos, como: RENAVAM, placa, chassi, cidade, ano fabricado e  modelo, marca, cor e tipo 
+de combustível;   
+5. Deverá realizar a listagem dos tipos de combustíveis dos veículos, conforme o uso;   
+6. Deverá permitir a classificação de cada veículo, conforme o seu modelo. Ex: automóvel, caminhão, motocicleta e etc.;   
+7. Deverá permitir informar a vinculação do veículo junto ao órgão. Ex: próprio, locado ou cedido;   
+8. Deverá permitir informar o número do contrato dos veículos locados;   
+9. Deverá permitir o controle da situação dos veículos: em uso, cedido, inservível entre outras;   
+10. Deverá permitir informar o número do tombo do veí culo, conforme registro do setor de patrimônio, permitind o realizar a integração com o sistema de 
+patrimônio para buscar o número;   
+11. Deverá permitir o cadastro das informações relevantes referentes aos veículos recebidos por terceiros através de cessão, tais como: número do termo, 
+cedente e responsáveis;   
+12. Deverá permitir o controle da destinação dos veículos por Unidade Orçamentária;   
+13. Deverá permitir informar na destinação, a finalidade dos veículos: serviços, garagem entre outros;   
+14. Deverá permitir o cadastro da baixa da destinação dos veículos;   
+15. Deverá permitir informar os motivos das baixas da destinação , como: encerramento do contrato, mudança de Unidade Orçament ária, alteração da 
+finalidade, encerramento do termo de cessão, alienação e cessão para terceiros;   
+16. Deverá integrar ao sistema contábil, cadastrar os fornecedores conforme a classificação por atividade (abastecimento, lavagem, manutenção, etc.);   
+17. Deverá controlar o gasto de combustível por: hodômetro, horímetro e hora estimada;   
+18. Deverá controlar os abastecimentos feitos nos veículos, em que pode ser informado o tipo de combustível, unidade de medida, quantidade, preço unitário 
+e valor total;   
+19. Deverá controlar o consumo de combustíveis, manutenção, lubrificantes e peças dos veículos;   
+20. Deverá permitir o cadastro das Notas Fiscais de combustíveis, manutenções, peças e lubrificantes;   
+21. Deverá permitir informar as formas de pagamento em cad a abastecimento, realizado via: autorização para faturamento men sal, cartão combustível, 
+cartão corporativo e suprimento de fundos;   
+22. Deverá permitir o cadastro das informações relevantes do s contratos, como: nome do locador, forma de remuneração, por  km ou preço fixo, com ou 
+sem motorista, manutenção e/ou combustível;   
+23. Deverá permitir o cadastro e controle das aquisições de combustíveis, conforme contrato;   
+24. Deverá permitir o gerenciamento de todos os serviços de manutenção realizados nos veículos;   
+25. Deverá permitir informar os serviços realizados, como: ordem de serviço, período do serviço, número do empenho, descrição e valor total;   
+26. Deverá gerar relatórios sobre o abastecimento de veículos, consumo de combustíveis, despesas e utilização do veículo;   
+27. Deverá gerar um relatório prévio de críticas que auxilia o gestor na prestação de contas. 
+6 LICENÇA DE USO (LOCAÇÃO) DE SISTEMA INFORMATIZADO (SOFTWARE) DE FOLHA DE PAGAMENTO WEB 12.0 Mês 
+1. Deverá realizar a execução e gestão de todas as rotinas vin culadas ao Setor de Pessoal, atendendo às legislações e gerando au tomaticamente as guias 
+de recolhimentos. 
+2. Possuir recursos que agilizam o fechamento da folha de pagamento, automatizando o fluxo de informações com a contabilidade. 
+3. Possuir um complemento de folha, férias individuais e coletivas e a rescisão do 13º salário. 
+4. Possuir pagamento de Pasep. 
+5. Possuir folha de pagamento para autônomo: permite que sej am cadastrados autônomos para um controle dos respectivos pagamento s efetuados para 
+inclusão desses na declaração do SEFIP. 
+6. Possuir controle de afastamento (licença maternidade, acidente de trabalho, licença por motivos de doenças, entre outros). 
+7. Gerar arquivos para o Tribunal de Contas do Estados do Ceará. 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 7/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+8. Permitir atualização automática de novas versões via internet. 
+9. Permitir cadastro único dos dados pessoais: para cada servidor poder á ser feito um único cadastro, podendo ser cadastrado múltiplos vín culos para um 
+mesmo cadastro de servidor. 
+10. Permitir a importação de dados: o software de Folha deverá importar dados de qualquer outro sistema, permitindo maio r agilidade no fluxo de 
+informações e minimizando erros de digitação. 
+11. Permitir a validação de contas: valida se o funcionário e conta bancária cadastrado no sistema são os mesmos que estão no banco, gerando um relatório 
+de críticas quando houver. 
+12. Integrar com o Sistema Contábil, podendo ser feito de forma automática os empenhos e Liquidações. 
+13. Possibilitar que as diárias digitadas no sistema de contabilid ade sejam posteriormente, através da integração, exportadas pe lo Sistema de Folha de 
+pagamento, evitando-se erros de digitação em função do grande número de informações que são mais usadas no sistema de contabilidade. 
+14. Possibilitar, na fase de liquidação da despesa, o fechament o dos valores da folha de pagamento com os valores contabilizad os especificando as 
+remunerações orçamentárias e extraorçamentárias, evitando-se erros de checagens pelo Tribunal de Contas. 
+15. Possibilitar que toda folha de pagamento seja liquidada dentro do próprio mês, sendo enviada ao setor de contabilidade de forma integral e de uma só 
+vez, para não apresentar inconsistência e rejeição junto a remessa ao Tribunal de Contas. 
+16. Permitir, através da integração entre o sistema de folha de pagamento, a checagem antecipada entre a liquidação da folha no sistema de contabilidade 
+com os dados de pessoal, detalhamento de itens remuneratórios,  desconto e valor, além dos tipos de proventos/descontos: or çamentário e 
+extraorçamentário, para evitar erro entre a despesa liquidada e total dos proventos orçamentários da folha de pagamento a serem enviados ao Tribunal de 
+Contas. 
+17. Permitir, através da integração entre sistemas, a checagem dos arquivos gerados pelo sistema de contabilidade com os arquivos gerados pelo sistema 
+de folha de pagamento. 
+18. Permitir, com a integração dos sistemas de folha de pagamento e o sistema de contabilidade, a constatação de forma automática de possíveis problemas 
+relacionados com a contabilização de diárias, gestores/substitutos, órgãos e unidades orçamentárias. 
+19. Permitir, com a integração entre o sistema de folha com o sistema contábil, antecipar o relatório de crítica do Tribunal de Contas, para que seja corrigida 
+antecipadamente alguma inconsistência, evitando-se rejeição junto ao TC. 
+ 
+7 LICENÇA DE USO (LOCAÇÃO) DE SISTEMA INFORMATIZADO (SOFTWARE) DE PORTAL DA TRANSPARÊNCIA 12.0 Mês 
+1. Atender ao Decreto nº 7.185 de 27 de maio de 2010 e Art. 48 LC N° 101 de 4 de maio de 2000.  
+2. Oferecer integração com os Sistemas de Contabilidade e Licitação.  
+3. Permitir que o próprio usuário do sistema gerencie a publicação dos dados enviados para o portal.  
+4. Oferecer disponibilidade permanente de consulta aos dados publicados via web para o cidadão comum.  
+5. Oferecer opções de relatórios ao internauta.  
+6. Oferecer segurança dos dados publicados.  
+7. Oferecer um API para aplicativos externos; 
+ 
+1.2.1. Havendo mais de um Item faculta-se ao fornecedor a participação em  
+quantos forem de seu interesse.  
+1.3. O critério de julgamento adotado será o Menor Preço po r Item, observadas as 
+exigências contidas neste Aviso de Contratação Direta e seus Anexos q uanto às especificações 
+do objeto. 
+ 
+2. PARTICIPAÇÃO NA CONTRATAÇÃO DIRETA 
+2.1. A participação na presente dispensa eletrônica se dará mediante  Sistema de 
+Dispensa Eletrônica, disponível no endereço eletrônico https://compras.m2atecnologia.com.br/. 
+  2.1.1. Os fornecedores deverão atender aos procedimentos previstos pa ra 
+cadastro no link https://compras.m2atecnologia.com.br/, para acesso ao sistema e 
+operacionalização. 
+2.1.2. O fornecedor é o responsável por qualquer transação efetuada diretamente 
+ou por seu representante no Sistema de Dispensa Eletrônica, nã o cabendo ao provedor do 
+Sistema ou ao órgão entidade promotor do procedimento a responsabilidade por eventuais danos 
+decorrentes de uso indevido da senha, ainda que por terceiros não autorizados. 
+2.2. Não poderão participar desta dispensa os fornecedores: 
+2.2.1. que não atendam às condições deste Aviso de Contratação Diret a e seu(s) 
+anexo(s); 
+2.2.2. estrangeiros que não tenham representação legal no Brasil com po deres 
+expressos para receber citação e responder administrativa ou judicialmente; 
+2.2.3. que se enquadrem nas seguintes vedações: 
+a) autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa 
+física ou jurídica, quando a contratação versar sobre obra, serviço s ou fornecimento de bens a 
+ele relacionados; 
+b) empresa, isoladamente ou em consórcio, responsável pela elaboração 
+do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, 
+gerente, controlador, acionista ou detentor de mais de 5% (cin co por cento) do capital com 
+direito a voto, responsável técnico ou subcontratado, quando a con tratação versar sobre obra, 
+serviços ou fornecimento de bens a ela necessários; 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 8/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+c) pessoa física ou jurídica que se encontre, ao tempo da contrat ação, 
+impossibilitada de contratar em decorrência de sanção que lhe foi imposta; 
+d) aquele que mantenha vínculo de natureza técnica, comercial, 
+econômica, financeira, trabalhista ou civil com dirigente do órgão o u entidade contratante ou 
+com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do 
+contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por 
+afinidade, até o terceiro grau; 
+e) empresas controladoras, controladas ou coligadas, nos termos da Lei nº 
+6.404, de 15 de dezembro de 1976, concorrendo entre si; 
+f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulg ação 
+do aviso, tenha sido condenada judicialmente, com trânsito em julg ado, por exploração de 
+trabalho infantil, por submissão de trabalhadores a condições análoga s às de escravo ou por 
+contratação de adolescentes nos casos vedados pela legislação trabalhista; 
+ 2.2.3.1. Equiparam-se aos autores do projeto as empresas integrantes do mesm o grupo 
+econômico; 
+2.2.3.2. aplica-se o disposto na alínea “c” também ao fornecedor que atue 
+em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção 
+a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente 
+comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do fornecedor; 
+2.2.4. organizações da Sociedade Civil de Interesse Público - OSCIP, atuan do 
+nessa condição (Acórdão nº 746/2014-TCU-Plenário); 
+2.3. Será permitida a participação de cooperativas, desde que apresentem demonstrativo 
+de atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados e 
+atendam ao art. 16 da Lei nº 14.133/21 e desde que pela natureza do  serviço ou pelo modo 
+como é usualmente executado no mercado em geral, não necessite de subordinação jurídica 
+entre o obreiro e o contratado, bem como de pessoalidade e habitualidade. 
+2.3.1. Em sendo permitida a participação de cooperativas, serão estendidas a elas 
+os benefícios previstos para as microempresas e empresas de pequ eno porte quando elas 
+atenderem ao disposto no art. 34 da Lei nº 11.488, de 15 de junho de 2007. 
+                 
+3. INGRESSO NA CONTRATAÇÃO DIRETA E CADASTRAMENTO DA PROPOSTA INICIAL  
+3.1. O ingresso do fornecedor na contratação direta se dará com o cadastramento de sua 
+proposta inicial, na forma deste item. 
+3.2. O fornecedor interessado, após a divulgação do aviso de contratação  direta, 
+encaminhará, exclusivamente por meio do Sistema de Dispensa Eletrônica, a proposta com a 
+descrição do objeto ofertado, a marca do produto, quando for o caso, e o preço, até a data e o 
+horário estabelecidos para abertura do procedimento. 
+3.2.1. A proposta também deverá conter declaração de que compreend e a 
+integralidade dos custos para atendimento dos direitos trabalhistas assegurados na Constituição 
+Federal, nas leis trabalhistas, nas normas infralegais, nas convenções col etivas de trabalho e 
+nos termos de ajustamento de conduta vigentes na data de entrega das propostas. 
+3.3. Todas as especificações do objeto contidas na proposta, em especial o preço, 
+vinculam a Contratada. 
+3.4. Nos valores propostos estarão inclusos todos os custos operacionais, encargos 
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou 
+indiretamente na prestação dos serviços; 
+3.4.1. Os preços ofertados na proposta inicial, serão de exclusiva responsabilidade 
+do fornecedor, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro, 
+omissão ou qualquer outro pretexto. 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 9/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+3.5. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais 
+variáveis, a cotação adequada será a que corresponde à média dos efetivos recolhimentos da 
+empresa nos últimos doze meses.  
+3.6. Independentemente do percentual de tributo inserido na planilha, no pagamento 
+serão retidos na fonte os percentuais estabelecidos na legislação vigente. 
+3.7. A apresentação das propostas implica obrigatoriedade do cumpriment o das 
+disposições nelas contidas, em conformidade com o que dispõe o Term o de Referência, Projeto 
+Básico ou Projeto Executivo, assumindo o proponente o compromi sso de executar os serviços 
+nos seus termos, bem como de fornecer os materiais, equipamen tos, ferramentas e utensílios 
+necessários, em quantidades e qualidades adequadas à perfeita exe cução contratual, 
+promovendo, quando requerido, sua substituição. 
+3.8. Uma vez enviada a proposta no sistema, os fornecedores poderão retirá-la, substituí-
+la ou modificá-la, até a data e o horário estabelecidos para abertura do procedimento. 
+3.9. No cadastramento da proposta inicial, o fornecedor deverá, também, assinalar “sim” 
+ou “não” em campo próprio do sistema eletrônico, às seguintes declarações:  
+3.9.1. que inexistem fatos impeditivos para sua habilitação no certame, ciente da 
+obrigatoriedade de declarar ocorrências posteriores; 
+3.9.2. que cumpre os requisitos estabelecidos no artigo 3° da Lei Comple mentar 
+nº 123, de 2006, estando apto a usufruir do tratamento favorecido e stabelecido em seus arts. 
+42 a 49; 
+3.9.3. que está ciente e concorda com as condições contidas no Aviso de 
+Contratação Direta e seus anexos; 
+3.9.4. que assume a responsabilidade pelas transações que forem efet uadas no 
+sistema, assumindo como firmes e verdadeiras; 
+3.9.5. que cumpre as exigências de reserva de cargos para pessoa com deficiência 
+e para reabilitado da Previdência Social, de que trata o art. 93 da Lei nº 8.213/91. 
+3.9.6. que não emprega menor de 18 anos em trabalho noturno, perigoso  ou 
+insalubre e não emprega menor de 16 anos, salvo menor, a partir  de 14 anos, na condição de 
+aprendiz, nos termos do artigo 7°, XXXIII, da Constituição. 
+            
+4. JULGAMENTO DAS PROPOSTAS DE PREÇO 
+4.1. Na data e horário indicado para abertura e julgamento da contrat ação direta, será 
+verificada a conformidade da proposta classificada em primeiro lug ar quanto à adequação do 
+objeto e à compatibilidade do preço em relação ao estipulado para a contratação. 
+4.2. No caso de o preço da proposta vencedora estar acima do estimado pel a 
+Administração, poderá haver a negociação de condições mais vantajosas. 
+4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que tenha  
+apresentado o melhor preço, para que seja obtida melhor proposta co m preço compatível ao 
+estimado pela Administração. 
+4.2.2. A negociação poderá ser feita com os demais fornecedores classificado s, 
+respeitada a ordem de classificação, quando o primeiro colocado, mesmo após a negociação, for 
+desclassificado em razão de sua proposta permanecer acima do preço máximo definido para a 
+contratação. 
+4.2.3. Em qualquer caso, concluída a negociação, o resultado será registrado  na 
+ata do procedimento da contratação direta. 
+4.3. Estando o preço compatível, será solicitado, se necessário, d ocumentos 
+complementares.  
+4.4. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da 
+data de sua apresentação. 
+4.5. Será desclassificada a proposta vencedora que:  
+4.5.1. contiver vícios insanáveis; 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 10/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+4.5.2. não obedecer às especificações técnicas pormenorizadas neste aviso ou em 
+seus anexos; 
+4.5.3. apresentar preços inexequíveis ou permanecerem acima do pre ço máximo 
+definido para a contratação; 
+4.5.4. não tiverem sua exequibilidade demonstrada, quando exigido pela  
+Administração; 
+4.5.5. apresentar desconformidade com quaisquer outras exigências deste avis o 
+ou seus anexos, desde que insanável. 
+4.6. Quando o fornecedor não conseguir comprovar que possui ou possuirá recursos 
+suficientes para executar a contento o objeto, será considerada inexequível a proposta de preços 
+que: 
+4.6.1. for insuficiente para a cobertura dos custos da contratação, apresen te 
+preços global ou unitários simbólicos, irrisórios ou de valor  zero, incompatíveis com os preços 
+dos insumos e salários de mercado, acrescidos dos respectivos encar gos, ainda que o ato 
+convocatório da dispensa não tenha estabelecido limites mínimos, exceto quando se referirem a 
+materiais e instalações de propriedade do próprio fornecedor, para os quais ele renuncie a 
+parcela ou à totalidade da remuneração; 
+4.6.2. apresentar um ou mais valores da planilha de custo que sejam infe riores 
+àqueles fixados em instrumentos de caráter normativo obrigatório , tais como leis, medidas 
+provisórias e convenções coletivas de trabalho vigentes. 
+4.7. Se houver indícios de inexequibilidade da proposta de preço,  ou em caso da 
+necessidade de esclarecimentos complementares, poderão ser efetuadas diligências, para que a 
+empresa comprove a exequibilidade da proposta.  
+4.8. Serão consideradas com indícios de inexequibilidade as propostas cujos valores 
+forem superiores a 50% (cinquenta por cento) do valor de referência. 
+4.9. A inexequibilidade, na hipótese de que trata o item anterio r, só será considerada 
+após diligência do Pregoeiro, que comprove: 
+4.9.1. Que o custo do licitante ultrapassa o valor da proposta; e 
+4.9.2. Inexistirem custos de oportunidade capazes de justificar o vulto da oferta.  
+4.10. Erros no preenchimento da planilha não constituem motivo para a descla ssificação 
+da proposta. A planilha poder á́ ser ajustada pelo fornecedor, no prazo indicado pelo sistema, 
+desde que não haja majoração do preço. 
+4.10.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que 
+não alterem a substância das propostas; 
+4.10.2. Considera-se erro no preenchimento da planilha passível de correção a 
+indicação de recolhimento de impostos e contribuiç ões na forma do Simples Nacional, quando 
+não cabível esse regime. 
+4.11. Para fins de análise da proposta quanto ao cumprimento das especificaçõ es do 
+objeto, poderá ser colhida a manifestação escrita do setor requ isitante dos serviços ou da área 
+especializada no objeto. 
+4.12. Se a proposta vencedora for desclassificada, será examinada a proposta 
+subsequente, e, assim sucessivamente, na ordem de classificação. 
+4.13. Havendo necessidade, a sessão será suspensa, informando- se no “chat” a nova 
+data e horário para a sua continuidade. 
+4.14. Encerrada a análise quanto à aceitação da proposta, se iniciará a  fase de 
+habilitação, observado o disposto neste Aviso de Contratação Direta. 
+ 
+5. HABILITAÇÃO 
+5.1. Os licitantes deverão encaminhar, nos termos deste Aviso de Contrat ação Direta, a 
+documentação relacionada nos itens a seguir, para fins de habilitação: 
+Assinado via IntGest Sign – ID: 202-916-8834 - Pág. 11/18 - Verificação: https://assinatura.intgest.com.br/2029168834/auth/
+
+ 
+ 
+5.1.1. Habilitação Jurídica 
+a) no caso de empresário individual, inscrição no Registro Públi co de 
+Empresas Mercantis, a cargo da Junta Comercial da respectiva sede; 
+b) Em se tratando de Microempreendedor Individual – MEI: Certificado da 
+Condição de Microempreendedor Individual - CCMEI, cuja aceitação ficará  condicionada à 
+verificação da autenticidade no sítio www.portaldoempreendedor.gov.br; 
+c) No caso de sociedade empresária ou empresa individual de 
+responsabilidade limitada - EIRELI: ato constitutivo, estatuto ou contr ato social em vigor, 
+devidamente registrado na Junta Comercial da respectiva sede, acompanhad o de documento 
+comprobatório de seus administradores; 
+d) inscrição no Registro Público de Empresas Mercantis onde oper a, com 
+averbação no Registro onde tem sede a matriz, no caso de ser o pa rticipante sucursal, filial ou 
+agência; 
+e) No caso de sociedade simples: inscrição do ato constitutivo no R egistro 
+Civil das Pessoas Jurídicas do local de sua sede, acompanhada de pro va da indicação dos seus 
+administradores; 
+f) decreto de autorização, em se tratando de sociedade empresá ria 
+estrangeira em funcionamento no País; 
+g) Os documentos acima deverão estar acompanhados de todas as 
+alterações ou da consolidação respectiva. 
+ 
+5.1.2. Regularidade fiscal, social e trabalhista 
+a) prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ou no 
+Cadastro de Pessoas Físicas, conforme o caso; 
+b) prova de regularidade fiscal perante a Fazenda Nacional, mediant e 
+apresentação de certidão expedida conjuntamente pela Secret aria da Receita Federal do Brasil 
+(RFB) e pela Procuradoria-Geral da Fazenda Nacional (PGFN), referent e a todos os créditos 
+tributários federais e à Dívida Ativa da União (DAU) por elas admi nistrados, inclusive aqueles 
+relativos à Seguridade Social, nos termos da Portaria Conjunta nº 1.751, de 02/10/2014, do 
+Secretário da Receita Federal do Brasil e da Procuradora-Geral da Fazenda Nacional; 
+c) prova de regularidade com o Fundo de Garantia do Tempo de Serviço 
+(FGTS); 
+d) prova de inexistência de débitos inadimplidos perante a Justiça do 
+Trabalho, mediante a apresentação de certidão negativa ou positiva com efeito de negativa, nos 
+termos do Título VII-A da Consolidação das Leis do Trabalho, apro vada pelo Decreto-Lei nº 
+5.452, de 1º de maio de 1943; 
+e) prova de inscrição no cadastro de contribuintes municipal, rel ativo ao 
+domicílio ou sede do fornecedor, pertinente ao seu ramo de atividade e compatível com o objeto 
+contratual;  
+f) prova de regularidade com a Fazenda Estadual do domicílio ou se de do 
+fornecedor, relativa à atividade em cujo exercício contrata ou concorre;  
+g) prova de regularidade com a Fazenda Municipal do domicílio ou sede do 
+fornecedor, relativa à atividade em cujo exercício contrata ou concorre;  
+h) caso o fornecedor seja considerado isento dos tributos estaduais ou 
+municipais relacionados ao objeto contratual, deverá comprovar tal condição mediante a 
+apresentação de declaração da Fazenda respectiva do seu domicílio ou  sed

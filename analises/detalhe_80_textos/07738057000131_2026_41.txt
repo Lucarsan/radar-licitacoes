@@ -1,0 +1,1313 @@
+
+
+===== Aviso de Contratação Direta =====
+AVISO DE DISPENSA ELETRÔNICA Nº 2026.02.05.02
+PROCESSO ADMINISTRATIVO Nº 00006.20260119/0001-20
+A(O) Fundo Municipal de Saúde, por intermédio do seu Agente de Contratação,
+torna público para conhecimento dos interessados que na data, horário e local
+indicados  fará  realizar  Dispensa  de  Licitação  sem  disputa,  com  critério  de
+julgamento pelo Menor Preço, Item, na hipótese do Art.  Art. 75, inciso II, nos termos
+da Lei nº 14.133, de 1º de abril de 2021, Lei Complementar nº 123, de 2006 e
+demais exigências previstas neste aviso de dispensa eletrônica e seus Anexos.
+DADOS DA SESSÃO PÚBLICA
+Data da sessão de julgamento das propostas: 
+10 de fevereiro de 2026 
+Link: 
+http://precodereferencia.m2atecnologia.com.br/usuario/login/certame/9a862b61-
+d85a-40a5-806d-eeded821f182/ 
+Horário de julgamento das propostas: 
+08:00 Hs 
+1. OBJETO DA CONTRATAÇÃO DIRETA
+1.1. O objeto da presente dispensa é a escolha da proposta mais vantajosa
+para a contratação por dispensa de licitação, conforme condições, quantidades e
+exigências estabelecidas neste Aviso de Contratação Direta e seus anexos.
+1.2. A contratação será dividida em Item, conforme tabela constante abaixo.
+ITEM DESCRIÇÃO QTD UND
+1 LICENÇA DE SOFTWARE DE GESTÃO PARA O HOSPITAL LUIZ ROBERTO PESSOA AIRES 12.0 Mês
+ Fornecimento licença de software de gestão em saúde para a unidade, abrangendo o fornecimento continuado da solução com
+disponibilização da plataforma online, manutenção, treinamento e suporte conforme especiNcações do termo de referência
+2  SOLUÇÃO DE SOFTWARE PARA REGULAÇÃO MUNICIPAL 12.0 Mês
+Fornecimento de licença de software de gestão de regulação para marcação de consultas, exames e procedimentos, abrangendo as
+necessidades de informatização da Central de Regulação, incluindo a implementação de rotinas de segurança de acesso e backup de
+dados, fornecimento de nuvem, conNguração e fornecimento de servidor, treinamento e suporte, conforme especificações do termo
+de referência.
+1.2.1.  Havendo  mais  de  um  Item  faculta-se  ao  fornecedor  a
+participação em quantos forem de seu interesse. 
+1.3.  O  critério  de  julgamento  adotado  será  o  Menor  Preço  por  Item,
+observadas as exigências contidas neste Aviso de Contratação Direta e seus Anexos
+quanto às especificações do objeto.
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+2. PARTICIPAÇÃO NA CONTRATAÇÃO DIRETA
+2.1. A participação na presente dispensa eletrônica se dará mediante Sistema
+de  Dispensa  Eletrônica,  disponível  no  endereço  eletrônico
+https://compras.m2atecnologia.com.br/.
+2.1.1. Os fornecedores deverão atender aos procedimentos previstos
+para  cadastro  no  link  https://compras.m2atecnologia.com.br/,  para  acesso  ao
+sistema e operacionalização.
+2.1.2. O fornecedor é o responsável por qualquer transação efetuada
+diretamente  ou por  seu representante no  Sistema  de  Dispensa  Eletrônica,  não
+cabendo ao provedor do Sistema ou ao órgão entidade promotor do procedimento a
+responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda
+que por terceiros não autorizados.
+2.2. Não poderão participar desta dispensa os fornecedores:
+2.2.1.  que  não  atendam  às  condições  deste  Aviso  de  Contratação
+Direta e seu(s) anexo(s);
+2.2.2. estrangeiros que não tenham representação legal no Brasil com
+poderes  expressos  para  receber  citação  e  responder  administrativa  ou
+judicialmente;
+2.2.3. que se enquadrem nas seguintes vedações:
+a)  autor  do  anteprojeto,  do  projeto  básico  ou  do  projeto
+executivo,  pessoa  física  ou  jurídica,  quando  a  contratação  versar  sobre  obra,
+serviços ou fornecimento de bens a ele relacionados;
+b) empresa, isoladamente ou em consórcio,  responsável pela
+elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor
+do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5%
+(cinco  por  cento)  do  capital  com  direito  a  voto,  responsável  técnico  ou
+subcontratado, quando a contratação versar sobre obra, serviços ou fornecimento
+de bens a ela necessários;
+c)  pessoa  física  ou  jurídica  que  se  encontre,  ao  tempo  da
+contratação, impossibilitada de contratar em decorrência de sanção que lhe foi
+imposta;
+d) aquele que mantenha vínculo de natureza técnica, comercial,
+econômica,  financeira,  trabalhista  ou  civil  com  dirigente  do  órgão  ou  entidade
+contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou
+parente em linha reta, colateral ou por afinidade, até o terceiro grau;
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+e) empresas controladoras, controladas ou coligadas, nos termos
+da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si;
+f) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à
+divulgação do aviso, tenha sido condenada judicialmente, com trânsito em julgado,
+por exploração de trabalho infantil, por submissão de trabalhadores a condições
+análogas às de escravo ou por contratação de adolescentes nos casos vedados pela
+legislação trabalhista;
+2.2.3.1. Equiparam-se aos autores do projeto as empresas integrantes do
+mesmo grupo econômico;
+2.2.3.2. aplica-se o disposto na alínea “c” também ao fornecedor
+que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a
+efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou
+coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta
+da personalidade jurídica do fornecedor;
+2.2.4. organizações da Sociedade Civil de Interesse Público - OSCIP,
+atuando nessa condição (Acórdão nº 746/2014-TCU-Plenário);
+2.3. Será permitida a participação de cooperativas, desde que apresentem
+demonstrativo  de atuação  em regime cooperado,  com  repartição  de receitas  e
+despesas entre os cooperados e atendam ao art. 16 da Lei nº 14.133/21 e desde
+que pela natureza do serviço ou pelo modo como  é usualmente executado  no
+mercado em geral, não necessite de subordinação  jurídica entre o obreiro e o
+contratado, bem como de pessoalidade e habitualidade.
+2.3.1.  Em  sendo  permitida  a  participação  de  cooperativas,  serão
+estendidas a elas os benefícios previstos para as microempresas e empresas de
+pequeno porte quando elas atenderem ao disposto no art. 34 da Lei nº 11.488, de
+15 de junho de 2007.
+ 
+               
+3. INGRESSO NA CONTRATAÇÃO DIRETA E CADASTRAMENTO DA PROPOSTA
+INICIAL
+3.1.  O  ingresso  do  fornecedor  na  contratação  direta  se  dará  com  o
+cadastramento de sua proposta inicial, na forma deste item.
+3.2. O fornecedor interessado, após a divulgação do aviso de contratação
+direta, encaminhará, exclusivamente por meio do Sistema de Dispensa Eletrônica, a
+proposta com a descrição do objeto ofertado, a marca do produto, quando for o
+caso,  e o  preço,  até a data e o horário estabelecidos para abertura do
+procedimento.
+3.2.1.  A  proposta  também  deverá  conter  declaração  de  que
+compreende a integralidade dos custos para atendimento dos direitos trabalhistas
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais,
+nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes na data de entrega das propostas.
+3.3.  Todas  as  especificações  do  objeto  contidas  na  proposta,  em
+especial o preço, vinculam a Contratada.
+3.4.  Nos  valores  propostos  estarão  inclusos  todos  os  custos
+operacionais,  encargos  previdenciários,  trabalhistas,  tributários,  comerciais  e
+quaisquer outros que incidam direta ou indiretamente na prestação dos serviços;
+3.4.1.  Os  preços  ofertados  na  proposta  inicial,  serão  de  exclusiva
+responsabilidade do fornecedor, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+3.5. Se o regime tributário da empresa implicar o recolhimento de tributos
+em percentuais variáveis, a cotação adequada será a que corresponde à média dos
+efetivos recolhimentos da empresa nos últimos doze meses. 
+3.6. Independentemente do percentual de tributo inserido na planilha, no
+pagamento  serão  retidos  na  fonte  os  percentuais  estabelecidos  na  legislação
+vigente.
+3.7. A apresentação das propostas implica obrigatoriedade do cumprimento
+das disposições nelas contidas, em conformidade com o que dispõe o Termo de
+Referência,  Projeto  Básico  ou  Projeto  Executivo,  assumindo  o  proponente  o
+compromisso de executar  os serviços nos seus termos, bem como de fornecer os
+materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e
+qualidades  adequadas  à  perfeita  execução  contratual,  promovendo,  quando
+requerido, sua substituição.
+3.8. Uma vez enviada a proposta no sistema, os fornecedores poderão retirá-
+la,  substituí-la  ou  modificá-la,  até  a  data  e  o  horário  estabelecidos  para
+abertura do procedimento.
+3.9. No cadastramento da proposta inicial, o fornecedor deverá, também,
+assinalar “sim” ou “não” em campo próprio do sistema eletrônico, às seguintes
+declarações: 
+3.9.1.  que  inexistem  fatos  impeditivos  para  sua  habilitação  no
+certame, ciente da obrigatoriedade de declarar ocorrências posteriores;
+3.9.2.  que  cumpre  os  requisitos  estabelecidos  no  artigo  3°  da  Lei
+Complementar nº 123, de 2006, estando apto a usufruir do tratamento favorecido
+estabelecido em seus arts. 42 a 49;
+3.9.3. que está ciente e concorda com as condições contidas no Aviso
+de Contratação Direta e seus anexos;
+3.9.4.  que  assume  a  responsabilidade  pelas  transações  que  forem
+efetuadas no sistema, assumindo como firmes e verdadeiras;
+3.9.5. que cumpre as exigências de reserva de cargos para pessoa
+com deficiência e para reabilitado da Previdência Social, de que trata o art. 93 da
+Lei nº 8.213/91.
+3.9.6.  que  não  emprega  menor  de  18  anos  em  trabalho  noturno,
+perigoso ou insalubre e não emprega menor de 16 anos, salvo menor, a partir de 14
+anos, na condição de aprendiz, nos termos do artigo 7°, XXXIII, da Constituição.
+           
+4. JULGAMENTO DAS PROPOSTAS DE PREÇO
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+4.1. Na data e hor ário indicado para abertura e julgamento da contratação
+direta,  será verificada a conformidade da proposta classificada em primeiro lugar
+quanto  à  adequação  do  objeto  e  à  compatibilidade  do  preço  em  relação  ao
+estipulado para a contratação.
+4.2. No caso de o preço da proposta vencedora estar acima do estimado pela
+Administração, poderá haver a negociação de condições mais vantajosas.
+4.2.1. Neste caso, será encaminhada contraproposta ao fornecedor que
+tenha apresentado  o melhor preço, para que seja obtida melhor proposta  com
+preço compatível ao estimado pela Administração.
+4.2.2.  A  negociação  poderá  ser  feita  com  os  demais  fornecedores
+classificados,  respeitada a ordem de classificação,  quando o primeiro colocado,
+mesmo  após  a  negociação,  for  desclassificado  em  razão  de  sua  proposta
+permanecer acima do preço máximo definido para a contratação.
+4.2.3. Em qualquer  caso,  concluída  a  negociação,  o resultado  será
+registrado na ata do procedimento da contratação direta.
+4.3. Estando o preço compatível, será solicitado, se necessário, documentos
+complementares. 
+4.4. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a
+contar da data de sua apresentação.
+4.5. Será desclassificada a proposta vencedora que: 
+4.5.1. contiver vícios insanáveis;
+4.5.2. não obedecer às especificações técnicas pormenorizadas neste
+aviso ou em seus anexos;
+4.5.3.  apresentar  preços  inexequíveis  ou  permanecerem  acima  do
+preço máximo definido para a contratação;
+4.5.4. não tiverem sua exequibilidade demonstrada, quando exigido
+pela Administração;
+4.5.5. apresentar desconformidade com quaisquer outras exigências
+deste aviso ou seus anexos, desde que insanável.
+4.6. Quando o fornecedor não conseguir comprovar que possui ou possuirá
+recursos  suficientes  para  executar  a  contento  o  objeto,  será  considerada
+inexequível a proposta de preços que:
+4.6.1.  for  insuficiente  para  a  cobertura  dos  custos  da  contratação,
+apresente  preços  global  ou  unitários  simbólicos,  irrisórios  ou  de  valor  zero,
+incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos
+respectivos  encargos,  ainda  que  o  ato  convocatório  da  dispensa  não  tenha
+estabelecido limites mínimos, exceto quando se referirem a materiais e instalações
+de propriedade do próprio fornecedor, para os quais ele renuncie a parcela ou à
+totalidade da remuneração;
+4.6.2. apresentar um ou mais valores da planilha de custo que sejam
+inferiores àqueles fixados em instrumentos de caráter normativo obrigatório, tais
+como leis, medidas provisórias e convenções coletivas de trabalho vigentes.
+4.7. Se houver indícios de inexequibilidade da proposta de preço, ou em caso
+da  necessidade  de  esclarecimentos  complementares,  poderão  ser  efetuadas
+diligências, para que a empresa comprove a exequibilidade da proposta. 
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+4.8.  Erros  no  preenchimento  da  planilha  não  constituem  motivo  para  a
+desclassificação da proposta. A planilha poderá ser ajustada pelo fornecedor, no
+prazo indicado pelo sistema, desde que não haja majoração do preço.
+4.8.1. O ajuste de que trata este dispositivo se limita a sanar erros ou
+falhas que não alterem a substância das propostas;
+4.8.2.  Considera-se  erro  no  preenchimento  da  planilha  passível  de
+correção a indicação de recolhimento de impostos e contribuições na forma do
+Simples Nacional, quando não cabível esse regime.
+4.9.  Para  fins  de  análise  da  proposta  quanto  ao  cumprimento  das
+especificações  do  objeto,  poderá  ser  colhida  a  manifestação  escrita  do  setor
+requisitante do serviço ou da área especializada no objeto.
+4.10.  Se  a  proposta  vencedora  for  desclassificado,  será  examinada  a
+proposta subsequente, e, assim sucessivamente, na ordem de classificação.
+4.11.  Havendo  necessidade,  a  sessão  será  suspensa,  informando-se  no
+“chat” a nova data e horário para a sua continuidade.
+4.12. Encerrada a análise quanto à aceitação da proposta, se iniciará a fase
+de habilitação, observado o disposto neste Aviso de Contratação Direta.
+5. HABILITAÇÃO
+5.1.  Os  Os  licitantes  deverão  encaminhar,  nos  termos  deste  Aviso  de
+Contratação Direta, a documentação relacionada nos itens a seguir, para fins de
+habilitação:
+5.1.1. Habilitação Jurídica
+a)  no  caso  de  empresário  individual,  inscrição  no  Registro
+Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva sede;
+b)  Em  se  tratando  de  Microempreendedor  Individual  –  MEI:
+Certificado da Condição de Microempreendedor Individual - CCMEI, cuja aceitação
+ficará  condicionada  à  verificação  da  autenticidade  no  sítio
+www.portaldoempreendedor.gov.br;
+c) No caso de sociedade empresária ou empresa individual de
+responsabilidade limitada - EIRELI: ato constitutivo, estatuto ou contrato social em
+vigor,  devidamente  registrado  na  Junta  Comercial  da  respectiva  sede,
+acompanhado de documento comprobatório de seus administradores;
+d) inscrição  no Registro Público de Empresas  Mercantis  onde
+opera, com  averbação  no Registro  onde tem sede a matriz,  no caso  de ser o
+participante sucursal, filial ou agência;
+e) No caso de sociedade simples: inscrição do ato constitutivo no
+Registro Civil das Pessoas Jurídicas do local de sua sede, acompanhada de prova da
+indicação dos seus administradores;
+f)  decreto  de  autorização,  em  se  tratando  de  sociedade
+empresária estrangeira em funcionamento no País;
+g) Os documentos acima deverão estar acompanhados de todas
+as alterações ou da consolidação respectiva.
+5.1.2. Regularidade fiscal, social e trabalhista
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+a) prova de inscrição no Cadastro Nacional de Pessoas Jurídicas
+ou no Cadastro de Pessoas Físicas, conforme o caso;
+b)  prova  de  regularidade  fiscal  perante  a  Fazenda  Nacional,
+mediante apresentação  de certidão expedida conjuntamente pela Secretaria  da
+Receita  Federal  do  Brasil  (RFB)  e pela  Procuradoria-Geral  da  Fazenda  Nacional
+(PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União
+(DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social, nos
+termos da Portaria Conjunta nº 1.751, de 02/10/2014, do Secretário da Receita
+Federal do Brasil e da Procuradora-Geral da Fazenda Nacional;
+c) prova de regularidade com o Fundo de Garantia do Tempo de
+Serviço (FGTS);
+d)  prova  de  inexistência  de  débitos  inadimplidos  perante  a
+Justiça do Trabalho, mediante a apresentação de certidão negativa ou positiva com
+efeito de negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho,
+aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+e) prova de inscrição no cadastro de contribuintes estadual e/ou
+municipal, relativo ao domicílio ou sede do fornecedor, pertinente ao seu ramo de
+atividade e compatível com o objeto contratual; 
+f) prova de regularidade com a Fazenda Estadual e/ou Municipal
+do domicílio ou sede do fornecedor, relativa à atividade em cujo exercício contrata
+ou concorre; 
+g)  caso  o  fornecedor  seja  considerado  isento  dos  tributos
+estaduais ou municipais relacionados ao objeto contratual, deverá comprovar tal
+condição mediante a apresentação de declaração da Fazenda respectiva do seu
+domicílio ou sede, ou outra equivalente, na forma da lei;
+5.1.3. Qualificação Econômico-Financeira
+a) certidão negativa de falência expedida pelo distribuidor da
+sede do fornecedor.
+5.1.4. Qualificação Técnica
+a)  Comprovação  de  aptidão  compatível  em  características,
+quantidades e prazos com o objeto desta contratação, ou com o item pertinente,
+por meio da apresentação de atestados fornecidos por pessoas jurídicas de direito
+público ou privado. 
+a.1.  Os  atestados  deverão  referir-se  aos  bens/serviços
+fornecidos  no  âmbito  de  sua  atividade  econômica  principal  ou  secundária
+especificadas no contrato social vigente; 
+a.2.  O  fornecedor  disponibilizará  todas  as  informações
+necessárias à comprovação da legitimidade dos atestados, apresentando quando
+solicitado pela administração, dentre outros documentos, cópia do contrato que deu
+suporte  à  contratação,  endereço  atual  da  contratante  e  local  em  que  foram
+fornecidos os bens.
+b) Em relação às fornecedoras cooperativas será, ainda, exigida
+a seguinte documentação complementar:
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+b.1. A relação dos cooperados que atendem aos requisitos
+técnicos  exigidos  para  a  contratação  e  que  executarão  o  contrato,  com  as
+respectivas  atas  de  inscrição  e  a  comprovação  de  que  estão  domiciliados  na
+localidade da sede da cooperativa, respeitado o disposto nos arts. 4º, inciso XI, 21,
+inciso I e 42, §§2º a 6º da Lei n. 5.764 de 1971;
+b.2.  A  declaração  de  regularidade  de  situação  do
+contribuinte individual – DRSCI, para cada um dos cooperados indicados;
+b.3.  A  comprovação  do  capital  social  proporcional  ao
+número de cooperados necessários à prestação do serviço; 
+b.4. O registro previsto na Lei n. 5.764/71, art. 107;
+b.5. A comprovação de integração das respectivas quotas-
+partes por parte dos cooperados que executarão o contrato; e
+b.6.  Os  seguintes  documentos  para  a  comprovação  da
+regularidade jurídica da cooperativa: a) ata de fundação; b) estatuto social com a
+ata  da  assembleia  que  o  aprovou;  c)  regimento  dos  fundos  instituídos  pelos
+cooperados, com a ata da assembleia; d) editais de convocação das três últimas
+assembleias gerais extraordinárias; e) três registros de presença dos cooperados
+que executarão o contrato em assembleias gerais ou nas reuniões seccionais; e f)
+ata da sessão que os cooperados autorizaram a cooperativa a contratar o objeto da
+dispensa;
+b.7. A última auditoria contábil-financeira da cooperativa,
+conforme dispõe o art. 112 da Lei n. 5.764/71 ou uma declaração, sob as penas da
+lei, de que tal auditoria não foi exigida pelo órgão fiscalizador.
+5.2. Como condição prévia ao exame da documentação de habilitação do
+fornecedor detentor da proposta classificada em primeiro lugar, será verificado o
+eventual descumprimento das condições de participação, especialmente quanto à
+existência  de  sanção  que  impeça  a  participação  no  certame  ou  a  futura
+contratação, mediante a consulta aos seguintes cadastros: 
+a)  Registro  Cadastral  de  Fornecedores  do(a)   Fundo  Municipal  de
+Saúde; 
+b)  Cadastro  Nacional  de  Empresas  Inidôneas  e  Suspensas  -  CEIS,
+mantido  pela  Controladoria-Geral  da  União
+(www.portaldatransparencia.gov.br/ceis); (Acórdão n° 1.793/2011 – Plenário);
+c) Cadastro Nacional de Condenações Cíveis por Atos de Improbidade
+Administrativa,  mantido  pelo  Conselho  Nacional  de  Justiça
+(www.cnj.jus.br/improbidade_adm/consultar_requerido.php).  (Acórdão  n°
+1.793/2011 – Plenário);
+d) Lista de Inidôneos mantida pelo Tribunal de Contas da União - TCU. 
+5.2.1. Para a consulta de fornecedores pessoa jurídica poderá haver a
+substituição  das  consultas  das  alíneas  “b”,  “c”  e  “d”  acima  pela  Consulta
+Consolidada de Pessoa Jurídica do TCU (https://certidoesapf.apps.tcu.gov.br/); 
+5.2.2. A consulta aos cadastros será realizada em nome da empresa
+fornecedora e também de seu sócio majoritário, por força do artigo 12 da Lei n°
+8.429, de 1992, que prevê, dentre as sanções impostas ao responsável pela prática
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+de ato de improbidade administrativa, a proibição de contratar com o Poder Público,
+inclusive por intermédio de pessoa jurídica da qual seja sócio majoritário.
+5.2.2.1. Caso conste na Consulta de Situação do Fornecedor a
+existência de Ocorrências Impeditivas Indiretas, o gestor diligenciará para verificar
+se houve fraude por parte das empresas apontadas no Relatório de Ocorrências
+Impeditivas Indiretas.
+5.2.2.1.1. A tentativa de burla será verificada por meio
+dos vínculos societários, linhas de fornecimento similares, dentre outros;
+5.2.2.1.2. O fornecedor será convocado para manifestação
+previamente à sua desclassificação.
+5.2.3. Constatada a existência de sanção, o fornecedor será reputado
+inabilitado, por falta de condição de participação.
+5.3.  Caso  atendidas  as  condições  de  participação,  a  habilitação  dos
+fornecedores  será  verificada  por  meio  do  Cadastro  de  Fornecedores,  nos
+documentos por ele abrangidos.
+5.3.1. É dever do fornecedor atualizar previamente as comprovações
+constantes do Cadastro de Fornecedores para que estejam vigentes na data da
+abertura  da  sessão  pública,  ou  encaminhar,  quando  solicitado,  a  respectiva
+documentação atualizada.
+5.3.2. O descumprimento do subitem acima implicará a inabilitação do
+fornecedor,  exceto  se  a  consulta  aos  sítios  eletrônicos  oficiais  emissores  de
+certidões lograr êxito em encontrar a(s) certidão(ões) válida(s).
+5.4.  Havendo  a  necessidade  de  envio  de  documentos  de  habilitação
+complementares,  necessários  à  confirmação  daqueles  exigidos  neste  Aviso  de
+Contratação Direta e já apresentados, o fornecedor será convocado a encaminhá-
+los, em formato digital, após solicitação da Administração, sob pena de inabilitação.
+5.5. Somente haverá a necessidade de comprovação do preenchimento de
+requisitos mediante apresentação  dos documentos originais não-digitais quando
+houver dúvida em relação à integridade do documento digital.
+5.6.  O  fornecedor  enquadrado  como  microempreendedor  individual  que
+pretenda  auferir  os  benefícios  do  tratamento  diferenciado  previstos  na  Lei
+Complementar n. 123, de 2006, estará dispensado (a) da prova de inscrição nos
+cadastros de contribuintes estadual e municipal.
+5.7.  Havendo  necessidade  de  analisar  minuciosamente  os  documentos
+exigidos, a sessão será suspensa, sendo informada a nova data e horário para a sua
+continuidade.
+5.8. Será inabilitado o fornecedor que não comprovar sua habilitação, seja
+por  não  apresentar  quaisquer  dos  documentos  exigidos,  ou  apresentá-los  em
+desacordo com o estabelecido neste Aviso de Contratação Direta.
+5.8.1. Na hipótese de o fornecedor não atender às exigências para a
+habilitação,  o  órgão  ou  entidade  examinará  a  proposta  subsequente  e  assim
+sucessivamente, na ordem de classificação, até a apuração de uma proposta que
+atenda às especificações do objeto e as condições de habilitação.
+5.9. Constatado o atendimento às exigências de habilitação, o fornecedor
+será habilitado.
+6. CONTRATAÇÃO
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+6.1. Após a homologação e adjudicação, caso se conclua pela contratação,
+será firmado Termo de Contrato ou emitido instrumento equivalente.
+6.2.O adjudicatário terá o prazo de 05 (cinco) dias úteis , contados a
+partir da data de sua convocação, para assinar o Termo de Contrato ou aceitar
+instrumento  equivalente,  conforme  o  caso  (Nota  de  Empenho/Carta
+Contrato/Autorização), sob pena de decair do direito à contratação, sem prejuízo
+das sanções previstas neste Aviso de Contratação Direta. 
+6.2.1.  Alternativamente  à  convocação  para  comparecer  perante  o
+órgão ou entidade para a assinatura do Termo de Contrato, a Administração poderá
+encaminhá-lo  para  assinatura,  mediante  correspondência  postal  com  aviso  de
+recebimento (AR) ou meio eletrônico, para que seja assinado e devolvido no prazo
+de 03 (três) dias, a contar da data de seu recebimento. 
+6.2.2. O prazo previsto para assinatura do contrato ou aceitação da
+nota de empenho ou instrumento equivalente poderá ser prorrogado 1 (uma) vez,
+por  igual  período,  por  solicitação  justificada  do  adjudicatário  e  aceita  pela
+Administração.
+6.3. O prazo de vigência da contratação prorrogável conforme previsão nos
+anexos a este Aviso de Contratação Direta. 
+6.4. Na assinatura do contrato ou do instrumento equivalente será exigida a
+comprovação das condições de habilitação e contratação consignadas neste aviso,
+que deverão ser mantidas pelo fornecedor durante a vigência do contrato.
+7. SANÇÕES
+7.1. Comete infração administrativa o fornecedor que cometer quaisquer das
+infrações previstas no art. 155 da Lei nº 14.133, de 2021, quais sejam: 
+7.1.1. dar causa à inexecução parcial do contrato;
+7.1.2. dar causa à inexecução parcial do contrato que cause grave
+dano à Administração,  ao funcionamento dos serviços  públicos  ou ao interesse
+coletivo;
+7.1.3. dar causa à inexecução total do contrato;
+7.1.4. deixar de entregar a documentação exigida para o certame;
+7.1.5.  não  manter  a  proposta,  salvo  em  decorrência  de  fato
+superveniente devidamente justificado;
+7.1.6. não celebrar o contrato ou não entregar a documentação exigida
+para  a  contratação,  quando  convocado  dentro  do  prazo  de  validade  de  sua
+proposta;
+7.1.7. ensejar o retardamento da execução ou da entrega do objeto da
+licitação sem motivo justificado;
+7.1.8. apresentar declaração ou documentação falsa exigida para o
+certame ou prestar declaração falsa durante a dispensa eletrônica ou a execução
+do contrato;
+7.1.9.  fraudar  a  dispensa  eletrônica  ou  praticar  ato  fraudulento  na
+execução do contrato;
+7.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza;
+7.1.10.1. Considera-se comportamento inidôneo, entre outros, a
+declaração falsa quanto às condições de participação, quanto ao enquadramento
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+como  ME/EPP  ou  o  conluio  entre  os  fornecedores,  em  qualquer  momento  da
+contratação direta
+.
+7.1.11. praticar atos ilícitos com vistas a frustrar os objetivos deste
+certame;
+7.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de
+agosto de 2013.
+7.2. O fornecedor  que cometer  qualquer das  infrações  discriminadas  nos
+subitens anteriores ficará sujeito, sem prejuízo da responsabilidade civil e criminal,
+às seguintes sanções:
+a)  Advertência  pela  falta  do  subitem  7.1.1  deste  Aviso  de
+Contratação Direta, quando não se justificar a imposição de penalidade mais grave;
+b) Multa de 10% (dez por cento) sobre o valor estimado do(s)
+item(s) prejudicado(s) pela conduta do fornecedor, por qualquer das infrações dos
+subitens 7.1.1 a 7.1.12;.
+c)  Impedimento  de  licitar  e  contratar  no  âmbito  da
+Administração  Pública  direta e indireta do ente federativo que tiver aplicado  a
+sanção, pelo prazo máximo de 3 (três) anos, nos casos dos subitens 7.1.2 a 7.1.7
+deste  Aviso  de  Contratação  Direta,  quando  não  se  justificar  a  imposição  de
+penalidade mais grave;
+d)  Declaração  de  inidoneidade  para  licitar  ou  contratar,  que
+impedirá o responsável de licitar ou contratar no âmbito da Administração Pública
+direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e
+máximo de 6 (seis) anos, nos casos dos subitens 7.1.8 a 7.1.12, bem como nos
+demais casos que justifiquem a imposição da penalidade mais grave;
+7.3. Na aplicação das sanções serão considerados:
+7.3.1. a natureza e a gravidade da infração cometida;
+7.3.2. as peculiaridades do caso concreto;
+7.3.3. as circunstâncias agravantes ou atenuantes;
+7.3.4. os danos que dela provierem para a Administração Pública;
+7.3.5.  a  implantação  ou  o  aperfeiçoamento  de  programa  de
+integridade, conforme normas e orientações dos órgãos de controle.
+7.4. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor
+de pagamento eventualmente devido pela Administração ao contratado, além da
+perda  desse  valor,  a  diferença  será  descontada  da  garantia  prestada  ou  será
+cobrada judicialmente.
+7.5. A aplicação das sanções previstas neste Aviso de Contratação Direta, em
+hipótese  alguma,  a  obrigação  de  reparação  integral  do  dano  causado  à
+Administração Pública.
+7.6.  A  penalidade  de  multa  pode  ser  aplicada  cumulativamente  com  as
+demais sanções.
+7.7. A apuração e o julgamento das infrações administrativas, seguirão seu
+rito normal na unidade administrativa.
+7.8. O processamento do PAR - Processo de Apuração de Responsabilidade,
+não interfere no seguimento regular dos processos administrativos específicos para
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+apuração da ocorrência de danos e prejuízos à Administração Pública resultantes de
+ato lesivo cometido por pessoa jurídica, com ou sem a participação de agente
+público. 
+7.9.  A  aplicação  de  qualquer  das  penalidades  previstas  realizar-se-á  em
+processo  administrativo  que  assegurará  o  contraditório  e  a  ampla  defesa  ao
+fornecedor/adjudicatário, observando-se o procedimento previsto na Lei nº 14.133,
+de 2021, e subsidiariamente na Lei nº 9.784, de 1999.
+7.10.  As  sanções  por  atos  praticados  no  decorrer  da  contratação  estão
+previstas nos anexos a este Aviso.
+8. DAS DISPOSIÇÕES GERAIS
+8.1. O procedimento será divulgado no sítio eletrônico oficial do(a) Fundo
+Municipal de Saúde e no(s) endereço(s) eletrônico(s) www.piquetcarneiro.ce.gov.br.
+8.2.  No  caso  de  todos  os  fornecedores  restarem  desclassificados  ou
+inabilitados (procedimento fracassado), a Administração poderá:
+8.2.1. republicar o presente aviso com uma nova data;
+8.2.2. valer-se, para a contratação, de proposta obtida na pesquisa de
+preços que serviu de base ao procedimento, se houver, privilegiando-se os menores
+preços, sempre que possível, e desde que atendidas às condições de habilitação
+exigidas.
+8.2.2.1.  No  caso  do  subitem  anterior,  a  contratação  será
+operacionalizada fora deste procedimento.
+8.2.3. fixar prazo para que possa haver adequação das propostas ou da
+documentação de habilitação, conforme o caso.
+8.3. As providências dos subitens 8.2.1 e 8.2.2 acima poderão ser utilizadas
+se  não  houver  o  comparecimento  de  quaisquer  fornecedores  interessados,
+procedimento deserto.
+8.4. Havendo a necessidade de realização de ato de qualquer natureza pelos
+fornecedores, cujo prazo não conste deste Aviso de Contratação Direta, deverá ser
+atendido o prazo indicado pelo agente competente da Administração na respectiva
+notificação.
+8.5. Caberá ao fornecedor acompanhar as operações, ficando responsável
+pelo ônus decorrente da perda do negócio diante da inobservância de quaisquer
+mensagens emitidas pela Administração ou de sua desconexão.
+8.6. Não havendo expediente ou ocorrendo qualquer fato superveniente que
+impeça a realização do certame na data marcada, a sessão será automaticamente
+transferida para o primeiro dia útil subsequente, no mesmo horário anteriormente
+estabelecido, desde que não haja comunicação em contrário.
+8.7. Os horários estabelecidos na divulgação deste procedimento observarão
+o horário de Brasília-DF, inclusive para contagem de tempo e registro no Sistema e
+na documentação relativa ao procedimento.
+8.8. No julgamento das propostas e da habilitação, a Administração poderá
+sanar erros ou falhas que não alterem a substância das propostas, dos documentos
+e sua validade jurídica, mediante despacho fundamentado, registrado em ata e
+acessível a todos, atribuindo-lhes validade e eficácia para fins de habilitação  e
+classificação.
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+8.9.  As  normas  disciplinadoras  deste  Aviso  de  Contratação  Direta  serão
+sempre interpretadas  em favor da ampliação  da disputa entre os interessados,
+desde  que  não  comprometam  o  interesse  da  Administração,  o  princípio  da
+isonomia, a finalidade e a segurança da contratação. 
+8.10.  Os  fornecedores  assumem  todos  os  custos  de  preparação  e
+apresentação de suas propostas e a Administração não será, em nenhum caso,
+responsável por esses custos, independentemente da condução ou do resultado do
+processo de contratação.
+8.11. Em caso de divergência entre disposições deste Aviso de Contratação
+Direta e de seus anexos ou demais peças que compõem o processo, prevalecerá as
+deste Aviso.
+8.12. Da sessão pública será divulgada Ata no sistema eletrônico.
+8.13. Integram este Aviso de Contratação Direta, para todos os fins e efeitos,
+os seguintes anexos:
+8.13.1. ANEXO I – Termo de referência/Projeto Básico;
+8.13.2. ANEXO II – Minuta de Termo de Contrato.
+   
+         
+Piquet Carneiro/CE, 05 de fevereiro de 2026
+assinado eletronicamente
+Francisco Sarmento Do Vale
+SECRETARIO MUNICIPAL DE SAÚDE
+MATRICULA Nº 856.168.773-87
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+
+
+===== Estudo Técnico Preliminar =====
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+Estudo Técnico Preliminar Estudo Técnico Preliminar
+Processo administrativo Nº 0000620260119000120
+Processo administrativo Nº 0000620260119000120
+Unidade responsável
+Fundo Municipal de Saúde
+Fundo Municipal de Saúde
+Prefeitura Municipal de Piquet Carneiro
+Data
+29/01/2026
+29/01/2026
+Responsável
+Comissão De Planejamento
+Comissão De Planejamento
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+1. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+A Prefeitura Municipal de Piquet Carneiro enfrenta atualmente desa0os signi0cativos
+na gestão do sistema de saúde municipal, devido à insu0ciência de recursos
+tecnológicos para atender a demanda crescente por serviços e0cientes e ágeis. A
+estrutura atual revela-se incompatível com os requisitos técnicos necessários para
+otimizar o prontuário eletrônico do cidadão, re;etindo diretamente na qualidade dos
+serviços de saúde prestados à comunidade. Este cenário já é respaldado por
+indicadores que apontam para a necessidade urgente de modernização e expansão
+da infraestrutura tecnológica, a 0m de assegurar a continuidade e e0ciência dos
+serviços oferecidos.
+A ausência de uma solução integrada de software adequada compromete a
+operacionalização dos serviços de saúde, podendo resultar na interrupção de
+atividades essenciais, não cumprimento de normativas legais e atraso na
+implementação de políticas públicas prioritárias. Sem a contratação proposta, há o
+risco de deterioração da qualidade dos serviços prestados, afetando signi0cativamente
+a população local, que depende de um sistema de saúde e0ciente e acessível. Além
+disso, a falta de infraestrutura tecnológica moderna impede o município de acessar
+recursos 0nanceiros adicionais que dependem do cumprimento de requisitos
+operacionais e tecnológicos regulatórios.
+Com a contratação de empresa especializada para fornecimento de solução de
+software, hospedagem em nuvem, suporte técnico e capacitação, o município objetiva
+a modernização e melhoria contínua do sistema de prontuário eletrônico. Esta ação
+está alinhada com os objetivos estratégicos da Administração de promover a eficiência
+dos serviços públicos, garantir a segurança das informações e otimizar os recursos
+operacionais disponíveis. A implementação da solução tecnológica proposta permitirá
+que o Sistema Municipal de Saúde opere de forma mais segura, escalável e e0ciente,
+respondendo à altura às demandas da população e às exigências legais vigentes.
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 1/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+Em resumo, a contratação é imprescindível para resolver o problema identi0cado e
+atingir os objetivos institucionais da Prefeitura de Piquet Carneiro, conforme os
+princípios da Lei nº 14.133/2021, particularmente no que tange à e0ciência, interesse
+público e economicidade citados no art. 5º. A adoção desta solução tecnológica visa
+garantir a continuidade e a melhoria dos serviços de saúde, promovendo um modelo
+de gestão pública mais transparente e e0caz, em consonância com os arts. 6º e 11, e
+cumprindo as diretrizes do art. 18, § 2º, reforçando a necessidade de planejamento
+adequado e integrado para o sucesso desta empreitada.
+2. ÁREA REQUISITANTE
+2. ÁREA REQUISITANTE
+Área requisitante
+Área requisitante
+Responsável
+Responsável
+Fundo Municipal de Saude
+Tatiane Cavalcante Pinheiro
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+3. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+A contratação solicitada visa atender à necessidade do Município de Piquet Carneiro
+em modernizar e otimizar o sistema de prontuário eletrônico para o Sistema Municipal
+de Saúde. A demanda foi identi0cada pela necessidade de assegurar um serviço mais
+e0ciente e menos oneroso, com melhor capacidade de armazenamento, segurança e
+acesso facilitado aos dados médicos. Essa necessidade se destaca pela crescente
+complexidade e demanda operacional no gerenciamento dos serviços de saúde,
+exigindo soluções ágeis e eficazes em tempo real.
+Os padrões mínimos de qualidade e desempenho para a solução proposta incluem a
+garantia de alta disponibilidade, segurança de dados, ;exibilidade e escalabilidade da
+solução integrada de software em nuvem. A infraestrutura como serviço (IaaS) deverá
+permitir o acesso remoto aos prontuários eletrônicos pelos servidores e prestadores de
+serviços de saúde, garantindo também suporte técnico especializado e treinamento
+contínuo para todas as partes envolvidas, conforme os princípios da e0ciência e
+economicidade previstos no art. 5º da Lei nº 14.133/2021.
+O uso do catálogo eletrônico de padronização foi analisado, mas identi0cado como
+inadequado devido à ausência de itens compatíveis com a especi0cidade técnica e
+operacional da solução integrada pretendida. Ressalta-se também que, conforme o
+art. 20, a solução requisitada não se enquadra como bem de luxo, mas sim como um
+serviço essencial para a saúde pública. Portanto, a especi0cação se manterá aberta
+para não restringir a competição.
+Nenhuma indicação de marcas ou modelos especí0cos se faz necessária, respeitando
+a regra de vedação para evitar qualquer percepção de direcionamento, e garantindo
+que todos os fornecedores potenciais tenham a oportunidade de participar do
+processo. Este procedimento assegura a competitividade, conforme orienta o art. 5º
+em relação ao princípio da competição.
+Com base nas estimativas das quantidades a serem contratadas, as exigências
+técnicas e operacionais incluem garantias de suporte e e0ciência na implementação e
+operação continuada do sistema, prevenindo custos administrativos excessivos.
+Critérios de sustentabilidade, como menor geração de resíduos digitais e a
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 2/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+possibilidade de reciclagem de materiais, serão considerados sempre que compatíveis,
+promovendo desenvolvimento sustentável.
+Os requisitos de0nidos orientam o levantamento de mercado, focando na
+identi0cação de fornecedores capazes de atender aos critérios técnicos mínimos com
+possibilidade de ;exibilização quando justi0cada, garantindo a adequação à
+necessidade. Tais requisitos fundamentam-se no Documento de Formalização de
+Demanda (DFD) e estão plenamente alinhados com a Lei nº 14.133/2021, formando a
+base técnica necessária para o levantamento de mercado para a escolha da solução
+mais vantajosa, conforme o art. 18.
+4. LEVANTAMENTO DE MERCADO
+4. LEVANTAMENTO DE MERCADO
+O levantamento de mercado é essencial no planejamento da contratação, conforme
+disposto no art. 18, §1º, inciso V da Lei nº 14.133/2021. Este levantamento visa prevenir
+práticas antieconômicas e garantir que a solução contratual para a necessidade
+descrita na seção "Descrição da Necessidade da Contratação" esteja alinhada aos
+princípios de legalidade, impessoalidade, moralidade, publicidade, e0ciência e
+interesse público, conforme expressamente delineado nos arts. 5º e 11 da mesma lei.
+Para determinar a natureza do objeto da contratação, identi0cou-se a necessidade de
+um serviço especializado em fornecimento de solução integrada de software, locação,
+instalação e manutenção de hospedagem em nuvem, além de suporte técnico e
+capacitação de servidores e prestadores de serviços no sistema de saúde do município.
+Esta identi0cação foi extraída das seções "Descrição da Necessidade da Contratação" e
+"Descrição dos Requisitos da Contratação", onde termos indicativos como "prestação
+de serviços de" foram fundamentais para caracterizar o objeto como um serviço.
+A pesquisa de mercado incluiu consultas a três fornecedores de serviços de
+computação em nuvem. Os resultados indicaram faixas de preços variando entre R$
+60.000 e R$ 70.000, com prazos de implementação em média de 60 dias. Analisou-se
+contratações similares por prefeituras de municípios de porte semelhante, com
+valores em torno de R$ 65.000. Fontes públicas como o Painel de Preços e o
+Comprasnet indicaram a média de mercado para serviços análogos, con0rmando a
+faixa estimada. Inovações identi0cadas incluem o uso de soluções de Inteligência
+Arti0cial para otimização de prontuários eletrônicos e tecnologias de segurança
+avançada para proteção de dados sensíveis.
+As alternativas identi0cadas variam entre a contratação direta de uma empresa
+especializada, adesão a Atas de Registro de Preços existentes e desenvolvimento
+interno das soluções. A análise comparativa considerou critérios técnicos e
+econômicos, com destaque para a e0ciência operacional e custo total de propriedade.
+A locação de serviços em nuvem mostrou-se vantajosa em ;exibilidade e
+escalabilidade, importantes para a dinâmica do sistema de saúde municipal.
+A alternativa mais vantajosa é a contratação direta de empresa especializada em
+serviços de nuvem, considerando a necessidade de infraestrutura robusta e segura
+para os dados de saúde. Esta opção foi justi0cada por sua e0ciência, economicidade e
+viabilidade operacional, conforme os Resultados Pretendidos. A solução proporcionará
+disponibilidade contínua, segurança de dados e suporte tecnológico avançado,
+alinhando-se às metas de modernização e otimização da gestão da saúde pública
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 3/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+municipal.
+Recomenda-se, portanto, a abordagem de contratação direta de uma empresa
+especializada em Cloud Computing para atender à necessidade atual. Esta
+recomendação é baseada no levantamento de mercado e garante competitividade e
+transparência, nos termos dos arts. 5º e 11 da Lei nº 14.133/2021, sem antecipar a
+modalidade de licitação, mas assegurando a melhor adequação às demandas e
+objetivos da administração pública.
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+A solução proposta consiste na contratação de uma empresa especializada para
+fornecer uma solução integrada de software, locação, instalação e manutenção de
+hospedagem em nuvem, juntamente com suporte técnico e capacitação de
+servidores e prestadores de serviços, especi0camente para aprimorar o Sistema
+Municipal de Saúde do município de Piquet Carneiro - CE. Essa solução busca
+responder à necessidade de modernização e otimização do sistema de prontuário
+eletrônico do cidadão, facilitando o acesso a informações em tempo real e apoiando a
+gestão e0ciente dos serviços de saúde. Ao adotar serviços de computação em nuvem,
+o município visa garantir uma infraestrutura de TI robusta e escalável, implementando
+a Infraestrutura como Serviço (IaaS) para assegurar que o sistema de prontuário
+eletrônico seja acessível de qualquer localidade, com um foco em segurança e
+eficiência no armazenamento e compartilhamento de dados médicos.
+A contratação abrangerá diversos elementos principais como a licença de software
+para gestão da saúde, solução de software para regulação municipal, hospedagem em
+nuvem, con0guração de servidores, além de treinamento contínuo para os envolvidos,
+garantindo que essas partes se integrem de forma coesa para otimizar o atendimento
+e a administração da saúde no município. A solução também prevê a implementação
+de rotinas de segurança, backup de dados e suporte técnico, fatores estes que juntos
+fortalecerão a infraestrutura de saúde do município, assegurando resultados de maior
+segurança, rapidez e e0ciência. O levantamento de mercado con0rma a viabilidade
+técnica e econômica da solução proposta, permitindo ao município acessar tecnologia
+de ponta com um equilíbrio sustentável em termos de custo-benefício.
+Conclui-se que a solução atende plenamente às necessidades identi0cadas,
+assegurando ao mesmo tempo a observância dos princípios de e0ciência, interesse
+público e economicidade conforme preconizados pela Lei nº 14.133/2021, garantindo
+que os resultados esperados sejam alcançados. A integração dos elementos elencados
+promoveu um modelo robusto e escalável que alinha-se idealmente ao escopo
+estabelecido e demonstrou ser a alternativa mais tecnicamente e economicamente
+adequada, conforme evidenciado pelo levantamento de mercado realizado. A
+contratação cumpre e0cazmente a demanda administrativa e promove o uso
+otimizado dos recursos disponíveis.
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 4/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+1
+LICENÇA DE SOFTWARE DE GESTÃO PARA O HOSPITAL LUIZ
+ROBERTO PESSOA AIRES
+12,000
+Mês
+2
+SOLUÇÃO DE SOFTWARE PARA REGULAÇÃO MUNICIPAL
+12,000
+Mês
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+ITEM
+ITEM
+DESCRIÇÃO
+DESCRIÇÃO
+QTD.
+QTD.
+UND.
+UND.
+V. UNIT (R$)
+V. UNIT (R$)
+V. TOTAL (R$)
+V. TOTAL (R$)
+1
+LICENÇA DE SOFTWARE DE GESTÃO PARA
+O HOSPITAL LUIZ ROBERTO PESSOA
+AIRES
+12,000
+Mês
+3.233,33
+38.799,96
+2
+SOLUÇÃO DE SOFTWARE PARA
+REGULAÇÃO MUNICIPAL
+12,000
+Mês
+2.116,67
+25.400,04
+Deste modo, como tendo como parâmetro as pesquisas de preços realizadas, temse
+que o valor médio estimado, conforme dados demonstrados acima, totalizam a monta
+de 
+R$ 64.200,00 (sessenta e quatro mil, duzentos reais)
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA SOLUÇÃO
+A análise inicial do parcelamento do objeto, em conformidade com o art. 40, V, b
+da Lei nº 14.133/2021, visa ampliar a competitividade, conforme disposto no art. 11. Este
+parcelamento deve ser promovido quando viável e vantajoso para a Administração,
+sendo essa análise obrigatória no ETP, conforme art. 18, §2º. Na presente contratação, a
+divisão por itens, lotes ou etapas é tecnicamente possível, considerando a
+funcionalidade integrada do software e as operações do sistema de saúde municipal,
+alinhando-se com os critérios de eficiência e economicidade previstos no art. 5º.
+Avaliando a possibilidade de parcelamento, o objeto da contratação sugere
+divisão por itens ou lotes, conforme indicação prévia de execução por item no
+processo administrativo. O mercado dispõe de fornecedores especializados em
+diferentes partes do projeto, o que poderia possibilitar maior competitividade, de
+acordo com o art. 11, e habilitação proporcional baseada nos módulos de software e
+serviços individuais. A fragmentação pode facilitar o aproveitamento do mercado local
+e proporcionar ganhos logísticos, conforme dados da pesquisa de mercado e revisões
+técnicas.
+Entretanto, uma execução integral se apresenta como uma alternativa mais
+vantajosa, conforme descrito no art. 40, §3º. Esta solução absorve economia de escala e
+assegura uma gestão contratual e0ciente, ao mesmo tempo em que preserva a
+funcionalidade de um sistema único e integrado, atendendo a possíveis requisitos de
+padronização e exclusividade de fornecedor. A consolidação reduz riscos à integridade
+técnica e à responsabilidade, aspecto relevante em serviços de saúde, priorizando,
+assim, a execução integral, conforme avaliação comparativa e em alinhamento ao art.
+5º.
+Em termos de gestão e fiscalização, a execução consolidada oferece simplificação
+das atividades de gestão e preserva a responsabilidade técnica concentrada. Embora o
+parcelamento pudesse otimizar o acompanhamento das entregas descentralizadas,
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 5/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+resultaria na ampliação da complexidade administrativa, requerendo capacidade
+institucional robusta para gerenciamento de múltiplos contratos, além de considerar
+os princípios de eficiência listados no art. 5º.
+Diante das análises realizadas, recomenda-se a execução integral como a
+alternativa mais vantajosa à Administração. Esta abordagem é consistente com os
+resultados pretendidos, almejando maior economicidade e e0ciência, conforme
+descrito nos arts. 5º e 11, e alinhada aos critérios técnicos do art. 40. A recomendação é
+coerente com a ausência de um Plano de Contratação Anual especí0co para este
+processo administrativo.
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+9. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+O alinhamento da contratação com o Plano de Contratações Anual (PCA) e outros
+instrumentos de planejamento, como planejamento estratégico e plano de
+desenvolvimento institucional, é indispensável para antecipar demandas e otimizar
+orçamentos. Tal prática assegura coerência, e0ciência e economicidade conforme os
+artigos 5º e 11 da Lei nº 14.133/2021, com base na necessidade identi0cada na 'Descrição
+da Necessidade da Contratação'.
+Não há identificação de previsão desta contratação no PCA, o que reflete a ausência de
+um planejamento anual registrado para o processo administrativo em questão. Esta
+ausência pode ser justi0cada por demandas imprevistas e emergenciais que exigem
+celeridade na execução das atividades ou por dispensa legal, conforme estabelecido
+no artigo 75 da referida legislação. Para contornar essa limitação, sugere-se a
+implementação de ações corretivas, como a inclusão na próxima revisão do PCA ou a
+adoção de medidas de gestão de riscos para mitigar possíveis impactos no
+planejamento.
+O alinhamento pleno será buscado por meio de medidas corretivas, rea0rmando-se a
+contribuição desta contratação para a obtenção de resultados vantajosos e
+competitividade, conforme artigo 11, e garantindo transparência no planejamento,
+além de adequação aos 'Resultados Pretendidos'. Desta maneira, reforça-se o
+compromisso com a eficiência e economicidade da gestão pública.
+10. RESULTADOS PRETENDIDOS
+10. RESULTADOS PRETENDIDOS
+Os benefícios diretos esperados da contratação incluem a modernização e otimização
+dos serviços tecnológicos no sistema de saúde municipal de Piquet Carneiro, Ceará,
+re;etindo as necessidades identi0cadas na 'Descrição da Necessidade da Contratação'.
+Espera-se uma signi0cativa economicidade e melhor aproveitamento dos recursos
+humanos, materiais e 0nanceiros, conforme estabelecido nos arts. 5º e 18, §1º, inciso IX
+da Lei nº 14.133/2021. A implementação de uma solução integrada de software, com
+hospedagem em nuvem, visa reduzir custos operacionais ao eliminar a necessidade
+de manter uma infraestrutura física local, proporcionando assim uma economia
+0nanceira considerável. A resolução de problemas relacionados ao acesso de
+informação em tempo real também aumentará a e0ciência administrativa,
+diminuindo o retrabalho e otimizando processos críticos no atendimento à saúde
+pública.
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 6/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+Os pro0ssionais do munícipio, ao serem capacitados para utilizar e0cazmente a
+tecnologia contratada, verão aprimorado o uso dos recursos humanos, racionalizando
+tarefas por meio de um treinamento direcionado e contínuo. Isso permitirá minimizar
+o desgaste e aumentar a capacidade de resposta do sistema de saúde local. Além
+disso, em termos de recursos materiais, prevê-se uma diminuição signi0cativa de
+desperdício, assim como a máxima utilização das soluções tecnológicas integradas,
+garantindo que não haja subutilização dos sistemas implementados.
+Baseando-se na pesquisa de mercado e nos princípios da competitividade (art. 11), a
+contração permitirá a adoção de práticas inovadoras em saúde, bem como a
+efetividade na regulação de marcação de consultas e exames, reduzindo custos
+unitários e gerando ganhos de escala. Será implementado um Instrumento de
+Medição de Resultados (IMR) para monitorar e quanti0car indicadores, como a
+porcentagem de redução de custos operacionais e horas de trabalho economizadas.
+Isso assegurará a aferição dos ganhos estimados e fundamentará o relatório 0nal da
+contratação.
+Assim, os resultados pretendidos servirão para justi0car o dispêndio público,
+promovendo maior e0ciência no uso dos recursos, alinhando-se aos objetivos
+institucionais da saúde pública local e atendendo aos 'Resultados Pretendidos'
+delineados na norma. Caso a natureza exploratória da demanda impeça a
+determinação de estimativas precisas, serão oferecidas justi0cativas técnicas
+fundamentadas, mantendo a integridade e o alinhamento com o planejamento
+estratégico da administração municipal sob a égide do art. 11.
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+11. PROVIDÊNCIAS A SEREM ADOTADAS
+As providências internas antes da celebração do contrato, conforme art. 18, §1º, inciso X,
+serão essenciais ao ciclo de planejamento e governança da contratação, assegurando
+sua execução e0ciente e a consecução dos objetivos de 'Resultados Pretendidos',
+mitigando riscos e promovendo o interesse público, com base em 'Descrição da
+Necessidade da Contratação'. Essas medidas integrarão o planejamento e articularão
+com a de0nição da solução e o modelo de execução contratual. Os ajustes físicos,
+tecnológicos ou organizacionais necessários ao ambiente onde o objeto será
+executado, tais como a instalação de infraestrutura e a adequação de espaço físico,
+serão descritos, justi0cando sua relevância para viabilizar os benefícios esperados.
+Essas providências serão organizadas em um cronograma detalhado, especi0cando
+ações, responsáveis e prazos, a ser anexado ao ETP, seguindo a ABNT (NBR 14724:2011),
+destacando que a ausência desses ajustes poderá comprometer a execução, como
+riscos à segurança operacional ou instalação de equipamentos. A capacitação dos
+agentes públicos para gestão e 0scalização do contrato será abordada, justi0cando
+tecnicamente como o treinamento assegurará os resultados previstos, segmentada
+por per0s como gestor, 0scais e técnicos, conforme a complexidade da execução,
+subentendendo a metodologia e, se aplicável, utilizando listas ou cronogramas
+conforme ABNT (NBR 14724:2011). Essas providências integrarão o Mapa de Riscos
+como estratégias preventivas de mitigação, articulando-se com a unidade de gestão
+de riscos ou controle interno, quando houver, para evitar comprometer prazos,
+qualidade ou conformidade legal, garantindo os benefícios projetados. As ações
+preparatórias serão indispensáveis para viabilizar a contratação e assegurar os
+resultados esperados, otimizando recursos públicos e promovendo governança
+e0ciente, alinhadas a 'Resultados Pretendidos', sendo que, se não houver providências
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 7/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+especí0cas, a ausência será fundamentada tecnicamente no texto, considerando a
+simplicidade do objeto e a dispensa de ajustes prévios.
+12. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+12. JUSTIFICATIVA PARA ADOÇÃO DO REGISTRO DE PREÇOS
+A escolha entre o Sistema de Registro de Preços (SRP) e a contratação tradicional
+requer análise detalhada conforme parâmetros técnicos, econômicos, operacionais e
+jurídicos descritos na Lei nº 14.133/2021. A necessidade desta contratação visa a
+implementação de uma solução tecnológica integrada, incluindo o fornecimento de
+infraestrutura em nuvem, suporte técnico e capacitação, para o Sistema Municipal de
+Saúde de Piquet Carneiro, Ceará. Considerando a natureza do objeto, que envolve
+serviços contínuos e a oferta de uma solução completa em tecnologia da informação,
+o SRP apresenta-se como uma opção vantajosa sob o ponto de vista da
+economicidade e e0ciência. O SRP possibilita economia de escala, padronização e
+gestão centralizada, elementos que são consistentes com a necessidade contínua de
+atualizações e suporte técnico descritos na 'Solução como um Todo'.
+No entanto, é evidente a necessidade de uma infraestrutura tecnológica que seja ao
+mesmo tempo robusta e ;exível, permitindo adaptação em face de inovações
+tecnológicas e a integração de novos elementos à solução de saúde. A possibilidade de
+atendimento a quantidades incertas ou variáveis e a complexidade do objeto indicam
+um alinhamento mais apropriado com o SRP, que deveria estruturar as contratações
+futuras conforme o previsto no art. 18, §1º, inciso V. A implementação por meio de
+registro de preços também facilita a coordenação com eventuais ajustes regulatórios
+ou de padronização, conforme as necessidades periódicas do município.
+Ademais, a contratação tradicional oferece segurança jurídica imediata para atender
+demandas pontuais e bem de0nidas, sendo mais indicada quando as necessidades
+são especí0cas e isoladas, conforme dispositivo no art. 75 da Lei nº 14.133/2021.
+Contudo, ao considerar o interesse público e os resultados pretendidos, a continuidade
+e a escala da demanda pelo Sistema Municipal de Saúde favorecem o SRP. Embora
+não exista um Plano de Contratação Anual para este processo especí0co, a utilização
+do SRP pode servir de base para futuras contratações, integrando planejamento
+estratégico e e0ciência na aplicação dos recursos, conforme orientações no art. 5º. A
+solução integrada proposta não apresenta indicações de fragmentação que
+justi0quem a contratação direta. Portanto, a adoção do SRP é a modalidade mais
+adequada
+adequada
+ para otimizar recursos, assegurar e0ciência, agilidade e competitividade,
+em conformidade com os princípios e diretrizes estabelecidos pela Lei nº 14.133/2021,
+atendendo eficazmente ao interesse público.
+13. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE
+13. DA VEDAÇÃO DA PARTICIPAÇÃO DE EMPRESAS NA FORMA DE
+CONSÓRCIO
+CONSÓRCIO
+A análise da participação de consórcios na presente contratação parte da necessidade
+de compreender sua viabilidade e vantajosidade, em consonância com os critérios
+técnicos, operacionais, administrativos e jurídicos previstos nos arts. 5º e 18, §1º, inciso I
+da Lei nº 14.133/2021. Para a contratação de serviços especializados em fornecimento
+de solução integrada de software, locação, instalação e manutenção de hospedagem
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 8/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+em nuvem, suporte técnico e capacitação de servidores para o sistema municipal de
+saúde em Piquet Carneiro, a possibilidade de participação em consórcios deve ser
+considerada em função da complexidade e da amplitude do objeto.
+Embora a participação de consórcios seja uma prática admitida como regra, segundo
+o art. 15 da Lei nº 14.133/2021, a natureza especializada deste objeto, combinado ao
+fornecimento contínuo dos serviços, pode tornar a participação consorciada
+incompatível
+incompatível
+ com as necessidades especí0cas da Administração. A exigência de
+integração entre os diversos serviços prestados, desde a hospedagem em nuvem até o
+suporte técnico e a capacitação do pessoal, sugere que uma única empresa poderá
+assegurar maior e0ciência e simplicidade na gestão do contrato. A possibilidade de
+elevação na complexidade de gestão e 0scalização do contrato, que a formação de
+consórcios poderia implicar, contrapõe-se ao princípio da economicidade e e0ciência
+previstos pelos dispositivos legais citados.
+Adicionalmente, a análise do Levantamento de Mercado e Demonstração da
+Vantajosidade evidencia que a escolha por um fornecedor único poderá proporcionar
+maior segurança jurídica, facilitando o gerenciamento contratual e minimizando riscos
+que a formação de consórcios poderia introduzir. A responsabilidade solidária e demais
+obrigações impostas aos consórcios, como a necessidade de compromisso de
+constituição e de0nição de liderança, se comparadas à simplicidade de um fornecedor
+único, indicam que a vedação da participação de consórcios pode ser mais 
+adequada
+adequada
+para garantir a e0ciência e o cumprimento das exigências administrativas,
+principalmente considerando os Resultados Pretendidos da contratação.
+Dessa forma, fundados nos princípios estabelecidos nos arts. 5º, 15 e 18, §1º, inciso I da
+Lei nº 14.133/2021, conclui-se que a vedação à participação de consórcios na presente
+contratação revela-se uma opção 
+adequada
+adequada
+, visando atender aos critérios de
+economicidade, e0ciência, isonomia entre licitantes e segurança jurídica. Essa decisão
+está alinhada ao planejamento e aos resultados esperados, consolidando o interesse
+público como objetivo primordial.
+14. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+14. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+A análise das contratações correlatas e/ou interdependentes é essencial para garantir
+que a presente contratação para a solução integrada em nuvem para o Sistema
+Municipal de Saúde do Município de Piquet Carneiro/CE seja planejada de maneira
+e0ciente e economicamente vantajosa. Esta avaliação busca identi0car outras
+contratações da Administração que possuam objetos semelhantes ou
+complementares à solução pretendida, ou que potencialmente dependam dela ou
+in;uenciem-na. Com isso, visa-se evitar desperdícios, sobreposição de esforços ou
+falhas na execução, promovendo maior e0ciência e harmonização nos processos
+administrativos, em conformidade com os princípios estabelecidos nos artigos 5º e 18
+da Lei nº 14.133/2021.
+Durante a presente análise, não foram identi0cadas contratações passadas, atuais ou
+projetadas que se relacionem direta ou indiretamente com a solução tecnológica
+proposta em termos de requisitos técnicos, quantidade, logística ou operação. Não há,
+neste momento, contratos semelhantes que possam ser agregados para obter
+economia de escala ou oportunidade de padronização. Além disso, não foi identi0cada
+a necessidade de substituir ou ajustar contratos existentes, pois não há registros de
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 9/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+contratações correlatas em andamento nesse sentido. A solução estudada é
+independente e não depende de infraestrutura prévia ou serviços adicionais, como
+energia elétrica ou cabeamento, além dos já considerados nas providências de
+contratação do serviço em nuvem.
+Em conclusão, a análise revelou que a contratação da solução integrada não está
+vinculada a outras contratações correlatas ou interdependentes no município. Não são
+requeridas alterações nos quantitativos, requisitos técnicos ou na forma de contratar
+com base nas informações levantadas. Sendo assim, esta contratação se con0gura
+como uma necessidade independente e autônoma, alinhada com a boa prática de
+planejamento público, conforme previsto no §2º do art. 18 da Lei nº 14.133/2021. Não há
+necessidade de ajustes ou recomendações adicionais para a seção 'Providências a
+Serem Adotadas', garantindo que o processo avance sem necessidade de alterações
+estruturais.
+15. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+15. POSSÍVEIS IMPACTOS AMBIENTAIS E RESPECTIVAS MEDIDAS
+MITIGADORAS
+MITIGADORAS
+A contratação para a prestação de serviços especializados em fornecimento de solução
+integrada de software, hospedagem em nuvem, suporte técnico e capacitação para o
+Sistema Municipal de Saúde de Piquet Carneiro/CE pode gerar impactos ambientais
+durante seu ciclo de vida, como consumo de energia elétrica e geração de resíduos
+eletrônicos. Baseando-se na 'Descrição da Necessidade da Contratação', é essencial
+antecipar a implementação de soluções que minimizem esses impactos, assegurando
+a sustentabilidade conforme o art. 5º da Lei nº 14.133/2021. O consumo energético dos
+data centers será avaliado, visando o uso de fontes renováveis e a certi0cação
+energética, como o selo Procel A, para otimizar o desempenho ambiental. A análise do
+ciclo de vida, conforme levantamento de mercado, proporcionará insights sobre a
+emissão de gases e o uso de recursos, promovendo um planejamento sustentável em
+linha com o art. 12. Propostas sustentáveis, como a logística reversa de equipamentos e
+a preferência por insumos biodegradáveis, serão cuidadosamente consideradas,
+equilibrando economia e proteção ambiental. Tais medidas serão incorporadas ao
+termo de referência, conforme o art. 6º, inciso XXIII, garantindo competitividade e a
+proposta mais vantajosa, conforme art. 11, sem criar barreiras indevidas. A
+implementação administrativa dessas medidas, ou o planejamento de licenciamento
+ambiental, será fundamental para otimizar recursos e reduzir impactos, promovendo a
+sustentabilidade e a e0ciência, conforme art. 5º. Realçadas como 
+essenciais
+essenciais
+, essas
+ações assegurarão o cumprimento dos 'Resultados Pretendidos', ou sua ausência será
+tecnicamente fundamentada, caso os impactos sejam insigni0cantes, fortalecendo o
+compromisso com práticas eficientes e sustentáveis.
+16. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+16. POSICIONAMENTO CONCLUSIVO SOBRE A VIABILIDADE E
+RAZOABILIDADE DA CONTRATAÇÃO
+RAZOABILIDADE DA CONTRATAÇÃO
+A contratação proposta para a prestação de serviços especializados em fornecimento
+de solução integrada de software, hospedagem em nuvem, suporte técnico e
+capacitação de servidores para o Sistema Municipal de Saúde do Município de Piquet
+Carneiro - CE é declarada viável e vantajosa. Esta conclusão está fundamentada em
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 10/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+Praça Mariano Aires, s/n – Centro- Piquet Carneiro Ceará – CEP 63.605-000 – (88) 3516 1800
+CNPJ: 07.738.057/0001-31 – CGF: 06.920.167-6 – www.piquetcarneiro.ce.gov.br
+ 
+análises técnicas, econômicas e operacionais realizadas ao longo do Estudo Técnico
+Preliminar (ETP), atendendo aos princípios de e0ciência, economicidade e interesse
+público previstos no art. 5º da Lei nº 14.133/2021.
+O estudo de mercado destacou as soluções tecnológicas disponíveis que atendem às
+necessidades da administração, com base em práticas consolidadas e emergentes no
+setor de saúde pública. A proposta de contratação contempla uma solução integrada
+que otimiza a infraestrutura de TI, promove e0ciência operacional e garante a
+continuidade dos serviços de saúde, essenciais na gestão municipal. As quantidades
+estimadas e o valor da contratação foram de0nidos com precisão, embasados em
+dados atualizados e compatíveis com o mercado, assegurando o alinhamento com os
+objetivos do processo licitatório conforme art. 11 da Lei.
+Os aspectos jurídicos analisados reiteraram a conformidade da contratação com os
+dispositivos legais, como a obrigatoriedade de planejamento para o termo de
+referência, em consonância com os arts. 6º, inciso XXIII, e 18, §1º, inciso XIII. Considerou-
+se também a capacidade de adaptação e escalabilidade oferecida pela solução de
+nuvem, essencial para atender às demandas ;utuantes e otimizar recursos, alinhando-
+se ao planejamento estratégico municipal conforme o art. 40.
+Por 0m, a decisão de prosseguir com a contratação é apoiada pela perspectiva de
+inovação e melhoria nos serviços de saúde, cumprindo os resultados pretendidos. Não
+obstante, caso haja limitações ou dados insu0cientes, recomenda-se a implementação
+de ações corretivas para reforçar a pesquisa de mercado. Esta proposta de
+contratação, portanto, deverá ser incorporada ao processo formal para validação pela
+autoridade competente.
+Piquet Carneiro / CE, 29 de janeiro de 2026
+Piquet Carneiro / CE, 29 de janeiro de 2026
+EQUIPE DE PLANEJAMENTO
+EQUIPE DE PLANEJAMENTO
+assinado eletronicamente
+assinado eletronicamente
+ANTONIA SAMARA VITURIANO DE SOUSA
+ANTONIA SAMARA VITURIANO DE SOUSA
+PRESIDENTE
+PRESIDENTE
+assinado eletronicamente
+assinado eletronicamente
+ANDERSON FERREIRA FRANCO FERNANDES
+ANDERSON FERREIRA FRANCO FERNANDES
+MEMBRO
+MEMBRO
+assinado eletronicamente
+assinado eletronicamente
+FRANCISCO STENYSLAU ALVES DA SILVA
+FRANCISCO STENYSLAU ALVES DA SILVA
+MEMBRO
+MEMBRO
+Assinado via IntGest Sign – ID: 426-515-8895 - Pág. 11/11 - Verificação: https://assinatura.intgest.com.br/4265158895/auth/
+
+
+===== Projeto básico =====
+ANEXO I - TERMO DE REFERÊNCIA 
+AVISO DE DISPENSA ELETRÔNICA DE LICITAÇÃO Nº 2026.02.05.02  
+PROCESSO ADMINISTRATIVO Nº 00006.20260119/0001-20 
+ 
+1 OBJETO: CONTRATAÇÃO DE SERVIÇOS ESPECIALIZADOS DE FORNECIMENTO 
+MENSAL DE SOLUÇÃO INTEGRADA DE SOFTWARE, LOCAÇÃO, INSTALAÇÃO E 
+MANUTENÇÃO DE HOSPEDAGEM EM NUVEM, SUPORTE TÉCNICO E 
+CAPACITAÇÃO DE SERVIDORES E PRESTADORES DE SERVIÇOS PARA O SISTEMA 
+MUNICIPAL DA SAÚDE DO MUNICÍPIO DE PIQUET CARNEIRO - CE. 
+ 
+2 JUSTIFICATIVA DA NECESSIDADE DE CONTRATAÇÃO 
+ 
+Faz-se necessário a manutenção dos serviços dentro de padrões de qualidade e eficácia 
+mínimos e capazes de satisfazer as diversas demandas da população, observando, sempre, o 
+interesse público e o atendimento à legislação vigente, mas procurando a otimização da aplicação 
+dos recursos públicos, reduzindo o gasto público, fazendo assim com que a gestão dos serviços de 
+saúde nos municípios brasileiros tenha se tornado cada vez mais complexa e necessária, exigindo 
+dos gestores municipais mais conhecimento e acesso às informações em tempo hábil para tomada 
+de decisões e implementação de ajustes necessários. Além dos problemas asso ciados à gestão 
+própria de sua rede de saúde, os Munícipios também têm a obrigação de atender um conjunto de 
+normativos legais no âmbito federal e estadual, incluindo uso de ferramentas tecnológicas para o 
+fornecimento de dados sobre os serviços prestados com o fim de obter acesso aos recursos 
+financeiros disponibilizados. 
+ Destaca-se ainda que a gestão deve estar atenta ao surgimento de novas tecnologias e 
+utilizá-las para que a vida do cidadão seja facilitada, além de otimizar os atendimentos e sobretudo, 
+em políticas públicas essenciais como na garantia constitucional de assistência à saúde. Com o 
+apoio da tecnologia da informação há maneiras de otimizar estes atendimentos e até mesmo 
+minimizar, custos e consequentemente prestar um serviço com maior agili dade ao cidadão. É 
+necessário que o poder público esteja atento para que as políticas públicas possam ser executadas 
+com maior eficiência e eficácia.   
+ Vale ressaltar que a gestão dos serviços de saúde nos municípios brasileiros tem se tornado cada 
+vez mais complexa e necessária, exigindo dos gestores municipais mais conhecimento e acesso às 
+informações em tempo hábil para tomada de decisões e implementação de ajustes necessários. 
+Além dos problemas associados à gestão própria de sua rede de saúde, os Munícipios também têm 
+a obrigação de atender um conjunto de normativos legais no âmbito federal e estadual, incluindo 
+uso de ferramentas tecnológicas para o fornecimento de dados sobre os serviços prestado com o 
+fim de obter acesso aos recursos financeiros disponibilizados. 
+ Com o objetivo de modernizar e otimizar o sistema de prontuário eletrônico do cidadão no 
+município, propõe-se a contratação de uma empresa especializada em serviços de computação em 
+nuvem (Cloud Computing). Esse serviço contemplaria o forne cimento de ambiente virtual, 
+conhecido como Infraestrutura como Serviço (IaaS), permitindo que o sistema de prontuário 
+eletrônico possa ser acessado de qualquer lugar e em qualquer momento, a partir de uma conexão 
+com a internet. A contratação dessa empresa de Cloud Computing permite ao município ter acesso 
+a uma infraestrutura de TI mais robusta e escalável, com recursos tecnológicos modernos, além de 
+contar com a expertise de uma equipe especializada em serviços de nuvem. Dessa forma, o serviço 
+de prontuá rio eletrônico seria aprimorado, com mais segurança, rapidez e eficiência no 
+
+armazenamento e compartilhamento de informações médicas. Além disso, a solução de Cloud 
+Computing oferece outras vantagens, como a possibilidade de expansão ou redução do ambiente  
+virtual de acordo com as necessidades do município, permitindo que seja escalável, flexível e 
+econômica. Isso resultaria em um melhor gerenciamento dos custos, sem a necessidade de investir 
+em infraestrutura física e servidores. Em resumo, a contratação de uma empresa especializada em 
+serviços de Cloud Computing, contemplando o fornecimento de ambiente virtual (Infraestrutura 
+como Serviço – IaaS), é uma solução tecnológica moderna e eficiente para o município, permitindo 
+que o sistema de prontuário eletrôn ico possa ser aprimorado, mais seguro e com melhor custo -
+benefício. 
+ Para garantir a disponibilidade, o compartilhamento de prontuários, laudos, diagnósticos e 
+exames de forma segura e rápida dos atendimentos realizados rede de saúde municipal, 
+concluímos, que a implantação e manutenção de uma solução tecnológica, integrada e mantida 
+por um único fornecedor e composta por software de prontuário eletrônico integrado, tendo em 
+vista tratar-se de ser um serviço e não condiciona -lo a sua subdivisão em lotes, ne ste caso, se 
+demonstra técnica e economicamente viável e não tem a finalidade de reduzir o caráter 
+competitivo da licitação, visa, tão somente, assegurar a gerência segura da contratação, e 
+principalmente, assegurar, não só a mais ampla competição necessária em um processo licitatório, 
+mas também, atingir a sua finalidade e efetividade, que é a de atender a contento as necessidades 
+da Administração Pública, pois a atividade a ser desenvolvida poderia não lograr êxito tendo o seu 
+objeto fracionado, tudo isso associado ao treinamento continuado de todo o pessoal atuante nos 
+serviços de Saúde do município, é condição essencial para a obtenção dos resultados desejados e 
+maximizar a obtenção dos recursos financeiros com a maior eficiência possível, pois evitará a  
+suspensão, mesmo que parcial, dos serviços de saúde do município.  
+  
+3 DETALHAMENTO DOS SERVIÇOS: 
+ 
+3.1 Descrição e quantidade dos serviços; 
+ITEM DESCRIÇÃO ESPECIFICAÇÃO UND. QTD. 
+01 
+LICENÇA DE 
+SOFTWARE DE 
+GESTÃO PARA O 
+HOSPITAL LUIZ 
+ROBERTO PESSOA 
+AIRES  
+Fornecimento licença de software de 
+gestão em saúde para a unidade, 
+abrangendo o fornecimento continuado 
+da solução com disponibilização da 
+plataforma online, manutenção, 
+treinamento e suporte conforme 
+especificações do termo de referência. 
+12 MESES 
+02 
+SOLUÇÃO DE 
+SOFTWARE PARA 
+REGULAÇÃO 
+MUNICIPAL  
+Fornecimento de licença de software de 
+gestão de regulação para marcação de 
+consultas, exames e procedimentos, 
+abrangendo as necessidades de 
+informatização da Central de Regulação, 
+incluindo a implementação de rotinas de 
+segurança de acesso e backup de dados, 
+fornecimento de nuvem, configuração e 
+fornecimento de servidor, treinamento e 
+suporte, conforme especificações do 
+termo de referência. 
+12 MESES 
+ 
+ 
+
+ 
+4 DETALHAMENTO DOS SERVIÇOS QUE DEVERAM SER CONTEMPLADOS 
+ 
+4.1 Os serviços deverão ser prestados pela contratada conforme as especificações,
