@@ -14,6 +14,7 @@ Não usa o banco: grava `analises/sistemas_<ano>.csv`, `.xlsx` e um resumo em `.
 """
 import argparse
 import csv
+import json
 import os
 import re
 import statistics
@@ -100,7 +101,7 @@ def _vencedores(c):
     return c, descr, venc
 
 
-def rodar(ini, fim, mods, saida):
+def rodar(ini, fim, mods, saida, parcial=None):
     t0 = time.time()
     print(f"Listando contratações do CE publicadas de {ini} a {fim}", flush=True)
     todas, pulos = listar(ini, fim, mods)
@@ -137,18 +138,56 @@ def rodar(ini, fim, mods, saida):
             })
             if n % 50 == 0:
                 print(f"  {n}/{len(sist)}", flush=True)
-    linhas.sort(key=lambda r: (r["publicacao"], r["id_pncp"]))
-    os.makedirs(saida, exist_ok=True)
-    base = os.path.join(saida, f"sistemas_{ini.year}")
+    if parcial:  # um pedaço do ano (um job do GitHub Actions); o job final junta tudo com --juntar
+        os.makedirs(saida, exist_ok=True)
+        _csv(os.path.join(saida, f"parcial_{parcial}.csv"), linhas)
+        with open(os.path.join(saida, f"parcial_{parcial}.json"), "w") as f:
+            json.dump({"por_mod": {str(k): v for k, v in por_mod.items()}, "pulos": pulos, "seg": time.time() - t0}, f)
+        print(f"parcial {parcial}: {len(todas)} contratações, {len(linhas)} de sistemas", flush=True)
+        return
+    _escrever(saida, ini, fim, len(todas), por_mod, linhas, pulos, time.time() - t0)
+
+
+def _csv(caminho, linhas):
     cols = list(linhas[0].keys()) if linhas else ["id_pncp"]
-    with open(base + ".csv", "w", newline="", encoding="utf-8-sig") as f:
+    with open(caminho, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, cols, delimiter=";")
         w.writeheader()
         w.writerows(linhas)
+    return cols
+
+
+def _escrever(saida, ini, fim, n_todas, por_mod, linhas, pulos, seg):
+    linhas.sort(key=lambda r: (r["publicacao"], r["id_pncp"]))
+    os.makedirs(saida, exist_ok=True)
+    base = os.path.join(saida, f"sistemas_{ini.year}")
+    cols = _csv(base + ".csv", linhas)
     _xlsx(base + ".xlsx", cols, linhas)
     with open(base + ".md", "w", encoding="utf-8") as f:
-        f.write(_resumo(ini, fim, todas, por_mod, linhas, pulos, time.time() - t0))
+        f.write(_resumo(ini, fim, n_todas, por_mod, linhas, pulos, seg))
     print(open(base + ".md", encoding="utf-8").read())
+
+
+def juntar(pasta, saida, ini, fim):
+    """Junta os pedaços (parcial_*.csv/json) num resultado só."""
+    linhas, vistos, por_mod, pulos, seg, n = [], set(), Counter(), 0, 0.0, 0
+    for nome in sorted(os.listdir(pasta)):
+        caminho = os.path.join(pasta, nome)
+        if nome.endswith(".json"):
+            j = json.load(open(caminho))
+            por_mod.update({int(k): v for k, v in j["por_mod"].items()})
+            pulos += j["pulos"]
+            seg = max(seg, j["seg"])
+            n += 1
+        elif nome.endswith(".csv"):
+            for r in csv.DictReader(open(caminho, encoding="utf-8-sig"), delimiter=";"):
+                if r.get("id_pncp") and r["id_pncp"] not in vistos:
+                    vistos.add(r["id_pncp"])
+                    for k in ("valor_estimado", "valor_homologado"):
+                        r[k] = float(r[k] or 0)
+                    linhas.append(r)
+    print(f"{n} pedaços juntados", flush=True)
+    _escrever(saida, ini, fim, sum(por_mod.values()), por_mod, linhas, pulos, seg)
 
 
 def _xlsx(caminho, cols, linhas):
@@ -170,9 +209,9 @@ def _brl(v):
     return "R$ " + f"{v:,.0f}".replace(",", ".")
 
 
-def _resumo(ini, fim, todas, por_mod, linhas, pulos, seg):
+def _resumo(ini, fim, n_todas, por_mod, linhas, pulos, seg):
     out = [f"# Licitações de sistemas no Ceará ({ini:%d/%m/%Y} a {fim:%d/%m/%Y})", "",
-           f"Fonte: PNCP, todas as contratações do CE publicadas no período ({len(todas)} lidas"
+           f"Fonte: PNCP, todas as contratações do CE publicadas no período ({n_todas} lidas"
            + (f", {pulos} páginas puladas por erro do PNCP" if pulos else "") + f", {seg / 60:.0f} min).", ""]
     out += ["## Quantas", "", "| Modalidade | Contratações lidas | De sistemas | Entregáveis | Licença de terceiro | Homologadas (entregáveis) |",
             "|---|---:|---:|---:|---:|---:|"]
@@ -222,5 +261,11 @@ if __name__ == "__main__":
     ap.add_argument("--ate", default=date.today().isoformat())
     ap.add_argument("--modalidades", default="8,6,7,4")
     ap.add_argument("--saida", default="analises")
+    ap.add_argument("--parcial", help="nome do pedaço (grava parcial_<nome>.csv/json em --saida)")
+    ap.add_argument("--juntar", help="pasta com os pedaços para juntar")
     a = ap.parse_args()
-    rodar(date.fromisoformat(a.de), date.fromisoformat(a.ate), [int(m) for m in a.modalidades.split(",")], a.saida)
+    de, ate = date.fromisoformat(a.de), date.fromisoformat(a.ate)
+    if a.juntar:
+        juntar(a.juntar, a.saida, de, ate)
+    else:
+        rodar(de, ate, [int(m) for m in a.modalidades.split(",")], a.saida, a.parcial)
