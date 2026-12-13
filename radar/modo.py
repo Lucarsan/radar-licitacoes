@@ -43,3 +43,4 @@ if __name__ == "__main__":
         w.writerows(out)
     from collections import Counter
     print(Counter((o["modalidade"], o["modo_disputa"]) for o in out))
+
