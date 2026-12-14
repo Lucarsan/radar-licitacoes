@@ -27,7 +27,7 @@ app.add_middleware(GZipMiddleware, minimum_size=1000)
 # O portal agora é só de licitações de sistemas (software, plataformas, licenças). A parte de produtos (radar com margem,
 # catálogo, fornecedores e tabelas de preço) fica desligada: as páginas redirecionam para as oportunidades e a página
 # da licitação não procura mais produto parecido nas tabelas (era o que mais pesava). Para religar, troque para True.
-PRODUTOS_LIGADO = False
+PRODUTOS_LIGADO = servicos.PRODUTOS_LIGADO
 _SO_PRODUTOS = ("/produtos", "/catalogo", "/fornecedores", "/tabelas", "/cotacao", "/orcamento", "/fornecedor/")
 
 

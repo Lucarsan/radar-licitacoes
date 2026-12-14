@@ -187,6 +187,10 @@ def msg_oportunidade(conn, cfg, o):
 
 
 def alertar_novas(conn, cfg, primeira):
+    if not servicos.PRODUTOS_LIGADO:  # portal só de sistemas: nada de alerta de produto
+        conn.execute("UPDATE compras SET notificado=true WHERE NOT notificado AND encerramento > %s", (db.agora(),))
+        conn.commit()
+        return 0
     ops = oportunidades(conn, cfg, so_nao_notificadas=True)
     enviados = 0
     if primeira:
@@ -276,11 +280,12 @@ def resumo_manha(conn, cfg):
     hoje = agora.date().isoformat()
     if agora.hour != int(cfg.get("resumo_hora", 7)) or cfg.get("ultimo_resumo") == hoje:
         return
-    ops = oportunidades(conn, cfg)
-    linhas = [f"<b>Bom dia. Radar de {agora.strftime('%d/%m')}</b>",
-              f"{len(ops)} licitações abertas com itens que você tem preço.", ""]
-    for o in ops[:5]:
-        linhas.append(f"{e(o['municipio'])}: lucro {brl(o['lucro'], 0)}, {e(o['a']['rotulo'].lower())}, até {dt(o['encerramento'])}")
+    linhas = [f"<b>Bom dia. Radar de {agora.strftime('%d/%m')}</b>"]
+    if servicos.PRODUTOS_LIGADO:
+        ops = oportunidades(conn, cfg)
+        linhas += [f"{len(ops)} licitações abertas com itens que você tem preço.", ""]
+        for o in ops[:5]:
+            linhas.append(f"{e(o['municipio'])}: lucro {brl(o['lucro'], 0)}, {e(o['a']['rotulo'].lower())}, até {dt(o['encerramento'])}")
     try:
         sis = modulos.abertas(conn, cfg)
         pode = [o for o in sis if o["situacao"] == "pode"]
@@ -335,13 +340,15 @@ def rodar():
         except Exception as ex:
             conn.rollback()
             print("duplicadas falhou:", ex)
-        try:  # referências com as regras atuais (rápido: só recalcula as medianas do histórico já gravado)
-            from . import precos
-            precos.recalcular_refs(conn)
-        except Exception as ex:
-            conn.rollback()
-            print("referências não recalculadas:", ex)
-        n_match = match.recalcular(conn, cfg)
+        n_match = 0
+        if servicos.PRODUTOS_LIGADO:  # preços de referência e casamento de itens: só servem para produtos
+            try:  # referências com as regras atuais (rápido: só recalcula as medianas do histórico já gravado)
+                from . import precos
+                precos.recalcular_refs(conn)
+            except Exception as ex:
+                conn.rollback()
+                print("referências não recalculadas:", ex)
+            n_match = match.recalcular(conn, cfg)
         conn.commit()
         baixar_arquivos(conn)
         try:
