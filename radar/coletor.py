@@ -382,7 +382,8 @@ def rodar():
             conn.execute("UPDATE compras SET notificado_sistema=true WHERE id = ANY(%s)", (ops,))
         try:
             from . import raiox
-            print("raio-x:", raiox.atualizar(conn), "itens com resultado")
+            if raiox.LIGADO:
+                print("raio-x:", raiox.atualizar(conn), "itens com resultado")
         except Exception as ex:
             conn.rollback()
             print("raio-x falhou:", ex)
