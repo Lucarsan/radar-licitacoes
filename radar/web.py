@@ -27,9 +27,8 @@ app.add_middleware(GZipMiddleware, minimum_size=1000)
 # O portal agora é só de licitações de sistemas (software, plataformas, licenças). A parte de produtos (radar com margem,
 # catálogo, fornecedores e tabelas de preço) fica desligada: as páginas redirecionam para as oportunidades e a página
 # da licitação não procura mais produto parecido nas tabelas (era o que mais pesava). Para religar, troque para True.
-# O Raio-X (lista de licitações observadas, quase todas de produtos) também fica desligado junto (raiox.LIGADO).
 PRODUTOS_LIGADO = False
-_SO_PRODUTOS = ("/raiox", "/produtos", "/catalogo", "/fornecedores", "/tabelas", "/cotacao", "/orcamento", "/fornecedor/")
+_SO_PRODUTOS = ("/produtos", "/catalogo", "/fornecedores", "/tabelas", "/cotacao", "/orcamento", "/fornecedor/")
 
 
 @app.middleware("http")
@@ -1640,7 +1639,9 @@ def raiox_lista(req: Request, u=Depends(usuario), conn=Depends(conexao)):
                (SELECT count(DISTINCT item_numero) FROM resultados_item r WHERE r.compra_id=o.compra_id) n_res,
                (SELECT count(*) FROM compra_itens i WHERE i.compra_id=o.compra_id) n_itens,
                (SELECT count(*) FROM participantes p WHERE p.compra_id=o.compra_id) n_part
-        FROM observadas o LEFT JOIN compras c ON c.id=o.compra_id ORDER BY c.encerramento DESC NULLS FIRST""").fetchall()
+        FROM observadas o LEFT JOIN compras c ON c.id=o.compra_id
+        WHERE c.eh_sistema IS NOT FALSE  -- portal só de sistemas: licitação de produto não aparece
+        ORDER BY c.encerramento DESC NULLS FIRST""").fetchall()
     cols = ["id", "status", "motivo", "resumo", "municipio", "orgao", "modalidade", "plataforma", "encerramento", "n_res",
             "n_itens", "n_part"]
     return render(req, "raiox_lista.html", obs=[dict(zip(cols, r)) for r in rows], agora=db.agora(), tarefa=TAREFA,
@@ -1695,7 +1696,7 @@ def raiox_ver(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao))
     ob = conn.execute("SELECT status, motivo, resumo FROM observadas WHERE compra_id=%s", (cid,)).fetchone()
     linhas, resumo, notas = raiox.analise(conn, cid, cfg)
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
-    so = req.query_params.get("so", "nossos")
+    so = req.query_params.get("so", "nossos" if PRODUTOS_LIGADO else "todos")
     if so == "nossos" and any(l["nosso"] for l in linhas):
         mostrar = [l for l in linhas if l["nosso"]]
     elif so == "resultado":
