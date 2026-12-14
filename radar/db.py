@@ -106,7 +106,8 @@ def preparar(conn):
     # depois de um deploy e travavam um ao outro (deadlock). Só roda a migração que ainda falta.
     existentes = {(t, c) for t, c in conn.execute(
         "SELECT table_name, column_name FROM information_schema.columns WHERE table_schema = current_schema()").fetchall()}
-    for m in MIGRACOES:
+    from . import modulos  # catálogo dos módulos do sistema de governo (import aqui: modulos usa db)
+    for m in MIGRACOES + modulos.MIGRACOES:
         x = re.match(r"ALTER TABLE (\w+) ADD COLUMN IF NOT EXISTS (\w+)", m)
         if x and (x.group(1), x.group(2)) in existentes:
             continue
@@ -117,6 +118,7 @@ def preparar(conn):
     if conn.execute("SELECT count(*) FROM documentos").fetchone()[0] == 0:
         for i, (cat, nome) in enumerate(DOCS_PADRAO):
             conn.execute("INSERT INTO documentos(nome, categoria, ordem) VALUES (%s,%s,%s)", (nome, cat, i))
+    modulos.carregar(conn)
     if conn.execute("SELECT count(*) FROM itens_catalogo").fetchone()[0] == 0:
         seed = (RAIZ / "db" / "seed.sql").read_text()
         seed = "\n".join(l for l in seed.splitlines() if l.strip() not in ("BEGIN;", "COMMIT;"))

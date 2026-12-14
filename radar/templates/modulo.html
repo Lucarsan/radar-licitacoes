@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% import "_abas.html" as ab %}
+{% block title %}{{ m.nome }}{% endblock %}
+{% block body %}
+<p><a class="js-voltar" href="/modulos#m{{ m.id }}">← Módulos</a> <span class="muted small">· {{ m.categoria }}</span></p>
+{% set base = m.princ if m.princ else m.total %}{% set feitos = m.princ_feitos if m.princ else m.feitos %}
+<div class="kpis">
+  {{ ab.kpi('Requisitos principais cobertos' if m.princ else 'Requisitos cobertos', (feitos ~ ' de ' ~ base) if base else '—', 'ok' if base and feitos == base else '') }}
+  {{ ab.kpi('Todos os requisitos', m.feitos ~ ' de ' ~ m.total) }}
+  {{ ab.kpi('Dispensas no CE em 2026', m.dispensas if m.dispensas is not none else '—') }}
+  {{ ab.kpi('Mediana homologada', brl(m.mediana, 0) if m.mediana else '—') }}
+</div>
+
+<form method="post" action="/modulos/{{ m.id }}/estado" class="panel">
+  <input type="hidden" name="volta" value="/modulos/{{ m.id }}?salvo=1">
+  <div class="row">
+    <label>Estado
+      <select name="estado">{% for k, n in estados %}<option value="{{ k }}" {{ 'selected' if m.estado == k }}>{{ n }}</option>{% endfor %}</select></label>
+    <label style="flex:1">Notas (o que já existe, cliente que usa, link da demonstração…)
+      <input type="text" name="notas" value="{{ m.notas }}"></label>
+    <button class="pri">Salvar</button>
+  </div>
+  {% if m.hoje %}<p class="tiny muted">ficoupronto hoje (levantamento de dez/2026): {{ m.hoje }}</p>{% endif %}
+  {% if m.exemplo %}<p class="tiny"><a href="{{ m.exemplo }}" target="_blank" rel="noopener">Exemplo de licitação que pediu este módulo</a></p>{% endif %}
+</form>
+
+{% if lics %}
+<h2>Licitações abertas que pedem este módulo</h2>
+<ul class="small">
+{% for o in lics %}<li><a href="/compra/{{ o.id }}">{{ o.municipio }}</a> · até {{ dt(o.encerramento) }} · {{ brl(o.valor, 0) if o.valor else '—' }} · <span class="muted">{{ sit_nome[o.situacao] }}</span></li>{% endfor %}
+</ul>
+{% endif %}
+
+<h2>Requisitos</h2>
+{% if salvo %}<div class="note small">Salvo.</div>{% endif %}
+<form method="get" class="barra">
+  <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar nos requisitos"></label>
+  <label><input type="checkbox" name="todos" value="1" {{ 'checked' if todos }} onchange="this.form.submit()"> Mostrar também os pedidos em só 2 ou 3 TRs</label>
+</form>
+<p class="small muted">Cada linha junta frases parecidas de TRs diferentes. <b>TRs</b> = em quantos termos de referência apareceu. Marque o que o sistema já faz e salve.</p>
+{% if reqs %}
+<form method="post" action="/modulos/{{ m.id }}/requisitos">
+  <input type="hidden" name="volta" value="/modulos/{{ m.id }}?salvo=1{{ '&todos=1' if todos }}{{ ('&q=' ~ q|urlencode) if q }}">
+  <table class="tbl">
+    <thead><tr><th>Já faz</th><th>Requisito</th><th class="r">TRs</th><th>Prioridade</th><th></th></tr></thead>
+    <tbody>
+    {% for r in reqs %}
+      <tr>
+        <td><input type="hidden" name="mostrado" value="{{ r.id }}">
+          <input type="checkbox" id="r{{ r.id }}" name="feito" value="{{ r.id }}" {{ 'checked' if r.feito }}></td>
+        <td class="small"><label for="r{{ r.id }}">{{ r.texto }}</label></td>
+        <td class="r">{{ r.trs }}</td>
+        <td><span class="badge {{ 'b-acc' if r.prioridade == 'Alta' else ('b-info' if r.prioridade == 'Média' else '') }}">{{ r.prioridade }}</span></td>
+        <td>{% if r.exemplo %}<a class="tiny" href="{{ r.exemplo }}" target="_blank" rel="noopener">TR</a>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <div class="row"><button class="pri">Salvar requisitos marcados</button></div>
+</form>
+{% else %}
+<div class="panel muted">{% if not todos and not q and m.total %}Nenhum requisito deste módulo apareceu em 4 ou mais TRs. <a href="/modulos/{{ m.id }}?todos=1">Ver os {{ m.total }} pedidos em 2 ou 3 TRs</a>.{% else %}Nenhum requisito encontrado.{% endif %}</div>
+{% endif %}
+{% endblock %}
