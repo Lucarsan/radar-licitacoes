@@ -34,26 +34,29 @@ MIGRACOES = [
     "CREATE TABLE IF NOT EXISTS acesso_conhecido (compra_id text PRIMARY KEY, acesso text)",
 ]
 
-# Arquivo publicado no PNCP que indica aviso público de dispensa (o PNCP marca o modo como "Não se aplica")
-_AVISO_ARQ = r"aviso|edital|chamamento|cota[cç][aã]o|propostas?"
+# Dispensa com aviso público costuma publicar no PNCP a minuta do contrato e o projeto básico junto com o aviso; a direta,
+# quase nunca. Conferido nas 193 dispensas "Não se aplica" de 2026 lidas no documento: acerta 95% das que marca como aviso
+# (99 de 104), mas só acha 63% dos avisos. Por isso fica "provável", e o resto "não verificado".
+_ARQ_AVISO = "('Minuta do Contrato', 'Projeto Básico', 'Mapa de Riscos')"
 
 # Como deu para entrar em cada licitação (c = compras, com acesso_conhecido k):
 #   lances   = pregão/concorrência ou dispensa com disputa
 #   fechada  = proposta fechada (sem lances)
 #   aviso    = dispensa com aviso público: qualquer um manda proposta, ganha o menor preço
-#   direta   = dispensa sem aviso (só quem o órgão chamou)
-#   direta?  = sem marca de aviso nos arquivos do PNCP: provavelmente direta, não verificado no documento
+#   direta   = dispensa sem aviso (só quem o órgão chamou), lida no documento
+#   aviso?   = provável aviso, pelos arquivos do PNCP
+#   direta?  = não verificado (o PNCP não diz; precisa ler o documento)
 ACESSO_SQL = f"""CASE
     WHEN coalesce(k.acesso, '') <> '' THEN k.acesso
     WHEN c.modalidade_id <> 8 THEN CASE WHEN c.disputa = 'Fechado' THEN 'fechada' ELSE 'lances' END
     WHEN c.disputa ILIKE '%%com disputa%%' THEN 'lances'
     WHEN NOT c.historico THEN 'aviso'
-    WHEN EXISTS (SELECT 1 FROM compra_arquivos f WHERE f.compra_id = c.id
-                 AND (coalesce(f.titulo, '') || ' ' || coalesce(f.tipo, '')) ~* '{_AVISO_ARQ}') THEN 'aviso'
+    WHEN EXISTS (SELECT 1 FROM compra_arquivos f WHERE f.compra_id = c.id AND f.tipo IN {_ARQ_AVISO}) THEN 'aviso?'
     ELSE 'direta?' END"""
 ACESSO_NOME = {"lances": "Disputa com lances", "fechada": "Proposta fechada", "aviso": "Aviso público (proposta)",
-               "direta": "Direta, sem aviso", "direta?": "Provável direta (sem aviso no PNCP)"}
-DISPUTAVEIS = ("lances", "fechada", "aviso")
+               "direta": "Direta, sem aviso", "aviso?": "Provável aviso público",
+               "direta?": "Não verificado (pode ser direta)"}
+DISPUTAVEIS = ("lances", "fechada", "aviso", "aviso?")
 
 # Depois de tanto tempo sem resultado no PNCP, desiste (órgão que não publica homologação)
 DESISTE_DIAS = 150

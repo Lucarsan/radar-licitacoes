@@ -373,8 +373,8 @@ def _resultado_sql():
 
 
 MODOS_ENC = [("disputaveis", "Só as que dava para disputar"), ("", "Todas"), ("lances", "Disputa com lances"),
-             ("aviso", "Aviso público (proposta)"), ("fechada", "Proposta fechada"), ("direta", "Direta, sem aviso"),
-             ("direta?", "Provável direta (sem aviso no PNCP)")]
+             ("aviso", "Aviso público (proposta)"), ("aviso?", "Provável aviso público"), ("fechada", "Proposta fechada"),
+             ("direta", "Direta, sem aviso"), ("direta?", "Não verificado (pode ser direta)")]
 PERIODOS = [("90", "Últimos 90 dias"), ("180", "Últimos 6 meses"), ("365", "Últimos 12 meses"), ("", "Tudo")]
 
 
