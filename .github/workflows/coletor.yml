@@ -13,7 +13,7 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 28
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           PAINEL_URL: ${{ vars.PAINEL_URL }}
-        run: python -m radar.coletor
+        run: python -u -m radar.coletor
       - name: Resultados das licitações de sistemas encerradas
         if: always()
         env:
