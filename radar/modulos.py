@@ -191,6 +191,8 @@ def abertas(conn, cfg, agora=None):
         manual = r[17] is not None
         if manual:
             pedidos, terceiro = [m for m in r[17] if m in est or m == FORA], False
+        if terceiro:  # revenda de licença de outra empresa: o portal não mostra
+            continue
         sit, faltam = situacao(pedidos, est, terceiro)
         out.append(dict(id=r[0], objeto=r[2], orgao=r[4], unidade=r[5], municipio=r[6], modalidade=r[7], encerramento=r[8],
                         plataforma=r[9], cnpj=r[10], ano=r[11], seq=r[12], valor=valor_edital.melhor(r[13], r[14], r[15]),

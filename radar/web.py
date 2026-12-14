@@ -341,6 +341,8 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
         o["categorias"] = [c for c in cs if not alvo or c in alvo] + [c for c in cs if alvo and c not in alvo]
         o["acesso"], o["acesso_nome"] = acesso(o["disputa"])
         o["terceiro"] = modulos.e_terceiro(o["objeto"])
+        if o["terceiro"] and not PRODUTOS_LIGADO:  # revenda de licença de outra empresa: não é com a gente
+            continue
         out.append(o)
     return out
 
@@ -439,7 +441,7 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
         o["acesso_nome"] = encerradas.ACESSO_NOME.get(o["acesso"], o["acesso"])
         o["terceiro"] = modulos.e_terceiro(o["objeto"])
         o["disputavel"] = o["acesso"] in encerradas.DISPUTAVEIS
-        if sis == "entregavel" and o["terceiro"] or sis == "terceiro" and not o["terceiro"]:
+        if o["terceiro"]:  # revenda de licença de outra empresa nunca aparece
             continue
         cont_modo[""] = cont_modo.get("", 0) + 1
         cont_modo[o["acesso"]] = cont_modo.get(o["acesso"], 0) + 1
