@@ -56,6 +56,18 @@ CHECKLIST_PADRAO = [
     "Ficar de olho no chat do pregoeiro durante a sessão",
 ]
 
+# Checklist de licitação de sistemas (o portal agora é só de sistemas).
+CHECKLIST_SISTEMAS = [
+    "Ler o termo de referência e marcar cada requisito: o sistema já cumpre, falta fazer ou não dá",
+    "Conferir se os módulos pedidos estão prontos (página Módulos) e o prazo de implantação",
+    "Conferir o atestado de capacidade técnica pedido e separar o que temos",
+    "Separar certidões válidas (federal, FGTS, trabalhista, estadual, municipal e falência)",
+    "Conferir se a empresa está cadastrada e habilitada na plataforma da disputa",
+    "Montar a proposta (implantação, mensalidade, treinamento) e as declarações pedidas",
+    "Preparar a demonstração / prova de conceito, se o edital pedir",
+    "Ficar de olho no chat do pregoeiro durante a sessão",
+]
+
 
 def usuario(cred: HTTPBasicCredentials = Depends(seguranca)):
     senha = os.environ.get("PAINEL_SENHA")
@@ -114,12 +126,26 @@ VALOR_SQL = """CASE WHEN coalesce(c.valor_estimado, 0) = 0 THEN coalesce((SELECT
                     x.quantidade * x.valor_unit_est)), 0) FROM compra_itens x WHERE x.compra_id = c.id), c.valor_estimado)
                ELSE c.valor_estimado END"""
 
+def _checklist_sistemas(c):
+    """Troca o checklist de produto pelo de sistemas nas licitações de sistemas ainda sem tarefa marcada."""
+    for cid, lista in c.execute("""SELECT a.compra_id, a.checklist FROM acompanhamento a JOIN compras c ON c.id=a.compra_id
+                                  WHERE c.eh_sistema IS NOT FALSE""").fetchall():
+        lista = list(lista or [])
+        if any(x.get("ok") for x in lista) or any(x.get("t") not in CHECKLIST_PADRAO for x in lista):
+            continue
+        c.execute("UPDATE acompanhamento SET checklist=%s::jsonb WHERE compra_id=%s",
+                  (json.dumps([{"t": t, "ok": False} for t in CHECKLIST_SISTEMAS], ensure_ascii=False), cid))
+    c.commit()
+
+
 @app.on_event("startup")
 def _preparar():
     if os.environ.get("DATABASE_URL"):
         c = db.conectar()
         db.preparar(c)
         encerradas.preparar(c)
+        if not PRODUTOS_LIGADO:
+            _checklist_sistemas(c)
         try:
             duplicadas.marcar(c)
         except Exception as ex:  # noqa: BLE001
@@ -892,7 +918,7 @@ def valor_edital_reler(req: Request, cid: str, u=Depends(usuario), conn=Depends(
 
 def _garantir_acompanhamento(conn, c, extra=()):
     r = conn.execute("SELECT checklist FROM acompanhamento WHERE compra_id=%s", (c["id"],)).fetchone()
-    lista = list(r[0] or []) if r else [{"t": t, "ok": False} for t in CHECKLIST_PADRAO]
+    lista = list(r[0] or []) if r else [{"t": t, "ok": False} for t in (CHECKLIST_PADRAO if PRODUTOS_LIGADO else CHECKLIST_SISTEMAS)]
     ja = {x["t"] for x in lista}
     lista += [{"t": t, "ok": False} for t in extra if t not in ja]
     conn.execute("""INSERT INTO acompanhamento(compra_id, checklist) VALUES (%s, %s::jsonb)
@@ -1153,13 +1179,13 @@ ABAS_ACOMP = [("andamento", "Em andamento", ("interesse", "proposta", "sessao", 
               ("ganhas", "Ganhas / entrega", ("homologada", "empenho", "entregue")),
               ("encerradas", "Encerradas", ("pago", "perdida", "desistiu"))]
 PROXIMO_PASSO = {
-    "interesse": "Cotar com os fornecedores, escolher os itens e cadastrar a proposta na plataforma.",
+    "interesse": "Ler o termo de referência, conferir requisitos x módulos prontos e cadastrar a proposta na plataforma.",
     "proposta": "Proposta enviada. Conferir a data da sessão e deixar os documentos de habilitação prontos.",
     "sessao": "Acompanhar a disputa e o chat do pregoeiro; anexar o que for pedido no prazo.",
     "habilitacao": "Enviar a documentação de habilitação e responder às diligências.",
     "homologada": "Ganhou. Aguardar a ata/contrato e a nota de empenho.",
-    "empenho": "Empenho recebido. Fazer o pedido ao fornecedor e combinar a entrega.",
-    "entregue": "Entregue. Emitir a nota fiscal e acompanhar o pagamento.",
+    "empenho": "Empenho recebido. Combinar a implantação, migrar os dados e treinar os servidores.",
+    "entregue": "Sistema implantado. Emitir a nota fiscal do mês e acompanhar o pagamento.",
     "pago": "Concluída.",
     "perdida": "Perdida. Vale ver no Raio-X quem ganhou e por quanto.",
     "desistiu": "Você desistiu desta licitação.",
@@ -1175,7 +1201,8 @@ def acompanhamento(req: Request, aba: str = "andamento", id: str = "", u=Depends
                c.cnpj, c.ano, c.seq, c.objeto,
                CASE WHEN c.valor_edital_tipo = 'meses' THEN c.valor_edital ELSE """ + VALOR_SQL + """ END, c.numero,
                (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part
-        FROM acompanhamento a JOIN compras c ON c.id=a.compra_id""").fetchall()
+        FROM acompanhamento a JOIN compras c ON c.id=a.compra_id
+        """ + ("" if PRODUTOS_LIGADO else "WHERE c.eh_sistema IS NOT FALSE")).fetchall()
     cols = ["id", "fase", "checklist", "valor", "notas", "atualizado", "municipio", "orgao", "unidade", "modalidade",
             "encerramento", "abertura", "link", "plataforma", "cnpj", "ano", "seq", "objeto", "estimado", "numero", "n_part"]
     prazos = {}

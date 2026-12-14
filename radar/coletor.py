@@ -245,7 +245,8 @@ def alertar_prazos(conn):
                            FROM prazos p JOIN compras c ON c.id=p.compra_id
                            JOIN acompanhamento a ON a.compra_id=c.id
                            WHERE NOT p.feito AND p.quando > %s AND p.quando <= %s
-                             AND a.fase NOT IN ('perdida','desistiu','pago')""",
+                             AND a.fase NOT IN ('perdida','desistiu','pago')
+                             AND c.eh_sistema IS NOT FALSE""",
                         (agora, agora + timedelta(hours=24))).fetchall()
     n = 0
     for pid, titulo, quando, marcas, cid, mun, orgao, link in rows:
@@ -291,14 +292,15 @@ def resumo_manha(conn, cfg):
         conn.rollback()
         print("resumo de sistemas falhou:", ex)
     pr = conn.execute("""SELECT p.titulo, p.quando, c.municipio FROM prazos p JOIN compras c ON c.id=p.compra_id
-                         WHERE NOT p.feito AND p.quando::date = %s ORDER BY p.quando""", (agora.date(),)).fetchall()
+                         WHERE NOT p.feito AND p.quando::date = %s AND c.eh_sistema IS NOT FALSE ORDER BY p.quando""", (agora.date(),)).fetchall()
     if pr:
         linhas += ["", "<b>Prazos de hoje</b>"] + [f"{q.strftime('%H:%M')} {e(t)} ({e(m)})" for t, q, m in pr]
     docs = conn.execute("""SELECT nome, validade FROM documentos WHERE arquivo IS NOT NULL AND validade IS NOT NULL
                            AND validade <= %s ORDER BY validade""", (agora.date() + timedelta(days=15),)).fetchall()
     if docs:
         linhas += ["", "<b>Documentos vencendo</b>"] + [f"{v.strftime('%d/%m')} {e(n)}" for n, v in docs]
-    fases = conn.execute("SELECT fase, count(*) FROM acompanhamento GROUP BY fase").fetchall()
+    fases = conn.execute("""SELECT a.fase, count(*) FROM acompanhamento a JOIN compras c ON c.id=a.compra_id
+                            WHERE c.eh_sistema IS NOT FALSE GROUP BY a.fase""").fetchall()
     if fases:
         linhas += ["", "Acompanhando: " + ", ".join(f"{n} em {f}" for f, n in fases)]
     if PAINEL:
