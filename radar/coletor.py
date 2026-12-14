@@ -359,6 +359,13 @@ def rodar():
         except Exception:
             pass
         conn = db.conectar()
+        try:  # estado dos módulos e requisitos cumpridos vêm do manifesto do sistema
+            r = modulos.sincronizar(conn)
+            if r:
+                print("manifesto do sistema:", r.get("erro") or f"{r.get('modulos')} módulos, {r.get('requisitos')} requisitos")
+        except Exception as ex:
+            conn.rollback()
+            print("manifesto do sistema falhou:", ex)
         if telegram.chat_id(conn):
             alertas = alertar_novas(conn, cfg, primeira)
             alertas += alertar_prazos(conn)

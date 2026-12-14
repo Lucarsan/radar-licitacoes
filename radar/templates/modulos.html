@@ -11,7 +11,7 @@
   {{ ab.kpi('Quase (falta 1 módulo)', por_sit.quase|length) }}
 </div>
 
-<p class="small muted">Cada módulo tem um estado. <b>Pronto pra demonstrar</b> já conta para disputar; <b>pronto com cliente usando</b> é o que rende atestado de capacidade técnica (pedido em quase todas as dispensas). As licitações de sistemas abertas no CE são cruzadas com os módulos que pedem: <b>pode disputar</b> quando todos estão prontos, <b>quase</b> quando falta um. O Telegram avisa só das que dá pra disputar.</p>
+<p class="small muted">O estado de cada módulo e os requisitos cumpridos vêm sozinhos do próprio sistema (manifesto gerado pelos testes que passam), não se marca à mão. <b>Pronto pra demonstrar</b> já conta para disputar; <b>pronto com cliente usando</b> é o que rende atestado de capacidade técnica (pedido em quase todas as dispensas). As licitações de sistemas abertas no CE são cruzadas com os módulos que pedem: <b>pode disputar</b> quando todos estão prontos, <b>quase</b> quando falta um. O Telegram avisa só das que dá pra disputar.</p>
 
 <h2 id="licitacoes">Licitações de sistemas abertas</h2>
 <nav class="abas abas-sub" aria-label="Situação">
@@ -75,8 +75,23 @@
 {% endif %}
 
 <h2 id="modulos">Módulos</h2>
-{% if salvo %}<div class="note small">Salvo.</div>{% endif %}
-<p class="small muted"><b>Requisitos</b>: os pedidos em 4 ou mais termos de referência de 2026 (prioridade alta e média), marcáveis um a um na página do módulo. <b>Dispensas 2026</b> e <b>mediana</b>: quantas dispensas do CE pediram o módulo e o valor homologado mediano.</p>
+<div class="panel small" id="manifesto">
+  {% if manifesto.lido_em %}
+    <b>Atualizado pelo sistema</b> em {{ manifesto.lido_em.replace('T', ' ') }}{% if manifesto.versao %} · versão <code>{{ (manifesto.versao|string)[:7] }}</code>{% endif %}
+    · {{ manifesto.modulos }} módulo(s) e {{ manifesto.requisitos }} requisito(s) cumpridos{% if manifesto.url_sistema %} · <a href="{{ manifesto.url_sistema }}" target="_blank" rel="noopener">abrir o sistema</a>{% endif %}
+  {% elif manifesto_url %}Ainda não consegui ler o manifesto do sistema.
+  {% else %}O sistema ainda não está ligado: falta o endereço do manifesto.{% endif %}
+  {% if manifesto.erro %}<div style="color:var(--bad)">Última leitura falhou{% if manifesto.tentativa_em %} ({{ manifesto.tentativa_em.replace('T', ' ') }}){% endif %}: {{ manifesto.erro }}</div>{% endif %}
+  {% if manifesto.n_avisos %}<details><summary>{{ manifesto.n_avisos }} item(ns) do manifesto não casaram com o catálogo</summary>
+    <ul class="tiny">{% for a in manifesto.avisos %}<li>{{ a }}</li>{% endfor %}</ul></details>{% endif %}
+  <form method="post" action="/modulos/sincronizar" class="row" style="margin-top:8px">
+    {% if not url_por_env %}<label style="flex:1">Endereço do sistema (ou do manifesto.json)
+      <input type="url" name="url" value="{{ manifesto_url }}" placeholder="https://…/manifesto.json"></label>{% endif %}
+    <button class="pri">Atualizar agora</button>
+  </form>
+  <p class="tiny muted">O radar também lê o manifesto sozinho a cada rodada do robô (a cada 30 min).</p>
+</div>
+<p class="small muted"><b>Requisitos</b>: os pedidos em 4 ou mais termos de referência de 2026 (prioridade alta e média); o sistema informa quais já cumpre. <b>Dispensas 2026</b> e <b>mediana</b>: quantas dispensas do CE pediram o módulo e o valor homologado mediano.</p>
 {% for cat, ms in categorias %}
 <h3>{{ cat }}</h3>
 <div class="tabela-lics">
@@ -88,16 +103,7 @@
     <tr id="m{{ m.id }}">
       <td><a href="/modulos/{{ m.id }}"><b>{{ m.nome }}</b></a>{% if m.hoje and m.hoje != 'Não tem' %}<div class="tiny muted">ficoupronto hoje: {{ m.hoje }}</div>{% endif %}
         {% if m.notas %}<div class="tiny muted">{{ m.notas }}</div>{% endif %}</td>
-      <td>
-        <form method="post" action="/modulos/{{ m.id }}/estado" class="inline">
-          <input type="hidden" name="volta" value="/modulos#m{{ m.id }}">
-          <label class="sr" for="e{{ m.id }}">Estado de {{ m.nome }}</label>
-          <select id="e{{ m.id }}" name="estado" onchange="this.form.submit()">
-            {% for k, n in estados %}<option value="{{ k }}" {{ 'selected' if m.estado == k }}>{{ n }}</option>{% endfor %}
-          </select>
-          <noscript><button>Salvar</button></noscript>
-        </form>
-      </td>
+      <td><span class="badge {{ 'b-ok' if m.estado in ('demonstrar', 'cliente') else ('b-warn' if m.estado == 'construcao' else '') }}">{{ estado_nome[m.estado] }}</span></td>
       <td class="nowrap">{% if base %}<b>{{ feitos }}</b> de {{ base }}
           <span class="ac-barra" aria-hidden="true" style="display:block;max-width:140px"><span style="width:{{ ((feitos / base) * 100)|round|int }}%"></span></span>
           {% if m.princ %}<div class="tiny muted">todos: {{ m.feitos }} de {{ m.total }}</div>{% endif %}

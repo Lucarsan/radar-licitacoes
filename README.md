@@ -35,8 +35,8 @@ Quando um fornecedor manda a tabela completa (planilha com código, produto, est
 
 ### Módulos do sistema de governo (`/modulos`)
 Acompanha a construção dos 44 módulos do sistema para prefeituras e câmaras e diz quais licitações de sistemas abertas dá para disputar.
-- **Estado de cada módulo**: não iniciado, em construção, pronto pra demonstrar, pronto com cliente usando (este último rende atestado).
-- **Requisitos**: os que se repetem nos termos de referência de 2026 (`db/modulos_2026.json.gz`, tirado de 959 TRs do CE), marcáveis um a um. Os "principais" são os pedidos em 4 ou mais TRs.
+- **Estado e requisitos vêm sozinhos do sistema**: o radar lê `manifesto.json` do sistema de governo (endereço em */modulos* ou na variável `MANIFESTO_URL`) a cada rodada do coletor e no botão *Atualizar agora*. O manifesto, gerado pela CI a partir dos testes que passam, traz cada módulo (nome exato do catálogo), o estado (`construcao`, `demonstrar`, `cliente`) e os requisitos cumpridos (texto exato do catálogo, `ok: true`). O que não vier no manifesto fica não feito / não iniciado. Só "tem cliente usando" é marcado à mão, e o manifesto nunca o rebaixa.
+- **Requisitos**: os que se repetem nos termos de referência de 2026 (`db/modulos_2026.json.gz`, tirado de 959 TRs do CE). Os "principais" são os pedidos em 4 ou mais TRs.
 - **Licitações**: cada licitação aberta da categoria "Software / sistemas / licenças" ganha os módulos que pede (objeto e itens; dá para corrigir à mão). *Pode disputar* = todos prontos; *quase* = falta um.
 - **Telegram**: avisa quando uma licitação de sistemas fica disputável, e o resumo da manhã traz a contagem.
 

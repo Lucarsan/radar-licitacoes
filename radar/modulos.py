@@ -213,3 +213,83 @@ def lista(conn):
     chaves = ["id", "categoria", "nome", "estado", "notas", "dispensas", "meses", "mediana", "trs", "hoje", "exemplo",
               "princ", "princ_feitos", "total", "feitos", "atualizado"]
     return [dict(zip(chaves, r)) for r in rows]
+
+
+# ------------------------------------------------------------------ manifesto do sistema
+# O sistema (repo govmosaico-sistema) publica GET <url>/manifesto.json, gerado pela CI a partir dos testes que passam:
+# {"sistema", "versao" (commit), "gerado_em", "url", "modulos": [{"nome", "estado", "requisitos": [{"texto", "ok", "testes"}]}]}
+# O radar não deixa marcar à mão: estado e requisitos feitos vêm só daqui. Exceção: "cliente" (cliente usando de verdade)
+# nunca é rebaixado pelo manifesto.
+def manifesto_url(cfg):
+    import os
+    url = (os.environ.get("MANIFESTO_URL") or cfg.get("manifesto_url") or "").strip().rstrip("/")
+    if url and not url.endswith(".json"):
+        url += "/manifesto.json"
+    return url
+
+
+def aplicar_manifesto(conn, dados):
+    """Atualiza estados e requisitos feitos a partir do manifesto. Devolve o resumo gravado em config['manifesto']."""
+    if not isinstance(dados, dict) or not isinstance(dados.get("modulos"), list):
+        raise ValueError("manifesto sem a lista 'modulos'")
+    mods = {r[1]: (r[0], r[2]) for r in conn.execute("SELECT id, nome, estado FROM sis_modulos").fetchall()}
+    avisos, vistos, n_ok = [], set(), 0
+    feitos = set()  # ids de requisitos cumpridos
+    novos_estados = {}
+    for m in dados["modulos"]:
+        nome = str((m or {}).get("nome") or "").strip()
+        if nome not in mods:
+            avisos.append(f"Módulo não encontrado no catálogo: {nome!r}")
+            continue
+        mid, atual = mods[nome]
+        vistos.add(nome)
+        est = (m.get("estado") or "construcao").strip()
+        if est not in ESTADO_NOME:
+            avisos.append(f"{nome}: estado desconhecido {est!r}")
+            est = "construcao"
+        novos_estados[mid] = "cliente" if atual == "cliente" else est
+        textos = {norm(t): i for i, t in conn.execute("SELECT id, texto FROM sis_requisitos WHERE modulo_id=%s", (mid,)).fetchall()}
+        for r in m.get("requisitos") or []:
+            if not (r or {}).get("ok"):
+                continue
+            rid = textos.get(norm(str(r.get("texto") or "")))
+            if rid is None:
+                avisos.append(f"{nome}: requisito não encontrado: {str(r.get('texto'))[:120]!r}")
+                continue
+            feitos.add(rid)
+            n_ok += 1
+    for nome, (mid, atual) in mods.items():
+        est = novos_estados.get(mid, "cliente" if atual == "cliente" else "nao_iniciado")
+        conn.execute("UPDATE sis_modulos SET estado=%s, atualizado=now() WHERE id=%s AND estado IS DISTINCT FROM %s",
+                     (est, mid, est))
+    conn.execute("""UPDATE sis_requisitos SET feito = id = ANY(%(f)s),
+                    feito_em = CASE WHEN id = ANY(%(f)s) THEN coalesce(feito_em, now()) END
+                    WHERE feito IS DISTINCT FROM (id = ANY(%(f)s)) OR (id = ANY(%(f)s) AND feito_em IS NULL)""",
+                 dict(f=list(feitos)))
+    resumo = dict(sistema=dados.get("sistema"), versao=dados.get("versao"), gerado_em=dados.get("gerado_em"),
+                  url_sistema=dados.get("url"), lido_em=db.agora().isoformat(timespec="minutes"), modulos=len(vistos),
+                  requisitos=n_ok, avisos=avisos[:50], n_avisos=len(avisos), erro=None)
+    db.set_cfg(conn, "manifesto", resumo)
+    conn.commit()
+    return resumo
+
+
+def sincronizar(conn, cfg=None):
+    """Baixa o manifesto do sistema e aplica. Sem URL configurada, não faz nada (devolve None)."""
+    import urllib.request
+    cfg = cfg or db.cfg(conn)
+    url = manifesto_url(cfg)
+    if not url:
+        return None
+    try:
+        req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "radar-licitacoes"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            dados = json.loads(r.read().decode("utf-8"))
+        return aplicar_manifesto(conn, dados)
+    except Exception as ex:  # noqa: BLE001 — guarda o erro para a página mostrar
+        conn.rollback()
+        anterior = dict(cfg.get("manifesto") or {})
+        anterior.update(erro=f"{type(ex).__name__}: {ex}"[:300], tentativa_em=db.agora().isoformat(timespec="minutes"))
+        db.set_cfg(conn, "manifesto", anterior)
+        conn.commit()
+        return anterior
