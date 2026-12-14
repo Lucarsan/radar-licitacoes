@@ -9,6 +9,10 @@ from concurrent.futures import ThreadPoolExecutor
 
 from . import db, match, pncp
 
+# Desligado em 14/12/2026: a lista era de produtos e a análise das disputas de sistemas é feita na conversa com o Claude
+# (a tela Encerradas mostra vencedor e valor). Os dados ficam no banco; para religar, True aqui e em web.RAIOX_LIGADO.
+LIGADO = False
+
 _ID = re.compile(r"(\d{14})-\d-(\d{1,6})/(\d{4})")
 _LINK = re.compile(r"editais/(\d{14})/(\d{4})/(\d+)")
 

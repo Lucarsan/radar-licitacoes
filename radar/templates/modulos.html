@@ -75,22 +75,19 @@
 {% endif %}
 
 <h2 id="modulos">Módulos</h2>
-<div class="panel small" id="manifesto">
-  {% if manifesto.lido_em %}
-    <b>Atualizado pelo sistema</b> em {{ manifesto.lido_em.replace('T', ' ') }}{% if manifesto.versao %} · versão <code>{{ (manifesto.versao|string)[:7] }}</code>{% endif %}
-    · {{ manifesto.modulos }} módulo(s) e {{ manifesto.requisitos }} requisito(s) cumpridos{% if manifesto.url_sistema %} · <a href="{{ manifesto.url_sistema }}" target="_blank" rel="noopener">abrir o sistema</a>{% endif %}
-  {% elif manifesto_url %}Ainda não consegui ler o manifesto do sistema.
-  {% else %}O sistema ainda não está ligado: falta o endereço do manifesto.{% endif %}
-  {% if manifesto.erro %}<div style="color:var(--bad)">Última leitura falhou{% if manifesto.tentativa_em %} ({{ manifesto.tentativa_em.replace('T', ' ') }}){% endif %}: {{ manifesto.erro }}</div>{% endif %}
-  {% if manifesto.n_avisos %}<details><summary>{{ manifesto.n_avisos }} item(ns) do manifesto não casaram com o catálogo</summary>
-    <ul class="tiny">{% for a in manifesto.avisos %}<li>{{ a }}</li>{% endfor %}</ul></details>{% endif %}
-  <form method="post" action="/modulos/sincronizar" class="row" style="margin-top:8px">
-    {% if not url_por_env %}<label style="flex:1">Endereço do sistema (ou do manifesto.json)
-      <input type="url" name="url" value="{{ manifesto_url }}" placeholder="https://…/manifesto.json"></label>{% endif %}
-    <button class="pri">Atualizar agora</button>
-  </form>
-  <p class="tiny muted">O radar também lê o manifesto sozinho a cada rodada do robô (a cada 30 min).</p>
-</div>
+<p class="small muted" id="manifesto">
+  {% if manifesto.lido_em %}Atualizado pelo sistema em {{ manifesto.lido_em.replace('T', ' ') }} ({{ manifesto.modulos }} módulo(s) e {{ manifesto.requisitos }} requisito(s) cumpridos){% if manifesto.url_sistema %} · <a href="{{ manifesto.url_sistema }}" target="_blank" rel="noopener">abrir o sistema</a>{% endif %}. Atualiza sozinho a cada 30 min.
+  {% elif manifesto_url %}Ainda não consegui ler o estado do sistema; o robô tenta de novo a cada 30 min.
+  {% else %}O sistema ainda não está ligado.{% endif %}
+  {% if manifesto.erro %}<span style="color:var(--bad)">Última leitura falhou: {{ manifesto.erro }}</span>{% endif %}
+</p>
+{% if not manifesto_url and not url_por_env %}
+<form method="post" action="/modulos/sincronizar" class="panel small row" style="margin-top:8px">
+  <label style="flex:1">Endereço do sistema (ou do manifesto.json)
+    <input type="url" name="url" value="" placeholder="https://…/manifesto.json"></label>
+  <button class="pri">Ligar</button>
+</form>
+{% endif %}
 <p class="small muted"><b>Requisitos</b>: os pedidos em 4 ou mais termos de referência de 2026 (prioridade alta e média); o sistema informa quais já cumpre. <b>Dispensas 2026</b> e <b>mediana</b>: quantas dispensas do CE pediram o módulo e o valor homologado mediano.</p>
 {% for cat, ms in categorias %}
 <h3>{{ cat }}</h3>
