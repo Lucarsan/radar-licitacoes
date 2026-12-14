@@ -30,13 +30,48 @@ MIGRACOES = [
          porte text, quantidade numeric, valor_unit numeric, valor_total numeric, ordem int, situacao text, data date,
          PRIMARY KEY (compra_id, item, seq))""",
     "CREATE INDEX IF NOT EXISTS compras_sistema_enc ON compras (encerramento) WHERE eh_sistema",
+    # como a licitação estava aberta para entrar, lido à mão nos documentos (ex.: as 585 dispensas de 2026)
+    "CREATE TABLE IF NOT EXISTS acesso_conhecido (compra_id text PRIMARY KEY, acesso text)",
 ]
+
+# Arquivo publicado no PNCP que indica aviso público de dispensa (o PNCP marca o modo como "Não se aplica")
+_AVISO_ARQ = r"aviso|edital|chamamento|cota[cç][aã]o|propostas?"
+
+# Como deu para entrar em cada licitação (c = compras, com acesso_conhecido k):
+#   lances   = pregão/concorrência ou dispensa com disputa
+#   fechada  = proposta fechada (sem lances)
+#   aviso    = dispensa com aviso público: qualquer um manda proposta, ganha o menor preço
+#   direta   = dispensa sem aviso (só quem o órgão chamou)
+#   direta?  = sem marca de aviso nos arquivos do PNCP: provavelmente direta, não verificado no documento
+ACESSO_SQL = f"""CASE
+    WHEN coalesce(k.acesso, '') <> '' THEN k.acesso
+    WHEN c.modalidade_id <> 8 THEN CASE WHEN c.disputa = 'Fechado' THEN 'fechada' ELSE 'lances' END
+    WHEN c.disputa ILIKE '%%com disputa%%' THEN 'lances'
+    WHEN NOT c.historico THEN 'aviso'
+    WHEN EXISTS (SELECT 1 FROM compra_arquivos f WHERE f.compra_id = c.id
+                 AND (coalesce(f.titulo, '') || ' ' || coalesce(f.tipo, '')) ~* '{_AVISO_ARQ}') THEN 'aviso'
+    ELSE 'direta?' END"""
+ACESSO_NOME = {"lances": "Disputa com lances", "fechada": "Proposta fechada", "aviso": "Aviso público (proposta)",
+               "direta": "Direta, sem aviso", "direta?": "Provável direta (sem aviso no PNCP)"}
+DISPUTAVEIS = ("lances", "fechada", "aviso")
 
 # Depois de tanto tempo sem resultado no PNCP, desiste (órgão que não publica homologação)
 DESISTE_DIAS = 150
 
 
 def preparar(conn):
+    _migrar(conn)
+    if not conn.execute("SELECT 1 FROM acesso_conhecido LIMIT 1").fetchone():
+        arq = db.RAIZ / "dados" / "acesso_dispensas_2026.csv"
+        if arq.exists():
+            with open(arq, encoding="utf-8") as f:
+                linhas = [(r["id_pncp"], r["acesso"]) for r in csv.DictReader(f, delimiter=";") if r.get("acesso")]
+            with conn.cursor() as cur:
+                cur.executemany("INSERT INTO acesso_conhecido VALUES (%s,%s) ON CONFLICT DO NOTHING", linhas)
+    conn.commit()
+
+
+def _migrar(conn):
     for m in MIGRACOES:
         x = re.match(r"ALTER TABLE (\w+) ADD COLUMN IF NOT EXISTS (\w+)", m)
         if x and conn.execute("""SELECT 1 FROM information_schema.columns WHERE table_schema = current_schema()

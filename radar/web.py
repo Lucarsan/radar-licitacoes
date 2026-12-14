@@ -314,6 +314,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
             continue
         o["categorias"] = [c for c in cs if not alvo or c in alvo] + [c for c in cs if alvo and c not in alvo]
         o["acesso"], o["acesso_nome"] = acesso(o["disputa"])
+        o["terceiro"] = modulos.e_terceiro(o["objeto"])
         out.append(o)
     return out
 
@@ -371,11 +372,15 @@ def _resultado_sql():
               AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%'"""
 
 
+MODOS_ENC = [("disputaveis", "Só as que dava para disputar"), ("", "Todas"), ("lances", "Disputa com lances"),
+             ("aviso", "Aviso público (proposta)"), ("fechada", "Proposta fechada"), ("direta", "Direta, sem aviso"),
+             ("direta?", "Provável direta (sem aviso no PNCP)")]
 PERIODOS = [("90", "Últimos 90 dias"), ("180", "Últimos 6 meses"), ("365", "Últimos 12 meses"), ("", "Tudo")]
 
 
 @app.get("/encerradas", response_class=HTMLResponse)
 def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "365", res: str = "",
+                     modo: str = "disputaveis", sis: str = "entregavel",
                      u=Depends(usuario), conn=Depends(conexao)):
     """Licitações de sistemas que já fecharam: quem ganhou, por quanto e o desconto sobre o estimado."""
     agora = db.agora()
@@ -391,18 +396,31 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
                (SELECT sum(coalesce(nullif(ci.valor_total, 0), ci.quantidade * ci.valor_unit_est)) FROM compra_itens ci
                 WHERE ci.compra_id = c.id AND EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id
                   AND r.item = ci.numero AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%')) est_venc,
-               (SELECT count(DISTINCT r.cnpj_forn) FROM compra_resultados r WHERE r.compra_id = c.id) n_forn
-        FROM compras c
+               (SELECT count(DISTINCT r.cnpj_forn) FROM compra_resultados r WHERE r.compra_id = c.id) n_forn,
+               {encerradas.ACESSO_SQL} acesso
+        FROM compras c LEFT JOIN acesso_conhecido k ON k.compra_id = c.id
         WHERE c.eh_sistema AND c.duplicata_de IS NULL AND coalesce(c.encerramento, c.publicado) < %(agora)s
           AND coalesce(c.encerramento, c.publicado) >= %(desde)s AND c.modalidade_id = ANY(%(mods)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s
                OR EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id AND r.fornecedor ILIKE %(ql)s))
         ORDER BY quando DESC""", dict(agora=agora, desde=desde, mods=mods, q=q, ql=f"%{q}%")).fetchall()
     cols = ["id", "municipio", "orgao", "modalidade", "disputa", "quando", "objeto", "estimado", "situacao", "resultado_ok",
-            "plataforma", "vencedores", "total_venc", "itens_venc", "n_itens", "est_venc", "n_forn"]
+            "plataforma", "vencedores", "total_venc", "itens_venc", "n_itens", "est_venc", "n_forn", "acesso"]
     lista, ranking, descontos = [], {}, []
+    cont_modo = {}  # quantas em cada modo de acesso (dentro do filtro de tipo de sistema), para o seletor
     for r in rows:
         o = dict(zip(cols, r))
+        o["acesso_nome"] = encerradas.ACESSO_NOME.get(o["acesso"], o["acesso"])
+        o["terceiro"] = modulos.e_terceiro(o["objeto"])
+        o["disputavel"] = o["acesso"] in encerradas.DISPUTAVEIS
+        if sis == "entregavel" and o["terceiro"] or sis == "terceiro" and not o["terceiro"]:
+            continue
+        cont_modo[""] = cont_modo.get("", 0) + 1
+        cont_modo[o["acesso"]] = cont_modo.get(o["acesso"], 0) + 1
+        if o["disputavel"]:
+            cont_modo["disputaveis"] = cont_modo.get("disputaveis", 0) + 1
+        if modo == "disputaveis" and not o["disputavel"] or modo not in ("", "disputaveis") and o["acesso"] != modo:
+            continue
         sit = (o["situacao"] or "").lower()
         o["caiu"] = sit.startswith(("revogada", "anulada"))
         o["completo"] = bool(o["itens_venc"]) and o["itens_venc"] >= (o["n_itens"] or 0)
@@ -425,6 +443,7 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
     import statistics
     top = sorted(ranking.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:12]
     return render(req, "encerradas.html", lista=lista[:400], total=len(lista), q=q, tipo=tipo, periodo=periodo, res=res,
+                  modo=modo, sis=sis, cont_modo=cont_modo, modos=MODOS_ENC,
                   periodos=PERIODOS, top=top, agora=agora,
                   com_venc=sum(1 for o in lista if o["vencedores"]), n_empresas=len(ranking),
                   desc_med=statistics.median(descontos) if descontos else None, n_desc=len(descontos))

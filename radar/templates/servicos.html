@@ -61,7 +61,7 @@
         <div class="tiny muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
         <div class="tiny muted">{{ o.modalidade }}{% if o.srp %} · registro de preços{% endif %}</div></td>
       <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:180] }}{% if (o.objeto or '')|length > 180 %}…{% endif %}</td>
-      <td><span class="badge {{ 'b-ok' if o.acesso == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ o.disputa or 'não informado' }}">{{ o.acesso_nome }}</span>
+      <td><span class="badge {{ 'b-ok' if o.acesso == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ o.disputa or 'não informado' }}">{{ o.acesso_nome }}</span>{% if o.terceiro %} <span class="badge b-warn" title="Revenda de produto de outra empresa (Office, Power BI, Adobe...)">Revenda de licença</span>{% endif %}
         {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}</td>
       <td class="small">{{ o.plataforma or '—' }}</td>
       <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span>
