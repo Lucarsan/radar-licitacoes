@@ -283,7 +283,8 @@ def sincronizar(conn, cfg=None):
         return None
     try:
         req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "radar-licitacoes"})
-        with urllib.request.urlopen(req, timeout=30) as r:
+        # o sistema roda no plano free do Render: parado, a primeira resposta leva ~50 s
+        with urllib.request.urlopen(req, timeout=90) as r:
             dados = json.loads(r.read().decode("utf-8"))
         return aplicar_manifesto(conn, dados)
     except Exception as ex:  # noqa: BLE001 — guarda o erro para a página mostrar
