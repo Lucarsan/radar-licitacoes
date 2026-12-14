@@ -498,20 +498,35 @@ def modulos_painel(req: Request, ver: str = "pode", cat: str = "", u=Depends(usu
                   estado_nome=modulos.ESTADO_NOME, estado_por_nome={m["nome"]: m["estado"] for m in mods}, cont_estado=cont_estado, abertas_mod=abertas_mod, por_sit=por_sit,
                   sit_grupos=SIT_GRUPOS, sit_nome=modulos.SITUACAO_NOME, ver=ver, lista=por_sit[ver], destrava=destrava,
                   agora=agora, fase_nome=FASE_NOME, nomes_mod=[m["nome"] for m in mods if m["nome"] != modulos.GERAL],
-                  fora=modulos.FORA, geral=modulos.GERAL, salvo=req.query_params.get("salvo"))
+                  fora=modulos.FORA, geral=modulos.GERAL, salvo=req.query_params.get("salvo"),
+                  manifesto=cfg.get("manifesto") or {}, manifesto_url=modulos.manifesto_url(cfg),
+                  url_por_env=bool(os.environ.get("MANIFESTO_URL")))
 
 
-@app.post("/modulos/{mid}/estado")
-def modulo_estado(req: Request, mid: int, estado: str = Form(...), notas: str | None = Form(None), volta: str = Form(""),
-                  u=Depends(usuario), conn=Depends(conexao)):
-    if estado not in modulos.ESTADO_NOME:
-        raise HTTPException(400, "estado inválido")
-    if notas is None:
-        conn.execute("UPDATE sis_modulos SET estado=%s, atualizado=now() WHERE id=%s", (estado, mid))
+@app.post("/modulos/sincronizar")
+def modulos_sincronizar(req: Request, url: str | None = Form(None), u=Depends(usuario), conn=Depends(conexao)):
+    """Lê agora o manifesto do sistema (e grava o endereço, se veio do formulário)."""
+    if url is not None:
+        db.set_cfg(conn, "manifesto_url", url.strip())
+        conn.commit()
+    modulos.sincronizar(conn)
+    return RedirectResponse("/modulos#manifesto", status_code=303)
+
+
+@app.post("/modulos/{mid}/cliente")
+def modulo_cliente(req: Request, mid: int, cliente: str = Form(""), notas: str | None = Form(None), volta: str = Form(""),
+                   u=Depends(usuario), conn=Depends(conexao)):
+    """Único dado marcado à mão: se há cliente usando o módulo de verdade (é o que gera atestado). O resto vem do sistema."""
+    if notas is not None:
+        conn.execute("UPDATE sis_modulos SET notas=%s WHERE id=%s", (notas.strip(), mid))
+    if cliente:
+        conn.execute("UPDATE sis_modulos SET estado='cliente', atualizado=now() WHERE id=%s", (mid,))
     else:
-        conn.execute("UPDATE sis_modulos SET estado=%s, notas=%s, atualizado=now() WHERE id=%s", (estado, notas.strip(), mid))
+        conn.execute("UPDATE sis_modulos SET estado='nao_iniciado', atualizado=now() WHERE id=%s AND estado='cliente'", (mid,))
     conn.commit()
-    return RedirectResponse(_volta_mod(volta, f"/modulos#m{mid}"), status_code=303)
+    if not cliente:
+        modulos.sincronizar(conn)  # devolve o estado que o sistema informa
+    return RedirectResponse(_volta_mod(volta, f"/modulos/{mid}"), status_code=303)
 
 
 @app.get("/modulos/{mid}", response_class=HTMLResponse)
@@ -526,22 +541,8 @@ def modulo_ver(req: Request, mid: int, todos: int = 0, q: str = "", u=Depends(us
     reqs = [dict(zip(["id", "texto", "trs", "pct", "meses", "prioridade", "exemplo", "feito"], r)) for r in reqs]
     cfg = db.cfg(conn)
     lics = [o for o in modulos.abertas(conn, cfg) if m["nome"] in o["modulos"]]
-    return render(req, "modulo.html", m=m, reqs=reqs, todos=todos, q=q, estados=modulos.ESTADOS, lics=lics,
+    return render(req, "modulo.html", m=m, reqs=reqs, todos=todos, q=q, estado_nome=modulos.ESTADO_NOME, lics=lics,
                   sit_nome=modulos.SITUACAO_NOME, agora=db.agora(), salvo=req.query_params.get("salvo"))
-
-
-@app.post("/modulos/{mid}/requisitos")
-async def modulo_requisitos(req: Request, mid: int, u=Depends(usuario), conn=Depends(conexao)):
-    form = await req.form()
-    mostrados = [int(x) for x in form.getlist("mostrado") if str(x).isdigit()]
-    feitos = {int(x) for x in form.getlist("feito") if str(x).isdigit()}
-    for rid in mostrados:
-        conn.execute("""UPDATE sis_requisitos SET feito=%s, feito_em = CASE WHEN %s AND NOT feito THEN now()
-                        WHEN NOT %s THEN NULL ELSE feito_em END WHERE id=%s AND modulo_id=%s""",
-                     (rid in feitos, rid in feitos, rid in feitos, rid, mid))
-    conn.execute("UPDATE sis_modulos SET atualizado=now() WHERE id=%s", (mid,))
-    conn.commit()
-    return RedirectResponse(_volta_mod(str(form.get("volta") or ""), f"/modulos/{mid}?salvo=1"), status_code=303)
 
 
 @app.post("/compra/{cid:path}/modulos")

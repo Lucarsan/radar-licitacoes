@@ -11,15 +11,16 @@
   {{ ab.kpi('Mediana homologada', brl(m.mediana, 0) if m.mediana else '—') }}
 </div>
 
-<form method="post" action="/modulos/{{ m.id }}/estado" class="panel">
+<form method="post" action="/modulos/{{ m.id }}/cliente" class="panel">
   <input type="hidden" name="volta" value="/modulos/{{ m.id }}?salvo=1">
+  <p>Estado informado pelo sistema: <span class="badge {{ 'b-ok' if m.estado in ('demonstrar', 'cliente') else ('b-warn' if m.estado == 'construcao' else '') }}">{{ estado_nome[m.estado] }}</span></p>
   <div class="row">
-    <label>Estado
-      <select name="estado">{% for k, n in estados %}<option value="{{ k }}" {{ 'selected' if m.estado == k }}>{{ n }}</option>{% endfor %}</select></label>
-    <label style="flex:1">Notas (o que já existe, cliente que usa, link da demonstração…)
+    <label><input type="checkbox" name="cliente" value="1" {{ 'checked' if m.estado == 'cliente' }}> Tem cliente usando de verdade (gera atestado)</label>
+    <label style="flex:1">Notas (cliente, contrato, link da demonstração…)
       <input type="text" name="notas" value="{{ m.notas }}"></label>
     <button class="pri">Salvar</button>
   </div>
+  <p class="tiny muted">Estado e requisitos vêm sozinhos do sistema. Só o "cliente usando" é marcado aqui, porque o sistema não tem como saber.</p>
   {% if m.hoje %}<p class="tiny muted">ficoupronto hoje (levantamento de dez/2026): {{ m.hoje }}</p>{% endif %}
   {% if m.exemplo %}<p class="tiny"><a href="{{ m.exemplo }}" target="_blank" rel="noopener">Exemplo de licitação que pediu este módulo</a></p>{% endif %}
 </form>
@@ -37,27 +38,22 @@
   <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar nos requisitos"></label>
   <label><input type="checkbox" name="todos" value="1" {{ 'checked' if todos }} onchange="this.form.submit()"> Mostrar também os pedidos em só 2 ou 3 TRs</label>
 </form>
-<p class="small muted">Cada linha junta frases parecidas de TRs diferentes. <b>TRs</b> = em quantos termos de referência apareceu. Marque o que o sistema já faz e salve.</p>
+<p class="small muted">Cada linha junta frases parecidas de TRs diferentes. <b>TRs</b> = em quantos termos de referência apareceu. <b>Cumpre</b> vem do sistema (requisito coberto por teste que passa).</p>
 {% if reqs %}
-<form method="post" action="/modulos/{{ m.id }}/requisitos">
-  <input type="hidden" name="volta" value="/modulos/{{ m.id }}?salvo=1{{ '&todos=1' if todos }}{{ ('&q=' ~ q|urlencode) if q }}">
-  <table class="tbl">
-    <thead><tr><th>Já faz</th><th>Requisito</th><th class="r">TRs</th><th>Prioridade</th><th></th></tr></thead>
-    <tbody>
-    {% for r in reqs %}
-      <tr>
-        <td><input type="hidden" name="mostrado" value="{{ r.id }}">
-          <input type="checkbox" id="r{{ r.id }}" name="feito" value="{{ r.id }}" {{ 'checked' if r.feito }}></td>
-        <td class="small"><label for="r{{ r.id }}">{{ r.texto }}</label></td>
-        <td class="r">{{ r.trs }}</td>
-        <td><span class="badge {{ 'b-acc' if r.prioridade == 'Alta' else ('b-info' if r.prioridade == 'Média' else '') }}">{{ r.prioridade }}</span></td>
-        <td>{% if r.exemplo %}<a class="tiny" href="{{ r.exemplo }}" target="_blank" rel="noopener">TR</a>{% endif %}</td>
-      </tr>
-    {% endfor %}
-    </tbody>
-  </table>
-  <div class="row"><button class="pri">Salvar requisitos marcados</button></div>
-</form>
+<table class="tbl">
+  <thead><tr><th>Cumpre</th><th>Requisito</th><th class="r">TRs</th><th>Prioridade</th><th></th></tr></thead>
+  <tbody>
+  {% for r in reqs %}
+    <tr>
+      <td>{% if r.feito %}<span class="badge b-ok" aria-label="cumpre">✓</span>{% else %}<span class="muted" aria-label="ainda não">—</span>{% endif %}</td>
+      <td class="small">{{ r.texto }}</td>
+      <td class="r">{{ r.trs }}</td>
+      <td><span class="badge {{ 'b-acc' if r.prioridade == 'Alta' else ('b-info' if r.prioridade == 'Média' else '') }}">{{ r.prioridade }}</span></td>
+      <td>{% if r.exemplo %}<a class="tiny" href="{{ r.exemplo }}" target="_blank" rel="noopener">TR</a>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
 {% else %}
 <div class="panel muted">{% if not todos and not q and m.total %}Nenhum requisito deste módulo apareceu em 4 ou mais TRs. <a href="/modulos/{{ m.id }}?todos=1">Ver os {{ m.total }} pedidos em 2 ou 3 TRs</a>.{% else %}Nenhum requisito encontrado.{% endif %}</div>
 {% endif %}
