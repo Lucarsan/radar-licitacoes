@@ -1,0 +1,203 @@
+"""Licitações de sistemas já encerradas: quem ganhou, por quanto, e os documentos da disputa (ata, resultado).
+
+O robô (coletor) chama `atualizar` a cada rodada: marca quais licitações do banco são de sistemas, busca no PNCP o
+resultado das que já fecharam (vencedor e valor de cada item) e a lista de arquivos (onde fica a ata).
+`importar` traz licitações antigas pelo número do PNCP (ex.: as de sistemas de 2026 da varredura), para o histórico:
+
+    python -m radar.encerradas                       # rodada normal (o coletor já chama)
+    python -m radar.encerradas --importar dados/sistemas_2026_ids.csv
+
+O PNCP só tem o vencedor de cada item (e, no registro de preços, os demais classificados). Quem mais disputou, os
+lances e por que alguém foi desclassificado ficam na ata da sessão, que aparece entre os arquivos.
+"""
+import argparse
+import csv
+import re
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import timedelta
+
+from . import db, pncp, servicos
+
+MIGRACOES = [
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS eh_sistema boolean",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS historico boolean NOT NULL DEFAULT false",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_homologado numeric",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS resultado_em timestamptz",
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS resultado_ok boolean NOT NULL DEFAULT false",
+    """CREATE TABLE IF NOT EXISTS compra_resultados (
+         compra_id text REFERENCES compras(id) ON DELETE CASCADE, item int, seq int, fornecedor text, cnpj_forn text,
+         porte text, quantidade numeric, valor_unit numeric, valor_total numeric, ordem int, situacao text, data date,
+         PRIMARY KEY (compra_id, item, seq))""",
+    "CREATE INDEX IF NOT EXISTS compras_sistema_enc ON compras (encerramento) WHERE eh_sistema",
+]
+
+# Depois de tanto tempo sem resultado no PNCP, desiste (órgão que não publica homologação)
+DESISTE_DIAS = 150
+
+
+def preparar(conn):
+    for m in MIGRACOES:
+        x = re.match(r"ALTER TABLE (\w+) ADD COLUMN IF NOT EXISTS (\w+)", m)
+        if x and conn.execute("""SELECT 1 FROM information_schema.columns WHERE table_schema = current_schema()
+                                 AND table_name=%s AND column_name=%s""", x.groups()).fetchone():
+            continue
+        conn.execute(m)
+    conn.commit()
+
+
+def classificar(conn):
+    """Marca eh_sistema nas licitações ainda não olhadas (objeto + itens, a mesma regra das oportunidades)."""
+    rows = conn.execute("""
+        SELECT c.id, c.objeto, (SELECT left(string_agg(ci.descricao, ' | ' ORDER BY ci.numero), 4000)
+                                FROM compra_itens ci WHERE ci.compra_id = c.id)
+        FROM compras c WHERE c.eh_sistema IS NULL AND c.itens_ok""").fetchall()
+    sim = [r[0] for r in rows if servicos.SISTEMAS in servicos.classificar(r[1], r[2])]
+    nao = [r[0] for r in rows if r[0] not in set(sim)]
+    conn.execute("UPDATE compras SET eh_sistema = true WHERE id = ANY(%s)", (sim,))
+    conn.execute("UPDATE compras SET eh_sistema = false WHERE id = ANY(%s)", (nao,))
+    conn.commit()
+    return len(sim), len(nao)
+
+
+def _resultados(cnpj, ano, seq):
+    """Compra (situação, valor homologado), itens e resultados de cada item, direto do PNCP."""
+    c = pncp.get(f"{pncp.BASE}/consulta/v1/orgaos/{cnpj}/compras/{ano}/{seq}", tentativas=3) or {}
+    its = pncp.itens(cnpj, ano, seq)
+    res = []
+    for i in its:
+        if not i.get("temResultado"):
+            continue
+        for x in pncp.get(f"{pncp.BASE}/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/itens/{i['numeroItem']}/resultados",
+                          tentativas=3) or []:
+            res.append((i["numeroItem"], x))
+    arqs = pncp.arquivos(cnpj, ano, seq)
+    return c, its, res, arqs
+
+
+def _gravar(conn, cid, c, its, res, arqs, encerramento):
+    if its:
+        conn.execute("DELETE FROM compra_itens WHERE compra_id=%s", (cid,))
+        with conn.cursor() as cur:
+            cur.executemany("""INSERT INTO compra_itens(compra_id,numero,descricao,quantidade,unidade,valor_unit_est,
+                               valor_total,beneficio,situacao,catmat) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                               ON CONFLICT DO NOTHING""",
+                            [(cid, i["numeroItem"], " ".join((i.get("descricao") or "").split()), i.get("quantidade"),
+                              i.get("unidadeMedida"), i.get("valorUnitarioEstimado"), i.get("valorTotal"),
+                              i.get("tipoBeneficioNome"), i.get("situacaoCompraItemNome"), i.get("catalogoCodigoItem"))
+                             for i in its])
+    conn.execute("DELETE FROM compra_resultados WHERE compra_id=%s", (cid,))
+    with conn.cursor() as cur:
+        cur.executemany("""INSERT INTO compra_resultados VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+                           ON CONFLICT DO NOTHING""",
+                        [(cid, item, x.get("sequencialResultado") or k, x.get("nomeRazaoSocialFornecedor"),
+                          x.get("niFornecedor"), x.get("porteFornecedorNome"), x.get("quantidadeHomologada"),
+                          x.get("valorUnitarioHomologado"), x.get("valorTotalHomologado"), x.get("ordemClassificacaoSrp"),
+                          x.get("situacaoCompraItemResultadoNome"), (x.get("dataResultado") or "")[:10] or None)
+                         for k, (item, x) in enumerate(res)])
+    for a in arqs or []:
+        conn.execute("INSERT INTO compra_arquivos VALUES (%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING",
+                     (cid, a.get("sequencialDocumento"), a.get("titulo"), a.get("tipoDocumentoNome"), a.get("url")))
+    sit = c.get("situacaoCompraNome")
+    # pronto quando todo item tem resultado (ou foi cancelado/deserto), a compra caiu, ou já passou tempo demais
+    itens_fechados = its and all(i.get("temResultado") or (i.get("situacaoCompraItemId") or 1) != 1 for i in its)
+    velha = encerramento and encerramento < db.agora() - timedelta(days=DESISTE_DIAS)
+    ok = bool(itens_fechados or (sit or "").lower().startswith(("revogada", "anulada")) or velha)
+    conn.execute("""UPDATE compras SET situacao = coalesce(%s, situacao), valor_homologado = %s, resultado_em = now(),
+                    resultado_ok = %s, itens_ok = true, arquivos_ok = arquivos_ok OR %s WHERE id = %s""",
+                 (sit, c.get("valorTotalHomologado"), ok, bool(arqs), cid))
+
+
+def atualizar(conn, limite=150, segundos=240):
+    """Resultado das licitações de sistemas encerradas (as mais recentes primeiro) e arquivos das abertas."""
+    print("sistemas marcados (sim, não):", classificar(conn), flush=True)
+    pend = conn.execute("""
+        SELECT id, cnpj, ano, seq, encerramento FROM compras
+        WHERE eh_sistema AND NOT resultado_ok AND duplicata_de IS NULL
+          AND (encerramento < %(agora)s OR NOT arquivos_ok)
+          AND (resultado_em IS NULL OR resultado_em < now() - interval '20 hours')
+        ORDER BY (encerramento < %(agora)s) DESC, encerramento DESC LIMIT %(lim)s""",
+        dict(agora=db.agora(), lim=limite)).fetchall()
+    fim = time.time() + segundos
+    feitas = 0
+
+    def um(r):
+        if time.time() > fim:
+            return r, None
+        try:
+            return r, _resultados(r[1], r[2], r[3])
+        except Exception as ex:  # noqa: BLE001
+            print("resultado falhou", r[0], ex, flush=True)
+            return r, None
+
+    with ThreadPoolExecutor(4) as ex:
+        for r, dados in ex.map(um, pend):
+            if dados is None:
+                continue
+            c, its, res, arqs = dados
+            if r[4] and r[4] > db.agora():  # ainda aberta: só os arquivos (o resultado vem depois)
+                for a in arqs or []:
+                    conn.execute("INSERT INTO compra_arquivos VALUES (%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING",
+                                 (r[0], a.get("sequencialDocumento"), a.get("titulo"), a.get("tipoDocumentoNome"), a.get("url")))
+                conn.execute("UPDATE compras SET arquivos_ok = true WHERE id = %s", (r[0],))
+            else:
+                _gravar(conn, r[0], c, its, res, arqs, r[4])
+            conn.commit()
+            feitas += 1
+    print(f"encerradas: {feitas} de {len(pend)} pendentes atualizadas", flush=True)
+    return feitas
+
+
+_ID = re.compile(r"(\d{14})-\d-0*(\d+)/(\d{4})")
+
+
+def importar(conn, arquivo):
+    """Traz para o banco as licitações de um CSV com a coluna id_pncp (ex.: varredura de sistemas de 2026)."""
+    from .coletor import gravar_compras
+    with open(arquivo, encoding="utf-8-sig") as f:
+        ids = [r["id_pncp"] for r in csv.DictReader(f, delimiter=";") if r.get("id_pncp")]
+    ja = {r[0] for r in conn.execute("SELECT id FROM compras WHERE id = ANY(%s) AND resultado_ok", (ids,)).fetchall()}
+    ids = [i for i in ids if i not in ja]
+    print(f"importar: {len(ids)} licitações ({len(ja)} já estavam completas)", flush=True)
+
+    def um(cid):
+        m = _ID.match(cid)
+        if not m:
+            return cid, None
+        try:
+            return cid, _resultados(m.group(1), int(m.group(3)), int(m.group(2)))
+        except Exception as ex:  # noqa: BLE001
+            print("importar falhou", cid, ex, flush=True)
+            return cid, None
+
+    n = 0
+    with ThreadPoolExecutor(4) as ex:
+        for cid, dados in ex.map(um, ids):
+            if not dados or not dados[0].get("numeroControlePNCP"):
+                continue
+            c, its, res, arqs = dados
+            novas, _ = gravar_compras(conn, [c])
+            if novas:  # não estava no radar: entra como histórico
+                conn.execute("UPDATE compras SET historico = true WHERE id = %s", (cid,))
+            conn.execute("UPDATE compras SET eh_sistema = true WHERE id = %s", (cid,))
+            enc = conn.execute("SELECT encerramento FROM compras WHERE id=%s", (cid,)).fetchone()[0]
+            _gravar(conn, cid, c, its, res, arqs, enc)
+            conn.commit()
+            n += 1
+            if n % 50 == 0:
+                print(f"  {n} importadas", flush=True)
+    print(f"importar: {n} gravadas", flush=True)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--importar")
+    ap.add_argument("--limite", type=int, default=150)
+    a = ap.parse_args()
+    cx = db.conectar()
+    db.preparar(cx)
+    preparar(cx)
+    if a.importar:
+        importar(cx, a.importar)
+    else:
+        atualizar(cx, a.limite)

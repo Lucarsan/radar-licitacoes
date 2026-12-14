@@ -30,3 +30,8 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           PAINEL_URL: ${{ vars.PAINEL_URL }}
         run: python -m radar.coletor
+      - name: Resultados das licitações de sistemas encerradas
+        if: always()
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python -m radar.encerradas --limite 150

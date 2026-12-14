@@ -78,6 +78,33 @@
   <div class="tiny muted">Leia o termo de referência: a descrição do painel nem sempre é igual à do TR (embalagem, medida, marca, amostra).</div>
 </section>
 
+{% if resultado %}
+<section class="panel" id="resultado">
+  <div class="spread"><h2>Resultado</h2>
+    {% if resultado.total_venc %}<div style="text-align:right"><div class="lucro">{{ brl(resultado.total_venc, 0) }}</div>
+      <div class="tiny muted">estimado {{ brl(resultado.total_est, 0) }}{% if resultado.desconto is not none %} · {{ pct(resultado.desconto) }} abaixo{% endif %}</div></div>{% endif %}</div>
+  <table class="lics">
+    <thead><tr><th>Item</th><th>Quem ganhou</th><th class="r">Estimado</th><th class="r">Homologado</th><th>Outros classificados</th></tr></thead>
+    <tbody>
+    {% for i in resultado.itens %}
+      <tr>
+        <td class="small" style="max-width:340px">{{ i.numero }}. {{ (i.descricao or '')[:140] }}{% if (i.descricao or '')|length > 140 %}…{% endif %}</td>
+        <td class="small">{% if i.venc %}<b>{{ i.venc.nome }}</b><div class="tiny muted">{{ i.venc.cnpj }}{% if i.venc.porte %} · {{ i.venc.porte }}{% endif %}{% if i.venc.data %} · {{ i.venc.data.strftime('%d/%m/%Y') }}{% endif %}</div>
+          {% else %}<span class="tiny muted">{{ i.situacao or 'Sem resultado' }}</span>{% endif %}</td>
+        <td class="r nowrap small">{{ brl(i.estimado, 0) if i.estimado else '—' }}</td>
+        <td class="r nowrap">{% if i.venc and i.venc.total %}<b>{{ brl(i.venc.total, 2) }}</b>{% if i.desconto is not none %}<div class="tiny {{ 'urg' if i.desconto > 0.25 else 'muted' }}">{{ pct(i.desconto) }} abaixo</div>{% endif %}{% else %}—{% endif %}</td>
+        <td class="tiny">{% for f in i.forn if f is not sameas i.venc %}<div>{% if f.ordem %}{{ f.ordem }}º · {% endif %}{{ f.nome }}{% if f.total %} · {{ brl(f.total, 0) }}{% endif %}{% if f.cancelado %} <span class="muted">(cancelado)</span>{% endif %}</div>{% else %}<span class="muted">—</span>{% endfor %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="tiny muted" style="margin:6px 0 0">O PNCP publica o vencedor de cada item (e, no registro de preços, os demais classificados).
+    Quem mais participou, os lances e os motivos de desclassificação estão na ata da sessão{% if arqs %}: veja os arquivos acima{% endif %}.</p>
+</section>
+{% elif c.encerramento and c.encerramento < agora %}
+<div class="panel small muted">Esta licitação já fechou. O resultado ainda não foi publicado no PNCP (o robô confere todo dia).</div>
+{% endif %}
+
 {% if notas %}
 <section class="panel" id="notas">
   <h3>O que já sabemos</h3>

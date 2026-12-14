@@ -1,0 +1,31 @@
+name: Histórico de licitações de sistemas
+
+# Importa para o banco as licitações de sistemas já encerradas (lista em dados/), com vencedor, valor e arquivos.
+# Roda quando a lista muda ou à mão.
+on:
+  push:
+    paths:
+      - dados/sistemas_*_ids.csv
+      - .github/workflows/encerradas.yml
+  workflow_dispatch: {}
+
+concurrency:
+  group: historico-sistemas
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Importar
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          for f in dados/sistemas_*_ids.csv; do python -m radar.encerradas --importar "$f"; done

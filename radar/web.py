@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, julgamento, match, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, encerradas, julgamento, match, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -119,6 +119,7 @@ def _preparar():
     if os.environ.get("DATABASE_URL"):
         c = db.conectar()
         db.preparar(c)
+        encerradas.preparar(c)
         try:
             duplicadas.marcar(c)
         except Exception as ex:  # noqa: BLE001
@@ -363,6 +364,99 @@ def servicos_antigo(req: Request):
                             status_code=303)
 
 
+# ------------------------------------------------------------------ encerradas
+def _resultado_sql():
+    """Vencedores (1º de cada item, sem os cancelados) de cada licitação."""
+    return """FROM compra_resultados r WHERE r.compra_id = c.id AND coalesce(r.ordem, 1) = 1
+              AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%'"""
+
+
+PERIODOS = [("90", "Últimos 90 dias"), ("180", "Últimos 6 meses"), ("365", "Últimos 12 meses"), ("", "Tudo")]
+
+
+@app.get("/encerradas", response_class=HTMLResponse)
+def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "365", res: str = "",
+                     u=Depends(usuario), conn=Depends(conexao)):
+    """Licitações de sistemas que já fecharam: quem ganhou, por quanto e o desconto sobre o estimado."""
+    agora = db.agora()
+    mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) or [4, 6, 7, 8]
+    desde = agora - timedelta(days=int(periodo)) if periodo.isdigit() else datetime(2000, 1, 1)
+    rows = conn.execute(f"""
+        SELECT c.id, c.municipio, c.orgao, c.modalidade, c.disputa, coalesce(c.encerramento, c.publicado) quando,
+               c.objeto, {VALOR_SQL} estimado, c.situacao, c.resultado_ok, c.plataforma,
+               (SELECT string_agg(DISTINCT r.fornecedor, ' | ') {_resultado_sql()}) vencedores,
+               (SELECT sum(r.valor_total) {_resultado_sql()}) total_venc,
+               (SELECT count(DISTINCT r.item) {_resultado_sql()}) itens_venc,
+               (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id = c.id) n_itens,
+               (SELECT sum(coalesce(nullif(ci.valor_total, 0), ci.quantidade * ci.valor_unit_est)) FROM compra_itens ci
+                WHERE ci.compra_id = c.id AND EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id
+                  AND r.item = ci.numero AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%')) est_venc,
+               (SELECT count(DISTINCT r.cnpj_forn) FROM compra_resultados r WHERE r.compra_id = c.id) n_forn
+        FROM compras c
+        WHERE c.eh_sistema AND c.duplicata_de IS NULL AND coalesce(c.encerramento, c.publicado) < %(agora)s
+          AND coalesce(c.encerramento, c.publicado) >= %(desde)s AND c.modalidade_id = ANY(%(mods)s)
+          AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s
+               OR EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id AND r.fornecedor ILIKE %(ql)s))
+        ORDER BY quando DESC""", dict(agora=agora, desde=desde, mods=mods, q=q, ql=f"%{q}%")).fetchall()
+    cols = ["id", "municipio", "orgao", "modalidade", "disputa", "quando", "objeto", "estimado", "situacao", "resultado_ok",
+            "plataforma", "vencedores", "total_venc", "itens_venc", "n_itens", "est_venc", "n_forn"]
+    lista, ranking, descontos = [], {}, []
+    for r in rows:
+        o = dict(zip(cols, r))
+        sit = (o["situacao"] or "").lower()
+        o["caiu"] = sit.startswith(("revogada", "anulada"))
+        o["completo"] = bool(o["itens_venc"]) and o["itens_venc"] >= (o["n_itens"] or 0)
+        # desconto sobre o estimado só dos itens que têm vencedor (item deserto não puxa a conta)
+        o["desconto"] = (1 - float(o["total_venc"]) / float(o["est_venc"])) if o["total_venc"] and o["est_venc"] else None
+        if res == "com" and not o["vencedores"] or res == "sem" and o["vencedores"]:
+            continue
+        if o["desconto"] is not None and -0.5 < o["desconto"] < 0.95:
+            descontos.append(o["desconto"])
+        for v in (o["vencedores"] or "").split(" | "):
+            if v:
+                k = ranking.setdefault(v, [0, 0.0])
+                k[0] += 1
+        lista.append(o)
+    for r in conn.execute(f"""SELECT r.fornecedor, sum(r.valor_total) FROM compras c JOIN compra_resultados r ON r.compra_id = c.id
+                              WHERE c.id = ANY(%s) AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%'
+                              GROUP BY 1""", ([o["id"] for o in lista],)).fetchall():
+        if r[0] in ranking:
+            ranking[r[0]][1] = float(r[1] or 0)
+    import statistics
+    top = sorted(ranking.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:12]
+    return render(req, "encerradas.html", lista=lista[:400], total=len(lista), q=q, tipo=tipo, periodo=periodo, res=res,
+                  periodos=PERIODOS, top=top, agora=agora,
+                  com_venc=sum(1 for o in lista if o["vencedores"]), n_empresas=len(ranking),
+                  desc_med=statistics.median(descontos) if descontos else None, n_desc=len(descontos))
+
+
+def _resultado_compra(conn, cid):
+    """Resultado item a item (vencedor, valor, desconto e demais classificados) para a página da licitação."""
+    rows = conn.execute("""
+        SELECT ci.numero, ci.descricao, ci.quantidade, ci.valor_total, ci.valor_unit_est, ci.situacao,
+               r.fornecedor, r.cnpj_forn, r.porte, r.valor_unit, r.valor_total, r.ordem, r.situacao, r.data
+        FROM compra_itens ci LEFT JOIN compra_resultados r ON r.compra_id = ci.compra_id AND r.item = ci.numero
+        WHERE ci.compra_id = %s ORDER BY ci.numero, coalesce(r.ordem, 1), r.seq""", (cid,)).fetchall()
+    if not any(r[6] for r in rows):
+        return None
+    itens = {}
+    for r in rows:
+        i = itens.setdefault(r[0], dict(numero=r[0], descricao=r[1], qtd=r[2], estimado=r[3] or ((r[2] or 0) * (r[4] or 0)),
+                                        situacao=r[5], forn=[]))
+        if r[6]:
+            i["forn"].append(dict(nome=r[6], cnpj=r[7], porte=r[8], unit=r[9], total=r[10], ordem=r[11],
+                                  cancelado=(r[12] or "").lower().startswith("cancel"), data=r[13]))
+    for i in itens.values():
+        v = next((f for f in i["forn"] if not f["cancelado"]), None)
+        i["venc"] = v
+        i["desconto"] = (1 - float(v["total"]) / float(i["estimado"])) if v and v["total"] and i["estimado"] else None
+    total_est = sum(float(i["estimado"] or 0) for i in itens.values() if i["venc"])
+    total_venc = sum(float(i["venc"]["total"] or 0) for i in itens.values() if i["venc"])
+    return dict(itens=list(itens.values()), total_est=total_est, total_venc=total_venc,
+                desconto=(1 - total_venc / total_est) if total_est else None,
+                empresas=sorted({f["nome"] for i in itens.values() for f in i["forn"]}))
+
+
 # ------------------------------------------------------------------ licitação
 def _compra(conn, cid):
     r = conn.execute("""SELECT id, orgao, unidade, municipio, ibge, modalidade, disputa, encerramento, abertura, link_origem,
@@ -586,7 +680,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  lendo_valor=cid in VALOR_LENDO, subs=subs, buscando_arqs=cid in ARQ_BUSCANDO,
+                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, buscando_arqs=cid in ARQ_BUSCANDO,
                   lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
 
 
