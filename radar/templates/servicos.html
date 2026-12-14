@@ -1,13 +1,11 @@
 {% extends "base.html" %}
 {% import "_abas.html" as ab %}
-{% block title %}Serviços{% endblock %}
+{% block title %}Oportunidades de sistemas{% endblock %}
 {% block status %}{% if ultima %}<span>Última busca no PNCP</span> <b>{{ dt(ultima) }}</b> <span><i>· </i>{{ abertas }} abertas no CE</span>{% else %}O robô ainda não rodou{% endif %}{% endblock %}
 {% block topo %}{{ ab.topo('servicos', none, total, tarefa) }}{% endblock %}
 
 {% block barra %}
 <form class="barra" method="get" id="filtros">
-  {% for c in cats %}<input type="hidden" name="cat" value="{{ c }}">{% endfor %}
-  <input type="hidden" name="filtrar" value="1">
   <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto"></label>
   <label>Ordenar
     <select name="ordem" onchange="this.form.submit()">
@@ -16,6 +14,10 @@
   <label>Tipo
     <select name="tipo" onchange="this.form.submit()">
       {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão'), ('concorrencia', 'Concorrência')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
+  <label>Como entra
+    <select name="modo" onchange="this.form.submit()">
+      {% for v, n in acessos %}<option value="{{ v }}" {{ 'selected' if modo == v }}>{{ n }}{% if v %} ({{ contagem.get(v, 0) }}){% endif %}</option>{% endfor %}
     </select></label>
   <label>Raio
     <select name="raio" onchange="this.form.submit()">
@@ -29,41 +31,14 @@
 {% block body %}
 {{ ab.aviso_tarefa(tarefa, sync) }}
 <div class="kpis">
-  {{ ab.kpi('Licitações de serviço abertas', total) }}
+  {{ ab.kpi('Licitações de sistemas abertas', total) }}
+  {{ ab.kpi('Com disputa de lances', contagem.get('lances', 0)) }}
   {{ ab.kpi('Fecham em 7 dias', semana, 'urg' if semana else '') }}
   {{ ab.kpi('Valor estimado somado', brl(valor_total, 0)) }}
-  {{ ab.kpi('Categorias no filtro', (cats|length) if cats else 'todas') }}
 </div>
-
-<details class="filtro-cats" {{ 'open' if aberto }}>
-  <summary>
-    <span class="fc-tit">Filtrar por categoria de serviço</span>
-    <span class="fc-resumo small muted">{% if not cats %}Todas as categorias{% elif cats|length == 1 %}{{ cats[0] }}{% else %}{{ cats|length }} categorias selecionadas{% endif %}</span>
-  </summary>
-  <form method="get" class="fc-corpo">
-    <input type="hidden" name="filtrar" value="1">
-    {% if q %}<input type="hidden" name="q" value="{{ q }}">{% endif %}
-    {% if raio %}<input type="hidden" name="raio" value="{{ raio }}">{% endif %}
-    {% if tipo %}<input type="hidden" name="tipo" value="{{ tipo }}">{% endif %}
-    <input type="hidden" name="ordem" value="{{ ordem }}">
-    <div class="fc-grupos">
-    {% for g, itens in grupos %}
-      <fieldset class="fc-grupo">
-        <legend>{{ g }}</legend>
-        {% for c, _a, _b, _x in itens %}
-        <label class="fc-op"><input type="checkbox" name="cat" value="{{ c }}" {{ 'checked' if c in cats }}>
-          <span>{{ c }}</span><span class="fc-n">{{ contagem.get(c, 0) }}</span></label>
-        {% endfor %}
-      </fieldset>
-    {% endfor %}
-    </div>
-    <div class="row">
-      <button class="pri">Aplicar filtro</button>
-      <a class="btn" href="/servicos?filtrar=1">Limpar (todas)</a>
-      <span class="tiny muted">A escolha fica salva neste navegador. O número ao lado de cada categoria é quantas estão abertas agora.</span>
-    </div>
-  </form>
-</details>
+<p class="tiny muted">Só entram licitações com prazo de proposta aberto no PNCP: todas aqui dá para disputar. Contratação direta
+  (inexigibilidade ou dispensa sem aviso) nunca aparece. "Aviso público" é a dispensa em que o órgão recebe propostas
+  sem fase de lances: ganha o menor preço enviado.</p>
 
 {% if lista %}
 <div class="tabela-lics">
@@ -72,7 +47,7 @@
     <th>Propostas até</th>
     <th>Município · órgão</th>
     <th>Objeto</th>
-    <th>Categoria</th>
+    <th>Como entra</th>
     <th>Portal</th>
     <th class="r">Valor estimado</th>
     <th><span class="sr">Ações</span></th>
@@ -86,7 +61,7 @@
         <div class="tiny muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
         <div class="tiny muted">{{ o.modalidade }}{% if o.srp %} · registro de preços{% endif %}</div></td>
       <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:180] }}{% if (o.objeto or '')|length > 180 %}…{% endif %}</td>
-      <td>{% for c in o.categorias[:2] %}<span class="badge b-serv">{{ c }}</span> {% endfor %}{% if o.categorias|length > 2 %}<span class="tiny muted">+{{ o.categorias|length - 2 }}</span>{% endif %}
+      <td><span class="badge {{ 'b-ok' if o.acesso == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ o.disputa or 'não informado' }}">{{ o.acesso_nome }}</span>
         {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}</td>
       <td class="small">{{ o.plataforma or '—' }}</td>
       <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span>
@@ -102,9 +77,9 @@
   </tbody>
 </table>
 </div>
-{% if total > lista|length %}<p class="small muted">Mostrando {{ lista|length }} de {{ total }}. Use a busca ou as categorias para afunilar.</p>{% endif %}
+{% if total > lista|length %}<p class="small muted">Mostrando {{ lista|length }} de {{ total }}. Use a busca ou os filtros para afunilar.</p>{% endif %}
 {% else %}
-<div class="panel muted">Nenhuma licitação de serviço aberta com esses filtros. Tente mais categorias ou "CE todo".</div>
+<div class="panel muted">Nenhuma licitação de sistemas aberta com esses filtros. Tente "CE todo" ou tire a busca.</div>
 {% endif %}
-<p class="tiny muted">O radar reconhece a categoria pelo objeto e pela descrição dos itens no PNCP. Sem catálogo, não há conta de margem: o valor é o estimado pelo órgão. Quando o PNCP traz só o valor de um mês (serviço contínuo), o radar mostra o total lido no edital/TR.</p>
+<p class="tiny muted">O portal reconhece as licitações de sistemas (software, plataformas, licenças, sites, nuvem) pelo objeto e pela descrição dos itens no PNCP. O valor é o estimado pelo órgão. Quando o PNCP traz só o valor de um mês (serviço contínuo), o radar mostra o total lido no edital/TR.</p>
 {% endblock %}

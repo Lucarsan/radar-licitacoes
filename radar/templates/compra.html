@@ -16,7 +16,9 @@
 <div class="row small">
   {{ gr.selo(a) }}
   <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
-  {% if c.disputa %}<span class="badge">{{ c.disputa }}</span>{% endif %}
+  {% set ac_tipo, ac_nome = acesso(c.disputa) %}
+  {% if c.encerramento and c.encerramento > agora %}<span class="badge {{ 'b-ok' if ac_tipo == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome }}</span>
+  {% elif c.disputa %}<span class="badge">{{ c.disputa }}</span>{% endif %}
   {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
   {% if c.descartada %}<span class="badge b-bad">Marcada como "não me interessa"</span>{% endif %}
   <span>Propostas de {{ dt(c.abertura) }} até <b>{{ dt(c.encerramento) }}</b> ({{ falta(c.encerramento, agora) }})</span>
@@ -53,7 +55,8 @@
   {% for a in arqs %}
     <div><a href="{{ ('/arquivo/' ~ a[0] ~ '?c=' ~ (c.id|urlencode)) if (a[3] or '').startswith('http') else a[3] }}" target="_blank" rel="noopener">{{ a[1] }}</a> <span class="muted small">· {{ a[2] }}</span>
       {% if (a[3] or '').startswith('http') %}<a class="tiny muted" href="{{ a[3] }}" target="_blank" rel="noopener" title="Link direto do PNCP, se o do painel não abrir">(link do PNCP)</a>{% endif %}</div>
-  {% else %}<div class="muted small">Nenhum arquivo publicado no PNCP.</div>{% endfor %}
+  {% else %}{% if buscando_arqs %}<meta http-equiv="refresh" content="10"><div class="tiny muted">Buscando a lista de arquivos no PNCP… a página recarrega sozinha.</div>
+  {% else %}<div class="muted small">Nenhum arquivo publicado no PNCP.</div>{% endif %}{% endfor %}
   {% if portal_ce %}
     {% if portal_st and portal_st.status == 'buscando' %}
       <div class="small" style="margin:6px 0"><b>Buscando os anexos no portal do Estado…</b>
@@ -126,7 +129,7 @@
     {% if itens|length == 1 %}<b>O lance é um preço só para tudo:</b> para entrar, precisa cotar e entregar os {{ subs.n }} itens.{% endif %}
     {% if c.srp %} Registro de preços: as quantidades são o máximo que o órgão pode pedir.{% endif %}</div>
   {% if subs.n_custo %}<div class="small" style="margin:4px 0">Você tem custo de {{ subs.n_custo }} de {{ subs.n }} itens (catálogo): <b>{{ brl(subs.custo_total, 0) }}</b> nas quantidades máximas. Os outros precisam de orçamento.</div>
-  {% else %}<div class="small muted" style="margin:4px 0">Nenhum destes itens está no catálogo: peça orçamento da lista inteira aos fornecedores.</div>{% endif %}
+  {% elif produtos %}<div class="small muted" style="margin:4px 0">Nenhum destes itens está no catálogo: peça orçamento da lista inteira aos fornecedores.</div>{% endif %}
   <div class="tbl"><table>
     <thead><tr><th>Item</th><th>Descrição</th><th>Unid.</th><th class="r">Quantidade</th><th class="r">Seu custo unit.</th><th class="r">Custo total</th></tr></thead>
     <tbody>
