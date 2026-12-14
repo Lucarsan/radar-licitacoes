@@ -9,9 +9,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 from . import db, match, pncp
 
-# Desligado em 14/12/2026: a lista era de produtos e a análise das disputas de sistemas é feita na conversa com o Claude
-# (a tela Encerradas mostra vencedor e valor). Os dados ficam no banco; para religar, True aqui e em web.RAIOX_LIGADO.
-LIGADO = False
+# O portal é só de sistemas: o robô só acompanha as observadas que são de sistemas (eh_sistema não falso)
+LIGADO = True
 
 _ID = re.compile(r"(\d{14})-\d-(\d{1,6})/(\d{4})")
 _LINK = re.compile(r"editais/(\d{14})/(\d{4})/(\d+)")
@@ -73,7 +72,8 @@ def _itens(conn, cid, its):
 
 def atualizar(conn, ids=None):
     """Atualiza itens, arquivos e resultados das licitações observadas. Retorna nº de itens com resultado."""
-    ids = ids or [r[0] for r in conn.execute("SELECT compra_id FROM observadas WHERE status <> 'analisada'").fetchall()]
+    ids = ids or [r[0] for r in conn.execute("""SELECT o.compra_id FROM observadas o LEFT JOIN compras c ON c.id = o.compra_id
+                                                 WHERE o.status <> 'analisada' AND c.eh_sistema IS NOT FALSE""").fetchall()]
     total = 0
     for cid in ids:
         try:
