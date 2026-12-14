@@ -1,0 +1,60 @@
+requisito;de;para
+Conter, no documento contabil que gerou o registro, a identificacao do sistema e do seu desenvolvedor;Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Relatorio/consulta de todos os procedimentos de saude bucal realizados informando cnes, ine, nome do profissional, cbo, data do atendimento, nome, idade e cpf do cidadao, nome do procedimento, nivel de complexidade;Portal da transparência / LAI;Atenção primária / e-SUS / indicadores
+Suportar todo o historico de atendimento do cidadao, com registro longitudinal da condicao de saude e intervencoes, que devem ser visualizadas de forma cronologica;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Suportar a apresentacao de alertas, lembretes e avisos, tais como alergias e resultados de exames, os quais deverao ser necessariamente exibidos sempre que se abrir a ficha do cidadao;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Permitir o registro da atividade realizada, associando a um cidadao e contendo a identificacao do profissional que realizou a atividade, a data, o horario e o local de administracao da medicacao;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Apresentar os dados antropometricos basicos medidos no ultimo acolhimento do cidadao;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Indicar se o cidadao esta sem documento forte – sendo considerados como documentos fortes rg ou cpf ou certidoes);Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Ser preenchido automaticamente pela base nacional, caso cidadao tenha algum documento forte;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Permitir efetuar a pesquisa pelo nome do cidadao – exigindo no minimo o primeiro nome com no minimo 5 caracteres;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Permitir otimizar a pesquisa utilizando do cidadao preenchendo a data de nascimento;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Permitir efetuar a pesquisa do cidadao pelo numero do cartao nacional de saude – se o usuario possuir mais de um cartao nacional o sistema devera permitir localizar por qualquer um deles;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Cadastro de veiculos (placa, ano, renavam, modelo, data de entrada, data de saida, tipo, situacao, secretaria,seemaquinadeobraefinalidade);Portal da transparência / LAI;Frota / combustível
+Consulta/relatorio sintetico do cadastro cds/pec, totalizando a quantidade de cidadaos por sexo, com e sem cpf;Portal da transparência / LAI;Atenção primária / e-SUS / indicadores
+Relatorio/consulta de todos os procedimentos individualizados realiza dos informando ano, mes, cnes da unidade, cartao nacional de saude, sexo, data de nascimento e nome do cidadao, data do atendimento, nome, cns e cbo do profissional, procedimento, complexidade, data e turno do atendimento, nome, sexo, idade e cpf do cidada o, nome do procedimento;Portal da transparência / LAI;Atenção primária / e-SUS / indicadores
+Relatorio/consulta de vacinacao do covid -19, informando unidade, equipe, nome, celular, sexo e cpf do cidadao;Portal da transparência / LAI;Atenção primária / e-SUS / indicadores
+A solucao permitira ainda promover a inclusao digital, ampliara transparencia dos servicos prestados, melhorar o atendimento ao cidadao efortalecer o uso estrategico da tecnologia na administracao publica legislativa;Portal da transparência / LAI;(removido: não é requisito de sistema)
+Permitir registrar mais de um telefone para o cidadao;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Permitir estabelecer ddd automatico, podendo ser alterado caso o cidadao nao more na localidade;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Permitir o registro de um novo endereco, associando o cidadao;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Relatorio de diagnostico tecnico;Portal da transparência / LAI;(removido: não é requisito de sistema)
+A solucao contempla todas as etapas do ciclo de vida do objeto, desde o diagnostico inicial ate a entrega final da consultoria e suporte tecnico, conforme descrito a seguir;Portal da transparência / LAI;(removido: não é requisito de sistema)
+Geracao automatica de interface visual (overlay para transmissao de video) permitindo que o cidadao visualize, na mesma tela da transmissao (youtube/facebook), o painel de votacao, o orador ativo e o resultado das deliberacoes em tempo real, sem necessidade de edicao manual de video;Portal da transparência / LAI;Transmissão de sessões
+Possibilidade de importacao do cadastro do cidadao atraves de busca pelo numero do cns (cartao nacional de saude) retornando as informacoes listadas abaixo;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Integracao entre modulos  registro contabil automatico  integracao financeira  integracao patrimonial;Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Geracao automatica de relatorios de criticas, alertas e pendencias para facilitar e agilizar o gerenciamentodetodasasinformacoesnecessarias;Portal da transparência / LAI;Geral
+Disponibilizar envio da foto do veiculo;Portal da transparência / LAI;Frota / combustível
+Cadastro do plano diretor municipal ( cadastro de fases, cadastro de equipe, cadastro de eixos e cadastro de acoes;Portal da transparência / LAI;Licenciamento ambiental / obras
+A solucao como um todo proporcionara modernizacao administrativa, padronizacao visual e operacional dos sistemas municipais, ampliacao da transparencia publica e eficiencia no tratamento das informacoes, atendendo aos principios da economicidade, publicidade e eficiencia previstos no art;Portal da transparência / LAI;(removido: não é requisito de sistema)
+Permitir a impressao de resultados de exames diretamente pelo cidadao, atraves de portal de atendimento;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Relatorio grafico de espelho de ponto onde possa visualizar, por funcionario, informacoes em horas da sua carga horaria, faltas, horas extras e horas trabalhadas;Portal da transparência / LAI;Ponto eletrônico / frequência
+Relatorio com a relacao de jornadas de trabalho existentes e a quantidade de funcionarios existentes em cada jornada;Portal da transparência / LAI;Ponto eletrônico / frequência
+Possuir controle de deferimento/indeferimento feito pelo setor pessoal;Portal da transparência / LAI;Folha de pagamento / RH
+Possuir controle de deferimento/indeferimento, e os funcionarios interessados, setor pessoal e secretarios podem acompanhar o fluxo;Portal da transparência / LAI;Folha de pagamento / RH
+Possuir recurso de anexar documentos no formato pdf;Portal da transparência / LAI;Folha de pagamento / RH
+Listar e acompanhar o status de requerimentos se os mesmos foram aprovados ou rejeitados;Portal da transparência / LAI;Folha de pagamento / RH
+Exportar as informacoes contabeis e financeiras para a planilha do sistema de informacoes contabeis e fiscais do setor publico brasileiro (siconfi) do relatorio de gestao fiscal (rgf);Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Exportar as informacoes contabeis para a planilha do sistema d e informacoes contabeis e fiscais do setor publico brasileiro (siconfi) da declaracao de contas anuais (dca);Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Funcionar em rede sob um dos sistemas operacionais windows 2000, unix ou compativeis, os/2 server, novell netware ou os/400, com as estacoes de trabalho rodando sob o sistema operacional compativel com a solucao de tecnologia da informacao;Portal da transparência / LAI;Geral
+Ter o controle efetivo do uso dos sistemas, oferecendo seguranca contra a violacao dos dados ou acessos indevidos as informacoes, por meio do uso de senhas;Portal da transparência / LAI;Geral
+Possuir atualizacao on-line dos dados de entrada, permitindo acesso as informacoes logo apos o termino da transacao;Portal da transparência / LAI;Geral
+Fazer e desfazer as acoes executadas pelos sistemas aplicativos;Portal da transparência / LAI;Geral
+Possuir rotinas de backup e restore;Portal da transparência / LAI;Geral
+Permitir consulta as tabelas do sistema, sem perder as informacoes ja registradas na tela corrente e permitindo recuperar dados nela contidos para preenchimento automatico de campos;Portal da transparência / LAI;Geral
+Assegurar a i ntegracao de dados de cada sistema garantindo que a informacao seja alimentada uma unica vez;Portal da transparência / LAI;Geral
+Utilizar a lingua portuguesa para toda e qualquer comunicacao dos sistemas aplicativos com os usuarios;Portal da transparência / LAI;Geral
+Apresentar feedback imediato na selecao de;Portal da transparência / LAI;Geral
+Bloquear a digitacao quando o numero de caracteres ultrapassar o numero maximo permitido para os campos de entrada de dados;Portal da transparência / LAI;Geral
+Exibir mensagens de advertencia ou mensagens de aviso de erro informando ao usuario um determinado risco ao executar funcoes e solicitando sua confirmacao;Portal da transparência / LAI;Geral
+Possibilitar o controle de restos a pagar em contas separadas por exercicio financeiro, para fins de controle e cancelamento, quando for o caso;Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Permitir iniciar mes ou ano, mesmo que nao tenha ocorrido o fechamento co ntabil do exercicio anterior, atualizando saldos e mantendo a consistencia dos dados;Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Emitir, ao gerar o lote bancario, “relacao de ordens bancaria de credito a serem pagas”, para envio ao banco apos assinatura do ordenador de despesa;Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Permitir o lancamento automatico de receitas e transferencias direto do extrato bancario via importacao do arquivo em formato .ofx ou .ofc;Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Devera, ainda, informar aos seus superiores, em tempo habil, qualquer situacao que demande decisao ou providencia que ultrapasse sua competencia funcional, garantindo a rastreabilidade e a transparencia da gestao;Portal da transparência / LAI;(removido: não é requisito de sistema)
+A solucao tambem mantem integracao funcional com os ambientes tecnologicos utilizados pela administracao municipal, especialmente aqueles destinados ao envio de informacoes aos orgaos de controle externo, a publicacao de dados nos portais de transparencia e ao processamento das rotinas administrativas, contabeis e licitatorias, observadas as normas tecnicas e legais aplicaveis;Portal da transparência / LAI;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Oferecer atualizacao autornatica de versao;Portal da transparência / LAI;Geral
+Oferecer instalacao via internet;Portal da transparência / LAI;Geral
+Cadastro do cidadao exclusivamente mediante validacao previa da identidade junto ao cadsus - cadastro nacional do sistema unico de saude, garantindo;Portal da transparência / LAI;Prontuário eletrônico / gestão de unidades
+Permite o nao parcelamento quando a div isao do objeto puder causar prejuizo a celeridade ou a coordenacao dos trabalhos;Portal da transparência / LAI;(removido: não é requisito de sistema)
+Realizar diagnostico da infraestrutura de rede, conectividade e equipamentos de informatica das secretarias e setores envolvidos, promovendo eventuais adequacoes necessarios para suportar o trafego de dados e o acesso dos usuarios aos novos sistemas em nuvem ou locdis.- 5, definicao do calendario de treinamento;Portal da transparência / LAI;(removido: não é requisito de sistema)

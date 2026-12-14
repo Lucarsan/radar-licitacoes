@@ -10,6 +10,7 @@
   "sem_modulo" (o radar não reconheceu nenhum módulo) e "terceiro" (revenda de licença de outra empresa).
 """
 import gzip
+import hashlib
 import json
 import re
 
@@ -112,11 +113,22 @@ MIGRACOES = [
 ]
 
 
+def _arquivo():
+    caminho = db.RAIZ / "db" / "modulos_2026.json.gz"
+    return json.load(gzip.open(caminho, "rt", encoding="utf-8")), hashlib.sha1(caminho.read_bytes()).hexdigest()[:12]
+
+
 def carregar(conn):
-    """Põe o catálogo de módulos e requisitos no banco, se ainda não estiver."""
+    """Põe o catálogo de módulos e requisitos no banco. Se o arquivo mudou (correção de classificação), acerta os
+    requisitos de cada módulo sem mexer em estado e notas; o "feito" volta na próxima leitura do manifesto."""
+    dados, versao = _arquivo()
     if conn.execute("SELECT count(*) FROM sis_modulos").fetchone()[0]:
-        return 0
-    dados = json.load(gzip.open(db.RAIZ / "db" / "modulos_2026.json.gz", "rt", encoding="utf-8"))
+        atual = conn.execute("SELECT valor FROM config WHERE chave='catalogo_versao'").fetchone()
+        if atual and atual[0] == versao:
+            return 0
+        n = _sincronizar_requisitos(conn, dados)
+        db.set_cfg(conn, "catalogo_versao", versao)
+        return n
     ids = {}
     for i, m in enumerate(dados["modulos"]):
         ids[m["modulo"]] = conn.execute(
@@ -127,7 +139,25 @@ def carregar(conn):
         cur.executemany("""INSERT INTO sis_requisitos(modulo_id, texto, trs, pct, meses, prioridade, exemplo)
                            VALUES (%s,%s,%s,%s,%s,%s,%s)""",
                         [(ids[r[0]], r[1], r[2], r[3], r[4], r[5], r[6]) for r in dados["requisitos"] if r[0] in ids])
+    db.set_cfg(conn, "catalogo_versao", versao)
     return len(ids)
+
+
+def _sincronizar_requisitos(conn, dados):
+    """Deixa sis_requisitos igual ao arquivo: tira o que saiu do módulo, põe o que entrou, atualiza contagens."""
+    ids = dict(conn.execute("SELECT nome, id FROM sis_modulos").fetchall())
+    quer = {(ids[r[0]], r[1]): r for r in dados["requisitos"] if r[0] in ids}
+    tem = {(m, t): i for i, m, t in conn.execute("SELECT id, modulo_id, texto FROM sis_requisitos").fetchall()}
+    sair = [i for k, i in tem.items() if k not in quer]
+    if sair:
+        conn.execute("DELETE FROM sis_requisitos WHERE id = ANY(%s)", (sair,))
+    with conn.cursor() as cur:
+        cur.executemany("""INSERT INTO sis_requisitos(modulo_id, texto, trs, pct, meses, prioridade, exemplo)
+                           VALUES (%s,%s,%s,%s,%s,%s,%s)""",
+                        [(k[0], r[1], r[2], r[3], r[4], r[5], r[6]) for k, r in quer.items() if k not in tem])
+        cur.executemany("UPDATE sis_requisitos SET trs=%s, pct=%s, meses=%s, prioridade=%s WHERE id=%s",
+                        [(r[2], r[3], r[4], r[5], tem[k]) for k, r in quer.items() if k in tem])
+    return len(sair) + len([k for k in quer if k not in tem])
 
 
 # ------------------------------------------------------------------ licitações
