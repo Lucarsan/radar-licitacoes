@@ -12,7 +12,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, duplicadas, julgamento, match, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
+from . import db, duplicadas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -209,6 +209,36 @@ def alertar_novas(conn, cfg, primeira):
     return enviados
 
 
+def msg_sistema(o):
+    agora = db.agora()
+    linhas = [f"<b>Sistemas: dá pra disputar em {e(o['municipio'])}</b>", e(o["orgao"]),
+              f"{e(o['modalidade'])}" + (f" | {e(o['plataforma'])}" if o["plataforma"] else ""),
+              f"Propostas até {dt(o['encerramento'])} ({falta(o['encerramento'], agora)})",
+              f"Valor estimado: {brl(o['valor'], 0) if o['valor'] else 'não informado'}", "",
+              e((o["objeto"] or "")[:300]), "", "Módulos pedidos (todos prontos): " + e(", ".join(o["modulos"]))]
+    if o["sem_atestado"]:
+        linhas.append("Ainda sem cliente usando (atestado): " + e(", ".join(o["sem_atestado"])))
+    linhas.append(f'<a href="{link_compra(o)}">Abrir no painel</a>')
+    return "\n".join(linhas)
+
+
+def alertar_sistemas(conn, cfg):
+    """Licitações de sistemas que pedem só módulos prontos e ainda não foram avisadas."""
+    ops = [o for o in modulos.abertas(conn, cfg) if o["situacao"] == "pode" and not o["notificado"]]
+    enviados = 0
+    if cfg.get("alertas_ativos", True):
+        for o in ops[:MAX_ALERTAS]:
+            if telegram.enviar(conn, msg_sistema(o)):
+                enviados += 1
+        if len(ops) > MAX_ALERTAS:
+            telegram.enviar(conn, f"E mais {len(ops) - MAX_ALERTAS} licitações de sistemas que dá pra disputar." +
+                                  (f'\n<a href="{PAINEL}/modulos">Abrir os módulos</a>' if PAINEL else ""))
+    if ops:
+        conn.execute("UPDATE compras SET notificado_sistema=true WHERE id = ANY(%s)", ([o["id"] for o in ops],))
+    conn.commit()
+    return enviados
+
+
 def alertar_prazos(conn):
     agora = db.agora()
     rows = conn.execute("""SELECT p.id, p.titulo, p.quando, p.alertas, c.id, c.municipio, c.orgao, c.link_origem
@@ -250,6 +280,16 @@ def resumo_manha(conn, cfg):
               f"{len(ops)} licitações abertas com itens que você tem preço.", ""]
     for o in ops[:5]:
         linhas.append(f"{e(o['municipio'])}: lucro {brl(o['lucro'], 0)}, {e(o['a']['rotulo'].lower())}, até {dt(o['encerramento'])}")
+    try:
+        sis = modulos.abertas(conn, cfg)
+        pode = [o for o in sis if o["situacao"] == "pode"]
+        quase = [o for o in sis if o["situacao"] == "quase"]
+        linhas += ["", f"<b>Sistemas</b>: dá pra disputar {len(pode)} das abertas; {len(quase)} ficam a 1 módulo."]
+        for o in pode[:5]:
+            linhas.append(f"{e(o['municipio'])}: {brl(o['valor'], 0) if o['valor'] else 'sem valor'}, até {dt(o['encerramento'])}")
+    except Exception as ex:  # o resumo não pode deixar de sair por causa dos módulos
+        conn.rollback()
+        print("resumo de sistemas falhou:", ex)
     pr = conn.execute("""SELECT p.titulo, p.quando, c.municipio FROM prazos p JOIN compras c ON c.id=p.compra_id
                          WHERE NOT p.feito AND p.quando::date = %s ORDER BY p.quando""", (agora.date(),)).fetchall()
     if pr:
@@ -322,10 +362,17 @@ def rodar():
         if telegram.chat_id(conn):
             alertas = alertar_novas(conn, cfg, primeira)
             alertas += alertar_prazos(conn)
+            try:
+                alertas += alertar_sistemas(conn, cfg)
+            except Exception as ex:
+                conn.rollback()
+                print("alerta de sistemas falhou:", ex)
             resumo_manha(conn, cfg)
         else:
             alertas = 0  # sem Telegram ligado: não acumula alertas antigos
             conn.execute("UPDATE compras SET notificado=true WHERE encerramento > %s", (db.agora(),))
+            ops = [o["id"] for o in modulos.abertas(conn, cfg) if o["situacao"] == "pode"]
+            conn.execute("UPDATE compras SET notificado_sistema=true WHERE id = ANY(%s)", (ops,))
         try:
             from . import raiox
             print("raio-x:", raiox.atualizar(conn), "itens com resultado")

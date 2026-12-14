@@ -14,7 +14,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, julgamento, match, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -326,6 +326,110 @@ def servicos_lista(req: Request, q: str = "", raio: str = "", tipo: str = "", or
     if "cat" in req.query_params or req.query_params.get("filtrar"):
         resp.set_cookie("servicos", quote("|".join(cats)), max_age=60 * 60 * 24 * 365, samesite="lax")
     return resp
+
+
+# ------------------------------------------------------------------ módulos do sistema de governo
+def _volta_mod(destino, padrao):
+    """Volta para a página de módulos de onde veio o formulário (só caminhos internos de /modulos)."""
+    return destino if destino.startswith("/modulos") else padrao
+
+
+SIT_GRUPOS = [("pode", "Pode disputar"), ("quase", "Quase (falta 1 módulo)"), ("demais", "Demais")]
+
+
+@app.get("/modulos", response_class=HTMLResponse)
+def modulos_painel(req: Request, ver: str = "pode", cat: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    cfg = db.cfg(conn)
+    agora = db.agora()
+    mods = modulos.lista(conn)
+    lics = modulos.abertas(conn, cfg, agora)
+    por_sit = {"pode": [], "quase": [], "demais": []}
+    for o in lics:
+        por_sit[o["situacao"] if o["situacao"] in ("pode", "quase") else "demais"].append(o)
+    abertas_mod = {}
+    for o in lics:
+        if o["situacao"] in ("terceiro", "fora"):
+            continue
+        for m in o["modulos"]:
+            abertas_mod[m] = abertas_mod.get(m, 0) + 1
+    # o que destrava mais: módulo que falta sozinho nas "quase"
+    destrava = {}
+    for o in por_sit["quase"]:
+        d = destrava.setdefault(o["faltam"][0], {"n": 0, "valor": 0.0})
+        d["n"] += 1
+        d["valor"] += float(o["valor"] or 0)
+    destrava = sorted(destrava.items(), key=lambda kv: (-kv[1]["n"], -kv[1]["valor"]))
+    categorias = {}  # categoria na ordem do módulo mais pedido; dentro dela, do mais pedido ao menos
+    for m in mods:
+        categorias.setdefault(m["categoria"], []).append(m)
+    categorias = list(categorias.items())
+    cont_estado = {k: sum(1 for m in mods if m["estado"] == k and m["nome"] != modulos.GERAL) for k, _ in modulos.ESTADOS}
+    ver = ver if ver in por_sit else "pode"
+    return render(req, "modulos.html", categorias=categorias, mods=mods, estados=modulos.ESTADOS,
+                  estado_nome=modulos.ESTADO_NOME, estado_por_nome={m["nome"]: m["estado"] for m in mods}, cont_estado=cont_estado, abertas_mod=abertas_mod, por_sit=por_sit,
+                  sit_grupos=SIT_GRUPOS, sit_nome=modulos.SITUACAO_NOME, ver=ver, lista=por_sit[ver], destrava=destrava,
+                  agora=agora, fase_nome=FASE_NOME, nomes_mod=[m["nome"] for m in mods if m["nome"] != modulos.GERAL],
+                  fora=modulos.FORA, geral=modulos.GERAL, salvo=req.query_params.get("salvo"))
+
+
+@app.post("/modulos/{mid}/estado")
+def modulo_estado(req: Request, mid: int, estado: str = Form(...), notas: str | None = Form(None), volta: str = Form(""),
+                  u=Depends(usuario), conn=Depends(conexao)):
+    if estado not in modulos.ESTADO_NOME:
+        raise HTTPException(400, "estado inválido")
+    if notas is None:
+        conn.execute("UPDATE sis_modulos SET estado=%s, atualizado=now() WHERE id=%s", (estado, mid))
+    else:
+        conn.execute("UPDATE sis_modulos SET estado=%s, notas=%s, atualizado=now() WHERE id=%s", (estado, notas.strip(), mid))
+    conn.commit()
+    return RedirectResponse(_volta_mod(volta, f"/modulos#m{mid}"), status_code=303)
+
+
+@app.get("/modulos/{mid}", response_class=HTMLResponse)
+def modulo_ver(req: Request, mid: int, todos: int = 0, q: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    m = next((x for x in modulos.lista(conn) if x["id"] == mid), None)
+    if not m:
+        raise HTTPException(404, "Módulo não encontrado")
+    reqs = conn.execute("""SELECT id, texto, trs, pct, meses, prioridade, exemplo, feito FROM sis_requisitos
+                           WHERE modulo_id=%s AND (%s OR prioridade IN ('Alta', 'Média'))
+                             AND (%s = '' OR texto ILIKE %s)
+                           ORDER BY trs DESC, id""", (mid, bool(todos) or bool(q), q, f"%{q}%")).fetchall()
+    reqs = [dict(zip(["id", "texto", "trs", "pct", "meses", "prioridade", "exemplo", "feito"], r)) for r in reqs]
+    cfg = db.cfg(conn)
+    lics = [o for o in modulos.abertas(conn, cfg) if m["nome"] in o["modulos"]]
+    return render(req, "modulo.html", m=m, reqs=reqs, todos=todos, q=q, estados=modulos.ESTADOS, lics=lics,
+                  sit_nome=modulos.SITUACAO_NOME, agora=db.agora(), salvo=req.query_params.get("salvo"))
+
+
+@app.post("/modulos/{mid}/requisitos")
+async def modulo_requisitos(req: Request, mid: int, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    mostrados = [int(x) for x in form.getlist("mostrado") if str(x).isdigit()]
+    feitos = {int(x) for x in form.getlist("feito") if str(x).isdigit()}
+    for rid in mostrados:
+        conn.execute("""UPDATE sis_requisitos SET feito=%s, feito_em = CASE WHEN %s AND NOT feito THEN now()
+                        WHEN NOT %s THEN NULL ELSE feito_em END WHERE id=%s AND modulo_id=%s""",
+                     (rid in feitos, rid in feitos, rid in feitos, rid, mid))
+    conn.execute("UPDATE sis_modulos SET atualizado=now() WHERE id=%s", (mid,))
+    conn.commit()
+    return RedirectResponse(_volta_mod(str(form.get("volta") or ""), f"/modulos/{mid}?salvo=1"), status_code=303)
+
+
+@app.post("/compra/{cid:path}/modulos")
+async def compra_modulos(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    if form.get("automatico"):
+        conn.execute("DELETE FROM sis_compra_modulos WHERE compra_id=%s", (cid,))
+    else:
+        nomes = set(modulos.estados(conn))
+        escolhidos = [x for x in form.getlist("modulo") if x in nomes]
+        if form.get("fora"):
+            escolhidos = [modulos.FORA]
+        conn.execute("""INSERT INTO sis_compra_modulos(compra_id, modulos) VALUES (%s, %s::jsonb)
+                        ON CONFLICT (compra_id) DO UPDATE SET modulos=excluded.modulos, atualizado=now()""",
+                     (cid, json.dumps(escolhidos, ensure_ascii=False)))
+    conn.commit()
+    return RedirectResponse(_volta_mod(str(form.get("volta") or ""), "/modulos"), status_code=303)
 
 
 # ------------------------------------------------------------------ licitação
