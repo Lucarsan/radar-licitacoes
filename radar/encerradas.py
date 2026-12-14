@@ -17,7 +17,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 
-from . import db, pncp, servicos
+from . import db, modulos, pncp, servicos
 
 MIGRACOES = [
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS eh_sistema boolean",
@@ -62,6 +62,17 @@ DISPUTAVEIS = ("lances", "fechada", "aviso", "aviso?")
 DESISTE_DIAS = 150
 
 
+def tirar_revenda(conn):
+    """Revenda de licença de outra empresa (Office, antivírus, Power BI...) não é sistema que a gente entrega:
+    eh_sistema = false, e assim some do Raio-X, do Acompanhando e dos alertas."""
+    rows = conn.execute("SELECT id, objeto FROM compras WHERE eh_sistema IS NOT FALSE AND objeto IS NOT NULL").fetchall()
+    ids = [i for i, obj in rows if modulos.e_terceiro(obj)]
+    if ids:
+        conn.execute("UPDATE compras SET eh_sistema = false WHERE id = ANY(%s)", (ids,))
+    conn.commit()
+    return len(ids)
+
+
 def preparar(conn):
     _migrar(conn)
     if not conn.execute("SELECT 1 FROM acesso_conhecido LIMIT 1").fetchone():
@@ -72,6 +83,7 @@ def preparar(conn):
             with conn.cursor() as cur:
                 cur.executemany("INSERT INTO acesso_conhecido VALUES (%s,%s) ON CONFLICT DO NOTHING", linhas)
     conn.commit()
+    tirar_revenda(conn)
 
 
 def _migrar(conn):
@@ -95,6 +107,7 @@ def classificar(conn):
     conn.execute("UPDATE compras SET eh_sistema = true WHERE id = ANY(%s)", (sim,))
     conn.execute("UPDATE compras SET eh_sistema = false WHERE id = ANY(%s)", (nao,))
     conn.commit()
+    tirar_revenda(conn)
     return len(sim), len(nao)
 
 
@@ -217,7 +230,9 @@ def importar(conn, arquivo):
             novas, _ = gravar_compras(conn, [c])
             if novas:  # não estava no radar: entra como histórico
                 conn.execute("UPDATE compras SET historico = true WHERE id = %s", (cid,))
-            conn.execute("UPDATE compras SET eh_sistema = true WHERE id = %s", (cid,))
+            obj = conn.execute("SELECT objeto FROM compras WHERE id=%s", (cid,)).fetchone()
+            conn.execute("UPDATE compras SET eh_sistema = %s WHERE id = %s",
+                         (not modulos.e_terceiro(obj[0] if obj else ""), cid))
             enc = conn.execute("SELECT encerramento FROM compras WHERE id=%s", (cid,)).fetchone()[0]
             _gravar(conn, cid, c, its, res, arqs, enc)
             conn.commit()
