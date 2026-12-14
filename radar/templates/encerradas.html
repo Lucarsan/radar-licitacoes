@@ -6,6 +6,14 @@
 {% block barra %}
 <form class="barra" method="get">
   <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto ou empresa"></label>
+  <label>Dava para disputar?
+    <select name="modo" onchange="this.form.submit()">
+      {% for v, n in modos %}<option value="{{ v }}" {{ 'selected' if modo == v }}>{{ n }} ({{ cont_modo.get(v, 0) }})</option>{% endfor %}
+    </select></label>
+  <label>Sistema
+    <select name="sis" onchange="this.form.submit()">
+      {% for v, n in [('entregavel', 'Que a gente entrega'), ('terceiro', 'Revenda de licença (Office, Power BI...)'), ('todos', 'Todos')] %}<option value="{{ v }}" {{ 'selected' if sis == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
   <label>Período
     <select name="periodo" onchange="this.form.submit()">
       {% for v, n in periodos %}<option value="{{ v }}" {{ 'selected' if periodo == v }}>{{ n }}</option>{% endfor %}
@@ -29,13 +37,18 @@
   {{ ab.kpi('Desconto mediano sobre o estimado', pct(desc_med) if desc_med is not none else '—') }}
 </div>
 
+<p class="tiny muted">{% if modo == 'disputaveis' %}Mostrando só as que dava para disputar: pregão, concorrência e dispensa com lances ou com aviso público (qualquer empresa podia mandar proposta).
+  Ficam de fora as dispensas diretas, em que o órgão chama só quem quer.{% endif %}
+  {% if sis == 'entregavel' %} Sem revenda de licença de outra empresa (Office, Power BI, Adobe, antivírus...).{% endif %}
+  As dispensas de 2026 foram conferidas no documento; nas outras, sem marca de disputa no PNCP e sem aviso entre os arquivos, aparece "provável direta".</p>
+
 {% if top %}
 <details class="panel" open>
   <summary><b>Quem mais ganha</b> <span class="tiny muted">(licitações vencidas e valor somado, no filtro atual; clique para ver só as dela)</span></summary>
   <table class="lics" style="margin-top:8px">
     <tbody>
     {% for nome, (n, v) in top %}
-      <tr><td><a href="/encerradas?q={{ nome|urlencode }}&periodo={{ periodo }}&tipo={{ tipo }}">{{ nome }}</a></td>
+      <tr><td><a href="/encerradas?q={{ nome|urlencode }}&periodo={{ periodo }}&tipo={{ tipo }}&modo={{ modo|urlencode }}&sis={{ sis }}">{{ nome }}</a></td>
         <td class="r nowrap">{{ n }} licitaç{{ 'ão' if n == 1 else 'ões' }}</td><td class="r nowrap">{{ brl(v, 0) }}</td></tr>
     {% endfor %}
     </tbody>
@@ -61,7 +74,9 @@
       <td class="nowrap"><b>{{ o.quando.strftime('%d/%m/%Y') if o.quando else '—' }}</b></td>
       <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>
         <div class="tiny muted">{{ o.orgao }}</div>
-        <div class="tiny muted">{{ o.modalidade }}{% if o.plataforma %} · {{ o.plataforma }}{% endif %}</div></td>
+        <div class="tiny muted">{{ o.modalidade }}{% if o.plataforma %} · {{ o.plataforma }}{% endif %}</div>
+        <div><span class="badge {{ 'b-ok' if o.acesso == 'lances' else ('b-info' if o.disputavel else 'b-warn') }}">{{ o.acesso_nome }}</span>
+          {% if o.terceiro %}<span class="badge b-warn">Revenda de licença</span>{% endif %}</div></td>
       <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:160] }}{% if (o.objeto or '')|length > 160 %}…{% endif %}</td>
       <td class="small">
         {% if o.caiu %}<span class="badge b-bad">{{ o.situacao }}</span>
