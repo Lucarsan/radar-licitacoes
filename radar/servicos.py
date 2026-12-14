@@ -84,6 +84,8 @@ GRUPOS = [
 CATEGORIAS = [c for _, cs in GRUPOS for c, *_ in cs]
 # A categoria que o portal mostra nas oportunidades (o portal é só de sistemas)
 SISTEMAS = "Software / sistemas / licenças"
+# Parte de produtos (radar de itens, catálogo, fornecedores, alertas e resumo do Telegram): desligada
+PRODUTOS_LIGADO = False
 # Modalidades buscadas só para serviços (4 = concorrência eletrônica): reformas e manutenção costumam sair assim.
 # Não entram no radar de produtos nem nos alertas.
 MODALIDADES_EXTRAS = [4]
