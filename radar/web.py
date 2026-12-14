@@ -9,20 +9,37 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import HTMLResponse, PlainTextResponse, RedirectResponse, Response, StreamingResponse
 from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, encerradas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
 AQUI = Path(__file__).resolve().parent
 app = FastAPI(title="Radar de Licitações", docs_url=None, redoc_url=None)
 app.mount("/static", StaticFiles(directory=AQUI / "static"), name="static")
+app.add_middleware(GZipMiddleware, minimum_size=1000)
+
+# O portal agora é só de licitações de sistemas (software, plataformas, licenças). A parte de produtos (radar com margem,
+# catálogo, fornecedores e tabelas de preço) fica desligada: as páginas redirecionam para as oportunidades e a página
+# da licitação não procura mais produto parecido nas tabelas (era o que mais pesava). Para religar, troque para True.
+PRODUTOS_LIGADO = False
+_SO_PRODUTOS = ("/produtos", "/catalogo", "/fornecedores", "/tabelas", "/cotacao", "/orcamento", "/fornecedor/")
+
+
+@app.middleware("http")
+async def _produtos_desligados(req: Request, call_next):
+    if not PRODUTOS_LIGADO and req.method == "GET" and req.url.path.startswith(_SO_PRODUTOS):
+        return RedirectResponse("/", status_code=303)
+    return await call_next(req)
+
+
 tpl = Jinja2Templates(directory=AQUI / "templates")
-tpl.env.globals.update(brl=brl, pct=pct, dt=dt, num=num, falta=falta, link_pncp=pncp.link_pncp)
+tpl.env.globals.update(produtos=PRODUTOS_LIGADO, brl=brl, pct=pct, dt=dt, num=num, falta=falta, link_pncp=pncp.link_pncp)
 seguranca = HTTPBasic(realm="Radar de Licitacoes")
 
 FASES = [("interesse", "Interesse"), ("proposta", "Proposta enviada"), ("sessao", "Em disputa / sessão"),
@@ -50,11 +67,9 @@ def usuario(cred: HTTPBasicCredentials = Depends(seguranca)):
 
 
 def conexao():
-    conn = db.conectar()
-    try:
+    """Conexão do pool (reaproveitada entre páginas: abrir uma nova no Neon custava a ida e volta do TLS a cada clique)."""
+    with db.pool().connection() as conn:
         yield conn
-    finally:
-        conn.close()
 
 
 TAREFA = {"nome": None, "inicio": None, "fim": None, "erro": None, "saida": ""}
@@ -104,13 +119,15 @@ def _preparar():
     if os.environ.get("DATABASE_URL"):
         c = db.conectar()
         db.preparar(c)
+        encerradas.preparar(c)
         try:
             duplicadas.marcar(c)
         except Exception as ex:  # noqa: BLE001
             c.rollback()
             print("duplicadas falhou:", ex, flush=True)
         c.close()
-        _em_segundo_plano("Recalcular margens", _recalcular)
+        if PRODUTOS_LIGADO:  # margens dos produtos: pesava no arranque do servidor e não serve para sistemas
+            _em_segundo_plano("Recalcular margens", _recalcular)
     # diagnóstico no log: este servidor alcança o portal de compras do Estado?
     threading.Thread(target=lambda: print("portal CE alcançável a partir do painel:", portal_ce.alcancavel(), flush=True),
                      daemon=True).start()
@@ -145,19 +162,19 @@ ORDENS = [("lucro", "Maior lucro"), ("perto", "Mais próximas primeiro"), ("praz
 FILTROS = ("ordem", "itens", "tipo", "srp", "raio", "q", "todas", "baixa")  # o que fica lembrado
 
 
-@app.get("/", response_class=HTMLResponse)
+@app.get("/produtos", response_class=HTMLResponse)
 def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = "", itens: str = "margem", todas: int = 0,
           baixa: int = 0, ordem: str = "lucro", limpar: int = 0, u=Depends(usuario), conn=Depends(conexao)):
     # Lembra os últimos filtros: sem filtros na URL, reaplica os salvos no navegador.
     from urllib.parse import urlencode
     qp = {k: v for k, v in req.query_params.items() if k in FILTROS}
     if limpar:
-        r = RedirectResponse("/?ordem=lucro", status_code=303)
+        r = RedirectResponse("/produtos?ordem=lucro", status_code=303)
         r.delete_cookie("filtros")
         return r
     if not qp and req.cookies.get("filtros"):
         extra = f"&sync={req.query_params['sync']}" if req.query_params.get("sync") else ""
-        return RedirectResponse("/?" + req.cookies["filtros"] + extra, status_code=303)
+        return RedirectResponse("/produtos?" + req.cookies["filtros"] + extra, status_code=303)
     cfg = db.cfg(conn)
     agora = db.agora()
     dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
@@ -222,7 +239,7 @@ def radar(req: Request, raio: str = "", tipo: str = "", srp: str = "", q: str = 
             lista.setdefault(r[0], []).append(dict(zip(ITEM_COLS, r)))
     ultima, abertas = _ultima_busca(conn, agora)
     semana = sum(1 for o in ops if (o["encerramento"] - agora).total_seconds() < 7 * 86400)
-    n_serv = len(_servicos(conn, cfg, agora, _cats_salvas(req)))
+    n_serv = None
     resp = render(req, "radar.html", ops=ops, lista=lista, cfg=cfg, agora=agora, raio=raio, tipo=tipo, srp=srp, q=q,
                   itens=itens, todas=todas, baixa=baixa, ultima=ultima, abertas=abertas, mm=mm, fase_nome=FASE_NOME,
                   ordem=ordem, ordens=ORDENS, tarefa=TAREFA, sync=req.query_params.get("sync"), semana=semana,
@@ -250,6 +267,17 @@ def _cats_salvas(req):
     return [c for c in unquote(v).split("|") if c in servicos.CATEGORIAS]
 
 
+def acesso(disputa):
+    """Como dá para entrar na licitação, pelo modo de disputa do PNCP. Só entram no portal as que estão com prazo de
+    proposta aberto, então contratação direta (inexigibilidade, dispensa sem aviso) nunca aparece aqui."""
+    d = (disputa or "").lower()
+    if "aberto" in d or "com disputa" in d:
+        return "lances", "Disputa com lances"
+    if d == "fechado":
+        return "fechada", "Proposta fechada (sem lances)"
+    return "aviso", "Aviso público: manda proposta"
+
+
 def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
     """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias."""
     mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) \
@@ -265,7 +293,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
         WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)""",
         dict(agora=agora, mods=mods, q=q, ql=f"%{q}%")).fetchall()
-    dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
+    dist = _distancias(conn, cfg)
     raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
     alvo = set(cats)
     out = []
@@ -282,50 +310,151 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
         o["valor_pncp"] = o["valor"]
         o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
         o["km"] = dist.get(o["ibge"])
-        if raio_km and o["km"] is not None and o["km"] > raio_km:
+        if raio_km and raio_km > 0 and o["km"] is not None and o["km"] > raio_km:
             continue
         o["categorias"] = [c for c in cs if not alvo or c in alvo] + [c for c in cs if alvo and c not in alvo]
+        o["acesso"], o["acesso_nome"] = acesso(o["disputa"])
         out.append(o)
     return out
 
 
+_DIST = {}
+
+
+def _distancias(conn, cfg):
+    """Distâncias até a cidade-base: os municípios não mudam, então calcula uma vez por processo."""
+    base = cfg.get("cidade_base_ibge") or "2304400"
+    if base not in _DIST:
+        _DIST[base] = db.distancias(conn, base)
+    return _DIST[base]
+
+
 ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("perto", "Mais próximas primeiro")]
+tpl.env.globals["acesso"] = acesso
+ACESSOS = [("", "Todas"), ("lances", "Só com lances"), ("aviso", "Só aviso público (proposta)"), ("fechada", "Só proposta fechada")]
 
 
-@app.get("/servicos", response_class=HTMLResponse)
-def servicos_lista(req: Request, q: str = "", raio: str = "", tipo: str = "", ordem: str = "prazo", aberto: int = 0,
-                   u=Depends(usuario), conn=Depends(conexao)):
-    from urllib.parse import quote
+@app.get("/", response_class=HTMLResponse)
+def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ordem: str = "prazo", modo: str = "",
+                  u=Depends(usuario), conn=Depends(conexao)):
+    """Oportunidades: licitações abertas de sistemas (software, plataformas, licenças) no CE."""
     cfg = db.cfg(conn)
     agora = db.agora()
-    if "cat" in req.query_params or req.query_params.get("filtrar"):
-        cats = [c for c in req.query_params.getlist("cat") if c in servicos.CATEGORIAS]
-    else:
-        cats = _cats_salvas(req)
-    todas_serv = _servicos(conn, cfg, agora, [], q=q, raio=raio, tipo=tipo)
-    alvo = set(cats)
-    lista = []
-    for o in todas_serv:
-        if alvo and not alvo & set(o["categorias"]):
-            continue
-        lista.append(dict(o, categorias=[c for c in o["categorias"] if not alvo or c in alvo]
-                          + [c for c in o["categorias"] if alvo and c not in alvo]))
+    lista = _servicos(conn, cfg, agora, [servicos.SISTEMAS], q=q, raio=raio, tipo=tipo)
+    contagem = {}
+    for o in lista:
+        contagem[o["acesso"]] = contagem.get(o["acesso"], 0) + 1
+    if modo:
+        lista = [o for o in lista if o["acesso"] == modo]
     chave = {"valor": lambda o: -(float(o["valor"] or 0)),
              "perto": lambda o: o["km"] if o["km"] is not None else 9999}.get(ordem) or (lambda o: o["encerramento"])
     lista.sort(key=chave)
-    contagem = {}
-    for o in todas_serv:
-        for c in o["categorias"]:
-            contagem[c] = contagem.get(c, 0) + 1
     ultima, abertas = _ultima_busca(conn, agora)
-    resp = render(req, "servicos.html", lista=lista[:300], total=len(lista), cats=cats, grupos=servicos.GRUPOS,
-                  contagem=contagem, q=q, raio=raio, tipo=tipo, ordem=ordem, ordens=ORDENS_SERV, cfg=cfg, agora=agora,
-                  ultima=ultima, abertas=abertas, fase_nome=FASE_NOME, aberto=aberto, tarefa=TAREFA, sync=req.query_params.get("sync"),
+    return render(req, "servicos.html", lista=lista[:300], total=len(lista), q=q, raio=raio, tipo=tipo, ordem=ordem,
+                  ordens=ORDENS_SERV, modo=modo, acessos=ACESSOS, contagem=contagem, cfg=cfg, agora=agora,
+                  ultima=ultima, abertas=abertas, fase_nome=FASE_NOME, tarefa=TAREFA, sync=req.query_params.get("sync"),
                   semana=sum(1 for o in lista if (o["encerramento"] - agora).total_seconds() < 7 * 86400),
                   valor_total=sum(float(o["valor"] or 0) for o in lista))
-    if "cat" in req.query_params or req.query_params.get("filtrar"):
-        resp.set_cookie("servicos", quote("|".join(cats)), max_age=60 * 60 * 24 * 365, samesite="lax")
-    return resp
+
+
+@app.get("/servicos")
+def servicos_antigo(req: Request):
+    """Endereço antigo da lista de serviços: agora as oportunidades de sistemas ficam na página inicial."""
+    return RedirectResponse("/" + (f"?sync={req.query_params['sync']}" if req.query_params.get("sync") else ""),
+                            status_code=303)
+
+
+# ------------------------------------------------------------------ encerradas
+def _resultado_sql():
+    """Vencedores (1º de cada item, sem os cancelados) de cada licitação."""
+    return """FROM compra_resultados r WHERE r.compra_id = c.id AND coalesce(r.ordem, 1) = 1
+              AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%'"""
+
+
+PERIODOS = [("90", "Últimos 90 dias"), ("180", "Últimos 6 meses"), ("365", "Últimos 12 meses"), ("", "Tudo")]
+
+
+@app.get("/encerradas", response_class=HTMLResponse)
+def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "365", res: str = "",
+                     u=Depends(usuario), conn=Depends(conexao)):
+    """Licitações de sistemas que já fecharam: quem ganhou, por quanto e o desconto sobre o estimado."""
+    agora = db.agora()
+    mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) or [4, 6, 7, 8]
+    desde = agora - timedelta(days=int(periodo)) if periodo.isdigit() else datetime(2000, 1, 1)
+    rows = conn.execute(f"""
+        SELECT c.id, c.municipio, c.orgao, c.modalidade, c.disputa, coalesce(c.encerramento, c.publicado) quando,
+               c.objeto, {VALOR_SQL} estimado, c.situacao, c.resultado_ok, c.plataforma,
+               (SELECT string_agg(DISTINCT r.fornecedor, ' | ') {_resultado_sql()}) vencedores,
+               (SELECT sum(r.valor_total) {_resultado_sql()}) total_venc,
+               (SELECT count(DISTINCT r.item) {_resultado_sql()}) itens_venc,
+               (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id = c.id) n_itens,
+               (SELECT sum(coalesce(nullif(ci.valor_total, 0), ci.quantidade * ci.valor_unit_est)) FROM compra_itens ci
+                WHERE ci.compra_id = c.id AND EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id
+                  AND r.item = ci.numero AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%')) est_venc,
+               (SELECT count(DISTINCT r.cnpj_forn) FROM compra_resultados r WHERE r.compra_id = c.id) n_forn
+        FROM compras c
+        WHERE c.eh_sistema AND c.duplicata_de IS NULL AND coalesce(c.encerramento, c.publicado) < %(agora)s
+          AND coalesce(c.encerramento, c.publicado) >= %(desde)s AND c.modalidade_id = ANY(%(mods)s)
+          AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s
+               OR EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id AND r.fornecedor ILIKE %(ql)s))
+        ORDER BY quando DESC""", dict(agora=agora, desde=desde, mods=mods, q=q, ql=f"%{q}%")).fetchall()
+    cols = ["id", "municipio", "orgao", "modalidade", "disputa", "quando", "objeto", "estimado", "situacao", "resultado_ok",
+            "plataforma", "vencedores", "total_venc", "itens_venc", "n_itens", "est_venc", "n_forn"]
+    lista, ranking, descontos = [], {}, []
+    for r in rows:
+        o = dict(zip(cols, r))
+        sit = (o["situacao"] or "").lower()
+        o["caiu"] = sit.startswith(("revogada", "anulada"))
+        o["completo"] = bool(o["itens_venc"]) and o["itens_venc"] >= (o["n_itens"] or 0)
+        # desconto sobre o estimado só dos itens que têm vencedor (item deserto não puxa a conta)
+        o["desconto"] = (1 - float(o["total_venc"]) / float(o["est_venc"])) if o["total_venc"] and o["est_venc"] else None
+        if res == "com" and not o["vencedores"] or res == "sem" and o["vencedores"]:
+            continue
+        if o["desconto"] is not None and -0.5 < o["desconto"] < 0.95:
+            descontos.append(o["desconto"])
+        for v in (o["vencedores"] or "").split(" | "):
+            if v:
+                k = ranking.setdefault(v, [0, 0.0])
+                k[0] += 1
+        lista.append(o)
+    for r in conn.execute(f"""SELECT r.fornecedor, sum(r.valor_total) FROM compras c JOIN compra_resultados r ON r.compra_id = c.id
+                              WHERE c.id = ANY(%s) AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%'
+                              GROUP BY 1""", ([o["id"] for o in lista],)).fetchall():
+        if r[0] in ranking:
+            ranking[r[0]][1] = float(r[1] or 0)
+    import statistics
+    top = sorted(ranking.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:12]
+    return render(req, "encerradas.html", lista=lista[:400], total=len(lista), q=q, tipo=tipo, periodo=periodo, res=res,
+                  periodos=PERIODOS, top=top, agora=agora,
+                  com_venc=sum(1 for o in lista if o["vencedores"]), n_empresas=len(ranking),
+                  desc_med=statistics.median(descontos) if descontos else None, n_desc=len(descontos))
+
+
+def _resultado_compra(conn, cid):
+    """Resultado item a item (vencedor, valor, desconto e demais classificados) para a página da licitação."""
+    rows = conn.execute("""
+        SELECT ci.numero, ci.descricao, ci.quantidade, ci.valor_total, ci.valor_unit_est, ci.situacao,
+               r.fornecedor, r.cnpj_forn, r.porte, r.valor_unit, r.valor_total, r.ordem, r.situacao, r.data
+        FROM compra_itens ci LEFT JOIN compra_resultados r ON r.compra_id = ci.compra_id AND r.item = ci.numero
+        WHERE ci.compra_id = %s ORDER BY ci.numero, coalesce(r.ordem, 1), r.seq""", (cid,)).fetchall()
+    if not any(r[6] for r in rows):
+        return None
+    itens = {}
+    for r in rows:
+        i = itens.setdefault(r[0], dict(numero=r[0], descricao=r[1], qtd=r[2], estimado=r[3] or ((r[2] or 0) * (r[4] or 0)),
+                                        situacao=r[5], forn=[]))
+        if r[6]:
+            i["forn"].append(dict(nome=r[6], cnpj=r[7], porte=r[8], unit=r[9], total=r[10], ordem=r[11],
+                                  cancelado=(r[12] or "").lower().startswith("cancel"), data=r[13]))
+    for i in itens.values():
+        v = next((f for f in i["forn"] if not f["cancelado"]), None)
+        i["venc"] = v
+        i["desconto"] = (1 - float(v["total"]) / float(i["estimado"])) if v and v["total"] and i["estimado"] else None
+    total_est = sum(float(i["estimado"] or 0) for i in itens.values() if i["venc"])
+    total_venc = sum(float(i["venc"]["total"] or 0) for i in itens.values() if i["venc"])
+    return dict(itens=list(itens.values()), total_est=total_est, total_venc=total_venc,
+                desconto=(1 - total_venc / total_est) if total_est else None,
+                empresas=sorted({f["nome"] for i in itens.values() for f in i["forn"]}))
 
 
 # ------------------------------------------------------------------ módulos do sistema de governo
@@ -604,7 +733,7 @@ def portal_ce_buscar(c: str, u=Depends(usuario), conn=Depends(conexao)):
 def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     c = _compra(conn, cid)
     cfg = db.cfg(conn)
-    dist = db.distancias(conn, cfg.get("cidade_base_ibge") or "2304400")
+    dist = _distancias(conn, cfg)
     c["km"] = dist.get(c["ibge"])
     itens = conn.execute("""SELECT numero, descricao, quantidade, unidade, valor_unit_est, valor_total, beneficio
                             FROM compra_itens WHERE compra_id=%s ORDER BY numero""", (cid,)).fetchall()
@@ -612,15 +741,8 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     part = _participacao(conn, cid)
     sel = {p["numero"]: p for p in part}
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
-    if not arqs:
-        try:
-            for a in pncp.arquivos(c["cnpj"], c["ano"], c["seq"]):
-                conn.execute("INSERT INTO compra_arquivos VALUES (%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING",
-                             (cid, a.get("sequencialDocumento"), a.get("titulo"), a.get("tipoDocumentoNome"), a.get("url")))
-            conn.commit()
-            arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
-        except Exception:
-            arqs = []
+    if not arqs:  # o robô ainda não listou os arquivos: busca no PNCP sem segurar a página (o PNCP às vezes leva minutos)
+        _buscar_arquivos_fundo(cid, c["cnpj"], c["ano"], c["seq"])
     if arqs and (not c["valor_edital_ok"] or (not c["subitens_ok"] and len(itens) <= 5)):
         _ler_valor_fundo(cid)
     subs = _subitens(conn, cid, cfg, c["modalidade_id"])
@@ -639,7 +761,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     falta_empresa = [k for k in ("razao_social", "cnpj", "endereco", "representante", "banco") if not empresa.get(k)]
     a = oportunidade.analisar(conn, cfg, [cid])[cid]
     sugestoes = {}
-    for n, desc, *_ in [i for i in itens if i[0] not in casados][:40]:
+    for n, desc, *_ in [i for i in itens if i[0] not in casados][:40] if PRODUTOS_LIGADO else []:
         achados = tabelas.buscar(conn, desc)
         if achados:
             sugestoes[n] = achados
@@ -662,11 +784,32 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  lendo_valor=cid in VALOR_LENDO, subs=subs,
+                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, buscando_arqs=cid in ARQ_BUSCANDO,
                   lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
 
 
 VALOR_LENDO = set()
+ARQ_BUSCANDO = set()
+
+
+def _buscar_arquivos_fundo(cid, cnpj, ano, seq):
+    if cid in ARQ_BUSCANDO:
+        return
+    ARQ_BUSCANDO.add(cid)
+
+    def fn():
+        try:
+            arqs = pncp.get(f"{pncp.BASE}/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/arquivos", tentativas=2) or []
+            with db.pool().connection() as c:
+                for a in arqs:
+                    c.execute("INSERT INTO compra_arquivos VALUES (%s,%s,%s,%s,%s) ON CONFLICT DO NOTHING",
+                              (cid, a.get("sequencialDocumento"), a.get("titulo"), a.get("tipoDocumentoNome"), a.get("url")))
+        except Exception as ex:  # noqa: BLE001
+            print("arquivos do PNCP falharam", cid, ex, flush=True)
+        finally:
+            ARQ_BUSCANDO.discard(cid)
+
+    threading.Thread(target=fn, daemon=True).start()
 
 
 def _subitens(conn, cid, cfg, modalidade_id):
@@ -685,7 +828,7 @@ def _subitens(conn, cid, cfg, modalidade_id):
             a = match.avaliar(desc, un, None, q, it, cfg, grupo)
             if a and (d["custo"] is None or a["custo"] < d["custo"]):
                 d.update(cat=it["nome"], custo=a["custo"], alvo=a["alvo"], cfinal=a["custo_final"])
-        if d["custo"] is None:
+        if d["custo"] is None and PRODUTOS_LIGADO:
             try:
                 d["sug"] = tabelas.buscar(conn, desc, limite=1)
             except Exception:
@@ -1449,7 +1592,7 @@ def _disparar(o_que="licitacoes", dias=None):
 def atualizar(req: Request, o_que: str = Form("licitacoes"), dias: str = Form(""), voltar: str = Form(""), u=Depends(usuario)):
     ok = _disparar(o_que, int(dias) if dias.strip().isdigit() else None)
     if voltar in ("radar", "servicos"):
-        base = "/servicos?" if voltar == "servicos" else "/?"
+        base = "/produtos?" if voltar == "radar" and PRODUTOS_LIGADO else "/?"
         return RedirectResponse(base + "sync=" + ("1" if ok else "ocupado"), status_code=303)
     return RedirectResponse("/config?tarefa=" + ("1" if ok else "ocupado") + "#robo", status_code=303)
 

@@ -99,6 +99,21 @@ def conectar():
     return psycopg.connect(url, autocommit=False, connect_timeout=30)
 
 
+_POOL = None
+
+
+def pool():
+    """Pool de conexões do painel: reaproveita a conexão com o Neon em vez de abrir uma nova a cada página.
+    check= testa a conexão antes de entregar (o Neon derruba conexões paradas quando o banco dorme)."""
+    global _POOL
+    if _POOL is None:
+        from psycopg_pool import ConnectionPool
+        _POOL = ConnectionPool(os.environ["DATABASE_URL"], min_size=1, max_size=6, max_idle=240, open=True,
+                               check=ConnectionPool.check_connection,
+                               kwargs=dict(autocommit=False, connect_timeout=30))
+    return _POOL
+
+
 def preparar(conn):
     """Cria as tabelas e, se o catálogo estiver vazio, carrega os dados iniciais."""
     conn.execute((RAIZ / "db" / "schema.sql").read_text())

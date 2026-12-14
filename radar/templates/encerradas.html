@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% import "_abas.html" as ab %}
+{% block title %}Licitações encerradas{% endblock %}
+{% block topo %}<h1>Licitações de sistemas encerradas</h1>{% endblock %}
+
+{% block barra %}
+<form class="barra" method="get">
+  <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto ou empresa"></label>
+  <label>Período
+    <select name="periodo" onchange="this.form.submit()">
+      {% for v, n in periodos %}<option value="{{ v }}" {{ 'selected' if periodo == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
+  <label>Tipo
+    <select name="tipo" onchange="this.form.submit()">
+      {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão'), ('concorrencia', 'Concorrência')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
+  <label>Resultado
+    <select name="res" onchange="this.form.submit()">
+      {% for v, n in [('', 'Todas'), ('com', 'Com vencedor publicado'), ('sem', 'Sem resultado ainda')] %}<option value="{{ v }}" {{ 'selected' if res == v }}>{{ n }}</option>{% endfor %}
+    </select></label>
+</form>
+{% endblock %}
+
+{% block body %}
+<div class="kpis">
+  {{ ab.kpi('Encerradas no filtro', total) }}
+  {{ ab.kpi('Com vencedor no PNCP', com_venc) }}
+  {{ ab.kpi('Empresas vencedoras', n_empresas) }}
+  {{ ab.kpi('Desconto mediano sobre o estimado', pct(desc_med) if desc_med is not none else '—') }}
+</div>
+
+{% if top %}
+<details class="panel" open>
+  <summary><b>Quem mais ganha</b> <span class="tiny muted">(licitações vencidas e valor somado, no filtro atual; clique para ver só as dela)</span></summary>
+  <table class="lics" style="margin-top:8px">
+    <tbody>
+    {% for nome, (n, v) in top %}
+      <tr><td><a href="/encerradas?q={{ nome|urlencode }}&periodo={{ periodo }}&tipo={{ tipo }}">{{ nome }}</a></td>
+        <td class="r nowrap">{{ n }} licitaç{{ 'ão' if n == 1 else 'ões' }}</td><td class="r nowrap">{{ brl(v, 0) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</details>
+{% endif %}
+
+{% if lista %}
+<div class="tabela-lics">
+<table class="lics serv">
+  <thead><tr>
+    <th>Fechou em</th>
+    <th>Município · órgão</th>
+    <th>Objeto</th>
+    <th>Quem ganhou</th>
+    <th class="r">Estimado</th>
+    <th class="r">Vencedor</th>
+    <th><span class="sr">Ações</span></th>
+  </tr></thead>
+  <tbody>
+  {% for o in lista %}
+    <tr>
+      <td class="nowrap"><b>{{ o.quando.strftime('%d/%m/%Y') if o.quando else '—' }}</b></td>
+      <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>
+        <div class="tiny muted">{{ o.orgao }}</div>
+        <div class="tiny muted">{{ o.modalidade }}{% if o.plataforma %} · {{ o.plataforma }}{% endif %}</div></td>
+      <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:160] }}{% if (o.objeto or '')|length > 160 %}…{% endif %}</td>
+      <td class="small">
+        {% if o.caiu %}<span class="badge b-bad">{{ o.situacao }}</span>
+        {% elif o.vencedores %}{% for v in o.vencedores.split(' | ')[:3] %}<div>{{ v }}</div>{% endfor %}{% if o.vencedores.split(' | ')|length > 3 %}<div class="tiny muted">+{{ o.vencedores.split(' | ')|length - 3 }}</div>{% endif %}
+          {% if not o.completo %}<div class="tiny muted">{{ o.itens_venc }} de {{ o.n_itens }} itens com resultado</div>{% endif %}
+        {% elif o.resultado_ok %}<span class="tiny muted">Sem resultado publicado</span>
+        {% else %}<span class="tiny muted">Aguardando o PNCP</span>{% endif %}</td>
+      <td class="r nowrap">{{ brl(o.estimado, 0) if o.estimado else '—' }}</td>
+      <td class="r nowrap">{% if o.total_venc %}<b>{{ brl(o.total_venc, 0) }}</b>{% if o.desconto is not none %}<div class="tiny {{ 'urg' if o.desconto > 0.25 else 'muted' }}">{{ pct(o.desconto) }} abaixo</div>{% endif %}{% else %}—{% endif %}</td>
+      <td class="nowrap acoes-linha"><a class="btn pri" href="/compra/{{ o.id }}">Abrir</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% if total > lista|length %}<p class="small muted">Mostrando {{ lista|length }} de {{ total }}. Use a busca ou o período para afunilar.</p>{% endif %}
+{% else %}
+<div class="panel muted">Nenhuma licitação de sistemas encerrada com esses filtros.</div>
+{% endif %}
+<p class="tiny muted">Vencedor e valor vêm do resultado publicado no PNCP. Quem mais disputou, os lances e por que alguém foi desclassificado
+  ficam na ata da sessão: abra a licitação e veja os arquivos (algumas plataformas, como a M2A, não publicam os lances).</p>
+{% endblock %}

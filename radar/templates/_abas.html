@@ -1,12 +1,8 @@
-{# Cabeçalho das oportunidades: título, abas Produtos/Serviços e o botão de sincronizar. #}
+{# Cabeçalho das oportunidades: título e o botão de sincronizar. (Produtos foi desligado: o portal é só de sistemas.) #}
 {% macro topo(ativa, n_prod, n_serv, tarefa) %}
 <div class="topo-linha">
   <div class="topo-esq">
-    <h1>Oportunidades</h1>
-    <nav class="abas" aria-label="Tipo de licitação">
-      <a href="/" class="{{ 'on' if ativa == 'produtos' }}" {{ 'aria-current=page' if ativa == 'produtos' }}>Produtos{% if n_prod is not none %} <span class="cont">{{ n_prod }}</span>{% endif %}</a>
-      <a href="/servicos" class="{{ 'on' if ativa == 'servicos' }}" {{ 'aria-current=page' if ativa == 'servicos' }}>Serviços{% if n_serv is not none %} <span class="cont">{{ n_serv }}</span>{% endif %}</a>
-    </nav>
+    <h1>Oportunidades de sistemas</h1>
   </div>
   <form method="post" action="/atualizar" class="inline">
     <input type="hidden" name="voltar" value="{{ 'servicos' if ativa == 'servicos' else 'radar' }}">
