@@ -33,6 +33,13 @@ Quando um fornecedor manda a tabela completa (planilha com código, produto, est
 - **Estoque**: na hora de escolher o fornecedor de um item, o radar prefere quem tem estoque para a quantidade pedida.
 - **Itens fora do catálogo**: na página da licitação, cada item sem preço mostra os produtos parecidos que os fornecedores têm, com preço e estoque. Também dá para procurar livremente em *Fornecedores → Procurar nas tabelas*.
 
+### Módulos do sistema de governo (`/modulos`)
+Acompanha a construção dos 44 módulos do sistema para prefeituras e câmaras e diz quais licitações de sistemas abertas dá para disputar.
+- **Estado de cada módulo**: não iniciado, em construção, pronto pra demonstrar, pronto com cliente usando (este último rende atestado).
+- **Requisitos**: os que se repetem nos termos de referência de 2026 (`db/modulos_2026.json.gz`, tirado de 959 TRs do CE), marcáveis um a um. Os "principais" são os pedidos em 4 ou mais TRs.
+- **Licitações**: cada licitação aberta da categoria "Software / sistemas / licenças" ganha os módulos que pede (objeto e itens; dá para corrigir à mão). *Pode disputar* = todos prontos; *quase* = falta um.
+- **Telegram**: avisa quando uma licitação de sistemas fica disputável, e o resumo da manhã traz a contagem.
+
 ## Configuração (uma vez)
 
 1. **Segredos do GitHub** (Settings → Secrets and variables → Actions):

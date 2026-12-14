@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% import "_abas.html" as ab %}
+{% block title %}Módulos do sistema de governo{% endblock %}
+{% macro badge_mod(nome) %}{% set st = estado_por_nome.get(nome) %}<span class="badge {{ 'b-ok' if st in ('demonstrar', 'cliente') else ('b-warn' if st == 'construcao' else '') }}" title="{{ estado_nome.get(st, '') }}">{{ nome }}</span>{% endmacro %}
+{% block body %}
+{% set prontos = cont_estado.demonstrar + cont_estado.cliente %}
+<div class="kpis">
+  {{ ab.kpi('Módulos prontos', prontos ~ ' de ' ~ nomes_mod|length, 'ok' if prontos else '') }}
+  {{ ab.kpi('Em construção', cont_estado.construcao) }}
+  {{ ab.kpi('Licitações de sistemas que dá pra disputar', por_sit.pode|length, 'ok' if por_sit.pode else '') }}
+  {{ ab.kpi('Quase (falta 1 módulo)', por_sit.quase|length) }}
+</div>
+
+<p class="small muted">Cada módulo tem um estado. <b>Pronto pra demonstrar</b> já conta para disputar; <b>pronto com cliente usando</b> é o que rende atestado de capacidade técnica (pedido em quase todas as dispensas). As licitações de sistemas abertas no CE são cruzadas com os módulos que pedem: <b>pode disputar</b> quando todos estão prontos, <b>quase</b> quando falta um. O Telegram avisa só das que dá pra disputar.</p>
+
+<h2 id="licitacoes">Licitações de sistemas abertas</h2>
+<nav class="abas abas-sub" aria-label="Situação">
+  {% for k, nome in sit_grupos %}
+  <a href="/modulos?ver={{ k }}#licitacoes" class="{{ 'on' if ver == k }}" {{ 'aria-current=page' if ver == k }}>{{ nome }} <span class="cont">{{ por_sit[k]|length }}</span></a>
+  {% endfor %}
+</nav>
+
+{% if lista %}
+<div class="tabela-lics">
+<table class="lics serv">
+  <thead><tr><th>Propostas até</th><th>Município · órgão</th><th>Objeto</th><th>Módulos pedidos</th><th class="r">Valor estimado</th><th><span class="sr">Ações</span></th></tr></thead>
+  <tbody>
+  {% for o in lista %}
+    {% set seg = (o.encerramento - agora).total_seconds() %}
+    <tr>
+      <td class="nowrap"><b>{{ dt(o.encerramento) }}</b><div class="tiny {{ 'urg' if seg < 7 * 86400 else 'muted' }}">{{ falta(o.encerramento, agora) }}</div></td>
+      <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>
+        <div class="tiny muted">{{ o.orgao }}</div><div class="tiny muted">{{ o.modalidade }}</div></td>
+      <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:200] }}{% if (o.objeto or '')|length > 200 %}…{% endif %}</td>
+      <td>
+        {% if o.situacao in ('terceiro', 'fora', 'sem_modulo') %}<span class="badge">{{ sit_nome[o.situacao] }}</span>
+        {% else %}{% for m in o.modulos %}{{ badge_mod(m) }} {% endfor %}{% endif %}
+        {% if o.situacao == 'quase' %}<div class="tiny" style="color:var(--warn)">Falta: {{ o.faltam[0] }}</div>
+        {% elif o.situacao == 'longe' %}<div class="tiny muted">Faltam {{ o.faltam|length }} módulos</div>
+        {% elif o.situacao == 'pode' and o.sem_atestado %}<div class="tiny muted" title="Quase todas as dispensas pedem atestado de capacidade técnica">Sem cliente usando ainda (atestado): {{ o.sem_atestado|join(', ') }}</div>{% endif %}
+        {% if o.manual %}<div class="tiny muted">corrigido à mão</div>{% endif %}
+        {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}
+        <details class="tiny"><summary>Corrigir módulos</summary>
+          <form method="post" action="/compra/{{ o.id }}/modulos" class="fc-corpo">
+            <input type="hidden" name="volta" value="/modulos?ver={{ ver }}#licitacoes">
+            {% for n in nomes_mod %}<label class="fc-op"><input type="checkbox" name="modulo" value="{{ n }}" {{ 'checked' if n in o.modulos }}> <span>{{ n }}</span></label>{% endfor %}
+            <label class="fc-op"><input type="checkbox" name="fora" value="1" {{ 'checked' if o.situacao == 'fora' }}> <span><b>Não é sistema pra nós</b> (esconde das listas de disputa)</span></label>
+            <div class="row"><button class="pri">Salvar</button>{% if o.manual %}<button name="automatico" value="1">Voltar ao automático</button>{% endif %}</div>
+          </form>
+        </details>
+      </td>
+      <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span></td>
+      <td class="nowrap acoes-linha">
+        <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
+        <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<div class="panel muted">{% if ver == 'pode' %}Nenhuma licitação aberta pede só módulos prontos{% if not prontos %} (nenhum módulo está pronto ainda){% endif %}. Veja em <a href="/modulos?ver=quase#licitacoes">Quase</a> quais destravam com um módulo a mais.{% else %}Nenhuma licitação aqui agora.{% endif %}</div>
+{% endif %}
+
+{% if destrava %}
+<h2>O que destrava mais licitações agora</h2>
+<p class="small muted">Licitações abertas em que falta um único módulo, agrupadas pelo módulo que falta.</p>
+<table class="tbl">
+  <thead><tr><th>Módulo que falta</th><th class="r">Licitações</th><th class="r">Valor somado</th></tr></thead>
+  <tbody>{% for nome, d in destrava[:10] %}
+    <tr><td>{{ badge_mod(nome) }}</td><td class="r">{{ d.n }}</td><td class="r">{{ brl(d.valor, 0) }}</td></tr>
+  {% endfor %}</tbody>
+</table>
+{% endif %}
+
+<h2 id="modulos">Módulos</h2>
+{% if salvo %}<div class="note small">Salvo.</div>{% endif %}
+<p class="small muted"><b>Requisitos</b>: os pedidos em 4 ou mais termos de referência de 2026 (prioridade alta e média), marcáveis um a um na página do módulo. <b>Dispensas 2026</b> e <b>mediana</b>: quantas dispensas do CE pediram o módulo e o valor homologado mediano.</p>
+{% for cat, ms in categorias %}
+<h3>{{ cat }}</h3>
+<div class="tabela-lics">
+<table class="tbl">
+  <thead><tr><th>Módulo</th><th>Estado</th><th>Requisitos</th><th class="r">Dispensas 2026</th><th class="r">Mediana</th><th class="r">Abertas agora</th></tr></thead>
+  <tbody>
+  {% for m in ms %}
+    {% set base = m.princ if m.princ else m.total %}{% set feitos = m.princ_feitos if m.princ else m.feitos %}
+    <tr id="m{{ m.id }}">
+      <td><a href="/modulos/{{ m.id }}"><b>{{ m.nome }}</b></a>{% if m.hoje and m.hoje != 'Não tem' %}<div class="tiny muted">ficoupronto hoje: {{ m.hoje }}</div>{% endif %}
+        {% if m.notas %}<div class="tiny muted">{{ m.notas }}</div>{% endif %}</td>
+      <td>
+        <form method="post" action="/modulos/{{ m.id }}/estado" class="inline">
+          <input type="hidden" name="volta" value="/modulos#m{{ m.id }}">
+          <label class="sr" for="e{{ m.id }}">Estado de {{ m.nome }}</label>
+          <select id="e{{ m.id }}" name="estado" onchange="this.form.submit()">
+            {% for k, n in estados %}<option value="{{ k }}" {{ 'selected' if m.estado == k }}>{{ n }}</option>{% endfor %}
+          </select>
+          <noscript><button>Salvar</button></noscript>
+        </form>
+      </td>
+      <td class="nowrap">{% if base %}<b>{{ feitos }}</b> de {{ base }}
+          <span class="ac-barra" aria-hidden="true" style="display:block;max-width:140px"><span style="width:{{ ((feitos / base) * 100)|round|int }}%"></span></span>
+          {% if m.princ %}<div class="tiny muted">todos: {{ m.feitos }} de {{ m.total }}</div>{% endif %}
+        {% else %}<span class="muted">—</span>{% endif %}</td>
+      <td class="r">{{ m.dispensas if m.dispensas is not none else '—' }}</td>
+      <td class="r nowrap">{{ brl(m.mediana, 0) if m.mediana else '—' }}</td>
+      <td class="r">{% if m.nome == geral %}<span class="tiny muted">todo sistema</span>{% else %}{{ abertas_mod.get(m.nome, 0) }}{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endfor %}
+{% endblock %}

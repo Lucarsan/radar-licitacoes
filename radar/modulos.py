@@ -1,0 +1,215 @@
+"""Módulos do sistema de governo: em que estado cada um está e quais licitações de sistemas abertas dá para disputar.
+
+- O catálogo (44 módulos + "Requisitos gerais") e os requisitos que se repetem nos TRs vêm de
+  db/modulos_2026.json.gz, tirado de 959 termos de referência de sistemas do Ceará em 2026
+  (analises/requisitos_por_modulo_2026.xlsx). Entra no banco uma vez; depois estado e requisitos marcados
+  ficam no banco.
+- Cada licitação de sistemas aberta (categoria "Software / sistemas / licenças") é lida pelo objeto e pelos
+  itens e ganha a lista de módulos que pede. Pode ser corrigida à mão na página dos módulos.
+- Situação: "pode" (todos os módulos pedidos estão prontos), "quase" (falta um), "longe" (faltam dois ou mais),
+  "sem_modulo" (o radar não reconheceu nenhum módulo) e "terceiro" (revenda de licença de outra empresa).
+"""
+import gzip
+import json
+import re
+
+from . import db, servicos, valor_edital
+from .normaliza import norm
+
+SOFTWARE = "Software / sistemas / licenças"
+
+ESTADOS = [("nao_iniciado", "Não iniciado"), ("construcao", "Em construção"),
+           ("demonstrar", "Pronto pra demonstrar"), ("cliente", "Pronto com cliente usando")]
+ESTADO_NOME = dict(ESTADOS)
+PRONTOS = {"demonstrar", "cliente"}
+GERAL = "Geral"  # requisitos de todo sistema; não é um módulo que a licitação pede
+
+# Como reconhecer cada módulo no objeto/itens da licitação (o mesmo usado na varredura de 2026).
+REGRAS = {
+    "Contabilidade pública (SIM/TCE, MSC, SICONFI)": r"CONTABIL",
+    "Folha de pagamento / RH": r"FOLHA DE PAGAMENTO|FOLHA WEB|\bFOLHA\b|RECURSOS HUMANOS|GESTAO DE PESSOAS",
+    "Patrimônio": r"PATRIMONI",
+    "Almoxarifado / estoque": r"ALMOXARIF|ESTOQUE",
+    "Frota / combustível": r"FROTA|VEICULOS SIM|CONTROLE DE VEICULOS",
+    "Licitações e compras": r"\bLICITAC(AO|OES)\b(?! E CONTRATOS ADMINISTRATIVOS)|COMPRAS E CONTROLE",
+    "Ponto eletrônico / frequência": r"PONTO ELETRONICO|REGISTRO (ELETRONICO )?DE PONTO|CONTROLE DE FREQUENCIA|FREQUENCIA DOS SERVIDORES|RELOGIO DE PONTO",
+    "Protocolo / processo eletrônico": r"PROTOCOLO|PROCESSOS? (ADMINISTRATIVOS? )?ELETRONICOS?|TRAMITACAO",
+    "Assinatura eletrônica/digital": r"ASSINATURA (ELETRONICA|DIGITAL)",
+    "Gestão de documentos / digitalização": r"DIGITALIZAC|GESTAO (ELETRONICA )?(DE )?DOCUMENT|GED\b|ARQUIVO",
+    "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIA",
+    "RPPS / previdência": r"RPPS|PREVIDENCI",
+    "Pesquisa de preços / banco de preços": r"PESQUISAS? DE PRECO|BANCO DE PRECOS|PRECOS PRATICADOS",
+    "Plano de Contratações Anual (PCA)": r"PLANO (ANUAL )?DE CONTRATAC|\bPCA\b",
+    "Estudo Técnico Preliminar (ETP)": r"ESTUDOS? TECNICOS? PRELIMINAR|\bETP\b",
+    "Termo de referência / DFD": r"TERMOS? DE REFERENCIA|\bDFD\b|DOCUMENTO DE FORMALIZACAO",
+    "Mapa / gestão de riscos": r"MAPA DE RISCO|GESTAO DE RISCO|GERENCIAMENTO DE RISCO",
+    "Gestão e fiscalização de contratos": r"GESTAO (E ACOMPANHAMENTOS? )?DE CONTRATOS|FISCALIZACAO DE CONTRATOS|ACOMPANHAMENTO DE CONTRATOS|SALDOS? DE CONTRATOS",
+    "Dispensa eletrônica (plataforma de disputa)": r"DISPENSA ELETRONICA|DISPENSA COM E SEM DISPUTA|PLATAFORMA DE (DISPUTA|LICITAC)|PREGAO ELETRONICO",
+    "Publicação no PNCP / atas": r"\bPNCP\b|ATAS? DE REGISTRO",
+    "Portal da transparência / LAI": r"TRANSPARENCIA|ACESSO A INFORMACAO|\bLAI\b",
+    "Site oficial": r"\bSITES?\b|SITIO ELETRONICO|PORTAL (OFICIAL|INSTITUCIONAL)",
+    "e-SIC / ouvidoria": r"E-?SIC|OUVIDORIA",
+    "E-mail institucional": r"E-?MAILS?",
+    "Diário oficial eletrônico": r"DIARIO OFICIAL",
+    "Carta de serviços": r"CARTA DE SERVICOS",
+    "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
+    "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
+    "Votação e presença eletrônica / painel": r"VOTACAO|PRESENCA|PAINEL ELETRONICO|PLENARI",
+    "Transmissão de sessões": r"TRANSMISS|STREAMING",
+    "Administração tributária (IPTU, ISS, dívida ativa)": r"TRIBUT|IPTU|\bISS\b|DIVIDA ATIVA|ARRECADA",
+    "NFS-e / nota fiscal eletrônica": r"NFS|NOTA FISCAL",
+    "Cadastro imobiliário / geoprocessamento": r"GEOPROCESS|CADASTRO (IMOBILIARIO|TERRITORIAL|MULTIFINALITARIO)|\bSIG\b|SIGWEB",
+    "Portal do contribuinte / REDESIM / alvarás": r"CONTRIBUINTE|REDESIM|ALVARA",
+    "Prontuário eletrônico / gestão de unidades": r"PRONTUARIO|GESTAO HOSPITALAR|UNIDADES? DE SAUDE|CAPS|HOSPITAL",
+    "Regulação / agendamento / painel de chamada": r"REGULAC|AGENDAMENTO|PAINEL DE CHAMAD|SENHAS?",
+    "Atenção primária / e-SUS / indicadores": r"E-?SUS|ATENCAO PRIMARIA|INDICADORES|PREVINE|AGENTES? COMUNITARIO",
+    "Gestão escolar / educacional": r"EDUCAC|ESCOLA|ALUNOS?|PEDAGOG|MATRICULA|ENSINO",
+    "Gestão da assistência social / CadÚnico": r"ASSISTENCIA SOCIAL|CADUNICO|CRAS\b|CREAS|SOCIOASSIST|BENEFICIOS EVENTUAIS",
+    "Licenciamento ambiental / obras": r"AMBIENTA|OBRAS|FISCALIZACAO DE OBRAS|URBANIS",
+    "Gestão comercial de água (faturamento, leitura)": r"SAAE|FATURAMENTO|LEITURA|GESTAO COMERCIAL|AGUA E ESGOTO",
+    "Hospedagem / nuvem / backup (como serviço à parte)": r"HOSPEDAGEM DE (SISTEMAS|DADOS|SITE)|BACKUP EM NUVEM|SERVICOS? DE (HOSPEDAGEM|NUVEM)|PROVIMENTO DE RECURSOS DE TI EM NUVEM|NUVEM POR DEMANDA",
+    "Acesso remoto / segurança da informação": r"ACESSO REMOTO|SEGURANCA DA INFORMACAO|FIREWALL",
+    "Inteligência artificial": r"INTELIGENCIA ARTIFICIAL|\bIA\b",
+}
+_REGRAS = [(m, re.compile(p)) for m, p in REGRAS.items()]
+
+# Nome do órgão que contrata não é módulo pedido: "...junto à Secretaria de Educação" não pede gestão escolar.
+_ORGAO = re.compile(r"(SECRETARIAS?|FUNDOS?|FUNDACAO|AUTARQUIA|DEPARTAMENTO|COORDENADORIA)( MUNICIPA(L|IS))?( D[EOA]S?)? "
+                    r"[A-Z ,]{0,60}?(EDUCAC\w*|SAUDE|ASSISTENCIA SOCIAL|MEIO AMBIENTE|OBRAS|INFRAESTRUTURA|FINANCAS|ADMINISTRACAO)")
+
+# Produto de outra empresa revendido (Office, antivírus, AutoCAD...): não é sistema que a gente entrega.
+_TERCEIROS = re.compile(
+    r"\bOFFICE\b|MICROSOFT|WINDOWS|\bM365\b|GOOGLE WORKSPACE|G SUITE|ADOBE|ACROBAT|CREATIVE CLOUD|PHOTOSHOP"
+    r"|ANTIVIRUS|ANTI-VIRUS|KASPERSKY|\bESET\b|SOPHOS|BITDEFENDER|TREND MICRO|NORTON|MCAFEE|SYMANTEC|ENDPOINT"
+    r"|AUTOCAD|AUTODESK|REVIT|SKETCHUP|CORELDRAW|\bCOREL\b|ARCGIS|\bESRI\b|\bSPSS\b|MATLAB|SOLIDWORKS"
+    r"|VEEAM|VMWARE|ORACLE|SQL SERVER|RED HAT|FORTINET|FORTIGATE|FIREWALL|PALO ALTO|CISCO"
+    r"|ZOOM|CANVA|CHATGPT|OPENAI|COPILOT|DROPBOX|CERTIFICADOS? DIGITA|SUBSCRIC|LICENCAS? ORIGINA"
+    r"|ASSINATURA (ANUAL )?DE (REVISTA|JORNAL|PERIODICO|PLATAFORMA DE (CONTEUDO|PESQUISA)|BASE DE DADOS)")
+
+SITUACOES = [("pode", "Pode disputar"), ("quase", "Quase (falta 1 módulo)"), ("longe", "Faltam 2 ou mais módulos"),
+             ("sem_modulo", "Módulo não reconhecido"), ("terceiro", "Licença de terceiro (revenda)"),
+             ("fora", "Não é sistema pra nós")]
+FORA = "*fora*"  # marcação manual: a licitação não é de sistema que a gente entregaria
+SITUACAO_NOME = dict(SITUACOES)
+
+MIGRACOES = [
+    """CREATE TABLE IF NOT EXISTS sis_modulos (
+         id serial PRIMARY KEY, categoria text NOT NULL, nome text NOT NULL UNIQUE, ordem int NOT NULL DEFAULT 0,
+         estado text NOT NULL DEFAULT 'nao_iniciado', notas text NOT NULL DEFAULT '',
+         dispensas int, meses int, mediana numeric, trs int, hoje text, exemplo text,
+         atualizado timestamptz NOT NULL DEFAULT now())""",
+    """CREATE TABLE IF NOT EXISTS sis_requisitos (
+         id serial PRIMARY KEY, modulo_id int NOT NULL REFERENCES sis_modulos(id) ON DELETE CASCADE,
+         texto text NOT NULL, trs int, pct numeric, meses int, prioridade text, exemplo text,
+         feito boolean NOT NULL DEFAULT false, feito_em timestamptz)""",
+    "CREATE INDEX IF NOT EXISTS sis_requisitos_modulo ON sis_requisitos(modulo_id)",
+    # módulos de uma licitação corrigidos à mão (quando o radar errou)
+    """CREATE TABLE IF NOT EXISTS sis_compra_modulos (
+         compra_id text PRIMARY KEY REFERENCES compras(id) ON DELETE CASCADE, modulos jsonb NOT NULL,
+         atualizado timestamptz NOT NULL DEFAULT now())""",
+    # alerta de licitação de sistemas que dá para disputar já enviado
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS notificado_sistema boolean NOT NULL DEFAULT false",
+]
+
+
+def carregar(conn):
+    """Põe o catálogo de módulos e requisitos no banco, se ainda não estiver."""
+    if conn.execute("SELECT count(*) FROM sis_modulos").fetchone()[0]:
+        return 0
+    dados = json.load(gzip.open(db.RAIZ / "db" / "modulos_2026.json.gz", "rt", encoding="utf-8"))
+    ids = {}
+    for i, m in enumerate(dados["modulos"]):
+        ids[m["modulo"]] = conn.execute(
+            """INSERT INTO sis_modulos(categoria, nome, ordem, dispensas, meses, mediana, trs, hoje, exemplo)
+               VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s) RETURNING id""",
+            (m["categoria"], m["modulo"], i, m["dispensas"], m["meses"], m["mediana"], m["trs"], m["hoje"], m["exemplo"])).fetchone()[0]
+    with conn.cursor() as cur:
+        cur.executemany("""INSERT INTO sis_requisitos(modulo_id, texto, trs, pct, meses, prioridade, exemplo)
+                           VALUES (%s,%s,%s,%s,%s,%s,%s)""",
+                        [(ids[r[0]], r[1], r[2], r[3], r[4], r[5], r[6]) for r in dados["requisitos"] if r[0] in ids])
+    return len(ids)
+
+
+# ------------------------------------------------------------------ licitações
+def modulos_pedidos(objeto, itens=""):
+    """Módulos que a licitação pede, lidos no objeto e nos itens."""
+    t = _ORGAO.sub(" ", norm((objeto or "") + " | " + (itens or "")))
+    return [m for m, p in _REGRAS if p.search(t)]
+
+
+def e_terceiro(objeto):
+    return bool(_TERCEIROS.search(norm(objeto or "")))
+
+
+def situacao(pedidos, estados, terceiro=False):
+    """(situação, módulos que faltam) para uma licitação, dado {módulo: estado}."""
+    if FORA in pedidos:
+        return "fora", []
+    if terceiro:
+        return "terceiro", []
+    if not pedidos:
+        return "sem_modulo", []
+    faltam = [m for m in pedidos if estados.get(m) not in PRONTOS]
+    return ("pode" if not faltam else "quase" if len(faltam) == 1 else "longe"), faltam
+
+
+_CACHE = {}  # (id, atualizado_pncp) -> (é software, módulos, terceiro)
+
+
+def estados(conn):
+    return dict(conn.execute("SELECT nome, estado FROM sis_modulos").fetchall())
+
+
+def abertas(conn, cfg, agora=None):
+    """Licitações de sistemas abertas no CE, com os módulos pedidos e a situação de cada uma."""
+    agora = agora or db.agora()
+    mods = list(cfg.get("modalidades") or [8, 6, 7]) + [m for m in servicos.MODALIDADES_EXTRAS
+                                                         if m not in (cfg.get("modalidades") or [8, 6, 7])]
+    rows = conn.execute("""
+        SELECT c.id, c.atualizado_pncp, c.objeto,
+               (SELECT left(string_agg(ci.descricao, ' | ' ORDER BY ci.numero), 4000) FROM compra_itens ci
+                WHERE ci.compra_id = c.id) itens,
+               c.orgao, c.unidade, c.municipio, c.modalidade, c.encerramento, c.plataforma, c.cnpj, c.ano, c.seq,
+               CASE WHEN coalesce(c.valor_estimado, 0) = 0 THEN coalesce((SELECT nullif(sum(coalesce(nullif(x.valor_total, 0),
+                    x.quantidade * x.valor_unit_est)), 0) FROM compra_itens x WHERE x.compra_id = c.id), c.valor_estimado)
+                    ELSE c.valor_estimado END,
+               c.valor_edital, c.valor_edital_tipo, a.fase, m.modulos, c.notificado_sistema
+        FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
+             LEFT JOIN sis_compra_modulos m ON m.compra_id = c.id
+        WHERE c.encerramento > %s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%s)""",
+        (agora, mods)).fetchall()
+    est = estados(conn)
+    out = []
+    for r in rows:
+        chave = (r[0], r[1])
+        if chave not in _CACHE:
+            soft = SOFTWARE in servicos.classificar(r[2], r[3])
+            _CACHE[chave] = (soft, modulos_pedidos(r[2], r[3]) if soft else [], e_terceiro(r[2]) if soft else False)
+        soft, pedidos, terceiro = _CACHE[chave]
+        if not soft:
+            continue
+        manual = r[17] is not None
+        if manual:
+            pedidos, terceiro = [m for m in r[17] if m in est or m == FORA], False
+        sit, faltam = situacao(pedidos, est, terceiro)
+        out.append(dict(id=r[0], objeto=r[2], orgao=r[4], unidade=r[5], municipio=r[6], modalidade=r[7], encerramento=r[8],
+                        plataforma=r[9], cnpj=r[10], ano=r[11], seq=r[12], valor=valor_edital.melhor(r[13], r[14], r[15]),
+                        fase=r[16], modulos=pedidos, manual=manual, situacao=sit, faltam=faltam, notificado=r[18],
+                        sem_atestado=[m for m in pedidos if m in est and est[m] != "cliente"]))
+    out.sort(key=lambda o: o["encerramento"])
+    return out
+
+
+# ------------------------------------------------------------------ módulos
+def lista(conn):
+    """Módulos com a contagem de requisitos (principais = pedidos em 4+ TRs) e quantos já estão feitos."""
+    rows = conn.execute("""
+        SELECT m.id, m.categoria, m.nome, m.estado, m.notas, m.dispensas, m.meses, m.mediana, m.trs, m.hoje, m.exemplo,
+               count(r.id) FILTER (WHERE r.prioridade IN ('Alta', 'Média')),
+               count(r.id) FILTER (WHERE r.prioridade IN ('Alta', 'Média') AND r.feito),
+               count(r.id), count(r.id) FILTER (WHERE r.feito), m.atualizado
+        FROM sis_modulos m LEFT JOIN sis_requisitos r ON r.modulo_id = m.id
+        GROUP BY m.id ORDER BY m.ordem""").fetchall()
+    chaves = ["id", "categoria", "nome", "estado", "notas", "dispensas", "meses", "mediana", "trs", "hoje", "exemplo",
+              "princ", "princ_feitos", "total", "feitos", "atualizado"]
+    return [dict(zip(chaves, r)) for r in rows]
