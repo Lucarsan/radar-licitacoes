@@ -1,0 +1,59 @@
+requisito;de;para
+Permitir backup de forma manual ou automatica;Folha de pagamento / RH;Geral
+Geracao de arquivo e modulo webservice para informar ao sistema de folha do municipio das horas trabalhadas, devidas e extras dos funcionarios;Folha de pagamento / RH;Ponto eletrônico / frequência
+Ser totalmente online (pela internet) com todas as suas funcionalidades;Folha de pagamento / RH;Geral
+Ser usado de forma nativa, sem o uso de um emulador de sistema operacional, em computadores com sistema windows ou linux;Folha de pagamento / RH;Geral
+Ser acessivel pelo menos via 2 navegadores de internet (ex;Folha de pagamento / RH;Geral
+Possuir modulo de seguranca com controle de nivel de acesso por usuario com personalizacao individual ou por perfil de acesso;Folha de pagamento / RH;Geral
+Modulo token gerador de codigos numericos randomicos e nao reutilizaveis, que possam ser solicitados para autenticar o usuario em algumas acoes a serem executadas no sistema, a criterio do cliente;Folha de pagamento / RH;Geral
+Realizar a visualizacao de repasses e transferencias federais recebidas pelo municipio;Folha de pagamento / RH;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Consulta situacao do fornecedor e relatorio de ocorrencias (impedimentos, suspensoes, multas, etc.) registrados no sistema de cadastramento unificado de fornecedores (sicaf), no link https://www.compras.gov.br;Folha de pagamento / RH;Licitações e compras
+Registrar coletas de precos e uma serie de outras operacoes cadastrais;Folha de pagamento / RH;Licitações e compras
+Modulo de help desk online, acessivel via web e aplicativo disponivel nas lojas virtuais apple store e google play, com as seguintes caracteristicas;Folha de pagamento / RH;Geral
+Possibilidade de enviar resposta ao cliente por e-mail ao cadastrar um acompanhamento/resposta a um chamado;Folha de pagamento / RH;Geral
+Relatorio/consulta de todos os procedimentos gerais realizados informando equipe, nome do profissional, data e turno do atendimento, nome, sexo, idade e cpf do cidadao, nome do procedimento;Folha de pagamento / RH;Atenção primária / e-SUS / indicadores
+Permitir solicitar a realizacao de procedimentos na prescricao, como tambem cuidados gerais e orientacoes;Folha de pagamento / RH;Prontuário eletrônico / gestão de unidades
+Permitir, quando tecnicamente viavel, a integracao com sistemas corporativos d o orgao (protocolo, gestao de pessoas, compras, contratos, pncp, entre outros), para compartilhamento de dados e documentos;Folha de pagamento / RH;Geral
+Enviar a documentacao pertinente ao setor de contratos para a formalizacao dos procedimentos de liquidacao e pagamento, no valor dimensionado pela fiscalizacao e gestao;Folha de pagamento / RH;Gestão e fiscalização de contratos
+Ter campo de preenchimento da sistematizacao da enfermagem, com os campos de admissao, estado clinico, geral, pulmonar, cardiaco, reprodutivo, gastrico;Folha de pagamento / RH;Prontuário eletrônico / gestão de unidades
+Contemplar, no minimo;Folha de pagamento / RH;(removido: não é requisito de sistema)
+Ser designada comissao tecnica, composta por servidores com conhecimento nas areas administrativa, de gestao de pessohl e de tecnologia da informacao, responsavel por;Folha de pagamento / RH;(removido: não é requisito de sistema)
+Acompanhar e fiscalizar a execucao do contrato;Folha de pagamento / RH;Gestão e fiscalização de contratos
+Fornecer equipamentos, software, licencas, usuarios, banco de dados, conexoes ou aplicacoes necessarias;Folha de pagamento / RH;Geral
+Oferecer a disponibilidade de descontos, definicao da entrada e a quantidade de parcelas, podendo existir a cobranca de correcao monetaria sobre as parcelas, se previamente configurado;Folha de pagamento / RH;Administração tributária (IPTU, ISS, dívida ativa)
+Suportar operar em cluster ativo -passivo ou ativo -ativo sem a necessidade de licencas adicionais;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Possuir integracao com microsoft active directory para identificacao de usuarios e grupos permitindo granularidade de controle/politicas baseadas em usuarios e grupos de usuarios, sem a necessidade de instalar nenhum cliente nos servidores active directory ou em outra maquina da rede;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Permitir a integracao com servidores de autenticacao ldap microsoft active directory via radius;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Possuir a capacidade de visualizar na interface grafica da solucao, informacoes do sistema como licencas, memoria, disco e uso de cpu;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Permitir que as licencas sejam migradas entre equipamentos da mesma familia, para o caso de substituicao de equipamentos com defeito ou outros, sem depender de abertura de chamado tecnico para isso;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Ser fornecido com todas as licencas de software necessarias para o funcionamento integral de todas as funcionalidades disponiveis para o equipamento;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Acompanhar licenca especifica para software de gerenciamento grafico para a familia do equipamento com direito de atualizacao durante a vigencia da garantia do equipamento;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Suportar servidor e cliente ssh;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Permitir a customizacao do formulario de criacao de credenciais, a ser preenchido pelo autorizador ou pelo visitante, em caso de autosservico, especificando quais informacoes cadastrais dos visitantes sao obrigatorias ou opcionais;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Permitir a configuracao de diferentes pools de servidores de origem da aplicacao (origin servers) com algoritmos de balanceamento para escolha do pool;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Permitir validar o certificado do cliente em uma lista de cas diferente do ca que assina o certificado do servidor;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Ser capaz de importar e exportar politicas, total ou parcialmente, pelo menos no formato json ou similar, permitindo backup e migracao para um novo servidor de gerenciamento;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Suportar o uso em servidores, com modos de protecao otimizados para cargas de trabalho criticas;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Ser capaz de identificar, classificar e controlar a execucao de aplicacoes em estacoes de trabalho e servidores;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Permitir a publicacao automatica de relatorios no formato html em um servidor web, permitindo uma analise sobre a situacao dos servidores monitorados, com as seguintes caracteristicas;Folha de pagamento / RH;Acesso remoto / segurança da informação
+Possibilidade de integracao com sistemas ja existentes na prefeitura;Folha de pagamento / RH;Geral
+Oferecer o relatorio de extrato de contratos com a demonstracao dos dados cadastrais e ainda seus aditivos, processos associados ao contrato, situacao dos processos associados;Folha de pagamento / RH;Gestão e fiscalização de contratos
+Possibilidade de contratacao conforme demanda;Folha de pagamento / RH;Geral
+Possibilidade de o requerente baixar ou imprimir a licenca ou documento de aprovacao;Folha de pagamento / RH;Licenciamento ambiental / obras
+Apresentar, quando solicitado, documentacao comprobatoria de que as licencas fornecidas sao originais e devidamente autorizadas pelo fabricante;Folha de pagamento / RH;Geral
+Disponibilizar acesso por meio de confirmacao positiva de dados de cadastro dos participantes, utilizando dados cadastrais fixos dos participantes como cpf, nome da mae, data de nascimento, nome, dentre outros;Folha de pagamento / RH;RPPS / previdência
+O sistema de licitacao devera atender as seguintes especificacoes tecnicas;Folha de pagamento / RH;Licitações e compras
+O sistema de cotacao eletronica podera ser utilizado por orgaos e entidades dos municipios, do ministerio publico, da defensoria publica, tribunal de contas e dos poderes legislativo e judiciario do estado, mediante acordo de cooperacao tecnica firmado com a seplag, conforme disposto no art;Folha de pagamento / RH;Licitações e compras
+Utilizar um unico sgbd centralizado, que podera ser open source ou comercial, desde que com licenca original e suporte tecnico oficial;Folha de pagamento / RH;Geral
+Disponibilizar infraestrutura de servidor, implantacao, treinamento, suporte, manutencao, acompanhamento e atualizacao;Folha de pagamento / RH;Geral
+Exibir alem do historico de atendimentos o historico de medicacao, onde exibira os medicamentos prescritos, dispensados, com quantidade, total, valor, profissional que dispensou, profissional que checou, profissional que prescreveu para cada atendimento;Folha de pagamento / RH;Prontuário eletrônico / gestão de unidades
+Modulo token gerador de codigos numericos randomicos e nao reutiliaveis, que possam ser solicftados para autenticar o usuario no momento de se conectar ao sistema;Folha de pagamento / RH;Geral
+Cadastro de feriados para que o funcionario nao teua falta nesta data quando ponto;Folha de pagamento / RH;Ponto eletrônico / frequência
+Cadastro de jornadas de trabalho do tipo semanal com l(um) ou mais turnos de trabalho no mesmo dia que podem ser associadas a um ou mais funcionarios;Folha de pagamento / RH;Ponto eletrônico / frequência
+Modulo para ser instalado em tablet onde pode ser cadastrado o funcionario ( importar os dados e faciais previamente cadastradas dos funcionarios do sistema de ponto (j psligado do no formato ou mals cadastrar no tablet), registrar o ponto, sincronizar os registros de ponto de forma online e fazer prova de vida;Folha de pagamento / RH;Ponto eletrônico / frequência
+Geracao de arquivo e modulo web service para informar ao sistema de folha do municipio as horas trabalhadas, devidas e extras dos funcionarios;Folha de pagamento / RH;Ponto eletrônico / frequência
+Possibilitar a inclusao de informacoes cadastrais dos socios, representantes, contato e conta bancaria dos fornecedores;Folha de pagamento / RH;Licitações e compras
+Manter cadastro de gestores e fiscais de contrato, exibindo a relacao de contratos vinculados a cada um com seus dados gerais;Folha de pagamento / RH;Gestão e fiscalização de contratos
+Permitir possuir historico do contrato, permitindo a selecao do tipo de historico (acrescimo, diminuicao, reajuste, equilibrio, rescisao ou outros) e tambem possibilitar a visualizacao do tipo de alteracao (bilateral ou unilateral);Folha de pagamento / RH;Gestão e fiscalização de contratos
+Registrar a rescisao do contrato indicando motivo e data;Folha de pagamento / RH;Gestão e fiscalização de contratos
+Integracao automatica com o modulo de folha de pagamento levando as informacoes de horas extraordinarias a pagar e ausencias a serem descontadas, bem como as condicoes de afastamento;Folha de pagamento / RH;Ponto eletrônico / frequência
