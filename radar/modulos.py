@@ -41,7 +41,11 @@ REGRAS = {
     # é nome de órgão. Só o que é controle interno de verdade.
     "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIAS? (INTERNAS?|GOVERNAMENTA\w+|DE CONFORMIDADE|DE REGULARIDADE)"
                                     r"|AUTORIZAC\w* DE PAGAMENTO",
-    "RPPS / previdência": r"RPPS|PREVIDENCI",
+    # Só sistema de gestão do RPPS. "PREVIDENCIA" sozinho pegava tudo que o instituto compra (folha, patrimônio,
+    # site, PCA, pesquisa de preços) e a previdência complementar do Estado (EFPC/PREVIC), que não é RPPS.
+    "RPPS / previdência": r"(?s)^(?!.*(PREVIDENCIA COMPLEMENTAR|\bEFPC\b))(?=.*(\bRPPS\b|REGIME PROPRIO DE PREVIDENCIA"
+                          r"|GESTAO PREVIDENCIARIA|SISTEMAS? (INTEGRADOS? )?DE (GESTAO )?PREVIDENCI|SIPREV|CENSO PREVIDENCIARIO"
+                          r"|RECADASTRAMENTO PREVIDENCIARIO|COMPENSACAO PREVIDENCIARIA|COMPREV|APOSENTADORIAS? E PENSO))",
     "Pesquisa de preços / banco de preços": r"PESQUISAS? DE PRECO|BANCO DE PRECOS|PRECOS PRATICADOS",
     "Plano de Contratações Anual (PCA)": r"PLANO (ANUAL )?DE CONTRATAC|\bPCA\b",
     "Estudo Técnico Preliminar (ETP)": r"ESTUDOS? TECNICOS? PRELIMINAR|\bETP\b",
@@ -61,7 +65,7 @@ REGRAS = {
     "Carta de serviços": r"CARTA DE SERVICOS",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
     "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
-    "Votação e presença eletrônica / painel": r"VOTACAO|PRESENCA|PAINEL ELETRONICO|PLENARI",
+    "Votação e presença eletrônica / painel": r"VOTACAO|SESSO(ES|AO) PLENARIA(?!S VIRTUA)|PAINEL ELETRONICO (DE VOTACAO|APREGOADOR)|PAINEL DE VOTACAO|PRESENCA (DIGITAL|ELETRONICA)|PRESENCA DOS (VEREADORES|PARLAMENTARES)",
     "Transmissão de sessões": r"TRANSMISS|STREAMING",
     "Administração tributária (IPTU, ISS, dívida ativa)": r"TRIBUT|IPTU|\bISS\b|DIVIDA ATIVA|ARRECADA",
     "NFS-e / nota fiscal eletrônica": r"NFS|NOTA FISCAL",
@@ -71,7 +75,11 @@ REGRAS = {
     "Regulação / agendamento / painel de chamada": r"REGULAC|AGENDAMENTO|PAINEL DE CHAMAD|SENHAS?",
     "Atenção primária / e-SUS / indicadores": r"E-?SUS|ATENCAO PRIMARIA|INDICADORES|PREVINE|AGENTES? COMUNITARIO",
     "Gestão escolar / educacional": r"EDUCAC|ESCOLA|ALUNOS?|PEDAGOG|MATRICULA|ENSINO",
-    "Gestão da assistência social / CadÚnico": r"ASSISTENCIA SOCIAL|CADUNICO|CRAS\b|CREAS|SOCIOASSIST|BENEFICIOS EVENTUAIS",
+    # "Assistência social" sozinho é nome de secretaria (que também compra GED, ponto, IA, Adobe...): só o que é
+    # sistema do CadÚnico / SUAS.
+    "Gestão da assistência social / CadÚnico": r"CADASTRO UNICO|CADUNICO|SISTEMAS INFORMATIZADOS DO \(?MINISTERIO DO DESENVOLVIMENTO"
+                                               r"|VIGILANCIA SOCIOASSISTENCIAL|GESTAO (DO )?SUAS|PRONTUARIO (ELETRONICO )?(DO )?SUAS"
+                                               r"|BENEFICIOS EVENTUAIS|BOLSA FAMILIA|PROJETOS E SERVICOS DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL",
     "Licenciamento ambiental / obras": r"AMBIENTA|OBRAS|FISCALIZACAO DE OBRAS|URBANIS",
     # Só o que é sistema comercial de água: "SAAE"/"ÁGUA E ESGOTO" é o nome do órgão (o SAAE também compra folha,
     # site, GED...), e "faturamento"/"leitura" sozinhos pegavam faturamento SUS e leitura de documentos.
