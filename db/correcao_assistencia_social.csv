@@ -1,0 +1,54 @@
+requisito;de;para
+Realizar as acoes necessarias para integrar o cadastro unico com outros registros administrativos locais, de forma a promover a qualificacao dos dados cadastrais, bem como a integracao dos programas sociais locais;Gestão da assistência social / CadÚnico;(juntado em: Cadastro de familias e pessoas integrado a base do Cadastro Unico (importacao do arquivo TXT CECAD/Dataprev), com as pessoas no cadastro comum do municipio)
+Realizar cruzamentos da base do cadastro unico com a listagens do vale gas estadual, vale gas federal, cartao, mas infancia (cmic), cartao ceara sem fome, crianca feliz, programa bolsa familia e servidores municipais, identificando as familias que estao fora dos criterios;Gestão da assistência social / CadÚnico;(juntado em: Cruzamento da base do Cadastro Unico com as listas de beneficios e com os servidores municipais, estaduais e federais, apontando as familias fora dos criterios (omissao de renda))
+Elaborar estudos, pesquisas e metodologias, a fim de se conhecer melhor a realidade dos gptes (como indigenas, quilombolas, catadores de material reciclavel, populacao em rua;Gestão da assistência social / CadÚnico;"(removido: serviço de consultoria (estudo de campo), não é sistema; o diagnóstico por GPTE fica em: Diagnostico socioterritorial e indicadores da base do Cadastro Unico por municipio, CRAS, bairro/localidade (domicilio, deficiencia, escolaridade, trabalho e renda, grupos tradicionais e especificos - GPTE))"
+Enviar a documentacao pertinente ao setor de contratos para a formalizacao dos procedimentos de liquidacao e pagamento, no valor dimensionado pela fiscalizacao e gestao;Gestão da assistência social / CadÚnico;Gestão e fiscalização de contratos (já estava lá)
+Integracao de bases cadastrais;Gestão da assistência social / CadÚnico;(juntado em: Cadastro de familias e pessoas integrado a base do Cadastro Unico (importacao do arquivo TXT CECAD/Dataprev), com as pessoas no cadastro comum do municipio)
+Elaborar estrategias conjuntas entre as areas de assistencia social, educacao e saude, com o proposito de analisar os resultados do acompanhamento das condicionalidades e orientar acoes em locais (geralmente de dificil acesso) onde estejam concentradas as familias em situacao de vulnerabilidade e risco social para que a elas sejam direcionadas acoes integradas;Gestão da assistência social / CadÚnico;(removido: serviço humano (reuniões entre secretarias), não é sistema)
+Exportar lotes para pdf;Gestão da assistência social / CadÚnico;(juntado em: Pesquisa de formularios por filtros e exportacao dos lotes para PDF)
+Realizar reunioes junto a coordenacao do cadastro unico e discutir sobre a melhor forma de realizar busca ativa das familias que omitiram renda familiar junto ao cadastro unico;Gestão da assistência social / CadÚnico;(removido: serviço humano (reuniões), não é sistema)
+Realizar reunioes junto com os etnicos do sisvan (saude) e frequencia escolar (educacao), para analise dos dados e ver as dificuldades, em localizacao de usuarios que sao acompanhadas;Gestão da assistência social / CadÚnico;(removido: serviço humano (reuniões), não é sistema)
+Emissao de declaracoes padronizadas com logo municipal conforme dados do municipio;Gestão da assistência social / CadÚnico;(juntado em: Emissao de declaracoes padronizadas com logo municipal conforme dados do municipio (RG, Enel, folha resumo, ficha de agricultor, comprovante individual))
+Cadastro de contas de acesso com perfil de acesso;Gestão da assistência social / CadÚnico;(juntado em: Contas de acesso com grupos e permissoes por perfil)
+Consultar agendamento pelo cpf e nome;Gestão da assistência social / CadÚnico;(juntado em: Consulta, cancelamento e reagendamento pelo CPF e nome)
+O sistema gerenciador de banco de dados deve ser postgresql;Gestão da assistência social / CadÚnico;Geral
+Cadastro de prateleiras;Gestão da assistência social / CadÚnico;(juntado em: Controle do arquivo fisico dos formularios do CadUnico: estantes, prateleiras, lotes e sequencial, com localizacao do formulario)
+Emissao de senhas (visual);Gestão da assistência social / CadÚnico;(juntado em: Emissao de senhas (visual), com prioridade de atendimento)
+Consulta de dia e horarios disponfvel;Gestão da assistência social / CadÚnico;(juntado em: Consulta de dia e horarios disponiveis)
+Cadastro de familias e pessoas integrado a base do Cadastro Unico (importacao do arquivo TXT CECAD/Dataprev), com as pessoas no cadastro comum do municipio;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Consulta de familia na base do Cadastro Unico por nome, CPF, NIS e data de nascimento;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Importacao das folhas de pagamento e listas de beneficios: Bolsa Familia (SIBEC), BPC, Cartao Mais Infancia (CMIC), Crianca Feliz, vale gas estadual e federal, Ceara sem Fome;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Cruzamento da base do Cadastro Unico com as listas de beneficios e com os servidores municipais, estaduais e federais, apontando as familias fora dos criterios (omissao de renda);(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Averiguacoes cadastrais mensais conforme listas do MDS, com acompanhamento das familias a atualizar ou revisar;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Historico de beneficios municipais, estaduais e federais recebidos pela familia;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Diagnostico socioterritorial e indicadores da base do Cadastro Unico por municipio, CRAS, bairro/localidade (domicilio, deficiencia, escolaridade, trabalho e renda, grupos tradicionais e especificos - GPTE);(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Exportacao dos relatorios e dados tabulados para PDF e Excel;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Emissao de declaracoes padronizadas com logo municipal conforme dados do municipio (RG, Enel, folha resumo, ficha de agricultor, comprovante individual);(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Consulta da base sem internet (modo offline) nas unidades, sincronizada com a base central;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Registro de atendimentos particularizados (CadUnico e servico social): atendimento individual, atualizacao cadastral, inclusao, concessao/bloqueio/cancelamento/reversao de beneficio;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Solicitacao e registro de visita domiciliar;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Encaminhamentos para a rede (CRAS, CREAS, saude, educacao);(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Concessao e controle de beneficios eventuais;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Acompanhamento familiar do PAIF, com inclusao e desligamento das familias;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Turmas do SCFV/PAIF: cadastro de turmas e participantes (buscados na base do CadUnico), desligamento, transferencia entre turmas e frequencia mensal;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Registro de eventos e atividades coletivas (palestras, oficinas) com participantes, profissionais, local, data e tema;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Registro de visitas institucionais;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Varias unidades (CRAS, CadUnico, Casa do Cidadao) no mesmo banco de dados, com painel (dashboard) da coordenacao com todos os atendimentos;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Tabelas configuraveis: unidades, bairros, modalidades, acoes, servicos, motivos, encaminhamentos, demandas, profissionais, programas e projetos;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Relatorios sinteticos e analiticos dos atendimentos por periodo, unidade e profissional;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Controle de filas: triagem, guiche e tipos de atendimento, com historico dos atendimentos;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Emissao de senhas (visual), com prioridade de atendimento;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Painel de chamada em TV/navegador (nome ou senha, sala e guiche), com voz e exibicao de videos institucionais entre as chamadas;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Agendamento de atendimento: interno (pelos profissionais) e externo (pelo cidadao em link no site da prefeitura, sem cadastro previo);(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Grade de horarios por unidade e tipo de atendimento (convencional, prioritario, encaixe), com cadastro de feriados;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Consulta de dia e horarios disponiveis;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Consulta, cancelamento e reagendamento pelo CPF e nome;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Impressao de comprovante de agendamento com numero de protocolo;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Historico de agendamentos por cidadao;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Anexar documento ao agendamento;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Aviso ao cidadao por e-mail e WhatsApp nas etapas do agendamento e da emissao de documentos;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Controle do arquivo fisico dos formularios do CadUnico: estantes, prateleiras, lotes e sequencial, com localizacao do formulario;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Pesquisa de formularios por filtros e exportacao dos lotes para PDF;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Contas de acesso com grupos e permissoes por perfil;(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Sistema web responsivo (computador, tablet e celular);(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
+Colocar o sistema em manutencao (aviso aos usuarios);(novo: lido nos TRs de CadÚnico);Gestão da assistência social / CadÚnico
