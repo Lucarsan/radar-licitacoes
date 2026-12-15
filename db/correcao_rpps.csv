@@ -47,3 +47,6 @@ Investimentos do RPPS: carteira, APR, enquadramento na Resolucao CMN, rentabilid
 Controle da taxa de administracao: valores previstos, usados e saldo;(novo: lido nos TRs dos institutos de previdencia do CE);RPPS / previdência
 Retroativos e restituicoes ao segurado: reconhecimento, memoria de calculo, prioridade de pagamento e saldo pendente;(novo: lido nos TRs dos institutos de previdencia do CE);RPPS / previdência
 Consignacoes dos aposentados e pensionistas: margem consignavel, averbacao e arquivo para a folha;(novo: lido nos TRs dos institutos de previdencia do CE);RPPS / previdência
+Elaborar e enviar para previc xml de cadastro de fundos de investimento, por ocasiao de 1 aporte em fundos de investimentos e de resgate total de cotas em fundos de investimentos;RPPS / previdência;(removido: previdencia complementar/PREVIC, nao e RPPS municipal)
+Integrar-se a sistemas governamentais, como o guardiao, quando aplicavel;RPPS / previdência;(removido: trecho de TR sem requisito de RPPS)
+Relacionar as acoes a serem tratadas;RPPS / previdência;(removido: trecho de TR sem requisito de RPPS)
