@@ -38,11 +38,18 @@ REGRAS = {
     "Assinatura eletrônica/digital": r"ASSINATURA (ELETRONICA|DIGITAL)",
     "Gestão de documentos / digitalização": r"DIGITALIZAC|GESTAO (ELETRONICA )?(DE )?DOCUMENT|GED\b|ARQUIVO",
     "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIA",
-    "RPPS / previdência": r"RPPS|PREVIDENCI",
+    # Só sistema de gestão do RPPS. "PREVIDENCIA" sozinho pegava tudo que o instituto compra (folha, patrimônio,
+    # site, PCA, pesquisa de preços) e a previdência complementar do Estado (EFPC/PREVIC), que não é RPPS.
+    "RPPS / previdência": r"(?s)^(?!.*(PREVIDENCIA COMPLEMENTAR|\bEFPC\b))(?=.*(\bRPPS\b|REGIME PROPRIO DE PREVIDENCIA"
+                          r"|GESTAO PREVIDENCIARIA|SISTEMAS? (INTEGRADOS? )?DE (GESTAO )?PREVIDENCI|SIPREV|CENSO PREVIDENCIARIO"
+                          r"|RECADASTRAMENTO PREVIDENCIARIO|COMPENSACAO PREVIDENCIARIA|COMPREV|APOSENTADORIAS? E PENSO))",
     "Pesquisa de preços / banco de preços": r"PESQUISAS? DE PRECO|BANCO DE PRECOS|PRECOS PRATICADOS",
     "Plano de Contratações Anual (PCA)": r"PLANO (ANUAL )?DE CONTRATAC|\bPCA\b",
     "Estudo Técnico Preliminar (ETP)": r"ESTUDOS? TECNICOS? PRELIMINAR|\bETP\b",
-    "Termo de referência / DFD": r"TERMOS? DE REFERENCIA|\bDFD\b|DOCUMENTO DE FORMALIZACAO",
+    # "conforme termo de referência" aparece em quase todo objeto: só conta quando o sistema elabora o TR/DFD.
+    "Termo de referência / DFD": r"\bDFDS?\b|DOCUMENTOS? DE FORMALIZACAO|ARTEFATOS (DE|DO) PLANEJAMENTO|PLANEJAMENTO DAS CONTRATACOES"
+                                 r"|(ELABORACAO|GERACAO|CONFECCAO)( E GESTAO)?( DE| DO| DOS)? (TERMOS? DE REFERENCIA|PROJETOS? BASICOS?)"
+                                 r"|FASE (INTERNA|PREPARATORIA)",
     "Mapa / gestão de riscos": r"MAPA DE RISCO|GESTAO DE RISCO|GERENCIAMENTO DE RISCO",
     "Gestão e fiscalização de contratos": r"GESTAO (E ACOMPANHAMENTOS? )?DE CONTRATOS|FISCALIZACAO DE CONTRATOS|ACOMPANHAMENTO DE CONTRATOS|SALDOS? DE CONTRATOS",
     "Dispensa eletrônica (plataforma de disputa)": r"DISPENSA ELETRONICA|DISPENSA COM E SEM DISPUTA|PLATAFORMA DE (DISPUTA|LICITAC)|PREGAO ELETRONICO",
@@ -55,18 +62,27 @@ REGRAS = {
     "Carta de serviços": r"CARTA DE SERVICOS",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
     "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
-    "Votação e presença eletrônica / painel": r"VOTACAO|PRESENCA|PAINEL ELETRONICO|PLENARI",
+    "Votação e presença eletrônica / painel": r"VOTACAO|SESSO(ES|AO) PLENARIA(?!S VIRTUA)|PAINEL ELETRONICO (DE VOTACAO|APREGOADOR)|PAINEL DE VOTACAO|PRESENCA (DIGITAL|ELETRONICA)|PRESENCA DOS (VEREADORES|PARLAMENTARES)",
     "Transmissão de sessões": r"TRANSMISS|STREAMING",
     "Administração tributária (IPTU, ISS, dívida ativa)": r"TRIBUT|IPTU|\bISS\b|DIVIDA ATIVA|ARRECADA",
     # NFS-e do município (emissão pelo contribuinte, ISS). Fora: NFC-e/NF-e de venda de produto (lojas Ceart do Estado).
     "NFS-e / nota fiscal eletrônica": r"NFS-?E\b|NOTAS? FISCA(L|IS)(?! ELETRONICAS? (DO CONSUMIDOR|\(NFE\)))",
     "Cadastro imobiliário / geoprocessamento": r"GEOPROCESS|CADASTRO (IMOBILIARIO|TERRITORIAL|MULTIFINALITARIO)|\bSIG\b|SIGWEB",
     "Portal do contribuinte / REDESIM / alvarás": r"CONTRIBUINTE|REDESIM|ALVARA",
-    "Prontuário eletrônico / gestão de unidades": r"PRONTUARIO|GESTAO HOSPITALAR|UNIDADES? DE SAUDE|CAPS|HOSPITAL",
+    # Só software de saúde: "HOSPITAL"/"UNIDADES DE SAÚDE" sozinhos pegavam engenharia clínica, gases medicinais,
+    # ponto e PABX de hospital (o hospital é quem compra, não o que se compra).
+    "Prontuário eletrônico / gestão de unidades": r"PRONTUARIO|\bPEP\b|GESTAO HOSPITALAR|GESTAO (EM|DE|DA) SAUDE|GESTAO DE SERVICOS DE SAUDE"
+                                                  r"|(SOFTWARE|SISTEMA)S? (INTEGRADO )?DE GESTAO (PARA |DO |DE )?(O |A )?(HOSPITAL|UNIDADES? DE SAUDE)"
+                                                  r"|SOLUCAO INTEGRADA DE SOFTWARE[^|]{0,250}(HOSPITAL|UNIDADES DE SAUDE)"
+                                                  r"|AUTOMACAO DE TODAS AS UNIDADES DE SAUDE|CONTAS MEDICAS|\bAIH|\bBPA\b",
     "Regulação / agendamento / painel de chamada": r"REGULAC|AGENDAMENTO|PAINEL DE CHAMAD|SENHAS?",
     "Atenção primária / e-SUS / indicadores": r"E-?SUS|ATENCAO PRIMARIA|INDICADORES|PREVINE|AGENTES? COMUNITARIO",
     "Gestão escolar / educacional": r"EDUCAC|ESCOLA|ALUNOS?|PEDAGOG|MATRICULA|ENSINO",
-    "Gestão da assistência social / CadÚnico": r"ASSISTENCIA SOCIAL|CADUNICO|CRAS\b|CREAS|SOCIOASSIST|BENEFICIOS EVENTUAIS",
+    # "Assistência social" sozinho é nome de secretaria (que também compra GED, ponto, IA, Adobe...): só o que é
+    # sistema do CadÚnico / SUAS.
+    "Gestão da assistência social / CadÚnico": r"CADASTRO UNICO|CADUNICO|SISTEMAS INFORMATIZADOS DO \(?MINISTERIO DO DESENVOLVIMENTO"
+                                               r"|VIGILANCIA SOCIOASSISTENCIAL|GESTAO (DO )?SUAS|PRONTUARIO (ELETRONICO )?(DO )?SUAS"
+                                               r"|BENEFICIOS EVENTUAIS|BOLSA FAMILIA|PROJETOS E SERVICOS DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL",
     "Licenciamento ambiental / obras": r"AMBIENTA|OBRAS|FISCALIZACAO DE OBRAS|URBANIS",
     # Só o que é sistema comercial de água: "SAAE"/"ÁGUA E ESGOTO" é o nome do órgão (o SAAE também compra folha,
     # site, GED...), e "faturamento"/"leitura" sozinhos pegavam faturamento SUS e leitura de documentos.
