@@ -62,7 +62,7 @@ REGRAS = {
     "Carta de serviços": r"CARTA DE SERVICOS",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
     "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
-    "Votação e presença eletrônica / painel": r"VOTACAO|PRESENCA|PAINEL ELETRONICO|PLENARI",
+    "Votação e presença eletrônica / painel": r"VOTACAO|SESSO(ES|AO) PLENARIA(?!S VIRTUA)|PAINEL ELETRONICO (DE VOTACAO|APREGOADOR)|PAINEL DE VOTACAO|PRESENCA (DIGITAL|ELETRONICA)|PRESENCA DOS (VEREADORES|PARLAMENTARES)",
     "Transmissão de sessões": r"TRANSMISS|STREAMING",
     "Administração tributária (IPTU, ISS, dívida ativa)": r"TRIBUT|IPTU|\bISS\b|DIVIDA ATIVA|ARRECADA",
     "NFS-e / nota fiscal eletrônica": r"NFS|NOTA FISCAL",
