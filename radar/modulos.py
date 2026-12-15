@@ -50,7 +50,10 @@ REGRAS = {
     "Portal da transparência / LAI": r"TRANSPARENCIA|ACESSO A INFORMACAO|\bLAI\b",
     "Site oficial": r"\bSITES?\b|SITIO ELETRONICO|PORTAL (OFICIAL|INSTITUCIONAL)",
     "e-SIC / ouvidoria": r"E-?SIC|OUVIDORIA",
-    "E-mail institucional": r"E-?MAILS?",
+    # Só caixa postal/webmail do órgão. "E-mail" sozinho pegava qualquer sistema que manda e-mail (recuperar senha,
+    # relatório por e-mail), e Google Workspace/Microsoft 365 já caem em _TERCEIROS.
+    "E-mail institucional": r"E-?MA[I1]LS? (INSTITUCION|CORPORATIV|OFICIA)|WEBMAIL|CORREIO ELETRONICO (INSTITUCION|CORPORATIV|OFICIA)"
+                            r"|CAIXAS? (POSTA|DE E-?MAIL)|HOSPEDAGEM DE E-?MAIL|SISTEMA (WEB )?DE E-?MAIL",
     "Diário oficial eletrônico": r"DIARIO OFICIAL",
     "Carta de serviços": r"CARTA DE SERVICOS",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
