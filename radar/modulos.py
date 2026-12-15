@@ -27,7 +27,8 @@ GERAL = "Geral"  # requisitos de todo sistema; não é um módulo que a licitaç
 
 # Como reconhecer cada módulo no objeto/itens da licitação (o mesmo usado na varredura de 2026).
 REGRAS = {
-    "Contabilidade pública (SIM/TCE, MSC, SICONFI)": r"CONTABIL",
+    # Painel de planejamento/execução orçamentária (KPIs de receita e despesa) é leitura da contabilidade.
+    "Contabilidade pública (SIM/TCE, MSC, SICONFI)": r"CONTABIL|PLANEJAMENTO ORCAMENTARIO|EXECUCAO ORCAMENTARIA",
     "Folha de pagamento / RH": r"FOLHA DE PAGAMENTO|FOLHA WEB|\bFOLHA\b|RECURSOS HUMANOS|GESTAO DE PESSOAS",
     "Patrimônio": r"PATRIMONI",
     "Almoxarifado / estoque": r"ALMOXARIF|ESTOQUE",
@@ -60,7 +61,10 @@ REGRAS = {
     "Portal da transparência / LAI": r"TRANSPARENCIA|ACESSO A INFORMACAO|\bLAI\b",
     "Site oficial": r"\bSITES?\b|SITIO ELETRONICO|PORTAL (OFICIAL|INSTITUCIONAL)",
     "e-SIC / ouvidoria": r"E-?SIC|OUVIDORIA",
-    "E-mail institucional": r"E-?MAILS?",
+    # Só caixa postal/webmail do órgão. "E-mail" sozinho pegava qualquer sistema que manda e-mail (recuperar senha,
+    # relatório por e-mail), e Google Workspace/Microsoft 365 já caem em _TERCEIROS.
+    "E-mail institucional": r"E-?MA[I1]LS? (INSTITUCION|CORPORATIV|OFICIA)|WEBMAIL|CORREIO ELETRONICO (INSTITUCION|CORPORATIV|OFICIA)"
+                            r"|CAIXAS? (POSTA|DE E-?MAIL)|HOSPEDAGEM DE E-?MAIL|SISTEMA (WEB )?DE E-?MAIL",
     "Diário oficial eletrônico": r"DIARIO OFICIAL",
     "Carta de serviços": r"CARTA DE SERVICOS",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
@@ -78,7 +82,9 @@ REGRAS = {
                                                   r"|SOLUCAO INTEGRADA DE SOFTWARE[^|]{0,250}(HOSPITAL|UNIDADES DE SAUDE)"
                                                   r"|AUTOMACAO DE TODAS AS UNIDADES DE SAUDE|CONTAS MEDICAS|\bAIH|\bBPA\b",
     "Regulação / agendamento / painel de chamada": r"REGULAC|AGENDAMENTO|PAINEL DE CHAMAD|SENHAS?",
-    "Atenção primária / e-SUS / indicadores": r"E-?SUS|ATENCAO PRIMARIA|INDICADORES|PREVINE|AGENTES? COMUNITARIO",
+    # "Indicadores" sozinho pegava painel orçamentário (Assaré, R2X), gestão escolar e proteção social: só o que é APS.
+    "Atenção primária / e-SUS / indicadores": r"E-?SUS\b|ATENCAO PRIMARIA|ATENCAO BASICA|PREVINE|AGENTES? COMUNITARIOS? DE SAUDE"
+                                              r"|INDICADORES DE SAUDE|NOVO FINANCIAMENTO DA APS|INTEGRADO COM (O )?PEC\b",
     "Gestão escolar / educacional": r"EDUCAC|ESCOLA|ALUNOS?|PEDAGOG|MATRICULA|ENSINO",
     # "Assistência social" sozinho é nome de secretaria (que também compra GED, ponto, IA, Adobe...): só o que é
     # sistema do CadÚnico / SUAS.
