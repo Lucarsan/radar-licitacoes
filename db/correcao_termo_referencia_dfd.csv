@@ -1,0 +1,32 @@
+requisito;de;para
+Emitir explicitamente decisao sobre todas as solicitacoes e reclamacoes relacionadas a execucao do instrumento equivalente de contrato, ressalvados os requerimentos manifestamente impertinentes, meramente protelatorios ou de nenhum interesse para a boa execucao da contratacao;Termo de referência / DFD;"(removido: não é requisito de sistema) (dever do fiscal; já está em Gestão e fiscalização de contratos)"
+Enviar a documentacao pertinente ao setor de contratos para a formalizacao dos procedimentos de liquidacao e pagamento, no valor dimensionado pela fiscalizacao e gestao;Termo de referência / DFD;"(removido: não é requisito de sistema) (dever do fiscal; já está em Gestão e fiscalização de contratos)"
+Utilizar a(s) tabela(s) dos anexos b e/ou c do termo de referencia, conforme o caso;Termo de referência / DFD;(removido: não é requisito de sistema)
+Elaborar termo de referencia com especificacoes bem detalhadas e consistentes previamente ao envio dos autos para elaboracao da pesquisa mercado logica de precos;Termo de referência / DFD;Termo de referência / DFD
+Disponibilizar ai (artificial intelligence) integrada para textos da dfd;Termo de referência / DFD;Termo de referência / DFD
+Permitir o registro, tramitacao e consolidacao das demandas de contratacao, com campos estruturados para id entificacao da necessidade, motivacao, unidade demandante, responsavel, estimativa de valor e prazo desejado;Mapa / gestão de riscos;Termo de referência / DFD
+Gerar o documento de formalizacao da demanda (dfd) em formato compativel com os modelos oficiais adotados pelo orgao;Mapa / gestão de riscos;Termo de referência / DFD
+Permitir parametrizar modelos institucionais de tr, por tipo de objeto (bens, servicos continuos, servicos de ti etc.);Mapa / gestão de riscos;Termo de referência / DFD
+Controlar fluxos de revisao, validacao e aprovacao, com registro de responsaveis, datas e manifestacoes;Mapa / gestão de riscos;Termo de referência / DFD
+Gerar o documento em formato editavel e pdf, preservando formatacao e estrutura;Mapa / gestão de riscos;Termo de referência / DFD
+Permitir anexar documentos, estudos complementares e registros de reunioes;Mapa / gestão de riscos;Termo de referência / DFD
+Geracao automatizada dos termos de projeto basico;Geral;Termo de referência / DFD
+Cadastro do DFD por secretaria/unidade requisitante, com responsavel, categoria, justificativa da necessidade, descricao sucinta do objeto, quantidade, estimativa preliminar de valor, data pretendida e grau de prioridade;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Vincular cada DFD ao item do Plano de Contratacoes Anual (PCA) e sinalizar demanda fora do plano, com justificativa;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Gerar o termo de referencia a partir do DFD e do ETP, sem redigitar objeto, quantidades, justificativa e valores;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Estruturar o TR nos elementos obrigatorios do art. 6, XXIII, da Lei 14.133 (objeto, fundamentacao, descricao da solucao, requisitos, modelo de execucao, modelo de gestao, medicao e pagamento, selecao do fornecedor, estimativa de valor, adequacao orcamentaria), avisando o que falta preencher;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Oferecer modelos prontos de TR e DFD baseados nos modelos da AGU e da Lei 14.133 (compras, servicos comuns, servicos continuos, solucoes de TIC, obras e servicos de engenharia), editaveis pelo orgao;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Trazer para o TR a estimativa de valor da pesquisa de precos (precos unitarios de referencia, memoria de calculo e fontes);(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Indicar a dotacao orcamentaria (adequacao orcamentaria) no TR;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Referenciar no TR o ETP e o mapa de riscos da contratacao, quando houver, ou registrar a justificativa de dispensa do ETP;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Guardar o historico de versoes do DFD e do TR, com autor, data e comparacao entre versoes;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Assinar eletronicamente o DFD e o TR e junta-los ao processo administrativo eletronico da contratacao;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Disponibilizar o TR aprovado como anexo para publicacao no PNCP junto com o aviso de dispensa ou edital;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Geracao automatizada de documentos obrigatorios (dfd, pareceres, justificativa de preco, autorizacao da autoridade competente);(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Emissao de relatorios por dfd e secretaria apos cotacao de precos;(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Painel do planejamento: DFDs e TRs por secretaria e situacao (rascunho, em revisao, aprovado, enviado ao processo);(novo: Lei 14.133 e TRs das dispensas de artefatos de planejamento);Termo de referência / DFD
+Gerar o etp em formato editavel e em pdf, com numeracao de itens e sumario;Mapa / gestão de riscos;Estudo Técnico Preliminar (ETP)
+Oferecer modelos de minutas de edital e contrato, parametrizaveis, com campos automaticos para insercao de dados especificos da contratacao;Mapa / gestão de riscos;Licitações e compras
+Gerar edital e minuta em formato editavel e pdf, prontos para envio a assessoria juridica e publicacao;Mapa / gestão de riscos;Licitações e compras
+Contemplar, os seguintes elementos;Mapa / gestão de riscos;(removido: não é requisito de sistema)
+Integracao do mapa de gerenciamento de riscos o presente contrato integra, como parte obrigatoria, o mapa de gerenciamento de riscos , documento que detalha;Mapa / gestão de riscos;(removido: não é requisito de sistema) (cláusula de contrato)
