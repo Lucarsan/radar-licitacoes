@@ -1,0 +1,15 @@
+requisito;de;para
+Permitir inserir itens, quantidade, unidade de medida, lote, marca e valor, no objeto de contrato cadastrado;Plano de Contratações Anual (PCA);Gestão e fiscalização de contratos
+Calcular automaticamente o valor global do contrato, baseados nos valores unitarios e quantidade de itens;Plano de Contratações Anual (PCA);Gestão e fiscalização de contratos
+Gerar competencias do contrato personalizaveis, com base no valor global e quantidade de parcelas;Plano de Contratações Anual (PCA);Gestão e fiscalização de contratos
+Gerenciar contratos e saldo de contratos;Plano de Contratações Anual (PCA);Gestão e fiscalização de contratos
+Emissao e controle de saldo de empenhos dos contratos;Plano de Contratações Anual (PCA);Gestão e fiscalização de contratos
+Realizar o controle de acesso e a seguranca dos dados, conforme as diretrizes definidas para criptografia, autenticacao e prevencao de acessos concorrentes;Plano de Contratações Anual (PCA);Geral
+O sistema e acessivel via dispositivos moveis (se aplicavel)? du sim ui nao;Plano de Contratações Anual (PCA);Geral
+O sistema funciona de maneira estavel durante o uso continuo e em horarios de pico? [1 sim e nao;Plano de Contratações Anual (PCA);Geral
+O sistema implementa rotinas automaticas de backup? do sim o nao;Plano de Contratações Anual (PCA);Geral
+Ser uma piataforma web-based, acessivei por navegadores, dispensando a necessidadede instalacao local;Plano de Contratações Anual (PCA);Geral
+O sistema permite a criacao de multiplas credenciais de acesso para diferentes secretarias? d sim li nao 420 controle de acesso e baseado em permissoes configuraveis por secretaria ou usuario? d sim e! nao;Plano de Contratações Anual (PCA);Geral
+Permitir a criacao de multiplas credenciais para usuariosde diferentes secretarias,com criptografia de dados e controle de acesso seguro;Plano de Contratações Anual (PCA);Geral
+O sistema permite a criacao de multiplas credenciais de acesso para diferentes setores? □ sim □ nao;Plano de Contratações Anual (PCA);Geral
+O sistema permite a recuperacao de dados de forma eficiente em caso de falhas? □ sim □ nao;Plano de Contratações Anual (PCA);Geral
