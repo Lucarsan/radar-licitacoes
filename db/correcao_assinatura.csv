@@ -1,0 +1,15 @@
+requisito;de;para
+Permitir redefinicao de senha por e-mail essencial este documento e copia do original e assinado digitalmente sob o numero rzgvssxl para conferir o original, acesse o site https://assineja.sepog.fortaleza.ce.gov.br/validar/documento, informe o malote 5347922 e codigo rzgvssxl para validar a assinatura digital, acesse o site do instituto nacional de t ecnologia da informacao;Assinatura eletrônica/digital;Geral
+Ser capaz de aplicar regras por nome da aplicacao, editor, assinatura digital, hash ou caminho do executavel;Assinatura eletrônica/digital;(removido: firewall/antivírus/endpoint de fabricante, é revenda de produto)
+Gerar o documento da licenca ou certidao com assinatura digital quando aprovado;Assinatura eletrônica/digital;Licenciamento ambiental / obras
+Permite a identificacao do autor da assinatura;Geral;Assinatura eletrônica/digital
+Permite a identificacao do autor da assinatura;Gestão escolar / educacional;Assinatura eletrônica/digital
+Permite a identificacao do autor da assinatura;Regulação / agendamento / painel de chamada;Assinatura eletrônica/digital
+Permite a identificacao do autor da assinatura;Gestão e fiscalização de contratos;Assinatura eletrônica/digital
+Possibilita a deteccao de qualquer alteracao posterior ao ato de assinatura;Geral;Assinatura eletrônica/digital
+Possibilita a deteccao de qualquer alteracao posterior ao ato de assinatura;Gestão escolar / educacional;Assinatura eletrônica/digital
+Possibilita a deteccao de qualquer alteracao posterior ao ato de assinatura;Regulação / agendamento / painel de chamada;Assinatura eletrônica/digital
+Possibilita a deteccao de qualquer alteracao posterior ao ato de assinatura;Gestão e fiscalização de contratos;Assinatura eletrônica/digital
+Permitir a assinatura multipla de um mesmo documento por diferentes perfis (por exemplo, parecerista, gestor, autoridade competente), conforme parametrizacao do orgao;Geral;Assinatura eletrônica/digital
+Suportar os certificados digitais emitidos pelas autoridades certificadoras da estrutura de certificacao da icp-brasil;Geral;Assinatura eletrônica/digital
+Assegurar a autenticidade, integridade, confidencialidade e o nao repudio das assinaturas realizadas, mediante utilizacao de criptografia compativel com os padroes da icp-brasil, armazenamento das chaves privadas em modulo criptografico certificado (hsm ou tecnologia equivalente) e manutencao de registros de auditoria que garantam rastreabilidade das operacoes;Controle interno / auditoria;Assinatura eletrônica/digital
