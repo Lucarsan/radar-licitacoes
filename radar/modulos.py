@@ -58,7 +58,10 @@ REGRAS = {
     "Portal da transparência / LAI": r"TRANSPARENCIA|ACESSO A INFORMACAO|\bLAI\b",
     "Site oficial": r"\bSITES?\b|SITIO ELETRONICO|PORTAL (OFICIAL|INSTITUCIONAL)",
     "e-SIC / ouvidoria": r"E-?SIC|OUVIDORIA",
-    "E-mail institucional": r"E-?MAILS?",
+    # Só caixa postal/webmail do órgão. "E-mail" sozinho pegava qualquer sistema que manda e-mail (recuperar senha,
+    # relatório por e-mail), e Google Workspace/Microsoft 365 já caem em _TERCEIROS.
+    "E-mail institucional": r"E-?MA[I1]LS? (INSTITUCION|CORPORATIV|OFICIA)|WEBMAIL|CORREIO ELETRONICO (INSTITUCION|CORPORATIV|OFICIA)"
+                            r"|CAIXAS? (POSTA|DE E-?MAIL)|HOSPEDAGEM DE E-?MAIL|SISTEMA (WEB )?DE E-?MAIL",
     "Diário oficial eletrônico": r"DIARIO OFICIAL",
     "Carta de serviços": r"CARTA DE SERVICOS",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
@@ -85,7 +88,7 @@ REGRAS = {
     # sistema do CadÚnico / SUAS.
     "Gestão da assistência social / CadÚnico": r"CADASTRO UNICO|CADUNICO|SISTEMAS INFORMATIZADOS DO \(?MINISTERIO DO DESENVOLVIMENTO"
                                                r"|VIGILANCIA SOCIOASSISTENCIAL|GESTAO (DO )?SUAS|PRONTUARIO (ELETRONICO )?(DO )?SUAS"
-                                               r"|BENEFICIOS EVENTUAIS|BOLSA FAMILIA|PROJETOS E SERVICOS DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL",
+                                               r"|BENEFICIOS EVENTUAIS|BOLSA FAMILIA|PROTECAO SOCIAL ESPECIAL|PROJETOS E SERVICOS DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL",
     "Licenciamento ambiental / obras": r"AMBIENTA|OBRAS|FISCALIZACAO DE OBRAS|URBANIS",
     # Só o que é sistema comercial de água: "SAAE"/"ÁGUA E ESGOTO" é o nome do órgão (o SAAE também compra folha,
     # site, GED...), e "faturamento"/"leitura" sozinhos pegavam faturamento SUS e leitura de documentos.

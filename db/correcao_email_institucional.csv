@@ -1,0 +1,53 @@
+requisito;de;para
+Possibilidade de enviar resposta ao cliente por e-mail ao cadastrar um acompanhamento/resposta a um chamado;E-mail institucional;Geral
+Oferecer recuperacao de senha de usuario via e-mail;E-mail institucional;Geral
+Controlar acesso ao sistema por meio de e-mail e senha privativa;E-mail institucional;Geral
+Oferecer instalacao via internet;E-mail institucional;Geral
+Geracao automatica de relatorios de criticas, alertas e pendencias para facilitar e agilizar o gerenciamento de todas as informacoes necessarias;E-mail institucional;Geral
+Cadastro dos conselhos (data de criacao, descricao, ato que cria o conselho, data, detalhamento;E-mail institucional;Site oficial
+Permitir o envio de relatorios por e-mail;E-mail institucional;Geral
+A solucao incorporara tambem mecanismo de seguranca de e-mail corporativo, responsavel pela filtragem de mensagens, bloqueio de campanhas maliciosas, analise de reputacao, detecao de phishing, verificacao de links suspeitos e sandboxing de anexos;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+A solucao antivirus devera suportar a analise de links no corpo de e-mails;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Enviar a solicitacao de aprovacao de politicas de seguranca por pelo menos uma das seguintes formas, email, requisicao web ou scripts;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Possuir ferramenta para geracao de relatorios de maneira centralizada, permitindo o agendamento e envio por e-mail em formato html e pdf;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Permitir o envio das credenciais aos usuarios registrados atraves de mensagens sms (short message service), e-mail e impressao local;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Permitir a configuracao de agendamento de relatorios (diarios, semanais ou mensais) e enviar os resultados por e-mail para usuarios especifico;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Possuir mecanismos de protecao multi -camadas contra as ameacas em servicos de e-mail;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Possibilidade de identificar e-mails de spam;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Pesquisar no log do evento de phishing, outros e -mails baseados no ataque recebido que possuam os mesmos criterios como quem enviou, titulo de e-mail e outros topicos;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Possuir mecanismo de quarentena onde o administrador consegue visualizar todos os e-mails que foram identificados como maliciosos;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Permitir a restauracao do e-mail em quarentena atraves da ferramenta;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Permitir que o usuario solicite a liberacao de um e-mail em quarentena;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Permitir a configuracao de politicas independentes para cada servico de e-mail;E-mail institucional;(removido: antivírus/antispam de fabricante da rede wi-fi da Câmara de Fortaleza, é revenda de produto)
+Permitir redefinicao de senha por e-mail para um usuario;E-mail institucional;Geral
+Fornecer interacao com o usuario por meio de janelas (padrao windows);E-mail institucional;Geral
+Oferecer atualizacao automatica de versao;E-mail institucional;Geral
+Cadastro de unidades gestoras e executoras;E-mail institucional;Geral
+Permitir que o requerente preencha o formulario de solicitacao de licenca online;E-mail institucional;Licenciamento ambiental / obras
+Permitir o upload de documentos digitalizados ou em formato pdf;E-mail institucional;Licenciamento ambiental / obras
+Geracao automatica de relatorios de criticas, alertas e pendencias para facilitar e agilizar o gerenciamento de todas as informacoes necessarias;E-mail institucional;Geral
+Enviar automaticamente relatorios de faturamento e notas fiscais para os destinatarios cadastrados por e-mail;E-mail institucional;(removido: ERP de empresa privada, não se aplica a governo)
+Controlar os vencimentos e o agendamento de pagamentos, disponibilizando dashboard de compromissos futuros, programacao de pagamentos e alertas proativos via e-mail e notificacoes web push;E-mail institucional;(removido: ERP de empresa privada, não se aplica a governo)
+Controlar os vencimentos de titulos a receber e a inadimplencia, emitindo alertas inteligentes e proativos por e-mail e notificacoes no sistema;E-mail institucional;(removido: ERP de empresa privada, não se aplica a governo)
+Realizar automaticamente a cobranca administrativa de titulos em atraso por meio de canais digitais, incluindo whatsapp e e-mail;E-mail institucional;(removido: ERP de empresa privada, não se aplica a governo)
+Emitir alertas automaticos de vencimento e renovacao contratual de fornecedores via e-mail e notificacoes no sistema;E-mail institucional;Gestão e fiscalização de contratos
+Permitir o envio de e-mail de uma solicitacao de compras a varios fornecedores selecionando-os apos informar o numero da solicitacao de compra, os enderecos de e-mail deverao estar cadastrados no proprio registro do fornecedor;E-mail institucional;Licitações e compras
+Permitir o envio de e-mail automatico ao fornecedor com copia da ordem de compra;E-mail institucional;Licitações e compras
+Manter cadastro de clientes e fornecedores com dados basicos, incluindo nome, contato, e-mail, endereco, cnpj e gerente de contas responsavel;E-mail institucional;(removido: ERP de empresa privada, não se aplica a governo)
+Permitir o envio de e-mail de uma solicitacao de compras a varios fornecedores;E-mail institucional;Licitações e compras
+Disponibilizar caixas postais de e-mail com o dominio proprio do orgao (ex.: usuario@municipio.ce.gov.br);(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Garantir capacidade individual por caixa postal (de 5 a 15 GB por caixa);(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Oferecer webmail acessivel pelo navegador, com leiaute amigavel e responsivo;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Permitir configuracao dos protocolos POP, IMAP e SMTP;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Possuir filtro antispam;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Possuir antivirus nas mensagens e anexos;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Permitir sincronizacao em dispositivos moveis (Android e iOS);(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Disponibilizar agenda de contatos e calendario;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Prestar suporte tecnico especializado na operacao das caixas e na configuracao do dominio;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Permitir personalizar o webmail com o logotipo do orgao;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Emitir relatorios de acesso as caixas;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Painel administrativo para criar, bloquear e excluir contas, redefinir senhas e organizar contas por secretaria;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Hospedar em ambiente seguro com alta disponibilidade (uptime de 99% ou mais) e backups regulares;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Criar grupos de e-mail, apelidos (aliases) e redirecionamentos;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Autenticacao em dois fatores (2FA) no acesso as caixas;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
+Registrar o dominio e oferecer SMTP autenticado para envio de mensagens por sistemas e aplicacoes;(novo: contado nos 17 TRs de e-mail institucional de 2026);E-mail institucional
