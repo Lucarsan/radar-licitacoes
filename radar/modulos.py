@@ -38,7 +38,10 @@ REGRAS = {
     "Protocolo / processo eletrônico": r"PROTOCOLO|PROCESSOS? (ADMINISTRATIVOS? )?ELETRONICOS?|TRAMITACAO",
     "Assinatura eletrônica/digital": r"ASSINATURA (ELETRONICA|DIGITAL)",
     "Gestão de documentos / digitalização": r"DIGITALIZAC|GESTAO (ELETRONICA )?(DE )?DOCUMENT|GED\b|ARQUIVO",
-    "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIA",
+    # "Auditoria" sozinha pegava ponto (auditoria da frequência), SAAE, PAM e a auditoria ISO da CGE; "controladoria"
+    # é nome de órgão. Só o que é controle interno de verdade.
+    "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIAS? (INTERNAS?|GOVERNAMENTA\w+|DE CONFORMIDADE|DE REGULARIDADE)"
+                                    r"|AUTORIZAC\w* DE PAGAMENTO",
     # Só sistema de gestão do RPPS. "PREVIDENCIA" sozinho pegava tudo que o instituto compra (folha, patrimônio,
     # site, PCA, pesquisa de preços) e a previdência complementar do Estado (EFPC/PREVIC), que não é RPPS.
     "RPPS / previdência": r"(?s)^(?!.*(PREVIDENCIA COMPLEMENTAR|\bEFPC\b))(?=.*(\bRPPS\b|REGIME PROPRIO DE PREVIDENCIA"
