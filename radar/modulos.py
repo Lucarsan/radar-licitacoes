@@ -38,7 +38,11 @@ REGRAS = {
     "Assinatura eletrônica/digital": r"ASSINATURA (ELETRONICA|DIGITAL)",
     "Gestão de documentos / digitalização": r"DIGITALIZAC|GESTAO (ELETRONICA )?(DE )?DOCUMENT|GED\b|ARQUIVO",
     "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIA",
-    "RPPS / previdência": r"RPPS|PREVIDENCI",
+    # Só sistema de gestão do RPPS. "PREVIDENCIA" sozinho pegava tudo que o instituto compra (folha, patrimônio,
+    # site, PCA, pesquisa de preços) e a previdência complementar do Estado (EFPC/PREVIC), que não é RPPS.
+    "RPPS / previdência": r"(?s)^(?!.*(PREVIDENCIA COMPLEMENTAR|\bEFPC\b))(?=.*(\bRPPS\b|REGIME PROPRIO DE PREVIDENCIA"
+                          r"|GESTAO PREVIDENCIARIA|SISTEMAS? (INTEGRADOS? )?DE (GESTAO )?PREVIDENCI|SIPREV|CENSO PREVIDENCIARIO"
+                          r"|RECADASTRAMENTO PREVIDENCIARIO|COMPENSACAO PREVIDENCIARIA|COMPREV|APOSENTADORIAS? E PENSO))",
     "Pesquisa de preços / banco de preços": r"PESQUISAS? DE PRECO|BANCO DE PRECOS|PRECOS PRATICADOS",
     "Plano de Contratações Anual (PCA)": r"PLANO (ANUAL )?DE CONTRATAC|\bPCA\b",
     "Estudo Técnico Preliminar (ETP)": r"ESTUDOS? TECNICOS? PRELIMINAR|\bETP\b",
