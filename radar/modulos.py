@@ -68,7 +68,12 @@ REGRAS = {
     "NFS-e / nota fiscal eletrônica": r"NFS|NOTA FISCAL",
     "Cadastro imobiliário / geoprocessamento": r"GEOPROCESS|CADASTRO (IMOBILIARIO|TERRITORIAL|MULTIFINALITARIO)|\bSIG\b|SIGWEB",
     "Portal do contribuinte / REDESIM / alvarás": r"CONTRIBUINTE|REDESIM|ALVARA",
-    "Prontuário eletrônico / gestão de unidades": r"PRONTUARIO|GESTAO HOSPITALAR|UNIDADES? DE SAUDE|CAPS|HOSPITAL",
+    # Só software de saúde: "HOSPITAL"/"UNIDADES DE SAÚDE" sozinhos pegavam engenharia clínica, gases medicinais,
+    # ponto e PABX de hospital (o hospital é quem compra, não o que se compra).
+    "Prontuário eletrônico / gestão de unidades": r"PRONTUARIO|\bPEP\b|GESTAO HOSPITALAR|GESTAO (EM|DE|DA) SAUDE|GESTAO DE SERVICOS DE SAUDE"
+                                                  r"|(SOFTWARE|SISTEMA)S? (INTEGRADO )?DE GESTAO (PARA |DO |DE )?(O |A )?(HOSPITAL|UNIDADES? DE SAUDE)"
+                                                  r"|SOLUCAO INTEGRADA DE SOFTWARE[^|]{0,250}(HOSPITAL|UNIDADES DE SAUDE)"
+                                                  r"|AUTOMACAO DE TODAS AS UNIDADES DE SAUDE|CONTAS MEDICAS|\bAIH|\bBPA\b",
     "Regulação / agendamento / painel de chamada": r"REGULAC|AGENDAMENTO|PAINEL DE CHAMAD|SENHAS?",
     "Atenção primária / e-SUS / indicadores": r"E-?SUS|ATENCAO PRIMARIA|INDICADORES|PREVINE|AGENTES? COMUNITARIO",
     "Gestão escolar / educacional": r"EDUCAC|ESCOLA|ALUNOS?|PEDAGOG|MATRICULA|ENSINO",
