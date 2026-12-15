@@ -67,7 +67,11 @@ REGRAS = {
     "Gestão escolar / educacional": r"EDUCAC|ESCOLA|ALUNOS?|PEDAGOG|MATRICULA|ENSINO",
     "Gestão da assistência social / CadÚnico": r"ASSISTENCIA SOCIAL|CADUNICO|CRAS\b|CREAS|SOCIOASSIST|BENEFICIOS EVENTUAIS",
     "Licenciamento ambiental / obras": r"AMBIENTA|OBRAS|FISCALIZACAO DE OBRAS|URBANIS",
-    "Gestão comercial de água (faturamento, leitura)": r"SAAE|FATURAMENTO|LEITURA|GESTAO COMERCIAL|AGUA E ESGOTO",
+    # Só o que é sistema comercial de água: "SAAE"/"ÁGUA E ESGOTO" é o nome do órgão (o SAAE também compra folha,
+    # site, GED...), e "faturamento"/"leitura" sozinhos pegavam faturamento SUS e leitura de documentos.
+    "Gestão comercial de água (faturamento, leitura)": r"GESTAO COMERCIAL|SISTEMA COMERCIAL|CONTAS? D.?AGUA|CONSUMO DE AGUA"
+                                                       r"|HIDROMETRO|COLETA DE LEITURAS?|FATURAS? SIMULTANEA|FATURAMENTO SIMULTANEO"
+                                                       r"|EMISSAO SIMULTANEA|LEITURA E IMPRESSAO SIMULTANEA|COMERCIAL (DE|EM) SANEAMENTO",
     "Hospedagem / nuvem / backup (como serviço à parte)": r"HOSPEDAGEM DE (SISTEMAS|DADOS|SITE)|BACKUP EM NUVEM|SERVICOS? DE (HOSPEDAGEM|NUVEM)|PROVIMENTO DE RECURSOS DE TI EM NUVEM|NUVEM POR DEMANDA",
     "Acesso remoto / segurança da informação": r"ACESSO REMOTO|SEGURANCA DA INFORMACAO|FIREWALL",
     "Inteligência artificial": r"INTELIGENCIA ARTIFICIAL|\bIA\b",
