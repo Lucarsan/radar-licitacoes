@@ -1,0 +1,249 @@
+requisito;de;para
+Permitir atualizacao on-line dos dados de entrada, permitindo acesso as informacoes atualizadas imediatamente apos o termino da transacao;Licitações e compras;Geral
+Permitir a visualizacao dos relatorios em tela, bem como a gravacao opcional dos mesmos em arquivos, com saida em pen drive ou disco rigido, e a selecao da impressora da rede desejada;Licitações e compras;Geral
+Permitir consulta as tabelas do sistema, sem perda das informacoes ja registradas na tela corrente e permitindo recuperar dados nela contidos para preenchimento automatico de campos;Licitações e compras;Geral
+Apresentar feedback imediato na selecao de;Licitações e compras;Geral
+Permitir identificar o formato dos campos de entrada de dados;Licitações e compras;Geral
+Funcionar em rede sob um dos sistemas operacionais windows 2000, unix ou compativeis, os/2 server, novell netware ou os/400, com as estacoes de trabalho rodando sob sistema operacional compativel com a solucao de tecnologia da informacao;Licitações e compras;Geral
+Utilizar ano com quatro algarismos;Licitações e compras;Geral
+Possuir o controle efetivo do uso dos sistemas, oferecendo seguranca contra a violacao dos dados ou acessos indevidos as informacoes, atraves do uso de senhas;Licitações e compras;Geral
+Possuir opcao de fazer e desfazer as acoes executadas pelos sistemas aplicativos;Licitações e compras;Geral
+Possuir padronizacao do uso de teclas de funcao, em todos os sistemas, de forma a facilitar o seu aprendizado e operacao;Licitações e compras;Geral
+Ser parametrizavel pelo usuario, em tabelas de facil compreensao;Licitações e compras;Geral
+Assegurar a integracao de dados de cada sistema garantindo que a informacao seja alimentada uma unica vez;Licitações e compras;Geral
+Possuir teste de consistencia dos dados de entrada;Licitações e compras;Geral
+Utilizar a lingua portuguesa para toda e qualquer comunicacao dos sistemas aplicativos com os usuarios;Licitações e compras;Geral
+Bloquear a digitacao quando o numero de caracteres ultrapassar o numero maximo permitido para os campos de entrada de dados;Licitações e compras;Geral
+Respeitar padronizacao de cor, tamanho e nomenclatura nas telas e campos;Licitações e compras;Geral
+Ser compativel com ambiente multiusuario, permitindo a realizacao de tarefas concorrentes;Licitações e compras;Geral
+Possuir rotinas de backup e restore claras para facilitar os procedimentos relativos a seguranca dos dados e que alerte ao usuario sobre prazos de efetivacao das copias;Licitações e compras;Geral
+Exibir mensagens de advertencia ou mensagens de aviso de erro informando ao usuario um determinado risco ao executar funcoes e solicitando sua confirmacao;Licitações e compras;Geral
+Permitir o cadastro de fornecedores de combustiveis, pecas e servicos;Licitações e compras;Frota / combustível
+Possuir modulo de seguranca com controle de nivel de acesso por usuario com personalizacao individual ou por perfil de acesso;Licitações e compras;Geral
+Permitir backup de forma manual ou automatica;Licitações e compras;Geral
+Permitir a criacao ilimitada de modelos de relatorios;Licitações e compras;Geral
+Ser realizada uma reuniao de alinhamento com o objetivo de identificar as expectativas, nivelar os entendimentos acerca das condicoes estabelecidas no contrato, edital e seus anexos, e esclarecer possiveis duvidas acerca da execucao dos servicos;Licitações e compras;(removido: não é requisito de sistema)
+O sistema e de responsabilidade de um unico fornecedor, com a integracao entre os modulos e prestacao de servicos exclusiva pelo mesmo;Licitações e compras;(removido: não é requisito de sistema)
+Geracao automatica de relatorios de criticas, alertas e pendencias para facilitar e agilizar o gerenciamento de todas as informacoes necessarias;Licitações e compras;Geral
+Possibilitar a escolha do modelo de valoracao – reavaliacao ou custo;Licitações e compras;Patrimônio
+Utilizar o conceito de macro-substituicao de dados, evitando o trabalho de revisao de texto para substituicao de conteudo;Licitações e compras;Geral
+Permitir a emissao de relatorios segundo os modelos padronizados;Licitações e compras;Geral
+Permitir a edicao e arquivamento dos relatorios apresentados em tela;Licitações e compras;Geral
+Permitir registrar o recebimento parcial ou total dos materiais relativos a uma requisicao de compra, efetuando o atendimento das requisicoes de materiais pendentes;Licitações e compras;Almoxarifado / estoque
+Permite o cadastro de setores, fornecedores e localizacao fisica;Licitações e compras;Almoxarifado / estoque
+Consulta direta com fornecedores e justificativa para a escolha dos fornecedores para garantir um levantamento de precos confiavel e atualizado, foram realizadas cotacoes junto a dois fornecedores especializados no setor;Licitações e compras;(removido: não é requisito de sistema)
+Permitir definir a data de corte para a realizacao do ajuste inicial;Licitações e compras;Patrimônio
+Permitir informar a forma de reducao no potencial de beneficios futuros – amortizacao, depreciacao e sem reducao, esta ultima, para bens que nao sofrem depreciacao;Licitações e compras;Patrimônio
+Permitir inclusao da vida util e valor residual de acordo com ato normativo de cada ente;Licitações e compras;Patrimônio
+Permitir a realizacao do ajuste inicial dos bens individuais, multiplos e/ou automatico, adquiridos anterior a data de corte;Licitações e compras;Patrimônio
+Permitir o tombamento de forma manual ou automatica, individual ou multipla;Licitações e compras;Patrimônio
+Permitir o registro dos bens informando o codigo do tombamento, descricao e localizacao;Licitações e compras;Patrimônio
+Permitir o tombamento de bens por faixa de tombamento;Licitações e compras;Patrimônio
+Permitir o controle dos bens recebidos ou cedidos em comodato a outros orgaos da administracao publica;Licitações e compras;Patrimônio
+Codificar os bens permanentes de forma a agrupa-los por natureza e conta patrimonial;Licitações e compras;Patrimônio
+Permitir a transferencia e baixa de bens de forma individual ou multipla, alem de registrar atraves de historico toda e qualquer movimentacao dos bens;Licitações e compras;Patrimônio
+Permitir transferencia de bens de forma individual ou multipla por cessao ou concessao, e por recolhimento do bem ou motivo;Licitações e compras;Patrimônio
+Permitir a transferencia pela comissao de inventario de bens localizados mas pertencentes a outro setor, durante o inventario;Licitações e compras;Patrimônio
+Possuir rotinas de ajuste inicial, custo subsequente, reavaliacao, depreciacao automatica, baixa e incorporacao de bens utilizando tabelas parametrizaveis, onde couber;Licitações e compras;Patrimônio
+Permitir a geracao da depreciacao mensal de forma automatica dos bens moveis, imoveis e intangiveis;Licitações e compras;Patrimônio
+Manter historico dos bens patrimoniais pela sua situacao (em uso ou em desuso) e seus desdobramentos;Licitações e compras;Patrimônio
+Possuir formularios padronizados para auxiliar a comissao responsavel no cadastramento de bens por implantacao;Licitações e compras;Patrimônio
+Emitir a listagem dos procedimentos patrimoniais de forma sintetica mensalmente para a contabilidade;Licitações e compras;Patrimônio
+Emitir relatorio mensal e anual de balancete dos bens informando;Licitações e compras;Patrimônio
+Permitir incluir, controlar e listar a reducao a valor recuperavel (impairment) e as reversoes de perda por reducao a valor recuperavel (impairment);Licitações e compras;Patrimônio
+Permitir a inclusao de caracteristicas adicionais dos bens, sejam eles moveis, imoveis ou intangiveis;Licitações e compras;Patrimônio
+Possuir modulo dinamico que permita integracao via api com os sistemas de compras, licitacao, patrimonio, almoxarifado e merenda escolar;Licitações e compras;Geral
+O sistema de licitacao devera atender as seguintes especificacoes tecnicas;Licitações e compras;(removido: não é requisito de sistema)
+Oferecer integracao com os sistemas de contabilidade, compras, patrimonio, almoxarifado e merenda escolar;Licitações e compras;Geral
+O sistema eletronico da bll - bolsa de licitacoes do brasil e certificado digitalmente por autoridade certificadora no ambito da infraestrutura de chaves publicas brasileiras - icp brasil;Licitações e compras;(removido: não é requisito de sistema)
+Permitir a emissao de guias de solicitacao (requisicao eletronica);Licitações e compras;Almoxarifado / estoque
+Permitir o cadastro das comissoes patrimoniais e seus membros, alem de seus substitutos;Licitações e compras;Patrimônio
+Permitir o registro dos responsaveis pelo bem, localizacao, baixas e da conformidade ao inventario;Licitações e compras;Patrimônio
+Codificar os bens patrimoniais por tipo de;Licitações e compras;Patrimônio
+Possuir tabela com os programas de recursos;Licitações e compras;Patrimônio
+Permitir a desafetacao de bem individualizada e multipla;Licitações e compras;Patrimônio
+Permitir incluir novo estado de conservacao;Licitações e compras;Patrimônio
+Permitir informar o bem quando em reparo;Licitações e compras;Patrimônio
+Permitir informar o bem quando inservivel;Licitações e compras;Patrimônio
+Permitir a transferencia dos orgaos, area de localizacao e bens de forma automatica de um exercicio para outro;Licitações e compras;Patrimônio
+Permitir o controle da destinacao dos bens patrimoniais em desuso (alienacao, cessao e baixa);Licitações e compras;Patrimônio
+Permitir a realizacao de reavaliacao de todos os bens de um mesmo subgrupo/classe;Licitações e compras;Patrimônio
+Permitir a revisao da vida util economica e valor residual dos bens;Licitações e compras;Patrimônio
+Permitir o registro da abertura e do fechamento do inventario, atraves da geracao dos movimentos patrimoniais mensais e anuais, bloqueando a movimentacao de bens no periodo ja encerrado;Licitações e compras;Patrimônio
+Possuir informacoes cadastrais de bens moveis, imoveis e intangiveis proprios, locados e em comodato, com os dados ne cessarios ao controle patrimonial, inclusive identificacao do setor ou pessoa responsavel;Licitações e compras;Patrimônio
+Manter o controle do responsavel e da localizacao dos bens patrimoniais de forma historica;Licitações e compras;Patrimônio
+Emitir e registrar termo de guarda e responsabilidade, individual ou coletivo (setorial) dos bens;Licitações e compras;Patrimônio
+Emitir relatorio do inventario dos bens por unidade administrativa, por setor e por responsavel;Licitações e compras;Patrimônio
+Emitir o termo de reparo;Licitações e compras;Patrimônio
+Emitir a relacao dos bens por unidade gestora, orgao e area de localizacao, compreendendo bens tombados, baixados, desafetados, forma de aquisicao, fonte de recursos e valores individuais;Licitações e compras;Patrimônio
+Emitir a visualizacao e impressao do livro de inventario anual ou do periodo;Licitações e compras;Patrimônio
+Emitir relatorios das manutencoes preventivas e corretivas dos bens para auxiliar na gestao patrimonial;Licitações e compras;Patrimônio
+Possuir integracao com o sistema integrado de administracao orcamentaria e financeira para contabilizacao automatica da liquidacao de despesas, da destinacao, da depreciacao e da reavaliacao de bens;Licitações e compras;Patrimônio
+Permitir informar e controlar os feriados anuais;Licitações e compras;Geral
+Permitir a listagem dos bens que realizaram ajuste inicial;Licitações e compras;Patrimônio
+Permitir incluir, controlar e listar os custos subsequentes;Licitações e compras;Patrimônio
+Possibilitar informar nos bens imoveis;Licitações e compras;Patrimônio
+Permitir excluir movimentacoes individuais e multiplas;Licitações e compras;Patrimônio
+Relatorio de resultados contendo metricas de tempo de resposta, vazao este documento e copia do original e assinado digitalmente sob o numero 2g3bq6dr para conferir o original, acesse o site https://assineja.sepog.fortaleza.ce.gov.br/validar/documento, informe o malote 5146007 e codigo 2g3bq6dr para validar a assinatura digital, acesse o site do instituto nacional de t ecnologia da informacao;Licitações e compras;(removido: não é requisito de sistema)
+Oferecer integracao com os sistemas de contabilidade e licitacao;Licitações e compras;Geral
+Permitir que o proprio usuario do sistema gerencie a publicacao dos dados enviados para o portal;Licitações e compras;Portal da transparência / LAI
+Oferecer disponibilidade permanente de consulta aos dados publicados via web para o cidadao comum;Licitações e compras;Portal da transparência / LAI
+Oferecer opcoes de relatorios ao internauta;Licitações e compras;Portal da transparência / LAI
+Oferecer seguranca dos dados publicados;Licitações e compras;Portal da transparência / LAI
+Oferecer um api para aplicativos externos;Licitações e compras;Portal da transparência / LAI
+Permitir a procura aos bens por diversos criterios;Licitações e compras;Patrimônio
+Processar as requisicoes de material;Licitações e compras;Almoxarifado / estoque
+Efetuar a baixa automatica no estoque pelo fornecimento de material;Licitações e compras;Almoxarifado / estoque
+Permitir consultas ao catalogo de materiais por codigo ou descricao de item;Licitações e compras;Almoxarifado / estoque
+Permitir a transferencia de orgaos e areas de consumo de forma automatica de um exercicio para outro;Licitações e compras;Almoxarifado / estoque
+Permitir o cadastro de materiais e consulta de toda a movimentacao dos itens em ordem alfabetica, numerica e por almoxarifado;Licitações e compras;Almoxarifado / estoque
+Assinar e devolver a ordem de compra ao municipio de aquiraz/ce no prazo maximo de 24 (vinte e quatro) horas, a contar da data do seu recebimento;Licitações e compras;(removido: não é requisito de sistema)
+Permitir o controle dos bens patrimoniais;Licitações e compras;Patrimônio
+Permitir a sincronizacao com aplicativos de armazenamento “nas nuvens” (cloud computing) para distribuicao de documentos;Licitações e compras;Gestão de documentos / digitalização
+Ser possivel acompanhar o status da solicitacao de exames, como;Licitações e compras;Regulação / agendamento / painel de chamada
+Ser possivel visualizar as solicitacoes e resultados de exames anteriores do paciente;Licitações e compras;Regulação / agendamento / painel de chamada
+Exibir a fila de solicitacoes de exames, onde vai ser listado os pacientes do dia atual pelo nome, data de nascimento, profissional que solicitou, opcao de atender, de remover e de chamar o nome do paciente no painel;Licitações e compras;Regulação / agendamento / painel de chamada
+Permitir o cadastro de fornecedores, grupos de produtos, produtos, metas de consumo, controle de validade dos itens;Licitações e compras;Almoxarifado / estoque
+Consulta direta com fornecedores e justificativa para a escolha dos fornecedores;Licitações e compras;(removido: não é requisito de sistema)
+Cadastro de unidades gestoras e executoras;Licitações e compras;Geral
+O sistema de publicacao em portal da transparencia publica devera atender as seguintes especificacoes tecnicas;Licitações e compras;(removido: não é requisito de sistema)
+Permitir o recalculo dos saldos dos itens nos almoxarifados;Licitações e compras;Almoxarifado / estoque
+Possuir controle da localizacao fisica do material em estoque (almoxarifado, deposito, estante e prateleira);Licitações e compras;Almoxarifado / estoque
+Utilizar o conceito de centros de custo na distribuicao de materiais, para apropriacao e controle do consumo;Licitações e compras;Almoxarifado / estoque
+Permitir o gerenciamento integrado dos estoqu es de materiais existentes nos diversos almoxarifados, info rmando tambem quantidades em fase de aquisicao, alem de realizar a media ponderada dos materiais em estoque;Licitações e compras;Almoxarifado / estoque
+Registrar os dados necessarios ao controle de estoques (minimo, medio e maximo), ponto de reposicao, prazo de validade e movimentacao;Licitações e compras;Almoxarifado / estoque
+Registrar e devera permitir consulta do movimento analitico por material (entradas, saidas, devolucoes e transferencias);Licitações e compras;Almoxarifado / estoque
+Permitir o registro da abertura e do fechamento do inventario bloqueando a movimentacao durante sua realizacao;Licitações e compras;Almoxarifado / estoque
+Controlar o preco de cada item de material utilizando este valor na distribuicao e na apropriacao de custo aos centros de custo;Licitações e compras;Almoxarifado / estoque
+Registrar os materiais informando codigo, descricao e unidade de fornecimento;Licitações e compras;Almoxarifado / estoque
+Fornecer dados para a contabilizacao da liquidacao da despesa, destinacao e transferencias de materiais entre almoxarifados;Licitações e compras;Almoxarifado / estoque
+Emitir o relatorio curva abc – avaliar a importancia de cada item do almoxarifado;Licitações e compras;Almoxarifado / estoque
+Emitir relatorios de consumo e, quando ocorrer atendimento parcial de requisicao, relatorio de demanda reprimida por centro de custo;Licitações e compras;Almoxarifado / estoque
+Emitir relatorio mensal e anual da movimentacao, por almoxarifado e consolidado;Licitações e compras;Almoxarifado / estoque
+Emitir demonstrativo dos materiais sem movimentacao por um determinado periodo;Licitações e compras;Almoxarifado / estoque
+Emitir relatorio de materiais com saldo insuficientes;Licitações e compras;Almoxarifado / estoque
+Emitir relatorio de inventario por almoxarifado e geral;Licitações e compras;Almoxarifado / estoque
+Emitir catalogo de materiais identificando se este e mantido em estoque ou nao;Licitações e compras;Almoxarifado / estoque
+Contemplar, no minimo, os seguintes modulos, funcionalidades e requisitos operacionais;Licitações e compras;(removido: não é requisito de sistema)
+Observar, no minimo, os seguintes requisitos tecnicos;Licitações e compras;(removido: não é requisito de sistema)
+Existir diretamente na tela de dispensacao a possibilidade de encaminhamento do paciente para realizacao da administracao do medicamento dentro da unidade;Licitações e compras;Prontuário eletrônico / gestão de unidades
+Ser usado de forma nativa, sem o uso de um emulador de sistema operacional, em computadores com sistema windows ou linux;Licitações e compras;Geral
+Ser acessivel pelo menos via 2 navegadores de internet (ex;Licitações e compras;Geral
+Possuir cadastro unico de dados pessoais, podendo o servidor cadastrado possuir mais de um vinculo funcional, usando os mesmos dados pessoais;Licitações e compras;Folha de pagamento / RH
+Possuir a possibilidade de cadastrar prestadores de servico (autonomos) na folha de pagamento, a fim de gerar de forma mais consistente a declaracao da sefip;Licitações e compras;Folha de pagamento / RH
+Possuir a geracao de arquivos do sistema de informacao municipal exigidos pelo tribunal de contas competente de acordo com a legislacao vigente;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Possuir organizar as faixas salariais por referencia para se facilitar operacoes abrangentes (como exemplo;Licitações e compras;Folha de pagamento / RH
+Permitir o controle dos periodos aquisitivos de ferias e dos afastamentos de forma a prever gastos e impedir o fechamento da folha em caso de inconsistencia;Licitações e compras;Folha de pagamento / RH
+Permitir geracao de relatorios de previa de folha antes do fechamento;Licitações e compras;Folha de pagamento / RH
+Ter capacidade de leitura de dados externos (consignacoes em folha, por exemplo), de diversas extensoes (exemplos;Licitações e compras;Folha de pagamento / RH
+Permitir a geracao de remessa de pagamento para servidores com conta bancaria e/ou cpf )servidores sem conta bancaria);Licitações e compras;Folha de pagamento / RH
+Permitir a geracao de arquivos de remessa para solicitacao de cadastramento de pasep;Licitações e compras;Folha de pagamento / RH
+Permitir a geracao de arquivos de remessa para solicitacao de abertura de contas e contracheque;Licitações e compras;Folha de pagamento / RH
+Possuir o suporte dos seguintes tipos de folha;Licitações e compras;Folha de pagamento / RH
+Exportar dados para as obrigacoes mensais e/ou anuais (sefip, pais, dirf, caged, manad e outros);Licitações e compras;Folha de pagamento / RH
+Permitir gerar relatorio gerencial para processamento e analise da folha de pagamento;Licitações e compras;Folha de pagamento / RH
+Permitir o cadastro automatizado das pensoes alimenticias;Licitações e compras;Folha de pagamento / RH
+Permitir o controle dos cargos de provimento em comissao;Licitações e compras;Folha de pagamento / RH
+Permitir a adequacao para o envio de remessa de pagamento no padrao cnab 240 e outros, permitindo validacao entre cpf e conta corrente;Licitações e compras;Folha de pagamento / RH
+Permitir o processamento de duas folhas de pagamento em paralelo;Licitações e compras;Folha de pagamento / RH
+Possuir ferramentas de geracao de relatorios gerenciais em tempo real e de qualquer natureza (por vinculos, contribuicoes, cargos, etc.);Licitações e compras;Folha de pagamento / RH
+Permitir a geracao de arquivos csv para confeccao de documentos como portarias, contratos, exoneracoes entre outros;Licitações e compras;Folha de pagamento / RH
+Permitir a geracao de informacoes em mala direta, para criacao de documentos como portarias e contratos;Licitações e compras;Folha de pagamento / RH
+Permitir a atualizacao, em tempo real, das grades funcionais de cada secretaria ou setor, conforme insercao no sistema de alteracoes;Licitações e compras;Folha de pagamento / RH
+Permitir o controle do teto financeiro de gasto da folha de pagamento, respeitando os limites legais definidos pelas leis vigentes;Licitações e compras;Folha de pagamento / RH
+Permitir o controle de proventos permitidos para os diversos cargos dos funcionarios da folha;Licitações e compras;Folha de pagamento / RH
+Possuir modulo online onde o servidor pode acessar o sistema e emitir seu contracheque, comprovante de rendimentos e ficha financeira;Licitações e compras;Folha de pagamento / RH
+Permitir a possibilidade de disponibilizar os dados da folha de pagamento exigidos pela legislacao vigente da lei de acesso a informacao online e em tempo real;Licitações e compras;Folha de pagamento / RH
+Permitir a possibilidade de customizacao e adequacao do sistema para atender as necessidades do setor de recursos humanos;Licitações e compras;Folha de pagamento / RH
+Possuir modulo de notificacoes via mensagem de texto (sms), onde e possivel enviar mensagens de textos (sms) para solicitar a abertura/fechamento de uma folha, bastando responder o sms com o codigo de autorizacao;Licitações e compras;Folha de pagamento / RH
+Permitir o envio de relatorios por e-mail;Licitações e compras;Geral
+Possuir modulo de conexao ao tribunal de contas do estado, atraves de acesso a api, consultando dados das tabelas de agentes publicos e desligamentos para saber o status de ativo ou desligado do funcionario;Licitações e compras;Folha de pagamento / RH
+Possuir modulo dinamico que permita integracao via api com sistemas de gestao administrativa contemplando;Licitações e compras;Geral
+Realizar conjunto de criticas para atender o que determina a legislacao atual;Licitações e compras;Geral
+Apresentar valor unitario e/ou global acima do valor orcado pelo municipio;Licitações e compras;(removido: não é requisito de sistema)
+O administrador observar o principio da anualidade do orcamento;Licitações e compras;(removido: não é requisito de sistema)
+Permitir a criacao de prescricoes com solicitacao de medicacao que sera administrada no paciente, informando o nome da medicacao, concentracao, posologia (com atalho rapido para posologia favorita), suspender item da prescricao, adicionar novos itens em prescricao finalizada, editar prescricao, duplicar prescricao e agendar prescricao;Licitações e compras;Prontuário eletrônico / gestão de unidades
+Ser exibido para impressao o comprovante de solicitacao com as seguintes informacoes;Licitações e compras;(removido: não é requisito de sistema)
+Relatorio tecnico com metodologi a, avaliacao, limitacoes e recomenda cao do modelo final;Licitações e compras;(removido: não é requisito de sistema)
+Ter capacidade de monitoracao dos equipamentos ofertados neste edital em, pelo menos, os seguintes itens;Licitações e compras;(removido: não é requisito de sistema)
+Permitir o cadastro de bens patrimoniais moveis, bens patrimoniais, imoveis, bens relacionaveis;Licitações e compras;Patrimônio
+Permite o cadastro da estrutura administrativa municipal no ambito da loa;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Gerar o controle de transferencia de bens entre as unidades administrativas;Licitações e compras;Patrimônio
+Gerar o controle de reavaliacao e depreciacao de bens patrimoniais conforme as novas normas contabeis aplicadas ao setor publico conforme estabelecido pela secretaria do tesouro nacional stn;Licitações e compras;Patrimônio
+Gerar a emissao do tombamento de bens patrimoniais;Licitações e compras;Patrimônio
+Gerar a emissao do inventario;Licitações e compras;Patrimônio
+Gerar a emissao de termo de responsabilidade por bens lotados;Licitações e compras;Patrimônio
+Gerar a emissao de bens relacionados;Licitações e compras;Patrimônio
+Gerar a emissao de termos de transferencia;Licitações e compras;Patrimônio
+Permite auditoria de informacoes dos bens cadastrados no sistema de controle patrimonial com as informacoes cadastradas no tce;Licitações e compras;Patrimônio
+Oferecer o controle de estoque por unidade executora, programa de governo e fonte de recurso;Licitações e compras;Almoxarifado / estoque
+Oferecer o controle de requisicao digital para todas as unidades de consumo do municipio;Licitações e compras;Almoxarifado / estoque
+Gerar o demonstrativo de consumo por unidade executora, programa de governo e fonte de recurso;Licitações e compras;Almoxarifado / estoque
+Permitir o controle de usuarios por unidade gestora;Licitações e compras;Geral
+Gerar a posicao de estoque com demonstracao de disponibilidade fisico e financeiro;Licitações e compras;Almoxarifado / estoque
+Gerar demonstrativo de saldo patrimonial com demonstracao por conta pcasp para destinacao contabil;Licitações e compras;Patrimônio
+Gerar o demonstrativo evolutivo de consumo por produto e unidade administrativa;Licitações e compras;Almoxarifado / estoque
+Cadastro de unidades executoras e setores (unidades de consumo;Licitações e compras;Almoxarifado / estoque
+Permitir o lancamento de entradas de almoxarifado com a caracterizacao de diversos tipos de entrada;Licitações e compras;Almoxarifado / estoque
+Permitir o lancamento de entrada de almoxarifado a partir de uma requisicao eletronica;Licitações e compras;Almoxarifado / estoque
+Permitir que uma requisicao eletronica seja atendida por um ou mais lancamento de saida;Licitações e compras;Almoxarifado / estoque
+Permitir a emissao de guias de entrega;Licitações e compras;Almoxarifado / estoque
+Permitir a transferencia de saldos de estoque entre unidades executoras, programas e fontes de recursos, individualmente por item ou em bloco para todos os itens com saldos disponiveis;Licitações e compras;Almoxarifado / estoque
+Permitir a emissao da nota de transferencias de itens de almoxarifado;Licitações e compras;Almoxarifado / estoque
+Permitir a emissao do extrato da movimentacao de itens de almoxarifado;Licitações e compras;Almoxarifado / estoque
+Permitir a emissao das entradas de almoxarifados de um periodo;Licitações e compras;Almoxarifado / estoque
+Permitir a emissao do relatorio demonstra vo das requisicoes com pendencia de atendimento, total ou parcial;Licitações e compras;Almoxarifado / estoque
+Permitir a emissao de todos os relatorios com a selecao de unidade gestora contabil;Licitações e compras;Almoxarifado / estoque
+Elaborar termo de referencia com especificacoes bem detalhadas e consistentes previamente ao ordenador de despesas 68 paco municipal dep;Licitações e compras;(removido: não é requisito de sistema)
+Cadastro de agentes (prefeito, vice e secretarios) permite adicionar o facebook na pagina do site permite configurar cores e temas para o site permite criar e publicar (noticias, eventos, fotos e videos) permite disponibilizar links permite publicar banner para frente do site permite publicar qualquer documento seja em jpg ou pdf cadastro com tela de concurso processo seletivo;Licitações e compras;Site oficial
+Cadastro de convenios (campos;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Emitir, sob solicitacao, relatorios da despesa orcamentaria e extraorcamentaria, permitindo selecao pelo usuario de opcoes por numero de empenho, por data, por credor, por dotacao e por modalidade de licitacao ate menor nivel de detalhamento;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Buscar conhecer com detalhe os produtos/servicos;Licitações e compras;(removido: não é requisito de sistema)
+Carregar os campos para preenchimento na solicitacao de internacao como;Licitações e compras;Prontuário eletrônico / gestão de unidades
+Oferecer no cadastramento do did a disponibilizacao do(s) contrato(s) especifico(s) do fornecedor indicado no lancamento;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Permitir o cadastramento dos operadores de cada secretaria com a identificacao da unidade funcional, por exemplo, setor de compra, financeiro da secretaria de saude etc;Licitações e compras;Geral
+Oferecer relatorio com o saldo das cotas financeiras do periodo para fins de levantamento da necessidade de solicitacao de reforco da cota;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Geracao indireta de residuos eletronicos, associada ao ciclo de vida dos equipamentos utilizados pelo fornecedor da solucao;Licitações e compras;(removido: não é requisito de sistema)
+Permitir cadastrar entrada de material por;Licitações e compras;Almoxarifado / estoque
+Permitir o vinculo com as ferramentas das instituicoes bancarias de x 24 centralizacao de saldos das contas correntes, na usabilidade do modulo de tesouraria atraves das conciliacoes bancarias automaticas e pagamentos '9 on- line;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+"Gerar arquivos, lote bancario, em.meios eletronicos no formato exigido x 25 pelos bancos oficiais contendo dados detalhados de todos os pagamentos a "" serem efetivados pelo sistema bancario de acordo com o decreto federal no 7.507/2011";Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Gerar relatorios e arquivos em meios “eletronicos solicitados na lei x a complementar 101/2000 (lrf) com vistas a atender aos artigos 52 e 53 30 (relatorio resumido da execucao;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Permitir a contabilizacao de retencoes na emissao do pagamento do empenho;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Permite o acesso rapido nas solicitacoes e registros de informacoes;Licitações e compras;Geral
+Oferecer, dar, receber ou solicitar, direta ou indiretamente, qualquer v antagem com o objetivo de influenciar a acao de servidor publico no processo de licitacao ou na execucao de contrato;Licitações e compras;(removido: não é requisito de sistema)
+Possibilitar que as diarias digitadas no sistema de contabili dade sejam posteriormente, atraves da integracao, exportadas pe lo sistema de folha de pagamento, evitando-se erros de digitacao em funcao do grande numero de informacoes que sao mais usadas no sistema de contabilidade;Licitações e compras;Folha de pagamento / RH
+Possibilitar, na fase de liquidacao da despesa, o fechamento dos valores da folha de pagamento com os valores contabilizados especificando as remuneracoes orcamentarias e extraorcamentarias, evitando-se erros de checagens pelo tribunal de contas;Licitações e compras;Folha de pagamento / RH
+Possibilitar que toda folha de pagamento seja liquidada dentro do proprio mes, sendo enviada ao setor de contabilidade de forma integral e de uma so vez, para nao apresentar inconsistencia e rejeicao junto a remessa ao tribunal de contas;Licitações e compras;Folha de pagamento / RH
+Permitir, atraves da integracao entre o sistema de folha de pagamento, a checagem antecipada entre a liquidacao da folha no sistema de contabilidade com os dados de pessoal, detalhamento de itens remuneratorios, desconto e valor, alem dos tipos de proventos/descontos;Licitações e compras;Folha de pagamento / RH
+Permitir, atraves da integracao entre sistemas, a checagem do s arquivos gerados pelo sistema de contabilidade com os arquivos g erados pelo sistema de folha de pagamento;Licitações e compras;Folha de pagamento / RH
+Permitir, com a integracao dos sistemas de folha de pagamento e o sistema de contabilidade, a constatacao de forma automatica de possiveis problemas relacionados com a contabilizacao de diarias, gestores/substitutos, orgaos e unidades orcamentarias;Licitações e compras;Folha de pagamento / RH
+Permitir, com a integracao entre o sistema de folha com o sistema contabil, antecipar o relatorio de critica do trib unal de contas, para que seja corrigida antecipadamente alguma inconsistencia, evitando-se rejeicao junto ao tc;Licitações e compras;Folha de pagamento / RH
+Realizar a transicao contratual com transferencia de conhecimento, tecnologia e tecnicas empregadas, sem perda de informacoes, podendo exigir, inclusive, a departamento de licitacoes e contratos;Licitações e compras;(removido: não é requisito de sistema)
+Ser possivel dispensar itens pelo codigo de barras do produto;Licitações e compras;Prontuário eletrônico / gestão de unidades
+Gerar pedidos de compras e requisicao de medicamentos;Licitações e compras;Prontuário eletrônico / gestão de unidades
+Permitir a dispensacao de medicamentos a partir das prescricoes medicas;Licitações e compras;Prontuário eletrônico / gestão de unidades
+Permitir fechamento de periodos de lancamentos de forma geral, por usuario e unidades orcamentarias;Licitações e compras;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Permitir o funcionamento em rede local e via internet por meio dos servicos de conexao remota;Licitações e compras;Geral
+Permitir, durante o processo de solicitacao de um documento em guarda terceirizada, escolher as formas de entrega;Licitações e compras;Gestão de documentos / digitalização
+Permitir na entrega de uma solicitacao de um documento fisico, que o usuario escolha um endereco de entrega previamente cadastrado;Licitações e compras;Gestão de documentos / digitalização
+Disponibilizar relatorios de custos e analise de margem contratual por contrato do cliente e fornecedor, por cliente, por fornecedor e por item de servico;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Consolidar as medicoes de itens das ordens de servico dos clientes com os itens correspondentes das os dos fornecedores vinculados, quando houver vinculacao contratual;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Disponibilizar informacoes sobre pagamentos efetuados e faturas em aberto, com visibilidade por contrato, fornecedor, cliente e periodo;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Bloquear alteracoes em notas fiscais de vendas e compras que ja tenham sido integradas com os impostos calculados;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Permitir gerar ordens de compras em moeda estrangeira (multimoeda);Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Permitir considerar opcionalmente as ordens de compra no fluxo de caixa se a empresa desejar levando em conta o prazo de entrega e as condicoes de pagamento;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Permitir a entrada de notas fiscais via codigos de barra, contrato comercial, expedicao manual, digitacao manual, ordem de compra ou inspecao da qualidade;Licitações e compras;Almoxarifado / estoque
+Controlar a geracao de notas fiscais de compra em moeda estrangeira;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Manter catalogo de itens de servicos com campos de descricao completa, grupo, classe, apelido, identificador do fornecedor e tags, vinculando cada item de servico ofertado a clientes a um item de aquisicao/licitacao ou sinalizando-o como servico interno ou composicao de servicos, e disponibilizando consulta dos contratos de clientes e fornecedores que utilizam cada item;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Informar e controlar, durante o cadastro da os, os saldos vinculados dos itens do contrato do cliente e dos contratos vinculados aos fornecedores;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Disponibilizar consulta de contratos de fornecedores e clientes com filtro por situacao;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Realizar o cruzamento entre contratos de fornecedores e contratos de clientes, permitindo a analise de vinculacoes e saldos consolidados;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Disponibilizar consulta de contratos de clientes com saldos por item, saldos financeiros, saldos bloqueados por os, projecao de execucao e saldos vinculados nos contratos com fornecedores;Licitações e compras;(removido: ERP de empresa privada, não se aplica a governo)
+Permitir identificacao de entidades fornecedoras;Licitações e compras;(removido: não é requisito de sistema)
+Permitir administracao das solicitacoes de treinamento dos funcionarios, com controle de retorno, aprovacoes e rejeicoes;Licitações e compras;Folha de pagamento / RH
+Permitir o cadastramento de reservas de solicitacoes de vagas para cursos ainda nao programados;Licitações e compras;Folha de pagamento / RH
+Permitir parametrizacao de uma tabela de entidades fornecedoras de treinamento;Licitações e compras;Folha de pagamento / RH
+Permitir que o usuario possa definir e cadastrar no sistema uma parametrizacao de execucao padrao dos relatorios e que esta parametrizacao possa ser modificada no momento da solicitacao de execucao dos mesmos;Licitações e compras;Geral
+Estar apto para trabalhar com integracao com o atual sistema da cdc (dimep) e outros fornecedores, caso seja necessario;Licitações e compras;(removido: não é requisito de sistema)
+Apresentar caracteristicas que o usuario 02 preencha a fim de pagina 102 de 119 47 verificar a solicitacao realizada, analisando se o servico podera ser executado;Licitações e compras;(removido: não é requisito de sistema)
+Realizar sua analise da solicitacao e finalizar o preenchimento do formulario;Licitações e compras;(removido: não é requisito de sistema)
