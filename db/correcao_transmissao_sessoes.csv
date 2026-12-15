@@ -1,0 +1,14 @@
+requisito;de;para
+Possuir capacidade de selecionar automaticamente o canal de transmissao - dfs;Transmissão de sessões;(removido: rede Wi-Fi da Câmara de Fortaleza, equipamento, não é sistema)
+Possuir streaming api, que permita o envio de informacoes a partir da solucao de gerenciamento sem depender de requisicoes externas, entre elas;Transmissão de sessões;(removido: rede Wi-Fi da Câmara de Fortaleza, equipamento, não é sistema)
+Suportar operacao em 2.4ghz com 02 (dois) spatial streams mimo, com taxa de transmissao de dados de ate 680mbps;Transmissão de sessões;(removido: rede Wi-Fi da Câmara de Fortaleza, equipamento, não é sistema)
+Geracao automatica de interface visual (overlay para transmissao de video) permitindo que o cidadao visualize, na mesma tela da transmissao (youtube/facebook), o painel de votacao, o orador ativo e o resultado das deliberacoes em tempo real, sem necessidade de edicao manual de video;Transmissão de sessões (Baixa);Transmissão de sessões (Média: pedido também como identificação gráfica dos vereadores)
+Transmissao ao vivo das sessoes ordinarias, extraordinarias, solenes, audiencias publicas e eventos da camara, simultanea nos canais da camara (youtube, facebook e site institucional);(novo: lido nos TRs das câmaras);Transmissão de sessões
+Gravacao e arquivamento automatico de cada transmissao, com o video disponivel sob demanda depois da sessao;(novo: lido nos TRs das câmaras);Transmissão de sessões
+Player incorporavel ao site oficial e aos demais canais digitais da camara, com a transmissao ao vivo e o acervo;(novo: lido nos TRs das câmaras);Transmissão de sessões
+Acervo audiovisual catalogado por sessao, evento e data, com busca e historico das atividades legislativas;(novo: lido nos TRs das câmaras);Transmissão de sessões
+Pagina propria de tv web da camara, com a identidade visual da camara, acessivel por navegador e celular;(novo: lido nos TRs das câmaras);Transmissão de sessões
+Identificacao grafica dos parlamentares na transmissao (nome, partido e foto de quem esta com a palavra);(novo: lido nos TRs das câmaras);Transmissão de sessões
+Legendas automaticas nas transmissoes;(novo: lido nos TRs das câmaras);Transmissão de sessões
+Interatividade com o publico durante a transmissao por links ou qr code;(novo: lido nos TRs das câmaras);Transmissão de sessões
+Radio web da camara: audio ao vivo das sessoes, player incorporavel e arquivo das transmissoes;(novo: lido nos TRs das câmaras);Transmissão de sessões
