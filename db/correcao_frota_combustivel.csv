@@ -51,7 +51,6 @@ Cadastro de veiculos - versao especializada para o sim;Almoxarifado / estoque;Fr
 Permitir o cadastro das notas fiscais de combustiveis, manutencoes, pecas e lubrificantes;Gestão escolar / educacional;Frota / combustível
 Cadastro de motoristas a funcionalidade devera contemplar o registro completo de todos os motoristas vinculados a secretaria municipal de educacao, abrangendo profissionais terceirizados, comissionados, temporarios e efetivos;Gestão escolar / educacional;Frota / combustível
 Permitir informar o numero do tombo do veiculo, conforme registro do setor de patrimonio, permitindo realizar a integracao com o sistema de patrimonio para buscar o numero;Patrimônio;Frota / combustível
-Controlar e registrar o agendamento de viagens corporativas, reservas de veiculos, registro de rotas, hodometro de saida/chegada e controle da quilometragem rodada;Regulação / agendamento / painel de chamada;Frota / combustível
 Oferecer o uso do sistema em ambiente de nuvem, inclusive por meio de dispositivos moveis;Frota / combustível;Geral
 Controlar acesso ao sistema por meio de e-mail e senha privativa;Frota / combustível;Geral
 Oferecer recuperacao de senha de usuario via e-mail;Frota / combustível;Geral
