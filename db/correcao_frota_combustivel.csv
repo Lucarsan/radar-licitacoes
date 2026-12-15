@@ -1,0 +1,69 @@
+requisito;de;para
+Cadastro de veiculos (placa, ano, renavam, modelo, data de entrada, data de saida, tipo, situacao, secretaria, se e maquina de obra e finalidade);Geral;Frota / combustível
+Disponibilizar envio da foto do veiculo;Geral;Frota / combustível
+Permitir o cadastro de veiculos;Geral;Frota / combustível
+Permitir que o veiculo possa ser abastecido por diversos combustiveis conforme especificacao tecnica do fabricante;Geral;Frota / combustível
+Gerar demonstrativo de gastos com combustiveis, exigido pelo tce;Geral;Frota / combustível
+Gerar relatorio com a media de consumo por veiculo;Geral;Frota / combustível
+Permitir o cadastro de tipos de veiculos;Geral;Frota / combustível
+Permitir o cadastro de cores de veiculos;Geral;Frota / combustível
+Controlar contratos de abastecimento e manutencao de veiculos;Geral;Frota / combustível
+Realizar o controle de viagens por veiculos;Geral;Frota / combustível
+Gerar relatorios gerencias de viagens realizadas por veiculos;Geral;Frota / combustível
+Gerar relatorio de acompanhamento de manutencao de veiculo contemplando dados dos servicos e associacao a contratos;Geral;Frota / combustível
+Permitir o cadastro dos veiculos, maquinas e equipamentos consumidores de combustiveis;Geral;Frota / combustível
+Permitir o cadastro das informacoes relevantes dos veiculos, como;Geral;Frota / combustível
+Realizar a listagem dos tipos de combustiveis dos veiculos, conforme o uso;Geral;Frota / combustível
+Permitir a classificacao de cada veiculo, conforme o seu modelo;Geral;Frota / combustível
+Permitir informar a vinculacao do veiculo junto ao orgao;Geral;Frota / combustível
+Permitir informar o numero do contrato dos veiculos locados;Geral;Frota / combustível
+Permitir o controle da situacao dos veiculos;Geral;Frota / combustível
+Permitir o cadastro das informacoes relevantes referentes aos veiculos recebidos por terceiros atraves de cessao, tais como;Geral;Frota / combustível
+Permitir informar na destinacao, a finalidade dos veiculos;Geral;Frota / combustível
+Permitir o cadastro da baixa da destinacao dos veiculos;Geral;Frota / combustível
+Controlar os abastecimentos feitos nos veiculos, em que pode ser informado o tipo de combustivel, unidade de medida, quantidade, preco unitario e valor total;Geral;Frota / combustível
+Controlar o consumo de combustiveis, manutencao, lubrificantes e pecas dos veiculos;Geral;Frota / combustível
+Permitir o cadastro e controle das aquisicoes de combustiveis, conforme contrato;Geral;Frota / combustível
+Permitir o gerenciamento de todos os servicos de manutencao realizados nos veiculos;Geral;Frota / combustível
+Permitir o cadastro de marcas de veiculos;Geral;Frota / combustível
+Permitir o cadastro de linhas de veiculos;Geral;Frota / combustível
+Permitir o cadastro de modelos de veiculos;Geral;Frota / combustível
+Gerar relatorio da ficha do veiculos contendo todas as informacoes de gastos;Geral;Frota / combustível
+Gerar relatorio com historico da manutencao por veiculo (pecas e servicos);Geral;Frota / combustível
+Oferecer relatorio do extrato do centro de custo demonstrando analiticamente, por exemplo, dentro de um periodo, todos os processos de gastos com combustiveis, valor original da cota, reforcos ou anulacoes da cota financeira assim como transferencia de uma cota para outra;Geral;Frota / combustível
+Registrar ocorrencias de abastecimentos e multas de transito, permitindo calcular o consumo medio de combustivel (km/l) por veiculo e a vinculacao da infracao ao condutor responsavel;Geral;Frota / combustível
+Permitir o cadastro de motoristas;Geral;Frota / combustível
+Gerar relatorios analiticos de abastecimento;Geral;Frota / combustível
+Gerar relatorio de abastecimento por departamento;Geral;Frota / combustível
+Permitir informar as formas de pagamento em cada abastecimento, realizado via;Geral;Frota / combustível
+Registrar o km inicial e final e as observacoes do motorista ao encerrar a os de transporte, calculando automaticamente a quilometragem percorrida e o custo aproximado da viagem;Geral;Frota / combustível
+Permitir associacao do veiculo com a unidade orcamentaria por vigencia;Contabilidade pública (SIM/TCE, MSC, SICONFI);Frota / combustível
+Controlar o abastecimento por veiculo a partir de saldos contratuais ou despesas avulsas;Contabilidade pública (SIM/TCE, MSC, SICONFI);Frota / combustível
+Permitir o controle da destinacao dos veiculos por orgao e unidade orcamentaria;Contabilidade pública (SIM/TCE, MSC, SICONFI);Frota / combustível
+Gerar relatorios sobre o abastecimento de veiculos, consumo de combustiveis, despesas e utilizacao do veiculo;Contabilidade pública (SIM/TCE, MSC, SICONFI);Frota / combustível
+Integrar ao sistema contabil, cadastra os fornecedores conforme a classificacao por atividade (abastecimento, lavagem, manutencao, etc);Contabilidade pública (SIM/TCE, MSC, SICONFI);Frota / combustível
+Gerar relatorio de abastecimento por dotacao;Contabilidade pública (SIM/TCE, MSC, SICONFI);Frota / combustível
+Cadastro de veiculos locados;Almoxarifado / estoque;Frota / combustível
+Cadastro de veiculos cedidos por terceiros;Almoxarifado / estoque;Frota / combustível
+Oferecer integracao com sistemas de gestao de cartao de combustiveis contemplando;Almoxarifado / estoque;Frota / combustível
+Cadastro de veiculos cedidos a terceiros - geracao de arquivos digitais para envio ao tce;Almoxarifado / estoque;Frota / combustível
+Cadastro de veiculos - versao especializada para o sim;Almoxarifado / estoque;Frota / combustível
+Permitir o cadastro das notas fiscais de combustiveis, manutencoes, pecas e lubrificantes;Gestão escolar / educacional;Frota / combustível
+Cadastro de motoristas a funcionalidade devera contemplar o registro completo de todos os motoristas vinculados a secretaria municipal de educacao, abrangendo profissionais terceirizados, comissionados, temporarios e efetivos;Gestão escolar / educacional;Frota / combustível
+Permitir informar o numero do tombo do veiculo, conforme registro do setor de patrimonio, permitindo realizar a integracao com o sistema de patrimonio para buscar o numero;Patrimônio;Frota / combustível
+Controlar e registrar o agendamento de viagens corporativas, reservas de veiculos, registro de rotas, hodometro de saida/chegada e controle da quilometragem rodada;Regulação / agendamento / painel de chamada;Frota / combustível
+Oferecer o uso do sistema em ambiente de nuvem, inclusive por meio de dispositivos moveis;Frota / combustível;Geral
+Controlar acesso ao sistema por meio de e-mail e senha privativa;Frota / combustível;Geral
+Oferecer recuperacao de senha de usuario via e-mail;Frota / combustível;Geral
+Oferecer alteracao de senha;Frota / combustível;Geral
+Possuir modulo de seguranca com controle de nivel de acesso por usuario com personalizacao individual ou por perfil de acesso;Frota / combustível;Geral
+Cadastrar unidades orcamentarias, programas de governo, contratos e aditivos;Frota / combustível;Geral
+Permitir o cadastro de programas de governo;Frota / combustível;Contabilidade pública (SIM/TCE, MSC, SICONFI)
+Permitir o cadastro de contratos e aditivos;Frota / combustível;Licitações e compras
+Gerar relatorio de estoque com a movimentacao das pecas de reposicao;Frota / combustível;Almoxarifado / estoque
+Controlar estoque dos produtos de manutencao dos veiculos, inclusive com fixacao de estoque minimo e maximo;Frota / combustível;Almoxarifado / estoque
+Gerar relatorio da posicao de estoque;Frota / combustível;Almoxarifado / estoque
+O sistema de controle de veiculos devera atender as seguintes especificacoes tecnicas;Frota / combustível;(removido: cabeçalho sem conteúdo)
+Cadastro de veiculos (placa, ano, renavam, modelo, data de entrada, data de saida, tipo, situacao, secretaria,seemaquinadeobraefinalidade);Frota / combustível;(juntado em: Frota / combustível, mesmo texto sem erro de digitação)
+Permitir que o veiculo posso ser abastecido por diversos combustiveis conforme especificacao tecnica do fabricante;Frota / combustível;(juntado em: Frota / combustível, mesmo texto sem erro de digitação)
+Cadastro de veiculos – versao especializada para o sim;Frota / combustível;(juntado em: Frota / combustível, mesmo texto sem erro de digitação)
