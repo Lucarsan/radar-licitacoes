@@ -87,7 +87,7 @@ REGRAS = {
     # sistema do CadÚnico / SUAS.
     "Gestão da assistência social / CadÚnico": r"CADASTRO UNICO|CADUNICO|SISTEMAS INFORMATIZADOS DO \(?MINISTERIO DO DESENVOLVIMENTO"
                                                r"|VIGILANCIA SOCIOASSISTENCIAL|GESTAO (DO )?SUAS|PRONTUARIO (ELETRONICO )?(DO )?SUAS"
-                                               r"|BENEFICIOS EVENTUAIS|BOLSA FAMILIA|PROJETOS E SERVICOS DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL",
+                                               r"|BENEFICIOS EVENTUAIS|BOLSA FAMILIA|PROTECAO SOCIAL ESPECIAL|PROJETOS E SERVICOS DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL",
     "Licenciamento ambiental / obras": r"AMBIENTA|OBRAS|FISCALIZACAO DE OBRAS|URBANIS",
     # Só o que é sistema comercial de água: "SAAE"/"ÁGUA E ESGOTO" é o nome do órgão (o SAAE também compra folha,
     # site, GED...), e "faturamento"/"leitura" sozinhos pegavam faturamento SUS e leitura de documentos.
