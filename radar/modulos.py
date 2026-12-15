@@ -42,7 +42,10 @@ REGRAS = {
     "Pesquisa de preços / banco de preços": r"PESQUISAS? DE PRECO|BANCO DE PRECOS|PRECOS PRATICADOS",
     "Plano de Contratações Anual (PCA)": r"PLANO (ANUAL )?DE CONTRATAC|\bPCA\b",
     "Estudo Técnico Preliminar (ETP)": r"ESTUDOS? TECNICOS? PRELIMINAR|\bETP\b",
-    "Termo de referência / DFD": r"TERMOS? DE REFERENCIA|\bDFD\b|DOCUMENTO DE FORMALIZACAO",
+    # "conforme termo de referência" aparece em quase todo objeto: só conta quando o sistema elabora o TR/DFD.
+    "Termo de referência / DFD": r"\bDFDS?\b|DOCUMENTOS? DE FORMALIZACAO|ARTEFATOS (DE|DO) PLANEJAMENTO|PLANEJAMENTO DAS CONTRATACOES"
+                                 r"|(ELABORACAO|GERACAO|CONFECCAO)( E GESTAO)?( DE| DO| DOS)? (TERMOS? DE REFERENCIA|PROJETOS? BASICOS?)"
+                                 r"|FASE (INTERNA|PREPARATORIA)",
     "Mapa / gestão de riscos": r"MAPA DE RISCO|GESTAO DE RISCO|GERENCIAMENTO DE RISCO",
     "Gestão e fiscalização de contratos": r"GESTAO (E ACOMPANHAMENTOS? )?DE CONTRATOS|FISCALIZACAO DE CONTRATOS|ACOMPANHAMENTO DE CONTRATOS|SALDOS? DE CONTRATOS",
     "Dispensa eletrônica (plataforma de disputa)": r"DISPENSA ELETRONICA|DISPENSA COM E SEM DISPUTA|PLATAFORMA DE (DISPUTA|LICITAC)|PREGAO ELETRONICO",
