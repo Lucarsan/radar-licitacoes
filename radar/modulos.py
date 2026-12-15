@@ -37,7 +37,10 @@ REGRAS = {
     "Protocolo / processo eletrônico": r"PROTOCOLO|PROCESSOS? (ADMINISTRATIVOS? )?ELETRONICOS?|TRAMITACAO",
     "Assinatura eletrônica/digital": r"ASSINATURA (ELETRONICA|DIGITAL)",
     "Gestão de documentos / digitalização": r"DIGITALIZAC|GESTAO (ELETRONICA )?(DE )?DOCUMENT|GED\b|ARQUIVO",
-    "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIA",
+    # "Auditoria" sozinha pegava ponto (auditoria da frequência), SAAE, PAM e a auditoria ISO da CGE; "controladoria"
+    # é nome de órgão. Só o que é controle interno de verdade.
+    "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIAS? (INTERNAS?|GOVERNAMENTA\w+|DE CONFORMIDADE|DE REGULARIDADE)"
+                                    r"|AUTORIZAC\w* DE PAGAMENTO",
     "RPPS / previdência": r"RPPS|PREVIDENCI",
     "Pesquisa de preços / banco de preços": r"PESQUISAS? DE PRECO|BANCO DE PRECOS|PRECOS PRATICADOS",
     "Plano de Contratações Anual (PCA)": r"PLANO (ANUAL )?DE CONTRATAC|\bPCA\b",
