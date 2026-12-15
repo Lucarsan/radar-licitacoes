@@ -1,0 +1,25 @@
+requisito;de;para
+Disponibilizar 10 (dez) licencas de aplicativos, que deverao ser destinados as mesas dos parlamentares e 01 (uma) na mesa do presidente da reuniao, totalizando 11 (onze) licencas;Votação e presença eletrônica / painel;(trocado por: Aplicativo web para o tablet ou celular de cada vereador ...; licença por quantidade não é requisito de sistema)
+Permitir o check-in de pacientes nos veiculos com estrategia de registro digital da presenca dos pacientes no momento do embarque;Votação e presença eletrônica / painel;Regulação / agendamento / painel de chamada
+Mostrar no painel eletronico o brasao, o nome da camara, a legislatura e a sessao em andamento;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Registro de presenca pelo vereador no aplicativo, com verificacao automatica do quorum para abrir a sessao e para cada votacao;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Votacao pelo aplicativo do vereador (sim, nao, abstencao), liberada so quando a votacao e aberta, sem antecipacao de voto;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Tipos de votacao do regimento: nominal, simbolica e secreta (na secreta o painel mostra so a contagem, sem identificar o voto de cada vereador), com o quorum de aprovacao de cada materia;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Mostrar no painel em tempo real o voto de cada vereador, com foto, nome e partido, e o resultado da votacao;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Mostrar no painel a materia em apreciacao: numero, ementa, autor e tipo de votacao;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Voto de minerva (desempate) do presidente;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Uso da palavra: inscricao e pedido da palavra pelo aplicativo, lista de oradores por expediente e tempos de fala configurados conforme o regimento;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Apartes: pedido pelo aplicativo, concessao e cronometro proprio do aparte no painel;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Acrescimo de tempo ao orador e cronometro progressivo ou regressivo;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Cronometro da duracao da sessao no painel;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Sorteio eletronico da ordem dos oradores;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Comando da sessao pelo tablet ou celular do presidente: abrir e encerrar votacao, conceder a palavra e o aparte;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Aplicativo web para o tablet ou celular de cada vereador e da mesa do presidente (presenca, voto, pedido da palavra), com acesso para todos os parlamentares da casa;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Acesso de cada vereador com login e senha pessoais e registro auditavel de cada voto (data, hora e dispositivo);(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Relatorios e impressao do resultado de cada votacao (com o voto de cada vereador) e da presenca da sessao;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Receber do sistema legislativo a pauta da sessao (ordem do dia), as materias e os vereadores, sem redigitar;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Enviar o resultado de cada votacao automaticamente para a tramitacao da materia no sistema legislativo;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Acompanhamento publico da votacao e da presenca em tempo real pela internet (espelho do painel);(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Enviar o painel (orador, materia, votos e resultado) para a transmissao da sessao;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Sinal de fim do tempo do orador para a central de som da casa cortar o microfone (equipamento do orgao);(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
+Sessao remota ou hibrida: presenca e voto do vereador fora do plenario quando o regimento permitir;(novo: lido nos TRs das câmaras);Votação e presença eletrônica / painel
