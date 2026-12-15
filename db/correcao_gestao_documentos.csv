@@ -79,3 +79,9 @@ Permitir caged - rais;Gestão de documentos / digitalização;Folha de pagamento
 Possuir gerenciamento de chaves criptograficas para proteger o acesso indevido aos bancos de dados, pastas e arquivos;Gestão de documentos / digitalização;Acesso remoto / segurança da informação
 Realizar vinculacao automatica de recebimentos a partir de arquivo de remessas bancarias;Gestão de documentos / digitalização;Contabilidade pública (SIM/TCE, MSC, SICONFI)
 Gerar arquivos de retorno dos dados saneados a suas bases originais com as melhorias e solucoes implementadas atraves de layout configuravel;Gestão de documentos / digitalização;Administração tributária (IPTU, ISS, dívida ativa)
+Priorizar a modalidade de computacao em nuvem (saas), visando a reducao do consumo de energia eletrica e a dispensa de climatizacao de salas de servidores locais (data centers proprios), alem de promover a eliminacao total do uso de papel atraves da digitalizacao de processos (tramitacao 100% digital);Gestão de documentos / digitalização;Geral
+Ser possivel fazer upload de, pelo menos, duas imagens (logos) para as fichas de impressao geradas pelo o sistema;Gestão de documentos / digitalização;Geral
+Suportar duas imagens de software na flash;Gestão de documentos / digitalização;Acesso remoto / segurança da informação
+Armazenar as imagens digitalizadas dos exames realizados e envia-las para os pacientes em formato jpeg sempre que solicitado;Gestão de documentos / digitalização;Prontuário eletrônico / gestão de unidades
+Possibilitar aos usuarios autorizados;Gestão de documentos / digitalização;(removido: não é requisito de sistema)
+Possuir monitoramento do ambiente interno e externo por meio de circuito fechado de televisao (cftv), que possibilite a filmagem das entradas e saidas bem como do ambiente em que estara armazenado o acervo;Gestão de documentos / digitalização;(removido: não é requisito de sistema)
