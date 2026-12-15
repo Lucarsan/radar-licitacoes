@@ -58,7 +58,8 @@ REGRAS = {
     "Votação e presença eletrônica / painel": r"VOTACAO|PRESENCA|PAINEL ELETRONICO|PLENARI",
     "Transmissão de sessões": r"TRANSMISS|STREAMING",
     "Administração tributária (IPTU, ISS, dívida ativa)": r"TRIBUT|IPTU|\bISS\b|DIVIDA ATIVA|ARRECADA",
-    "NFS-e / nota fiscal eletrônica": r"NFS|NOTA FISCAL",
+    # NFS-e do município (emissão pelo contribuinte, ISS). Fora: NFC-e/NF-e de venda de produto (lojas Ceart do Estado).
+    "NFS-e / nota fiscal eletrônica": r"NFS-?E\b|NOTAS? FISCA(L|IS)(?! ELETRONICAS? (DO CONSUMIDOR|\(NFE\)))",
     "Cadastro imobiliário / geoprocessamento": r"GEOPROCESS|CADASTRO (IMOBILIARIO|TERRITORIAL|MULTIFINALITARIO)|\bSIG\b|SIGWEB",
     "Portal do contribuinte / REDESIM / alvarás": r"CONTRIBUINTE|REDESIM|ALVARA",
     "Prontuário eletrônico / gestão de unidades": r"PRONTUARIO|GESTAO HOSPITALAR|UNIDADES? DE SAUDE|CAPS|HOSPITAL",
