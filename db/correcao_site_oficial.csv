@@ -1,0 +1,35 @@
+requisito;de;para
+Cadastro de itens de medicamentos (descricao, unidade de medida da compra, unidade medida estoque, grupo, sub-grupo, categoria de medicamento, sub categoria do medicamento);Site oficial;Almoxarifado / estoque
+Oferecer instalacao via internet;Site oficial;Geral
+Oferecer atualizacao automatica de versao;Site oficial;Geral
+Fornecer uma interacao com o usuario por meio de janelas (padrao windows);Site oficial;Geral
+Enviar a documentacao pertinente ao setor de contratos para a formalizacao dos procedimentos de liquidacao e pagamento, no valor dimensionado pela fiscalizacao e gestao;Site oficial;Gestão e fiscalização de contratos
+Acompanhar os registros realizados pelos fiscais do contrato, de todas as ocorrencias relacionadas a execucao do contrato e as medidas adotadas, informando, se for o caso, a autoridade superior aquelas que ultrapassarem a sua termo de referencia servicos 27 servicos de manutencao e hospedagem do site crp11 (2507277) sei 571100475.000065/2025-04 / pg;Site oficial;Gestão e fiscalização de contratos
+Elaborar relatorio final com informacoes sobre a consecucao dos objetivos que tenham justificado a contratacao e eventuais condutas a serem adotadas para o aprimoramento das atividades da administracao;Site oficial;Gestão e fiscalização de contratos
+Permite publicar qualquer documento seja em jpg ou pdf -12.cadastro com tela de concurso processo seletivo;Site oficial;removido: duplicado com lixo de OCR
+Cadastro de veiculos (placa, ano, renavam, modelo, data de entrada, data de saida, tipo, situacao, secretaria, se e maquina de obra e finalidade);Site oficial;Frota / combustível
+Disponibilizar envio da foto do veiculo;Site oficial;Frota / combustível
+Permitir avaliacao do ouvidor;Site oficial;e-SIC / ouvidoria
+Relatorio com modelo em branco padrao de cadastro;Site oficial;Geral
+Permitir autenticidade, seguranca e agilidade na assinatura e publicacao do diario oficial municipal;Site oficial;Diário oficial eletrônico
+Bloquear o acesso a sites com conteudo indevido ao utilizar a busca em sites como google, bing e yahoo, mesmo que a opcao “safe search” esteja desabilitada no navegador do usuario;Site oficial;Acesso remoto / segurança da informação
+Suportar vpn site-to-site e cliente-to-site;Site oficial;Acesso remoto / segurança da informação
+Possuir mecanismo para identificar sites conhecidos e desconhecidos como phishing, analisando em tempo real a url acessada;Site oficial;Acesso remoto / segurança da informação
+Permitir bloquear o acesso do usuario caso ele tente fazer o envio de suas informacoes em sites classificados como phishing;Site oficial;Acesso remoto / segurança da informação
+Cadastro de diarias de viagens - publlcacoes documentos oficiais;Site oficial;removido: duplicado com lixo
+Cadastro da lei de responsabilidade fiscal cadastro de diarias de viagens paco municipal dep;Site oficial;removido: duplicado com lixo
+Permitir as atualizacoes de licenca de uso automaticamente, buscando as informacoes remotamente;Site oficial;Geral
+Disponibilizar acompanhamento dos processos ambientais;Site oficial;Licenciamento ambiental / obras
+Disponibilizar um gerador de checklist automatico;Site oficial;Licenciamento ambiental / obras
+Disponibilizar transparencia das taxas ambientais;Site oficial;Licenciamento ambiental / obras
+Disponibilizar mapa do licenciamento;Site oficial;Licenciamento ambiental / obras
+Disponibilizar pagina individualizada das publicacoes ambientais;Site oficial;Licenciamento ambiental / obras
+Permitir abertura de processo eletronico via site;Site oficial;Protocolo / processo eletrônico
+Fornecer uma interacao com o usuario por meio de interface web;Site oficial;Geral
+Consulta a registros impeditivos de contratacao;Site oficial;Licitações e compras
+Cadastro de empregadores que tenham submeti do trabalhadores a condicoes analogas a de escravo, mantido pelo ministerio do trabalho e emprego (mte);Site oficial;removido: não é requisito (trecho de cláusula de impedimento)
+Apresentar documentacao falsa;Site oficial;removido: não é requisito (trecho de cláusula de sanção)
+Oferecer atualizacao automatica de versao, com verificacao remota de novas versoes disponiveis e atualizacao automatica ao iniciar o sistema;Site oficial;Geral
+Cadastro de processo selet ivo;Site oficial;removido: duplicado com erro de OCR
+Cadastro das lnexigibilidade;Site oficial;removido: duplicado com erro de OCR
+Geracao automatics] de relat6rios de criticas, alertas e pendencias pa ra facilitar e agilizar o g;Site oficial;removido: duplicado com erro de OCR
