@@ -17,7 +17,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 
-from . import db, modulos, pncp, servicos
+from . import acesso, db, modulos, pncp, servicos
 
 MIGRACOES = [
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS eh_sistema boolean",
@@ -32,31 +32,31 @@ MIGRACOES = [
     "CREATE INDEX IF NOT EXISTS compras_sistema_enc ON compras (encerramento) WHERE eh_sistema",
     # como a licitação estava aberta para entrar, lido à mão nos documentos (ex.: as 585 dispensas de 2026)
     "CREATE TABLE IF NOT EXISTS acesso_conhecido (compra_id text PRIMARY KEY, acesso text)",
-]
+] + acesso.MIGRACOES
 
-# Dispensa com aviso público costuma publicar no PNCP a minuta do contrato e o projeto básico junto com o aviso; a direta,
-# quase nunca. Conferido nas 193 dispensas "Não se aplica" de 2026 lidas no documento: acerta 95% das que marca como aviso
-# (99 de 104), mas só acha 63% dos avisos. Por isso fica "provável", e o resto "não verificado".
-_ARQ_AVISO = "('Minuta do Contrato', 'Projeto Básico', 'Mapa de Riscos')"
-
-# Como deu para entrar em cada licitação (c = compras, com acesso_conhecido k):
-#   lances   = pregão/concorrência ou dispensa com disputa
-#   fechada  = proposta fechada (sem lances)
-#   aviso    = dispensa com aviso público: qualquer um manda proposta, ganha o menor preço
-#   direta   = dispensa sem aviso (só quem o órgão chamou), lida no documento
-#   aviso?   = provável aviso, pelos arquivos do PNCP
-#   direta?  = não verificado (o PNCP não diz; precisa ler o documento)
-ACESSO_SQL = f"""CASE
-    WHEN coalesce(k.acesso, '') <> '' THEN k.acesso
+# Como deu para entrar em cada licitação (c = compras, acesso_provas p, acesso_conhecido k).
+# Regra (Lucas, 16/12/2026): dispensa só conta como disputável com PROVA; sem prova, fica escondida.
+#   lances    = pregão/concorrência ou dispensa com disputa no PNCP
+#   fechada   = proposta fechada (sem lances)
+#   aviso     = o radar viu aberta (prazo de propostas no PNCP), ou o documento convida os interessados com prazo
+#               e chegou ao PNCP antes do prazo (radar/acesso.py)
+#   tarde     = tinha aviso com prazo, mas o PNCP só recebeu depois do prazo (Groaíras: publicado já com o vencedor)
+#   direta    = dispensa sem aviso, lida no documento (13/12)
+#   sem_prova = nenhum documento prova que era aberta (ou ainda não lido)
+# O título do arquivo ("DISPENSA SEM CONCORRENCIA" do SILGOV/UMUPP) não prova nada: vale para aberta e para fechada.
+ACESSO_SQL = """CASE
     WHEN c.modalidade_id <> 8 THEN CASE WHEN c.disputa = 'Fechado' THEN 'fechada' ELSE 'lances' END
     WHEN c.disputa ILIKE '%%com disputa%%' THEN 'lances'
-    WHEN NOT c.historico THEN 'aviso'
-    WHEN EXISTS (SELECT 1 FROM compra_arquivos f WHERE f.compra_id = c.id AND f.tipo IN {_ARQ_AVISO}) THEN 'aviso?'
-    ELSE 'direta?' END"""
+    WHEN NOT c.historico AND c.encerramento IS NOT NULL THEN 'aviso'
+    WHEN p.acesso IS NOT NULL THEN p.acesso
+    WHEN k.acesso = 'direta' THEN 'direta'
+    ELSE 'sem_prova' END"""
+# junte assim na consulta: FROM compras c LEFT JOIN acesso_provas p ON ... LEFT JOIN acesso_conhecido k ON ...
+ACESSO_JOIN = """LEFT JOIN acesso_provas p ON p.compra_id = c.id LEFT JOIN acesso_conhecido k ON k.compra_id = c.id"""
 ACESSO_NOME = {"lances": "Disputa com lances", "fechada": "Proposta fechada", "aviso": "Aviso público (proposta)",
-               "direta": "Direta, sem aviso", "aviso?": "Provável aviso público",
-               "direta?": "Não verificado (pode ser direta)"}
-DISPUTAVEIS = ("lances", "fechada", "aviso", "aviso?")
+               "tarde": "Aviso só chegou ao PNCP depois do prazo", "direta": "Direta, sem aviso",
+               "sem_prova": "Sem prova de que era aberta"}
+DISPUTAVEIS = ("lances", "fechada", "aviso")
 
 # Depois de tanto tempo sem resultado no PNCP, desiste (órgão que não publica homologação)
 DESISTE_DIAS = 150
