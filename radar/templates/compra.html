@@ -18,13 +18,18 @@
   <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
   {% set ac_tipo, ac_nome = acesso(c.disputa) %}
   {% if c.encerramento and c.encerramento > agora %}<span class="badge {{ 'b-ok' if ac_tipo == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome }}</span>
-  {% elif c.disputa %}<span class="badge">{{ c.disputa }}</span>{% endif %}
+  {% else %}<span class="badge {{ 'b-info' if c.disputavel else 'b-bad' }}" title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ c.acesso_nome }}</span>{% endif %}
   {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
   {% if c.descartada %}<span class="badge b-bad">Marcada como "não me interessa"</span>{% endif %}
   <span>Propostas de {{ dt(c.abertura) }} até <b>{{ dt(c.encerramento) }}</b> ({{ falta(c.encerramento, agora) }})</span>
   <span class="muted">· {{ c.plataforma }}{% if c.processo %} · processo {{ c.processo }}{% endif %}</span>
 </div>
 
+{% if not c.disputavel and not (c.encerramento and c.encerramento > agora) %}<div class="panel small" style="border-left:3px solid var(--bad)"><b>Não dava para disputar.</b>
+  {% if c.acesso == 'tarde' %}O aviso pedia propostas até {{ dt(c.acesso_prazo) }}, mas só chegou ao PNCP depois disso (o radar não tinha como ver a tempo).
+  {% elif c.acesso == 'direta' %}Contratação direta, sem aviso para outros fornecedores.
+  {% else %}Nenhum documento publicado prova que havia aviso com prazo para outras empresas mandarem proposta.{% endif %}
+  Por isso ela não aparece nas listas do radar.{% if c.acesso_trecho %} <span class="muted">Trecho: “{{ c.acesso_trecho }}”</span>{% endif %}</div>{% endif %}
 <div class="row">
   {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
   <a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>

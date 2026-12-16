@@ -29,7 +29,7 @@ jobs:
       - name: Groaíras (conferência)
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
-        run: python -u -m radar.acesso --ver '06602429000135-1-000008/2026' --texto
+        run: python -u -m radar.acesso --ver "06602429000135-1-000008/2026"
       - name: Ler todas
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}

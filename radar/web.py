@@ -400,9 +400,8 @@ def _resultado_sql():
               AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%'"""
 
 
-MODOS_ENC = [("disputaveis", "Só as que dava para disputar"), ("", "Todas"), ("lances", "Disputa com lances"),
-             ("aviso", "Aviso público (proposta)"), ("aviso?", "Provável aviso público"), ("fechada", "Proposta fechada"),
-             ("direta", "Direta, sem aviso"), ("direta?", "Não verificado (pode ser direta)")]
+MODOS_ENC = [("disputaveis", "Só as que dava para disputar"), ("", "Todas")] + \
+            [(k, v) for k, v in encerradas.ACESSO_NOME.items()]
 PERIODOS = [("90", "Últimos 90 dias"), ("180", "Últimos 6 meses"), ("365", "Últimos 12 meses"), ("", "Tudo")]
 
 
@@ -426,7 +425,7 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
                   AND r.item = ci.numero AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%')) est_venc,
                (SELECT count(DISTINCT r.cnpj_forn) FROM compra_resultados r WHERE r.compra_id = c.id) n_forn,
                {encerradas.ACESSO_SQL} acesso
-        FROM compras c LEFT JOIN acesso_conhecido k ON k.compra_id = c.id
+        FROM compras c {encerradas.ACESSO_JOIN}
         WHERE c.eh_sistema AND c.duplicata_de IS NULL AND coalesce(c.encerramento, c.publicado) < %(agora)s
           AND coalesce(c.encerramento, c.publicado) >= %(desde)s AND c.modalidade_id = ANY(%(mods)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s
@@ -611,17 +610,22 @@ async def compra_modulos(req: Request, cid: str, u=Depends(usuario), conn=Depend
 
 # ------------------------------------------------------------------ licitação
 def _compra(conn, cid):
-    r = conn.execute("""SELECT id, orgao, unidade, municipio, ibge, modalidade, disputa, encerramento, abertura, link_origem,
-                        plataforma, cnpj, ano, seq, objeto, valor_estimado, srp, numero, situacao, descartada, processo, modalidade_id,
-                        valor_edital, valor_edital_tipo, valor_edital_meses, valor_edital_trecho, valor_edital_fonte,
-                        valor_edital_ok, duplicata_de, subitens_ok
-                        FROM compras WHERE id=%s""", (cid,)).fetchone()
+    r = conn.execute(f"""SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento,
+                        c.abertura, c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.srp, c.numero,
+                        c.situacao, c.descartada, c.processo, c.modalidade_id, c.valor_edital, c.valor_edital_tipo,
+                        c.valor_edital_meses, c.valor_edital_trecho, c.valor_edital_fonte, c.valor_edital_ok, c.duplicata_de,
+                        c.subitens_ok, {encerradas.ACESSO_SQL}, p.prazo, p.trecho_prazo, p.fonte
+                        FROM compras c {encerradas.ACESSO_JOIN} WHERE c.id=%s""", (cid,)).fetchone()
     if not r:
         raise HTTPException(404, "Licitação não encontrada")
-    return dict(zip(["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura",
-                     "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
-                     "descartada", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
-                     "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de", "subitens_ok"], r))
+    c = dict(zip(["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura",
+                  "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
+                  "descartada", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
+                  "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de", "subitens_ok",
+                  "acesso", "acesso_prazo", "acesso_trecho", "acesso_fonte"], r))
+    c["acesso_nome"] = encerradas.ACESSO_NOME.get(c["acesso"], c["acesso"])
+    c["disputavel"] = c["acesso"] in encerradas.DISPUTAVEIS
+    return c
 
 
 def _itens_casados(conn, cid):

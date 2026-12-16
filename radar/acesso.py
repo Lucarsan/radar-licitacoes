@@ -7,12 +7,13 @@ para o PNCP junto com o resultado (Groaíras: publicado no PNCP em 08/12 já com
 
 Prova = o documento convida os interessados ("torna público para o conhecimento dos interessados", "os fornecedores
 interessados deverão apresentar suas propostas") E traz o prazo das propostas (data). Além disso o aviso precisa ter
-chegado ao PNCP antes do prazo acabar: se o órgão só publicou no PNCP depois, ninguém de fora viu a tempo.
+chegado ao PNCP pelo menos 1 dia antes do prazo acabar: se o órgão só publicou no PNCP depois, ninguém de fora viu
+a tempo.
 
 Resultado em acesso_provas.acesso:
   aviso      convite + prazo, publicado no PNCP antes do fim do prazo: dava para disputar
   lances     idem, com fase de lances ("dispensa eletrônica com disputa")
-  tarde      convite + prazo, mas o PNCP só recebeu depois do prazo: não dava (para quem acompanha o PNCP)
+  tarde      convite + prazo, mas o PNCP só recebeu depois do prazo (ou menos de 1 dia antes): não dava
   sem_prova  nenhum documento lido traz convite com prazo (ou não deu para ler): escondida
 
     python -m radar.acesso                 # lê as pendentes (o coletor chama)
@@ -34,15 +35,17 @@ MIGRACOES = [
          prazo timestamp, convite text, trecho_prazo text, fonte text, lido_em timestamptz NOT NULL DEFAULT now())""",
 ]
 
-# folga entre o fim do prazo e a publicação no PNCP (fuso, publicação no mesmo dia)
-FOLGA = timedelta(days=1)
+# o aviso precisa estar no PNCP pelo menos 1 dia antes do fim do prazo, senão não dá tempo de ver e mandar proposta
+# (Groaíras: prazo 08/12 13:00, PNCP 08/12 13:45, já com o vencedor)
+ANTECEDENCIA = timedelta(days=1)
 
 _CONVITE = re.compile(
     r"TORNA(?:-SE)? ?PUBLICO[^.]{0,160}?INTERESSAD"
     r"|(?:FORNECEDORES|EMPRESAS|LICITANTES)? ?INTERESSAD[AO]S (?:EM PARTICIPAR[^.]{0,80}?)?(?:DEVERAO|PODERAO) "
     r"(?:APRESENTAR|ENVIAR|ENCAMINHAR|CADASTRAR|REGISTRAR|INSERIR)[^.]{0,30}?PROPOSTA"
     r"|CONVIDA(?:MOS)? (?:OS |AS )?(?:EMPRESAS|INTERESSADOS|FORNECEDORES)[^.]{0,120}?PROPOSTA")
-_LANCES = re.compile(r"DISPENSA ?ELETRONICA ?COM ?DISPUTA|FASE ?DE ?LANCES|ETAPA ?DE ?LANCES|DISPUTA ?DE ?LANCES")
+# só o nome explícito: o modelo do SILGOV fala em "lances" até na dispensa sem disputa
+_LANCES = re.compile(r"DISPENSA ?ELETRONICA ?COM ?DISPUTA")
 # onde o documento diz o prazo das propostas; a data vem logo depois
 _ANCORA = re.compile(
     r"(?:PERIODO|PRAZO|DATA|LIMITE|RECEBIMENTO|ENVIO|APRESENTACAO|ENTREGA|CADASTRAMENTO|INSERCAO|ACOLHIMENTO|ENCAMINHAMENTO)"
@@ -105,7 +108,7 @@ def decidir(achados, publicado):
                                  trecho_prazo=com_prazo[0]["trecho_prazo"] if com_prazo else None)
     p = max(com_prazo, key=lambda a: a["prazo"])
     prova = dict(convite=convite, prazo=p["prazo"], trecho_prazo=p["trecho_prazo"])
-    if publicado and publicado > p["prazo"] + FOLGA:
+    if not publicado or publicado > p["prazo"] - ANTECEDENCIA:
         return "tarde", prova
     return ("lances" if any(a["lances"] for a in achados) else "aviso"), prova
 
@@ -119,12 +122,9 @@ def _texto(dados, ocr):
     return t
 
 
-def ler(conn, cid, ocr=True, max_arquivos=4, mostrar=False):
-    """Lê os arquivos de uma licitação e grava a prova. Devolve (acesso, prova, fonte).
-    mostrar: imprime o começo do texto de cada documento (para conferir à mão)."""
-    pub = conn.execute("SELECT publicado FROM compras WHERE id=%s", (cid,)).fetchone()[0]
-    arqs = conn.execute("SELECT titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
-    conn.commit()
+def examinar(arqs, ocr=True, max_arquivos=4, mostrar=False):
+    """Baixa e lê os arquivos [(titulo, tipo, url)] até achar convite com prazo. Devolve (achados, fontes).
+    Não usa o banco (roda em paralelo)."""
     achados, fontes = [], []
     for titulo, tipo, url in arqs[:max_arquivos]:
         try:
@@ -143,10 +143,13 @@ def ler(conn, cid, ocr=True, max_arquivos=4, mostrar=False):
             achados.append(a)
             fontes.append(nome)
             if a["convite"] and a["prazo"]:
-                break
-    acesso, prova = decidir(achados, pub)
-    fonte = (" | ".join(fontes) or ("nenhum arquivo legível" if arqs else "nenhum arquivo no PNCP"))[:300]
-    conn = J._viva(conn)
+                return achados, fontes
+    return achados, fontes
+
+
+def gravar(conn, cid, publicado, n_arqs, achados, fontes):
+    acesso, prova = decidir(achados, publicado)
+    fonte = (" | ".join(fontes) or ("nenhum arquivo legível" if n_arqs else "nenhum arquivo no PNCP"))[:300]
     conn.execute("""INSERT INTO acesso_provas (compra_id, acesso, prazo, convite, trecho_prazo, fonte, lido_em)
                     VALUES (%s,%s,%s,%s,%s,%s,now())
                     ON CONFLICT (compra_id) DO UPDATE SET acesso=EXCLUDED.acesso, prazo=EXCLUDED.prazo,
@@ -155,6 +158,23 @@ def ler(conn, cid, ocr=True, max_arquivos=4, mostrar=False):
                   (prova["trecho_prazo"] or "")[:400] or None, fonte))
     conn.commit()
     return acesso, prova, fonte
+
+
+def _dados(conn, ids):
+    pub = dict(conn.execute("SELECT id, publicado FROM compras WHERE id = ANY(%s)", (ids,)).fetchall())
+    arqs = {}
+    for cid, titulo, tipo, url in conn.execute("""SELECT compra_id, titulo, tipo, url FROM compra_arquivos
+                                                  WHERE compra_id = ANY(%s) ORDER BY compra_id, seq""", (ids,)).fetchall():
+        arqs.setdefault(cid, []).append((titulo, tipo, url))
+    conn.commit()
+    return pub, arqs
+
+
+def ler(conn, cid, ocr=True, mostrar=False):
+    """Lê os arquivos de uma licitação e grava a prova. Devolve (acesso, prova, fonte)."""
+    pub, arqs = _dados(conn, [cid])
+    achados, fontes = examinar(arqs.get(cid, []), ocr, mostrar=mostrar)
+    return gravar(J._viva(conn), cid, pub.get(cid), len(arqs.get(cid, [])), achados, fontes)
 
 
 # dispensas sem modo de disputa no PNCP, de sistemas, que o radar não viu abertas
@@ -167,19 +187,27 @@ def pendentes(conn, todas=False):
     return [r[0] for r in conn.execute(f"SELECT c.id FROM compras c WHERE {_ALVO} {extra} ORDER BY c.publicado DESC").fetchall()]
 
 
-def rodar(conn, ids, segundos=None, ocr=True):
+def rodar(conn, ids, segundos=None, ocr=True, paralelo=6):
+    from concurrent.futures import ThreadPoolExecutor, as_completed
     inicio, cont = time.time(), {}
-    for i, cid in enumerate(ids):
-        if segundos and time.time() - inicio > segundos:
-            break
-        try:
-            acesso, prova, fonte = ler(conn, cid, ocr=ocr)
-        except Exception as ex:  # noqa: BLE001
-            print("falhou", cid, ex, flush=True)
-            conn = J._viva(conn)
-            continue
-        cont[acesso] = cont.get(acesso, 0) + 1
-        print(f"{i + 1}/{len(ids)} {cid} {acesso} prazo={prova['prazo']} | {fonte[:80]}", flush=True)
+    pub, arqs = _dados(conn, ids)
+    with ThreadPoolExecutor(paralelo) as ex:
+        fut = {ex.submit(examinar, arqs.get(cid, []), ocr): cid for cid in ids}
+        for i, f in enumerate(as_completed(fut)):
+            cid = fut[f]
+            try:
+                achados, fontes = f.result()
+                conn = J._viva(conn)
+                acesso, prova, fonte = gravar(conn, cid, pub.get(cid), len(arqs.get(cid, [])), achados, fontes)
+            except Exception as e:  # noqa: BLE001
+                print("falhou", cid, e, flush=True)
+                continue
+            cont[acesso] = cont.get(acesso, 0) + 1
+            print(f"{i + 1}/{len(ids)} {cid} {acesso} prazo={prova['prazo']} pub={pub.get(cid)} | {fonte[:70]}", flush=True)
+            if segundos and time.time() - inicio > segundos:
+                for g in fut:
+                    g.cancel()
+                break
     print("resumo:", cont, flush=True)
     return cont
 
