@@ -3,10 +3,6 @@ name: Prova de acesso das dispensas
 # Lê os documentos de todas as dispensas de sistemas sem modo de disputa no PNCP e grava em acesso_provas se havia
 # convite com prazo de propostas (radar/acesso.py). O coletor lê as novas a cada rodada; isto aqui relê todas.
 on:
-  push:
-    paths:
-      - radar/acesso.py
-      - .github/workflows/acesso.yml
   workflow_dispatch: {}
 
 concurrency:
@@ -26,10 +22,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Instalar OCR (avisos escaneados)
         run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por poppler-utils > /dev/null
-      - name: Groaíras (conferência)
-        env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
-        run: python -u -m radar.acesso --ver "06602429000135-1-000008/2026"
+      - name: Testes da regra
+        run: pip install -q pytest && python -m pytest -q tests
       - name: Ler todas
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
