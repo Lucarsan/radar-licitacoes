@@ -105,4 +105,13 @@ def sincronizar(conn):
 if __name__ == "__main__":
     from . import db
     c = db.conectar()
-    print("M2A pedidos de cotação (lidos, novos):", sincronizar(c))
+    try:
+        lidos, novos = sincronizar(c)
+        print("M2A pedidos de cotação (lidos, novos):", (lidos, novos))
+        db.registrar_fonte(c, "M2A pedidos (conta LCC)", True, f"{lidos} pedidos, {novos} novos")
+    except Exception as ex:
+        c.rollback()
+        db.registrar_fonte(c, "M2A pedidos (conta LCC)", False, ex)
+        c.commit()
+        raise
+    c.commit()

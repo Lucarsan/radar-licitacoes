@@ -13,6 +13,8 @@ TZ = ZoneInfo("America/Fortaleza")
 
 # Alterações de esquema feitas depois da primeira instalação (rodam sempre; são idempotentes).
 MIGRACOES = [
+    # situação de cada fonte na rodada: {"PNCP": {"ok": true, "txt": "..."}, ...}
+    "ALTER TABLE coletas ADD COLUMN IF NOT EXISTS fontes jsonb NOT NULL DEFAULT '{}'::jsonb",
     "ALTER TABLE itens_catalogo ADD COLUMN IF NOT EXISTS base_qtd numeric NOT NULL DEFAULT 1",
     "ALTER TABLE itens_catalogo ADD COLUMN IF NOT EXISTS base_un text NOT NULL DEFAULT 'UN'",
     "ALTER TABLE itens_catalogo ADD COLUMN IF NOT EXISTS pack_exato boolean NOT NULL DEFAULT false",
@@ -151,6 +153,12 @@ def cfg(conn):
     for k in ("imposto_pct", "frete_pct", "margem_min_pct", "taxas_pct", "desconto_sem_historico_pct"):
         c[k] = float(c[k])
     return c
+
+
+def registrar_fonte(conn, nome, ok, txt, coleta_id=None):
+    """Grava como uma fonte (PNCP, M2A, Licitaweb...) se saiu na rodada; sem id, vale a rodada mais recente."""
+    conn.execute("""UPDATE coletas SET fontes = fontes || jsonb_build_object(%s::text, jsonb_build_object('ok', %s, 'txt', %s::text))
+                    WHERE id = coalesce(%s, (SELECT max(id) FROM coletas))""", (nome, bool(ok), str(txt)[:300], coleta_id))
 
 
 def set_cfg(conn, chave, valor):

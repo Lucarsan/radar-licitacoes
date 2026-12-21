@@ -1709,13 +1709,98 @@ def _disparar_github(o_que, dias=None):
 INTERVALO_COLETA_MIN = 30
 
 
+ALERTA_SEM_COLETA_MIN = 90
+
+
+def _cobra_coleta():
+    """Entre 7h30 e 23h (Fortaleza): o relógio roda das 6h às 22h, então antes das 7h30 ainda é normal estar sem rodada."""
+    a = db.agora()
+    return 7 * 60 + 30 <= a.hour * 60 + a.minute <= 23 * 60
+
+
+def saude_coleta(conn):
+    """Situação da coleta: última rodada que terminou bem, novas, cada fonte e as que falham seguidas."""
+    rows = conn.execute("""SELECT id, inicio, fim, novas, erro, fontes FROM coletas
+                           WHERE fim IS NOT NULL ORDER BY id DESC LIMIT 6""").fetchall()
+    rodando = conn.execute("""SELECT max(inicio) FROM coletas WHERE fim IS NULL
+                              AND inicio > now() - interval '1 hour'""").fetchone()[0]
+    ok = next((r for r in rows if not r[4]), None)
+    agora = datetime.now(rows[0][2].tzinfo) if rows else None
+    idade = (agora - ok[2]).total_seconds() / 60 if ok else None
+    fontes = {}
+    for nome, f in ((rows[0][5] or {}) if rows else {}).items():
+        seguidas = 0
+        for r in rows:
+            g = (r[5] or {}).get(nome)
+            if g is None or g.get("ok"):
+                break
+            seguidas += 1
+        fontes[nome] = dict(ok=f.get("ok"), txt=f.get("txt"), seguidas=seguidas)
+    no_horario = _cobra_coleta()
+    if rows and rows[0][4]:
+        nivel = "erro"
+    elif idade is None or (no_horario and idade > ALERTA_SEM_COLETA_MIN):
+        nivel = "atraso"
+    elif any(not f["ok"] for f in fontes.values()):
+        nivel = "aviso"
+    else:
+        nivel = "ok"
+    return dict(nivel=nivel, idade=idade, ultima=ok[2].astimezone(db.TZ) if ok else None, novas=ok[3] if ok else None,
+                rodando=rodando, fontes=fontes, erro=(rows[0][4] or "")[-600:] if rows and rows[0][4] else None,
+                rodadas=rows)
+
+
+_SAUDE = {"em": 0, "v": None}
+
+
+def _saude_cache():
+    import time as _t
+    if _t.time() - _SAUDE["em"] > 60:
+        try:
+            with db.pool().connection() as c:
+                _SAUDE["v"] = saude_coleta(c)
+        except Exception as ex:  # noqa: BLE001
+            print("saúde da coleta falhou:", ex, flush=True)
+        _SAUDE["em"] = _t.time()
+    return _SAUDE["v"]
+
+
+tpl.env.globals["saude_coleta"] = _saude_cache
+
+
+def _vigiar_coleta(c, avisados):
+    """Alerta no Telegram (uma vez por problema) se a coleta parar ou uma fonte falhar 3 rodadas seguidas."""
+    from . import telegram
+    s = saude_coleta(c)
+    probs = []
+    if _cobra_coleta() and (s["idade"] is None or s["idade"] > ALERTA_SEM_COLETA_MIN):
+        quando = s["ultima"].strftime("%d/%m %H:%M") if s["ultima"] else "nunca"
+        probs.append(("parada", f"nenhuma rodada terminou bem desde {quando}"))
+    for nome, f in s["fontes"].items():
+        if f["seguidas"] >= 3:
+            probs.append((nome, f"{nome} falhou nas últimas {f['seguidas']} rodadas: {f['txt']}"))
+    for chave, txt in probs:
+        if chave not in avisados and telegram.enviar(c, "<b>Radar: coleta com problema</b>\n" + telegram.e(txt)
+                                                      + "\nDetalhes em Ajustes > Coleta (/coleta)."):
+            avisados.add(chave)
+    for chave in list(avisados):  # resolveu: pode avisar de novo se voltar
+        if chave not in {p[0] for p in probs}:
+            avisados.discard(chave)
+
+
 def _relogio_coleta():
     """Relógio da coleta: o agendamento do GitHub atrasa horas (em 21/12/2026 rodava a cada 3 a 4 h), então este
     servidor, que fica sempre ligado, manda o GitHub rodar o coletor a cada 30 min, das 6h às 22h de Fortaleza.
     Não dispara se uma coleta começou há menos de 30 min (pelo agendamento do GitHub ou pelo botão)."""
     import time as _t
     _t.sleep(120)
+    avisados = set()
     while True:
+        try:
+            with db.pool().connection() as c:
+                _vigiar_coleta(c, avisados)
+        except Exception as ex:  # noqa: BLE001
+            print("vigia da coleta falhou:", ex, flush=True)
         try:
             agora = db.agora()  # horário de Fortaleza
             if 6 <= agora.hour <= 22:
@@ -1730,6 +1815,14 @@ def _relogio_coleta():
         except Exception as ex:  # noqa: BLE001
             print("relógio da coleta falhou:", ex, flush=True)
         _t.sleep(60)
+
+
+@app.get("/coleta", response_class=HTMLResponse)
+def coleta(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    """Se o radar está coletando direito: última rodada, fontes e as rodadas recentes."""
+    s = saude_coleta(conn)
+    rodadas = conn.execute("""SELECT inicio, fim, novas, erro, fontes FROM coletas ORDER BY id DESC LIMIT 20""").fetchall()
+    return render(req, "coleta.html", s=s, rodadas=rodadas, tz=db.TZ)
 
 
 def _disparar(o_que="licitacoes", dias=None):
