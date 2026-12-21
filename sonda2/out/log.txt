@@ -1,1 +1,1 @@
-m2a_ufs 500 https://compras.m2atecnologia.com.br/processos/unidades_federativas/2/ 2514
+m2a_ufs_q 404 https://compras.m2atecnologia.com.br/processos/unidades_federativas/?regiao=2 2514
