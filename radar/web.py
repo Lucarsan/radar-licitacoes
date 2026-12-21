@@ -453,7 +453,7 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
                (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id = c.id) n_itens,
                (SELECT sum(coalesce(nullif(ci.valor_total, 0), ci.quantidade * ci.valor_unit_est)) FROM compra_itens ci
                 WHERE ci.compra_id = c.id AND EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id
-                  AND r.item = ci.numero AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%')) est_venc,
+                  AND (r.item = ci.numero OR r.item = 0) AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%')) est_venc,
                (SELECT count(DISTINCT r.cnpj_forn) FROM compra_resultados r WHERE r.compra_id = c.id) n_forn,
                {encerradas.ACESSO_SQL} acesso
         FROM compras c {encerradas.ACESSO_JOIN}
@@ -519,7 +519,22 @@ def _resultado_compra(conn, cid):
         FROM compra_itens ci LEFT JOIN compra_resultados r ON r.compra_id = ci.compra_id AND r.item = ci.numero
         WHERE ci.compra_id = %s ORDER BY ci.numero, coalesce(r.ordem, 1), r.seq""", (cid,)).fetchall()
     if not any(r[6] for r in rows):
-        return None
+        # sem resultado por item: o vencedor pode ter vindo do contrato assinado (item 0 = contrato inteiro)
+        cts = conn.execute("""SELECT fornecedor, cnpj_forn, valor_total, data FROM compra_resultados
+                              WHERE compra_id = %s AND item = 0 ORDER BY seq""", (cid,)).fetchall()
+        if not cts:
+            return None
+        est = sum(float(r[3] or ((r[2] or 0) * (r[4] or 0)) or 0) for r in rows)
+        forn = [dict(nome=f, cnpj=cn, porte=None, unit=None, total=v, ordem=None, cancelado=False, data=d)
+                for f, cn, v, d in cts]
+        tot = sum(float(f["total"] or 0) for f in forn)
+        it = dict(numero="", descricao=f"Contrato assinado (todos os {len(rows)} itens), publicado no PNCP",
+                  qtd=None, estimado=est, situacao=None, forn=forn, venc=forn[0],
+                  desconto=(1 - tot / est) if est and tot else None)
+        if len(forn) > 1:  # mais de um contrato (ex.: um por lote): soma no primeiro, os outros aparecem ao lado
+            it["venc"] = dict(forn[0], total=tot)
+        return dict(itens=[it], total_est=est, total_venc=tot, desconto=it["desconto"],
+                    empresas=sorted({f["nome"] for f in forn}))
     itens = {}
     for r in rows:
         i = itens.setdefault(r[0], dict(numero=r[0], descricao=r[1], qtd=r[2], estimado=r[3] or ((r[2] or 0) * (r[4] or 0)),
