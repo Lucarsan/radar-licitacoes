@@ -22,7 +22,10 @@ _SOFTWARE = (r"SOFTWARE|\bSAAS\b|\bERP\b|\bAPLICATIVOS?\b|ANTIVIRUS|SUBSCRIC"
 # Objetos que citam software mas são outra coisa: cartão de abastecimento, aparelho de raio-X, outsourcing de impressão,
 # câmeras e compra de equipamento que vem com o programa junto
 _NAO_SOFTWARE = (r"COMBUSTIV|ABASTECIMENTO|\bFROTA|RAIOS?[ -]X|RADIOLOG|TOMOGRAF|OUTSOURCING DE IMPRESS|IMPRESSAO,? COPIA"
-                 r"|VIDEOMONITORAMENTO|\bCFTV\b|^AQUISICAO DE EQUIPAMENTOS")
+                 r"|VIDEOMONITORAMENTO|\bCFTV\b|^AQUISICAO DE EQUIPAMENTOS"
+                 # livros e marketing/redes sociais: citam "software", "plataforma digital" ou "site", mas não são sistema
+                 r"|ACERVO BIBLIOGRAFICO|LIVROS DIDATICOS|FORNECIMENTO DE E-?BOOKS|MARKETING|SOCIAL MEDIA"
+                 r"|(GERENCIAMENTO|GESTAO)( OPERACIONAL)? D[AEO]S? (REDES|MIDIAS) SOCIAIS")
 
 GRUPOS = [
     ("Climatização e refrigeração", [
