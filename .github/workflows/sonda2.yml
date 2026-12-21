@@ -14,6 +14,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - run: pip install -q requests certifi
       - run: rm -rf sonda2/out && bash sonda2/sonda.sh; if [ -f sonda2/extra.py ]; then python3 sonda2/extra.py || true; fi
       - name: Guardar resultado no ramo
         run: |

@@ -69,7 +69,7 @@
         {% elif o.valor_edital_tipo == 'diferente' %}<div class="tiny" style="color:var(--warn)" title="O edital/TR fala em outro valor total. Confira na página da licitação.">edital: {{ brl(o.valor_edital, 0) }}?</div>{% endif %}</td>
       <td class="nowrap acoes-linha">
         <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
-        <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
+        {% if o.cnpj %}<a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>{% elif o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener" title="Ainda não chegou ao PNCP: aviso lido direto na M2A">M2A</a>{% endif %}
         {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button class="estrela" title="Acompanhar: vai para o menu Acompanhando, com fases, tarefas e prazos" aria-label="Acompanhar {{ o.municipio }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg>Acompanhar</button></form>{% endif %}
       </td>
     </tr>

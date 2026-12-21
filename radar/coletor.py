@@ -1,6 +1,6 @@
 """Robô do radar: roda a cada 30 minutos (GitHub Actions).
 
-1. Busca no PNCP as licitações do Ceará com proposta em aberto.
+1. Busca no PNCP as licitações do Ceará com proposta em aberto, e na M2A as que ainda não chegaram ao PNCP.
 2. Baixa os itens das novas (e das que foram alteradas).
 3. Cruza com o catálogo e calcula margens.
 4. Lista os arquivos (edital, termo de referência) das que deram match.
@@ -12,7 +12,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, duplicadas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
+from . import db, duplicadas, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -334,6 +334,13 @@ def rodar():
             print("lista do PNCP falhou; seguindo com as licitações já salvas:", ex)
             lista = []
         novas, alteradas = gravar_compras(conn, lista)
+        try:  # M2A: as dispensas aparecem lá semanas antes de chegar ao PNCP
+            m_novas, m_atual, m_junt = m2a.sincronizar(conn)
+            novas += m_novas
+            print(f"M2A: {len(m_novas)} novas, {len(m_atual)} atualizadas, {m_junt} já chegaram ao PNCP")
+        except Exception as ex:
+            conn.rollback()
+            print("M2A falhou:", ex)
         n_itens = baixar_itens(conn)
         try:
             print("duplicadas escondidas:", duplicadas.marcar(conn))

@@ -793,7 +793,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     part = _participacao(conn, cid)
     sel = {p["numero"]: p for p in part}
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (cid,)).fetchall()
-    if not arqs:  # o robô ainda não listou os arquivos: busca no PNCP sem segurar a página (o PNCP às vezes leva minutos)
+    if not arqs and c["cnpj"]:  # o robô ainda não listou os arquivos: busca no PNCP sem segurar a página (o PNCP às vezes leva minutos)
         _buscar_arquivos_fundo(cid, c["cnpj"], c["ano"], c["seq"])
     if arqs and (not c["valor_edital_ok"] or (not c["subitens_ok"] and len(itens) <= 5)):
         _ler_valor_fundo(cid)

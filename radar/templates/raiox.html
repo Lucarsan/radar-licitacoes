@@ -14,7 +14,7 @@
   <div class="row">
     <a class="btn" href="/compra/{{ c.id }}">Página da licitação</a>
     {% if c.link %}<a class="btn" href="{{ c.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
-    <a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">PNCP</a>
+    {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">PNCP</a>{% endif %}
   </div>
 </div>
 

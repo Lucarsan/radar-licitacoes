@@ -52,7 +52,7 @@
       <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span></td>
       <td class="nowrap acoes-linha">
         <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
-        <a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>
+        {% if o.cnpj %}<a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>{% endif %}
       </td>
     </tr>
   {% endfor %}
