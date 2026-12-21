@@ -1,5 +1,7 @@
 {% extends "base.html" %}
 {% set menu_encerrada = c.encerramento and c.encerramento < agora %}
+{# encerrada sem a gente ter mandado proposta: a página vira só estudo (resultado, arquivos, órgão) #}
+{% set estudo = menu_encerrada and not (ac and ac[0] != "interesse") and not part %}
 {% from "_itens.html" import tabela %}
 {% import "_grupos.html" as gr %}
 {% block title %}{{ c.municipio }} · {{ c.orgao }}{% endblock %}
@@ -22,7 +24,8 @@
   {% else %}<span class="badge {{ 'b-info' if c.disputavel else 'b-bad' }}" title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ c.acesso_nome }}</span>{% endif %}
   {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
   {% if c.descartada %}<span class="badge b-bad">Marcada como "não me interessa"</span>{% endif %}
-  <span>Propostas de {{ dt(c.abertura) }} até <b>{{ dt(c.encerramento) }}</b> ({{ falta(c.encerramento, agora) }})</span>
+  {% if estudo %}<span>Encerrada em <b>{{ dt(c.encerramento) }}</b></span>
+  {% else %}<span>Propostas de {{ dt(c.abertura) }} até <b>{{ dt(c.encerramento) }}</b> ({{ falta(c.encerramento, agora) }})</span>{% endif %}
   <span class="muted">· {{ c.plataforma }}{% if c.processo %} · processo {{ c.processo }}{% endif %}</span>
 </div>
 
@@ -34,7 +37,7 @@
 <div class="row">
   {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
   {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
-  {% if not ac %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
+  {% if not ac and not estudo %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
   {% if observada %}<a class="btn" href="/raiox/{{ c.id }}">Ver raio-X</a>{% endif %}
   <form class="inline" method="post" action="/compra/{{ c.id }}/observar"><button title="Acompanhar até o resultado: quem ganhou, quem participou, por que perderam">{{ 'Tirar do raio-X' if observada else 'Raio-X' }}</button></form>
   <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">{{ 'Voltar a mostrar no radar' if c.descartada else 'Não me interessa' }}</button></form>
@@ -124,8 +127,8 @@
   {% if a.trecho %}<div class="tiny muted">Trecho do edital: “{{ a.trecho|lower }}”</div>{% endif %}
   {% if a.composicao %}
     {{ gr.resumo(a, mm, todos=true, limite=99) }}
-    <h3 style="margin-top:4px">1. Escolha os grupos</h3>
-    {% for g in a.grupos %}{{ gr.detalhe(g, c, mm, sel, aberto=(g.tem_match and a.grupos|length <= 6)) }}{% endfor %}
+    {% if not estudo %}<h3 style="margin-top:4px">1. Escolha os grupos</h3>
+    {% for g in a.grupos %}{{ gr.detalhe(g, c, mm, sel, aberto=(g.tem_match and a.grupos|length <= 6)) }}{% endfor %}{% endif %}
   {% endif %}
   {% if anexo_msg == 'ok' %}<div class="small" style="margin:6px 0"><b>Arquivo lido:</b> os lotes acima vieram dele.</div>
   {% elif anexo_msg == 'ocr' %}<div class="small" style="margin:6px 0"><b>Arquivo guardado.</b> Não deu para tirar os lotes dele aqui (deve ser escaneado); o robô lê por OCR na próxima rodada, em até 30 min.</div>
@@ -184,7 +187,7 @@
 <section class="panel small muted" id="subitens">O PNCP tem {{ 'um item só' if itens|length == 1 else 'poucos itens' }}; procurando no edital/TR a lista de produtos e quantidades… a página se atualiza sozinha.</section>
 {% endif %}
 
-{% if not a.composicao or a.soltos %}
+{% if (not a.composicao or a.soltos) and not estudo %}
 <form class="panel" method="post" action="/compra/{{ c.id }}/participar" id="escolher">
   <div class="spread"><h2>{{ '2. Itens fora de grupo' if a.composicao else '1. Escolha os itens para participar' }}</h2>
     {% if cats_serv %}<span class="tiny muted">Serviço · {{ cats_serv|join(', ') }}</span>
@@ -274,7 +277,7 @@
 </section>
 {% endif %}
 
-{% if ac %}
+{% if ac and not estudo %}
 <div class="grid2">
   <section class="panel" id="checklist">
     <h3>O que falta</h3>
@@ -324,6 +327,14 @@
     </form>
   </section>
 </div>
+{% elif estudo %}
+<section class="panel">
+  <h3>Registrar algo sobre este órgão</h3>
+  <form method="post" action="/compra/{{ c.id }}/nota">
+    <textarea name="texto" placeholder="Ex.: quem ganhou costuma vencer aqui; o órgão pediu atestado de sistema igual" required></textarea>
+    <button>Guardar no conhecimento</button>
+  </form>
+</section>
 {% endif %}
 <script>
 function copiar(b){const t=b.dataset.t;const ok=()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar mensagem',1500)};
