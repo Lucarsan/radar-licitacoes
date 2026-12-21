@@ -15,6 +15,7 @@ import argparse
 import json
 import re
 import time
+import urllib.error
 
 from . import db, encerradas, valor_edital
 from . import julgamento as J
@@ -25,8 +26,11 @@ MIGRACOES = [
          compra_id text PRIMARY KEY REFERENCES compras(id) ON DELETE CASCADE, lida boolean NOT NULL,
          exige jsonb NOT NULL DEFAULT '{}'::jsonb, fonte text, versao int NOT NULL DEFAULT 1,
          lido_em timestamptz NOT NULL DEFAULT now())""",
+    # a versão 1 gravava como lida mesmo quando o PNCP recusava o arquivo: só vale a que já achou atestado e balanço
+    "DELETE FROM habilitacao_lida WHERE versao = 1 AND (exige->'atestado' IS NULL OR exige->'balanco' IS NULL)",
+    "UPDATE habilitacao_lida SET versao = 2 WHERE versao = 1",
 ]
-VERSAO = 1   # suba quando a regra mudar: o robô relê as antigas
+VERSAO = 2   # suba quando a regra mudar: o robô relê as antigas
 
 # "exceto para atestados de capacidade técnica" (matriz/filial), o ateste da nota fiscal e o atestado de vistoria
 # não são exigência de atestado
@@ -183,16 +187,33 @@ def _arquivos(conn, cid):
     return sorted(arqs, key=lambda a: J._ordem_arquivo(a[0] or "", a[1]))
 
 
+class Incompleta(Exception):
+    """O site não entregou algum arquivo: a leitura não vale e fica para a próxima rodada."""
+
+
+def _baixar(url, esperas=(5, 20, 60)):
+    """Baixa com novas tentativas (o PNCP recusa quando recebe muitos pedidos). None = o arquivo não existe mais."""
+    for espera in (*esperas, None):
+        try:
+            return J.baixar(url)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return None
+            erro = e
+        except Exception as e:  # noqa: BLE001
+            erro = e
+        if espera is not None:
+            time.sleep(espera)
+    raise Incompleta(f"{type(erro).__name__}: {erro}")
+
+
 def examinar(arqs, prazo_s=240):
     """Lê os arquivos e junta as exigências. Não usa o banco (roda em paralelo). Devolve (lida, exige, fonte)."""
     inicio, lida, exige, fontes = time.time(), False, {}, []
     for titulo, tipo, url in arqs[:MAX_ARQUIVOS]:
         if time.time() - inicio > prazo_s:
             break
-        try:
-            dados = J.baixar(url)
-        except Exception:  # noqa: BLE001
-            continue
+        dados = _baixar(url)
         if not dados or len(dados) > J.MAX_PDF:
             continue
         for nome, pdf in J._pdfs(dados, titulo or tipo or "arquivo"):
@@ -208,7 +229,7 @@ def examinar(arqs, prazo_s=240):
                 exige.setdefault(k, v)
         if "atestado" in exige and "balanco" in exige:   # já achou o que mais barra; o resto não muda o resultado
             break
-    return lida, exige, " | ".join(fontes)[:300] or "nenhum arquivo legível"
+    return lida, exige, " | ".join(fontes)[:300] or "sem arquivo legível"
 
 
 def pendentes(conn, todas=False):
@@ -233,13 +254,16 @@ def gravar(conn, cid, lida, exige, fonte):
     conn.commit()
 
 
-def rodar(conn, ids, segundos=None, paralelo=6):
+MAX_RECUSAS = 10   # seguidas: o site está recusando, melhor parar e tentar na próxima rodada
+
+
+def rodar(conn, ids, segundos=None, paralelo=3):
     from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
-    inicio, fila, cont = time.time(), list(ids), {}
+    inicio, fila, cont, recusas = time.time(), list(ids), {}, 0
     with ThreadPoolExecutor(paralelo) as ex:
         rodando = {}
         while fila or rodando:
-            while fila and len(rodando) < paralelo and not (segundos and time.time() - inicio > segundos):
+            while fila and len(rodando) < paralelo and recusas < MAX_RECUSAS and not (segundos and time.time() - inicio > segundos):
                 cid = fila.pop(0)
                 conn = J._viva(conn)
                 rodando[ex.submit(examinar, _arquivos(conn, cid))] = cid
@@ -252,6 +276,12 @@ def rodar(conn, ids, segundos=None, paralelo=6):
                     lida, exige, fonte = f.result()
                     conn = J._viva(conn)
                     gravar(conn, cid, lida, exige, fonte)
+                    recusas = 0
+                except Incompleta as e:
+                    recusas += 1
+                    cont["incompleta"] = cont.get("incompleta", 0) + 1
+                    print(cid, "INCOMPLETA", e, flush=True)
+                    continue
                 except Exception as e:  # noqa: BLE001
                     print("falhou", cid, e, flush=True)
                     continue

@@ -1,4 +1,8 @@
 """O que o edital pede para habilitar e se a LCC entrava (radar/habilitacao.py). Trechos reais de avisos do PNCP."""
+import urllib.error
+
+import pytest
+
 from radar import habilitacao as H
 
 NADA = dict(atestado=False, atestado_publico=False, balanco=False, conselho=False, crc_ce=False)
@@ -69,3 +73,19 @@ def test_texto_sem_habilitacao_nao_vira_entrava():
 def test_ainda_nao_lida_e_diferente_de_ilegivel():
     assert H.situacao(None, {}, 1000, {})["grupo"] == "lendo"
     assert H.situacao(False, {}, 1000, {})["grupo"] == "sem_leitura"
+
+
+def test_arquivo_recusado_nao_vira_leitura(monkeypatch):
+    def recusa(url):
+        raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+    monkeypatch.setattr(H.J, "baixar", recusa)
+    monkeypatch.setattr(H.time, "sleep", lambda s: None)
+    with pytest.raises(H.Incompleta):
+        H.examinar([("Edital", "Edital", "http://x")])
+
+
+def test_arquivo_que_nao_existe_e_pulado(monkeypatch):
+    def sumiu(url):
+        raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+    monkeypatch.setattr(H.J, "baixar", sumiu)
+    assert H.examinar([("Edital", "Edital", "http://x")]) == (False, {}, "sem arquivo legível")
