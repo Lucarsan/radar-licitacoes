@@ -2,18 +2,18 @@ HTTP/2 200
 content-type: text/html
 content-length: 5967
 accept-ranges: bytes
-date: Mon, 21 Dec 2026 17:39:32 GMT
 server: AmazonS3
 last-modified: Mon, 21 Dec 2026 17:26:16 GMT
-etag: "96dd58adfb6c3d6391aa80986851cc84"
-cache-control: no-cache
 x-amz-server-side-encryption: AES256
 content-security-policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-hashes' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' https://*.silgov.io https://maps.googleapis.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.com/firebasejs/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' blob: https://*.silgov.io wss://*.silgov.io https://*.silgov.com.br https://pncp.gov.br https://treina.pncp.gov.br https://viacep.com.br https://*.amazonaws.com https://*.googleapis.com https://maps.gstatic.com https://www.gstatic.com/firebasejs/ https://www.google.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' blob: https://*.silgov.io https://www.google.com; worker-src 'self' blob:; media-src 'self' blob: data:; manifest-src 'self'; object-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; report-uri https://csp-app-prd.silgov.io/csp-report; report-to csp
 reporting-endpoints: csp="https://csp-app-prd.silgov.io/csp-report"
-x-cache: Miss from cloudfront
-via: 1.1 a67f6f4f796b41186ad30732ca90389a.cloudfront.net (CloudFront)
+date: Mon, 21 Dec 2026 17:41:38 GMT
+cache-control: no-cache
+etag: "96dd58adfb6c3d6391aa80986851cc84"
+x-cache: RefreshHit from cloudfront
+via: 1.1 88a0a0f3af3bfc2508bf8171f262daea.cloudfront.net (CloudFront)
 x-amz-cf-pop: DFW59-P7
-x-amz-cf-id: 0O0Mp_2VwL8OAQn5Xw_ezmN1Dc22JbBEGA5aZ1dySOibLB2mbVg_dA==
+x-amz-cf-id: HtDRfYJ9ME7czFp-OszYAoNJzuKe1PMppRVUMVyCDPKKkp3tBLyDqg==
 x-xss-protection: 1; mode=block
 x-frame-options: SAMEORIGIN
 referrer-policy: strict-origin-when-cross-origin
