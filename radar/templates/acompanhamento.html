@@ -47,7 +47,7 @@
       <div class="row">
         <a class="btn pri" href="/compra/{{ sel.id }}">Abrir licitação</a>
         {% if sel.link %}<a class="btn" href="{{ sel.link }}" target="_blank" rel="noopener">Plataforma</a>{% endif %}
-        <a class="btn" href="{{ link_pncp(sel.cnpj, sel.ano, sel.seq) }}" target="_blank" rel="noopener">PNCP</a>
+        {% if sel.cnpj %}<a class="btn" href="{{ link_pncp(sel.cnpj, sel.ano, sel.seq) }}" target="_blank" rel="noopener">PNCP</a>{% endif %}
       </div>
     </header>
     <p class="small ad-obj">{{ (sel.objeto or '')[:300] }}{% if (sel.objeto or '')|length > 300 %}…{% endif %}</p>

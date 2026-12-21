@@ -13,7 +13,7 @@ Mesma licitação = mesmo CNPJ do órgão, mesmo valor estimado (sigiloso: mesmo
 """
 import re
 
-from . import db
+from . import db, m2a
 
 
 def _proc(p):
@@ -50,6 +50,17 @@ def _chaves(r):
         out.append(base + ("n", r[14], num))
     if _link(link):
         out.append(base + ("l", _link(link)))
+    # a mesma licitação lida na M2A e depois no PNCP: o PNCP guarda o link da M2A (mesmo uuid do processo),
+    # ou a página da M2A já aponta para o PNCP (gravado em `processo` como "PNCP cnpj/ano/seq")
+    u = m2a.uuid_do_link(link)
+    if u:
+        out.append(("m2a", u))
+    if cid.startswith(m2a.PREFIXO):
+        mp = re.match(r"PNCP (\d{14})/(\d{4})/(\d+)$", proc or "")
+        if mp:
+            out.append(("pncp", mp.group(1), int(mp.group(2)), int(mp.group(3))))
+    elif cnpj and r[15]:
+        out.append(("pncp", cnpj, int(r[13] or 0), int(r[15])))
     return out
 
 
@@ -61,7 +72,7 @@ def marcar(conn):
                EXISTS (SELECT 1 FROM participacao p WHERE p.compra_id=c.id) part,
                c.link_origem ILIKE '%%cnetmobile%%' OR c.plataforma = 'Compras.gov.br' gov,
                (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id=c.id) n_itens,
-               c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido, c.numero, c.ano, c.modalidade_id
+               c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido, c.numero, c.ano, c.modalidade_id, c.seq
         FROM compras c WHERE c.encerramento > %s AND c.encerramento IS NOT NULL""", (db.agora(),)).fetchall()
     # união das licitações que compartilham alguma chave
     pai = {r[0]: r[0] for r in rows}
@@ -89,7 +100,9 @@ def marcar(conn):
             continue
         # principal: a que você já acompanha ou cotou; depois a do Compras.gov.br (onde roda a disputa),
         # a com mais itens, a com valor do edital lido e a publicada por último (costuma ser a corrigida)
-        g.sort(key=lambda r: (r[6], r[7], bool(r[8]), r[9] or 0, r[11], r[10] or db.agora()), reverse=True)
+        # a lida na M2A perde sempre para a do PNCP (lá estão os resultados); o acompanhamento passa para a do PNCP
+        g.sort(key=lambda r: (not r[0].startswith(m2a.PREFIXO), r[6], r[7], bool(r[8]), r[9] or 0, r[11],
+                              r[10] or db.agora()), reverse=True)
         marcas[g[0][0]] = None
         for r in g[1:]:
             marcas[r[0]] = g[0][0]
@@ -98,6 +111,15 @@ def marcar(conn):
         cur.executemany("INSERT INTO _dup VALUES (%s,%s)", list(marcas.items()))
     conn.execute("""UPDATE compras c SET duplicata_de = d.de FROM _dup d
                     WHERE c.id = d.id AND c.duplicata_de IS DISTINCT FROM d.de""")
+    # acompanhamento e prazos marcados na cópia da M2A passam para a do PNCP
+    conn.execute("""UPDATE acompanhamento a SET compra_id = d.de FROM _dup d
+                    WHERE a.compra_id = d.id AND d.de IS NOT NULL AND d.id LIKE %s
+                      AND NOT EXISTS (SELECT 1 FROM acompanhamento x WHERE x.compra_id = d.de)""", (m2a.PREFIXO + "%",))
+    conn.execute("""UPDATE prazos p SET compra_id = d.de FROM _dup d
+                    WHERE p.compra_id = d.id AND d.de IS NOT NULL AND d.id LIKE %s""", (m2a.PREFIXO + "%",))
+    conn.execute("""UPDATE compras p SET notificado_sistema = true FROM compras d
+                    WHERE d.duplicata_de = p.id AND d.id LIKE %s AND d.notificado_sistema AND NOT p.notificado_sistema""",
+                 (m2a.PREFIXO + "%",))
     # alerta já mandado por uma cópia vale para a principal (não avisa duas vezes no Telegram)
     conn.execute("""UPDATE compras p SET notificado = true FROM compras d
                     WHERE d.duplicata_de = p.id AND d.notificado AND NOT p.notificado""")
