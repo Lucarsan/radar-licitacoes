@@ -14,7 +14,7 @@ import re
 
 import requests
 
-BASE = "http://precodereferencia.m2atecnologia.com.br"
+BASE = "https://precodereferencia.m2atecnologia.com.br"
 USUARIO = "70752717000175"  # CNPJ da LCC Tecnologia, só números
 UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 TIMEOUT = (15, 60)
@@ -34,7 +34,19 @@ def _csrf(h):
     return m.group(1) if m else ""
 
 
-def entrar(senha):
+def entrar(senha, tentativas=4):
+    """Login com novas tentativas: o DNS da M2A às vezes não resolve por alguns segundos nos servidores do GitHub."""
+    import time
+    for k in range(tentativas):
+        try:
+            return _entrar(senha)
+        except requests.exceptions.ConnectionError:
+            if k == tentativas - 1:
+                raise
+            time.sleep(15 * (k + 1))
+
+
+def _entrar(senha):
     s = requests.Session()
     s.headers["User-Agent"] = UA
     r = s.get(BASE + "/autenticacao/login/", timeout=TIMEOUT)
@@ -111,7 +123,15 @@ if __name__ == "__main__":
         db.registrar_fonte(c, "M2A pedidos (conta LCC)", True, f"{lidos} pedidos, {novos} novos")
     except Exception as ex:
         c.rollback()
-        db.registrar_fonte(c, "M2A pedidos (conta LCC)", False, ex)
+        nome = "M2A pedidos (conta LCC)"
+        # site fora do ar por instantes: só conta como falha se a rodada anterior também falhou
+        passageira = isinstance(ex, requests.exceptions.ConnectionError)
+        ant = c.execute("""SELECT fontes -> %s FROM coletas WHERE fim IS NOT NULL AND fontes ? %s
+                           ORDER BY id DESC LIMIT 1""", (nome, nome)).fetchone()
+        if passageira and (not ant or not ant[0] or ant[0].get("ok")):
+            db.registrar_fonte(c, nome, True, "a M2A não respondeu nesta rodada; tenta de novo na próxima")
+        else:
+            db.registrar_fonte(c, nome, False, ex)
         c.commit()
         raise
     c.commit()
