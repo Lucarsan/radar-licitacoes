@@ -330,17 +330,23 @@ def rodar():
             mods = list(cfg.get("modalidades") or [8, 6, 7])
             mods += [m for m in servicos.MODALIDADES_EXTRAS if m not in mods]
             lista = pncp.abertas("CE", mods)
+            db.registrar_fonte(conn, "PNCP", True, f"{len(lista)} abertas no CE", cid)
         except RuntimeError as ex:  # PNCP fora do ar ou limitando: segue com o que já está no banco
             print("lista do PNCP falhou; seguindo com as licitações já salvas:", ex)
             lista = []
+            db.registrar_fonte(conn, "PNCP", False, ex, cid)
+        conn.commit()
         novas, alteradas = gravar_compras(conn, lista)
         try:  # M2A: as dispensas aparecem lá semanas antes de chegar ao PNCP
             m_novas, m_atual, m_junt = m2a.sincronizar(conn)
             novas += m_novas
             print(f"M2A: {len(m_novas)} novas, {len(m_atual)} atualizadas, {m_junt} já chegaram ao PNCP")
+            db.registrar_fonte(conn, "M2A pública", True, f"{len(m_novas)} novas, {len(m_atual)} atualizadas", cid)
         except Exception as ex:
             conn.rollback()
             print("M2A falhou:", ex)
+            db.registrar_fonte(conn, "M2A pública", False, ex, cid)
+        conn.commit()
         n_itens = baixar_itens(conn)
         try:
             print("duplicadas escondidas:", duplicadas.marcar(conn))
@@ -359,15 +365,18 @@ def rodar():
         conn.commit()
         baixar_arquivos(conn)
         try:
-            print("portal CE (anexos das cotações do Estado): %s baixadas, %s falharam" % portal_ce.sincronizar(conn))
+            anx = portal_ce.sincronizar(conn)
+            print("portal CE (anexos das cotações do Estado): %s baixadas, %s falharam" % anx)
+            res = portal_ce.resultados(conn)
+            print("portal CE (vencedor das cotações do Estado): %s com vencedor, %s falharam" % res)
+            falhou = anx[1] + res[1]
+            db.registrar_fonte(conn, "Licitaweb (Estado)", not falhou or (anx[0] + res[0]) > 0,
+                               f"{anx[0]} anexos, {res[0]} vencedores" + (f", {falhou} falharam" if falhou else ""), cid)
         except Exception as ex:
             conn.rollback()
             print("portal CE falhou:", ex)
-        try:
-            print("portal CE (vencedor das cotações do Estado): %s com vencedor, %s falharam" % portal_ce.resultados(conn))
-        except Exception as ex:
-            conn.rollback()
-            print("portal CE (vencedor) falhou:", ex)
+            db.registrar_fonte(conn, "Licitaweb (Estado)", False, ex, cid)
+        conn.commit()
         n_julg = julgamento.classificar_pendentes(conn)
         try:  # valor total escrito no edital/TR (serviço contínuo: o PNCP às vezes tem só o valor mensal)
             conn = julgamento._viva(conn)

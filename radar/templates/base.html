@@ -28,6 +28,10 @@
       <a href="/conhecimento" class="{{ 'on' if p.startswith('/conhecimento') }}">Conhecimento</a>
       <a href="/config" class="{{ 'on' if p.startswith('/config') }}">Ajustes</a>
     </div>
+    {% set sc = saude_coleta() %}
+    {% if sc %}<a href="/coleta" class="saude-coleta {{ sc.nivel }}{{ ' on' if p.startswith('/coleta') }}" title="Situação da coleta">
+      <span class="ponto"></span>{% if sc.nivel == "ok" %}Coleta há {{ sc.idade|round|int }} min
+      {%- elif sc.nivel == "aviso" %}Coleta ok, fonte falhou{% elif sc.nivel == "atraso" %}Coleta atrasada{% else %}Coleta com erro{% endif %}</a>{% endif %}
     {% if self.status().strip() %}<div class="lado-status">{% block status %}{% endblock %}</div>{% endif %}
   </nav>
 

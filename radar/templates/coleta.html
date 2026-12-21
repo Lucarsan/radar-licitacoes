@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Coleta{% endblock %}
+{% block body %}
+{% set cores = {"ok": "#15803d", "aviso": "#b45309", "atraso": "#b91c1c", "erro": "#b91c1c"} %}
+<section class="panel">
+  <h2 style="color:{{ cores[s.nivel] }}">
+    {% if s.nivel == "ok" %}Coletando normalmente
+    {% elif s.nivel == "aviso" %}Coletando, mas uma fonte falhou
+    {% elif s.nivel == "atraso" %}Coleta atrasada
+    {% else %}A última rodada deu erro{% endif %}
+  </h2>
+  <p>Última rodada completa: <b>{{ s.ultima.strftime("%d/%m %H:%M") if s.ultima else "nenhuma" }}</b>
+    {% if s.idade is not none %}(há {{ s.idade|round|int }} min){% endif %}
+    {% if s.novas is not none %} · {{ s.novas }} licitações novas{% endif %}
+    {% if s.rodando %} · uma rodada está em andamento agora{% endif %}</p>
+  <p class="small muted">O radar roda a cada 30 min, das 6h às 22h. Se passar de 1h30 sem rodada, ou se uma fonte falhar 3 vezes seguidas, chega um aviso no Telegram.</p>
+  {% if s.erro %}<pre class="small" style="white-space:pre-wrap">{{ s.erro }}</pre>{% endif %}
+</section>
+<section class="panel">
+  <h2>Fontes</h2>
+  {% if s.fontes %}
+  <table><thead><tr><th>Fonte</th><th>Situação</th><th>Última rodada</th></tr></thead><tbody>
+  {% for nome, f in s.fontes.items() %}
+    <tr><td>{{ nome }}</td>
+      <td style="color:{{ '#15803d' if f.ok else '#b91c1c' }}">{{ "ok" if f.ok else ("falhou" ~ (" (" ~ f.seguidas ~ "x seguidas)" if f.seguidas > 1 else "")) }}</td>
+      <td class="small">{{ f.txt }}</td></tr>
+  {% endfor %}
+  </tbody></table>
+  {% else %}<p class="small muted">As fontes aparecem aqui a partir da próxima rodada.</p>{% endif %}
+</section>
+<section class="panel">
+  <h2>Rodadas recentes</h2>
+  <table><thead><tr><th>Início</th><th>Duração</th><th>Novas</th><th>Resultado</th></tr></thead><tbody>
+  {% for inicio, fim, novas, erro, fontes in rodadas %}
+    <tr><td>{{ inicio.astimezone(tz).strftime("%d/%m %H:%M") }}</td>
+      <td>{{ ((fim - inicio).total_seconds() / 60)|round|int ~ " min" if fim else "rodando" }}</td>
+      <td>{{ novas if novas is not none else "" }}</td>
+      <td class="small">{% if erro %}<span style="color:#b91c1c">erro</span>{% elif fim %}
+        {% set ruins = fontes.items()|selectattr("1.ok", "false")|map(attribute="0")|list %}
+        {{ "ok" if not ruins else "falhou: " ~ ruins|join(", ") }}{% endif %}</td></tr>
+  {% endfor %}
+  </tbody></table>
+</section>
+{% endblock %}
