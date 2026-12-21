@@ -1,0 +1,2300 @@
+                                    PROJETO BÁSICO
+                   PROCESSO ADMINISTRATIVO Nº 202611260001
+Locação de sistema de gestão, monitoramento e inteligência assistencial — CPSMQ / Quixadá
+1. DO OBJETO
+      1.1. LOCAÇÃO DE SISTEMA WEB DE GESTÃO, MONITORAMENTO,
+AVALIAÇÃO E INTELIGÊNCIA ASSISTENCIAL, NA MODALIDADE SAAS (SOFTWARE
+AS A SERVICE), INCLUINDO IMPLANTAÇÃO, PARAMETRIZAÇÃO, IMPORTAÇÃO E
+VALIDAÇÃO DE DADOS, CARGA HISTÓRICA, TREINAMENTO E OPERAÇÃO
+ASSISTIDA, EXTRAÇÃO AUTOMATIZADA DE DADOS DO SIGES POR AGENTE
+LOCAL, CESSÃO EM COMODATO DE EQUIPAMENTOS, DEVENDO CONTER ACESSO
+VIA WEB, PAINÉIS E RELATÓRIOS DE PRODUÇÃO, AGENDAMENTOS, FALTAS,
+PACTUAÇÃO E METAS, MÓDULO DE PESQUISA DE SATISFAÇÃO DOS USUÁRIOS
+COM TOTENS EM COMODATO, MÓDULO DE GESTÃO DE ÓRTESES, PRÓTESES E
+MEIOS AUXILIARES DE LOCOMOÇÃO, FERRAMENTAS DE GESTÃO E
+FISCALIZAÇÃO DOS CONTRATOS DE PROGRAMA, COMPREENDENDO A DIREÇÃO,
+A POLICLÍNICA REGIONAL DE QUIXADÁ E OS MUNICÍPIOS CONSORCIADOS E,
+QUANTO À PESQUISA DE SATISFAÇÃO, TAMBÉM O CEO REGIONAL DE
+QUIXERAMOBIM, COM HOSPEDAGEM, MANUTENÇÃO E SUPORTE ONLINE E
+PRESENCIAL JUNTO AO CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE
+QUIXADÁ – CE.
+       1.2. A contratação será dividida em itens, conforme tabela constante abaixo:
+ITEM                   DESCRIÇÃO                     UND      QTD     V. UNIT         V. TOTAL
+       IMPLANTAÇÃO DO SISTEMA NA POLICLÍNICA
+       REGIONAL DE QUIXADÁ: PARAMETRIZAÇÃO,
+       ATIVAÇÃO DO AGENTE DE EXTRAÇÃO, CARGA
+ 01                                                 Serviço    1      12.124,40       12.124,40
+       HISTÓRICA DE ATÉ 12 COMPETÊNCIAS,
+       INSTALAÇÃO DOS EQUIPAMENTOS E
+       TREINAMENTO PRESENCIAL
+       LOCAÇÃO MENSAL DO SISTEMA DE GESTÃO,
+       MONITORAMENTO E INTELIGÊNCIA
+       ASSISTENCIAL DA POLICLÍNICA REGIONAL DE
+       QUIXADÁ, NA MODALIDADE SAAS, COM PAINÉIS
+       DOS MUNICÍPIOS CONSORCIADOS, AGENTE DE
+       EXTRAÇÃO AUTOMATIZADA, CESSÃO EM
+ 02                                                  Mês      12       6.567,38       78.808,56
+       COMODATO DE EQUIPAMENTOS (01 MINI PC
+       PARA O AGENTE LOCAL, 01 NOBREAK E 01 TV
+       50" 4K COM SUPORTE PARA PAINÉIS),
+       HOSPEDAGEM, SEGURANÇA, BACKUP,
+       MANUTENÇÃO, ATUALIZAÇÕES E SUPORTE
+       TÉCNICO REMOTO
+       SERVIÇOS TÉCNICOS SOB DEMANDA PARA
+       EVOLUÇÕES E CUSTOMIZAÇÕES NÃO
+ 03                                                  Hora     80       100,03          8.002,40
+       PREVISTAS, POR ORDEM DE SERVIÇO COM
+       ORÇAMENTO PRÉVIO
+ ITEM                  DESCRIÇÃO                                UND           QTD       V. UNIT           V. TOTAL
+        LOCAÇÃO MENSAL DO MÓDULO DE PESQUISA
+        DE SATISFAÇÃO DOS USUÁRIOS — POLICLÍNICA
+        REGIONAL DE QUIXADÁ, NA MODALIDADE
+        SAAS, INTEGRADO À PLATAFORMA DO ITEM 02,
+  04                                                             Mês          12         505,18            6.062,16
+        COM CESSÃO EM COMODATO DE 01 TOTEM DE
+        PESQUISA, COLETA POR QR CODE, PAINÉIS,
+        ATIVAÇÃO, TREINAMENTO, MANUTENÇÃO E
+        SUPORTE
+        LOCAÇÃO MENSAL DO MÓDULO DE PESQUISA
+        DE SATISFAÇÃO DOS USUÁRIOS — CEO
+        REGIONAL DE QUIXERAMOBIM, NA
+        MODALIDADE SAAS, INTEGRADO À
+  05                                                             Mês          12         505,18            6.062,16
+        PLATAFORMA DO ITEM 02, COM CESSÃO EM
+        COMODATO DE 01 TOTEM DE PESQUISA,
+        COLETA POR QR CODE, PAINÉIS, ATIVAÇÃO,
+        TREINAMENTO, MANUTENÇÃO E SUPORTE
+        LOCAÇÃO MENSAL DO MÓDULO DE GESTÃO DE
+        ÓRTESES, PRÓTESES E MEIOS AUXILIARES DE
+        LOCOMOÇÃO DA POLICLÍNICA REGIONAL DE
+  06    QUIXADÁ, NA MODALIDADE SAAS, INTEGRADO                   Mês          12        1.606,49           19.277,88
+        À PLATAFORMA DO ITEM 02, COM ATIVAÇÃO,
+        IMPORTAÇÃO DA FILA EXISTENTE,
+        TREINAMENTO, MANUTENÇÃO E SUPORTE
+        VALOR GLOBAL ESTIMADO                                                                             130.337,56
+
+
+
+         1.2.0. Do lote único. Os itens acima compõem lote único e indivisível, por serem
+interdependentes: a implantação (item 01) instala os equipamentos, ativa o agente de extração e
+carrega o histórico na mesma plataforma que será licenciada mensalmente (item 02); os módulos
+de pesquisa de satisfação (itens 04 e 05) e de órteses e próteses (item 06) funcionam sobre essa
+plataforma, com os mesmos cadastros, usuários, perfis e painéis; e os serviços sob demanda (item
+03) somente podem ser executados sobre ela, pelo seu titular. A proposta deverá cotar todos os
+itens, vedada a cotação parcial, e a adjudicação será feita a um único fornecedor, pelo menor preço
+global.
+        1.2.0.1. Valores obtidos na pesquisa de preços nº 202611270001 (Seção 4).
+        1.2.1. Da abrangência e do pagamento de cada item:
+ITEM          ONDE SE APLICA                        O QUE INCLUI                                PAGAMENTO
+        Policlínica Regional de     Implantação do sistema principal e treinamento    Parcela única, após o recebimento
+  01
+        Quixadá                     das turmas I a V                                  definitivo do item 01
+        Policlínica, direção do     Plataforma, agente de extração, painéis,
+                                                                                      Mensal, a partir do recebimento
+  02    CONSÓRCIO e municípios      comodato do mini PC, do nobreak e da TV,
+                                                                                      definitivo do item 01
+        consorciados                manutenção e suporte
+                                                                                      Por ordem de serviço executada e
+  03    Qualquer dos demais itens   Evoluções e customizações não previstas
+                                                                                      recebida
+        Policlínica Regional de     Pesquisa de satisfação, 01 totem, ativação e      Mensal, a partir do termo de
+  04
+        Quixadá                     turma VI                                          ativação do módulo
+        CEO Regional de             Pesquisa de satisfação, 01 totem, ativação e      Mensal, a partir do termo de
+  05
+        Quixeramobim                turma VI                                          ativação do módulo
+                                    Órteses, próteses e meios auxiliares de
+        Policlínica Regional de                                                       Mensal, a partir do termo de
+  06                                locomoção, ativação, importação da fila e turma
+        Quixadá                                                                       ativação do módulo
+                                    VII
+         1.2.2. O item 03 é de execução eventual: não obriga o CONSÓRCIO a consumir as horas
+previstas, e cada demanda dependerá de ordem de serviço, orçamento em horas aprovado
+previamente e aceite do produto entregue. Ajustes de parametrização, cadastros, perfis, filtros e
+relatórios já previstos neste Projeto Básico estão incluídos nas mensalidades e não poderão ser
+cobrados como horas. O item 03 será executado remotamente; se o CONSÓRCIO exigir execução
+presencial, as despesas de deslocamento correrão por conta da contratada, sem acréscimo ao valor
+da hora, e cada ordem de serviço terá limite máximo de horas fixado previamente. O item 03 não
+poderá ser usado para estender o sistema a unidade ou módulo não contratado.
+        1.2.3. Os equipamentos cedidos em comodato integram as mensalidades, sem cobrança
+em separado: mini PC, nobreak e TV no item 02; um totem de pesquisa no item 04 e outro no
+item 05. Eles permanecem de propriedade da contratada e são cedidos gratuitamente ao
+CONSÓRCIO durante a vigência, exclusivamente para a execução do objeto, cabendo à
+contratada a instalação, a manutenção, a substituição e a retirada ao final do contrato, sem
+transferência de propriedade.
+         1.2.4. Dos módulos adicionais (itens 04, 05 e 06). Os módulos não têm item de
+implantação: a configuração, a instalação do totem, a carga inicial, o treinamento e os
+deslocamentos necessários à ativação de cada módulo estão incluídos na respectiva mensalidade,
+sem cobrança em separado. Concluída a ativação, será lavrado termo de ativação do módulo (itens
+2.3.8 e 2.3.9), a partir do qual a mensalidade passa a ser devida, de forma independente dos itens
+01 e 02 e dos demais módulos.
+        1.2.5. O CONSÓRCIO poderá emitir a ordem de serviço de cada módulo adicional junto
+com a do sistema principal ou posteriormente, dentro da vigência. Módulo não acionado não gera
+pagamento, e sua supressão não afeta os demais itens, observados os limites do art. 125 da Lei nº
+14.133/2021. Se acionado depois, sua mensalidade será devida até o término da vigência do
+contrato, limitada a 12 (doze) meses e ao quantitativo previsto.
+        1.3. DA JUSTIFICATIVA PARA SERVIÇO CONTÍNUO
+        1.3.1. Caracterização de Serviço Contínuo: Trata-se da locação de software
+especializado de gestão, monitoramento e inteligência assistencial, na modalidade SaaS (Software
+as a Service), destinado ao acompanhamento da produção, do acesso, da pactuação e das metas
+dos serviços regionais de saúde do CONSÓRCIO.
+         1.3.2. Definição dos Serviços: O serviço é caracterizado pela disponibilização contínua
+de plataforma tecnológica acessível via internet, que permitirá ao CONSÓRCIO consolidar
+relatórios de sistemas oficiais, preservar histórico próprio, validar a consistência dos números e
+acompanhar indicadores por consórcio, unidade, município, procedimento e período, sem a
+necessidade de aquisição de licenças permanentes ou de infraestrutura própria.
+         1.3.3. Natureza do Serviço Contínuo: O serviço está relacionado à prestação
+ininterrupta da plataforma para atividades essenciais de gestão regional da saúde. A produção
+assistencial é registrada diariamente e consolidada por competência mensal; os painéis, alertas,
+cargas de dados e relatórios de fiscalização precisam estar disponíveis durante todo o exercício,
+com atualizações, suporte técnico e manutenção contínuos.
+         1.3.4. Atividades Abrangidas pelos Serviços: O serviço de locação inclui, mas não se
+limita a:
+        a) Consolidação Assistencial: produção de consultas, exames e procedimentos,
+        agendamentos e faltas, por unidade, município, procedimento, ocupação/especialidade e
+        competência;
+b) Gestão Territorial: painéis exclusivos por município consorciado, com segregação de
+acesso;
+c) Pactuação e Metas: cadastro da programação pactuada e das metas dos contratos de
+programa, com comparação entre pactuado e executado apenas quando as unidades de
+medida forem compatíveis;
+d) Fiscalização e Prestação de Contas: checklists mensais, pareceres, evidências, planos
+de ação e relatórios mensais, quadrimestrais e anuais;
+e) Pesquisa de Satisfação: coleta contínua e anônima da opinião dos usuários da
+Policlínica e do CEO, em totem e por QR code, com painéis por unidade, setor e período;
+f) Órteses e Próteses: controle das solicitações, da fila, das etapas, dos prazos e das
+entregas de órteses, próteses e meios auxiliares de locomoção da Policlínica;
+g) Extração Automatizada: obtenção diária dos relatórios autorizados do SIGES por
+agente local instalado em equipamento cedido em comodato, sem necessidade de pessoal
+técnico do CONSÓRCIO;
+h) Ingestão e Qualidade de Dados: importação de arquivos dos sistemas oficiais,
+conciliação de totais, versionamento, reprocessamento sem duplicação e registro de
+proveniência;
+i) Atualizações e Ajustes: adequação a mudanças de layout das fontes, a alterações
+normativas e a demandas institucionais;
+j) Suporte e Manutenção Técnica: atendimento especializado para solução de
+problemas, dúvidas e treinamento de usuários;
+k) Segurança da Informação e Proteção de Dados: controle de acesso, auditoria,
+backups e conformidade com a LGPD.
+1.3.5. Características Técnicas e Operacionais do Serviço:
+a) Modalidade SaaS: a contratada hospedará a plataforma em nuvem, sem investimento
+do CONSÓRCIO em servidores ou licenças permanentes;
+b) Acesso via Internet: acesso por navegador, de qualquer local autorizado, sem
+instalação de programas nos dispositivos dos usuários;
+c) Agente Local em Comodato: mini PC dedicado, fornecido pela contratada, que
+executa a extração automatizada em dias úteis, no início da manhã, sem uso das estações
+de trabalho da unidade;
+d) Painel em TV: TV de 50 polegadas cedida em comodato, com painéis interativos de
+indicadores agregados para a direção;
+e) Totens de Pesquisa: um totem na Policlínica e um no CEO, cedidos em comodato,
+para a pesquisa de satisfação;
+f) Suporte Técnico: presencial durante a implantação e remoto durante a operação, por
+múltiplos canais (telefone, e-mail, chat e portal de chamados), com prazos por criticidade;
+g) Atualizações Regulares: atualizações tecnológicas, de segurança e de adequação às
+fontes de dados sem custo adicional;
+h) Backup e Recuperação de Dados: cópias diárias, testes periódicos de restauração e
+política de retenção;
+         i) Escalabilidade: aumento de usuários, unidades, municípios e volume de dados sem
+         perda de desempenho;
+         j) Rastreabilidade: todo indicador exibirá fonte, data de corte, competência e versão do
+         dado.
+        1.3.6. Frequência e Durabilidade do Serviço: O contrato terá vigência de 13 (treze)
+meses, compreendendo o período de implantação (até 30 dias) e 12 (doze) meses de operação
+contados do recebimento definitivo da implantação, podendo ser prorrogado sucessivamente,
+respeitada a vigência máxima decenal, nos termos dos arts. 106 e 107 da Lei nº 14.133/2021,
+desde que haja previsão no instrumento, manutenção das condições de habilitação, atestação da
+regularidade da prestação e vantajosidade demonstrada.
+        1.3.7. Justificativa para a Caracterização como Serviço Contínuo: A gestão dos
+serviços consorciados exige acompanhamento mensal da produção, das metas e das pactuações,
+com histórico comparável entre competências. A interrupção do serviço implicaria perda de série
+histórica, retorno à consolidação manual e prejuízo à fiscalização dos contratos de programa.
+Trata-se, portanto, de serviço comum (art. 6º, XIII), contínuo (art. 6º, XV) e sem dedicação
+exclusiva de mão de obra (art. 6º, XVI, todos da Lei nº 14.133/2021), e não de entrega pontual de
+um produto.
+         1.4. DAS UNIDADES BENEFICIÁRIAS
+         UNIDADE                       IDENTIFICAÇÃO                             PAPEL NA CONTRATAÇÃO
+Consórcio Público de Saúde
+                             Elistênio da Nobrega Lima — responsável
+da Microrregião de Quixadá                                              Área requisitante e gestão do contrato
+                             pela demanda (DFD nº 202611260001)
+(unidade 01)
+                                                                        Itens 01, 02, 04 e 06: sistema principal de
+Policlínica Regional de
+                             CNES 7405529                               indicadores, pesquisa de satisfação e órteses e
+Quixadá
+                                                                        próteses
+CEO Regional de              CNES 6714102 (Centro de Especialidades     Item 05: pesquisa de satisfação com totem; não
+Quixeramobim                 Odontológicas Dr. José Felício Filho)      integra os painéis de produção nesta contratação
+                             Banabuiú, Choró, Ibaretama, Ibicuitinga,
+                                                                        Item 02: usuários dos painéis municipais da
+                             Milhã, Pedra Branca, Quixadá,
+Municípios consorciados                                                 produção da Policlínica; composição formal e
+                             Quixeramobim, Senador Pompeu e
+                                                                        vigências a confirmar
+                             Solonópole (lista preliminar)
+
+
+
+     1.5. DA NATUREZA DA LICENÇA, DOS DADOS E DO QUE NÃO INTEGRA O
+OBJETO
+         1.5.1. A contratação não envolve aquisição de licença perpétua nem transferência do
+código-fonte da plataforma. Os dados inseridos, importados ou produzidos no sistema, os
+relatórios emitidos, os dicionários de indicadores parametrizados e a documentação produzida no
+contrato pertencem ao CONSÓRCIO, com garantia de exportação e transição ao final do contrato.
+         1.5.2. Não integram o objeto:
+         a) a substituição do SIGES/GUS, de prontuário eletrônico, da regulação estadual, da
+         contabilidade, do faturamento oficial ou do SIA/SUS;
+         b) o cadastro nominal de pacientes ou a exibição de dados clínicos individualizados na
+         fase inicial;
+         c) a obtenção, pela contratada, de credenciais, autorizações ou acessos a sistemas de
+         terceiros, que dependem de ato dos respectivos gestores;
+        d) os painéis de produção do CEO Regional de Quixeramobim e a gestão de próteses
+        dentárias, que não fazem parte desta contratação;
+        e) a aquisição de equipamentos pelo CONSÓRCIO: os equipamentos necessários ao
+        agente local, à exibição dos painéis e à pesquisa de satisfação são cedidos pela contratada
+        em comodato, incluídos nas mensalidades (itens 02, 04 e 05).
+2. DAS ESPECIFICAÇÕES TÉCNICAS, IMPLANTAÇÃO E TREINAMENTO PARA
+USO DO SISTEMA, DO SUPORTE E MANUTENÇÃO DO SISTEMA, DA EQUIPE
+TÉCNICA E DOS VALORES
+        2.1. DAS ESPECIFICAÇÕES DOS SERVIÇOS
+         2.1.1. O cronograma de implantação será definido pelo CONSÓRCIO na ordem de
+serviço (item 2.3.4). A contratada deverá apresentar, em até 2 (dois) dias úteis da ordem de
+serviço, plano de implantação aderente a esse cronograma, detalhando atividades, equipe,
+atividades presenciais, grade de treinamento e lista de pré-requisitos. O plano não poderá alterar
+datas, locais ou etapas sem anuência expressa do gestor do contrato.
+        2.1.2. No plano de treinamento, destinado à capacitação dos usuários e técnicos
+operacionais, deverá conter no mínimo: conteúdo programático, público-alvo, registro de lista de
+presença com data, nome e assinatura dos participantes, processo de avaliação da aprendizagem
+e avaliação qualitativa do conteúdo e dos instrutores.
+        2.1.3. A contratada deverá possuir equipe capacitada e qualificada para parametrizar e dar
+suporte constante ao sistema de acordo com as orientações da administração, após a implantação,
+com o objetivo de mantê-lo atualizado e adaptado às necessidades do CONSÓRCIO, das unidades
+e dos municípios.
+        2.1.4. A contratada deverá entregar toda a documentação técnica acerca da tecnologia
+utilizada para importação e integração entre as bases, incluindo, no mínimo:
+        a) dicionário de dados e catálogo de indicadores, com fórmula, fonte, unidade de medida
+        e estado de validação (item 2.9);
+        b) contrato de dados de cada fonte integrada, com formato, granularidade, chave de
+        deduplicação e regras de validação (item 2.8);
+        c) documentação dos layouts de arquivos suportados e das regras de tratamento de
+        cabeçalhos, rodapés e totais;
+        d) manuais do usuário por perfil e guia rápido de operação;
+        e) manual de operação do agente local e dos equipamentos em comodato, com
+        procedimento de religamento simples, sem necessidade de conhecimento técnico;
+        f) plano de segurança da informação e de proteção de dados, plano de backup e de
+        continuidade (item 2.10);
+        g) plano de transição e procedimento de exportação integral dos dados.
+        2.1.5. Deverá a contratada disponibilizar no mínimo 01 (um) Gerente Técnico designado
+para atuar em todas as fases do projeto, como ponto focal junto ao gestor e aos fiscais do contrato,
+função que poderá ser acumulada por um dos profissionais do item 2.6.
+        2.1.6. As funcionalidades estão organizadas nos módulos abaixo, classificados como E
+(essencial, exigível no aceite), C (condicionado à disponibilização de dados, documentação ou
+autorização de terceiros) ou O (opcional evolutivo, não exigível no aceite, podendo ser ofertado
+sem custo adicional ou executado por meio do item 03). A matriz completa de requisitos está no
+item 2.7. Os módulos M01 a M15 integram os itens 01 e 02; o M16, os itens 04 e 05; e o M17, o
+item 06.
+MÓD.               MÓDULO                                         CONTEÚDO PRINCIPAL                                        TIPO
+                                           Consórcio, unidades, CNES, municípios (código IBGE) com vigência,
+ M01      Administração institucional                                                                                         E
+                                           competências, usuários, perfis e parâmetros
+                                           Produção por categoria, município, procedimento e
+ M02      Inteligência da Policlínica                                                                                         E
+                                           ocupação/especialidade
+                                           Produção, série histórica, metas e comparativos dentro do escopo do
+ M03      Painel municipal                                                                                                    E
+                                           município
+          Agendamentos, faltas e           Agendados, confirmados, faltas, primeira vez/retorno, reserva,
+ M04                                                                                                                        E/C
+          capacidade                       extracota; ocupação de vagas bloqueada até validação
+                                           Instrumentos, vigência, quantidade, unidade de medida, pactuado ×
+ M05      Pactuação, cotas e metas                                                                                            E
+                                           executado, justificativas
+          Contratos de programa e
+ M06                                       Metas, checklist mensal, pareceres, evidências, pendências e relatórios            E
+          fiscalização
+          Ingestão e tratamento de         Upload XLS/XLSX/CSV, leitores por layout, hash, lote, idempotência,
+ M07                                                                                                                          E
+          dados                            reprocessamento
+                                           Robô em mini PC cedido em comodato: extração diária, em dias úteis,            E (ativação
+ M08      Agente local de extração         dos relatórios autorizados do SIGES, fila, retomada, alertas e operação      condicionada à
+                                           remota                                                                         credencial)
+          Qualidade, conciliação e         Validações, totais de controle, diferenças entre versões, classificação de
+ M09                                                                                                                          E
+          proveniência                     qualidade
+                                           Consolidados, municipais, gerenciais e de fiscalização em PDF e
+ M10      Relatórios e exportações                                                                                            E
+                                           planilha
+                                           SIGTAP, CNES e IBGE (E); BPA/APAC, FastMedic, SISCAN e
+ M11      Integrações externas                                                                                              E/C
+                                           IntegraSUS (C)
+ M12      Financeiro e rateio              Contratos de rateio, repasses previstos e realizados, painel informativo           O
+          Governança, riscos e planos
+ M13                                       Planos de ação (E); matriz de riscos e linha do tempo de decisões (O)            E/O
+          de ação
+                                           Portal público opcional de agregados aprovados, com supressão de
+ M14      Transparência                                                                                                       O
+                                           células pequenas
+                                           Minutas de síntese mensal com revisão humana, sem dados pessoais,
+ M15      IA assistiva                                                                                                        O
+                                           desativável
+          Pesquisa de satisfação (item     Questionários configuráveis, coleta em totem e QR code, respostas
+ M16      04, Policlínica; item 05,        anônimas, NPS/CSAT, painéis e alertas, com acesso segregado por                    E
+          CEO)                             unidade
+          Órteses, próteses e meios
+ M17      auxiliares de locomoção          Solicitações, fila, etapas e prazos, fornecedores, entregas e painéis              E
+          (item 06, Policlínica)
+
+
+
+        2.1.7. Os equipamentos cedidos em comodato (itens 02, 04 e 05) deverão atender às
+seguintes especificações mínimas, sem indicação de marca:
+   EQUIPAMENTO                QTD                                       ESPECIFICAÇÃO MÍNIMA
+                                        Processador x86-64 de no mínimo 6 núcleos, com desempenho igual ou superior ao de
+                                        processadores de 12ª geração de mercado; 8 GB de RAM; SSD de 256 GB; rede Gigabit
+Mini PC (agente local)           1
+                                        Ethernet e Wi-Fi; saída HDMI; sistema operacional licenciado compatível com o agente;
+                                        disco criptografado; religamento automático após queda de energia; teclado e mouse sem fio
+                                        Potência mínima de 1.200 VA, bivolt, com autonomia suficiente para o desligamento seguro
+Nobreak                          1
+                                        do mini PC
+                                        Smart TV de 50 polegadas, resolução 4K UHD, entrada HDMI, com suporte de parede
+TV para painéis                  1
+                                        articulado, cabos e instalação; navegação dos painéis por controle ou mouse sem fio
+    EQUIPAMENTO              QTD                                   ESPECIFICAÇÃO MÍNIMA
+                                   Totem de piso em estrutura metálica com pintura resistente, tela sensível ao toque de no
+                                   mínimo 10 polegadas (tela integrada ou tablet fixado em suporte antifurto), conexão Wi-Fi
+Totem de pesquisa de               e/ou cabeada, modo quiosque bloqueado, operação sem internet com sincronização
+                              2
+satisfação (itens 04 e 05)         automática, religamento automático, altura da tela acessível a pessoa em cadeira de rodas e
+                                   instalação; um na Policlínica, em Quixadá (item 04), e um no CEO, em Quixeramobim (item
+                                   05)
+
+
+
+         2.1.8. A TV será instalada em ambiente de acesso restrito indicado pelo CONSÓRCIO
+(por exemplo, sala da direção) e exibirá apenas indicadores agregados autorizados, sem dados
+pessoais. Defeitos nos equipamentos serão resolvidos com reparo ou substituição em até 5 (cinco)
+dias úteis, sem ônus para o CONSÓRCIO. Os totens serão instalados na recepção ou na saída de
+cada unidade, em local indicado pelo CONSÓRCIO, e não coletarão dados de identificação do
+usuário.
+          2.2. DAS ESPECIFICAÇÕES TÉCNICAS DO SOFTWARE
+          a) Plataforma Web: o sistema deverá ser web-based, acessível pelos navegadores de
+          mercado em suas versões vigentes, com HTTPS, interface em português do Brasil e layout
+          responsivo para computador, tablet e celular.
+          b) Cadastros Institucionais: cadastro do consórcio, das unidades com CNES, dos
+          municípios com código IBGE e vigência de participação, das competências, das
+          ocupações (CBO), dos procedimentos (SIGTAP versionado), dos instrumentos de
+          pactuação e das metas.
+          c) Controle de Acesso e Segregação Territorial: criação de múltiplas credenciais
+          individuais com perfis de direção, unidade, município, operador de dados, fiscal, auditor
+          e suporte; o gestor municipal somente acessará dados do próprio município, com a
+          restrição aplicada no servidor e no banco de dados, e não apenas na interface. Cada login
+          deverá ter acesso simultâneo único.
+          d) Painel do Consórcio: visão consolidada da Policlínica e dos municípios, com os
+          indicadores de satisfação da Policlínica e do CEO, com seletores de período, unidade,
+          município, procedimento e fonte; cards de produção validada, agendados, confirmados,
+          faltas e situação de atualização da fonte.
+          e) Painel da Policlínica: produção total e evolução mensal; consultas, exames e
+          procedimentos em categorias distintas; recortes por município, procedimento,
+          ocupação/especialidade e competência.
+          f) Painel Municipal: produção do município na Policlínica, série histórica, comparação
+          com metas pactuadas, agendamentos e faltas quando a fonte permitir, e comparativo
+          regional dentro das regras de divulgação aprovadas.
+          g) Agendamentos, Faltas e Capacidade: agendados, confirmados, faltosos, primeira
+          vez, retorno, reserva e extracota como categorias separadas, somente quando definidas na
+          fonte; o indicador de ocupação de vagas permanecerá bloqueado até a validação formal
+          da semântica do relatório de vagas.
+          h) Pactuação, Cotas e Metas: instrumentos com vigência, município, unidade,
+          procedimento, quantidade, unidade de medida e periodicidade; comparação pactuado ×
+          executado com bloqueio automático quando as unidades de medida forem incompatíveis;
+          justificativas, revisões e evidências.
+i) Importação da PPC: importação da programação pactuada consorcial (PPC) por
+planilha XLS, XLSX ou CSV, com validação de município, unidade, procedimento ou
+grupo, quantidade, unidade de medida e vigência, rejeitando duplicidades e sobreposição
+de vigências, e com histórico de versões.
+j) Cruzamento de Dados: confronto automático entre a PPC e a produção (pactuado ×
+executado, saldo e excedente por competência, município, unidade e procedimento) e
+entre fontes do mesmo período (por exemplo, dois relatórios sintéticos), com relatório de
+divergências.
+k) Desdobramento de Metas e Indicadores: navegação hierárquica (drill-down) de cada
+meta e indicador por consórcio, unidade, município, instrumento de pactuação ou
+contrato, meta, grupo, subgrupo e forma de organização SIGTAP e procedimento, com
+filtros combináveis, caminho de navegação visível e exportação respeitando os filtros
+aplicados.
+l) Comparação de Competências: comparação entre mês e mês anterior, mês e mesmo
+mês do ano anterior, acumulado no período e dois períodos escolhidos pelo usuário, com
+variação absoluta e percentual.
+m) Contratos de Programa e Fiscalização: cadastro dos contratos, metas, anexos e
+fiscais; vigência plurianual (por exemplo, 2 anos) dividida em períodos, com metas
+próprias por período e aditivos ou repactuações com data de efeito, preservando o
+histórico, de modo que cada competência seja apurada pela meta vigente nela;
+cronograma de medição; checklist mensal configurável; registro de pareceres, ciência e
+encaminhamentos; visão de pendências.
+n) Histórico de Cadastros: vigência de participação dos municípios, mudanças de
+CNES, de tabela SIGTAP e de metas registradas com data de início e fim, consultáveis
+por data, sem reescrever competências passadas.
+o) Planos de Ação: registro de providências com responsável, prazo, situação e
+evidência, vinculadas a meta não cumprida, divergência de dados ou ocorrência de
+fiscalização.
+p) Importação e Tratamento de Dados: upload de arquivos XLS legados (formato
+binário 97–2003), XLSX e CSV dos relatórios do SIGES e de outras fontes autorizadas,
+com leitores por layout, tratamento de cabeçalhos, rodapés e quebras de página repetidos,
+conciliação com os totais do próprio arquivo, registro de hash SHA-256, lote, período,
+data de corte e versão do leitor.
+q) Idempotência e Versionamento: reprocessar a mesma competência sem duplicar
+valores, preservando a versão anterior consultável e as diferenças entre cargas; arquivos
+inválidos ou divergentes ficarão em quarentena e não alterarão indicadores publicados.
+r) Qualidade e Proveniência: classificação de cada lote como válido, parcialmente
+válido, pendente, bloqueado ou obsoleto; ajustes manuais somente com justificativa,
+aprovação e registro de autoria; indicação de período fechado, provisório ou
+reprocessado.
+s) Catálogo de Indicadores: cada indicador terá definição, fórmula versionada, fonte,
+unidade de medida e estado de validação; indicador sem base suficiente será exibido como
+"indisponível", nunca como zero.
+t) Painel de Monitoramento e Alertas: alertas no sistema e por e-mail para defasagem
+da fonte, falha da extração diária, lote reprovado, meta em risco e prazo de plano de ação,
+configuráveis por perfil; aviso permanente da última data válida.
+u) Relatórios Customizáveis: relatórios consolidados, municipais, gerenciais e de
+fiscalização, em PDF e planilha, com fonte, filtros, competência, data de corte e versão,
+respeitando o escopo de acesso do usuário e com proteção contra injeção de fórmulas em
+planilhas.
+v) Repositório Documental: guarda versionada de contratos de programa, atas,
+resoluções, pareceres e evidências, com controle de acesso.
+w) Agente Local de Extração Automatizada (obrigatório): robô instalado no mini PC
+cedido em comodato que acessa o SIGES com a credencial institucional fornecida pelo
+CONSÓRCIO, seleciona filtros e baixa os relatórios autorizados pelas funções normais
+da interface, valida o arquivo e o envia para importação, com fila persistente, execução
+sequencial, retomada após interrupção e operação e suporte inteiramente remotos pela
+contratada, sem necessidade de pessoal técnico do CONSÓRCIO.
+x) Proteção do Fluxo da Unidade: a extração ocorrerá em dias úteis, na janela padrão
+das 5h às 7h30, com novas tentativas até as 23h se necessário, um relatório por vez,
+intervalo mínimo de 30 segundos entre solicitações, tempo máximo de 15 minutos por
+relatório e pausa automática se o SIGES apresentar lentidão; o CONSÓRCIO poderá
+suspender o agente a qualquer momento.
+y) Atualização D-1 Útil: extração em dias úteis, sem execução em fins de semana e
+feriados; os dados do dia útil anterior deverão estar publicados até as 8h, e a execução de
+segunda-feira ou do primeiro dia útil após feriado recupera todo o período anterior. Se a
+fonte não disponibilizar o dado, o painel exibirá a última data válida.
+z) Credencial Institucional: usuário técnico do SIGES, com perfil somente de leitura e
+restrito aos relatórios sintéticos autorizados, guardado criptografado no mini PC, nunca
+transmitido ao ambiente em nuvem, com troca periódica de senha e revogação a qualquer
+tempo pelo CONSÓRCIO.
+aa) Integrações e Interoperabilidade: importação de tabelas oficiais SIGTAP, CNES e
+população IBGE; preparação para BPA/APAC; conectores FastMedic, SISCAN e
+IntegraSUS mediante documentação e autorização, nos termos do item 2.8.
+ab) Painel em TV: modo de apresentação para a TV cedida em comodato, com rotação
+automática de painéis e navegação interativa.
+ac) Personalização e Solicitações de Ajustes: o CONSÓRCIO poderá solicitar
+modificações para otimizar o acompanhamento assistencial; a contratada verificará sua
+compatibilidade com este Projeto Básico, com a LGPD e com as regras das fontes de
+dados antes da implementação.
+ad) Banco de Dados Escalável: banco de dados com isolamento lógico dos dados do
+CONSÓRCIO, capaz de acomodar o crescimento contínuo de competências, unidades e
+municípios com alta disponibilidade e desempenho.
+ae) Rotinas de Segurança e Backup: criptografia em trânsito e em repouso, autenticação
+de múltiplos fatores para perfis privilegiados, política de senhas, bloqueio por tentativas,
+expiração de sessão, auditoria de acessos, exportações, alterações de permissão e
+reprocessamentos; backups diários com política de retenção e recuperação.
+       af) Ambientes: ambiente de homologação separado do ambiente de produção para testes
+       de novas versões e de novos layouts.
+       ag) Usabilidade e Acessibilidade: navegação clara, ajuda contextual, tutoriais e
+       perguntas frequentes; telas principais com navegação por teclado, contraste adequado e
+       textos alternativos, tendo como referência o eMAG e a WCAG 2.1 nível AA.
+       ah) Painel do Contrato: visão para o fiscal com disponibilidade, chamados, lotes
+       processados e cumprimento dos níveis de serviço.
+       ai) Funcionalidades Evolutivas (O): contratos de rateio e repasses, matriz de riscos,
+       portal público de transparência, API documentada de leitura e minutas de síntese por IA,
+       nos termos do item 2.7.
+       2.2.1. Os requisitos acima são detalhados e numerados (RF01 a RF92 e RNF01 a RNF18)
+no item 2.7. As exigências são funcionais e não direcionam fabricante, linguagem de
+programação, marca ou fornecedor.
+       2.2.2. Módulo de Pesquisa de Satisfação (itens 04 e 05). O módulo é contratado por
+unidade — item 04 para a Policlínica Regional de Quixadá e item 05 para o CEO Regional de
+Quixeramobim —, cada uma com 01 totem, questionários, painéis e perfis de acesso próprios. O
+módulo deverá, no mínimo:
+       a) permitir criar questionários por unidade e por setor ou especialidade, com escala de
+       satisfação, NPS, múltipla escolha e pergunta aberta opcional, com versionamento e
+       período de vigência;
+       b) coletar respostas no totem cedido em comodato, em modo quiosque, inclusive sem
+       internet, com sincronização automática e sem duplicidade, e também por QR code ou
+       link;
+       c) manter as respostas anônimas por padrão; a identificação, quando oferecida, será
+       opcional, com consentimento expresso e finalidade informada ao usuário;
+       d) apresentar painéis de NPS, índice de satisfação (CSAT), taxa de resposta e comentários
+       por unidade, setor, período e município informado pelo respondente, com alertas de notas
+       baixas e exportação;
+       e) segregar o acesso por unidade: a equipe de cada unidade vê apenas os seus resultados,
+       e a direção do CONSÓRCIO vê as duas unidades, lado a lado;
+       f) impedir respostas em série no totem (intervalo mínimo configurável entre respostas) e
+       registrar anomalias;
+       g) integrar-se à plataforma do item 02, usando os mesmos usuários e perfis, e exibir os
+       indicadores de satisfação no painel do consórcio e, quanto à Policlínica, na TV.
+       2.2.3. Módulo de Órteses, Próteses e Meios Auxiliares de Locomoção (item 06). O
+módulo atenderá à Policlínica Regional de Quixadá e deverá, no mínimo:
+       a) cadastrar solicitações com paciente, município de residência, prescrição, procedimento
+       SIGTAP, prioridade e documentos anexos;
+       b) controlar o fluxo por etapas configuráveis (solicitada, avaliada, autorizada, em
+       aquisição ou confecção, pronta, entregue, em ajuste ou manutenção, cancelada), com
+       datas, responsáveis, prazos e alertas;
+          c) manter fila por tipo de OPM, município e prioridade, com posição e tempo de espera,
+          exigindo justificativa registrada para qualquer alteração de ordem;
+          d) registrar fornecedores, prazos de entrega e garantias, vinculados ao respectivo contrato
+          ou ata, sem substituir o sistema de compras do CONSÓRCIO;
+          e) apresentar painéis e relatórios de fila, tempo médio de espera, entregas por competência
+          e município, prazos vencidos e comparação com a pactuação, quando houver;
+          f) restringir os dados nominais aos perfis autorizados da equipe de OPM, com registro de
+          cada consulta; gestores municipais verão apenas dados agregados do próprio município;
+          g) importar planilha da fila existente para a carga inicial, com validação, e integrar-se à
+          plataforma do item 02.
+          2.3. DA IMPLANTAÇÃO DO SISTEMA
+        2.3.1. O serviço de implantação deverá contemplar a disponibilização do ambiente, a
+configuração do banco de dados e a parametrização necessária conforme as especificidades do
+CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE QUIXADÁ, de forma a deixar
+a solução de acordo com as rotinas do público-alvo e em conformidade com cada perfil de acesso.
+          2.3.2. Para a implantação do sistema, devem ser considerados os itens descritos abaixo:
+          a) disponibilização, configuração e parametrização do sistema;
+          b) parametrização inicial de tabelas e cadastros (unidades, municípios, competências,
+          procedimentos, ocupações, metas e pactuações);
+          c) importação e validação da carga histórica disponível;
+          d) estruturação dos níveis de acesso e habilitações dos usuários;
+          e) configuração dos painéis, relatórios e alertas;
+          f) capacitação dos gestores, operadores e corpo técnico-administrativo.
+          2.3.3. A implantação da solução ainda deverá abranger a execução dos seguintes serviços:
+          a) criação e manutenção de planos de contingência e recuperação, bem como apoio à
+          realização de testes de contingência;
+          b) preparação do plano e do material de treinamento para capacitação dos servidores e
+          dos demais grupos de usuários;
+          c) criação de perfis de acesso e de usuários da solução;
+          d) apoio técnico e funcional aos usuários durante a operação assistida.
+        2.3.4. A implantação do sistema principal (item 01) e a ativação de cada módulo adicional
+(itens 04, 05 e 06) deverão ser concluídas em até 30 (trinta) dias corridos contados da respectiva
+ordem de serviço, conforme cronograma definido pelo CONSÓRCIO na própria ordem de
+serviço, que fixará as datas das atividades presenciais. A implantação compreende as etapas
+abaixo; quando as ordens de serviço forem simultâneas, as atividades presenciais serão realizadas
+na mesma ocasião:
+      ETAPA            ONDE                             ATIVIDADES                                   ENTREGA
+                                 Reunião inicial e checklist de pré-requisitos (credencial,
+                                                                                              Ata e plano de
+Partida             Remota       ponto de rede, locais da TV e dos totens, metas, PPC, fila
+                                                                                              implantação
+                                 de OPM)
+      ETAPA              ONDE                                 ATIVIDADES                                    ENTREGA
+                                     Ambiente web, cadastros das unidades e dos municípios,
+                                     perfis, leitores de relatórios, painéis com dados sintéticos,
+Preparação           Remota          configuração do mini PC e do agente, questionários de           Relatório de prontidão
+                                     satisfação, etapas e catálogo de OPM, importação da PPC e
+                                     da fila de OPM
+                                     Instalação do mini PC, do nobreak e da TV, ativação do
+                     Quixadá/CE;
+                                     agente, carga histórica, treinamento das turmas I a V e         Termo de instalação dos
+Atividades           para o item 05,
+                                     conferência dos totais e dos painéis com dados reais; para      equipamentos e listas de
+presenciais          Quixeramobi
+                                     os módulos adicionais, instalação do totem e turma VI em        presença
+                     m/CE
+                                     cada unidade e turma VII
+                                                                                                     Termos de recebimento
+                                                                                                     provisório e definitivo do
+Recebimento          —                Verificação dos critérios do item 7.4
+                                                                                                     item 01; termo de ativação
+                                                                                                     de cada módulo
+                                      Acompanhamento das cargas diárias e ajustes nos 30 dias
+Operação assistida   Remota           seguintes ao recebimento definitivo, incluídos na              Relatório de encerramento
+                                      mensalidade
+
+
+
+        2.3.5. A carga histórica de até 12 (doze) competências será feita pelo próprio agente, em
+horário sem atendimento, mês a mês; intervalos menores só serão usados quando o relatório
+permitir consolidação sem dupla contagem. Dados inexistentes na fonte serão marcados como
+pendentes e não serão fabricados.
+        2.3.6. Se a credencial institucional ou a autorização do gestor do SIGES não estiverem
+disponíveis nas atividades presenciais, a contratada demonstrará o agente em ambiente simulado,
+a implantação será recebida com ressalva quanto à ativação, e a ativação ocorrerá remotamente
+em até 2 (dois) dias úteis após a entrega da credencial, sem novo custo.
+        2.3.7. Durante toda a implantação, a equipe da contratada prestará suporte presencial nas
+atividades presenciais e remoto nas demais etapas.
+        2.3.8. Da ativação dos módulos adicionais. A ativação de cada módulo, incluída na
+respectiva mensalidade, compreende:
+         a) Pesquisa de satisfação (itens 04 e 05), em cada unidade: cadastro dos setores
+         avaliados, questionários iniciais aprovados pelo CONSÓRCIO, instalação e configuração
+         do totem, QR codes, painéis, perfis de acesso da unidade e turma VI;
+         b) Órteses e próteses (item 06): configuração das etapas, do catálogo de OPM e dos
+         perfis, importação e conferência da fila existente, painéis e turma VII.
+        2.3.9. Concluída a ativação e verificados os critérios do item 7.4, o fiscal lavrará o termo
+de ativação do módulo em até 5 (cinco) dias úteis. A ativação pressupõe o recebimento definitivo
+do item 01. Quando as ordens de serviço forem simultâneas, as atividades presenciais do item 01
+e dos módulos ocorrerão na mesma ocasião.
+         2.4. DO TREINAMENTO
+       2.4.1. O treinamento é a transferência de conhecimentos relativos à utilização da solução,
+que a contratada passará para os servidores e colaboradores indicados pelo CONSÓRCIO
+PÚBLICO DE SAÚDE DA MICRORREGIÃO DE QUIXADÁ e pelos municípios consorciados.
+        2.4.2. O CONSÓRCIO será responsável por disponibilizar mobiliário, equipamentos e
+locais adequados à realização dos treinamentos presenciais, objetivando que ocorram no ambiente
+de trabalho.
+        2.4.3. A contratada será responsável pelas despesas relativas à participação dos
+instrutores, tais como hospedagem, transporte e alimentação, e por todo o material necessário à
+realização do treinamento, inclusive em formato eletrônico. As turmas I a V integram o item 01;
+as turmas VI e VII integram a ativação dos módulos e estão incluídas nas mensalidades dos itens
+04, 05 e 06.
+       2.4.4. Os treinamentos deverão ser ministrados por profissional(is) com formação
+adequada e experiência comprovada em capacitações no uso da solução.
+        2.4.5. O treinamento deverá abranger os seguintes módulos e perfis, com as cargas
+horárias mínimas indicadas:
+                                                                         CARGA       AO FINAL, O PARTICIPANTE
+   MÓDULO / PERFIL                         CONTEÚDO
+                                                                         MÍNIMA         DEVERÁ ESTAR APTO A
+                                                                                  Interpretar indicadores, distinguir
+I — Direção e fiscalização     Painéis consolidados, metas, contratos
+                                                                        8h        conceitos e emitir relatórios de
+do CONSÓRCIO                   de programa, relatórios, auditoria
+                                                                                  fiscalização
+                               Painéis da unidade, produção,                      Acompanhar a produção e responder a
+II — Gestores da Policlínica                                            8h
+                               agendamentos, faltas, planos de ação               desvios de metas
+                               Painel municipal, série histórica,                 Consultar e exportar os dados do
+III — Gestores municipais                                               4h
+                               pactuação e exportação                             próprio município
+                               Importação de arquivos, validação,
+                                                                                  Importar competências e tratar lotes
+IV — Operadores de dados       divergências, reprocessamento,           16 h
+                                                                                  reprovados sem apoio da contratada
+                               quarentena
+V — Administradores do         Cadastros, perfis, permissões,                     Gerir usuários e permissões com
+                                                                        8h
+sistema                        parâmetros, segurança e LGPD                       segurança
+                               Questionários, totem, QR code, painéis
+VI — Pesquisa de satisfação                                             2 h por   Criar e publicar questionários e
+                               e alertas; uma turma na Policlínica e
+(itens 04 e 05)                                                         unidade   interpretar os resultados
+                               uma no CEO
+VII — Equipe de OPM da         Solicitações, fila, etapas, prazos,                Registrar e acompanhar solicitações do
+                                                                        4h
+Policlínica (item 06)          fornecedores e relatórios                          início à entrega
+
+
+
+        2.4.6. O treinamento será presencial em Quixadá/CE e, quanto à turma VI do CEO, em
+Quixeramobim/CE, nas datas definidas pelo CONSÓRCIO na ordem de serviço, em turmas
+específicas por módulo e nível de acesso, podendo turmas ocorrer em paralelo com dois
+instrutores. As turmas municipais poderão reunir representantes de vários municípios.
+Reciclagens posteriores poderão ser remotas.
+        2.4.7. Se, a critério do CONSÓRCIO, verificar-se aproveitamento insatisfatório de
+qualquer dos instrutores, a contratada deverá substituí-lo no prazo máximo de 48 (quarenta e oito)
+horas após a notificação dos fiscais do contrato. Se, a critério da contratada, verificar-se
+aproveitamento insatisfatório de algum participante, o fato será comunicado ao CONSÓRCIO
+para as providências cabíveis.
+         2.4.8. O CONSÓRCIO reserva-se o direito de acompanhar e avaliar o treinamento com
+instrumentos próprios; se julgado insuficiente, caberá à contratada, sem ônus, ministrar o devido
+reforço.
+        2.4.9. Durante a vigência, a contratada realizará reciclagem sem custo adicional sempre
+que houver nova versão com mudança relevante de uso ou substituição significativa dos usuários,
+limitada a 2 (duas) turmas remotas por semestre, e manterá tutoriais e vídeos de autoatendimento
+atualizados.
+         2.5. DO SUPORTE E MANUTENÇÃO DO SISTEMA
+       2.5.1. Durante o período contratual, a contratada deverá disponibilizar suporte técnico
+para atendimento do CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE
+QUIXADÁ, das unidades e dos municípios. O suporte deverá abranger:
+          a) atendimento remoto via portal de chamados, e-mail, chat ou telefone, disponível em
+          horário comercial (das 8h às 17h, de segunda a sexta-feira, exceto feriados), para
+          resolução de problemas técnicos, dúvidas operacionais e orientações gerais;
+          b) prioridade no atendimento em caso de falhas críticas ou interrupção do sistema, com
+          prazo máximo de 4 (quatro) horas para resposta inicial e 24 (vinte e quatro) horas para
+          resolução completa ou solução de contorno;
+          c) suporte presencial em Quixadá/CE ou, quanto ao item 05, em Quixeramobim/CE,
+          quando o problema não puder ser resolvido remotamente ou para atividades de
+          implantação e treinamento, mediante agendamento com o fiscal;
+          d) registro de cada chamado com número de protocolo, data e hora de abertura,
+          severidade, responsável, solução e data de encerramento, acessível ao fiscal;
+          e) suporte presencial obrigatório durante as atividades presenciais de implantação;
+          f) suporte remoto ao agente local e aos equipamentos durante a operação, com
+          monitoramento automático da extração diária: em caso de falha, o agente fará novas
+          tentativas e, persistindo o problema, a contratada abrirá chamado de severidade Alta e
+          informará o CONSÓRCIO até as 8h.
+          2.5.2. Os chamados serão classificados pela seguinte tabela de severidade:
+SEVERIDAD                                                                    RESPOSTA            SOLUÇÃO OU
+                                    DEFINIÇÃO
+    E                                                                         INICIAL             CONTORNO
+               Sistema indisponível para todos, perda ou exposição de
+Crítica                                                                 Até 4 horas         Até 24 horas
+               dados, falha de segregação de acesso
+               Módulo ou painel essencial indisponível; importação
+Alta                                                                    Até 8 horas úteis   Até 2 dias úteis
+               impedida; erro em número publicado
+               Falha com alternativa de uso; relatório com defeito de
+Média                                                                   Até 1 dia útil      Até 5 dias úteis
+               formatação
+               Dúvida, orientação, ajuste de cadastro ou melhoria de
+Baixa                                                                   Até 2 dias úteis    Até 10 dias úteis
+               usabilidade
+
+
+
+          2.5.3. A manutenção do sistema incluirá os seguintes serviços:
+          a) atualizações regulares, incluindo melhorias de desempenho, correção de erros, novas
+          funcionalidades e adequações a normas legais e às regras do SUS aplicáveis;
+          b) atualizações de segurança, com implementação de correções de vulnerabilidades em
+          prazo compatível com sua gravidade;
+          c) manutenção adaptativa dos leitores de arquivos quando a fonte alterar o layout de
+          relatório já suportado, em até 10 (dez) dias úteis após o recebimento de amostra
+          autorizada, mantendo a publicação suspensa para aquele tipo de arquivo até a correção;
+          d) melhorias contínuas com base no retorno do CONSÓRCIO, visando à otimização do
+          sistema;
+          e) monitoramento do processamento dos lotes de dados e comunicação imediata de falhas.
+       2.5.4. O CONSÓRCIO poderá solicitar ajustes adicionais ou personalizações para atender
+novas necessidades. Quando não estiverem incluídos no item 02, a contratada fornecerá
+orçamento em horas técnicas, que será analisado e aprovado pelo CONSÓRCIO antes da
+execução por meio do item 03. Alteração extraordinária de fonte de terceiro, fora da hipótese da
+alínea "c" do item 2.5.3, será tratada com plano de adequação e registro de impacto.
+        2.5.5. A contratada deverá fornecer relatório mensal até o 5º (quinto) dia útil do mês
+seguinte, incluindo:
+         a) indicadores de disponibilidade, tempo de resposta e chamados abertos, resolvidos e
+         pendentes por severidade;
+         b) lotes recebidos, importados, reprovados e reprocessados, com fonte, período, data de
+         corte e divergências;
+         c) execuções do agente de extração, dias úteis com dados D-1 publicados até as 8h, falhas
+         e recuperações;
+         d) pendências externas, com comprovação de comunicação ao responsável pela fonte;
+         e) pesquisa de satisfação: respostas coletadas por unidade e por canal, NPS do mês e
+         funcionamento de cada totem;
+         f) órteses e próteses: solicitações recebidas, entregas, fila e prazos vencidos no mês;
+         g) atualizações realizadas, melhorias implementadas, incidentes de segurança, backups e
+         testes de restauração;
+         h) horas do item 03 consumidas e saldo, quando houver.
+        2.5.6. O CONSÓRCIO terá acesso a esses relatórios a qualquer momento, inclusive pelo
+painel do contrato, permitindo o acompanhamento contínuo da operação e da manutenção.
+         2.5.7. A contratada deverá cumprir os seguintes níveis de serviço, verificados pelo fiscal
+a partir do relatório mensal e do painel do contrato; o descumprimento reiterado será tratado na
+forma da Seção 14:
+        INDICADOR                       META                                MEDIÇÃO / EXCLUSÃO
+                                                          Monitoramento sob responsabilidade da contratada;
+Disponibilidade SaaS         ≥ 99,5% por mês
+                                                          indisponibilidade do SIGES não é falha da plataforma
+                                                          Registro no sistema de chamados; solução ou contorno em até
+Resposta a chamado crítico   Até 4 horas
+                                                          24 horas
+Resposta a chamado
+                             Conforme item 2.5.2          Abertura, classificação e retorno inicial
+ordinário
+Processamento de arquivo     Até 4 horas úteis após       Excluídos arquivos inválidos, sem especificação ou com origem
+válido                       recepção                     indisponível
+                             100% dos lotes publicados
+Conciliação de importação                                 Lotes divergentes são bloqueados e comunicados
+                             com totais verificados
+                             Dados do dia útil anterior
+                                                          Excluídas indisponibilidade do SIGES e ausência de dado na
+Atualização D-1 útil         publicados até as 8h em ≥
+                                                          fonte, comprovadas pelos registros do agente
+                             95% dos dias úteis
+                             Reparo ou substituição em
+Equipamentos em comodato                                  Contado da abertura do chamado
+                             até 5 dias úteis
+                                                          Registro de sucesso, teste periódico de restauração e política de
+Cópia de segurança           Diária
+                                                          retenção
+Relatório mensal             Até o 5º dia útil            Conteúdo mínimo do item 2.5.5
+
+
+
+         2.6. DA COMPOSIÇÃO DA EQUIPE TÉCNICA
+         2.6.1. Para a plena execução dos serviços, o fornecedor deverá disponibilizar equipe
+técnica composta, no mínimo, por 02 (dois) profissionais qualificados na área de análise de
+sistemas, tecnologia da informação ou ciência de dados, com formação de nível superior ou
+técnico.
+       2.6.2. A equipe técnica deverá incluir os seguintes profissionais:
+       2.6.2.1. Analista de Sistemas / Implantação e Suporte (Responsável Técnico 1)
+       Qualificação: nível superior ou técnico em Análise de Sistemas, Tecnologia da
+Informação ou áreas correlatas.
+       Responsabilidades:
+       a) conduzir a implantação, a parametrização e o treinamento;
+       b) prestar suporte técnico contínuo ao CONSÓRCIO, às unidades e aos municípios;
+       c) administrar perfis, permissões e a segregação de acesso por território;
+       d) elaborar o relatório mensal e acompanhar os níveis de serviço.
+       2.6.2.2. Especialista em Dados e Integração (Responsável Técnico 2)
+       Qualificação: nível superior ou técnico em Desenvolvimento de Sistemas, Engenharia de
+Software, Ciência de Dados, Estatística, Tecnologia da Informação ou áreas afins.
+       Responsabilidades:
+       a) manter os leitores de arquivos, as regras de conciliação e o catálogo de indicadores;
+       b) operar as integrações com SIGTAP, CNES, IBGE e demais fontes autorizadas;
+       c) desenvolver e manter rotinas de segurança, backup, auditoria e proteção de dados;
+       d) criar e adaptar relatórios e painéis conforme as necessidades do CONSÓRCIO.
+        2.6.2.3. Os dois profissionais deverão estar presentes em Quixadá/CE nas atividades
+presenciais de implantação do item 01; nas ativações dos módulos, basta um deles.
+        2.6.3. As funções de Gerente Técnico (item 2.1.5) e de responsável por segurança da
+informação e proteção de dados poderão ser acumuladas pelos profissionais acima. Não se exige
+alocação exclusiva nem vínculo empregatício prévio: a equipe será indicada na assinatura do
+contrato, por declaração acompanhada de currículo, e poderá ser substituída por profissional de
+qualificação equivalente, com comunicação prévia ao fiscal.
+        2.6.4. A presença desses profissionais é imprescindível para garantir a conformidade
+técnica e operacional do software, considerando a complexidade dos dados assistenciais e a
+exigência de adaptação às necessidades do CONSÓRCIO PÚBLICO DE SAÚDE DA
+MICRORREGIÃO DE QUIXADÁ, com capacidade de resolução de problemas em tempo hábil,
+confiabilidade dos números e cumprimento da legislação vigente.
+       2.7. DOS REQUISITOS FUNCIONAIS E NÃO FUNCIONAIS
+        2.7.1. Os requisitos são classificados como E (essencial, exigido no aceite), C
+(condicionado à disponibilização ou validação da origem) e O (opcional evolutivo, não exigido
+no aceite).
+       2.7.2. Requisitos funcionais
+CÓD.       ÁREA                                               REQUISITO                                           TIPO
+RF01   Administração   Cadastro de consórcio, unidades, CNES, municípios e vigências de participação.               E
+RF02   Administração   Autenticação individual, perfis e trilha de auditoria.                                       E
+                       Segregação de escopo: gestor municipal não acessa dados reservados de outros
+RF03   Administração                                                                                               E
+                       municípios.
+RF04   Administração   Aceitar município de origem não consorciado sem tratá-lo como integrante.                   E
+                       Produção mensal por município, unidade, procedimento e ocupação quando presentes
+RF05   Assistencial                                                                                                E
+                       na fonte.
+RF06   Assistencial    Comparativo de competências e séries históricas sem duplicação de carga.                    E
+RF07   Assistencial    Indicadores de consultas, exames e procedimentos com conceitos separados.                   E
+                       Atendimentos/agendamentos/faltas: cálculo com denominador compatível e fonte
+RF08   Assistencial                                                                                                E
+                       declarada.
+                       Cadastro de nova unidade assistencial com painel próprio, sem redesenho da plataforma
+RF09   Assistencial                                                                                                O
+                       (não exigido nesta contratação).
+RF10   Pactuação       Cadastro e vigência de cota pactuada por município e procedimento.                          E
+                       Comparação pactuado × executado somente quando compatíveis as unidades de
+RF11   Pactuação                                                                                                   E
+                       medida.
+RF12   Pactuação       Registro de justificativas, revisão de metas e documentos de evidência.                     E
+RF13   Gestão          Relatórios por contrato de programa, metas, vigências e competências.                       E
+RF14   Gestão          Painel consolidado por direção, unidade e município.                                        E
+RF15   Gestão          Exportação PDF e planilha de indicadores aprovados.                                         E
+RF16   Gestão          Alertas de defasagem de fonte e de falhas de validação.                                     E
+RF17   Dados           Upload e leitura de XLS legado com layouts testados do SIGES.                               E
+                       Identificar município, grupo, ocupação, procedimento, valor e total em relatório
+RF18   Dados                                                                                                       E
+                       sintético.
+RF19   Dados           Detectar páginas, cabeçalhos e rodapés repetidos do relatório de impressão.                 E
+RF20   Dados           Preservar arquivo original, hash, lote, período, data da fonte e versão do leitor.          E
+RF21   Dados           Importação idempotente; reprocessar competência sem duplicação.                             E
+RF22   Dados           Manter revisão anterior e diferenças entre valores.                                         E
+RF23   Dados           Carga histórica mês a mês com fila, pausa, retomada e validação.                            E
+                       Atualização D-1 útil por meio do agente local: extração diária e dados do dia útil
+RF24   Dados                                                                                                       E
+                       anterior publicados até as 8h (ativação condicionada à credencial institucional).
+RF25   Dados           Exibir a diferença entre data da consulta e data real de atualização da fonte.              E
+RF26   Dados           Monitorar tempo de execução e impedir sobrecarga por paralelismo excessivo.                 E
+RF27   Integração      Importar dicionário SIGTAP por arquivo oficial, com versão.                                 E
+RF28   Integração      Importar dados cadastrais CNES por arquivo oficial, quando necessário.                      E
+RF29   Integração      Receber BPA/APAC autorizado e conciliar por competência e definição própria.                C
+RF30   Integração      Interfaces com FastMedic/SISCAN/IntegraSUS mediante documentação e autorização.             C
+RF31   Qualidade       Dicionário de campos, fórmulas e classificação de cada indicador.                           E
+                       Calcular a ocupação de vagas com os conceitos de ofertado, agendado, reserva,
+RF32   Qualidade                                                                                                   E
+                       extracota e confirmado do próprio SIGES.
+RF33   Segurança       TLS na plataforma, controle de privilégios, backups e restauração.                          E
+RF34   Segurança       Não usar dados assistenciais para treino de IA nem divulgar dados pessoais.                 E
+RF35   Operação        Relatório mensal de execução, chamados e lotes recebidos.                                   E
+RF36   Operação        Exportação integral de dados autorizados e documentação para transição.                     E
+                       Painel inicial por perfil com cards de produção validada, agendados, confirmados, faltas
+RF37   Gestão                                                                                                      E
+                       e situação da fonte.
+RF38   Assistencial    Separar primeira consulta e retorno quando a fonte permitir.                                C
+RF39   Assistencial    Exibir reserva e extracota como categorias distintas quando definidas na fonte.             C
+RF40   Assistencial    Acompanhar tempo de espera e retornos quando a fonte tiver granularidade suficiente.        C
+RF41   Território      Mapa dos municípios com indicadores agregados do período selecionado.                       O
+                       Indicadores por mil habitantes com população IBGE versionada, após validação
+RF42   Território                                                                                                  C
+                       metodológica.
+RF43   Contratos       Checklist mensal configurável por contrato de programa, indicador e evidência.              E
+RF44   Contratos       Registro de pareceres, ciência e encaminhamentos com autoria e data.                        E
+RF45   Gestão          Planos de ação com responsável, prazo, situação e evidência.                                E
+CÓD.        ÁREA                                              REQUISITO                                            TIPO
+                        Repositório documental versionado (contratos, atas, resoluções, evidências) com
+RF46   Gestão                                                                                                       E
+                        controle de acesso.
+                        Relatórios mensais, quadrimestrais e anuais em modelos institucionais do
+RF47   Gestão                                                                                                       E
+                        CONSÓRCIO.
+                        Notificações no sistema e por e-mail (defasagem, metas, lotes reprovados, prazos),
+RF48   Alertas                                                                                                      E
+                        configuráveis por perfil.
+                        Pré-visualização da importação com alerta de dados pessoais detectados e bloqueio de
+RF49   Dados                                                                                                        E
+                        publicação.
+RF50   Dados            Quarentena de arquivo inválido e relatório explicativo da reprovação.                       E
+                        Classificação de qualidade do lote (válido, parcial, pendente, bloqueado, obsoleto) e
+RF51   Dados                                                                                                        E
+                        ajuste manual com justificativa e aprovação.
+RF52   Dados            Indicação de período fechado, provisório ou reprocessado.                                   E
+                        Indicador sem base exibido como "indisponível", nunca zero; divisão por zero resulta
+RF53   Qualidade                                                                                                    E
+                        em indisponível.
+RF54   Qualidade        Versionamento de fórmulas com vigência e histórico de alteração.                            E
+                        MFA para perfis privilegiados, política de senhas, bloqueio por tentativas e expiração
+RF55   Segurança                                                                                                    E
+                        de sessão.
+                        Auditoria de login, exportação, alteração de permissão e reprocessamento, consultável
+RF56   Segurança                                                                                                    E
+                        pelo fiscal e pelo auditor.
+RF57   Segurança        Acesso de suporte temporário, com aprovação do CONSÓRCIO e registro.                        E
+RF58   Segurança        Proteção contra injeção de fórmulas em exportações CSV e planilha.                          E
+                        Interface responsiva em português, com ajuda contextual, tutoriais e perguntas
+RF59   Usabilidade                                                                                                  E
+                        frequentes.
+                        Telas principais com navegação por teclado, contraste adequado e textos alternativos
+RF60   Acessibilidade                                                                                               E
+                        (referência eMAG/WCAG 2.1 AA).
+                        Agente local em mini PC cedido em comodato, com fila, execução sequencial, janela de
+RF61   Integração       execução em dias úteis, pausa, retomada, suspensão e alerta ao expirar a sessão ou          E
+                        mudar o layout, operado remotamente.
+                        Cadastro de municípios por código IBGE e importação de estimativas populacionais
+RF62   Integração                                                                                                   E
+                        oficiais.
+                        Painel público opcional de agregados aprovados, com supressão de células de risco de
+RF63   Transparência                                                                                                O
+                        reidentificação.
+RF64   Financeiro       Contratos de rateio, obrigações por ente e repasses previstos/realizados (informativo).     O
+RF65   Governança       Registro de riscos com probabilidade, impacto, responsável e tratamento.                    O
+                        Minutas de síntese mensal a partir de indicadores validados, com revisão humana
+RF66   IA                                                                                                           O
+                        obrigatória, sem dados pessoais e desativável.
+RF67   Operação         Painel do contrato para o fiscal (disponibilidade, chamados, lotes e níveis de serviço).    E
+RF68   Operação         Ambiente de homologação separado do ambiente de produção.                                   E
+                        API documentada (padrão OpenAPI) de leitura de indicadores para integrações futuras
+RF69   Integração                                                                                                   O
+                        autorizadas.
+                        Identidade institucional do CONSÓRCIO nos relatórios e painéis, com isolamento
+RF70   Administração                                                                                                E
+                        lógico da base.
+                        Modo de apresentação para a TV cedida em comodato, com rotação automática de
+RF71   Painéis                                                                                                      E
+                        painéis agregados e navegação interativa.
+                        Monitoramento remoto do agente e dos equipamentos, com alerta automático de falha
+RF72   Operação                                                                                                     E
+                        da extração diária e registro de cada execução.
+                        Credencial institucional do SIGES guardada criptografada no mini PC, nunca enviada à
+RF73   Segurança                                                                                                    E
+                        nuvem, com troca periódica de senha e revogação pelo CONSÓRCIO.
+                        Importação da PPC por planilha, com validação de campos, rejeição de duplicidade e
+RF74   Pactuação                                                                                                    E
+                        de vigência sobreposta, e histórico de versões.
+                        Cruzamento PPC × produção por competência, município, unidade e procedimento,
+RF75   Pactuação                                                                                                    E
+                        com percentual, saldo e excedente.
+                        Cruzamento entre fontes do mesmo período, com relatório de divergências por
+RF76   Qualidade                                                                                                    E
+                        município, procedimento e competência.
+                        Desdobramento hierárquico de metas e indicadores (consórcio, unidade, município,
+RF77   Análise          instrumento, meta, grupo/subgrupo/forma SIGTAP, procedimento), com filtros                  E
+                        combináveis.
+ CÓD.          ÁREA                                                 REQUISITO                                           TIPO
+                              Comparação de competências: mês anterior, mesmo mês do ano anterior, acumulado e
+ RF78    Análise                                                                                                         E
+                              dois períodos escolhidos, com variação absoluta e percentual.
+                              Contratos e pactuações plurianuais divididos em períodos, com aditivos e repactuações
+ RF79    Contratos                                                                                                       E
+                              por data de efeito e apuração pela meta vigente em cada competência.
+                              Histórico de cadastros (participação de municípios, CNES, SIGTAP, metas) com início
+ RF80    Cadastros                                                                                                       E
+                              e fim, consultável por data.
+                              Questionários configuráveis por unidade (Policlínica e CEO) e setor, com escala, NPS,
+ RF81    Satisfação                                                                                                      E
+                              múltipla escolha e pergunta aberta, versionados.
+                              Coleta em totem em modo quiosque, com operação sem internet e sincronização sem
+ RF82    Satisfação                                                                                                      E
+                              duplicidade, e por QR code ou link.
+                              Respostas anônimas por padrão; identificação apenas opcional, com consentimento e
+ RF83    Satisfação                                                                                                      E
+                              finalidade informada.
+                              Painéis de NPS, CSAT, taxa de resposta e comentários por unidade, setor e período,
+ RF84    Satisfação                                                                                                      E
+                              com alertas e exportação; a equipe de cada unidade vê apenas os seus resultados.
+ RF85    Satisfação           Bloqueio de respostas em série no totem e registro de anomalias.                           E
+                              Cadastro de solicitações de órteses, próteses e meios auxiliares de locomoção da
+ RF86    OPM                                                                                                             E
+                              Policlínica.
+ RF87    OPM                  Fluxo por etapas configuráveis, com datas, responsáveis, prazos e alertas.                 E
+                              Fila por tipo, município e prioridade, com posição, tempo de espera e justificativa
+ RF88    OPM                                                                                                             E
+                              obrigatória para alterar a ordem.
+ RF89    OPM                  Registro de fornecedores, prazos de entrega e garantias, vinculados a contrato ou ata.     E
+                              Painéis e relatórios de fila, tempo médio, entregas e prazos vencidos; gestor municipal
+ RF90    OPM                                                                                                             E
+                              vê apenas agregados do próprio município.
+ RF91    OPM                  Dados nominais restritos à equipe de OPM autorizada, com registro de cada consulta.        E
+ RF92    OPM                  Importação de planilha da fila existente para carga inicial, com validação.                E
+
+
+
+         2.7.3. Caso um requisito essencial dependa de dados inexistentes na fonte, será aferida a
+capacidade do sistema de demonstrar a ausência ou a defasagem e de importar dados sintéticos,
+nunca a fabricação de dados. A classificação C não autoriza obrigação indeterminada: sua
+exigibilidade depende dos insumos documentados e aceitos previamente. Itens O poderão ser
+ofertados sem custo ou executados pelo item 03.
+         2.7.4. Requisitos não funcionais
+ CÓD.        ATRIBUTO                                                    REQUISITO
+                                Disponibilidade mensal ≥ 99,5%, excluídas paradas programadas comunicadas com 48 h de
+ RNF01   Disponibilidade
+                                antecedência e realizadas fora do horário comercial.
+                                Painéis e consultas carregados em até 5 segundos em 95% das requisições, com volume de
+ RNF02   Desempenho
+                                referência de 12 competências.
+ RNF03   Capacidade             Suportar ao menos 100 usuários cadastrados e 30 simultâneos sem degradação.
+ RNF04   Compatibilidade        Funcionamento nas duas últimas versões estáveis dos navegadores Chrome, Edge e Firefox.
+ RNF05   Comunicação segura     HTTPS com TLS 1.2 ou superior em todas as conexões.
+ RNF06   Criptografia           Criptografia de dados e backups em repouso.
+                                Backup diário, retenção mínima de 30 dias e teste de restauração ao menos trimestral, com
+ RNF07   Backup
+                                registro.
+ RNF08   Continuidade           Ponto de recuperação (RPO) ≤ 24 horas e tempo de recuperação (RTO) ≤ 8 horas úteis.
+ RNF09   Auditoria              Logs de auditoria imutáveis, retidos durante a vigência e entregues na transição.
+ RNF10   Localização            Idioma português do Brasil, datas no formato dd/mm/aaaa e fuso horário America/Fortaleza.
+ RNF11   Ambientes              Separação entre homologação e produção; dados reais não serão usados em desenvolvimento.
+ RNF12   Vulnerabilidades       Correção de vulnerabilidade crítica em até 7 dias corridos da divulgação ou detecção.
+                                Credenciais e chaves guardadas em cofre próprio, nunca em código-fonte ou arquivos de
+ RNF13   Segredos
+                                configuração abertos.
+ RNF14   Upload                 Aceitar arquivos de até 20 MB por envio, com verificação de formato e de conteúdo malicioso.
+                                Guarda dos arquivos originais importados durante a vigência, em armazenamento de acesso
+ RNF15   Retenção
+                                restrito.
+ RNF16   Portabilidade          Exportação integral em formato aberto (CSV ou equivalente) com dicionário de dados.
+ CÓD.         ATRIBUTO                                                     REQUISITO
+                                   Monitoramento de disponibilidade, filas, tempo de processamento e erros, com alertas à equipe
+ RNF17     Observabilidade
+                                   da contratada.
+                                   Manual do usuário, guia de operação e registro de versões (changelog) atualizados a cada nova
+ RNF18     Documentação
+                                   versão.
+
+
+
+    2.8. DAS INTEGRAÇÕES, DA MIGRAÇÃO E DA SINCRONIZAÇÃO DE
+DADOS
+        2.8.1. Premissas verificadas no SIGES. O SIGES disponibiliza relatórios em formatos
+que incluem PDF, HTML, imagem, Excel e Word; o arquivo Excel baixado é XLS binário legado
+(97–2003), com cabeçalhos, rodapés e totais em posições de impressão. No levantamento de
+23/11/2026, 14 relatórios exibiam atualização até D-1. A existência de API de integração não foi
+demonstrada. Os conceitos de vagas (ofertadas, agendadas, reservas, extracota e confirmadas) são
+os do próprio SIGES, e os relatórios serão importados e exibidos segregados por município,
+conforme o filtro aplicado na extração.
+          2.8.2. Relatórios de referência:
+  ID             RELATÓRIO / FONTE                          DADOS CANDIDATOS                              SITUAÇÃO
+           Procedimento por Município —            Município, ocupação, procedimento,
+  R01                                                                                            Núcleo da implantação
+           Sintético                               quantidade
+           Atendimentos por Especialidade —
+  R02                                              Ocupação/especialidade e total                Núcleo da implantação
+           Sintético
+                                                   Agendados, confirmados, oferecidos,
+  R03      RIG — Exames                                                                          Núcleo da implantação
+                                                   SIGTAP, mês (anual)
+                                                   Atividade, turno, primeira vez, retorno,
+  R04      Vagas Agendadas × Ofertadas                                                           Núcleo da implantação
+                                                   reservas, extracota
+  R05      Pacientes Faltosos — Sintético          Faltas por contexto, sem dados nominais       Núcleo da implantação
+           Agendamentos por Profissional —
+  R06                                              Agendamentos por período/município            Núcleo da implantação
+           Sintético
+ R07/R0    Programação Pactuada Consorcial /       Vigência, unidade, município, procedimento,   Importação por planilha
+   8       PPC                                     quantidade                                    fornecida pelo CONSÓRCIO
+                                                                                                 Condicionado; pode conter
+  R09      BPA/APAC                                Produção por competência
+                                                                                                 dado pessoal
+
+
+
+          2.8.3. Classificação das integrações:
+          FONTE                   ENTREGA EXIGÍVEL                DEPENDÊNCIA EXTERNA                        ACEITE
+                             Agente local de extração diária e   Credencial institucional e      Extrair, conciliar totais e
+SIGES / relatórios
+                             leitor XLS, com importação          autorização da Secretaria da    publicar D-1 útil com
+sintéticos
+                             automática                          Saúde do Estado                 rastreabilidade
+                             Importador de tabela/arquivo        Disponibilidade dos arquivos    Reconhecer CNES e período
+CNES
+                             oficial pertinente                  públicos                        cadastral
+                             Importador da tabela oficial de     Versões publicadas pelo         Vincular código e versão, sem
+SIGTAP
+                             procedimentos                       Ministério da Saúde             mapeamento textual arbitrário
+                             Códigos de municípios e                                             Municípios validados por
+IBGE                                                             Publicação oficial
+                             estimativas populacionais                                           código
+                             Preparar recepção e conciliação     Fornecimento autorizado;        Amostra sintética; real após
+BPA/APAC
+                             por competência                     possível dado pessoal           autorização
+FastMedic / SISCAN /         Interface futura por arquivo ou     Documentação e acesso formal    Plano técnico após entrega dos
+IntegraSUS                   API documentada                     de terceiros                    insumos
+                             Entrada por planilha/CSV de         Disponibilidade de arquivo e    Fonte e competência, sem
+Sistemas administrativos
+                             dados consolidados                  aprovação                       duplicar a contabilidade
+        2.8.4. Carga histórica mensal:
+        a) construir fila persistente de relatório × competência, executada pelo agente com uma
+        geração por vez, na janela de execução;
+        b) guardar arquivo original, hash SHA-256, datas, filtros utilizados, identificação do lote,
+        versão do leitor e resultado das validações;
+        c) para relatórios mensais, executar mês a mês; se a geração ultrapassar limites,
+        fragmentar por semanas ou dias somente se o layout e os filtros permitirem consolidação
+        sem dupla contagem;
+        d) proibir publicação se a soma das linhas não corresponder aos totais do arquivo ou se
+        houver perda de períodos;
+        e) permitir retomada após interrupção e reprocessamento de competências específicas;
+        dados corrigidos substituem apenas a visão vigente, com histórico preservado;
+        f) relatórios anuais (como o RIG) serão reimportados no ano corrente em frequência
+        compatível, sem simular filtro diário inexistente.
+        2.8.5. Sincronização e meta D-1 útil:
+        a) o agente executará em dias úteis, na janela padrão das 5h às 7h30, sem execução em
+        fins de semana e feriados;
+        b) os dados do dia útil anterior deverão estar publicados até as 8h; a execução de segunda-
+        feira ou do primeiro dia útil após feriado recupera todo o período anterior, incluindo
+        eventual atendimento em sábado ou mutirão registrado no SIGES;
+        c) a rotina consulta a data efetivamente disponibilizada pela origem; se o D-1 não estiver
+        disponível, registra a última data válida e alerta, pois o horário do download não prova a
+        atualidade do dado;
+        d) o mês corrente e o anterior serão reprocessados semanalmente para captar retificações,
+        e cada competência terá fechamento mensal versionado;
+        e) falhas do SIGES ou ausência de dado na fonte, documentadas pelos registros do agente,
+        não serão computadas como descumprimento da contratada.
+        2.8.6. Ciclo de vida do lote:
+       SITUAÇÃO                                                   SIGNIFICADO
+PENDENTE                       Tarefa criada, aguardando execução ou envio do arquivo
+EM EXECUÇÃO / ARQUIVO
+                               Geração ou recebimento em andamento; arquivo armazenado com hash
+RECEBIDO
+VALIDANDO                      Leitura, verificação de layout, totais de controle e semântica
+REPROVADO                      Erro de formato, total ou semântica; arquivo em quarentena, sem efeito nos painéis
+APROVADO / PUBLICADO           Validações aprovadas; torna-se vigente apenas para o período e as dimensões que cobre
+                               Nova versão aprovada para o mesmo recorte; versão anterior preservada e diferenças
+REVISÃO POSTERIOR
+                               registradas
+
+
+
+        2.8.7. Regras do agendador de extração:
+         REGRA                                                COMPORTAMENTO
+                         Dias úteis, das 5h às 7h30, com novas tentativas até as 23h; sem execução em fins de semana e
+Janela de execução
+                         feriados; outro horário só com autorização do CONSÓRCIO
+Concorrência             Uma geração por vez na fonte, salvo autorização específica
+          REGRA                                                   COMPORTAMENTO
+                              Intervalo mínimo de 30 segundos entre solicitações e tempo máximo de 15 minutos por relatório,
+Intervalo e duração
+                              ajustáveis pelo CONSÓRCIO
+Tentativas                    Até duas novas tentativas após falha transitória, com intervalo progressivo
+Sessão expirada               Novo login automático com a credencial institucional; se o login falhar, suspender e alertar
+                              Pausar automaticamente se o tempo de resposta exceder o limite configurado e retomar mais
+Aplicação lenta
+                              tarde
+Suspensão pelo
+                              Interrupção imediata a pedido do gestor ou da unidade, por canal registrado
+CONSÓRCIO
+Estação desligada             Pendência persistida; retomada quando disponível
+Arquivo danificado            Quarentena, registro e não publicação
+Alteração de layout           Suspender o leitor daquele tipo e abrir manutenção adaptativa
+Acesso não autorizado         Não tentar contornar; encerrar e registrar o bloqueio
+
+
+
+         2.8.8. Proteção e limites da automação:
+         a) Credencial: usuário técnico institucional do SIGES, fornecido pelo CONSÓRCIO e
+         autorizado pelo gestor do sistema, com perfil somente de leitura e restrito aos relatórios
+         sintéticos; é vedado o uso de login pessoal de servidor;
+         b) Guarda: credencial armazenada criptografada no mini PC, nunca transmitida ao
+         ambiente em nuvem nem exibida em telas ou registros; troca periódica de senha e
+         revogação imediata a pedido do CONSÓRCIO;
+         c) Limites: o agente usa apenas as funções normais da interface, não captura cookies ou
+         tokens de terceiros, não contorna autenticação ou controles de rede, não acessa
+         prontuários ou relatórios nominais e envia à plataforma apenas os arquivos dos relatórios
+         autorizados;
+         d) Rede: o mini PC fica na rede da unidade; o acesso remoto da contratada usa canal
+         seguro com autenticação de múltiplos fatores e registro, sem abrir a rede da unidade a
+         terceiros;
+         e) Revogação: o CONSÓRCIO pode suspender ou revogar a extração a qualquer
+         momento, sem interrupção da plataforma.
+         2.8.9. Contrato de dados de cada fonte. Nenhuma integração será homologada sem
+documento que registre, no mínimo: (1) responsável pelo sistema de origem; (2) natureza do
+acesso e autorização; (3) identificador do relatório ou conjunto de dados; (4) meio (upload, agente
+autorizado, SFTP ou API documentada); (5) formato e versão; (6) campos e tipos; (7)
+granularidade e chave de deduplicação; (8) significado de município e unidade; (9) competência,
+evento, data de corte e horário de atualização; (10) regras de histórico e correção retroativa; (11)
+classificação de dados pessoais; (12) regras de validação e total de controle; (13) critérios de
+aceite; (14) política de erro, nova tentativa e suspensão; (15) restrições de publicação e retenção.
+         2.9. DO CATÁLOGO INICIAL DE INDICADORES
+        2.9.1. O sistema deverá oferecer, no mínimo, os indicadores abaixo, cuja definição final
+será validada com o responsável técnico assistencial do CONSÓRCIO durante a implantação.
+Estados: OBS (observado na fonte, inclusive conceitos definidos pelo próprio SIGES), VAL
+(pendente de validação) e COND (condicionado à fonte).
+     INDICADOR                              DEFINIÇÃO                             FONTE CANDIDATA              ESTADO
+                           Soma de procedimentos registrados, por corte e
+Procedimentos realizados                                                         R01 / R02                       OBS
+                           classificação
+      INDICADOR                                DEFINIÇÃO                          FONTE CANDIDATA           ESTADO
+                           Quantidade específica de consultas, sem confundir
+Consultas realizadas                                                             R01 e dados específicos       VAL
+                           com todos os procedimentos
+                           Soma de itens agendados segundo a definição do
+Exames agendados                                                                 R03                           OBS
+                           RIG
+                           Soma confirmada segundo o RIG; não presumir
+Exames confirmados                                                               R03                           OBS
+                           realizados
+                           (agendados − confirmados) / agendados, quando
+Absenteísmo do RIG                                                               R03                           OBS
+                           agendados > 0
+                           Faltas / denominador validado para o mesmo
+Taxa de faltas municipal                                                         R05 + R06                     VAL
+                           universo
+                           Vagas utilizadas / ofertadas, conforme os conceitos
+Ocupação de vagas                                                                R04                           OBS
+                           do SIGES
+                           Quantidade comparável realizada / quantidade
+Execução da pactuação                                                            PPC + produção               COND
+                           pactuada
+Tempo médio de espera      Dias entre eventos definidos na fonte                 Relatórios de espera          VAL
+                           Retornos / primeiro atendimento ou outro
+Retornos                                                                         Relatório de retorno          VAL
+                           denominador aprovado
+Produção registrada ×
+                           Diferença ou razão entre bases compatíveis no mês     R01 / R09                    COND
+BPA
+Produção por mil
+                           Produção do município / população IBGE × 1.000        R01 + IBGE                    VAL
+habitantes
+Defasagem informacional    Data corrente menos última data validada da origem    Metadados de lote          Obrigatório
+                           Lotes publicados válidos / lotes elegíveis, por
+Confiabilidade da carga                                                          Auditoria de cargas       Recomendado
+                           período
+Cumprimento de metas       Resultado apurado / meta pactuada, se comparáveis     Contrato + indicador       Obrigatório
+                           % promotores − % detratores, por unidade, setor e
+NPS                                                                              Módulo de satisfação       Obrigatório
+                           período
+Índice de satisfação
+                           Respostas satisfeitas / respostas válidas             Módulo de satisfação       Obrigatório
+(CSAT)
+                          Respostas válidas / atendimentos do mesmo período
+Taxa de resposta                                                                 Satisfação + produção         VAL
+                          e unidade
+                          Solicitações não entregues, por tipo, município e
+Fila de OPM                                                                      Módulo de OPM              Obrigatório
+                          prioridade
+Tempo médio de espera de Média de dias entre solicitação e entrega, por tipo e
+                                                                                 Módulo de OPM              Obrigatório
+OPM                       município
+Prazo de entrega cumprido Entregas no prazo / entregas no período                Módulo de OPM              Obrigatório
+
+
+
+        2.9.2. Regras essenciais: divisão por zero resulta em indicador indisponível; ausência de
+dados não equivale a zero; todas as fórmulas são versionadas; não se somam contagens de
+populações diferentes; cada período é identificado como fechado, provisório ou reprocessado;
+procedimento ≠ atendimento ≠ pessoa atendida; confirmado ≠ necessariamente realizado ou
+faturado; ranking entre municípios não será apresentado como medida automática de qualidade
+assistencial.
+     2.10. DA PROTEÇÃO DE DADOS PESSOAIS E DA SEGURANÇA DA
+INFORMAÇÃO
+       2.10.1. Papéis: o CONSÓRCIO atua como controlador e a CONTRATADA como
+operadora (art. 5º, VI e VII, da LGPD). O CONSÓRCIO indicará seu encarregado; a
+CONTRATADA indicará contato responsável por privacidade.
+         2.10.2. Finalidade e minimização: a plataforma trata, como regra, dados agregados.
+CPF, CNS, prontuários, exames nominais e dados clínicos individualizados ficam fora do escopo
+inicial. Nomes de profissionais presentes em arquivos de origem são dados pessoais e serão
+minimizados, protegidos e não enviados a serviços externos.
+        2.10.3. Reidentificação: agregados com contagens muito pequenas em recortes públicos
+serão suprimidos ou agrupados, conforme regra aprovada pelo CONSÓRCIO.
+       2.10.4. Controle de acesso: perfis por papel, unidade, município, ação e finalidade;
+administradores técnicos não herdam automaticamente acesso a dados; acessos de suporte serão
+temporários, aprovados e registrados.
+        2.10.5. Medidas técnicas: TLS, criptografia em repouso, MFA para perfis privilegiados,
+registros de auditoria, cofre de segredos, gestão de vulnerabilidades, separação de ambientes e
+backups testados.
+        2.10.6. Incidentes: comunicação ao CONSÓRCIO em até 24 horas da ciência, com
+natureza dos dados, titulares possivelmente afetados, medidas adotadas e plano de mitigação, para
+que o controlador avalie a comunicação à ANPD e aos titulares.
+       2.10.7. Direitos dos titulares: a CONTRATADA apoiará o CONSÓRCIO no
+atendimento de requisições de titulares, nos prazos legais.
+       2.10.8. Suboperadores: relação dos provedores utilizados (hospedagem, e-mail,
+monitoramento), com comunicação prévia de substituição.
+        2.10.9. Inteligência artificial: vedado o uso de dados do CONSÓRCIO para treinamento
+de modelos; eventual recurso de IA (RF66) usará somente indicadores agregados validados, com
+revisão humana e possibilidade de desativação.
+        2.10.10. Retenção e eliminação: dados e arquivos mantidos durante a vigência; ao
+término, exportação, conferência e eliminação certificada, ressalvadas as hipóteses legais de
+guarda.
+         2.10.11. Agente e credencial: o mini PC terá disco criptografado; a credencial
+institucional observará o item 2.8.8; os arquivos baixados serão apagados do mini PC após a
+importação confirmada.
+       2.10.12. TV de painéis: instalada em ambiente de acesso restrito e limitada a indicadores
+agregados autorizados, sem dados pessoais.
+       2.10.13. Pesquisa de satisfação: respostas anônimas por padrão; os totens não coletam
+imagem, documento ou outro dado identificador; comentários abertos com dado pessoal
+informado espontaneamente serão mascarados nos painéis.
+        2.10.14. Órteses e próteses: o módulo trata dados pessoais sensíveis de saúde (art. 11 da
+LGPD), limitados ao necessário para a concessão; acesso restrito à equipe de OPM, registro de
+cada consulta, exportação nominal apenas por perfil autorizado e exibição apenas de agregados
+nos painéis municipais e na TV.
+        2.10.15. Auditoria: a CONTRATADA disponibilizará evidências do cumprimento
+destas medidas quando solicitadas pela fiscalização ou pelo controle interno.
+        2.10.16. Termo de confidencialidade: na assinatura do contrato, a CONTRATADA
+firmará termo de confidencialidade e de compromisso de tratamento de dados, pelo qual se obriga
+a manter sigilo sobre os dados e informações a que tiver acesso, durante a vigência e após o
+término; usá-los exclusivamente para a execução do objeto, conforme instruções documentadas
+do CONSÓRCIO; restringir o acesso aos profissionais estritamente necessários, que firmarão
+compromisso equivalente; não os reproduzir, transferir ou divulgar a terceiros, nem utilizá-los
+para treinamento de modelos de inteligência artificial; comunicar incidentes em até 24 horas; e
+devolvê-los ou eliminá-los ao término, mediante declaração.
+3. PROVA DE CONCEITO - AVALIAÇÃO TÉCNICA DO SISTEMA
+        3.1. DA JUSTIFICATIVA
+        A exigência de prova de conceito (PoC — Proof of Concept) em processo de contratação
+para a locação de sistemas é prática fundamental para assegurar a qualidade, a eficácia e a
+adequação da solução às necessidades específicas do CONSÓRCIO.
+       O § 3º do art. 17 da Lei nº 14.133/2021 dispõe sobre a possibilidade de prova de conceito,
+nos seguintes termos:
+            "§ 3º Desde que previsto no edital, na fase a que se refere o inciso IV do caput deste
+            artigo, o órgão ou entidade licitante poderá, em relação ao licitante provisoriamente
+            vencedor, realizar análise e avaliação da conformidade da proposta, mediante
+            homologação de amostras, exame de conformidade e prova de conceito, entre outros
+            testes de interesse da Administração, de modo a comprovar sua aderência às
+            especificações definidas no termo de referência ou no projeto básico."
+        No presente objeto, a verificação prática é especialmente necessária porque o risco central
+não é a existência de telas, mas a correção dos números: leitura de arquivos legados com
+cabeçalhos e rodapés repetidos, conciliação de totais, não duplicação em reprocessamentos e
+isolamento entre municípios. Esses atributos não são verificáveis por simples declaração ou
+catálogo.
+        A prova de conceito reduz o risco de falhas na implantação, permite testar
+antecipadamente as funcionalidades e assegura que a solução contratada seja eficiente na prática,
+e não apenas teoricamente adequada. A prova de conceito constará expressamente do aviso de
+contratação direta.
+        3.2. Após a análise e classificação das propostas, o fornecedor classificado
+provisoriamente em primeiro lugar deverá passar por avaliação prática (prova de conceito), no
+prazo de 02 (dois) dias úteis contados a partir do primeiro dia útil subsequente à convocação
+realizada pelo agente de contratação, sem hipótese de prorrogação, sob pena de desclassificação,
+em local, dia e horário de início da apresentação definidos na convocação.
+        3.3. A prova de conceito consistirá na demonstração das funcionalidades e qualidades
+sistêmicas para fins de comprovação de compatibilidade com as especificações deste Projeto
+Básico, com duração máxima de 6 (seis) horas, que poderão ser divididas em dois turnos no
+mesmo dia.
+        3.4. O atendimento dos itens deverá estar plenamente convergente com o detalhamento
+constante das respectivas especificações deste Projeto Básico e do roteiro do item 3.11.
+       3.5. A prova de conceito será acompanhada, examinada e avaliada pela Comissão Técnica
+de Avaliação designada pela administração.
+        3.5.1. A apresentação das funcionalidades deverá ser realizada presencialmente nas
+instalações do CONTRATANTE, em Quixadá/CE, com equipamentos do próprio fornecedor, não
+sendo admitida demonstração remota.
+        3.5.2. A PoC será realizada exclusivamente com o pacote de dados sintéticos divulgado
+com o aviso a todos os interessados. É vedada a exigência de credenciais do SIGES, acesso à rede
+da Secretaria da Saúde, dados reais de pacientes, integração real com sistemas de terceiros ou
+desenvolvimento não remunerado de funcionalidade nova. O agente de extração será demonstrado
+em ambiente simulado próprio do fornecedor, que reproduza login, seleção de filtros e exportação
+de arquivo XLS.
+        3.6. A prova de conceito abordará o atendimento às funções descritas e às funcionalidades
+previstas neste Projeto Básico e no questionário de avaliação, inclusos os respectivos subitens.
+        3.6.1. Questionário de avaliação (os itens marcados "E" na coluna ELIM. são
+eliminatórios; a correspondência com os testes POC01 a POC27 está no item 3.11):
+         1. INTEGRAÇÃO E IMPORTAÇÃO DE DADOS
+ Nº                                  CRITÉRIO DE AVALIAÇÃO                                           ELIM.   SIM   NÃO
+       O sistema importa o arquivo XLS sintético com cabeçalhos, rodapés e quebras de página
+ 1.1                                                                                                  E      ☐     ☐
+       repetidos, reconhecendo município, ocupação, procedimento e quantidade?
+ 1.2   A soma apurada fecha o total geral e os subtotais municipais do arquivo de teste?              E      ☐     ☐
+       O sistema reconhece município presente no arquivo e ausente do cadastro como origem
+ 1.3                                                                                                  E      ☐     ☐
+       externa, sem incluí-lo entre os consorciados?
+       O reprocessamento da mesma competência ocorre sem duplicação, mantendo a versão
+ 1.4                                                                                                  E      ☐     ☐
+       anterior consultável e as diferenças entre cargas?
+       O sistema impede a publicação de arquivo adulterado com total divergente e informa o
+ 1.5                                                                                                  E      ☐     ☐
+       motivo da reprovação?
+       Cada importação registra fonte, hash, competência, data e hora, usuário, resultado e versão
+ 1.6                                                                                                  E      ☐     ☐
+       do leitor?
+
+
+
+         2. FUNCIONALIDADE DO SISTEMA
+ Nº                                   CRITÉRIO DE AVALIAÇÃO                                          ELIM.   SIM   NÃO
+       O sistema exibe a série histórica de três competências fictícias por município, sem
+ 2.1                                                                                                  E      ☐     ☐
+       duplicação?
+       O sistema distingue consultas, exames e procedimentos e exibe "indisponível", e não zero,
+ 2.2                                                                                                  E      ☐     ☐
+       para indicador sem base?
+       O sistema bloqueia a comparação pactuado × executado quando as unidades de medida
+ 2.3                                                                                                  E      ☐     ☐
+       são incompatíveis?
+       O sistema permite cadastrar meta de contrato de programa com competência, valor de
+ 2.4                                                                                                  —      ☐     ☐
+       referência, apuração e justificativa?
+       O sistema gera relatório em PDF ou planilha com filtros, competência e data de corte, sem
+ 2.5                                                                                                  E      ☐     ☐
+       informação nominal?
+       O sistema emite alerta de defasagem quando a última data válida da fonte é anterior a D-
+ 2.6                                                                                                  —      ☐     ☐
+       1?
+
+
+
+         3. USABILIDADE E ACESSIBILIDADE
+ Nº                                 CRITÉRIO DE AVALIAÇÃO                                            ELIM.   SIM   NÃO
+ 3.1   A interface do sistema é clara, intuitiva e fácil de navegar para os usuários?                 —       ☐     ☐
+ 3.2   As funcionalidades são acessíveis em poucos cliques, sem complexidade excessiva?               —       ☐     ☐
+ 3.3   O sistema é utilizável em dispositivos móveis (layout responsivo)?                             —       ☐     ☐
+ 3.4   As telas principais permitem navegação por teclado e apresentam contraste adequado?            —       ☐     ☐
+
+
+
+         4. SEGURANÇA E CONTROLE DE ACESSO
+ Nº                                   CRITÉRIO DE AVALIAÇÃO                                          ELIM.   SIM   NÃO
+       É possível criar um gestor do consórcio e gestores de dois municípios, cada um restrito ao
+ 4.1                                                                                                  E      ☐     ☐
+       próprio território, inclusive na exportação?
+       O controle de acesso é baseado em permissões configuráveis por perfil, unidade e
+ 4.2                                                                                                  —      ☐     ☐
+       município?
+       Os dados são criptografados durante o armazenamento e a transmissão (demonstração ou
+ 4.3                                                                                                  —      ☐     ☐
+       evidência técnica)?
+ 4.4   Existe auditoria que registre login, exportação, alteração de permissão e reprocessamento?     —      ☐     ☐
+ 4.5   Há autenticação de múltiplos fatores para perfis privilegiados?                                —      ☐     ☐
+        5. DESEMPENHO E ESTABILIDADE
+Nº                               CRITÉRIO DE AVALIAÇÃO                                           ELIM.   SIM   NÃO
+      O sistema apresenta bom desempenho com o volume do pacote de teste e usuários
+5.1                                                                                               —      ☐     ☐
+      simultâneos?
+5.2   O sistema funciona de maneira estável durante toda a demonstração?                          —      ☐     ☐
+      O tempo de resposta é adequado (painéis carregados em até 5 segundos no volume de
+5.3                                                                                               —      ☐     ☐
+      teste)?
+
+
+
+        6. BACKUP E RECUPERAÇÃO DE DADOS
+Nº                                 CRITÉRIO DE AVALIAÇÃO                                         ELIM.   SIM   NÃO
+6.1   O sistema implementa rotinas automáticas de backup (evidência de configuração)?             —       ☐     ☐
+6.2   O sistema permite a recuperação de dados de forma eficiente em caso de falhas?              —       ☐     ☐
+6.3   A política de retenção de backups está clara e é eficaz para prevenir a perda de dados?     —       ☐     ☐
+
+
+
+        7. DOCUMENTAÇÃO E SUPORTE
+Nº                                CRITÉRIO DE AVALIAÇÃO                                          ELIM.   SIM   NÃO
+7.1   A documentação técnica é clara e detalha os processos operacionais e de manutenção?         —       ☐     ☐
+7.2   O fornecedor apresenta canal e fluxo de suporte compatíveis com os prazos do item 2.5?      —       ☐     ☐
+7.3   O sistema oferece recursos de autoajuda, como tutoriais ou perguntas frequentes?            —       ☐     ☐
+
+
+
+        8. AGENTE DE EXTRAÇÃO AUTOMATIZADA
+Nº                                 CRITÉRIO DE AVALIAÇÃO                                         ELIM.   SIM   NÃO
+      O agente faz login com credencial guardada de forma criptografada, seleciona filtros e
+8.1                                                                                               E      ☐     ☐
+      baixa o arquivo XLS no ambiente simulado, sem intervenção humana?
+      O agente executa a fila em sequência, respeita a janela de horário configurada e um
+8.2                                                                                               E      ☐     ☐
+      relatório por vez?
+      Após interrupção forçada, o agente retoma a fila do ponto em que parou, sem duplicar
+8.3                                                                                               E      ☐     ☐
+      dados?
+      Ao expirar a sessão ou mudar o layout da tela, o agente suspende a execução e emite
+8.4                                                                                               E      ☐     ☐
+      alerta?
+      Fica demonstrado que a credencial não é enviada ao ambiente em nuvem e que o arquivo
+8.5                                                                                               E      ☐     ☐
+      baixado é importado e conciliado automaticamente?
+
+
+
+        9. PACTUAÇÃO, CONTRATOS E CRUZAMENTO DE DADOS
+Nº                                 CRITÉRIO DE AVALIAÇÃO                                         ELIM.   SIM   NÃO
+      O sistema importa a PPC sintética, valida os campos e rejeita a linha duplicada e a
+9.1                                                                                               E      ☐     ☐
+      vigência sobreposta do arquivo de teste?
+      O sistema confronta a PPC com a produção de três competências e mostra pactuado,
+9.2                                                                                               E      ☐     ☐
+      executado, percentual, saldo e excedente por município e procedimento?
+      O sistema confronta dois relatórios do mesmo período e lista as divergências por
+9.3                                                                                               E      ☐     ☐
+      município, procedimento e competência?
+      É possível desdobrar uma meta do consórcio até unidade, município, subgrupo SIGTAP e
+9.4                                                                                               E      ☐     ☐
+      procedimento, com filtros combinados e exportação respeitando os filtros?
+      O sistema compara mês com mês anterior, mês com o mesmo mês do ano anterior e dois
+9.5                                                                                               E      ☐     ☐
+      períodos escolhidos, com variação absoluta e percentual?
+      É possível cadastrar contrato de 2 anos dividido em dois períodos com metas diferentes e
+9.6                                                                                               E      ☐     ☐
+      um aditivo no meio, sendo cada competência apurada pela meta vigente nela?
+ Nº                                  CRITÉRIO DE AVALIAÇÃO                                        ELIM.   SIM   NÃO
+        Ao encerrar a participação de um município numa data, ele deixa de aparecer nas
+ 9.7                                                                                               —      ☐     ☐
+        competências seguintes e o histórico anterior é preservado?
+
+
+
+         10. PESQUISA DE SATISFAÇÃO
+ Nº                                  CRITÉRIO DE AVALIAÇÃO                                        ELIM.   SIM   NÃO
+        O sistema cria questionário com escala, NPS, múltipla escolha e pergunta aberta e o
+ 10.1                                                                                              E      ☐     ☐
+        publica no totem e por QR code?
+ 10.2   Respostas dadas no totem sem internet são sincronizadas ao reconectar, sem duplicidade?    E      ☐     ☐
+        O painel apresenta NPS, CSAT, taxa de resposta e comentários por unidade, setor e
+ 10.3                                                                                              E      ☐     ☐
+        período, e o perfil de uma unidade vê apenas os resultados dela?
+        As respostas são anônimas por padrão, sem registro de dado que identifique o
+ 10.4                                                                                              E      ☐     ☐
+        respondente?
+ 10.5   O sistema emite alerta para nota baixa e impede respostas em série no totem?               —      ☐     ☐
+
+
+
+         11. ÓRTESES, PRÓTESES E MEIOS AUXILIARES DE LOCOMOÇÃO
+ Nº                                     CRITÉRIO DE AVALIAÇÃO                                     ELIM.   SIM   NÃO
+        O sistema cadastra solicitação de OPM com paciente fictício, prescrição, procedimento
+ 11.1                                                                                              E      ☐     ☐
+        SIGTAP e prioridade, e a movimenta pelas etapas até a entrega, com datas?
+        A fila mostra posição e tempo de espera por tipo, município e prioridade, e exige
+ 11.2                                                                                              E      ☐     ☐
+        justificativa para alterar a ordem?
+        O painel apresenta fila, tempo médio de espera, entregas por competência e município e
+ 11.3                                                                                              E      ☐     ☐
+        prazos vencidos?
+        O gestor municipal vê apenas agregados do próprio município e cada consulta a dado
+ 11.4                                                                                              E      ☐     ☐
+        nominal fica registrada?
+ 11.5   O sistema importa planilha de fila existente e aponta as linhas inválidas?                 —      ☐     ☐
+
+
+
+         3.7. O CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE QUIXADÁ –
+CE, por meio da Comissão Técnica, avaliará cada item acima com base nos testes realizados e
+nas demonstrações fornecidas. A prova de conceito será considerada bem-sucedida se o sistema
+atender a todos os itens eliminatórios e a, no mínimo, 90% (noventa por cento) do total de
+critérios avaliados de forma satisfatória.
+         3.8. A Comissão Técnica de Avaliação apresentará relatório técnico que demonstre o
+funcionamento do sistema e evidencie o atendimento dos requisitos exigidos, com a conclusão
+final de APROVAÇÃO ou REPROVAÇÃO.
+       3.8.1. No caso de REPROVAÇÃO, o relatório técnico deverá apresentar as justificativas
+que fundamentaram a decisão, identificando as especificações e critérios objetivos não atendidos.
+       3.9. Os demais participantes poderão acompanhar a prova de conceito na qualidade de
+observadores, indicando apenas um representante, que não poderá interrompê-la de nenhum
+modo, sendo-lhe permitido apenas fazer constar breve pronunciamento ao final da apresentação.
+        3.10. Caso o fornecedor não atenda aos requisitos da prova de conceito, será convocado
+o próximo colocado, seguindo a ordem de classificação, e assim sucessivamente até a apuração
+de fornecedor aprovado.
+        3.11. Roteiro da prova de conceito. O roteiro e o pacote de dados sintéticos
+acompanharão o aviso e serão idênticos para todos os interessados. Cada teste terá resultado
+APTO ou NÃO APTO, com registro de evidência (captura de tela ou arquivo gerado), e
+corresponde aos itens do questionário do item 3.6.1:
+             AÇÃO
+TESTE                                                      CRITÉRIO OBJETIVO                                     QUEST.
+          DEMONSTRADA
+                               Criar gestor do consórcio e gestores de dois municípios; cada um vê e exporta
+POC01   Perfis e isolamento                                                                                         4.1
+                               apenas o próprio território
+                               Aceitar arquivo representativo de relatório impresso por município, com
+POC02   Importar XLS sintético                                                                                      1.1
+                               cabeçalho e rodapé repetidos
+POC03   Conciliar totais       Apurar o total geral e os subtotais municipais do arquivo de teste                   1.2
+                               Reconhecer município ausente do cadastro como origem externa, sem incluí-
+POC04   Município externo                                                                                           1.3
+                               lo entre os consorciados
+        Reprocessar            Aplicar correção em uma competência sem duplicar, mantendo versão anterior
+POC05                                                                                                               1.4
+        competência            consultável
+POC06   Histórico mensal       Importar três competências fictícias e exibir série de produção por município        2.1
+                               Mostrar fonte, hash, competência, horário de importação, resultado e versão
+POC07   Auditoria                                                                                                   1.6
+                               do leitor
+                               Gerar PDF ou planilha com filtros e data de referência, sem informação
+POC08   Exportar relatório                                                                                          2.5
+                               nominal
+                               Importar arquivo adulterado com total divergente; o sistema impede a
+POC09   Falha controlada                                                                                            1.5
+                               publicação como válido
+                               Indicador sem base aparece como "indisponível"; consultas, exames e
+POC10   Ausência ≠ zero                                                                                             2.2
+                               procedimentos separados
+                               Meta em "consultas" e execução em "procedimentos": o sistema bloqueia a
+POC11   Unidades incompatíveis                                                                                      2.3
+                               comparação e explica o motivo
+                               Fonte com última data anterior a D-1 gera alerta e aviso de data de corte no
+POC12   Defasagem                                                                                                   2.6
+                               painel
+                               Em ambiente simulado próprio, login com credencial criptografada, seleção de
+POC13   Agente — extração                                                                                        8.1 / 8.5
+                               filtros, download do XLS e importação automática
+                               Execução sequencial na janela configurada; retomada após interrupção
+POC14   Agente — fila e janela                                                                                   8.2 / 8.3
+                               forçada sem duplicar dados
+POC15   Agente — falhas        Sessão expirada ou layout alterado: suspensão e alerta                               8.4
+                               Importar a PPC sintética; rejeitar a linha duplicada e a vigência sobreposta,
+POC16   Importar PPC                                                                                                9.1
+                               informando o motivo
+                               Para três competências, exibir pactuado, executado, percentual, saldo e
+POC17   PPC × produção                                                                                              9.2
+                               excedente por município e procedimento, conferidos com o gabarito
+                               Confrontar dois relatórios sintéticos do mesmo mês e listar as divergências
+POC18   Cruzar fontes                                                                                               9.3
+                               plantadas no pacote
+                               Partir de uma meta do consórcio e chegar a unidade, município, subgrupo
+POC19   Desdobrar meta         SIGTAP e procedimento, com filtros combinados; exportar e conferir que a             9.4
+                               planilha respeita os filtros
+                               Mês × mês anterior, mês × mesmo mês do ano anterior e dois períodos
+POC20   Comparar competências                                                                                       9.5
+                               escolhidos, com variação conferida com o gabarito
+                               Cadastrar contrato de 2 anos com dois períodos e metas diferentes e aditivo
+POC21   Contrato por períodos  com data de efeito; conferir a meta usada em competências antes e depois do          9.6
+                               aditivo
+                               Encerrar a participação de um município numa data e verificar competências
+POC22   Histórico de cadastro                                                                                       9.7
+                               anteriores e posteriores
+        Satisfação —           Criar questionário com escala, NPS, múltipla escolha e pergunta aberta e
+POC23                                                                                                              10.1
+        questionário           publicá-lo no totem do fornecedor e por QR code
+        Satisfação — sem       Responder três vezes no totem desconectado, reconectar e conferir a
+POC24                                                                                                              10.2
+        internet               sincronização sem duplicidade
+                               Com respostas de duas unidades fictícias, exibir NPS, CSAT, taxa de resposta
+                               e comentários por unidade, setor e período; com o perfil de uma unidade, ver     10.3 / 10.4
+POC25   Satisfação — painel
+                               apenas os resultados dela; conferir anonimato, alerta de nota baixa e bloqueio     / 10.5
+                               de resposta em série
+                               Cadastrar solicitações fictícias, movê-las pelas etapas até a entrega, alterar a 11.1 / 11.2
+POC26   OPM — fluxo e fila
+                               ordem da fila com justificativa e importar a planilha de fila do pacote            / 11.5
+                               Exibir fila, tempo médio, entregas e prazos vencidos; com perfil de gestor
+POC27   OPM — painel e acesso municipal, ver apenas agregados do próprio município; conferir o registro das 11.3 / 11.4
+                               consultas nominais
+        3.12. Pacote de dados sintéticos: (i) arquivo XLS 97–2003 de "Procedimento por
+Município" com três páginas, cabeçalhos e rodapés repetidos e total geral; (ii) versão adulterada
+com total divergente; (iii) três competências fictícias; (iv) planilha de metas com unidade de
+medida incompatível; (v) cadastro de municípios; (vi) PPC sintética com uma linha duplicada e
+uma vigência sobreposta; (vii) dois relatórios do mesmo mês com divergências plantadas e
+respectivo gabarito; (viii) 13 competências fictícias para comparação com o ano anterior; (ix)
+contrato fictício de 2 anos com dois períodos e um aditivo; (x) planilha de fila de OPM com
+pacientes fictícios e linhas inválidas; (xi) cadastro de duas unidades fictícias para a pesquisa de
+satisfação. Os arquivos não conterão nomes reais de pacientes ou de profissionais. O fornecedor
+levará à PoC seu próprio totem ou tablet para os testes POC23 a POC25.
+         3.13. Não são objeto da PoC: conexão real com o SIGES (o agente é avaliado em
+ambiente simulado), acesso à rede interna da Secretaria da Saúde, dados clínicos nominais, dados
+reais de qualquer unidade, integração real FastMedic/SISCAN, painéis financeiros, IA generativa
+e desenvolvimento personalizado novo.
+        3.14. Na execução, o CONSÓRCIO disponibilizará local restrito para a TV, ponto de rede
+e energia para o mini PC e para os totens; esses itens não são exigidos na PoC.
+4. DA PESQUISA DE PREÇO
+        4.1. O Setor de Compras realizará ampla pesquisa de mercado considerando todos os
+detalhes que envolvem o objeto, nos termos do art. 23 da Lei nº 14.133/2021, e anexará ao
+processo os valores apurados compilados em relatório, com memória de cálculo, que subsidiará
+o Valor de Referência, a ser definido nessa pesquisa, que norteará as decisões do Agente de
+Contratação designado para a realização da Dispensa Eletrônica, quanto à aceitabilidade das
+propostas.
+        4.2. A pesquisa deverá discriminar o valor da implantação (item 01), da mensalidade
+(item 02, com a parcela relativa ao comodato de equipamentos discriminada na memória de
+cálculo) da hora técnica (item 03) e das mensalidades dos módulos adicionais (itens 04, 05 e 06,
+com a parcela do totem e a da ativação discriminadas na memória de cálculo), utilizando fontes
+compatíveis com o objeto (contratações similares de consórcios e entes públicos, painéis de
+preços e propostas de fornecedores), vedada a cobrança em duplicidade de atividades já incluídas
+na mensalidade.
+       4.3. Os valores de contratações de outros objetos utilizados como modelo de redação
+(como sistemas de PCA) não servirão de parâmetro de preço para esta contratação.
+         4.4. Resultado. A pesquisa de preços nº 202611270001, finalizada em 01/12/2026,
+coletou três cotações diretas de fornecedores (art. 5º, IV, da IN SEGES/ME nº 65/2021), todas
+classificadas como exequíveis, e adotou a média aritmética. O valor estimado é de R$ 130.337,56
+(cento e trinta mil, trezentos e trinta e sete reais e cinquenta e seis centavos):
+  ITEM         UND           QTD              V. UNIT (R$)                  V. TOTAL (R$)
+    01        Serviço         1                 12.124,40                      12.124,40
+    02         Mês            12                 6.567,38                      78.808,56
+    03         Hora           80                  100,03                        8.002,40
+    04         Mês            12                  505,18                        6.062,16
+    05         Mês            12                  505,18                        6.062,16
+    06         Mês            12                 1.606,49                      19.277,88
+              TOTAL                                                           130.337,56
+        4.5. O valor estimado está abaixo do limite de R$ 130.984,22 para dispensa de licitação
+por consórcio público em 2026 (art. 75, II e § 2º, da Lei nº 14.133/2021; Decreto nº 12.807/2025).
+5. JUSTIFICATIVA DA CONTRATAÇÃO
+       5.1. O CONSÓRCIO PÚBLICO DE SAÚDE DA MICRORREGIÃO DE QUIXADÁ
+administra serviços regionais de atenção especializada, entre os quais a Policlínica Regional de
+Quixadá e o CEO Regional de Quixeramobim, que atendem a população de múltiplos municípios.
+A gestão envolve pactuação de vagas, agendamentos, faltas, consultas, exames e procedimentos,
+metas de desempenho e acompanhamento dos contratos de programa, e a direção, as unidades e
+os municípios necessitam de informação consolidada, auditável e comparável por período,
+unidade e município. Nesta contratação, o sistema de indicadores abrange a Policlínica, onde o
+levantamento do SIGES foi realizado; o CEO é atendido pela pesquisa de satisfação.
+         5.2. O SIGES/GUS dispõe de relatórios operacionais, porém sua exploração gerencial
+depende hoje de consolidação manual, sem histórico próprio, controle de versões ou cruzamento
+com os instrumentos de pactuação. Em levantamento funcional autorizado realizado em
+23/11/2026, com perfil da Policlínica de Quixadá, identificaram-se sete módulos de negócio, 73
+relatórios ou gráficos e 19 relatórios de ambulatório com filtro por município; 14 relatórios
+exibiam atualização até o dia anterior, o que indica corte D-1 naquela consulta, sem comprovar
+periodicidade futura nem a existência de API.
+        5.3. As amostras de outubro/2026 contabilizaram 5.679 procedimentos, com fechamento
+entre dois relatórios sintéticos, e o relatório de vagas apresentou totais cuja semântica ainda não
+está validada. Esses achados mostram que a necessidade não é apenas exibir gráficos: é tratar
+dados legados com reconciliação de totais, versionamento, separação de conceitos (procedimento,
+atendimento, paciente, vaga, agendamento e confirmação) e aviso explícito de limitações.
+        5.4. A solução contribuirá para: (i) reduzir o retrabalho de consolidação manual; (ii)
+acompanhar a utilização regional da rede por município; (iii) aferir a execução da programação
+pactuada e das metas dos contratos de programa; (iv) subsidiar assembleias, prestação de contas
+e controle interno; e (v) informar a idade e a confiabilidade de cada dado exibido.
+        5.4.1. A pesquisa de satisfação (itens 04 e 05) dá ao CONSÓRCIO uma medida contínua
+e anônima da percepção dos usuários da Policlínica e do CEO, por setor e período, que
+complementa os indicadores de produção e subsidia a avaliação dos serviços e a prestação de
+contas aos municípios. O módulo de órteses e próteses (item 06) organiza as solicitações, a fila,
+os prazos e as entregas da Policlínica, com transparência por município e critérios de prioridade
+registrados.
+         5.5. A utilização de solução em nuvem oferece redução de custos com infraestrutura de
+TI, atualização constante e acesso remoto pelas unidades e municípios, compatível com a estrutura
+enxuta de um consórcio público.
+        5.6. Da solução escolhida. O Estudo Técnico Preliminar comparou: (A) consolidação
+manual; (B) ferramenta genérica de BI com equipe interna de tratamento de dados; (C)
+desenvolvimento próprio; (D) licenciamento de solução SaaS especializada. As alternativas A e
+B transferem ao CONSÓRCIO a manutenção dos leitores de arquivos, das permissões e do
+histórico; a C exige equipe e infraestrutura permanentes. A alternativa D apresentou potencial
+adequação para atender rapidamente ao núcleo institucional, com o risco de dependência do
+fornecedor mitigado pelas cláusulas de exportação e transição.
+         5.7. Do lote único e da inviabilidade do parcelamento. O agrupamento em lote único é
+justificado porque:
+        a) implantação, licença, importação de dados, painéis, metas, suporte e manutenção
+        dependem de um único modelo de dados, de uma única camada de autenticação e de uma
+        única trilha de auditoria;
+        b) fornecedores distintos gerariam bases separadas, conceitos de indicador incompatíveis
+        e indefinição de responsabilidade por divergências de números, falhas de atualização e
+        incidentes de segurança;
+        c) a segregação de acesso por território exige ambiente uniforme e centralizado;
+        d) os módulos de pesquisa de satisfação e de órteses e próteses usam os mesmos cadastros,
+        usuários, perfis e painéis da plataforma, e seus indicadores aparecem no mesmo painel do
+        consórcio;
+        e) o agente de extração, o mini PC em que ele é executado e a plataforma que recebe os
+        dados formam uma única cadeia técnica: separar o fornecimento dos equipamentos do
+        serviço criaria responsabilidades difusas por falhas na atualização diária;
+        f) os itens são interdependentes: sem a implantação não há operação, sem a mensalidade
+        a implantação não gera resultado e as horas sob demanda só podem ser executadas sobre
+        a mesma plataforma, pelo mesmo fornecedor;
+        g) um único contrato evita treinamentos redundantes, custos de integração e a
+        complexidade de fiscalizar múltiplos fornecedores em objeto de pequeno valor;
+        h) o mercado de plataformas web/SaaS de gestão e de tratamento de dados possui
+        fornecedores aptos, e as exigências são funcionais, sem indicação de marca nem exigência
+        de experiência prévia com o SIGES, preservando a competitividade.
+        5.7.1. O lote único não impede que integrações com sistemas de terceiros, quando houver
+documentação e autorização, sejam contratadas separadamente se isso ampliar a competição ou
+se mostrar mais vantajoso.
+        5.8. Do alinhamento com o planejamento. A contratação consta do Plano de
+Contratações Anual do CONSÓRCIO (demanda nº 2026120254; identificador da futura
+contratação no PNCP nº 01-39949/2026) e está alinhada às finalidades do consórcio de planejar,
+monitorar e prestar contas dos serviços regionais de saúde aos entes consorciados.
+        5.9. Portanto, a contratação é medida estratégica que contribuirá para a gestão eficiente
+dos serviços regionais, a fiscalização dos contratos de programa e a adequada prestação de contas
+aos municípios e à sociedade.
+6. JUSTIFICATIVA DE CONTRATAÇÃO POR DISPENSA DE LICITAÇÃO
+         6.1. O valor a ser apurado na pesquisa de mercado deverá enquadrar-se no art. 75, inciso
+II, da Lei nº 14.133/2021, que permite a contratação direta, por dispensa de licitação, para outros
+serviços e compras de valor inferior ao limite legal, objeto de pequena relevância econômica
+diante da onerosidade de uma licitação. Com a publicação do Decreto nº 12.807, de 29 de
+dezembro de 2025, o limite do art. 75, inciso II, passou a ser de R$ 65.492,11 (sessenta e cinco
+mil, quatrocentos e noventa e dois reais e onze centavos) a partir de 1º de janeiro de 2026, valor
+que é duplicado para serviços contratados por consórcio público, totalizando R$ 130.984,22
+(cento e trinta mil, novecentos e oitenta e quatro reais e vinte e dois centavos).
+          6.2. As aquisições e contratações públicas seguem, em regra, o princípio do dever de
+licitar, previsto no artigo 37, inciso XXI, da Constituição. Porém, o comando constitucional já
+enuncia que a lei poderá estabelecer exceções à regra geral, com a expressão "ressalvados os casos
+especificados na legislação".
+         O fundamento principal desta iniciativa é o artigo 37, inciso XXI, da Constituição Federal
+de 1988, que determina que as obras, os serviços, compras e alienações devem ocorrer por meio
+de licitações. A licitação foi o meio trazido para a Administração Pública para tornar isonômica
+a participação de interessados em procedimentos que visam suprir as necessidades dos órgãos
+públicos e para obter a proposta mais vantajosa. Para melhor entendimento, vejamos o que dispõe
+o inciso XXI do art. 37 da CF/1988:
+            "(...) XXI - ressalvados os casos especificados na legislação, as obras, serviços,
+            compras e alienações serão contratados mediante processo de licitação pública que
+            assegure igualdade de condições a todos os concorrentes, com cláusulas que
+            estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta,
+            nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e
+            econômica indispensáveis à garantia do cumprimento das obrigações."
+        Portanto, a lei poderá criar hipóteses em que a contratação será feita de forma direta. A
+Lei nº 14.133/2021 prevê os casos em que se admite a contratação direta, podendo a licitação ser
+dispensável ou inexigível, e assim preconiza:
+            "Art. 75. É dispensável a licitação: (...) II - para contratação que envolva valores
+            inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e
+            compras; (...) § 2º Os valores referidos nos incisos I e II do caput deste artigo serão
+            duplicados para compras, obras e serviços contratados por consórcio público ou por
+            autarquia ou fundação qualificadas como agências executivas na forma da lei."
+            (valor do inciso II atualizado para R$ 65.492,11 pelo Decreto nº 12.807/2025)
+        6.3. Para a aferição do limite, será observado o somatório do que for despendido no
+exercício financeiro pela unidade gestora com objetos de mesma natureza (art. 75, § 1º), sendo
+vedado o fracionamento da despesa. O enquadramento não decorre automaticamente da natureza
+SaaS do objeto e depende da instrução prevista no art. 72 da Lei nº 14.133/2021.
+        6.4. A contratação será precedida de aviso divulgado em sítio eletrônico oficial pelo prazo
+mínimo de 3 (três) dias úteis, com a especificação do objeto, para recebimento de propostas
+adicionais de eventuais interessados (art. 75, § 3º), acompanhado deste Projeto Básico e do pacote
+de dados sintéticos da prova de conceito.
+        6.5. Do critério de julgamento. A seleção será realizada pelo critério de menor preço
+global do lote único. A proposta deverá cotar todos os itens do lote, vedada a cotação parcial,
+observar o modelo de proposta do aviso, ter validade mínima de 60 (sessenta) dias e contemplar
+todos os custos diretos e indiretos, tributos, licenças de terceiros, hospedagem e deslocamentos.
+Será desclassificada a proposta com valor global superior ao estimado, preço manifestamente
+inexequível não justificado ou cobrança em duplicidade.
+        6.6. Da habilitação. Serão exigidos os documentos de habilitação jurídica, fiscal, social,
+trabalhista e econômico-financeira cabíveis e a qualificação técnica definidas no aviso de
+contratação direta, proporcionais às parcelas de maior relevância (art. 67), sem exigência de
+experiência prévia em município, sistema ou fabricante específico.
+       6.7. Da fundamentação legal. Lei nº 14.133/2021; Decreto nº 12.807/2025; Lei nº
+11.107/2005 e Decreto nº 6.017/2007 (consórcios públicos); Lei nº 13.709/2018 (LGPD); Lei nº
+12.527/2011 (LAI); Lei Complementar nº 123/2006; regulamento de contratações do
+CONSÓRCIO e, no que couber, Instrução Normativa SEGES/ME nº 67/2021, em plataforma
+eletrônica de dispensa adotada pelo CONSÓRCIO.
+7. ENTREGA E CRITÉRIOS DE ACEITAÇÃO DO OBJETO
+       7.1. Prazo e execução:
+       7.1.1. O prazo de execução dos serviços é de 13 (treze) meses, contados do recebimento
+da Nota de Empenho, Contrato ou Instrumento equivalente, compreendendo a implantação, no
+cronograma do item 2.3.4, e 12 (doze) meses de operação contados do recebimento definitivo da
+implantação.
+       7.2. Cumprida a obrigação, o objeto será recebido:
+        7.2.1. PROVISORIAMENTE, mediante termo circunstanciado, pelo(s) servidor(es)
+responsável(eis) designado(s) pelo CONSÓRCIO PÚBLICO DE SAÚDE DA
+MICRORREGIÃO DE QUIXADÁ para acompanhamento e fiscalização, assinado pelas partes
+em até 10 (dez) dias úteis da prestação do serviço.
+        7.2.2. DEFINITIVAMENTE, mediante termo circunstanciado, em até 15 (quinze) dias
+úteis da emissão do Termo de Recebimento Provisório, pelo(s) servidor(es) responsável(eis)
+designado(s) pelo CONSÓRCIO, assinado pelas partes, após o decurso do prazo de observação
+ou vistoria que comprove a adequação do objeto aos termos contratuais.
+       7.2.2.1. O prazo para recebimento definitivo poderá ser estendido de forma a garantir
+maior possibilidade de verificação da adequação do serviço contratado.
+        7.2.2.2. O referido prazo pode ficar suspenso, ou mesmo ser prorrogado, em eventual
+discordância das condições de prestação e validação, de modo que a CONTRATADA faça os
+ajustes necessários ou apresente as justificativas pertinentes.
+        7.3. O recebimento observará a natureza de cada item, nos prazos específicos abaixo, que
+prevalecem sobre os dos itens 7.2.1 e 7.2.2:
+       a) Item 01 (implantação): recebimento provisório ao término das atividades presenciais
+       e definitivo em até 5 (cinco) dias úteis, após a entrega da documentação;
+       b) Item 02 (licenciamento com comodato): mensalmente, a partir do recebimento
+       definitivo do item 01, mediante o relatório do item 2.5.5 e a verificação dos níveis de
+       serviço do item 2.5.7;
+       c) Itens 04, 05 e 06 (módulos adicionais): termo de ativação de cada módulo, lavrado
+       em até 5 (cinco) dias úteis da conclusão da ativação (item 2.3.9); depois, mensalmente,
+       nas mesmas condições do item 02;
+       d) Item 03 (sob demanda): por ordem de serviço, após homologação do produto
+       entregue;
+       e) Equipamentos em comodato (itens 02, 04 e 05): termo de instalação e cessão em
+       comodato assinado na instalação, com número de série de cada bem.
+         7.4. Não será recebido indicador cujos totais não conciliem com a fonte, cuja fórmula
+esteja sem documentação ou que exponha dado de município fora do escopo do usuário. Os
+critérios de recebimento são:
+       a) Item 01: agente instalado e funcionando, carga histórica conciliada, painéis e TV em
+       operação e turmas I a V concluídas, ressalvada a hipótese do item 2.3.6;
+       b) Itens 04 e 05, em cada unidade: totem instalado e sincronizando, questionário
+       publicado no totem e por QR code, painel em operação com respostas de teste e turma VI
+       concluída;
+       c) Item 06: etapas e perfis configurados, fila existente importada e conferida com a equipe
+       da Policlínica, painéis em operação e turma VII concluída.
+       7.4.1. O atraso na ativação de um módulo não impede o recebimento nem o pagamento
+dos demais itens.
+       7.5. A Administração rejeitará, no todo ou em parte, o(s) serviço(s) executado(s) em
+desacordo com os termos deste Projeto Básico. O aceite parcial não exonera a contratada das
+correções e obrigações de manutenção.
+        7.6. Se no ato da entrega do(s) serviço(s) a nota fiscal/fatura não for aceita pela
+Administração, devido a irregularidades em seu preenchimento, será procedida a sua devolução
+para as necessárias correções. Somente após a reapresentação do documento devidamente
+corrigido, e observados outros procedimentos, se necessários, procederá a Administração ao
+recebimento provisório.
+8. DAS OBRIGAÇÕES DA CONTRATANTE
+       8.1. São obrigações da Contratante:
+       8.1.1. Nomear Gestor e Fiscais do Contrato para acompanhar e fiscalizar sua execução;
+        8.1.2. Encaminhar formalmente as demandas de serviços, de acordo com os critérios
+estabelecidos neste Projeto Básico;
+       8.1.3. Receber o objeto prestado pela CONTRATADA que esteja em conformidade com
+a proposta aceita, conforme inspeções realizadas;
+        8.1.4. Supervisionar a execução do objeto do Contrato, exigindo presteza na execução e
+correção das falhas eventualmente detectadas;
+        8.1.5. Aplicar à CONTRATADA as sanções administrativas regulamentares e contratuais
+cabíveis;
+        8.1.6. Liquidar o empenho e efetuar o pagamento à CONTRATADA, dentro dos prazos
+preestabelecidos em Contrato;
+        8.1.7. Comunicar à CONTRATADA todas e quaisquer ocorrências relacionadas com a
+prestação dos serviços;
+         8.1.8. Prestar as informações e os esclarecimentos pertinentes que venham a ser
+solicitados pelo representante da CONTRATADA;
+       8.1.9. Disponibilizar para a equipe técnica da CONTRATADA os recursos necessários
+para cumprimento do objeto do Contrato;
+        8.1.10. Assistir a equipe técnica da CONTRATADA na indicação dos locais de execução
+dos serviços, como forma de prevenir a ocorrência de danos de qualquer natureza;
+        8.1.11. Registrar as ocorrências que estejam em desacordo com as condições
+estabelecidas neste Projeto Básico, solicitando à CONTRATADA a pronta regularização;
+       8.1.12. Permitir acesso dos empregados da CONTRATADA às suas dependências para a
+execução dos serviços;
+        8.1.13. Proceder com a avaliação dos serviços e ateste das respectivas faturas decorrentes;
+       8.1.14. Fornecer a PPC vigente e a fila existente de OPM em planilha e validar a relação
+de unidades, municípios e vigências, as metas, as pactuações, os conceitos de negócio e as
+fórmulas dos indicadores, por meio de responsável técnico designado;
+        8.1.15. Disponibilizar os arquivos e relatórios das fontes de dados somente quando
+obtidos de forma autorizada, e informar alterações de layout ou de rotina das fontes de que tiver
+conhecimento;
+       8.1.16. Indicar os usuários de cada perfil e comunicar desligamentos, para revogação
+imediata de acessos;
+         8.1.17. Fornecer, até o início da preparação da implantação (item 2.3.4), a credencial
+institucional do SIGES (usuário técnico, somente leitura, restrito aos relatórios sintéticos) e a
+autorização formal do gestor do sistema (Secretaria da Saúde do Estado do Ceará) para a extração
+automatizada;
+        8.1.18. Disponibilizar energia elétrica, ponto de rede com acesso à internet e ao SIGES e
+local seguro para o mini PC, bem como parede e ponto de energia para a TV em ambiente de
+acesso restrito e ponto de energia e rede ou Wi-Fi para o totem da Policlínica e para o do CEO;
+        8.1.19. Fixar, na ordem de serviço, as datas das atividades presenciais de implantação e
+reservar salas e participantes para as turmas de treinamento;
+        8.1.20. Zelar pela guarda dos equipamentos cedidos em comodato e indicar colaborador
+para acesso físico a eles quando solicitado, sem necessidade de conhecimento técnico;
+       8.1.21. Autorizar, com a área de tecnologia responsável pela rede da unidade, o acesso
+remoto seguro da contratada ao mini PC, limitado à manutenção do agente;
+       8.1.22. Obter, junto aos gestores dos demais sistemas de terceiros, as autorizações
+necessárias às integrações condicionadas, quando decidir implementá-las;
+         8.1.23. Indicar o encarregado pelo tratamento de dados pessoais e prestar suporte
+institucional à definição de finalidade e base legal dos tratamentos;
+        8.1.24. Comunicar formalmente alterações na composição dos municípios consorciados
+ou nos contratos de programa;
+        8.1.25. Não impor à CONTRATADA obrigação dependente de terceiro sem a
+disponibilidade da respectiva interface e sem previsão contratual.
+        8.2. A Administração não responderá por quaisquer compromissos assumidos pela
+Contratada com terceiros, ainda que vinculados à execução do presente Projeto Básico, bem como
+por qualquer dano causado a terceiros em decorrência de ato da Contratada, de seus empregados,
+prepostos ou subordinados.
+9. OBRIGAÇÕES DA CONTRATADA
+         9.1. A Contratada deve cumprir todas as obrigações constantes neste Projeto Básico e em
+sua proposta, assumindo como exclusivamente seus os riscos e as despesas decorrentes da boa e
+perfeita execução do objeto e, ainda:
+        9.1.1. Indicar formalmente preposto apto a representá-la junto à CONTRATANTE, que
+deverá responder pela fiel execução do contrato;
+        9.1.2. Atender prontamente quaisquer orientações e exigências do fiscal do contrato,
+inerentes à execução do objeto contratual;
+        9.1.3. Sujeitar-se à mais ampla e irrestrita fiscalização por parte da CONTRATANTE,
+prestando todos os esclarecimentos solicitados e atendendo prontamente às reclamações
+formuladas;
+       9.1.4. Tomar todas as providências necessárias à fiel execução dos serviços objeto do
+Contrato;
+        9.1.5. Reparar quaisquer danos diretamente causados à CONTRATANTE ou a terceiros
+por culpa ou dolo de seus representantes legais, prepostos ou empregados, em decorrência da
+relação contratual, não excluindo ou reduzindo a responsabilidade da fiscalização ou o
+acompanhamento da execução dos serviços pela CONTRATANTE;
+        9.1.6. Propiciar todos os meios e facilidades necessárias à fiscalização dos serviços pela
+CONTRATANTE, cujo representante terá poderes para sustar o fornecimento, total ou
+parcialmente, em qualquer tempo, sempre que considerar a medida necessária;
+        9.1.7. Manter durante toda a vigência do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições de habilitação e qualificação exigidas no aviso de dispensa
+eletrônica de licitação;
+       9.1.8. Providenciar que seus contratados portem documento de identificação quando da
+execução do objeto à CONTRATANTE;
+         9.1.9. Promover a execução dos serviços dentro dos parâmetros e rotinas estabelecidas,
+em observância às normas legais e regulamentares aplicáveis e às recomendações aceitas pela boa
+técnica;
+         9.1.10. Ceder os direitos de propriedade intelectual e direitos autorais sobre os artefatos
+e produtos produzidos especificamente para o CONTRATANTE ao longo do contrato, incluindo
+relatórios, parametrizações, dicionários e documentação técnica, ressalvada a titularidade da
+CONTRATADA sobre a plataforma licenciada;
+     9.1.11. Prestar todas as informações e esclarecimentos                      solicitados   pela
+CONTRATANTE, julgados necessários à boa gestão do contrato;
+          9.1.12. Cumprir com os prazos, disposições e especificações estabelecidas neste Projeto
+Básico;
+        9.1.13. Repassar aos fiscais do Contrato, em tempo hábil, quaisquer justificativas de
+situações específicas que envolvam impedimento do cumprimento dos termos do Contrato, por
+razões alheias ao controle da CONTRATADA;
+       9.1.14. Comunicar à contratante quaisquer ocorrências que impeçam, mesmo que
+temporariamente, a execução dos serviços;
+        9.1.15. Manter identificados todos os materiais e equipamentos de sua propriedade, de
+forma a não serem confundidos com similares de propriedade da CONTRATANTE;
+        9.1.16. Apresentar à CONTRATANTE, sempre que exigido pela equipe de fiscalização
+do contrato, relatórios e outros documentos inerentes à execução dos serviços;
+       9.1.17. Manter sigilo de todos os dados ou informações da CONTRATANTE obtidas em
+função da execução dos serviços, firmando o termo de confidencialidade do item 2.10.14;
+       9.1.18. Submeter seus empregados, durante o tempo de permanência nas dependências da
+CONTRATANTE, aos regulamentos de segurança e disciplina por este instituídos, mantendo-os
+devidamente identificados;
+         9.1.19. Orientar-se pelo sigilo do teor de todos os documentos produzidos e abster-se de
+transferir responsabilidade a outrem;
+        9.1.20. Assumir a responsabilidade por todos os encargos previdenciários e obrigações
+sociais previstos na legislação social e trabalhista em vigor, obrigando-se a saldá-los na época
+própria, uma vez que seus empregados não manterão nenhum vínculo empregatício com a
+CONTRATANTE;
+         9.1.21. Assumir a responsabilidade por todas as providências e obrigações estabelecidas
+na legislação específica de acidentes de trabalho, quando, em ocorrência da espécie, forem vítimas
+os seus empregados quando da execução do objeto ou em conexão com ele, ainda que acontecido
+nas dependências da CONTRATANTE, inclusive por danos causados a terceiros;
+        9.1.22. Abster-se de remanejar ou desativar equipamentos ou recursos sem prévia
+autorização da CONTRATANTE;
+        9.1.23. Fornecer à sua equipe técnica todos os materiais necessários para a prestação dos
+serviços;
+       9.1.24. Responder por quaisquer acidentes de que possam sofrer os seus empregados,
+quando em serviço nas dependências da CONTRATANTE;
+        9.1.25. Adotar práticas de sustentabilidade ambiental na execução dos serviços, quando
+couber, nos termos das legislações em vigor;
+        9.1.26. Abster-se de veicular publicidade acerca do contrato, salvo mediante prévia
+autorização da CONTRATANTE.
+        9.2. São obrigações específicas da Contratada relativas aos dados, à segurança e à
+continuidade:
+       9.2.1. Implantar, manter, atualizar e hospedar a solução durante toda a vigência,
+cumprindo os níveis de serviço do item 2.5.7;
+        9.2.2. Registrar autoria, data, fonte, período, data de corte e resultado de todas as cargas;
+preservar o histórico e impedir duplicações;
+      9.2.3. Nunca fabricar, estimar ou corrigir automaticamente números da fonte sem regra
+documentada, autoria e aprovação; exibir como pendente ou indisponível o dado ausente;
+        9.2.4. Comunicar ao fiscal, em até 1 (um) dia útil, defasagem de fonte, lote reprovado ou
+alteração de layout detectada;
+        9.2.5. Atuar, em qualquer automação autorizada, apenas com o perfil e as permissões
+concedidos, sem capturar senhas, cookies ou tokens, sem contornar autenticação ou controles de
+rede, sem paralelismo que comprometa a disponibilidade da fonte e sem acessar relatórios
+nominais não autorizados;
+      9.2.6. Tratar dados pessoais exclusivamente como operadora, conforme instruções
+documentadas do CONTRATANTE, observando a LGPD e o item 2.10;
+       9.2.7. Comunicar ao CONTRATANTE, em até 24 (vinte e quatro) horas da ciência,
+qualquer incidente de segurança que possa envolver dados do CONSÓRCIO, com as medidas
+adotadas;
+         9.2.8. Não utilizar dados do CONSÓRCIO para treinamento de modelos de inteligência
+artificial, nem transmitir dados pessoais ou nominais a terceiros ou a serviços externos sem
+autorização e base legal;
+        9.2.9. Informar os provedores de infraestrutura e demais suboperadores de dados
+utilizados, e comunicar previamente sua substituição;
+        9.2.10. Manter os dados em ambiente com controles de segurança compatíveis com as
+boas práticas de mercado, em território nacional ou, se fora dele, com as garantias do art. 33 da
+LGPD;
+        9.2.11. Entregar e manter atualizada a documentação técnica do item 2.1.4;
+       9.2.12. Disponibilizar, a qualquer tempo e ao final do contrato, exportação integral dos
+dados do CONSÓRCIO em formato aberto e legível por máquina (CSV ou equivalente),
+acompanhada de dicionário de dados, dos arquivos originais importados e do histórico de cargas;
+       9.2.13. Apresentar plano de transição até 60 (sessenta) dias antes do término da vigência,
+manter acesso de leitura por até 30 (trinta) dias após o encerramento para conferência da
+exportação e, após confirmação do CONTRATANTE, eliminar os dados e emitir declaração de
+eliminação, ressalvadas as hipóteses legais de guarda;
+        9.2.14. Manter a equipe técnica do item 2.6 e o Gerente Técnico do item 2.1.5 durante
+toda a vigência;
+        9.2.15. Entregar, instalar, configurar, manter e, em caso de defeito, reparar ou substituir
+em até 5 (cinco) dias úteis os equipamentos cedidos em comodato, com sistema operacional
+licenciado, atualizações de segurança, antivírus e disco criptografado, retirando-os ao final do
+contrato após a eliminação segura dos dados;
+        9.2.16. Operar e manter o agente de extração inteiramente de forma remota, sem exigir
+pessoal técnico do CONSÓRCIO, respeitando a janela de execução, os limites do item 2.8 e
+qualquer ordem de suspensão do CONSÓRCIO;
+        9.2.17. Guardar a credencial institucional apenas no mini PC, de forma criptografada, sem
+transmiti-la ao ambiente em nuvem, sem compartilhá-la e sem utilizá-la para fim diverso da
+extração autorizada;
+        9.2.18. Manter acesso remoto ao mini PC somente por canal seguro, com autenticação de
+múltiplos fatores e registro de cada acesso, sem expor a rede da unidade.
+        9.3. Os empregados da contratada não manterão nenhum vínculo empregatício com a
+contratante, sendo de sua inteira responsabilidade as obrigações sociais, previdenciárias e
+trabalhistas relativas aos seus empregados ou contratados, inclusive no que tange ao seguro de
+acidente de trabalho, desligamento, horas extras, diárias e quaisquer despesas com alimentação e
+locomoção.
+10. DA SUBCONTRATAÇÃO
+        10.1. Não será admitida a subcontratação do objeto.
+       10.2. Não se considera subcontratação a utilização de infraestrutura de nuvem, serviços
+de envio de e-mail e componentes de terceiros que integrem a solução ofertada, sob
+responsabilidade integral da CONTRATADA, que deverá identificá-los nos termos do item 9.2.9.
+11. ALTERAÇÃO SUBJETIVA
+         11.1. É admissível a fusão, cisão ou incorporação da contratada com/em outra pessoa
+jurídica, desde que sejam observados pela nova pessoa jurídica todos os requisitos de habilitação
+exigidos na contratação original; sejam mantidas as demais cláusulas e condições do contrato;
+não haja prejuízo à execução do objeto pactuado e haja a anuência expressa da Administração à
+continuidade do contrato.
+12. CONTROLE DA EXECUÇÃO
+        12.1. Nos termos do art. 117 da Lei nº 14.133, de 2021, será designado representante para
+acompanhar e fiscalizar a execução do(s) serviço(s) contratado(s), anotando em registro próprio
+todas as ocorrências relacionadas com a execução e determinando o que for necessário à
+regularização de falhas ou defeitos observados.
+        12.2. A fiscalização de que trata este item não exclui nem reduz a responsabilidade da
+Contratada, inclusive perante terceiros, por qualquer irregularidade, ainda que resultante de
+imperfeições técnicas ou vícios redibitórios, e, na ocorrência desta, não implica
+corresponsabilidade da Administração ou de seus agentes e prepostos, de conformidade com o §
+2º do art. 140 da Lei nº 14.133, de 2021.
+        12.3. O representante da Administração anotará em registro próprio todas as ocorrências
+relacionadas com a execução do contrato, indicando dia, mês e ano, bem como o nome dos
+funcionários eventualmente envolvidos, determinando o que for necessário à regularização das
+falhas ou defeitos observados e encaminhando os apontamentos à autoridade competente para as
+providências cabíveis.
+         12.4. A fiscalização poderá ser exercida por fiscal técnico (disponibilidade, dados,
+segurança e níveis de serviço), fiscal administrativo (documentação, regularidade e pagamentos)
+e fiscal requisitante (adequação às necessidades assistenciais), sob coordenação do gestor do
+contrato.
+         12.5. Serão realizadas reuniões mensais de acompanhamento, com ata, para análise do
+relatório do item 2.5.5, dos indicadores de nível de serviço, das divergências de dados e das
+demandas evolutivas. O roteiro de conferência mensal consta do item 12.7.
+        12.6. Falhas de fontes de dados de terceiros que não decorram da CONTRATADA serão
+registradas separadamente, sem mascarar a defasagem dos dados e sem serem computadas como
+falha da plataforma.
+        12.7. No acompanhamento mensal, o fiscal conferirá, no mínimo:
+        a) disponibilidade, manutenção, suporte e cumprimento dos níveis de serviço do item
+        2.5.7;
+        b) lotes recebidos e importados, divergências e pendências externas comunicadas ao
+        responsável;
+        c) registros de execução do agente, dias úteis com D-1 publicado até as 8h e situação dos
+        equipamentos em comodato, inclusive dos totens;
+        d) módulos adicionais: respostas coletadas e NPS por unidade; solicitações, fila e prazos
+        vencidos de órteses e próteses;
+        e) conferência de metas e documentos emitidos;
+        f) ações corretivas, incidentes, backups, testes de restauração, evidências de capacitação
+        e saldo de horas do item 03.
+13. DO PAGAMENTO
+        13.1. O pagamento dos serviços será efetuado em moeda corrente nacional, por meio de
+emissão de Ordem Bancária, para crédito em conta corrente da CONTRATADA em até 30 (trinta)
+dias após apresentação da(s) Nota(s) Fiscal(is) atestada(s) pela Administração, na forma e prazo
+estabelecido neste Projeto Básico.
+        13.2. O pagamento somente será autorizado depois de efetuado o "atesto" pelo servidor
+competente, condicionado este ato à verificação da conformidade da Nota Fiscal/Fatura
+apresentada em relação aos serviços efetivamente prestados.
+        13.3. O item 01 será faturado em parcela única após o seu recebimento definitivo. O item
+02, que inclui o comodato, será devido a partir do recebimento definitivo do item 01. Os itens 04,
+05 e 06 serão devidos, cada um, a partir do respectivo termo de ativação, sem pagamento de
+implantação. As mensalidades serão faturadas após cada mês de prestação, proporcionalmente
+aos dias no primeiro e no último mês. O item 03 será faturado por ordem de serviço recebida.
+Nenhuma mensalidade será devida antes do recebimento definitivo do item 01 ou, quanto aos
+módulos, do respectivo termo de ativação. Exemplo: concluída a implantação em uma semana e
+recebida em definitivo, a contratada fatura o item 01 em seguida e a primeira mensalidade do item
+02 ao final do primeiro mês de operação; um módulo ativado no mês seguinte começa a ser
+faturado ao final daquele mês.
+         13.4. Havendo erro na apresentação da Nota Fiscal ou dos documentos pertinentes à
+contratação, ou, ainda, circunstância que impeça a liquidação da despesa, como, por exemplo,
+obrigação financeira pendente, decorrente de penalidade imposta ou inadimplência, o pagamento
+ficará sobrestado até que a Contratada providencie as medidas saneadoras. Nesta hipótese, o prazo
+para pagamento iniciar-se-á após a comprovação da regularização da situação, não acarretando
+qualquer ônus para a Contratante.
+        13.5. Será considerada data do pagamento o dia em que constar como emitida a ordem
+bancária para pagamento.
+       13.6. Antes de cada pagamento à contratada, será realizada consulta ao Cadastro de
+Fornecedores para verificar a manutenção das condições de habilitação exigidas no aviso de
+dispensa eletrônica de licitação.
+        13.7. Constatando-se a situação de irregularidade da contratada, será providenciada sua
+advertência, por escrito, para que, no prazo de 5 (cinco) dias, regularize sua situação ou, no mesmo
+prazo, apresente sua defesa. O prazo poderá ser prorrogado uma vez, por igual período, a critério
+da contratante.
+        13.8. Não havendo regularização ou sendo a defesa considerada improcedente, a
+contratante deverá comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal
+quanto à inadimplência da contratada, bem como quanto à existência de pagamento a ser efetuado,
+para que sejam acionados os meios pertinentes e necessários para garantir o recebimento de seus
+créditos.
+        13.9. Persistindo a irregularidade, a contratante deverá adotar as medidas necessárias à
+rescisão contratual nos autos do processo administrativo correspondente, assegurada à contratada
+a ampla defesa.
+        13.10. Havendo a efetiva execução do objeto, os pagamentos serão realizados
+normalmente, até que se decida pela rescisão do contrato, caso a contratada não regularize sua
+situação junto ao Cadastro de Fornecedores.
+         13.11. A Contratada regularmente optante pelo Simples Nacional, nos termos da Lei
+Complementar nº 123, de 2006, não sofrerá a retenção tributária quanto aos impostos e
+contribuições abrangidos por aquele regime. No entanto, o pagamento ficará condicionado à
+apresentação de comprovação, por meio de documento oficial, de que faz jus ao tratamento
+tributário favorecido previsto na referida Lei Complementar.
+        13.12. Os preços serão fixos e irreajustáveis no prazo de 12 (doze) meses contados da
+data do orçamento estimado; após esse prazo, em caso de prorrogação, poderão ser reajustados
+pela variação do IPCA/IBGE, nos termos dos arts. 25, § 7º, e 92, V, da Lei nº 14.133/2021.
+        13.13. Nos casos de eventuais atrasos de pagamento, desde que a Contratada não tenha
+concorrido, de alguma forma, para tanto, fica convencionado que a taxa de compensação
+financeira devida pela Contratante, entre a data do vencimento e o efetivo adimplemento da
+parcela, é calculada mediante a aplicação da seguinte fórmula: EM = I x N x VP, sendo:
+            EM = Encargos moratórios;
+            N = Número de dias entre a data prevista para o pagamento e a do efetivo pagamento;
+            VP = Valor da parcela a ser paga;
+            I = Índice de compensação financeira = 0,00016438, assim apurado: I = (TX/100) /
+            365 = (6/100) / 365 = 0,00016438, sendo TX = percentual da taxa anual = 6%.
+14. DAS SANÇÕES ADMINISTRATIVAS
+       14.1. Comete infração administrativa nos termos do art. 155 da Lei nº 14.133, de 2021, a
+Contratada que:
+        14.1.1. der causa à inexecução parcial do contrato;
+        14.1.2. der causa à inexecução parcial do contrato que cause grave dano à Administração,
+ao funcionamento dos serviços públicos ou ao interesse coletivo;
+        14.1.3. der causa à inexecução total do contrato;
+        14.1.4. deixar de entregar a documentação exigida para o certame;
+         14.1.5. não manter a proposta, salvo em decorrência de fato superveniente devidamente
+justificado;
+        14.1.6. não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta;
+         14.1.7. ensejar o retardamento da execução ou da entrega do objeto da dispensa eletrônica
+de licitação sem motivo justificado;
+        14.1.8. apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a dispensa eletrônica de licitação ou a execução do contrato;
+        14.1.9. fraudar a dispensa eletrônica de licitação ou praticar ato fraudulento na execução
+do contrato;
+        14.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+         14.1.11. praticar atos ilícitos com vistas a frustrar os objetivos da dispensa eletrônica de
+licitação;
+        14.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+        14.1.13. Para fins do item 14.1.2, considera-se grave dano, entre outros, a exposição de
+dados do CONSÓRCIO por falha de segurança imputável à CONTRATADA e a
+indisponibilidade total do sistema por mais de 3 (três) dias úteis consecutivos.
+         14.2. A Contratada que cometer qualquer das infrações discriminadas no subitem acima
+ficará sujeita, sem prejuízo da responsabilidade civil e criminal, às seguintes sanções:
+        14.2.1. advertência por faltas leves, assim entendidas aquelas que não acarretem prejuízos
+significativos para a Contratante;
+        14.2.2. multa de 0,33% (trinta e três centésimos por cento) por dia de atraso na execução
+dos serviços, calculada sobre o valor correspondente à parte inadimplente, até o limite de 9,9%
+(nove vírgula nove por cento), que corresponde a até 30 (trinta) dias de atraso;
+        14.2.3. multa de 0,66% (sessenta e seis centésimos por cento) por dia de atraso na
+execução dos serviços, calculada, desde o primeiro dia de atraso, sobre o valor correspondente à
+parte inadimplente, em caráter excepcional, e a critério do órgão contratante, quando o atraso
+ultrapassar 30 (trinta) dias;
+        14.2.4. multa de 5% (cinco por cento) sobre o valor total do contrato/nota de empenho,
+por descumprimento do prazo de entrega, sem prejuízo das demais sanções;
+         14.2.5. multa de 15% (quinze por cento) em caso de recusa injustificada do adjudicatário
+em assinar o contrato ou retirar o instrumento equivalente, recusa parcial ou total na prestação do
+serviço, recusa na conclusão do serviço, ou rescisão do contrato/nota de empenho, calculada sobre
+a parte inadimplente;
+       14.2.6. multa de 20% (vinte por cento) sobre o valor do contrato/nota de empenho, pela
+inexecução total do contrato;
+         14.2.7. impedimento de licitar e contratar no âmbito da Administração Pública direta e
+indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos, nas
+hipóteses do art. 156, § 4º, da Lei nº 14.133/2021;
+         14.2.8. declaração de inidoneidade para licitar ou contratar, pelo prazo de 3 (três) a 6
+(seis) anos, nas hipóteses do art. 156, § 5º, da Lei nº 14.133/2021.
+        14.3. Também ficam sujeitas às penalidades do art. 156, III e IV, da Lei nº 14.133, de
+2021, as empresas e os profissionais que:
+         14.3.1. tenham sofrido condenação definitiva por praticar, por meios dolosos, fraude
+fiscal no recolhimento de quaisquer tributos;
+        14.3.2. tenham praticado atos ilícitos visando a frustrar os objetivos da contratação;
+        14.3.3. demonstrem não possuir idoneidade para contratar com a Administração em
+virtude de atos ilícitos praticados.
+       14.4. A aplicação de qualquer das penalidades previstas realizar-se-á em processo
+administrativo que assegurará o contraditório e a ampla defesa à Contratada, observando-se o
+procedimento previsto na Lei nº 14.133, de 2021, e subsidiariamente a Lei nº 9.784, de 1999.
+       14.5. A autoridade competente, na aplicação das sanções, levará em consideração a
+gravidade da conduta do infrator, o caráter educativo da pena, bem como o dano causado à
+Administração, observado o princípio da proporcionalidade.
+       14.6. As penalidades serão obrigatoriamente registradas no Cadastro de Fornecedores e
+no Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS) e no Cadastro Nacional de
+Empresas Punidas (CNEP), quando cabível.
+15. CRITÉRIOS DE SUSTENTABILIDADE AMBIENTAL
+        15.1. A empresa CONTRATADA deverá garantir, no que couber, o descarte correto e
+seguro de todos os insumos/itens que forem removidos em manutenções, adotando práticas de
+sustentabilidade ambiental na execução do objeto.
+        15.2. A CONTRATADA deverá contribuir para a promoção do desenvolvimento
+nacional sustentável no cumprimento de diretrizes e critérios de sustentabilidade ambiental de
+acordo com o art. 225 da Constituição Federal de 1988.
+        15.3. A empresa contratada deverá adotar medidas a orientar seus empregados para
+adotarem condutas e técnicas para redução de consumo de energia elétrica, de consumo de água
+e redução de produção de resíduos sólidos, observadas e respeitadas as normas ambientais
+vigentes.
+        15.4. É dever da contratada observar, entre outras: o menor impacto sobre recursos
+naturais como flora, fauna, ar, solo e água; preferência para materiais, tecnologias e matérias-
+primas de origem local; maior eficiência na utilização de recursos naturais como água e energia;
+maior geração de empregos, preferencialmente com mão de obra local; uso de inovações que
+reduzam a pressão sobre recursos naturais; e origem ambientalmente regular dos recursos naturais
+utilizados nos serviços.
+        15.5. A solução deverá priorizar processos digitais e a assinatura eletrônica de relatórios,
+reduzindo impressões, racionalizar o armazenamento e os backups conforme a finalidade, evitar
+duplicação de arquivos e, no encerramento, promover a eliminação segura ou a retenção dos dados
+conforme as obrigações legais.
+16. DOTAÇÃO ORÇAMENTÁRIA
+         16.1. As despesas, no valor total estimado de R$ 130.337,56 (cento e trinta mil, trezentos
+e trinta e sete reais e cinquenta e seis centavos), correrão à conta das seguintes dotações do
+orçamento do Consórcio Púb. de Saúde da Microrregião de Quixadá, no elemento de despesa
+33904011 - Suporte de Infraestrutura de TIC:
+                        PROJETO / ATIVIDADE                                ITENS            VALOR (R$)
+0101.10.302.0403.2.003 - Gerenciamento da Policlínica                 01, 02, 03, 04 e 06    124.275,40
+0101.10.302.0403.2.002 - Gerenciamento de Centro de Especialidades
+                                                                              05              6.062,16
+Odontológicas - CEO
+TOTAL                                                                                        130.337,56
+
+
+
+        16.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após
+aprovação da Lei Orçamentária respectiva e liberação dos créditos correspondentes, mediante
+apostilamento.
+
+
+                                Quixadá/CE, ____ de _______________ de ______.
+
+
+                                                 assinado eletronicamente
+         ________________________________________
+               ORDENADOR DE DESPESAS
+
+
+                  assinado eletronicamente
+         ________________________________________
+RESPONSÁVEL PELA ELABORAÇÃO DO TERMO DE REFERÊNCIA
+

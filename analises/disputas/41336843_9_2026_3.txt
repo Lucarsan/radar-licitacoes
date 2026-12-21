@@ -1,0 +1,1009 @@
+                                           TERMO DE REFERÊNCIA
+
+             PROCESSO ADMINISTRATIVO Nº 00001.20261126/0001-40
+
+
+
+1. DAS CONDIÇÕES GERAIS DA CONTRATAÇÃO
+
+
+
+
+                                                                                                                                  Assinado via IntGest Sign – ID: 487-000-583 - Pág. 1/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+1.1. Contratação de empresa especializada para o licenciamento de uso de 02
+(duas) soluções de software como serviço (SaaS), pelo período de 12 (doze) meses,
+destinadas         ao      atendimento            das      necessidades            da     Câmara          Municipal         de
+Solonópole/CE, compreendendo a Plataforma Balcão do Cidadão e o Sistema de
+Gestão       das     Comissões           Legislativas,        incluindo        hospedagem,              configuração          e
+implantação          inicial,     capacitação          de     usuários,        suporte       técnico,       garantia        de
+funcionamento, manutenção, atualizações e serviços de transição ao término da
+contratação, conforme especificações e condições estabelecidas no Termo de
+Referência.
+
+
+
+
+ ITEM                   DESCRIÇÃO                         QTD               UND               V. UNIT           V. TOTAL
+            Licenciamento de uso de software para
+   1        gestão e oferta de serviços públicos ao             12.0          Mês                 5.369,30            64.431,60
+            cidadão
+ Licenciamento de uso de software para gestão e oferta de serviços públicos ao cidadão, constituído por Plataforma Web e
+ Aplicativo Móvel ("Balcão do Cidadão"), incluindo serviços de implantação, configuração, migração de dados (se aplicável),
+ treinamento, garantia de funcionamento, suporte técnico e manutenção contínua. Deve possuir catálogo digital de serviços,
+ agendamento, solicitação, protocolo e acompanhamento pelo cidadão, com gestão de atendimento, relatórios e controle de
+ acesso. Compreende portal web e aplicativos para iOS e Android, acesso sem limite de licenças para cidadãos e pelo menos 15
+ (quinze) licenças para usuários internos.
+            Licenciamento de uso do Sistema de
+    2                                                           12.0          Mês                 3.225,00            38.700,00
+            Gestão das Comissões Legislativas
+ Licenciamento de uso do Sistema de Gestão das Comissões Legislativas, com reuniões presenciais, virtuais e híbridas,
+ deliberação, registro audiovisual e transparência. o sistema deve reunir a gestão de comissões, matérias, pautas, reuniões nas
+ três modalidades, presença, quórum, uso da palavra, votação, assinatura, registros audiovisuais, atas, podcasts e publicação
+ institucional. Atende uma Câmara Municipal, mediante perfis institucionais e canais web e móveis. As reuniões terão registro
+ único, independentemente do canal utilizado
+
+
+
+
+1.2. Os serviços são comuns, de natureza continuada, sem dedicação exclusiva de
+mão de obra. O objeto compreende soluções disponíveis no mercado, com padrões
+de desempenho e qualidade verificáveis, nos termos dos arts. 6º, XIII, XV e XLI, e 29
+da Lei nº 14.133/2021. O ETP demonstrará a adequação desse enquadramento para
+cada item.
+
+1.3. A vigência inicial começa na emissão da ordem de serviço, após a eficácia do
+contrato na forma do art. 94, e abrange a etapa inicial de disponibilização e
+recebimento, nos prazos dos itens 5.2 e 7.1.1, e os 12 (doze) meses de
+licenciamento contados da entrada em produção autorizada pela Câmara. A
+vigência poderá ser prorrogada sucessivamente, até o limite total de 10 (dez) anos,
+conforme previsão no edital e no contrato, disponibilidade orçamentária e ateste da
+autoridade competente quanto à vantajosidade dos preços e condições, admitidas a
+negociação ou a extinção contratual na forma dos arts. 105 a 107 da Lei nº
+14.133/2021.
+
+
+
+
+                                                                                       Assinado via IntGest Sign – ID: 487-000-583 - Pág. 2/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+1.4. O julgamento e a adjudicação ocorrerão por item. Cada solução é
+operacionalmente independente. A disponibilização inicial e os demais serviços
+associados integram o preço mensal do licenciamento e são de responsabilidade da
+contratada do respectivo item.
+
+
+
+2. DESCRIÇÃO DAS SOLUÇÕES E DO CICLO DE VIDA
+2.1. O item 01 reúne catálogo digital de serviços, agendamento, solicitação,
+protocolo e acompanhamento pelo cidadão, com gestão de atendimento, relatórios
+e controle de acesso. Compreende portal web e aplicativos para iOS e Android,
+acesso sem limite de licenças para cidadãos e 15 (quinze) licenças para usuários
+internos, conforme o item 4.9.
+2.2. O item 02 reúne a gestão de comissões, matérias, pautas, reuniões nas três
+modalidades, presença, quórum, uso da palavra, votação, assinatura, registros
+audiovisuais, atas, podcasts e publicação institucional. Atende uma Câmara
+Municipal, mediante perfis institucionais e canais web e móveis. As reuniões terão
+registro único, independentemente do canal utilizado.
+2.3. Em cada item, o ciclo contratual contempla diagnóstico e parametrização
+iniciais, integração e migração expressamente delimitadas, homologação,
+capacitação, entrada em produção, operação continuada, suporte, manutenção e
+transferência segura dos dados no encerramento. Os requisitos técnicos constam
+da seção 4.
+
+3 FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE
+3.1. A solução de atendimento digital deve facilitar o acesso aos serviços da
+Câmara, organizar o encaminhamento e permitir o acompanhamento de protocolos.
+A solução legislativa deve preservar a integridade das deliberações, reunir os
+registros das reuniões e facilitar a publicação das informações autorizadas.
+3.2. O parcelamento em dois itens decorre da autonomia das finalidades, dos
+fluxos e dos critérios de aceitação. A motivação dos ganhos de competição e da
+viabilidade técnica e econômica constará do ETP, conforme art. 47, II e § 1º, da Lei
+nº 14.133/2021 e Súmula 247 do TCU. A execução integrada dentro de cada item
+assegura a compatibilidade entre licenciamento, configuração inicial, manutenção e
+suporte.
+3.3. Antes da publicação, a unidade demandante registrará neste Termo a
+identificação do ETP aprovado ou disponibilizará o extrato das partes públicas, na
+hipótese legal. Os autos documentarão os quantitativos, o levantamento de
+mercado, o enquadramento como serviços comuns e o alinhamento com o Plano de
+Contratações Anual, quando elaborado. A análise de riscos subsidiará os prazos de
+implantação, a prova de conceito, os níveis de serviço e as exigências de
+habilitação, conforme arts. 6º, XXIII, “b”, e 18 da Lei nº 14.133/2021.
+
+4 REQUISITOS DA CONTRATAÇÃO
+4.1. A solução deverá ser entregue em português do Brasil, compatível com as
+interfaces especificadas nesta seção, com identidade visual institucional, manuais
+
+
+
+
+                                                                                      Assinado via IntGest Sign – ID: 487-000-583 - Pág. 3/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+atualizados, acessibilidade, perfis de acesso, registros de auditoria e meios de
+interoperabilidade. A demonstração utilizará a solução identificada na proposta, em
+versão funcionalmente equivalente à que será disponibilizada.
+4.2. Serão admitidas soluções próprias, licenciadas ou compostas por tecnologias
+interoperáveis, desde que a contratada assegure uso regular, funcionamento e
+suporte de todos os componentes durante a execução. A proposta identificará a
+solução e a versão ou identificação da entrega, os componentes e as licenças de
+terceiros necessários, incluídos no preço. As especificações serão atendidas por
+funcionalidades equivalentes, independentemente de marca, arquitetura interna ou
+fornecedor de tecnologia.
+4.3. A contratada disponibilizará autenticação segura, permissões por perfil,
+proteção de sessões, criptografia em trânsito por HTTPS/TLS e em repouso para
+dados sensíveis, registros de eventos protegidos contra alterações indevidas e
+cópias de segurança com testes de restauração. Informará os locais de
+hospedagem e os controles de acesso e proteção adotados, demonstrando medidas
+contra riscos usuais de aplicações web. O plano de continuidade indicará
+mecanismos de recuperação, periodicidade de backup e evidências dos testes,
+observado o item 4.11.
+4.4. A Câmara detém o controle dos dados institucionais. A contratada tratará os
+dados para as finalidades do contrato, manterá registro das operações e restringirá
+o acesso ao pessoal autorizado. Comunicará incidentes à fiscalização
+imediatamente após tomar ciência, indicando o alcance conhecido, a contenção e a
+recuperação. Os dados recebidos, inclusive mídias e transcrições, terão uso
+vinculado à execução contratual, vedado seu aproveitamento para treinamento de
+modelos ou finalidade comercial. A contratada indicará ponto focal, apoiará o
+atendimento a titulares e responderá pelos serviços de terceiros que utilizar.
+4.5. A contratada deverá disponibilizar as exportações e os arquivos institucionais
+previstos no item 5.5. O direito de uso do software vigorará pelo prazo contratado.
+A titularidade de artefatos específicos, se houver no escopo, será disciplinada no
+contrato, observada a incidência do art. 93 da Lei nº 14.133/2021.
+4.6. Admite-se subcontratação das atividades auxiliares de hospedagem,
+transmissão, mensageria e assinatura eletrônica, mediante autorização prévia da
+Câmara, comprovação da capacidade técnica da subcontratada na parcela e
+observância do art. 122. A contratada responde pelo desempenho e pela segurança
+da operação. Permanecem sob execução direta da contratada a gestão da
+disponibilização, a parametrização, a homologação e o suporte de primeiro nível.
+Fica vedada a subcontratação integral do objeto.
+4.7. A garantia de funcionamento inclui correção de defeitos, manutenção corretiva
+e adaptativa, atualizações de segurança e adequações necessárias à continuidade
+do escopo contratado durante a vigência. A contratação dispensa garantia de
+proposta e de execução, considerando a medição mensal e o pagamento após
+recebimento, sujeita a decisão justificada nos autos à vista da análise de riscos, nos
+termos dos arts. 58 e 96.
+4.8. O levantamento de requisitos, a capacitação e a documentação devem
+favorecer a utilização digital, a acessibilidade e a reutilização dos registros, com
+entrega eletrônica de manuais e relatórios.
+
+
+
+
+                                                                                         Assinado via IntGest Sign – ID: 487-000-583 - Pág. 4/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+4.9 REQUISITOS DO ITEM 01 BALCÃO DO CIDADÃO
+        4.9.1. Canais e identidade. Disponibilizar portal web responsivo e
+aplicativos instaláveis para iOS e Android, aptos à distribuição nas respectivas lojas
+oficiais e com paridade nos fluxos do cidadão. Permitir cadastro seguro com
+validação de dados, recuperação de acesso, atualização de perfil e autenticação
+proporcional ao serviço. Admite-se integração de identidade externa autorizada ou
+autenticação própria equivalente.
+       4.9.2.Catálogo digital. Exibir serviços por palavra-chave, categoria e órgão
+responsável. Apresentar descrição, requisitos, documentos, etapas, prazos, canais,
+setor e taxas, quando aplicáveis. A área administrativa permitirá cadastrar, editar,
+classificar e publicar serviços, formulários, fluxos e prazos internos.
+      4.9.3. Agendamento. Exibir datas, horários, locais e disponibilidade.
+Permitir confirmação, reagendamento e cancelamento. A administração configurará
+capacidade, bloqueios e calendário, com controle das vagas reservadas.
+       4.9.4. Solicitação e protocolo. Restringir acesso aos dados pelo perfil
+autorizado. Permitir formulários com validações, anexos, emissão de protocolo
+único, acompanhamento por etapa e histórico. Permitir que atendentes tratem
+pedidos, registrem andamentos, solicitem complementação, encaminhem entre
+setores e concluam o atendimento.
+       4.9.5. Comunicação e documentos. Permitir alertas de agendamento,
+pendências e mudanças de estado pelo aplicativo e por e-mail, além de SMS
+quando dimensionado e previsto na contratação. Oferecer preferências de
+comunicação, avaliação de satisfação e emissão de comprovantes, certidões
+institucionais ou outros documentos autorizados em PDF, com meio de verificação
+de autenticidade. O pagamento ou encaminhamento para pagamento será
+parametrizável para serviços formalmente habilitados.
+       4.9.6. Administração e indicadores. Gerenciar administradores,
+atendentes e gestores com permissões distintas por serviço. Fornecer painel, filtros,
+relatórios de volumes, prazos e satisfação, registro de ações e exportação de dados
+em formato aberto, como CSV, JSON ou XML. Permitir integração por interfaces
+documentadas nos limites da ficha de dimensionamento.
+      4.9.7. Acessibilidade e compatibilidade. Aplicar WCAG 2.1 AA, ou
+equivalente tecnicamente demonstrado, aos fluxos web, com recursos de
+acessibilidade equivalentes nos aplicativos, incluindo rótulos, contraste e
+navegação assistida. Entregar relatório de avaliação. Compatibilidade com a versão
+atual e a anterior dos navegadores Chrome, Edge, Firefox e Safari, em sistemas
+compatíveis, e com iOS a partir da versão 15 e Android a partir da versão 14.
+       4.9.8. Desempenho. Suportar 20 (vinte) usuários simultâneos e 400
+(quatrocentas) solicitações por dia. Em homologação, comprovar capacidade de
+registrar 400 solicitações e tempo de resposta inferior a 5 segundos em pelo menos
+95% das operações aferidas de pesquisa, protocolo e consulta, com 20 sessões
+simultâneas em ambiente equivalente ao de produção. A contratada registrará as
+condições e o resultado de, no mínimo, 100 operações no conjunto dos três fluxos,
+excluídos os tempos de rede e de serviços externos fora de sua responsabilidade.
+       4.9.9. Catálogo e atribuições públicas. A oferta transacional da Câmara
+
+
+
+
+                                                                                              Assinado via IntGest Sign – ID: 487-000-583 - Pág. 5/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+abrangerá serviços próprios e os de terceiros expressamente autorizados por
+instrumento em vigor, com acessos disponibilizados e escopo descrito na ficha de
+dimensionamento. Para as demais categorias validadas, a entrega é informativa,
+com orientações e direcionamento a canais oficiais. A Câmara aprovará, antes da
+publicação, o catálogo a parametrizar e indicará, por serviço, o nível de operação e
+a existência de acordo, acesso ou interface, quando necessários.
+
+
+ Categoria               Referências de serviços para o catálogo
+
+ Identificação civil e   Informações, postos e encaminhamento para identidade, CNH,
+ documentos              Carteira de Trabalho Digital, CPF, título de eleitor e serviços de
+                         quitação eleitoral. Consultas, agendamentos, pré-cadastros e
+                         regularizações via órgãos responsáveis, conforme autorização.
+
+ Proteção social e       Seguro-desemprego, serviços previdenciários do INSS,
+ habitação               atendimento do Cadastro Único e do CRAS, benefícios e
+                         programas habitacionais. Orientações, calendários, inscrições,
+                         consultas e acompanhamento conforme a disponibilização
+                         oficial.
+
+ Saúde                   Orientação sobre atendimento, consultas, exames e
+                         procedimentos da rede municipal, vacinação, Cartão Nacional
+                         de Saúde, receitas e programas de saúde. Agendamento e
+                         acesso a informações restritas somente em fluxos integrados e
+                         autorizados.
+
+ Receita Federal e       Direcionamento para cadastros de CPF, CNPJ, CAEPF e CIB,
+ PAV                     declarações, restituição, malha, DARF, débitos, parcelamentos,
+                         situação fiscal e certidões. Atendimento assistido e
+                         funcionalidades transacionais nos limites do instrumento com a
+                         Receita Federal, quando comprovado.
+
+ Tributos municipais     Orientação sobre IPTU, ISS, taxas, débitos, guias, parcelamento,
+                         certidões, atualização cadastral e isenções. Consulta, emissão e
+                         simulação quando autorizadas pelo ente responsável.
+
+ Meio ambiente e         Poda, vistorias, denúncias, licenciamento, coleta seletiva,
+ agricultura             ecopontos, incentivo ao produtor, assistência técnica e serviços
+                         rurais, conforme oferta do órgão competente.
+
+ Defesa Civil            Alertas, orientações preventivas, vistorias, ocorrências e
+                         registro de danos, conforme canais oficiais e acessos
+                         autorizados.
+ Categoria                Referências de serviços para o catálogo
+
+ Educação e cultura       Vagas, matrícula e transferência escolar, calendário, frequência
+                          e notas em acesso restrito, programas escolares, agenda
+                          cultural, inscrições, editais, espaços e reservas, conforme
+                          oferta oficial.
+
+ Outros serviços locais   Orientação e encaminhamento ao Procon, Junta de Serviço
+                          Militar, serviços urbanos e órgãos de licenças e alvarás.
+
+
+
+
+                                                                                             Assinado via IntGest Sign – ID: 487-000-583 - Pág. 6/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+                          Agendamento, solicitações, reclamações e consultas segundo
+                          os fluxos autorizados.
+
+
+      4.9.10. Integrações e migração. O preço incluirá as integrações e
+migrações expressamente quantificadas na ficha de dimensionamento. A solução
+permitirá cadastro de links oficiais, integração documentada, importação e
+exportação em formatos abertos. A disponibilização de acesso a sistemas de outros
+entes depende do respectivo titular. Os fluxos integrados deverão preservar a
+segregação de acesso e o histórico dos protocolos.
+4.10 REQUISITOS DO ITEM 02 SISTEMA DE GESTÃO DAS COMISSÕES
+LEGISLATIVAS
+      4.10.1. Comissões e composição. Cadastrar legislaturas e comissões
+permanentes, especiais, de inquérito, processantes e demais tipos adotados pela
+Câmara. Registrar fundamento, competência, períodos, Presidência, Vice-
+Presidência, titulares, suplentes, substituições, alterações e histórico. Vincular
+conta, pessoa, mandato, legislatura, composição, função e vigência.
+       4.10.2. Matérias, relatoria e expedientes. Registrar proposição, autoria,
+protocolo, distribuição, relator, prazos, alertas, parecer, emendas, substitutivos,
+diligências, vista, voto em separado e histórico de tramitação. Permitir relatoria e
+redistribuição, com regra configurável, e registrar de forma distinta questão de
+ordem, retirada, destaque, adiamento e sobrestamento.
+       4.10.3. Agenda, pauta e comunicações. Manter agenda institucional, de
+comissão, do vereador e pública conforme permissões, com pauta, documentos,
+data, modalidade, local e sala remota. Convocar e notificar por sistema e e-mail,
+com push no canal móvel e integração aos canais oficiais de mensageria e
+calendários definidos na ficha do item. Os avisos deverão permitir acesso direto ao
+registro vinculado.
+      4.10.4. Reunião única. Oferecer reuniões presenciais, virtuais e híbridas
+com a mesma estrutura oficial de pauta, matérias, membros, documentos,
+presença, quórum, votação, resultados e histórico. Registrar alterações de
+modalidade, local físico, sala virtual, horários, convidados, ocorrências e
+contingências. As regras da Câmara para modalidade, quórum, presença, suplência,
+uso da palavra, votação, desempate, voto da Presidência, publicidade e sigilo serão
+parametrizáveis e versionadas por vigência, preservando o histórico. A ativação em
+produção observará as modalidades e hipóteses autorizadas pelos atos da Câmara.
+      4.10.5. Acesso do vereador e ambientes de reunião. Disponibilizar
+painel com participação imediata, agenda, matérias, relatorias, votações e
+assinaturas. Permitir acesso web e móvel instalável por aplicativo ou PWA, com
+identidade comum aos serviços ofertados. Integrar videoconferência funcional do
+fornecedor ou solução interoperável incluída na oferta, com criação e acesso à sala,
+moderação, eventos e gravação. O enlace entre a sala e a reunião deve preservar o
+registro institucional único.
+       4.10.6. Presença. Registrar presença física ou remota, forma de validação
+autorizada, entrada, saída, interrupções, retorno, mudança de dispositivo ou
+modalidade, evidências, responsável e histórico. O ingresso na sala virtual será
+registrado como evento técnico. A validação da presença para efeito regimental
+
+
+
+
+                                                                                       Assinado via IntGest Sign – ID: 487-000-583 - Pág. 7/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+exigirá ação ou confirmação prevista na regra parametrizada. A reconexão ou
+mudança de dispositivo deverá manter um registro de presença por pessoa e
+reunião.
+      4.10.7. Quórum. Calcular quórum conforme regra parametrizada e
+composição vigente, considerando presença física e remota, substituições,
+suplência, afastamentos e impedimentos. No início da votação, preservar versão da
+regra, composição válida, participantes habilitados, modalidade, horário e
+impedimentos.
+       4.10.8. Condução. Oferecer fila unificada de pedidos de palavra, indicação
+de origem presencial ou remota, cronômetro configurável, identificação da matéria
+em discussão e painéis de Presidência, Secretaria e plenário ou sala. Os estados de
+discussão e votação serão sincronizados nos canais habilitados. Permitir integração
+com equipamentos existentes, conforme interfaces inventariadas e previstas, e
+indicar a situação dos componentes essenciais antes e durante a reunião.
+       4.10.9. Votação e integridade.Utilizar o mesmo registro de votação em
+qualquer modalidade. Validar no servidor identidade, mandato vigente, composição,
+presença, direito de voto, matéria, janela, impedimentos e unicidade. Exigir
+confirmação do voto pelo usuário e pelo servidor. Evitar duplicidade por reenvio,
+clique repetido, reconexão ou uso de mais de um dispositivo. Registrar retificação,
+anulação e mudança válida em trilha auditável, preservando o histórico compatível
+com a modalidade. Prover votação nominal, simbólica e, se admitida pelos atos da
+Câmara, secreta, com proteção do sigilo e separação entre validação da
+elegibilidade e conteúdo do voto. Registrar abertura, encerramento, apuração,
+conferência, proclamação e publicação como atos distintos.
+      4.10.10. Áudio, vídeo e transmissão. Integrar fontes locais e remotas à
+transmissão e à gravação unificada de reunião híbrida, com áudio inteligível e
+associação à reunião e à matéria. Permitir transmissão quando autorizada,
+preservação do arquivo original e geração de derivados. A fiscalização verificará o
+uso dos equipamentos efetivamente disponibilizados e dos canais especificados
+para o item. A continuidade da deliberação em caso de falha depende de decisão
+do agente designado, com registro da ocorrência e preservação dos votos
+confirmados.
+       4.10.11. Pós-reunião, ata e assinatura. Gerar automaticamente, ao
+encerrar a reunião, minuta de ata baseada em pauta, presença, quórum, matérias,
+ocorrências e decisões registradas, além de certidão de votação quando aplicável.
+Com gravação válida, gerar áudio, transcrição pesquisável sincronizada ao vídeo,
+identificação de orador quando possível, capítulos, linha do tempo e resumos
+técnico e cidadão. O sistema indicará como pendência o orador ou dado incerto. A
+ata passará por revisão, versionamento, aprovação e assinatura. Permitir assinatura
+eletrônica integrada dos documentos previstos, verificação de integridade e
+geração de pacote de publicação, com divulgação autorizada.
+      4.10.12. Podcast e conteúdo assistivo. Gerar, a partir de áudio válido,
+versão integral e versão resumida, com capítulos por pauta ou matéria, player e
+vínculo para gravação, transcrição, ata e fonte institucional. Identificar o conteúdo
+resumido como informativo. A ausência ou insuficiência de fonte gerará pendência
+no processamento. Permitir busca textual e por assunto e recursos assistivos para
+pesquisa e explicação a partir de fontes institucionais, registrando a origem ou a
+
+
+
+
+                                                                                        Assinado via IntGest Sign – ID: 487-000-583 - Pág. 8/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+impossibilidade de confirmação. O conteúdo automatizado ficará sujeito à revisão
+humana e os atos oficiais dependerão dos agentes habilitados.
+       4.10.13. Portal público e participação. Disponibilizar, quando
+autorizados, agenda, comissões, matérias, pauta, painéis e resultados das reuniões,
+documentos, transmissão, áudio, gravação, transcrição, ata e podcasts, sem exigir
+autenticação para conteúdo público. Exibir modalidade e linha do tempo, permitir
+pesquisa por assunto e privilegiar alternativas de áudio ou texto para baixa
+conectividade. Oferecer alertas, temas acompanhados e compartilhamento, com
+revisão de clipes e rascunhos. Habilitar manifestações, inscrições, consultas e
+enquetes consultivas somente quando autorizadas, com moderação e identificação
+do caráter consultivo.
+       4.10.14. Continuidade, segurança e observabilidade. Registrar e
+monitorar acesso, presença, alterações de modalidade, quórum, atos da votação,
+integrações, gravação, transmissão, assinatura e publicação, protegendo o
+histórico. Permitir suspensão, retomada e registro de contingência em falha local,
+remota ou híbrida. Falhas de transcrição, podcast e demais funções pós-reunião
+deverão ser isoláveis da deliberação e do registro oficial. Testar restauração,
+mudança de dispositivo, reconexão e preservação de registros das três
+modalidades.
+      4.10.15. Acessibilidade, integrações e desempenho. Oferecer acesso
+por teclado, contraste, foco, rótulos de formulário, leitura assistida, tamanho de
+toque adequado e conteúdo multimídia acessível. O diagnóstico verificará
+legendagem em tempo real, Libras, integração com microfones, câmeras e
+equipamentos, distribuição de mídia e API pública de dados institucionais, conforme
+a infraestrutura e os parâmetros definidos para contratação. As interfaces e
+esquemas de integração serão documentados. A carga pública deve ser
+dimensionada sem comprometer a operação de presença e votação. A
+homologação incluirá verificação da distribuição de perfis, carga e continuidade
+com base na ficha do item.
+4.11 DIMENSIONAMENTO PARA PUBLICAÇÃO
+       4.11.1. A Câmara registrará nesta subseção, antes da publicação, o
+dimensionamento aprovado para cada item, com informações suficientes para a
+precificação do mesmo escopo por todos os licitantes. O quadro indica os
+parâmetros a consolidar.
+
+ Aplicação      Elementos a especificar na ficha de dimensionamento
+
+ Item 01        Catálogo de serviços na implantação, serviços apenas orientativos
+                e integrações com autorização e dados de interface. Volume de
+Aplicação       Elementos a especificar na ficha de dimensionamento
+
+                anexos, documentos e SMS, se incluído. Legados, volume e
+                formato dos dados a migrar, quando houver. Parâmetros de
+                capacitação.
+
+Item 02         Número estimado de usuários, comissões, reuniões simultâneas,
+                horas de gravação, transmissão e processamento mensal,
+
+
+
+
+                                                                                     Assinado via IntGest Sign – ID: 487-000-583 - Pág. 9/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+                armazenamento, audiência simultânea e assinaturas incluídas.
+                Inventário de equipamentos, canais, integrações autorizadas e
+                escopo de migração, quando houver. Parâmetros de capacitação e
+                lista de funcionalidades cuja ativação dependa de ato ou
+                infraestrutura local.
+
+Ambos           Períodos de retenção, frequência de backup, objetivos de tempo de
+                recuperação e de perda máxima de dados, formato de entrega,
+                janela de transição e limites mensuráveis das integrações e
+                demais serviços de terceiros incluídos no preço.
+
+       4.11.2.Integrações específicas, migrações ou serviços sujeitos a franquia
+deverão ser delimitados, quantificados e considerados na composição da
+mensalidade antes da publicação. A ficha identificará se há ou não acervo legado
+ou integração contratada. Aquisição de equipamentos físicos, reforma de
+infraestrutura   e    desenvolvimento    sob    encomenda     exigem  objeto   e
+dimensionamento próprios. O diagnóstico de implantação utilizará os sistemas e
+ativos cujo acesso for formalmente disponibilizado pela Câmara.
+
+5 MODELO DE EXECUÇÃO DO OBJETO
+5.1. O início da execução será formalizado por ordem de serviço após a eficácia do
+contrato. A contratada apresentará cronograma e plano de implantação com
+responsáveis, ambiente, migração e integrações previstas, capacitação, testes e
+transição. As fases de cada implantação são diagnóstico, configuração, migração e
+integração delimitadas, testes, treinamento, homologação e entrada em produção
+com acompanhamento inicial.
+5.2. A implantação deverá ser apresentada para recebimento no prazo de até 10
+(dez) dias corridos para o item 01 e 30 (trinta) dias corridos para o item 02,
+contados da ordem de serviço, incluída a entrega das evidências de que a solução
+está apta a entrar em produção. A implantação do item 02 inclui diagnóstico dos
+processos, sistemas, conectividade e equipamentos disponibilizados pela Câmara,
+matriz de modalidades e integrações, relatório de lacunas com evidências,
+prioridades e plano de testes e contingência, antes da parametrização em
+produção. A contratada registrará os avanços da implantação e os impedimentos
+imputáveis à Câmara ou a terceiro que afetem o cronograma, para decisão formal
+da Administração.
+5.3. A implantação inclui configuração dos perfis, capacitação dos usuários
+indicados pela Câmara e entrega dos guias do administrador e de operação. No
+item 01, a capacitação de administradores e atendentes será presencial, na sede da
+Câmara. No item 02, serão capacitados os perfis de Secretaria, Presidência,
+vereadores e administradores, com simulação das três modalidades e das
+contingências. A conclusão será comprovada por material didático e registro de
+participação.
+5.4. O recebimento da implantação exige testes dos requisitos em cada item,
+conferência dos dados migrados quando prevista a migração, documentação de
+acessibilidade e continuidade, demonstração de exportação, credenciais
+administrativas e termo de homologação. A operação continuada inclui
+disponibilidade, atendimento por sistema de chamados, telefone, e-mail e acesso
+
+
+
+
+                                                                                        Assinado via IntGest Sign – ID: 487-000-583 - Pág. 10/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+remoto autorizado, manutenção, atualizações, relatório mensal e acompanhamento
+dos incidentes.
+5.5. Ao término, a contratada entregará à Câmara, dentro da vigência, exportação
+íntegra dos dados em formato aberto, dicionário de dados, metadados e vínculos,
+documentos digitais e arquivos audiovisuais em formatos aptos à leitura
+independente. A Câmara conferirá integridade e acessibilidade dos arquivos
+entregues. Concluída a conferência, as cópias sob guarda da contratada serão
+eliminadas de forma comprovável, observadas as hipóteses legais de retenção e os
+prazos institucionais de guarda. A transição integra o preço.
+5.6. A Câmara disponibilizará informações, parâmetros de funcionamento,
+infraestrutura física e acessos previstos para a implantação. Caberá à Câmara
+aprovar as configurações, orientar a atuação dos perfis, designar participantes das
+capacitações e deliberar sobre a aceitação das entregas. A contratada manterá
+preposto e disponibilizará os recursos necessários à execução e ao suporte.
+
+6 MODELO DE GESTÃO DO CONTRATO
+6.1. A Câmara designará gestor e fiscal ou equipe de fiscalização. A fiscalização
+técnica acompanhará a implantação e os indicadores, conferirá evidências,
+registrará ocorrências, notificará correções e formalizará o recebimento provisório.
+A verificação administrativa abrangerá a manutenção da habilitação e a
+documentação de cobrança. O gestor coordenará a instrução de alterações,
+prorrogações e apuração de infrações. O recebimento definitivo caberá a servidor
+ou comissão designada conforme art. 140, I.
+6.2. As ocorrências, determinações e prazos serão registrados nos autos, conforme
+art. 117. As comunicações ordinárias utilizarão os canais formalmente indicados. O
+preposto da contratada responderá às determinações relacionadas à execução, nos
+termos do art. 118.
+6.3. A contratada manterá, durante a vigência, as condições exigidas para sua
+habilitação e cumprirá as reservas legais de cargos, nos termos do art. 92, XVI e
+XVII. Corrigirá, às suas expensas, vícios e defeitos dos serviços e responderá pelos
+danos diretamente causados à Administração ou a terceiros em razão da execução,
+nos termos dos arts. 119 e 120.
+6.4. A inexecução sujeita a contratada às medidas contratuais e às sanções dos
+arts. 155 a 163, observado o devido processo administrativo e a competência legal.
+A minuta contratual fixará as multas e suas bases de cálculo nos limites do art. 156,
+§ 3º. O descumprimento reiterado dos níveis de serviço ou a falha grave será
+instruído pela fiscalização para eventual aplicação das medidas cabíveis, inclusive
+extinção contratual nos termos dos arts. 137 a 139.
+
+7 CRITÉRIOS DE MEDIÇÃO E PAGAMENTO
+7.1 RECEBIMENTO DOS SERVIÇOS
+       7.1.1. O fiscal lavrará o termo provisório da disponibilização inicial em até 5
+(cinco) dias úteis da entrega acompanhada das evidências. O recebimento
+definitivo ocorrerá em até 10 (dez) dias úteis do termo provisório, após verificação
+de conformidade. A solicitação motivada de correção suspenderá o prazo de
+recebimento definitivo até a reapresentação da entrega corrigida. Cumpridos os
+requisitos, a Câmara registrará a data de entrada em produção, marco inicial do
+licenciamento e da medição mensal.
+
+
+
+
+                                                                                           Assinado via IntGest Sign – ID: 487-000-583 - Pág. 11/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+        7.1.2. Na vigência inicial, o licenciamento será medido em 12 (doze)
+períodos mensais sucessivos, contados da entrada em produção. Em até 5 (cinco)
+dias úteis do encerramento de cada período, a contratada apresentará relatório
+com disponibilidade, janelas programadas, chamados, prazos, incidentes e
+justificativas. O recebimento provisório ocorrerá em até 5 (cinco) dias úteis do
+relatório e o definitivo em até 5 (cinco) dias úteis do termo provisório, observadas
+as glosas. Eventual fração de mês será calculada pela proporção entre os dias de
+serviço exigível e os dias do período mensal correspondente.
+       7.1.3. Serviços em desacordo serão rejeitados, no todo ou em parte, pelo
+art. 140, § 1º. Havendo controvérsia sobre dimensão, qualidade ou quantidade, a
+parcela incontroversa será liberada no prazo contratual, conforme art. 143. O
+recebimento preserva as responsabilidades legais e contratuais pela qualidade dos
+serviços.
+7.2 NÍVEIS DE SERVIÇO E GLOSAS
+      7.2.1.A disponibilidade mensal mínima é de 98,5% por item, com medição do
+período de operação. O suporte crítico será contínuo (24 horas por dia). Os demais
+prazos serão contados no expediente de suporte, de segunda a sexta-feira, das 8h
+às 17h, horário de Fortaleza, ressalvados os feriados aplicáveis à Câmara. A
+contagem começa no primeiro registro em chamado ou no monitoramento da
+contratada. A primeira resposta deverá informar o diagnóstico inicial e a
+providência adotada. O contorno encerrará o prazo de solução quando restabelecer
+a função com segurança e for validado pela fiscalização.
+
+ Nível    Incidente                                Primeira           Solução ou
+                                                   resposta           contorno
+                                                                      validado
+
+ Crític   Indisponibilidade geral, bloqueio de     2 horas corridas   8 horas corridas
+ a        fluxo essencial ou risco à integridade
+          do voto ou dos dados.
+
+ Alta     Função essencial com degradação          2 horas de         8 horas de suporte
+          grave ou indisponível para parte dos     suporte
+          usuários.
+
+ Média    Falha de função acessória com            4 horas de         16 horas de
+          alternativa operacional.                 suporte            suporte
+
+ Baixa    Dúvida operacional ou ocorrência de      8 horas de         40 horas de
+          baixo impacto.                           suporte            suporte
+        7.2.2.O tempo aferível (T) é o total de minutos sob medição, excluídas as
+manutenções autorizadas fora do expediente e de reuniões programadas, limitadas
+a 4 (quatro) horas mensais e comunicadas com 2 (dois) dias úteis de antecedência.
+Excluem-se os períodos cuja causa externa exclusiva seja comprovada e aceita pela
+fiscalização. A indisponibilidade imputável (I) corresponde aos minutos em que o
+serviço ou um fluxo essencial esteve indisponível, contados uma vez por período. A
+disponibilidade será de 100 × (T − I) ÷ T. Se todo o período estiver excluído, a
+fiscalização registrará a impossibilidade de medir o indicador e decidirá o
+
+
+
+
+                                                                                       Assinado via IntGest Sign – ID: 487-000-583 - Pág. 12/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+recebimento com base na prestação efetivamente comprovada.
+       7.2.3. Seja V o valor do licenciamento devido no período mensal, antes das
+glosas. A glosa por disponibilidade é igual a V multiplicado pelos minutos de
+indisponibilidade que excederem 1,5% de T, dividido por T. Em cada chamado fora
+do prazo, apura-se 0,5% de V por hora ou fração de atraso crítico, 0,2% para atraso
+alto e 0,1% para atraso médio ou baixo. Considera-se o maior atraso entre resposta
+e solução no mesmo chamado. A soma das glosas por atraso limita-se a 20% de V.
+A glosa mensal será o maior valor entre a glosa por disponibilidade e a glosa total
+por atraso, preservada a rejeição de prestações na forma do item 7.1.3.
+       7.2.4. A fiscalização motivará os ajustes de medição e assegurará à
+contratada a oportunidade de apresentar os registros de contraposição. A glosa
+reflete o serviço efetivamente medido. As sanções seguem apuração própria.
+7.3 LIQUIDAÇÃO, PAGAMENTO E REAJUSTE
+      7.3.1. A contratada apresentará documento fiscal mensal com identificação
+do item, do período de licenciamento recebido e do valor devido. A liquidação
+ocorrerá em até 10 (dez) dias úteis do protocolo do documento regular, após o
+recebimento definitivo, e o pagamento em até 10 (dez) dias úteis da liquidação,
+observadas a ordem cronológica e as retenções aplicáveis. A cobrança irregular
+será devolvida para regularização, com reinício do prazo da parcela afetada após
+reapresentação regular. O pagamento será posterior à execução, observado o art.
+145.
+       7.3.2. O reajuste anual será pelo Índice de Custo da Tecnologia da
+Informação (ICTI), do Ipea, com data-base vinculada à data do orçamento estimado,
+conforme arts. 25, § 7º, e 92, § 3º. Para atraso imputável à Administração, incidirá
+atualização monetária pelo IPCA, do vencimento ao efetivo pagamento,
+proporcional ao período, conforme art. 92, V.
+
+8 FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+8.1 FORMA DE SELEÇÃO, PROPOSTA E ACEITABILIDADE
+      8.1.1. A seleção será por pregão eletrônico, com critério de menor preço por
+item. O julgamento considerará o preço total dos 12 (doze) meses de licenciamento.
+O regime de execução será por preço global de cada item, com medição mensal
+conforme a seção 7. Serão observados os arts. 17, 29, 33, I, e 34 da Lei nº
+14.133/2021. O licitante poderá disputar um ou ambos os itens, com julgamento
+independente.
+       8.1.2. A proposta indicará o preço mensal do licenciamento e o preço total
+por item, obtido pela multiplicação do preço mensal por 12 (doze). A mensalidade
+incluirá tributos, licenças, hospedagem, configuração inicial e demais serviços
+associados. A proposta identificará a solução ofertada e assumirá os requisitos da
+seção 4.
+       8.1.3. O pregoeiro verificará conformidade, exequibilidade e compatibilidade
+com os limites de preço mensal e total de cada item, observado o sigilo legal
+quando motivado. Caberá diligência para aferir a exequibilidade ou solicitar sua
+demonstração, conforme art. 59, § 2º. Aplicam-se as hipóteses de desclassificação
+do art. 59 e a negociação prevista no art. 61.
+
+
+
+
+                                                                                         Assinado via IntGest Sign – ID: 487-000-583 - Pág. 13/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+      8.1.4. A participação observará os impedimentos do art. 14. São admitidos
+consórcios conforme art. 15, com compromisso de constituição, indicação da líder,
+responsabilidade solidária e constituição e registro antes da contratação. Cada
+consorciada comprovará a habilitação jurídica e a regularidade fiscal, social e
+trabalhista. Admite-se o somatório da capacidade técnica e o cálculo dos índices
+econômicos sobre a soma dos valores das contas contábeis correspondentes.
+Admite-se participação de cooperativas nas condições do art. 16, quando o objeto e
+a forma de execução forem compatíveis.
+       8.1.5. Aplicar-se-á o tratamento favorecido às microempresas e empresas de
+pequeno porte nos termos do art. 4º, caput e §§ 1º a 3º, observadas as regras a que
+esse dispositivo remete. Quando cabível, o empate ficto abrangerá proposta de até
+5% acima da melhor proposta de licitante sem o benefício. A vencedora com
+restrição fiscal ou trabalhista terá 5 (cinco) dias úteis, contados da declaração de
+vitória, prorrogáveis por igual período na forma legal. A exclusividade para item
+estimado em até R$ 80.000,00 e suas exceções serão definidas antes da
+publicação, com base no orçamento e no mercado fornecedor.
+8.2 REGRAS GERAIS DE HABILITAÇÃO
+       8.2.1. Será exigida declaração de atendimento aos requisitos de habilitação,
+de cumprimento da reserva legal de cargos para pessoas com deficiência e
+reabilitados e, na proposta, de inclusão dos custos necessários ao cumprimento dos
+direitos trabalhistas, nos termos do art. 63, I, IV e § 1º. Os documentos de
+habilitação serão exigidos somente do licitante vencedor, depois do julgamento e
+da prova de conceito do respectivo item, conforme art. 63, II e III.
+       8.2.2. Os documentos poderão ser apresentados em formato eletrônico.
+Certificados e consultas a bases oficiais serão aceitos para as informações que
+abranjam, observados o art. 70, I e II, a validade e a possibilidade de conferência.
+Admite-se registro cadastral público na forma prevista no edital, com possibilidade
+de apresentação documental equivalente. Antes da formalização ou prorrogação, a
+Administração realizará as verificações e juntadas previstas no art. 91, § 4º.
+        8.2.3. A diligência será formalizada para esclarecer documentos, confirmar
+situação preexistente à abertura do certame que tenha sido atendida no momento
+legalmente exigido ou atualizar documento cuja validade expirou após o
+recebimento das propostas. O saneamento de erro formal sem alteração da
+substância ou da validade jurídica será motivado, nos termos dos arts. 12, III, e 64 e
+do Acórdão nº 1.211/2021–TCU–Plenário. A diligência respeitará a igualdade entre
+licitantes e os marcos temporais legais.
+8.3 HABILITAÇÃO JURÍDICA
+      8.3.1. O licitante comprovará sua existência jurídica e poderes de
+representação mediante registro de empresário individual, CCMEI, ato constitutivo,
+estatuto ou contrato social registrado, conforme a forma adotada. Apresentará
+alterações ou consolidação e, quando aplicável, ato de designação dos
+administradores e procuração. Sociedade simples e cooperativa apresentarão seus
+atos nos registros próprios e, no caso da cooperativa, a documentação pertinente
+ao art. 16. A empresa estrangeira que funcione no País apresentará o ato de
+autorização e registro cabíveis. A empresa estrangeira que não funcione no País
+observará o art. 70, parágrafo único.
+
+
+
+
+                                                                                         Assinado via IntGest Sign – ID: 487-000-583 - Pág. 14/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+      8.3.2. A documentação limita-se à prova da existência jurídica e, quando
+cabível, da autorização para o exercício da atividade contratada, na forma do art.
+66.
+8.4 REGULARIDADE FISCAL, SOCIAL E TRABALHISTA
+       8.4.1. Serão exigidos, conforme art. 68, inscrição no CNPJ, inscrição no
+cadastro de contribuintes estadual e/ou municipal, se houver e conforme a
+atividade, e regularidade perante as Fazendas federal, estadual e/ou municipal do
+domicílio ou sede, conforme incidência pertinente. Serão exigidas, ainda,
+regularidade perante a Seguridade Social e o FGTS, regularidade perante a Justiça
+do Trabalho e declaração de cumprimento da proibição de trabalho de menores na
+forma do art. 68, VI.
+      8.4.2. Admitem-se certidões positivas com efeitos de negativas e
+comprovação oficial de isenção, dispensa ou não incidência, quando cabível. A
+regularidade federal que abranja as contribuições previdenciárias servirá também à
+prova correspondente. A regularização de microempresas e empresas de pequeno
+porte observará a regra legal aplicável por remissão do art. 4º.
+8.5 QUALIFICAÇÃO TÉCNICA
+      8.5.1. A licitante comprovará aptidão técnico-operacional mediante um ou
+mais atestados ou certidões emitidos por pessoa jurídica de direito público ou
+privado, em seu nome. Serão aceitos serviços executados de desenvolvimento,
+implantação, licenciamento, disponibilização, operação ou sustentação de software,
+desde que demonstrem capacidade em solução similar, de complexidade
+tecnológica e operacional equivalente ou superior, aferida pelas características
+mínimas do item disputado indicadas no quadro.
+
+ Item   Parcela central a comprovar       Experiência similar e características
+                                          mínimas
+
+  01    Licenciamento de sistema de       Balcão da Cidadania, central de atendimento,
+        atendimento digital ao cidadão.   protocolo digital, ouvidoria ou solução
+                                          congênere que permita registrar demandas
+                                          eletronicamente e tramitar ou acompanhar
+                                          as solicitações.
+
+  02    Licenciamento de sistema de       Software para o Legislativo, inclusive de
+        gestão das comissões e            processo legislativo, ou solução congênere
+        reuniões legislativas.            para colegiados, conselhos ou órgãos
+                                          deliberativos, com gestão de pautas,
+                                          matérias ou proposições e registro de sua
+                                          tramitação, deliberação ou resultado.
+       8.5.2.A comprovação poderá ser conjunta, por somatório de atestados,
+inclusive da matriz ou da filial da mesma pessoa jurídica. Admite-se um mesmo
+documento para ambos os itens, se abranger as capacidades exigidas. O atestado
+deverá identificar emitente, prestador e escopo executado. A autenticidade e o
+conteúdo poderão ser confirmados em diligência. Os atestados estrangeiros serão
+aceitos com tradução para o português, observado o art. 67, § 4º.
+      8.5.3. A exigência restringe-se à parcela central do item, cujo valor deverá
+corresponder, na planilha, a pelo menos 4% do total estimado do respectivo item,
+
+
+
+
+                                                                                       Assinado via IntGest Sign – ID: 487-000-583 - Pág. 15/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+conforme art. 67, § 1º. Admite-se experiência similar adquirida em qualquer local,
+perante contratantes públicos ou privados, sem quantitativos ou prazo mínimo de
+experiência. Um atestado é suficiente se comprovar a aptidão exigida. A
+conformidade das funcionalidades da solução ofertada será verificada na prova de
+conceito, conforme a seção 9.
+8.6 QUALIFICAÇÃO ECONÔMICO-FINANCEIRA
+       8.6.1. Exigem-se certidão negativa de feitos sobre falência expedida pelo
+distribuidor da sede e balanço patrimonial, demonstração do resultado do exercício
+e demais demonstrações contábeis exigíveis dos 2 (dois) últimos exercícios sociais,
+nos termos do art. 69, I e II. Para pessoa jurídica constituída há menos de 2 (dois)
+anos, os demonstrativos limitam-se ao último exercício. A empresa criada no
+exercício financeiro da licitação poderá substituí-los pelo balanço de abertura,
+conforme arts. 65, § 1º, e 69, § 6º.
+      8.6.2. Os índices abaixo serão aferidos no último exercício exigível ou no
+balanço de abertura, conforme o caso. Cada índice deverá ser igual ou superior a 1
+(um), como medida de cobertura de obrigações por ativos. Os índices deverão ser
+motivados nos autos quanto à sua pertinência, proporcionalidade e impacto
+concorrencial, à vista do art. 69 e do Acórdão nº 2.418/2026–TCU–Plenário.
+
+ Índice                 Fórmula
+
+ Liquidez Corrente      Ativo Circulante ÷ Passivo Circulante
+ (LC)
+
+ Liquidez Geral (LG)    (Ativo Circulante + Realizável a Longo Prazo) ÷ (Passivo
+                        Circulante + Passivo Não Circulante)
+
+ Solvência Geral (SG)   Ativo Total ÷ (Passivo Circulante + Passivo Não Circulante)
+
+       8.6.3.A apuração será acompanhada de declaração de profissional habilitado
+da área contábil, nos termos do art. 69, § 1º. Se o denominador de um índice for
+zero por ausência das respectivas obrigações, o requisito será tido como atendido
+mediante comprovação contábil. Em consórcio, as certidões e demonstrações serão
+apresentadas por consorciada, com apuração dos índices conforme o item 8.1.4.
+Em caso de certidão positiva de recuperação judicial, será realizada diligência para
+verificar a aptidão econômico-financeira perante o juízo competente e os demais
+requisitos, observado o Acórdão nº 1.201/2020–TCU–Plenário.
+
+9 PROVA DE CONCEITO
+9.1 FINALIDADE E PROCEDIMENTO DA AVALIAÇÃO
+       9.1.1. A prova de conceito (PoC) será exigida no julgamento das propostas,
+com previsão expressa no edital, antes da habilitação, exclusivamente do licitante
+provisoriamente classificado em primeiro lugar de cada item, conforme art. 17, § 3º,
+da Lei nº 14.133/2021. No item 01, verificará a execução e a proteção do fluxo de
+atendimento ao cidadão. No item 02, verificará a integridade das deliberações, os
+registros das reuniões e os controles de transparência.
+       9.1.2. A convocação pelo sistema do pregão informará data, horário,
+formato, condições de acesso e os roteiros dos itens 9.2 e 9.3. O convocado terá 5
+
+
+
+
+                                                                                        Assinado via IntGest Sign – ID: 487-000-583 - Pág. 16/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+(cinco) dias úteis para disponibilizar o ambiente, as contas e os meios de
+demonstração. A Câmara divulgará a sessão com antecedência mínima de 2 (dois)
+dias úteis e viabilizará o acompanhamento por todos os licitantes interessados. Os
+prazos e as condições serão os mesmos para cada convocado.
+       9.1.3. A sessão será presencial, com registro em ata, conduzida por equipe
+técnica designada pela Câmara, em até um dia útil por item, ressalvada a
+suspensão prevista no item 9.1.5. A licitante operará a solução ofertada sob
+orientação da equipe, que poderá repetir os passos. O ambiente utilizará dados
+inteiramente fictícios e contas de teste. Admitem-se dispositivos, emuladores,
+aplicativos de homologação e ambientes equivalentes que executem as integrações
+externas. A demonstração exige a execução dos fluxos em ambiente funcional, com
+uso exclusivo de credenciais de teste.
+       9.1.4. A demonstração seguirá a ordem dos roteiros. As etapas de cada fluxo
+usarão os mesmos registros, identificadores e estados gerados na sessão. Os
+cenários de apoio previstos nos roteiros serão registrados separadamente. Para
+cada etapa, a equipe registrará versão da solução, ações, evidências, resultado
+esperado e resultado observado. A etapa receberá “Atende” quando todos os
+resultados forem observados ou “Não atende” se algum deles faltar. A aprovação
+exige “Atende” em todas as etapas do respectivo item.
+      9.1.5. A equipe poderá solicitar esclarecimentos sem alteração da substância
+da proposta, desenvolvimento, inclusão ou substituição de funcionalidades para
+aprovação. Falha comprovadamente imputável à infraestrutura da Câmara ou a
+evento externo que impeça a avaliação ensejará suspensão e retomada motivadas,
+preservadas as condições originais da demonstração.
+       9.1.6. A equipe emitirá relatório fundamentado por etapa. O pregoeiro
+decidirá sobre a aceitação e divulgará o relatório e o resultado no sistema do
+certame, resguardadas as informações protegidas. A ausência após convocação
+regular, a falta de disponibilização do ambiente no prazo fixado ou a reprovação
+motivada acarretará a desclassificação da proposta no item e a convocação
+sucessiva, na ordem de classificação, com o mesmo procedimento. A aprovação
+permite o prosseguimento para a habilitação.
+      9.1.7. A intenção de recorrer será manifestada imediatamente, no momento
+indicado no sistema. As razões e as contrarrazões terão prazo de 3 (três) dias úteis,
+conforme os marcos do art. 165. Será assegurado acesso aos elementos da decisão,
+com apreciação em fase única quanto ao julgamento e à habilitação. A verificação
+integral dos requisitos do contrato ocorrerá no recebimento e na fiscalização.
+
+
+9.2 ITEM 01 ATENDIMENTO AO CIDADÃO DA ABERTURA À ENTREGA
+      9.2.1. A demonstração simulará um atendimento que exige formulário,
+análise, agendamento e entrega de documento. Serão utilizadas contas de
+administrador, atendente do Balcão, servidor da Secretaria e dois cidadãos fictícios.
+O protocolo principal aberto pelo Cidadão A será acompanhado do envio à entrega,
+com dois protocolos de apoio para a verificação dos aplicativos iOS e Android e da
+segregação dos dados. Todos os dados, anexos e documentos serão fictícios.
+ Etapa e requisitos    Execução e resultado exigido
+
+
+
+
+                                                                                          Assinado via IntGest Sign – ID: 487-000-583 - Pág. 17/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+ P01 Preparar o        O administrador publica “Orientação digital de teste”, com
+ atendimento           descrição, categoria, prazo, setores, campo obrigatório, anexo e
+ (4.9.2, 4.9.3,        dois horários distintos. Cadastra também um serviço orientativo
+ 4.9.9, 4.9.10)        de outro órgão, com direcionamento ao canal indicado. O
+                       catálogo deve exibir cada tipo de serviço e oferecer o
+                       encaminhamento correto.
+ P02 Encontrar o       Localizar o serviço por nome e categoria na web e nos
+ serviço e iniciar o   aplicativos iOS e Android. Conferir os requisitos, o prazo e o
+ atendimento           setor. Na web, navegar do catálogo ao formulário com Tab e
+ (4.9.1, 4.9.2,        Enter, verificar foco visível, rótulos e contraste de pelo menos
+ 4.9.7)                4,5:1 para texto normal do formulário. Em um dos aplicativos,
+                       conferir a leitura assistida dos campos essenciais.
+ P03 Protocolar o      Autenticar o Cidadão A e abrir a solicitação principal pela web.
+ pedido (4.9.1,        Verificar bloqueio sem preenchimento do campo obrigatório,
+ 4.9.4)                aceitar o PDF de teste e gerar protocolo com status visível. O
+                       Cidadão B envia uma solicitação de apoio em cada aplicativo.
+                       Os três envios devem gerar identificadores distintos,
+                       consultáveis pelo respectivo cidadão.
+ P04 Fazer a           O atendente faz a triagem, encaminha o protocolo principal à
+ triagem e agendar     Secretaria e registra a necessidade de agendamento. No
+ (4.9.3, 4.9.4,        aplicativo, o Cidadão A reserva o primeiro horário e o Cidadão B
+ 4.9.5)                o vê como indisponível. O Cidadão A reagenda para o segundo
+                       horário e cancela, liberando na agenda a primeira e depois a
+                       segunda vaga. Confirma novo horário e a equipe verifica a
+                       agenda e as confirmações.
+ P05 Concluir o        A Secretaria registra o atendimento, conclui a solicitação e
+ atendimento           emite o documento fictício vinculado ao protocolo principal. O
+ (4.9.4, 4.9.5)        Cidadão A consulta o histórico, recebe alerta em um canal
+                       configurado, acessa o PDF, verifica sua autenticidade por
+                       código, QR Code ou meio equivalente e registra a avaliação do
+                       atendimento.
+ P06 Conferir o        O Cidadão B acessa sua área e visualiza somente as próprias
+ acesso aos            solicitações. O perfil de atendente acessa as funções de serviço
+ registros (4.9.4,     que lhe foram atribuídas, com os comandos administrativos
+ 4.9.6)                reservados ao administrador. Conferir o uso de HTTPS durante o
+                       acesso.
+ P07 Conferir o        O administrador localiza o protocolo principal na área
+ histórico da          administrativa, confere a trilha das ações de atendimento e
+ operação (4.9.4,      exporta, em formato aberto, um conjunto de dados que
+ 4.9.6)                contenha o registro fictício testado.
+9.3 ITEM 02 REUNIÃO DE COMISSÃO DA CONVOCAÇÃO À PUBLICAÇÃO
+        9.3.1. A demonstração simulará o trabalho da Secretaria, da Presidência, dos
+vereadores e do cidadão. Serão criadas uma comissão, duas matérias e contas para
+a Secretaria e três membros, um deles na Presidência e outro impedido. A regra
+fictícia exigirá dois membros elegíveis com presença validada, votação nominal
+pública, voto da Presidência e maioria dos votos válidos. Haverá duas reuniões de
+apoio, uma presencial e outra virtual, e uma reunião híbrida principal, com
+transmissão habilitada. A amostra gravada terá até dois minutos, com duas fontes
+
+
+
+
+                                                                                          Assinado via IntGest Sign – ID: 487-000-583 - Pág. 18/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+que enunciem separadamente “abertura da reunião” e “discussão da matéria de
+teste”.
+ Etapa e requisitos    Execução e resultado exigido
+ P08 Preparar e        A Secretaria cadastra composição, agenda, pauta, matérias e
+ convocar (4.10.1 a    documentos. Altera a modalidade de uma reunião de apoio
+ 4.10.5)               antes da convocação, de modo que a agenda final contenha
+                       uma presencial, uma virtual e uma híbrida. Conferir o
+                       identificador preservado, o histórico da alteração e a versão da
+                       regra. O vereador abre a convocação no painel e consulta pauta
+                       e documento.
+ P09 Operar as         Na presencial, registrar dois membros elegíveis e consultar a
+ reuniões de apoio     pauta em terminal. Na virtual, ingressar na sala pelo sistema,
+ (4.10.4 a 4.10.9)     validar duas presenças elegíveis e consultar a pauta em canal
+                       web ou móvel. Abrir a votação nas duas reuniões e confirmar
+                       voto eletrônico. Conferir o voto no registro oficial de cada
+                       reunião.
+ P10 Abrir a           A Secretaria valida um membro presencial e o segundo ingressa
+ reunião híbrida       remotamente. Antes da validação remota, o sistema deve
+ (4.10.4 a 4.10.7)     contar uma presença elegível e indicar quórum insuficiente.
+                       Após validá-la, simular reconexão e troca de dispositivo.
+                       Conferir duas presenças elegíveis, quórum atingido e
+                       preservação da modalidade de participação de cada membro.
+ P11 Conduzir a        A Presidência abre a discussão, recebe um pedido de palavra
+ discussão (4.10.8,    presencial e outro remoto e opera o cronômetro. Conferir
+ 4.10.10)              origem e ordem dos pedidos. A troca da matéria em discussão
+                       deve atualizar o painel sem recarregar a página. A transmissão
+                       de teste e a gravação híbrida devem receber as fontes de áudio
+                       local e remota.
+ P12 Deliberar e       Abrir a votação e conferir o registro de quórum, modalidade,
+ proclamar (4.10.7,    impedimento, horário e regra. Confirmar dois votos favoráveis,
+ 4.10.9, 4.10.10,      um presencial e um remoto. Tentar repetir o voto em outro
+ 4.10.14)              dispositivo e votar com o perfil impedido. Simular queda
+                       remota, registrar a suspensão pela Presidência e retomar após
+                       reconexão. Encerrar a votação, conferir a rejeição de voto após
+                       o fechamento, apurar e proclamar o resultado único, com dois
+                       votos válidos e trilha dos atos e da contingência.
+ P13 Encerrar e        Ao encerrar a reunião híbrida, reproduzir a gravação unificada e
+ preparar os           verificar geração automática de transcrição pesquisável e
+ registros (4.10.10    sincronizada, minuta com modalidade, matéria, quórum e
+ a 4.10.12, 4.10.14)   resultado e podcasts integral e resumido vinculados à fonte. Em
+ Etapa e requisitos     Execução e resultado exigido
+                        registro de apoio sem áudio válido, conferir a pendência de
+                        processamento, a minuta com os registros disponíveis e a
+                        preservação do histórico.
+ P14 Revisar,           A Secretaria revisa a minuta da reunião híbrida. Os perfis
+ aprovar e assinar      autorizados aprovam e assinam a ata no fluxo integrado de
+ (4.10.11)              demonstração. Conferir a assinatura, a integridade, o vínculo
+
+
+
+
+                                                                                           Assinado via IntGest Sign – ID: 487-000-583 - Pág. 19/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+                        com a reunião e o histórico da aprovação.
+ P15 Publicar e         O perfil autorizado publica a ata e os registros públicos. Como
+ acompanhar             visitante, sem autenticação, localizar pauta, resultado público,
+ (4.10.11 a             ata e mídia autorizada da mesma reunião. Conferir a
+ 4.10.13)               indisponibilidade ao visitante do documento marcado como
+                        restrito.
+
+10 ESTIMATIVAS DO VALOR DA CONTRATAÇÃO
+10.1. A estimativa será instruída nos autos, antes da publicação, com pesquisa de
+preços, valores referenciais unitários, memória de cálculo e documentos de suporte,
+na forma dos arts. 6º, XXIII, “i”, 18, IV, e 23. A pesquisa deverá refletir os serviços,
+dimensionamentos e obrigações efetivamente incluídos em cada item.
+10.2. A planilha discriminará, para cada item, o preço mensal de referência do
+licenciamento, a quantidade de 12 (doze) meses e o valor total estimado. O valor
+estimado global corresponderá à soma dos totais dos dois itens. O orçamento
+detalhado integrará documento separado do processo. Eventual sigilo exigirá
+motivação nos termos do art. 24, com acesso preservado aos órgãos de controle e
+publicidade dos quantitativos e demais informações necessárias à proposta.
+
+11 ADEQUAÇÃO ORÇAMENTÁRIA E APROVAÇÃO
+11.1. A despesa será atendida por dotação própria da Câmara Municipal de
+Solonópole/CE, a ser individualizada nos autos pela unidade orçamentária antes da
+publicação, mediante indicação do exercício, classificação funcional-programática,
+natureza da despesa, fonte dos recursos e comprovação de disponibilidade. A
+contratação e suas prorrogações observarão os arts. 92, VIII, 105, 106 e 150.
+11.2. A aprovação deste Termo de Referência será formalizada no processo pela
+autoridade da Câmara responsável pela autorização da despesa, após a instrução e
+a consolidação dos dados técnicos, financeiros e orçamentários, e antecederá a
+publicação do edital.
+
+
+REFERÊNCIAS DE ELABORAÇÃO
+Lei nº 14.133/2021, texto atualizado
+AGU – Modelo de Termo de Referência para Serviços de TIC, abril de 2026
+TCU – Súmula 247 e parcelamento
+TCU – Qualificação técnica e Acórdãos nº 298/2024 e 2.291/2021–Plenário
+TCU – Acórdão nº 1.742/2026–Plenário, critérios objetivos de similaridade
+TCU – Qualificação econômico-financeira e Acórdãos nº 1.201/2020 e 2.418/2026–Plenário
+TCU – Prova de conceito e Acórdãos nº 1.823/2017–Plenário e 3.355/2024–Segunda Câmara
+TCU – Acórdão nº 1.211/2021–Plenário, diligência e saneamento
+
+
+
+
+                     SOLONÓPOLE/(CE), 08 de dezembro de 2026
+
+
+
+
+                                                                      Assinado via IntGest Sign – ID: 487-000-583 - Pág. 20/20 - Verificação: https://assinatura.intgest.com.br/487000583/auth/
+                                assinado eletronicamente
+                               Renata Kely Pinheiro Bezerra
+                 RESPONSÁVEL PELA ELABORAÇÃO DO TERMO DE REFERÊNCIA
+

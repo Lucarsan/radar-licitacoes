@@ -1,0 +1,1652 @@
+                                   PROJETO BÁSICO
+                       PROCESSO ADMINISTRATIVO Nº DE 011.2025-CMB
+
+
+
+
+1. DO OBJETO
+      1.1. CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE LICENÇA DE USO DE
+SISTEMAS INFORMATIZADOS (SOFTWARES) DIVERSOS, JUNTO À CÂMARA
+MUNICIPAL DE BARROQUINHA
+      1.2. A contratação será divida em Item(s), conforme tabela constante abaixo:
+
+        SEQ                                  DESCRIÇÃO                                    QTD                     UND
+
+                        Licença de uso (locação) de Sistema Informatizado
+          1                                                                               12,00                       Mês
+                        (software) de Contabilidade
+
+licença de uso (locação) de sistema informatizado (software) de contabilidade, junto à câmara municipal de barroquinha
+
+                        Licença de uso (locação) de Sistema Informatizado
+         2                                                                                12,00                       Mês
+                        (software) de Licitação
+
+licença de uso (locação) de sistema informatizado (software) de licitação, junto à câmara municipal de barroquinha.
+
+                        Licença de uso (locação) de Sistema Informatizado
+         3                                                                                12,00                       Mês
+                        (software) de Almoxarifado
+
+licença de uso (locação) de sistema informatizado (software) de almoxarifado, junto à câmara municipal de barroquinha
+
+                        Licença de uso (locação) de Sistema Informatizado
+         4                                                                                12,00                       Mês
+                        (software) de Patrimônio
+
+licença de uso (locação) de sistema informatizado (software) de patrimônio, junto à câmara municipal de barroquinha
+
+                        Licença de uso (locação) de Sistema Informatizado
+         5              (software) de Folha de Pagamento – Recursos                     12,00                    Mês
+                        Humanos (WEB)
+licença de uso (locação) de sistema informatizado (software) de folha de pagamento – recursos humanos (web), junto à câmara
+municipal de barroquinha.
+                        Licença de uso (locação) de Sistema Informatizado
+          6             (software) de Portal da Transparência e Lei de Acesso à         12,00                    Mês
+                        Informação
+licença de uso (locação) de sistema informatizado (software) de portal da transparência e lei de acesso à informação, junto à
+câmara municipal de barroquinha
+                        Licença de uso (locação) de Sistema Informatizado
+         7                                                                                12,00                       Mês
+                        (software) de Frota
+
+licença de uso (locação) de sistema informatizado (software) de frota, junto à câmara municipal de barroquinha
+
+
+
+1.3 DETALHAMENTO DOS SERVIÇOS:
+
+                SIAFIC - REQUISITOS MÍNIMOS (DECRETO FEDERAL Nº 10.540/2020)
+       Padrão mínimo de qualidade para sistemas de contabilidade:
+
+                 1.1 - Deverá controlar e evidenciar as operações realizadas pelos Poderes e órgãos e os seus
+                 efeitos sobre bens, direitos, obrigações, receitas e despesas orçamentárias ou patrimoniais do
+ 1.              ente federativo. (art. 1º, §1º, I).
+                 1.2 - Deverá controlar e evidenciar os recursos dos orçamentos, das alterações decorrentes de
+                 créditos adicionais, das receitas previstas e arrecadadas e das despesas empenhadas,
+                 liquidadas e pagas à conta desses recursos e das respectivas disponibilidades (art. 1º, §1º, II).
+                 1.3 - Deverá controlar e evidenciar perante a Fazenda Pública a situação daqueles que
+            arrecadem receitas, efetuem despesas e administrem ou guardem bens a elas pertencentes ou
+            confiados (art. 1º, §1º, III).
+            1.4 - Deverá controlar e evidenciar a situação patrimonial do ente público e a sua variação
+            efetiva ou potencial, observada a legislação e normas aplicáveis (art. 1º, §1º, IV).
+            1.5 - Deverá controlar e evidenciar a aplicação dos recursos pelos entes federativos, agrupados
+            por ente federativo beneficiado, incluído o controle de convênios, de contratos e de
+            instrumentos congêneres. (art. 1º, §1º, VI).
+            1.6 - Deverá controlar e evidenciar as operações de natureza financeira não compreendidas na
+            execução orçamentária das quais resultem débitos e créditos. (art. 1º, §1º, VII).
+            1.7 - Deverá emitir relatórios do Diário, Razão e Balancete Contábil, individuais ou
+            consolidados, gerados em conformidade com o Plano de Contas Aplicado ao Setor Público
+            estabelecido pelas normas gerais de consolidação das contas públicas a que se refere o § 2º
+            do art. 50 da LC no 101/2000. (art. 1º, §1º, VIII).
+            1.8 - Deverá permitir a emissão das demonstrações contábeis e dos relatórios e demonstrativos
+            fiscais, orçamentários, patrimoniais, econômicos e financeiros previstos em lei ou em acordos
+            nacionais ou internacionais, com disponibilização das informações em tempo real (art. 1º, §1º,
+            IX).
+            1.9 - Deverá controlar e evidenciar as operações intragovernamentais, com vistas à exclusão
+            de duplicidades na apuração de limites e na consolidação das contas públicas (art. 1º, §1º, X).
+            1.10 - Deverá controlar e evidenciar a origem e destinação dos recursos legalmente vinculados
+            à finalidade específica (art. 1º, §1º, XI).
+    Requisitos de procedimentos contábeis:
+
+            2.1 - Deverá observar as normas de consolidação das contas públicas, em razão da Lei de
+            Responsabilidade Fiscal (art. 3º).
+            2.2 - Deverá processar e centralizar o registro contábil dos atos e fatos que afetam ou podem
+            afetar o patrimônio da entidade (art. 4º).
+            2.3 - Os registros contábeis realizados no SIAFIC deverão estar em conformidade com o
+            mecanismo de débitos e créditos em partidas dobradas, ou seja, para cada lançamento a débito
+            há outro lançamento a crédito de igual valor (art. 4º, §1º, I).
+            2.4 - Registros contábeis deverão ser efetuado em idioma e correntes nacionais (art. 4º, § 1º,
+            II)
+            2.5 - Registros contábeis deverão ser efetuados de forma analítica e refletir a transação com
+            base em documentação de suporte que assegure o cumprimento da característica qualitativa
+            da verificabilidade. O SIAFIC somente deve permitir lançamentos contábeis em contas
+            analíticas. (art. 4º, §4º).
+            2.6 - Requisitos mínimos para lançamentos contábeis: O registro contábil deverá conter, no
+            mínimo, os seguintes elementos: (art. 4º, §6º).
+2
+                     2.6.1 - a data da ocorrência da transação;
+.
+                     2.6.2 - a conta debitada;
+                     2.6.3 - a conta creditada;
+                     2.6.4 - o histórico da transação, com referência à documentação de suporte, de forma
+                     descritiva ou por meio do uso de código de histórico padronizado;
+                     2.6.5 - o valor da transação; e
+                     2.6.6 - o número de controle dos registros eletrônicos que integrem um mesmo
+                     lançamento contábil.
+            2.7 - No SIAFIC, o registro dos bens, dos direitos e das obrigações deverá possibilitar a
+            indicação dos elementos necessários à sua caracterização e identificação (art. 4º, §7º).
+            2.8 – Deverá contemplar requisitos de segurança, preservação e disponibilidade dos
+            documentos e dos registros Contábeis (art. 4º, § 8º).
+            2.9 - Deverá vedar (art. 4o, §10):
+                     2.9.1 - Acumulação periódica de saldos sem a individualização de cada fato contábil
+                     (contabilização apenas na exportação de dados).
+                     2.9.2 - Alterações em base de dados que modifiquem a essência do fato contábil
+                     Utilização de ferramentas que refaçam lançamentos contábeis após o fato registrado.
+            2.10 - Deverá conter rotina que permita correções ou anulações por meio de novos registros,
+            preservando o histórico original dos fatos anteriormente registrados. (art. 5º)
+            2.11 - A escrituração contábil deverá representar integralmente o fato ocorrido e observar a
+            tempestividade necessária para que a informação contábil gerada não perca a sua utilidade. O
+            SIAFIC assegurará a inalterabilidade das informações originais, impedindo alteração ou
+            exclusão de lançamentos contábeis realizados (art. 4º, §1º).
+            2.12 - O SIAFIC deverá conter rotinas para a realização de correções ou de anulações por meio
+            de novos registros, de forma a preservar o registro histórico dos atos (art. 5º).
+            2.13 - O SIAFIC deverá ficar disponível até o vigésimo quinto dia do mês para a inclusão de
+            registros necessários à elaboração de balancetes relativos ao mês imediatamente anterior. (art.
+            6º, I).
+            2.14 - O SIAFIC deverá impedir a realização de lançamentos após o dia 25 do mês subsequente
+            (art. 6º, I c/c §1º).
+            2.15 - O SIAFIC deverá ficar disponível até trinta de janeiro para o registro dos atos de gestão
+            orçamentária e financeira relativos ao exercício imediatamente anterior, inclusive para a
+            execução das rotinas de inscrição e cancelamento de restos a pagar. (Art. 6º, II).
+            2.16 - O SIAFIC deverá impedir a realização de lançamentos após o dia 30 de janeiro (art. 6º,
+            II)
+            2.17 - O SIAFIC deverá ficar disponível até o último dia do mês de fevereiro para outros ajustes
+            necessários à elaboração das demonstrações contábeis do exercício imediatamente anterior e
+            para as informações com periodicidade anual a que se referem o § 2º do art. 48 e o art. 51 da
+            LC nº 101/2000. (art. 6º, III)
+            2.18 - O SIAFIC deverá impedir a realização de lançamentos após o último dia do mês de
+            fevereiro. (art. 6º, III).
+    Requisitos de transparência da informação:
+
+            3.1 - O SIAFIC deverá disponibilizar, em meio eletrônico e de forma pormenorizada, as
+            informações sobre a execução orçamentária e financeira, em tempo real (até o primeiro dia útil
+            subsequente à data do registro contábil. (art. 7º, §1º).
+            3.2 - Deverá facilitar o compartilhamento e dados abertos, permissão dos dados por meio
+            eletrônico. (art. 7º, §3º, I).
+            3.3 - Deverá observar requisitos de acessibilidade de governo eletrônico. (art. 7º, §3º, II).
+            3.4 - Deverá disponibilizar em meio eletrônico de acesso público observará os requisitos
+            estabelecidos na Lei Geral de Proteção de Dados Pessoais. (art. 7º, §3º, III).
+            3.5 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes,
+            deverá disponibilizar as informações relativas aos atos praticados pelas unidades gestoras ou
+            executoras dos dados referentes ao empenho, à liquidação e ao pagamento (art. 8º, I, a).
+            3.6 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes,
+            deverá disponibilizar as informações relativas aos atos praticados pelas unidades gestoras ou
+            executoras do número do processo que instruir a execução orçamentária da despesa, quando
+3
+            for o caso. (art. 8º, I, b).
+.
+            3.7 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes,
+            deverá disponibilizar as informações relativas aos atos praticados pelas unidades gestoras ou
+            executoras dos dados referentes à classificação orçamentária, com a especificação da unidade
+            orçamentária, da função, da subfunção, da natureza da despesa, do programa e da ação e da
+            fonte dos recursos que financiou o gasto. (art. 8º, I, c).
+            3.8 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes,
+            deverá disponibilizar as informações relativas aos atos praticados pelas unidades gestoras ou
+            executoras dos dados referentes aos desembolsos independentes da execução orçamentária.
+            (art. 8º, I, d).
+            3.9 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas estruturantes,
+            deverá disponibilizar as informações relativas aos atos praticados pelas unidades gestoras ou
+            executoras dos dados referentes à pessoa física ou jurídica beneficiária do pagamento, com
+            seu respectivo número de inscrição no CPF ou no CNPJ, inclusive quanto aos desembolsos de
+            operações independentes da execução orçamentária, exceto na hipótese de folha de
+            pagamento de pessoal e de benefícios previdenciários. (art. 8º, I, e).
+            3.10 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras dos dados referentes aos convênios realizados, com o número do
+             processo correspondente, o nome e identificação por CPF ou CNPJ do convenente, o objeto e
+             o valor. (art. 8º, I, f).
+             3.11 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras, quanto à despesa, dos dados referentes ao procedimento licitatório
+             realizado, ou a sua dispensa ou inexigibilidade, quando for o caso, com o número do respectivo
+             processo. (art. 8º, I, g).
+             3.12 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras, quanto à despesa, dos dados referentes à descrição do bem ou do
+             serviço adquirido, quando for o caso. (art. 8º, I, h).
+             3.13 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras dos dados e valores relativos à previsão da receita na lei orçamentária
+             anual. (art. 8º, II, a).
+             3.14 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras, quanto à receita, dos dados e valores relativos ao lançamento,
+             resguardado o sigilo fiscal na forma da legislação, quando for o caso (art. 8º, II, b).
+             3.15 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras dos dados e valores relativos à arrecadação, inclusive referentes a
+             recursos extraordinários. (art. 8º, II, c).
+             3.16 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras dos dados e valores referentes ao recolhimento. (art. 8º, II, d).
+             3.17 - O SIAFIC, diretamente ou por intermédio de integração com outros sistemas
+             estruturantes, deverá disponibilizar as informações relativas aos atos praticados pelas unidades
+             gestoras ou executoras dos dados e valores referentes à classificação orçamentária, com a
+             especificação da natureza da receita e da fonte de recurso. (art. 8º, II, e)
+     Requisitos tecnológicos:
+             4.1 - O SIAFIC deverá permitir o armazenamento, a integração, a importação e a exportação
+             de dados, observados o formato, a periodicidade e o sistema estabelecidos pelo órgão central
+             de contabilidade da União. (art. 9º, I).
+             4.2 - Deverá conter mecanismos que garantam a integridade, confiabilidade, auditabilidade e
+             disponibilidade dos dados. (art. 9º, II).
+             4.3 - Deverá conter, no documento contábil que gerou o registro, a identificação do sistema e
+             do seu desenvolvedor. (art. 9º, III).
+             4.4 - Deverá atender, preferencialmente, a arquitetura dos Padrões de Interoperabilidade de
+             Governo Eletrônico – ePING (art. 10)
+             4.5 - Deverá ter controle de acesso baseado na segregação de funções. (art. 11, caput).
+             4.6 - Deverá ter Acesso ao sistema somente por usuários previamente cadastrados por meio
+4.
+             de CPF ou certificado digital e codificação própria e intransferível. O SIAFIC deverá impedir a
+             criação de usuários sem a indicação de CPF ou certificado digital. (art. 11, §1º).
+             4.7 - O SIAFIC deverá manter controle da concessão e da revogação das senhas de acesso ao
+             sistema (art. 11, §4º).
+             4.8 - O SIAFIC deverá arquivar os documentos referentes ao cadastramento e à habilitação de
+             cada usuário e os manter em boa guarda e conservação, em arquivo eletrônico centralizado,
+             que permita a consulta por órgãos de controle interno e externo e por outros usuários.
+             (Fundamentação: art. 11, §5º).
+             4.9 - O registro das operações de inclusão, exclusão ou alteração de dados efetuadas pelos
+             usuários deverá ser mantido no SIAFIC e conterá, no mínimo (art. 12):
+                      4.9.1 - o código CPF do usuário;
+                      4.9.2 - a operação realizada; e
+                       4.9.3 - a data e a hora da operação.
+              4.10 - O SIAFIC deverá manter o registro das operações efetuadas no sistema. (art. 13).
+              4.11 - Deverá conter mecanismos de proteção contra acesso direto à base de dados não
+              autorizados. (art. 14).
+              4.12 - Deverá vedar a manipulação da base de dados e registrar cada operação realizada em
+              histórico gerado por logs. (art. 14, §2º).
+              4.13 - Deverá ocorrer backups de segurança, preferencialmente diários - verificar o que ficou
+              definido em contrato – (art. 15).
+
+
+
+                                        SOFTWARE CONTABILIDADE
+      Deverá gerar os arquivos magnéticos (SIM) conforme as normas do Tribunal de Contas de Estado do
+1.
+      Ceará – TCE/CE;
+      Deverá exportar as informações contábeis e financeiras para a planilha do Sistema de Informações
+2.    Contábeis e Fiscais do Setor Público Brasileiro (SICONFI) do Relatório Resumido da Execução
+      Orçamentária (RREO);
+      Deverá exportar as informações contábeis e financeiras para a planilha do Sistema de Informações
+3.
+      Contábeis e Fiscais do Setor Público Brasileiro (SICONFI) do Relatório de Gestão Fiscal (RGF);
+      Deverá exportar as informações contábeis para a planilha do Sistema de Informações Contábeis e
+4.
+      Fiscais do Setor Público Brasileiro (SICONFI) da Declaração de Contas Anuais (DCA);
+5.    Deverá ser compatível com ambiente multiusuário, permitindo a realização de tarefas concorrentes;
+      Deverá funcionar em rede sob um dos sistemas operacionais Windows 2000, Unix ou compatíveis,
+6.    OS/2 Server, Novell Netware ou OS/400, com as estações de trabalho rodando sob sistema operacional
+      compatível com a Solução de Tecnologia da Informação;
+      Deverá ter o controle efetivo do uso dos sistemas, oferecendo segurança contra a violação dos dados
+7.
+      ou acessos indevidos às informações, por meio do uso de senhas;
+      Deverá possuir atualização on-line dos dados de entrada, permitindo acesso às informações logo após
+8.
+      o término da transação;
+ 9.   Deverá fazer e desfazer as ações executadas pelos sistemas aplicativos.
+10.   Deverá possuir rotinas de backup e restore;
+      Deverá permitir a visualização dos relatórios em tela, bem como a gravação opcional dos mesmos em
+11.
+      arquivos, com saída em pen drive ou disco rígido, e a seleção da impressora da rede desejada;
+      Deverá permitir consulta às tabelas do sistema, sem perder as informações já registradas na tela
+12.
+      corrente e permitindo recuperar dados nela contidos para preenchimento automático de campos;
+      Deverá assegurar a integração de dados de cada sistema garantindo que a informação seja alimentada
+13.
+      uma única vez;
+      Deverá utilizar a língua portuguesa para toda e qualquer comunicação dos sistemas aplicativos com os
+14.
+      usuários;
+      Deverá apresentar feedback imediato na seleção de: opções de menu, ícones, botões e preenchimento
+15.
+      de campos;
+16.   Deverá permitir identificar o formato dos campos de entrada de dados;
+      Deverá bloquear a digitação quando o número de caracteres ultrapassar o número máximo permitido
+17.
+      para os campos de entrada de dados;
+      Deverá exibir mensagens de advertência ou mensagens de aviso de erro informando ao usuário um
+18.
+      determinado risco ao executar funções e solicitando sua confirmação;
+      Deverá contabilizar as dotações orçamentárias e demais atos de execução orçamentária e financeira
+19.   para órgão, fundo, despesas obrigatórias ou entidade da administração direta, autárquica e fundacional,
+      inclusive empresa pública dependente;
+      Deverá permitir que os empenhos ordinário, global e estimativo sejam passíveis de anulação parcial ou
+20.
+      total;
+      Deverá permitir que ao final do exercício os empenhos que apresentarem saldo possam ser inscritos
+21.
+      em restos a pagar de acordo com a legislação, posteriormente liquidados ou cancelados;
+      Deverá possibilitar o controle de restos a pagar em contas separadas por exercício financeiro, para fins
+22.
+      de controle e cancelamento, quando for o caso.
+      Deverá permitir iniciar mês ou ano, mesmo que não tenha ocorrido o fechamento contábil do exercício
+23.
+      anterior, atualizando saldos e mantendo a consistência dos dados;
+      Deverá permitir o vínculo com as ferramentas das instituições bancárias de centralização de saldos das
+24.   contas correntes, na usabilidade do módulo de tesouraria através das conciliações bancárias
+      automáticas e pagamentos on-line;
+      Deverá gerar arquivos, lote bancário, em meios eletrônicos no formato exigido pelos bancos oficiais
+25.   contendo dados detalhados de todos os pagamentos a serem efetivados pelo sistema bancário de
+      acordo com o Decreto Federal no 7.507/2011;
+      Deverá emitir, ao gerar o lote bancário, “Relação de Ordens Bancária de Crédito a serem pagas”, para
+26.
+      envio ao banco após assinatura do Ordenador de Despesa;
+      Deverá realizar a conciliação bancária através do processamento do arquivo em formato .OFX ou .OFC,
+      recebido diariamente do banco, contendo o movimento de entrada e saída do dia e saldo final das
+27.
+      contas correntes mantidas pelo município no banco, efetuando a conciliação bancária e promovendo,
+      automaticamente o controle financeiro;
+      Deverá permitir o lançamento automático de receitas e transferências direto do extrato bancário via
+28.
+      importação do arquivo em formato .OFX ou .OFC;
+29.   Deverá permitir a rotina para emissão de cheques, quando for o caso;
+      Deverá gerar relatórios e arquivos em meios eletrônicos solicitados na Lei Complementar 101/2000
+      (LRF) com vistas a atender aos Artigos 52 e 53 (Relatório Resumido da Execução Orçamentária),
+30.
+      Artigos 54 e 55 (Relatório da Gestão Fiscal) e Artigo 72 (Despesas com Serviços de Terceiros),
+      observada a Portaria 471 da Secretaria do Tesouro Nacional, de 27/09/2000 e a Lei 9755/98;
+      Deverá permitir a transferência automática para o exercício seguinte de saldos de balanço no
+31.
+      encerramento do exercício;
+      Deverá imprimir dados básicos do empenho e seu interessado para identificação de processos de
+32.
+      despesa;
+      Deverá, no cadastramento do empenho, incluir quando cabível, informações sobre processo licitatório
+33.
+      (número do processo), fonte de recursos, código da obra, código do Convênio;
+      Deverá permitir o controle de saldo de itens dos contratos, através da integração entre o sistema de
+34.   licitações e contabilidade, dando condições que a Entidade não faça aquisições que extrapolem o valor
+      licitado.
+35.   Deverá permitir a contabilização de retenções na emissão do pagamento do empenho.
+      Deverá emitir, sob solicitação, relatórios da despesa orçamentária e extraorçamentária, permitindo
+      seleção pelo usuário de opções por número de empenho, por data, por credor, por dotação e por
+      modalidade de licitação até menor nível de detalhamento:
+            36.1. Empenhada;
+36.
+            36.2. Liquidada;
+            36.3. Paga;
+            36.4. A pagar;
+            36.5. Modalidade de Licitação e seus detalhamentos.
+      Deverá emitir, sob solicitação, os relatórios:
+            37.1. Demonstrativo de Repasse de Recursos para a Educação, conforme Lei 9394/96 (LDB), que
+            demonstra as receitas que compõem a base de cálculo, o percentual de vinculação, o valor
+            arrecadado no período e o valor do repasse;
+            37.2. Demonstrativo de Repasse de Recursos para a Saúde, conforme Emenda Constitucional 29,
+            que demonstra as receitas que compõem a base de cálculo, o percentual de vinculação, o valor
+            arrecadado no período e o valor vinculado;
+37.
+            37.3. Demonstração de Saldos Bancários;
+            37.4. Boletim Diário da Tesouraria;
+            37.5 Demonstrativo Financeiro do Caixa;
+            37.6. Relatórios das Receitas Orçamentárias e Despesas Orçamentárias;
+            37.7. Restos a pagar que apresente, por exercício, os restos a pagar processados, os restos a
+            pagar não processados, por fornecedor ou por dotação;
+            37.8. Posição Atual das Dotações quanto à situação da Despesa (empenhada e liquidada);
+           37.9. Livro razão das contas contábeis;
+           37.10. Diário do movimento orçamentário e extraorçamentário.
+           37.11. Repasse ao legislativo municipal.
+           37.12. Apuração do Pasep.
+           37.13. Demonstrativo do excesso de arrecadação pela tendência do exercício.
+38.   Deverá emitir relatórios conforme as Instruções Normativas do TCE-CE.
+      Deverá emitir relatórios conforme Resolução do Senado Federal 78/98 com a Síntese da Execução
+      Orçamentária, compreendendo os seguintes relatórios da Lei 4320/64 e suas atualizações posteriores:
+39.
+           39.1. Anexo 16 – Demonstração da Dívida Fundada Interna;
+           39.2. Anexo 17 – Demonstração da Dívida Flutuante;
+      Deverá possibilitar a configuração de campos de receitas e despesas, com a finalidade de controlar os
+40.
+      percentuais de gastos com saúde, educação, FUNDEB e pessoal.
+      Deverá emitir, sob solicitação, os seguintes relatórios:
+           41.1 Dos gastos com Educação, conforme a Lei 9424/96;
+41.
+           41.2 Dos gastos do FUNDEB, conforme Lei 9394/96;
+           41.3 Dos gastos com Saúde, conforme Emenda Constitucional 29;
+      Deverá emitir demonstrativo das dotações comprometidas com despesas correntes e de capital em
+42.
+      relação ao saldo das dotações;
+      Deverá permitir a contabilização utilizando o conceito de eventos associados a roteiros contábeis e
+43.
+      partidas dobradas;
+      Deverá permitir que, nos lançamentos contábeis, as contas do último nível de desdobramento possam
+44.
+      ser detalhadas em contas correntes; (receitas e despesas);
+      Deverá atender ao PCASP – Plano de Contas Aplicado ao Setor Público, permitindo o detalhamento
+45.
+      no nível exigido para consolidação das contas nacionais.
+      Deverá emitir, sob solicitação, o Balancete de Verificação e o relatório Razão da movimentação do
+46.
+      PCASP.
+      Deverá emitir os Demonstrativos DCASP conforme o Manual de Contabilidade Aplicada ao Setor
+47.
+      Público (MCASP).
+      Deverá emitir demonstrativo das dotações comprometidas com despesas correntes e de capital em
+48.
+      relação ao saldo das dotações;
+      Deverá permitir utilizar tabela que define igualdades contábeis entre contas ou grupo de contas, para
+49.
+      auxiliar na apuração de impropriedades contábeis;
+      Deverá disponibilizar rotina que permita ao usuário a atualização do Plano de Contas, dos eventos e
+50.
+      de seus roteiros contábeis;
+      Deverá tratar separadamente o movimento mensal das contas, e também, o movimento de apuração
+51.
+      do resultado do exercício, além do movimento de apropriação deste resultado ao patrimônio municipal;
+52.   Deverá admitir a utilização de históricos padronizados e históricos com texto livre;
+53.   Deverá disponibilizar relatório ou consulta de inconsistência na contabilização diária;
+      Não deverá permitir exclusão ou cancelamento de lançamentos contábeis quando já registrados em
+54.   meios informatizados e enviados aos Tribunais de Contas, conforme parte introdutória deste
+      documento, elencados no item 1 – Características Gerais, já estiverem gerados;
+55.   Deverá permitir estornos de lançamentos, nos casos em que se apliquem;
+      Deverá disponibilizar consultas à movimentação e saldo de contas de qualquer período do exercício
+56.
+      corrente e do exercício anterior;
+      Deverá emitir relatórios, sob solicitação:
+57.        57.1. Balancete Mensal;
+           57.2. Diário e Razão;
+      Deverá emitir todos os relatórios da Contabilidade previstos na lei 4320/64, atendendo ao inciso III do
+58.
+      Artigo 50 da Lei Complementar 101/2000 (LRF).
+      Deverá ser integrado ao Portal da Transparência facilitando a exportação dos dados contábeis em
+59.   tempo real, sem a necessidade de interrupção dos serviços contábeis no momento da transferência das
+      informações;
+      Deverá atender a Portaria STN n.°549 de 2018 que estabelece a obrigatoriedade e o leiaute do envio
+60.
+      da MSC mensal no formato “.XBRL”.
+      Deverá emitir relatórios de críticas, a qualquer momento, antes da geração das remessas para o
+61.
+      TCE/CE e SICONFI.
+      Deverá integrar com o sistema de folha de pagamento, disponibilizando checagens de inconsistências
+62.
+      dos arquivos para prestação de contas mensal junto ao Tribunal de Contas do Estado.
+      Deverá integrar com o sistema de licitações, permitindo o empenho automático das despesas licitadas,
+63.
+      conforme ordens de compras/serviços.
+      Deverá integrar com o sistema de gestão de nota fiscal facilitando a exportação dos dados de notas
+      fiscais em tempo real, sem a necessidade de interrupção dos serviços contábeis no momento da
+64.   transferência das informações em acordo com a Ação 4/2018 da Estratégia Nacional de Combate à
+      Corrupção e à Lavagem de Dinheiro(ENCCLA) e vinculada à Secretaria Nacional de Justiça do
+      Ministério da Justiça e Segurança Pública – MJSP.
+      Deverá possibilitar que as diárias digitadas no sistema de contabilidade sejam posteriormente, através
+65.   da integração, exportadas para o Sistema de Folha de pagamento, evitando-se erros de digitação em
+      função do grande número de informações que são mais usadas no sistema de contabilidade.
+      Deverá permitir uma configuração específica no sistema de contabilidade para que as diárias sejam
+66.
+      digitadas por pessoas do setor de pessoal.
+      Deverá permitir o registro no sistema de contabilidade, dos dados da folha de pagamento inerentes aos
+67.
+      ordenadores de despesas e seus substitutos.
+      Deverá possibilitar, na fase de liquidação da despesa, o fechamento dos valores da folha de pagamento
+68.   com os valores contabilizados especificando as remunerações orçamentárias e extraorçamentárias,
+      evitando-se erros de checagens pelo Tribunal de Contas.
+      Deverá possibilitar que toda folha de pagamento seja liquidada dentro do próprio mês, sendo enviada
+69.   ao setor de contabilidade de forma integral e de uma só vez, para não apresentar inconsistência e
+      rejeição junto a remessa ao Tribunal de Contas.
+      Deverá permitir, através da integração entre o sistema de folha de pagamento, a checagem antecipada
+      entre a liquidação da folha no sistema de contabilidade com os dados de pessoal, detalhamento de
+70.   itens remuneratórios, desconto e valor, além dos tipos de proventos/descontos: orçamentário e
+      extraorçamentário, para evitar erro entre a despesa liquidada e total dos proventos orçamentários da
+      folha de pagamento a serem enviados ao Tribunal de Contas.
+      Deverá permitir, através da integração entre sistemas, a checagem dos arquivos gerados pelo sistema
+71.
+      de contabilidade com os arquivos gerados pelo sistema de folha de pagamento.
+      Deverá permitir, com a integração dos sistemas de folha de pagamento e o sistema de contabilidade, a
+72.   constatação de forma automática de possíveis problemas relacionados com a contabilização de diárias,
+      gestores/substitutos, órgãos e unidades orçamentárias.
+      Deverá permitir, com a integração entre o sistema de folha com o sistema contábil, antecipar o relatório
+73.   de crítica do Tribunal de Contas, para que seja corrigida antecipadamente alguma inconsistência,
+      evitando-se rejeição junto ao TC.
+
+                                  SOFTWARE DE ORÇAMENTO PÚBLICO
+      Deverá gerar a proposta orçamentária para o ano seguinte utilizando o orçamento do ano em execução,
+1.
+      e Deverá permitir a atualização do conteúdo e da estrutura da proposta gerada;
+      Deverá disponibilizar, ao início do exercício, o orçamento aprovado para a execução orçamentária. Em
+2.    caso de, ao início do exercício, não se ter o orçamento aprovado, disponibiliza dotações conforme
+      dispuser a legislação municipal;
+      Deverá permitir atualização total ou seletiva dos valores da proposta orçamentária através da aplicação
+3.
+      de percentuais ou índices;
+      Deverá armazenar os dados do orçamento e disponibilizar consulta global ou detalhada por órgão,
+4.    fundo ou entidade da administração direta, autárquica e fundacional, inclusive empresa pública
+      dependente, ou Unidades Gestoras, conforme a Estrutura Administrativa da Entidade Pública.
+      Deverá permitir a gerência e a atualização da tabela de Classificação Econômica da Receita e da
+      Despesa, da tabela de componentes da Classificação Funcional Programática e da tabela de Fontes
+5.    de Recursos especificadas nos anexos da Lei 4.320/64 e suas atualizações posteriores, em especial a
+      Portaria 42, de 14/04/99, do Ministério do Orçamento e Gestão, e demais Portarias da Secretaria do
+      Tesouro Nacional – STN;
+      Deverá permitir incluir as informações oriundas das propostas orçamentárias dos órgãos de
+      administração indireta (autarquia, fundação e empresa pública dependente) para consolidação na
+6.
+      proposta orçamentária do município, observando o dispositivo no artigo 50 inciso III da Lei
+      Complementar 101/2000 (LRF);
+      Deverá permitir abertura de Créditos Adicionais, exigindo informação da legislação de autorização e
+7.
+      resguardando o histórico das alterações durante a execução orçamentária e financeira;
+      Deverá emitir relatório da proposta orçamentária municipal consolidada (administração direta e indireta)
+8.
+      conforme exigido pela Lei 4320/64, Constituição Federal e Lei Complementar 101/2000 (LRF);
+      Deverá emitir todos os anexos de Orçamento, global e por órgão, fundo ou entidade da administração
+      direta, autárquica e fundacional, inclusive empresa pública dependente, exigidos pela Lei 4320/64, pela
+      Lei Complementar 101/2000 (LRF) e legislação municipal:
+               9.1. Anexo 1 – Demonstração da Receita e Despesa Segundo as Categorias Econômicas;
+               9.2. Anexo 2 – Receita Segundo as Categorias Econômicas e Natureza da Despesa Segundo
+               as Categorias Econômicas;
+9.             9.3. Anexo 6 – Programa de Trabalho;
+               9.4. Anexo 7 – Demonstrativo de Funções, Programas e Subprogramas por Projetos e
+               Atividades (adequado ao disposto na Portaria 42/99 do MOG);
+               9.5. Anexo 8 – Demonstrativo da Despesa por Funções Programas e Subprogramas conforme
+               o vínculo com os Recursos (adequado ao disposto na Portaria 42/99 do MOG);
+               9.6. Anexo 9 – Demonstrativo da Despesa por Órgãos e Funções (adequado ao disposto na
+               Portaria 42/99 do MOG).
+      Deverá gerar os arquivos magnéticos exigidos pelos Tribunais de Contas, conforme parte introdutória
+10.   deste documento, elencadas no Item 1 – Características Gerais, em obediência às Instruções
+      Normativas dos Órgãos de Controle Externo Estaduais;
+11.   Deverá ser compatível com ambiente multiusuário, permitindo a realização de tarefas concorrentes;
+      Deverá funcionar em rede sob um dos sistemas operacionais Windows 2000, Unix ou compatíveis,
+12.   OS/2 Server, Novell Netware ou OS/400, com as estações de trabalho rodando sob sistema operacional
+      compatível com a Solução de Tecnologia da Informação;
+13.   Deverá utilizar ano com quatro algarismos;
+      Deverá possuir o controle efetivo do uso dos sistemas, oferecendo segurança contra a violação dos
+14.
+      dados ou acessos indevidos às informações, através do uso de senhas;
+      Deverá permitir a visualização dos relatórios em tela, bem como a gravação opcional dos mesmos em
+15.
+      arquivos, com saída em pen drive ou disco rígido, e a seleção da impressora da rede desejada;
+16.   Deverá ser parametrizável pelo usuário, em tabelas de fácil compreensão;
+      Deverá assegurar a integração de dados de cada sistema garantindo que a informação seja alimentada
+17.
+      uma única vez;
+      Deverá utilizar a língua portuguesa para toda e qualquer comunicação dos sistemas aplicativos com os
+18.
+      usuários;
+      Deverá exibir mensagens de advertência ou mensagens de aviso de erro informando ao usuário um
+19.
+      determinado risco ao executar funções e solicitando sua confirmação;
+20.   Deverá respeitar padronização de cor, tamanho e nomenclatura nas telas e campos.
+
+
+                            SOFTWARE - GERADOR DE RELATÓRIOS
+     Deverá gerar relatórios 100% web com dados integrados ao sistema contábil e portal da
+1.
+     transparência.
+
+
+     Deverá gerar relatórios de despesas (empenhadas, liquidadas, pagas, restos a pagar/pagos e extra
+2.
+     orçamentárias/pagas).
+
+
+     Deverá gerar relatórios personalizados de receitas (orçamentária arrecadada, extra orçamentária,
+3.
+     prevista e arrecadada).
+
+
+
+4.   Deverá filtrar dados contábeis conforme exercício, unidade gestora, credor e período do ano.
+
+
+
+
+5.   Deverá realizar a montagem de relatórios com ordenação e agrupamento de colunas.
+
+
+
+
+6.   Deverá realizar a personalização de cabeçalho e rodapé dos relatórios exportados.
+
+
+
+
+7.   Deverá exportar os relatórios em diferentes formatos (csv, excel, pdf).
+
+
+
+
+                    SOFTWARE - GERADOR DE INDICADORES E GRÁFICOS
+1.    Deverá gerar indicadores e gráficos 100% web com dados integrados ao sistema contábil.
+
+
+
+
+2.    Deverá fornecer dados e indicadores detalhados da gestão como um todo.
+
+
+
+
+3.    Deverá realizar a visualização de repasses e transferências federais recebidas pelo município.
+
+
+
+
+4.    Deverá auxiliar a gestão de gastos com o Setor Pessoal.
+
+
+
+
+5.    Deverá acessar às receitas e despesas de acordo com cada Secretaria.
+
+
+
+
+      Deverá realizar o detalhamento e evolução da receita municipal por exercício, permitindo a exibição
+6.
+      por classificação econômica de forma acumulada ou por quadrimestre.
+
+
+
+      Deverá realizar o acompanhamento diário das despesas desde a sua autorização até o pagamento,
+7.
+      podendo ser visualizado de forma agrupada por órgão, função, subfunção e programas.
+
+
+
+
+                               SOFTWARE DE LICITAÇÕES E CONTRATOS
+       Deverá gerar os arquivos magnéticos exigidos pelos Tribunais de Contas, conforme parte introdutória
+ 1.    deste documento, elencadas no Item 1 – Características Gerais, em obediência às Instruções
+       Normativas dos Órgãos de Controle Externo Estaduais.
+ 2.    Deverá ser compatível com ambiente multiusuário, permitindo a realização de tarefas concorrentes;
+       Deverá funcionar em rede sob um dos sistemas operacionais Windows 2000, Unix ou compatíveis,
+ 3.    OS/2 Server, Novell Netware ou OS/400, com as estações de trabalho rodando sob sistema operacional
+       compatível com a Solução de Tecnologia da Informação;
+ 4.    Deverá utilizar ano com quatro algarismos;
+       Deverá possuir o controle efetivo do uso dos sistemas, oferecendo segurança contra a violação dos
+ 5.
+       dados ou acessos indevidos às informações, através do uso de senhas;
+       Deverá permitir atualização on-line dos dados de entrada, permitindo acesso às informações
+ 6.
+       atualizadas imediatamente após o término da transação;
+ 7.    Deverá possuir opção de fazer e desfazer as ações executadas pelos sistemas aplicativos.
+       Deverá possuir padronização do uso de teclas de função, em todos os sistemas, de forma a facilitar o
+ 8.
+       seu aprendizado e operação;
+       Deverá possuir rotinas de backup e restore claras para facilitar os procedimentos relativos à segurança
+ 9.
+       dos dados e que alerte ao usuário sobre prazos de efetivação das cópias;
+      Deverá permitir a visualização dos relatórios em tela, bem como a gravação opcional dos mesmos em
+10.
+      arquivos, com saída em pen drive ou disco rígido, e a seleção da impressora da rede desejada;
+11.   Deverá ser parametrizável pelo usuário, em tabelas de fácil compreensão;
+      Deverá permitir consulta às tabelas do sistema, sem perda das informações já registradas na tela
+12.
+      corrente e permitindo recuperar dados nela contidos para preenchimento automático de campos.
+      Deverá assegurar a integração de dados de cada sistema garantindo que a informação seja alimentada
+13.
+      uma única vez;
+      Deverá possuir teste de consistência dos dados de entrada. Por exemplo, validade de datas, campos
+14.
+      com preenchimento numérico, etc.;
+      Deverá utilizar a língua portuguesa para toda e qualquer comunicação dos sistemas aplicativos com os
+15.
+      usuários;
+      Deverá apresentar feedback imediato na seleção de: opções de menu, ícones, botões e preenchimento
+16.
+      de campos;
+17.   Deverá permitir identificar o formato dos campos de entrada de dados;
+      Deverá bloquear a digitação quando o número de caracteres ultrapassar o número máximo permitido
+18.
+      para os campos de entrada de dados;
+      Deverá exibir mensagens de advertência ou mensagens de aviso de erro informando ao usuário um
+19.
+      determinado risco ao executar funções e solicitando sua confirmação;
+20.   Deverá respeitar padronização de cor, tamanho e nomenclatura nas telas e campos.
+
+                 FUNÇÕES BÁSICAS DO SOFTWARE DE LICITAÇÕES E CONTRATOS
+      Deverá gerenciar processos licitatórios realizados por Convite, Tomada de Preços, Concorrência,
+      Pregão, Concurso, Leilão, Regime Diferenciado de Contratações – RDC e Parcerias firmadas entre a
+      Administração Pública e as Organizações da Sociedade Civil – OSC. É possível cadastrar materiais,
+1.
+      equipamentos, fornecedores, comissões de licitação, solicitações de despesas, processos licitatórios e
+      de contratações diretas e seus contratos e aditivos; registrar coletas de preços e uma série de outras
+      operações cadastrais;
+2.    Deverá gerenciar processos de contratações diretas através de dispensa e inexigibilidade de licitação;
+3.    Deverá gerenciar processos de alienação de bens através das modalidades leilão.
+4.    Deverá gerenciar processos de concessão de direito real de uso através da modalidade concorrência.
+      Deverá permitir a inclusão de processos licitatórios que sigam regras de organismos internacionais,
+5.
+      como por exemplo o BIRD.
+      Deverá manter o cadastro com modelos de documentos: editais de cartas convite, tomada de preços,
+6.
+      pregão, concorrência e leilão, permitindo maior flexibilidade e rapidez na emissão dos mesmos;
+7.    Deverá possibilitar a geração automática do Projeto Básico Simplificado.
+      Deverá gerar todos os documentos necessários a um processo licitatório ou a uma contratação direta.
+      O sistema gera de forma totalmente automática os documentos necessários ao processo. Caso se faça
+8.
+      necessária a alteração de algum documento, como por exemplo o edital, o sistema dispõe de um editor
+      de textos onde o cliente poderá alterar o documento conforme sua necessidade;
+      Deverá manter interligação com o cadastro de fornecedores dos Sistemas de Contabilidade e
+10.   Almoxarifado, que é mantido atualizado através de informações cadastrais, jurídica e fiscal, entre
+      outras, com a finalidade de apoiar quando da escolha do fornecedor;
+      Deverá possuir total integração com o sistema de contabilidade, possibilitando a importação de dados
+      entres os sistemas, evitando a redigitação de itens em empenhos, liquidações e ordens de
+      fornecimento. Com isso evita-se que:
+              11.1. Sejam empenhados bens ou serviços que não passaram pelo devido processo licitatório
+              e contratual;
+11.
+              11.2. Sejam empenhadas e liquidadas quantidades superiores às estabelecidas em contratos
+              e aditivos.
+              11.3. Seja contratado mais do que foi licitado para a Unidade Gestora, Órgão ou Unidade
+              Orçamentária;
+              11.4. Sejam empenhados bens e/ou serviços em dotações diferentes das que foram informadas
+              nas licitações e nos contratos.
+      Deverá gerenciar saldos impedindo que:
+              12.1. Seja contratado mais do que foi licitado;
+12.
+              12.2. Que seja solicitado mais do que foi contrato;
+              12.3. Que seja ordenado mais do que foi contratado.
+13.   Deverá selecionar fornecedores aptos a contratar com a Entidade para a emissão de Cartas Convites;
+      Deverá efetuar a escolha automática dos vencedores da licitação por menor preço do item. Quando o
+14.   CRC do fornecedor estiver atualizado no sistema, deverá emitir aviso quando algum documento estiver
+      com vigência expirada;
+      Deverá emitir planilha eletrônica a ser preenchida pelo fornecedor. Visando agilizar o processo, o
+      sistema dispõe de ferramentas de geração de planilhas onde o fornecedor deverá digitar sua proposta,
+15.
+      seja para cotação ou para a participação em processo licitatório. Posteriormente estas planilhas
+      poderão ser importadas para o sistema evitando a redigitação dos valores ofertados;
+      Deverá permitir a emissão de mapas comparativos de preços, informando os itens vencidos pelos
+16.
+      fornecedores;
+      Deverá permitir o registro da pesquisa de mercado no sistema, gerenciar cotações de preços permitindo
+      o controle de preço através das últimas compras e de pesquisa junto a fornecedores (mapa de cotação);
+17.
+      deverá possibilitar o cálculo automático do preço médio de mercado e a indicação dos fornecedores
+      com o menor preço para cada item;
+      Deverá gerenciar os processos de parceria com organizações da sociedade civil, possibilitando o
+18.
+      estabelecimento de parceria através chamamento público, dispensa ou inexigibilidade de chamamento.
+19.   Deverá emitir o registro geral de preços através da média da última compra efetuada.
+20.   Deverá controlar os documentos a serem exigidos dos licitantes:
+      Deverá permitir a informação de feriados locais impedindo que estes sejam considerados dias úteis na
+21.
+      contagem dos prazos processuais.
+22.   Deverá gerenciar Atas de Registro de Preços;
+      Deverá dar opção de gerar Atas de Registro de Preços por fornecedor ou gerar apenas uma ARP
+23.
+      consolidando todos os fornecedores e suas propostas.
+24.   Deverá gerenciar processos de adesões a Atas de Registro de Preços (Carona);
+      Deverá gerenciar Comissões de Licitações e Pregoeiro e Equipe de Apoio, possibilitando a substituição
+25.
+      de um membro pelo seu suplente e impedindo o uso de comissões fora de sua vigência.
+26.   Deverá gerenciar cadastro de fornecedores e suas atividades econômicas (CNAE);
+      Deverá emitir Certificado de Registro Cadastral com informações sobre documentos de habilitação e
+27.
+      suas vigências;
+28.   Deverá exportar planilha de itens do processo para ser usada nos portais de pregões eletrônico;
+29.   Deverá realizar de pregões presenciais de forma automatizada em tempo real;
+30.   Deverá gerenciar fases de lances por valor ou por percentual de desconto;
+31.   Deverá gerenciar a emissão de contratos e aditivos, gerando os documentos legalmente exigidos;
+32.   Deverá permitir o gerenciamento do Fiscal do Contrato emitindo o seu termo de designação.
+
+      Deverá estar adaptado ao tratamento diferenciado previsto na Lei Complementar 123/2006 e suas
+      alterações;
+              33.1. Avisa quando uma ME ou EPP está em empate ficto;
+33.           33.2. Deverá permitir a realização processo licitatório destinado exclusivamente à participação
+              de microempresas e empresas de pequeno porte;
+              33.3. Deverá permitir o estabelecimento de cota de até 25% (vinte e cinco por cento) do objeto
+              para a contratação de microempresas e empresas de pequeno porte.
+
+      Deverá emitir relatórios de processo evidenciando todos processos de contratação de seus respectivos
+      contratos, podendo filtrá-los por período, por fornecedor, por dotação ou por órgão licitante/contratante.
+34.   Através destes relatórios o gestor pode, dentre muitas informações, saber quantos e quais processos
+      foram realizados em determinado período, quais foram os participantes destes processos e quais foram
+      os contratados.
+35.   Deverá emitir relatório evidenciando os saldos dos processos e contratos podendo filtrá-los por período,
+      por fornecedor, por dotação ou por órgão licitante/contratante. O Sistema de Licitações e Contratos
+      dispõe de relatórios que permitem o total gerenciamento dos saldos, evidenciando os valores e as
+      quantidades licitadas, contratadas, acrescidas e/ou reduzidas, empenhadas, liquidadas e anuladas.
+      Deverá emitir relatório evidenciando o final da vigência de Atas de Registro de Preços e Contratos
+36.
+      podendo filtrá-los por período, por fornecedor, por dotação ou por órgão licitante/contratante.
+      Deverá emitir solicitação de empenho a ser enviada ao setor contábil, com informações sobre
+37.
+      fornecedor, contrato, dotações e itens a serem empenhados;
+      Deverá emitir ordem de fornecimento a ser enviada ao contratado com informações básicas sobre o
+      contrato, os itens a serem fornecidos, local e prazo para o fornecimento, forma de pagamento e etc.
+38.   Este é um documento que auxilia o departamento de compras a controlar o fornecimento de materiais
+      e serviços dos processos licitatórios, contratações diretas e aditivos de contrato, além de ser utilizada
+      como guia para a geração da nota fiscal pelo fornecedor e da liquidação no sistema contábil;
+39.   Deverá executar outras atividades previstas na legislação referente à Licitações e Contratos.
+      Deverá possuir integração com sistemas de Pregão Eletrônico, possibilitando a exportação dos
+40    processos lançados no Sistema de Licitação e contratos para sistemas externos onde a fase de lances
+      será realizada.
+      Deverá emitir documentos, sob solicitação:
+              41.1. Referentes aos fornecedores:
+                   41.1.1. CRC – Certificado de Registro Cadastral do fornecedor;
+                   41.1.2. Ficha cadastral do fornecedor;
+              41.2. Referentes aos processos de contratações:
+                   41.2.1. Capa do Processo;
+                   41.2.2. Despacho para realização de pesquisa de preços;
+                   41.2.3. Previsão de recursos orçamentários;
+                   41.2.4. Portaria de designação da Comissão e/ou Pregoeiro;
+                   41.2.5. Autorização de Início do Processo;
+                   41.2.6. Termo de Autuação;
+                   41.2.7. Minutas de Editais e Contratos
+                   41.2.8. Despacho enviando à apreciação jurídica;
+                   41.2.9. Editais e seus anexos;
+41.                41.2.10. Protocolos de entrega das Cartas Convites;
+                   41.2.11. Aviso de licitação a ser publicado;
+                   41.2.12. Atas de habilitação, de julgamento de propostas e de Registro de Preços;
+                   41.2.13. Mapa comparativo de fornecedores;
+                   41.2.14. Termos de adjudicação e homologação;
+                   41.2.15. * Outros relatórios e documentos configurados pelo usuário.
+              41.3. Referentes aos contratos:
+                   41.3.1. Convocação para assinatura do contrato;
+                   41.3.2. Contrato;
+                   41.3.3. Extrato de contrato;
+                   41.3.4. Termos de aditivos;
+                   41.3.5. Certidão de afixação do extrato do contrato.
+                   41.3.6.Termo de designação do fiscal do contrato;
+                   41.3.7. Solicitação de empenho dos contratos;
+                   41.3.8. Ordem de fornecimento dos itens contratados.
+      Deverá permitir a exportação de dados dos processos licitatórios para o Portal Nacional de
+42.
+      Contratações Públicas – PNCP.
+
+                                       SOFTWARE DE PATRIMÔNIO
+1.    Deverá permitir o controle dos bens patrimoniais;
+2.    Deverá possibilitar a escolha do Modelo de Valoração – Reavaliação ou Custo;
+3.    Deverá permitir definir a Data de Corte para a realização do Ajuste Inicial;
+      Deverá permitir informar a Forma de Redução no Potencial de Benefícios Futuros – Amortização,
+4.
+      Depreciação e Sem Redução, esta última, para bens que não sofrem depreciação;
+5.    Deverá permitir inclusão da Vida Útil e Valor Residual de acordo com Ato Normativo de cada Ente;
+      Deverá permitir a realização do Ajuste Inicial dos bens individuais, múltiplos e/ou automático, adquiridos
+6.    anterior a Data de Corte; VPA – Variação Patrimonial Aumentativa e VPD – Variação Patrimonial
+      Diminutiva;
+ 7.   Deverá permitir o tombamento de forma manual ou automática, individual ou múltipla;
+ 8.   Deverá permitir o registro dos bens informando o código do tombamento, descrição e localização;
+ 9.   Deverá permitir o tombamento de bens por faixa de tombamento;
+10.   Deverá permitir o cadastro das comissões patrimoniais e seus membros, além de seus substitutos;
+      Deverá permitir o registro dos responsáveis pelo bem, localização, baixas e da conformidade ao
+11.
+      inventário;
+      Deverá permitir o controle dos bens recebidos ou cedidos em comodato a outros órgãos da
+12.
+      administração pública;
+13.   Deverá codificar os bens permanentes de forma a agrupá-los por natureza e conta patrimonial;
+14.   Deverá codificar os bens patrimoniais por tipo de: código de grupo, subgrupo, classe, subclasse e item;
+15.   Deverá possuir tabela com os Programas de Recursos;
+      Deverá permitir a procura aos bens por diversos critérios: número de tombamento, descrição,
+16.
+      fornecedor, número do empenho, número da nota fiscal e código do item;
+17.   Deverá permitir a Desafetação de bem individualizada e múltipla;
+18.   Deverá permitir incluir novo Estado de Conservação;
+19.   Deverá permitir informar o bem quando em Reparo;
+20.   Deverá permitir informar o bem quando Inservível;
+      Deverá permitir a transferência dos Órgãos, Área de Localização e bens de forma automática de um
+21.
+      exercício para outro;
+      Deverá permitir a transferência e baixa de bens de forma individual ou múltipla, além de registrar através
+22.
+      de histórico toda e qualquer movimentação dos bens;
+      Deverá permitir transferência de bens de forma individual ou múltipla por cessão ou concessão, e por
+23.
+      recolhimento do bem ou motivo;
+      Deverá permitir a transferência pela comissão de inventário de bens localizados mas pertencentes a
+24.
+      outro setor, durante o inventário;
+25.   Deverá permitir o controle da destinação dos bens patrimoniais em desuso (alienação, cessão e baixa);
+      Deverá possuir rotinas de ajuste inicial, custo subsequente, reavaliação, depreciação automática, baixa
+26.
+      e incorporação de bens utilizando tabelas parametrizáveis, onde couber;
+27.   Deverá permitir a realização de Reavaliação de todos os bens de um mesmo subgrupo/classe;
+28.   Deverá permitir a revisão da vida útil econômica e valor residual dos bens;
+      Deverá permitir a geração da Depreciação mensal de forma automática dos bens Móveis, Imóveis e
+29.
+      Intangíveis;
+      Deverá permitir o registro da abertura e do fechamento do inventário, através da geração dos
+30.   Movimentos Patrimoniais mensais e anuais, bloqueando a movimentação de bens no período já
+      encerrado;
+      Deverá possuir informações cadastrais de bens móveis, imóveis e intangíveis próprios, locados e em
+31.   comodato, com os dados necessários ao controle patrimonial, inclusive identificação do setor ou pessoa
+      responsável;
+      Deverá manter histórico dos bens patrimoniais pela sua situação (em uso ou em desuso) e seus
+32.
+      desdobramentos;
+33.   Deverá manter o controle do responsável e da localização dos bens patrimoniais de forma histórica;
+      Deverá possuir formulários padronizados para auxiliar a comissão responsável no cadastramento de
+34.
+      bens por implantação;
+      Deverá emitir formulários padronizados para auxiliar a comissão responsável no cadastramento de bens
+35.
+      por implantação;
+      Deverá emitir e registrar Termo de Guarda e Responsabilidade, individual ou coletivo (setorial) dos
+36.
+      bens;
+37.   Deverá emitir relatório do inventário dos bens por unidade administrativa, por setor e por responsável;
+38    Deverá emitir o termo de Reparo;
+39.   Deverá emitir a listagem dos procedimentos patrimoniais de forma sintética mensalmente para a
+      Contabilidade;
+      Deverá emitir a relação dos bens por Unidade Gestora, Órgão e Área de Localização, compreendendo
+40.
+      bens tombados, baixados, desafetados, forma de aquisição, fonte de recursos e valores individuais;
+41.   Deverá emitir a visualização e impressão do Livro de Inventário anual ou do período;
+      Deverá emitir relatório mensal e anual de balancete dos bens informando: saldo anterior, entradas,
+42.
+      baixas por Unidade Gestora, Órgão e Área de Localização;
+43.   Deverá emitir relatório de bens informando: a Posse e Posse/Propriedade;
+      Deverá emitir relatórios das manutenções preventivas e corretivas dos bens para auxiliar na gestão
+44.
+      patrimonial;
+      Deverá possuir integração com o Sistema Integrado de Administração Orçamentária e Financeira para
+45.   contabilização automática da liquidação de despesas, da destinação, da depreciação e da reavaliação
+      de bens;
+46.   Deverá permitir informar e controlar os feriados anuais.
+47.   Deverá permitir a listagem dos bens que realizaram Ajuste Inicial.
+48.   Deverá permitir incluir, controlar e listar os custos subsequentes.
+      Deverá permitir incluir, controlar e listar a redução a valor recuperável (impairment) e as reversões de
+49.
+      perda por redução a valor recuperável (impairment).
+      Deverá possibilitar informar nos bens imóveis: endereço completo, distrito/localidade, coordenada de
+50.
+      latitude e longitude, matrícula do registro, dentre outras informações.
+      Deverá permitir a inclusão de características adicionais dos bens, sejam eles móveis, imóveis ou
+51.
+      intangíveis.
+52.   Deverá permitir excluir movimentações individuais e múltiplas.
+
+                                      SOFTWARE DE ALMOXARIFADO
+      Deverá permitir cadastrar entrada de material por: Implantação, Compra de material, Devolução ao
+1.
+      almoxarifado, Ajuste inventário – entrada, Entrada por doação e Transferência de outro almoxarifado.
+      Deverá permitir registrar o recebimento parcial ou total dos materiais relativos a uma requisição de
+2.
+      compra, efetuando o atendimento das requisições de materiais pendentes;
+3.    Deverá processar as requisições de material;
+4.    Deverá efetuar a baixa automática no estoque pelo fornecimento de material;
+5.    Deverá permitir consultas ao catálogo de materiais por código ou descrição de item;
+      Deverá permitir o cadastro e controle de fornecedores – informando os tipos de bens e serviços
+6.
+      ofertados, além de filtrar as entradas de materiais de cada Fornecedor;
+      Deverá permitir a transferência de Órgãos e Áreas de consumo de forma automática de um exercício
+7.
+      para outro;
+      Deverá permitir o cadastro de materiais e consulta de toda a movimentação dos itens em ordem
+8.
+      alfabética, numérica e por Almoxarifado;
+9.    Deverá permitir o recálculo dos saldos dos itens nos almoxarifados;
+      Deverá possuir controle da localização física do material em estoque (almoxarifado, depósito, estante
+10.
+      e prateleira);
+      Deverá utilizar o conceito de Centros de Custo na distribuição de materiais, para apropriação e controle
+11.
+      do consumo;
+      Deverá permitir o gerenciamento integrado dos estoques de materiais existentes nos diversos
+12.   almoxarifados, informando também quantidades em fase de aquisição, além de realizar a média
+      ponderada dos materiais em estoque;
+      Deverá registrar os dados necessários ao controle de estoques (mínimo, médio e máximo), ponto de
+13.
+      reposição, prazo de validade e movimentação;
+14.   Deverá permitir consultas ao estoque por código e descrição de item;
+      Deverá registrar e Deverá permitir consulta do movimento analítico por material (entradas, saídas,
+15.
+      devoluções e transferências).
+      Deverá permitir o registro da abertura e do fechamento do inventário bloqueando a movimentação
+16.
+      durante sua realização;
+17.   Deverá controlar o preço de cada item de material utilizando este valor na distribuição e na apropriação
+      de custo aos Centros de Custo;
+18.   Deverá registrar os materiais informando código, descrição e unidade de fornecimento;
+      Deverá possuir integração com o Sistema Integrado de Administração Orçamentária e Financeira,
+19.   contabilizando automaticamente a liquidação da despesa, destinação e transferências de materiais
+      entre almoxarifados;
+      Deverá fornecer dados para a contabilização da liquidação da despesa, destinação e transferências de
+20.
+      materiais entre almoxarifados;
+21.   Deverá emitir o relatório Curva ABC – avaliar a importância de cada item do almoxarifado;
+      Deverá emitir relatórios de consumo e, quando ocorrer atendimento parcial de requisição, relatório de
+22.
+      demanda reprimida por Centro de Custo;
+23.   Deverá emitir requisição de compra dos materiais;
+24.   Deverá emitir relatório mensal e anual da movimentação, por almoxarifado e consolidado;
+25.   Deverá emitir demonstrativo dos materiais sem movimentação por um determinado período;
+26.   Deverá emitir relatório de materiais com saldo insuficientes;
+27.   Deverá emitir formulário de requisição de material;
+28.   Deverá emitir relatório de inventário por almoxarifado e geral;
+29.   Deverá emitir catálogo de materiais identificando se este é mantido em estoque ou não;
+
+
+                              SOFTWARE DE FOLHA DE PAGAMENTO - WEB
+1.    Deverá ser totalmente online (pela internet) com todas as suas funcionalidades;
+
+      Deverá ser usado de forma nativa, sem o uso de um emulador de Sistema Operacional, em
+2.
+      computadores com Sistema Windows ou Linux;
+
+      Deverá ser acessível pelo menos via 2 navegadores de internet (ex: Google Chrome e Firefox) através
+3.
+      de protocolo HTTP (Protocolo de transferência de Hipertexto);
+
+      Deverá possuir cadastro único de dados pessoais, podendo o servidor cadastrado possuir mais de um
+4.
+      vínculo funcional, usando os mesmos dados pessoais;
+
+      Deverá possuir a possibilidade de cadastrar prestadores de serviço (Autônomos) na Folha de
+5.
+      Pagamento, a fim de gerar de forma mais consistente a declaração da SEFIP;
+
+      Deverá possuir a geração de arquivos do Sistema de Informação Municipal exigidos pelo Tribunal de
+6.
+      Contas competente de acordo com a legislação vigente;
+
+      Deverá possuir organizar as faixas salariais por referência para se facilitar operações abrangentes
+7.
+      (Como exemplo: um reajuste salarial para determinada faixa salarial);
+
+      Deverá permitir o controle dos períodos aquisitivos de férias e dos afastamentos de forma a prever
+8.
+      gastos e impedir o fechamento da folha em caso de inconsistência;
+
+9.    Deverá permitir geração de relatórios de prévia de folha antes do fechamento;
+
+      Deverá ter capacidade de leitura de dados externos (consignações em folha, por exemplo), de diversas
+10.
+      extensões (exemplos: “.csv”, “.xls”, “.xlsx”, “.txt”, “.dbf”, etc);
+
+      Deverá permitir a geração de remessa de pagamento para servidores com conta bancária e/ou cpf
+11.
+      (servidores sem conta bancária);
+
+12.   Deverá permitir a geração de arquivos de remessa para solicitação de cadastramento de PASEP;
+
+13.   Deverá permitir a geração de arquivos de remessa para solicitação de abertura de contas e
+      contracheque;
+
+      Deverá possuir o suporte dos seguintes tipos de folha: Normal, complementar, décimo terceiro e
+14.
+      PASEP;
+
+      Deverá exportar dados para as obrigações mensais e/ou anuais (SEFIP, RAIS, DIRF, CAGED, MANAD
+15.
+      e outros);
+
+16.   Deverá permitir gerar relatório gerencial para processamento e análise da Folha de Pagamento;
+
+17.   Deverá permitir o cadastro automatizado das pensões alimentícias;
+
+18.   Deverá permitir o controle dos cargos de provimento em comissão;
+
+      Deverá permitir a adequação para o envio de remessa de pagamento no padrão CNAB 240 e outros,
+19.
+      permitindo validação entre CPF e conta corrente;
+
+20.   Deverá permitir o processamento de duas folhas de pagamento em paralelo;
+
+      Deverá possuir ferramentas de geração de relatórios gerenciais em tempo real e de qualquer natureza
+21.
+      (por vínculos, contribuições, cargos, etc.);
+
+      Deverá possuir ferramentas de geração de relatórios customizáveis, onde os operadores da folha
+22.
+      possam criar seus próprios relatórios;
+
+      Deverá permitir a geração de arquivos csv para confecção de documentos como portarias, contratos,
+23.
+      exonerações entre outros;
+
+      Deverá permitir a geração de informações em mala direta, para criação de documentos como portarias
+24.
+      e contratos;
+
+      Deverá permitir a atualização, em tempo real, das grades funcionais de cada secretaria ou setor,
+25.
+      conforme inserção no sistema de alterações;
+
+      Deverá permitir o controle do teto financeiro de gasto da folha de pagamento, respeitando os limites
+26.
+      legais definidos pelas leis vigentes;
+
+      Deverá permitir o controle de proventos permitidos para os diversos cargos dos funcionários da folha.
+27.
+      Relacionando que proventos cada cargo pode ter;
+
+      Deverá possuir módulo online onde o servidor pode acessar o sistema e emitir seu contracheque,
+28.
+      comprovante de rendimentos e ficha financeira.
+
+      Deverá permitir a possibilidade de disponibilizar os dados da Folha de Pagamento exigidos pela
+29.
+      legislação vigente da Lei de Acesso à Informação online e em tempo real;
+
+      Deverá permitir a possibilidade de customização e adequação do sistema para atender às
+30.
+      necessidades do Setor de Recursos Humanos;
+
+      Deverá permitir o módulo de manutenção da folha online em tempo real. Nele é possível solicitar a
+31.   inclusão, alteração e exclusão de eventos de um funcionário. Nele pode-se autorizar ou negar as
+      alterações solicitadas e as mesmas, quando autorizadas, vão direto para folha de pagamento;
+
+      Deverá possuir módulo para registrar e autorizar as solicitações de fechamento/reabertura de uma folha
+32.
+      de pagamento online. Através de uma área exclusiva, é possível autorizar ou negar estas solicitações;
+      Deverá possuir módulo de Notificações via mensagem de texto (SMS), onde é possível enviar
+33.   mensagens de textos (SMS) para solicitar a abertura/fechamento de uma folha, bastando responder o
+      SMS com o código de autorização;
+
+      Deverá permitir o envio de relatórios por e-mail. Neste caso é possível, depois de gerar um relatório,
+34.
+      enviá-lo para e-mail das pessoas autorizadas a recebê-lo através do próprio sistema;
+
+      Deverá permitir a geração de arquivo para fazer consulta da qualificação cadastral dos funcionários em
+      lote no módulo “Consulta Qualificação em lote” acessível pelo link https://esociallote.dataprev.gov.br ou
+35.   outro     que     venha      a   o    substituir, seguindo      o     leiaute    disponível    no    link
+      http://portal.esocial.gov.br/manuais/leiaute_cqc_em_lote.pdf, afim de não comprometer o
+      cadastramento inicial ou admissões de trabalhadores no eSocial;
+
+      Deverá possuir módulo de conexão ao Tribunal de Contas do Estado, através de acesso a API,
+36.   consultando dados das tabelas de agentes públicos e desligamentos para saber o status de ativo ou
+      desligado do funcionário;
+
+
+
+SOFTWARE PARA PUBLICAÇÃO E HOSPEDAGEM DE DADOS PARA ATENDER AS LEIS 12.527/2011 E
+                                 131/2009 – PORTAL DA TRANSPARÊNCIA
+     Deverá fornecer os sistemas de informática com os programas na forma executável, devendo o mesmo
+     ser instalado exclusivamente na sede da Contratante. Os dados básicos serão publicados na internet,
+     através de um sítio, onde poderá ser feito um link com a página da internet do CONTRATANTE. O
+ 1.
+     Contratante terá à sua disposição a hospedagem de todas as informações colocadas na internet, para
+     amplo acesso público, sem exigências de cadastramento de usuários ou utilização de senhas para
+     acesso aos dados relacionados com as Leis 12.527/11 e 131/09.
+     Todas as informações de interesse público deverão ser divulgadas proativamente, ou seja,
+     independentemente de solicitações e disponibilizadas à sociedade. Deverão ser publicados
+ 2.  informações tais como: Ações e Programas (despesas com obras), Repasses/ transferências de
+     recursos financeiros, Licitações, Contratos, Servidores, Notícias, Procedimentos para solicitação de
+     informações, e Outros para atender às Legislações.
+    Deverá ter informações que incluem dados da execução orçamentária, financeira, e demais informações
+ 3.   públicas divulgadas na internet, são de inteira responsabilidade do Contratante, o qual é responsável
+      pela configuração e customização dos dados a serem divulgados.
+     Deverá a contratante também será responsável pela remessa das informações em tempo real, na forma
+     estabelecida pelo Decreto Federal nº 7.185, de 27 de maio de 2010, onde estabelece que a
+ 4.
+     disponibilização das informações, deverá ocorrer até o primeiro dia útil à data do registro contábil no
+     SISTEMA utilizado pela Entidade.
+ 5.   A contratante deverá ser responsável pelas informações.
+      A contratada não se responsabilizará por eventuais danos que o conteúdo hospedado no sítio locado,
+ 6.
+      quer sejam morais ou materiais.
+     A Contratada não se responsabilizará pela publicação de informações retroativas ou intempestivas
+ 7.
+     publicadas e hospedadas.
+     As informações divulgadas deverão ser de livre acesso e de forma gratuita, sem exigências de
+ 8.
+     cadastramento de usuários ou utilização de senhas para acesso.
+     As informações deverão ser publicadas deverão estar em conformidade com as regras contidas no art.
+ 9.
+     7º, do Decreto nº 7.185, de 27 de maio de 2010.
+
+
+                                             SOFTWARE DE FROTA
+
+            Deverá gerar automaticamente todos os arquivos referentes aos veículos, exigidos no Sistema de
+      1.    Informações Municipais – SIM do TCE-CE.
+2.    Deverá integrar às soluções de Contabilidade, Licitação e Patrimônio.
+3.    Deverá permitir o cadastro dos veículos, máquinas e equipamentos consumidores de combustíveis.
+4.    Deverá permitir o cadastro das informações relevantes dos veículos, como: renavam, placa,
+      chassi, cidade, ano fabricado e modelo, marca, cor e tipo de combustível.
+5.    Deverá realizar a listagem dos tipos de combustíveis dos veículos, conforme o uso.
+6.    Deverá permitir a classificação de cada veículo, conforme o seu modelo. Ex: automóvel,
+      caminhão, motocicleta e etc.
+7.    Deverá permitir informar a vinculação do veículo junto ao órgão. Ex: próprio, locado ou cedido.
+8.    Deverá permitir informar o número do contrato dos veículos locados.
+
+9     Deverá permitir o controle da situação dos veículos: em uso, cedido, inservível entre outras.
+
+10.   Deverá permitir informar o número do tombo do veículo, conforme registro do setor de patrimônio,
+      permitindo realizar a integração com o sistema de patrimônio para buscar o número.
+11.   Deverá permitir o cadastro das informações relevantes referentes aos veículos recebidos por
+      terceiros através de cessão, tais como: número do termo, cedente e responsáveis.
+12.   Deverá permitir o controle da destinação dos veículos por Órgão e Unidade Orçamentária.
+      Deverá permitir informar na destinação, a finalidade dos veículos: transporte escolar, pacientes,
+13.   serviços, guarda municipal, autarquia de trânsito, trabalho pesado, coleta de resíduos sólidos,
+      garagem entre outros.
+14.   Deverá permitir o cadastro da baixa da destinação dos veículos.
+      Deverá permitir informar os motivos das baixas da destinação, como: encerramento do contrato,
+15.   mudança de Unidade Orçamentária, alteração da finalidade, encerramento do termo de cessão,
+      alienação e cessão para terceiros.
+16.   Deverá integrar ao sistema contábil, cadastra os fornecedores conforme a classificação por
+      atividade (abastecimento, lavagem, manutenção, etc).
+17.   Deverá controlar o gasto de combustível por: hodômetro, horímetro e hora estimada.
+18.   Deverá controlar os abastecimentos feitos nos veículos, em que pode ser informado o tipo de
+      combustível, unidade de medida, quantidade, preço unitário e valor total.
+19.   Deverá controlar o consumo de combustíveis, manutenção, lubrificantes e peças dos veículos.
+20.   Deverá permitir o cadastro das Notas Fiscais de combustíveis, manutenções, peças e lubrificantes.
+
+
+21.   Deverá permitir informar as formas de pagamento em cada abastecimento, realizado via:
+      autorização para faturamento mensal, cartão combustível, cartão corporativo e suprimento de
+      fundos.
+22.   Deverá permitir o cadastro das informações relevantes dos contratos, como: nome do locador,
+      forma de remuneração, por km ou preço fixo, com ou sem motorista, manutenção e/ou
+      combustível.
+23.   Deverá permitir o cadastro e controle das aquisições de combustíveis, conforme contrato.
+24.   Deverá permitir o gerenciamento de todos os serviços de manutenção realizados nos veículos.
+25.   Deverá permitir informar os serviços realizados, como: ordem de serviço, período do serviço,
+      número do empenho, descrição e valor total.
+26.   Deverá gerar relatórios sobre o abastecimento de veículos, consumo de combustíveis, despesas
+      e utilização do veículo.
+    27.   Deverá gerar um relatório prévio de críticas que auxilia o gestor na prestação de contas.
+
+
+
+2. DA PESQUISA DE PREÇO
+      2.1. O Setor de Compras realizou ampla pesquisa de mercado levando-se em
+consideração todos os detalhes que envolvem o objeto a ser adquirido, e anexa-se
+ao processo os valores apurados compilados em relatório, que visa subsidiar o Valor
+de Referência no montante de R$ 52.936,32 (cinquenta e dois mil, novecentos e trinta
+e seis reais e trinta e dois centavos), que norteará as decisões do Agente de
+Contratação designado para a realização da Dispensa Eletrônica de Licitação,
+quanto à aceitabilidade das propostas.
+
+3. JUSTIFICATIVA DA CONTRATAÇÃO
+       3.1. A Câmara Municipal de Barroquinha, visando otimizar os processos
+administrativos e garantir acontinuidade dos serviços prestados à população,
+entende a importância deadquirir sistemas informatizados (softwares) atualizados,
+eficientes eadequados às necessidades da gestão pública. Nesse sentido, a
+contratação deuma empresa especializada para a prestação de licença de uso de
+softwaresdiversos se faz necessária para atender a demanda de modernização e
+gestão eficaz dos serviços públicos.A necessidade de adquirirlicenças de softwares
+ocorre diante da constatação de que a Câmara Municipal deBarroquinha carece de
+ferramentas adequadas para o acompanhamento dasatividades administrativas,
+financeiras, contábeis e legislativas. A utilizaçãode sistemas informatizados
+específicos e atualizados permitirá maioreficiência, transparência e segurança na
+execução das atividades da CasaLegislativa, além de assegurar o cumprimento das
+exigências legais e normativa sem vigor. A contratação da empresaespecializada é
+imprescindível, pois permitirá a utilização de programas específicos que atendam
+aos seguintes objetivos:Otimização da Gestão: A utilização de                sistemas
+informatizados facilitará a gestão de processos administrativos,          financeiros,
+contábeis e legislativos, além de permitir o controle e monitoramento de dados de
+forma rápida e segura.Segurança e Conformidade Legal: O             fornecimento de
+licenças de uso de softwares licenciados garantirá que todos os sistemas utilizados
+estejam de acordo com as normas legais e as             exigências de licenciamento,
+evitando problemas com a fiscalização e         garantindo a segurança dos dados e
+informações tratadas. Eficiência Operacional: A aquisição dos sistemas necessários
+permitirá à Câmara Municipal de Barroquinha reduzir a burocracia e aumentar a
+produtividade dos servidores públicos, com a automatização de tarefas repetitivas
+e maior integração dos setores. Suporte Técnico e Atualizações: A contratação de
+uma empresa especializada garantirá a disponibilização de          suporte técnico e
+atualizações constantes, mantendo os sistemas sempre               atualizados e em
+funcionamento pleno. Diante do exposto, a contratação da empresa para a
+prestação de licença de uso de sistemas informatizados(softwares) diversos é
+fundamental para que a Câmara Municipal de Barroquinha consiga manter sua
+eficiência operacional, atender às exigências legais e oferecer serviços públicos de
+qualidade à população.
+
+4. JUSTIFICATIVA DE CONTRATAÇÃO POR DISPENSA DE LICITAÇÃO
+        4.1. O valor apresentado na pesquisa de mercado enquadra-se no disposto no
+Art. 75, inciso II, da Lei nº. 14.133/2021, referindo-se à dispensa de licitação para
+contratação do objeto demandado neste termo, com pequena relevância
+econômica, diante da onerosidade de uma licitação. O Art. 75, inciso II, da Lei nº.
+14.133, de 1 de abril de 2021, dispõe que é DISPENSÁVEL a licitação O art. 75, inciso II,
+da Lei nº 14.133/2021 permite a contratação direta, por dispensa de licitação, para
+outros serviços e compras cujo valor seja inferior ao limite estabelecido em
+regulamento. Com a publicação do Decreto nº 12.343, de 30 de dezembro de 2024,
+os valores da Nova Lei de Licitações foram atualizados, passando o limite do art. 75,
+inciso II, a ser de R$ 62.725,59, (sessenta e dois mil, setecentos e vinte e cinco reais e
+cinquenta e nove centavos).
+        4.2. As aquisições e contratações públicas seguem, em regra, o princípio do
+dever de licitar, previsto no artigo 37, inciso XXI da Constituição. Porém, o comando
+constitucional já enuncia que a lei poderá estabelecer exceções à regra geral, com a
+expressão "ressalvados os casos especificados na legislação".
+        O fundamento principal que reza por esta iniciativa é o artigo 37 inciso XXI da
+Constituição Federal de 1988, no qual determina que as obras, os serviços, compras
+e alienações devem ocorrer por meio de licitações.
+        A licitação foi o meio trazido para a Administração Pública, via aprovação e
+sanção de lei na esfera federal, para tornar isonômica a participação de interessados
+em procedimentos que visam suprir as necessidades dos órgãos públicos acerca dos
+serviços disponibilizados por pessoas físicas e/ou pessoas jurídicas nos campos
+mercadológicos distritais, municipais, estaduais e nacionais, e ainda procurar
+conseguir a proposta mais vantajosa às contratações.
+        Para melhor entendimento, vejamos o que dispõe o inciso XXI do Artigo 37 da
+CF/1988:
+
+                                (...)
+                                XXI - ressalvados os casos especificados na legislação,
+                                as obras, serviços, compras e alienações serão
+                                contratados mediante processo de licitação pública
+                                que assegure igualdade de condições a todos os
+                                concorrentes, com cláusulas que estabeleçam
+                                obrigações de pagamento, mantidas as condições
+                                efetivas da proposta, nos termos da lei, o qual
+                                somente permitirá as exigências de qualificação
+                                técnica e econômica indispensáveis à garantia do
+                                cumprimento das obrigações.
+
+       Portanto, a lei poderá criar hipóteses em que a contratação será feita de forma
+direta. O novo regulamento geral das licitações, a Lei n° 14.133 de 01 de abril de 2021,
+a exemplo da Lei n° 8.666/93, também prevê os casos em que se admite a
+contratação direta, podendo a licitação ser dispensável ou inexigível.
+       A nova Lei de Licitações, sancionada no dia 01 de Abril de 2021, trouxe
+inovações diversas, inclusive adequou os limites de dispensa de licitação em seu
+Art. 75, inciso II, que assim preconizou:
+
+                                Da Dispensa de Licitação - Art. 75, inciso II
+                                O art. 75, inciso II, da Lei nº 14.133/2021 permite a
+                                contratação direta, por dispensa de licitação, para
+                                outros serviços e compras cujo valor seja inferior ao
+                                limite estabelecido em regulamento. Com a
+                                publicação do Decreto nº 12.343, de 30 de dezembro
+                                de 2024, os valores da Nova Lei de Licitações foram
+                                atualizados, passando o limite do art. 75, inciso II, a ser
+                                de R$ 62.725,59, (sessenta e dois mil, setecentos e
+                                vinte e cinco reais e cinquenta e nove centavos).
+
+
+
+
+5. ENTREGA E CRITÉRIOS DE ACEITAÇÃO DO OBJETO.
+       5.1. Prazo e execução:
+               5.1.1. O prazo de execução dos serviços é de 11 meses, contados do
+recebimento da Nota de Empenho, Contrato ou Instrumento equivalente.
+               5.1.2. Cumprida a obrigação, o objeto da licitação será recebido:
+                       5.1.2.1. Mediante termo, os serviços serão recebidos
+PROVISORIAMENTE, pelo(s) servidor(es) responsável(eis) designado pelo(a) Câmara
+Municipal de Barroquinha para acompanhamento e fiscalização, mediante termo
+circunstanciado, assinado pelas partes em até 10 (dezs) dias úteis da prestação do
+serviço.
+                       5.1.2.2. DEFINITIVAMENTE, mediante termo, em até 15 (QUINZE)
+dias úteis da emissão do Termo de Recebimento Provisório, pelo(s) servidor(es)
+responsável(eis) designado(s) pelo(a) Câmara Municipal de Barroquinha, mediante
+termo circunstanciado, assinado pelas partes, após o decurso do prazo de
+observação ou vistoria que comprove a adequação do objeto aos termos contratuais.
+                                5.1.2.2.1. O prazo para recebimento definitivo poderá ser
+estendido de forma a garantir maior possibilidade ao contratante de verificação da
+adequação do serviço contratado.
+                                5.1.2.2.2. O referido prazo pode ficar suspenso, ou mesmo
+ser prorrogado, em eventual discordância das condições de prestação e validação,
+de modo que a CONTRATADA faça os ajustes necessários de correção, ou apresente
+as justificativas pertinentes a avaliação realizada.
+       5.1.3. A Administração rejeitará, no todo ou em parte, o(s) serviço(s)
+executado(s) em desacordo com os termos do Projeto Básico.
+       5.1.4. Se no ato da entrega do(s) serviços a nota fiscal/fatura não for aceita pela
+Administração, devido a irregularidades em seu preenchimento, será procedida a
+sua devolução para as necessárias correções. Somente após a reapresentação do
+documento, devidamente corrigido, e observados outros procedimentos, se
+necessários, procederá a Administração ao recebimento provisório do(s) serviço(s).
+
+6. DAS OBRIGAÇÕES DA CONTRATANTE
+      6.1. São obrigações da Contratante:
+              6.1.1. Nomear Gestor e Fiscais do Contrato para acompanhar e fiscalizar
+sua execução;
+               6.1.2. Encaminhar formalmente as demandas de serviços, de acordo
+com os critérios estabelecidos neste Projeto Básico;
+               6.1.3. Receber o objeto prestado pela CONTRATADA que esteja em
+conformidade com a proposta aceita, conforme inspeções realizadas;
+               6.1.4. Supervisionar a execução do objeto do Contrato, exigindo presteza
+na execução e correção das falhas eventualmente detectadas;
+               6.1.5.   Aplicar     à   CONTRATADA      as    sanções   administrativas
+regulamentares e contratuais cabíveis;
+               6.1.6. Liquidar o empenho e efetuar o pagamento à CONTRATADA,
+dentro dos prazos preestabelecidos em Contrato;
+               6.1.7. Comunicar à CONTRATADA todas e quaisquer ocorrências
+relacionadas com a prestação dos serviços;
+               6.1.8. Prestar as informações e os esclarecimentos pertinentes que
+venham a ser solicitados pelo representante da CONTRATADA;
+               6.1.9. Disponibilizar para a equipe técnica da CONTRATADA os recursos
+necessários para cumprimento do objeto do Contrato;
+               6.1.10. Assistir a equipe técnica da CONTRATADA na indicação dos locais
+de execução dos serviços, como forma de prevenir a ocorrência de danos de
+qualquer natureza;
+               6.1.11. Registrar as ocorrências que estejam em desacordo com as
+condições estabelecidas neste Projeto Básico, solicitando a CONTRATADA a pronta
+regularização;
+               6.1.12. Permitir acesso dos empregados da CONTRATADA às suas
+dependências para a execução dos serviços;
+               6.1.13. Proceder com a avaliação dos serviços e ateste das respectivas
+faturas decorrentes.
+       6.2. A Administração não responderá por quaisquer compromissos assumidos
+pela Contratada com terceiros, ainda que vinculados à execução do presente Projeto
+Básico, bem como por qualquer dano causado a terceiros em decorrência de ato da
+Contratada, de seus empregados, prepostos ou subordinados.
+
+7. OBRIGAÇÕES DA CONTRATADA
+       7.1. A Contratada deve cumprir todas as obrigações constantes no Projeto
+Básico e sua proposta, assumindo como exclusivamente seus os riscos e as despesas
+decorrentes da boa e perfeita execução do objeto e, ainda:
+              7.1.1. Indicar formalmente preposto apto a representá-la junto à
+CONTRATANTE, que deverá responder pela fiel execução do contrato;
+              7.1.2. Atender prontamente quaisquer orientações e exigências do fiscal
+do contrato, inerentes à execução do objeto contratual;
+              7.1.3. Sujeitar-se à mais ampla e irrestrita fiscalização por parte da
+CONTRATANTE, prestando todos os esclarecimentos solicitados e atendendo
+prontamente às reclamações formuladas;
+              7.1.4. Tomar todas as providências necessárias à fiel execução dos
+serviços objeto do Contrato;
+              7.1.5. Reparar quaisquer danos diretamente causados à CONTRATANTE
+ou a terceiros por culpa ou dolo de seus representantes legais, prepostos ou
+empregados, em decorrência da relação contratual, não excluindo ou reduzindo a
+responsabilidade da fiscalização ou o acompanhamento da execução dos serviços
+pela CONTRATANTE;
+               7.1.6. Propiciar todos os meios e facilidades necessárias à fiscalização dos
+serviços pela CONTRATANTE, cujo representante terá poderes para sustar o
+fornecimento, total ou parcialmente, em qualquer tempo, sempre que considerar a
+medida necessária;
+               7.1.7. Manter durante toda a vigência do contrato, em compatibilidade
+com as obrigações assumidas, todas as condições de habilitação e qualificação
+exigidas no aviso de dispensa eletrônica de licitação;
+               7.1.8. Providenciar que seus contratados portem documento de
+identificação quando da execução do objeto à CONTRATANTE;
+               7.1.9. Promover a execução dos serviços dentro dos parâmetros e rotinas
+estabelecidas, em observância às normas legais e regulamentares aplicáveis e às
+recomendações aceitas pela boa técnica;
+               7.1.10. Ceder os direitos de propriedade intelectual e direitos autorais
+sobre os diversos artefatos e produtos produzidos ao longo do contrato, incluindo
+relatórios e documentação técnica à Administração;
+               7.1.11. Prestar todas as informações e esclarecimentos solicitados pela
+CONTRATANTE, julgados necessários à boa gestão do contrato;
+               7.1.12. Cumprir com os prazos, disposições e especificações
+estabelecidas neste Projeto Básico;
+               7.1.13. Repassar aos fiscais do Contrato, em tempo hábil, quaisquer
+justificativas de situações específicas que envolvam impedimento do cumprimento
+dos termos do Contrato, por razões alheias ao controle da CONTRATADA;
+               7.1.14. Comunicar a contratante quaisquer ocorrências que impeçam,
+mesmo que temporariamente, a execução dos serviços;
+               7.1.15. Manter identificados todos os materiais e equipamentos de sua
+propriedade, de forma a não serem confundidos com similares de propriedade da
+CONTRATANTE;
+               7.1.16. Apresentar a CONTRATANTE, sempre que exigido pela equipe de
+fiscalização do contrato, relatórios e outros documentos inerentes à execução dos
+serviços;
+               7.1.17. Manter sigilo de todos os dados ou informações da
+CONTRATANTE obtidas em função da execução dos serviços;
+               7.1.18. Submeter seus empregados, durante o tempo de permanência
+nas dependências da CONTRATANTE, aos regulamentos de segurança e disciplina
+por este instituído, mantendo-os devidamente identificados;
+               7.1.19. Orientar-se pelo sigilo do teor de todos os documentos
+produzidos e abster-se de transferir responsabilidade a outrem;
+               7.1.20. Assumir a responsabilidade por todos os encargos
+previdenciários e obrigações sociais previstos na legislação social e trabalhista em
+vigor, obrigando-se a saldá-los na época própria, uma vez que seus empregados não
+manterão nenhum vínculo empregatício com a CONTRATANTE;
+               7.1.21. Assumir a responsabilidade por todas as providências e
+obrigações estabelecidas na legislação específica de acidentes de trabalho, quando,
+em ocorrência da espécie, forem vítimas os seus empregados quando da execução
+do objeto ou em conexão com ele, ainda que acontecido nas dependências da
+CONTRATANTE, inclusive por danos causados a terceiros;
+             7.1.22. Abster-se de remanejar ou desativar equipamentos ou recursos
+sem prévia autorização da CONTRATANTE;
+             7.1.23. Fornecer à sua equipe técnica todos os materiais necessários para
+a prestação dos serviços;
+             7.1.24. Responder por quaisquer acidentes de que possam sofrer os seus
+empregados, quando em serviço nas dependências da CONTRATANTE;
+             7.1.25. Adotar práticas de sustentabilidade ambiental na execução dos
+serviços, quando couber, nos termos das legislações em vigor;
+             7.1.26. Abster-se de veicular publicidade acerca do contrato, salvo
+mediante prévia autorização da CONTRATANTE.
+
+8. DA SUBCONTRATAÇÃO
+      8.1. Não será admitida a subcontratação do objeto licitatório.
+
+9. ALTERAÇÃO SUBJETIVA
+       9.1. É admissível a fusão, cisão ou incorporação da contratada com/em outra
+pessoa jurídica, desde que sejam observados pela nova pessoa jurídica todos os
+requisitos de habilitação exigidos na licitação original; sejam mantidas as demais
+cláusulas e condições do contrato; não haja prejuízo à execução do objeto pactuado
+e haja a anuência expressa da Administração à continuidade do contrato.
+
+10. CONTROLE DA EXECUÇÃO
+       10.1. Nos termos do art. 117 Lei nº 14.133, de 2021, será designado representante
+para acompanhar e fiscalizar a execução do(s) serviço(s) contratado(s), anotando em
+registro próprio todas as ocorrências relacionadas com a execução e determinando
+o que for necessário à regularização de falhas ou defeitos observados.
+       10.2. A fiscalização de que trata este item não exclui nem reduz a
+responsabilidade da Contratada, inclusive perante terceiros, por qualquer
+irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitórios,
+e, na ocorrência desta, não implica em co-responsabilidade da Administração ou de
+seus agentes e prepostos, de conformidade com o § 2º do art. 140 da Lei nº 14.133, de
+2021.
+       10.4. O representante da Administração anotará em registro próprio todas as
+ocorrências relacionadas com a execução do contrato, indicando dia, mês e ano,
+bem como o nome dos funcionários eventualmente envolvidos, determinando o
+que for necessário à regularização das falhas ou defeitos observados e
+encaminhando os apontamentos à autoridade competente para as providências
+cabíveis.
+
+11. DO PAGAMENTO
+       11.1. O pagamento dos serviços será efetuado em moeda corrente nacional, por
+meio de emissão de Ordem Bancária, para crédito em conta corrente da
+CONTRATADA em até 30 (trinta) dias após apresentação da(s) Nota(s) Fiscal(is)
+atestada(s) pela Administração, na forma e prazo estabelecido neste Projeto Básico.
+        11.2. O pagamento somente será autorizado depois de efetuado o “atesto” pelo
+servidor competente, condicionado este ato à verificação da conformidade da Nota
+Fiscal/Fatura apresentada em relação aos serviços efetivamente prestados.
+        11.3. Havendo erro na apresentação da Nota Fiscal ou dos documentos
+pertinentes à contratação, ou, ainda, circunstância que impeça a liquidação da
+despesa, como, por exemplo, obrigação financeira pendente, decorrente de
+penalidade imposta ou inadimplência, o pagamento ficará sobrestado até que a
+Contratada providencie as medidas saneadoras. Nesta hipótese, o prazo para
+pagamento iniciar-se-á após a comprovação da regularização da situação, não
+acarretando qualquer ônus para a Contratante.
+        11.4. Será considerada data do pagamento o dia em que constar como emitida
+a ordem bancária para pagamento.
+        11.5. Antes de cada pagamento à contratada, será realizada consulta ao
+Cadastro de Fornecedores para verificar a manutenção das condições de habilitação
+exigidas no aviso de dispensa eletrônica de licitação.
+        11.6. Constatando-se, a situação de irregularidade da contratada, será
+providenciada sua advertência, por escrito, para que, no prazo de 5 (cinco) dias,
+regularize sua situação ou, no mesmo prazo, apresente sua defesa. O prazo poderá
+ser prorrogado uma vez, por igual período, a critério da contratante.
+        11.7. Não havendo regularização ou sendo a defesa considerada improcedente,
+a contratante deverá comunicar aos órgãos responsáveis pela fiscalização da
+regularidade fiscal quanto à inadimplência da contratada, bem como quanto à
+existência de pagamento a ser efetuado, para que sejam acionados os meios
+pertinentes e necessários para garantir o recebimento de seus créditos.
+        11.8. Persistindo a irregularidade, a contratante deverá adotar as medidas
+necessárias à rescisão contratual nos autos do processo administrativo
+correspondente, assegurada à contratada a ampla defesa.
+        11.9. Havendo a efetiva execução do objeto, os pagamentos serão realizados
+normalmente, até que se decida pela rescisão do contrato, caso a contratada não
+regularize sua situação junto ao Cadastro de Fornecedores.
+        11.10. A Contratada regularmente optante pelo Simples Nacional, nos termos
+da Lei Complementar nº 123, de 2006, não sofrerá a retenção tributária quanto aos
+impostos e contribuições abrangidos por aquele regime. No entanto, o pagamento
+ficará condicionado à apresentação de comprovação, por meio de documento
+oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei
+Complementar.
+        11.11. Nos casos de eventuais atrasos de pagamento, desde que a Contratada
+não tenha concorrido, de alguma forma, para tanto, fica convencionado que a taxa
+de compensação financeira devida pela Contratante, entre a data do vencimento e
+o efetivo adimplemento da parcela, é calculada mediante a aplicação da seguinte
+fórmula: EM = I x N x VP, sendo:
+
+     EM = Encargos moratórios;
+     N = Número de dias entre a data prevista para o pagamento e a do efetivo
+pagamento;
+     VP = Valor da parcela a ser paga.
+     I = Índice de compensação financeira = 0,00016438, assim apurado:
+     I = (TX) ( 6 / 100 )          I = 0,00016438
+                  365                   TX = Percentual da taxa anual = 6%
+
+12. DAS SANÇÕES ADMINISTRATIVAS
+       12.1. Comete infração administrativa nos termos do art. 155 da Lei nº 14.133, de
+2021, a Contratada que:
+               12.1.1. der causa à inexecução parcial do contrato;
+               12.1.2. der causa à inexecução parcial do contrato que cause grave dano
+à Administração, ao funcionamento dos serviços públicos ou ao interesse coletivo;
+               12.1.3. der causa à inexecução total do contrato;
+               12.1.4. deixar de entregar a documentação exigida para o certame;
+               12.1.5. não manter a proposta, salvo em decorrência de fato
+superveniente devidamente justificado;
+               12.1.6. não celebrar o contrato ou não entregar a documentação exigida
+para a contratação, quando convocado dentro do prazo de validade de sua proposta;
+               12.1.7. ensejar o retardamento da execução ou da entrega do objeto da
+dispensa eletrônica de licitação sem motivo justificado;
+               12.1.8. apresentar declaração ou documentação falsa exigida para o
+certame ou prestar declaração falsa durante a dispensa eletrônica de licitação ou a
+execução do contrato;
+               12.1.9. fraudar a dispensa eletrônica de licitação ou praticar ato
+fraudulento na execução do contrato;
+               12.1.10. comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza;
+               12.1.11. praticar atos ilícitos com vistas a frustrar os objetivos da dispensa
+eletrônica de licitação;
+               12.1.12. praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de
+agosto de 2013.
+       12.2. A Contratada que cometer qualquer das infrações discriminadas no
+subitem acima ficará sujeita, sem prejuízo da responsabilidade civil e criminal, às
+seguintes sanções:
+               12.2.1. advertência por faltas leves, assim entendidas aquelas que não
+acarretem prejuízos significativos para a Contratante;
+               12.2.2. Multa de 0,33% (trinta e três centésimos por cento) por dia de
+atraso, na execução dos serviços, calculado sobre o valor correspondente à parte
+inadimplente, até o limite de 9,9% (nove vírgula nove por cento), que corresponde
+até 30 (trinta) dias de atraso;
+               12.2.3. Multa de 0,66% (sessenta e seis centésimos por cento) por dia de
+atraso, na execução dos serviços, calculado, desde o primeiro dia de atraso, sobre o
+valor correspondente à parte inadimplente, em caráter excepcional, e a critério do
+órgão contratante, quando o atraso ultrapassar 30 (trinta) dias;
+               12.2.4. Multa de 5% (cinco por cento) sobre o valor total do contrato/nota
+de empenho, por descumprimento do prazo de entrega, sem prejuízo de demais
+sanções;
+               12.2.5. Multa de 15% (quinze por cento) em caso de recusa injustificada
+do adjudicatário em assinar o contrato ou retirar o instrumento equivalente e/ou
+entrega da garantia contratual, dentro do prazo estabelecido pela administração,
+recusa parcial ou total na entrega do material, recusa na conclusão do serviço, ou
+rescisão do contrato/nota de empenho, calculado sobre a parte inadimplente; e
+                12.2.6. 20% (vinte por cento) sobre o valor do contrato/nota de empenho,
+pela inexecução total do contrato.
+        12.3. Também ficam sujeitas às penalidades do art. 156, III e IV da Lei nº 14.133,
+de 2021, as empresas e os profissionais que:
+                12.3.1. tenham sofrido condenação definitiva por praticar, por meio
+dolosos, fraude fiscal no recolhimento de quaisquer tributos;
+                12.3.2. tenham praticado atos ilícitos visando a frustrar os objetivos da
+licitação;
+                12.3.3. demonstrem não possuir idoneidade para contratar com a
+Administração em virtude de atos ilícitos praticados.
+        12.4. A aplicação de qualquer das penalidades previstas realizar-se-á em
+processo administrativo que assegurará o contraditório e a ampla defesa à
+Contratada, observando-se o procedimento previsto na Lei nº 14.133, de 2021, e
+subsidiariamente a Lei nº 9.784, de 1999.
+        12.5. A autoridade competente, na aplicação das sanções, levará em
+consideração a gravidade da conduta do infrator, o caráter educativo da pena, bem
+como o dano causado à Administração, observado o princípio da proporcionalidade.
+        12.6. As penalidades serão obrigatoriamente registradas no Cadastro de
+Fornecedores.
+
+13. CRITÉRIOS DE SUSTENTABILIDADE AMBIENTAL
+       13.1. A empresa CONTRATADA deverá garantir, no que couber, o descarte
+correto e seguro de todos os insumos/itens que forem removidos em manutenções,
+adotando práticas de sustentabilidade ambiental na execução do objeto.
+       13.2. A CONTRATADA deverá contribuir para a promoção do desenvolvimento
+nacional sustentável no cumprimento de diretrizes e critérios de sustentabilidade
+ambiental de acordo com o art. 225 da Constituição Federal de 1988.
+       13.3. A empresa contratada deverá adotar medidas a orientar seus
+empregados para adotarem condutas e técnicas para redução de consumo de
+energia elétrica, de consumo de água e redução de produção de resíduos sólidos,
+observadas e respeitadas as normas ambientais vigentes.
+       13.4. É dever da contratada, observar entre outras: o menor impacto sobre
+recursos naturais como flora, fauna, ar, solo e água; preferência para materiais,
+tecnologias e matérias-primas de origem local; maior eficiência na utilização de
+recursos naturais como água e energia; maior geração de empregos,
+preferencialmente com mão de obra local; uso de inovações que reduzam a pressão
+sobre recursos naturais; e origem ambientalmente regular dos recursos naturais
+utilizados nos serviços.
+
+14. DOTAÇÃO ORÇAMENTÁRIA
+      14.1. As despesas correrão a conta de dotações específica do orçamento do(a)
+Câmara Municipal de Barroquinha, na classificação econômica 0101.01.031.0001.2.001
+- Manutencao das Atividades do Poder Legis lativo, no(s) elemento(s) de despesa(s):
+33904000 - Serviços de Tecnologia da Informação e Comunicação – Pessoa Jurídica,
+Subelemento- 33904099 – Outro serviços de terceiros em TIC – Pessoa Jurídica, R$
+52.936,32 (cinquenta e dois mil, novecentos e trinta e seis reais e trinta e dois
+centavos); Fonte de Recurso: 1500000000 Recurso não vinculado de impostos.
+
+
+                      Barroquinha/CE, 10 de março de 2025
+
+
+
+
+                        FRANCISCO WILSON DE SOUZA
+                               RESPONSÁVEL
+
