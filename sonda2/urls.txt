@@ -1,10 +1,5 @@
-m2a_home https://compras.m2atecnologia.com.br/
-m2a_processos https://compras.m2atecnologia.com.br/processos/
-m2a_pub http://compras.m2atecnologia.com.br/processos/publicacao/03b9968b40334a19a2f15a40de6ea9b1/contratacao-de-empresa-para-prestacao-de-servicos
-m2a_pr_home https://precodereferencia.m2atecnologia.com.br/
-m2a_pr_c http://precodereferencia.m2atecnologia.com.br/c/zml5FmVjStK739HHX0-ZOA.BvIac393aphx/
-m2a_robots https://compras.m2atecnologia.com.br/robots.txt
-m2a_sitemap https://compras.m2atecnologia.com.br/sitemap.xml
-silgov_home https://silgov.com.br/
-silgov_www https://www.silgov.com.br/
-silgov_robots https://silgov.com.br/robots.txt
+m2a_idx https://compras.m2atecnologia.com.br/processos/index/
+m2a_idx_sis https://compras.m2atecnologia.com.br/processos/index/?search=sistema
+m2a_idx_p2 https://compras.m2atecnologia.com.br/processos/index/?page=2
+silgov_main https://silgov.com.br/main-NVHTIJ7U.js
+silgov_scripts https://silgov.com.br/scripts-T366XSF4.js
