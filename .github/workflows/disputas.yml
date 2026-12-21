@@ -1,0 +1,30 @@
+name: Documentos de disputas
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-ye6y8k]
+    paths: ["analises/disputas/lista.txt", "radar/baixar_docs.py", ".github/workflows/disputas.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por poppler-utils > /dev/null
+      - run: python -m radar.baixar_docs analises/disputas/lista.txt
+      - name: Guardar
+        run: |
+          git config user.name "varredura"
+          git config user.email "varredura@users.noreply.github.com"
+          git add analises/disputas
+          git commit -qm "disputas: textos" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
