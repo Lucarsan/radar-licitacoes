@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
 
+# Um push novo no mesmo PR/branch cancela a execução anterior (economiza minutos do Actions).
+concurrency:
+  group: testes-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   testes:
     runs-on: ubuntu-latest
