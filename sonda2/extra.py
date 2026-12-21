@@ -3,9 +3,9 @@ sys.path.insert(0, ".")
 import requests
 from radar import m2a
 s = requests.Session(); out = []; log = []
-for sit in ["", "4", "5", "7"]:
-    for p in range(1, 4):
-        u = f"{m2a.BASE}/processos/tabela/?search=&regiao=2&uf=&municipio=&modalidade=9&modo_disputa=&situacao={sit}&page={p}"
+for sit in ["4", ""]:
+    for p in range(1, 16 if sit else 6):
+        u = f"{m2a.BASE}/processos/tabela/?search=&regiao=2&uf=&municipio=&modalidade=&modo_disputa=&situacao={sit}&page={p}"
         try:
             r = s.get(u, timeout=40, headers={"User-Agent": m2a.UA, "X-Requested-With": "XMLHttpRequest"})
             log.append(f"{sit} {p} {r.status_code} {len(r.text)}")
