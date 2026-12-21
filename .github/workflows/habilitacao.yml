@@ -1,0 +1,33 @@
+name: Habilitação das licitações
+
+# Lê os editais de sistemas e grava o que cada um pede para habilitar (radar/habilitacao.py). O coletor lê as novas a
+# cada rodada; isto aqui lê o acervo de uma vez (ou relê tudo, com "todas").
+on:
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: "Reler também as já lidas"
+        type: boolean
+        default: false
+
+concurrency:
+  group: habilitacao
+  cancel-in-progress: true
+
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Instalar OCR (editais escaneados)
+        run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por poppler-utils > /dev/null
+      - name: Ler
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python -u -m radar.habilitacao --segundos 9000 ${{ inputs.todas && '--todas' || '' }}

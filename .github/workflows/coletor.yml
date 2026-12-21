@@ -47,3 +47,8 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: python -m radar.acesso --segundos 240
+      - name: O que cada licitação pede para habilitar (a LCC entra?)
+        if: always()
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python -m radar.habilitacao --segundos 180

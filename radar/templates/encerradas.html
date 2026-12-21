@@ -22,6 +22,7 @@
     <select name="res" onchange="this.form.submit()">
       {% for v, n in [('', 'Todas'), ('com', 'Com vencedor publicado'), ('sem', 'Sem resultado ainda')] %}<option value="{{ v }}" {{ 'selected' if res == v }}>{{ n }}</option>{% endfor %}
     </select></label>
+  <input type="hidden" name="lcc" value="{{ lcc }}">
 </form>
 {% endblock %}
 
@@ -32,6 +33,8 @@
   {{ ab.kpi('Empresas vencedoras', n_empresas) }}
   {{ ab.kpi('Desconto mediano sobre o estimado', pct(desc_med) if desc_med is not none else '—') }}
 </div>
+
+{{ ab.lcc_resumo(resumo_lcc, lcc, '/encerradas?q=' ~ (q|urlencode) ~ '&periodo=' ~ periodo ~ '&tipo=' ~ tipo ~ '&res=' ~ res ~ '&modo=' ~ (modo|urlencode)) }}
 
 <p class="tiny muted">{% if modo == 'disputaveis' %}Mostrando só as que dava para disputar: pregão, concorrência e dispensa com lances ou com aviso público (qualquer empresa podia mandar proposta).
   Ficam de fora as dispensas diretas, em que o órgão chama só quem quer.{% endif %}
@@ -60,6 +63,7 @@
     <th>Fechou em</th>
     <th>Município · órgão</th>
     <th>Objeto</th>
+    <th>A LCC entrava?</th>
     <th>Quem ganhou</th>
     <th class="r">Estimado</th>
     <th class="r">Vencedor</th>
@@ -75,6 +79,7 @@
         <div><span class="badge {{ 'b-ok' if o.acesso == 'lances' else ('b-info' if o.disputavel else 'b-warn') }}">{{ o.acesso_nome }}</span>
 </div></td>
       <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:160] }}{% if (o.objeto or '')|length > 160 %}…{% endif %}</td>
+      <td class="small" style="min-width:150px">{{ ab.lcc(o) }}</td>
       <td class="small">
         {% if o.caiu %}<span class="badge b-bad">{{ o.situacao }}</span>
         {% elif o.vencedores %}{% for v in o.vencedores.split(' | ')[:3] %}<div>{{ v }}</div>{% endfor %}{% if o.vencedores.split(' | ')|length > 3 %}<div class="tiny muted">+{{ o.vencedores.split(' | ')|length - 3 }}</div>{% endif %}

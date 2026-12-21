@@ -25,6 +25,28 @@
 {% endif %}
 {% endmacro %}
 
+{# A LCC entrava com os documentos de hoje? e o sistema pedido está pronto? #}
+{% macro lcc(o) %}
+{% set l = o.lcc %}
+<span class="badge {{ 'b-ok' if l.grupo == 'entrava' else ('' if l.grupo == 'sem_leitura' else ('b-info' if l.grupo in ('so_balanco', 'so_crc') else 'b-warn')) }}" style="white-space:normal">{{ l.nome }}</span>
+<div class="tiny muted">{% if l.sistema == 'pode' %}Sistema pronto{% elif l.modulos_faltam %}Sistema: falta {{ l.modulos_faltam[0] }}{% if l.modulos_faltam|length > 1 %} e mais {{ l.modulos_faltam|length - 1 }}{% endif %}{% else %}Módulo não reconhecido{% endif %}</div>
+{% if l.avisos %}<div class="tiny muted">Pede {{ l.avisos|join(' e ') }}</div>{% endif %}
+{% endmacro %}
+
+{# Quantas a LCC pegava, por motivo. Clicar filtra a lista. `base` = endereço da página com os outros filtros. #}
+{% macro lcc_resumo(resumo, atual, base) %}
+{% if resumo %}
+<section class="panel" id="lcc">
+  <b>Dava para a LCC entrar?</b> <span class="tiny muted">com os documentos que ela tem hoje; clique para filtrar</span>
+  <div class="row" style="margin-top:8px">
+    {% for g, nome, n, prontas in resumo %}<a class="btn {{ 'pri' if atual == g }}" href="{{ base }}&lcc={{ '' if atual == g else g }}">{{ nome }}: {{ n }}{% if g != 'sem_leitura' %} <span class="tiny">({{ prontas }} com sistema pronto)</span>{% endif %}</a>
+    {% endfor %}
+  </div>
+  <div class="tiny muted" style="margin-top:6px">Lido no edital e no termo de referência. Muda sozinho quando um documento entra em Documentos ou o CRC do Estado fica pronto em Portais.</div>
+</section>
+{% endif %}
+{% endmacro %}
+
 {% macro kpi(rotulo, valor, cls='') %}
 <div class="kpi"><span class="kpi-r">{{ rotulo }}</span><span class="kpi-v {{ cls }}">{{ valor }}</span></div>
 {% endmacro %}

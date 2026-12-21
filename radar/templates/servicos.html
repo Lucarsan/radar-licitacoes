@@ -25,6 +25,7 @@
       <option value="0" {{ 'selected' if raio == '0' }}>CE todo</option>
       {% for k in [50, 100, 150, 200, 300] %}<option value="{{ k }}" {{ 'selected' if raio == k|string }}>até {{ k }} km</option>{% endfor %}
     </select></label>
+  <input type="hidden" name="lcc" value="{{ lcc }}">
 </form>
 {% endblock %}
 
@@ -36,6 +37,7 @@
   {{ ab.kpi('Fecham em 7 dias', semana, 'urg' if semana else '') }}
   {{ ab.kpi('Valor estimado somado', brl(valor_total, 0)) }}
 </div>
+{{ ab.lcc_resumo(resumo_lcc, lcc, '/?q=' ~ (q|urlencode) ~ '&raio=' ~ raio ~ '&tipo=' ~ tipo ~ '&ordem=' ~ ordem ~ '&modo=' ~ modo) }}
 <p class="tiny muted">Só entram licitações com prazo de proposta aberto no PNCP: todas aqui dá para disputar. Contratação direta
   (inexigibilidade ou dispensa sem aviso) nunca aparece. "Aviso público" é a dispensa em que o órgão recebe propostas
   sem fase de lances: ganha o menor preço enviado.</p>
@@ -47,6 +49,7 @@
     <th>Propostas até</th>
     <th>Município · órgão</th>
     <th>Objeto</th>
+    <th>A LCC entra?</th>
     <th>Como entra</th>
     <th>Portal</th>
     <th class="r">Valor estimado</th>
@@ -61,6 +64,7 @@
         <div class="tiny muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
         <div class="tiny muted">{{ o.modalidade }}{% if o.srp %} · registro de preços{% endif %}</div></td>
       <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:180] }}{% if (o.objeto or '')|length > 180 %}…{% endif %}</td>
+      <td class="small" style="min-width:150px">{{ ab.lcc(o) }}</td>
       <td><span class="badge {{ 'b-ok' if o.acesso == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ o.disputa or 'não informado' }}">{{ o.acesso_nome }}</span>
         {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}</td>
       <td class="small">{{ o.plataforma or '—' }}</td>
