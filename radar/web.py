@@ -853,7 +853,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
         if achados:
             sugestoes[n] = achados
     lista = sorted(casados.values(), key=lambda m: m["numero"])
-    lida, exige = habilitacao.lidas(conn, [cid]).get(cid, (False, {}))
+    lida, exige = habilitacao.lidas(conn, [cid]).get(cid, (None, {}))
     hab = habilitacao.situacao(lida, exige, c.get("valor"), habilitacao.empresa(conn))
     cats_serv = [] if lista else servicos.classificar(c["objeto"], " | ".join(i[1] or "" for i in itens))
     if a["composicao"]:

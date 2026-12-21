@@ -105,7 +105,8 @@ CAPITAL = 50000.0   # capital integralizado da LCC: é o patrimônio líquido de
 
 GRUPOS = [("entrava", "LCC entrava"), ("so_balanco", "Faltou só o balanço"), ("so_crc", "Faltou só o CRC do Estado"),
           ("so_atestado", "Faltou só o atestado"), ("atestado_balanco", "Faltou atestado e balanço"),
-          ("outros", "Faltou mais coisa"), ("sem_leitura", "Habilitação não lida")]
+          ("outros", "Faltou mais coisa"), ("sem_leitura", "Abrir o edital e conferir"),
+          ("lendo", "Ainda lendo o edital")]
 GRUPO_NOME = dict(GRUPOS)
 
 
@@ -131,8 +132,9 @@ def situacao(lida, exige, valor, tem):
         avisos.append("prova de conceito")
     if "falencia" in exige:
         avisos.append("certidão de falência")
-    if not lida:
-        return dict(grupo="sem_leitura", nome=GRUPO_NOME["sem_leitura"], faltam=[], avisos=avisos)
+    if not lida:   # None = ainda não foi lida; False = leu os arquivos e não achou a lista de documentos
+        g = "lendo" if lida is None else "sem_leitura"
+        return dict(grupo=g, nome=GRUPO_NOME[g], faltam=[], avisos=avisos)
     faltam = [k for k in ("atestado", "balanco", "conselho", "crc_ce") if k in exige and not tem.get(k)]
     if "atestado_publico" in exige and not tem.get("atestado_publico"):
         faltam = ["atestado_publico"] + [k for k in faltam if k != "atestado"]
@@ -155,7 +157,7 @@ def marcar(conn, lista):
     """Põe o["lcc"] em cada licitação da lista (dicts com id, valor/estimado)."""
     tem, li = empresa(conn), lidas(conn, [o["id"] for o in lista])
     for o in lista:
-        lida, exige = li.get(o["id"], (False, {}))
+        lida, exige = li.get(o["id"], (None, {}))
         o["lcc"] = situacao(lida, exige, o.get("estimado") or o.get("valor"), tem)
     return lista
 

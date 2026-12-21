@@ -64,3 +64,8 @@ def test_patrimonio_acima_do_capital():
 
 def test_texto_sem_habilitacao_nao_vira_entrava():
     assert grupo("Termo de referência. Locação de sistema de contatos.")["grupo"] == "sem_leitura"
+
+
+def test_ainda_nao_lida_e_diferente_de_ilegivel():
+    assert H.situacao(None, {}, 1000, {})["grupo"] == "lendo"
+    assert H.situacao(False, {}, 1000, {})["grupo"] == "sem_leitura"
