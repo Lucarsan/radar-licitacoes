@@ -18,8 +18,8 @@
       <span class="marca-txt"><b>Licitações</b><span>Sistemas · CE</span></span>
     </a>
     <div class="menu">
-      <a href="/" class="{{ 'on' if p == '/' or p.startswith('/compra') }}">Oportunidades</a>
-      <a href="/encerradas" class="{{ 'on' if p.startswith('/encerradas') }}">Encerradas</a>
+      <a href="/" class="{{ 'on' if p == '/' or (p.startswith('/compra') and not menu_encerrada) }}">Oportunidades</a>
+      <a href="/encerradas" class="{{ 'on' if p.startswith('/encerradas') or (p.startswith('/compra') and menu_encerrada) }}">Encerradas</a>
       <a href="/acompanhamento" class="{{ 'on' if p.startswith('/acompanhamento') }}">Acompanhando</a>
       <a href="/raiox" class="{{ 'on' if p.startswith('/raiox') }}">Raio-X</a>
       <a href="/modulos" class="{{ 'on' if p.startswith('/modulos') }}">Módulos</a>

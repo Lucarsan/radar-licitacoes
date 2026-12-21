@@ -58,7 +58,8 @@ ACESSO_NOME = {"lances": "Disputa com lances", "fechada": "Proposta fechada", "a
                "sem_prova": "Sem prova de que era aberta"}
 DISPUTAVEIS = ("lances", "fechada", "aviso")
 
-# Depois de tanto tempo sem resultado no PNCP, desiste (órgão que não publica homologação)
+# Depois de tanto tempo sem resultado no PNCP, não desiste: passa a conferir só 1x por semana
+# (muito órgão manda a homologação ao PNCP meses depois, ex.: cotações do Estado)
 DESISTE_DIAS = 150
 
 
@@ -152,8 +153,7 @@ def _gravar(conn, cid, c, its, res, arqs, encerramento):
     sit = c.get("situacaoCompraNome")
     # pronto quando todo item tem resultado (ou foi cancelado/deserto), a compra caiu, ou já passou tempo demais
     itens_fechados = its and all(i.get("temResultado") or (i.get("situacaoCompraItemId") or 1) != 1 for i in its)
-    velha = encerramento and encerramento < db.agora() - timedelta(days=DESISTE_DIAS)
-    ok = bool(itens_fechados or (sit or "").lower().startswith(("revogada", "anulada")) or velha)
+    ok = bool(itens_fechados or (sit or "").lower().startswith(("revogada", "anulada")))
     conn.execute("""UPDATE compras SET situacao = coalesce(%s, situacao), valor_homologado = %s, resultado_em = now(),
                     resultado_ok = %s, itens_ok = true, arquivos_ok = arquivos_ok OR %s WHERE id = %s""",
                  (sit, c.get("valorTotalHomologado"), ok, bool(arqs), cid))
@@ -166,9 +166,11 @@ def atualizar(conn, limite=150, segundos=240):
         SELECT id, cnpj, ano, seq, encerramento FROM compras
         WHERE eh_sistema AND NOT resultado_ok AND duplicata_de IS NULL
           AND (encerramento < %(agora)s OR NOT arquivos_ok)
+          AND cnpj <> ''
           AND (resultado_em IS NULL OR resultado_em < now() - interval '20 hours')
+          AND (encerramento >= %(velha)s OR resultado_em IS NULL OR resultado_em < now() - interval '7 days')
         ORDER BY (encerramento < %(agora)s) DESC, encerramento DESC LIMIT %(lim)s""",
-        dict(agora=db.agora(), lim=limite)).fetchall()
+        dict(agora=db.agora(), velha=db.agora() - timedelta(days=DESISTE_DIAS), lim=limite)).fetchall()
     fim = time.time() + segundos
     feitas = 0
 
