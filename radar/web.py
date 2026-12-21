@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, encerradas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, portais, encerradas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -1601,6 +1601,78 @@ def documento_baixar(did: int, u=Depends(usuario), conn=Depends(conexao)):
         raise HTTPException(404)
     return Response(bytes(r[0]), media_type=r[2] or "application/octet-stream",
                     headers={"Content-Disposition": f'inline; filename="{r[1] or "documento"}"'})
+
+
+# ------------------------------------------------------------------ portais de compras (cadastros da empresa)
+@app.get("/portais", response_class=HTMLResponse)
+def portais_lista(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    hoje = db.agora().date()
+    docs = conn.execute("""SELECT id, nome, categoria, validade, arquivo IS NOT NULL, obs FROM documentos
+                           ORDER BY ordem, id""").fetchall()
+    cofre = {d[0]: dict(id=d[0], nome=d[1], cat=d[2], validade=d[3], arq=d[4], obs=d[5],
+                        falta=portais.falta_tirar(d[5], d[4], d[3])) for d in docs}
+    pedidos = {}
+    for pid, did, env, venv in conn.execute(
+            "SELECT portal_id, documento_id, enviado_em, validade_enviada FROM portal_docs").fetchall():
+        d = dict(cofre[did], enviado_em=env, validade_enviada=venv)
+        d["estado"] = portais.estado_doc(d, hoje)
+        pedidos.setdefault(pid, []).append(d)
+    lista = []
+    for r in conn.execute("""SELECT id, nome, url, login, situacao, proximo, obs, atualizado FROM portais
+                             ORDER BY ordem, id""").fetchall():
+        p = dict(zip(["id", "nome", "url", "login", "situacao", "proximo", "obs", "atual"], r))
+        ds = sorted(pedidos.get(p["id"], []), key=lambda d: list(cofre).index(d["id"]))
+        p.update(docs=ds, resumo=portais.resumo(ds, hoje),
+                 outros=[d for d in cofre.values() if d["id"] not in {x["id"] for x in ds}])
+        lista.append(p)
+    # documentos que algum portal pede e que ainda não foram tirados
+    tirar = [d for d in cofre.values() if d["falta"] and any(d["id"] in {x["id"] for x in p["docs"]} for p in lista)]
+    return render(req, "portais.html", portais=lista, tirar=tirar, situacoes=portais.SITUACOES,
+                  situacao_nome=portais.SITUACAO_NOME, hoje=hoje)
+
+
+@app.post("/portais/{pid}")
+async def portal_salvar(req: Request, pid: int, u=Depends(usuario), conn=Depends(conexao)):
+    form = await req.form()
+    campo = lambda k: (form.get(k) or "").strip() or None
+    situacao = form.get("situacao") if form.get("situacao") in portais.SITUACAO_NOME else "nao_iniciado"
+    conn.execute("""UPDATE portais SET url=%s, login=%s, situacao=%s, proximo=%s, obs=%s, atualizado=now()
+                    WHERE id=%s""", (campo("url"), campo("login"), situacao, campo("proximo"), campo("obs"), pid))
+    hoje = db.agora().date()
+    for did, env, venv, cofre in conn.execute(
+            """SELECT pd.documento_id, pd.enviado_em, pd.validade_enviada, d.validade
+               FROM portal_docs pd JOIN documentos d ON d.id = pd.documento_id WHERE pd.portal_id=%s""", (pid,)).fetchall():
+        data = (form.get(f"data_{did}") or "").strip() or None
+        if form.get(f"env_{did}") is None:
+            novo, nova_val = None, None
+        else:
+            novo = data or (env.isoformat() if env else hoje.isoformat())
+            # marcou agora, ou mudou a data do envio = anexou no portal o documento que está no cofre hoje
+            nova_val = cofre if (not env or novo != env.isoformat()) else venv
+        conn.execute("UPDATE portal_docs SET enviado_em=%s, validade_enviada=%s WHERE portal_id=%s AND documento_id=%s",
+                     (novo, nova_val, pid, did))
+    if form.get("pedir"):
+        conn.execute("INSERT INTO portal_docs(portal_id, documento_id) VALUES (%s,%s) ON CONFLICT DO NOTHING",
+                     (pid, int(form.get("pedir"))))
+    if form.get("tirar"):
+        conn.execute("DELETE FROM portal_docs WHERE portal_id=%s AND documento_id=%s", (pid, int(form.get("tirar"))))
+    conn.commit()
+    return RedirectResponse(f"/portais#p{pid}", status_code=303)
+
+
+@app.post("/portais/novo/criar")
+def portal_novo(req: Request, nome: str = Form(...), u=Depends(usuario), conn=Depends(conexao)):
+    pid = conn.execute("INSERT INTO portais(nome) VALUES (%s) ON CONFLICT (nome) DO UPDATE SET nome=EXCLUDED.nome RETURNING id",
+                       (nome.strip(),)).fetchone()[0]
+    conn.commit()
+    return RedirectResponse(f"/portais#p{pid}", status_code=303)
+
+
+@app.post("/portais/{pid}/apagar")
+def portal_apagar(req: Request, pid: int, u=Depends(usuario), conn=Depends(conexao)):
+    conn.execute("DELETE FROM portais WHERE id=%s", (pid,))
+    conn.commit()
+    return RedirectResponse("/portais", status_code=303)
 
 
 
