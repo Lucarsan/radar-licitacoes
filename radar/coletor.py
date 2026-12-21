@@ -363,6 +363,11 @@ def rodar():
         except Exception as ex:
             conn.rollback()
             print("portal CE falhou:", ex)
+        try:
+            print("portal CE (vencedor das cotações do Estado): %s com vencedor, %s falharam" % portal_ce.resultados(conn))
+        except Exception as ex:
+            conn.rollback()
+            print("portal CE (vencedor) falhou:", ex)
         n_julg = julgamento.classificar_pendentes(conn)
         try:  # valor total escrito no edital/TR (serviço contínuo: o PNCP às vezes tem só o valor mensal)
             conn = julgamento._viva(conn)

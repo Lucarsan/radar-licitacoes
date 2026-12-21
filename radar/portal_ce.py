@@ -289,3 +289,95 @@ def sincronizar(conn, limite=40, tempo_max=300):
                       AND NOT EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id=c.id)""")
     conn.commit()
     return ok, falhas
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Resultado das cotações. O Estado não manda o vencedor das cotações eletrônicas ao PNCP (lá o item fica
+# "Em andamento" para sempre), mas a página pública da cotação no Licitaweb mostra o status (Finalizada, Deserta,
+# Fracassada...), o vencedor de cada item e o melhor lance.
+
+def _texto(h):
+    t = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", h, flags=re.S)
+    t = _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " | ", t)))
+    return re.sub(r"(\|\s*)+", "| ", t)
+
+
+def _num(s):
+    try:
+        return float(s.replace(".", "").replace(",", "."))
+    except (AttributeError, ValueError):
+        return None
+
+
+def ler_resultado(h):
+    """Página da cotação -> (status, [(item, fornecedor, quantidade, valor_unit, valor_total)])."""
+    t = _texto(h)
+    m = re.search(r"Status da Cota[çc][ãa]o \| ([^|]+?) \|", t)
+    status = m.group(1).strip() if m else None
+    sec = t.split("| Itens | Item |", 1)
+    if len(sec) < 2:
+        return status, []
+    cab, corpo = sec[1].split("| 1 |", 1) if "| 1 |" in sec[1] else (sec[1], "")
+    com_estimado = "estimado" in cab.lower()
+    corpo = "| 1 |" + corpo
+    corpo = corpo.split("| Visualizar Propostas |")[0]
+    partes = re.split(r"\| (\d+) \| (?=[^|]+\| [^|]+\| Und\. Forn\.)", corpo)
+    venc = []
+    for i in range(1, len(partes) - 1, 2):
+        item, bloco = int(partes[i]), partes[i + 1].rstrip(" |") + " | "
+        mv = re.search(r"Vencedor: ([^|]+?) \| ((?:[\d.,]+ \| )+)", bloco)
+        if not mv:
+            continue
+        nums = [_num(x) for x in mv.group(2).split(" | ") if x.strip()]
+        # colunas: qtd, [unit. estimado, total estimado,] melhor lance, total melhor lance
+        if com_estimado and len(nums) >= 5:
+            qtd, unit, total = nums[0], nums[3], nums[4]
+        elif len(nums) >= 3:
+            qtd, unit, total = nums[0], nums[1], nums[2]
+        else:
+            continue
+        venc.append((item, mv.group(1).strip(), qtd, unit, total))
+    return status, venc
+
+
+FINAL_SEM_VENCEDOR = ("deserta", "fracassada", "cancelada", "revogada", "anulada")
+
+
+def resultados(conn, limite=25, tempo_max=180):
+    """Rodada do coletor: vencedor das cotações de sistemas do Estado já encerradas e sem resultado."""
+    pend = conn.execute("""
+        SELECT id, numero FROM compras
+        WHERE plataforma = %s AND modalidade_id = 8 AND eh_sistema AND NOT resultado_ok AND duplicata_de IS NULL
+          AND encerramento < now() AND numero IS NOT NULL
+          AND (portal_res_em IS NULL OR portal_res_em < now() - interval '20 hours')
+        ORDER BY encerramento DESC LIMIT %s""", (PLATAFORMA, limite)).fetchall()
+    achou = falhas = 0
+    t0 = time.time()
+    for cid, numero in pend:
+        if time.time() - t0 > tempo_max:
+            break
+        try:
+            c = Cotacao(coep(numero))
+            c.abrir()
+            status, venc = ler_resultado(c.html)
+        except Exception as ex:
+            conn.rollback()
+            falhas += 1
+            print(f"resultado no portal CE {numero}: {ex}")
+            conn.execute("UPDATE compras SET portal_res_em=now() WHERE id=%s", (cid,))
+            conn.commit()
+            continue
+        st = (status or "").lower()
+        fim = bool(venc) or st.startswith(FINAL_SEM_VENCEDOR)
+        if venc:
+            conn.execute("DELETE FROM compra_resultados WHERE compra_id=%s", (cid,))
+            with conn.cursor() as cur:
+                cur.executemany("""INSERT INTO compra_resultados (compra_id, item, seq, fornecedor, quantidade, valor_unit,
+                                   valor_total, ordem, situacao) VALUES (%s,%s,1,%s,%s,%s,%s,1,'Vencedor (Licitaweb)')
+                                   ON CONFLICT DO NOTHING""", [(cid, *v) for v in venc])
+            achou += 1
+        conn.execute("""UPDATE compras SET portal_res_em = now(), resultado_ok = resultado_ok OR %s,
+                        situacao = CASE WHEN %s THEN %s ELSE situacao END WHERE id = %s""",
+                     (fim, fim, f"{status} (portal do Estado)" if status else None, cid))
+        conn.commit()
+    return achou, falhas
