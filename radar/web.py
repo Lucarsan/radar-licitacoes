@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, portais, encerradas, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -144,6 +144,7 @@ def _preparar():
         c = db.conectar()
         db.preparar(c)
         encerradas.preparar(c)
+        habilitacao.preparar(c)
         if not PRODUTOS_LIGADO:
             _checklist_sistemas(c)
         try:
@@ -306,6 +307,30 @@ def acesso(disputa):
     return "aviso", "Aviso público: manda proposta"
 
 
+def _marcar_lcc(conn, lista):
+    """Em cada licitação: a LCC entrava com os documentos de hoje? E o sistema pedido já está pronto?"""
+    habilitacao.marcar(conn, lista)
+    est = modulos.estados(conn)
+    ids = [o["id"] for o in lista]
+    itens = dict(conn.execute("""SELECT compra_id, left(string_agg(descricao, ' | ' ORDER BY numero), 4000) FROM compra_itens
+                                 WHERE compra_id = ANY(%s) GROUP BY 1""", (ids,)).fetchall())
+    manual = dict(conn.execute("SELECT compra_id, modulos FROM sis_compra_modulos WHERE compra_id = ANY(%s)", (ids,)).fetchall())
+    for o in lista:
+        pedidos = manual.get(o["id"]) or modulos.modulos_pedidos(o["objeto"], itens.get(o["id"]))
+        sit, faltam = modulos.situacao(pedidos, est)
+        o["lcc"].update(sistema=sit, modulos_faltam=faltam)
+
+
+def _resumo_lcc(lista):
+    """[(grupo, nome, quantas, quantas com o sistema já pronto)] na ordem do mais perto ao mais longe."""
+    out = []
+    for g, nome in habilitacao.GRUPOS:
+        do_grupo = [o for o in lista if o["lcc"]["grupo"] == g]
+        if do_grupo:
+            out.append((g, nome, len(do_grupo), sum(1 for o in do_grupo if o["lcc"]["sistema"] == "pode")))
+    return out
+
+
 def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
     """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias."""
     mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) \
@@ -367,7 +392,7 @@ ACESSOS = [("", "Todas"), ("lances", "Só com lances"), ("aviso", "Só aviso pú
 
 @app.get("/", response_class=HTMLResponse)
 def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ordem: str = "prazo", modo: str = "",
-                  u=Depends(usuario), conn=Depends(conexao)):
+                  lcc: str = "", u=Depends(usuario), conn=Depends(conexao)):
     """Oportunidades: licitações abertas de sistemas (software, plataformas, licenças) no CE."""
     cfg = db.cfg(conn)
     agora = db.agora()
@@ -377,12 +402,16 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
         contagem[o["acesso"]] = contagem.get(o["acesso"], 0) + 1
     if modo:
         lista = [o for o in lista if o["acesso"] == modo]
+    _marcar_lcc(conn, lista)
+    resumo_lcc = _resumo_lcc(lista)
+    if lcc:
+        lista = [o for o in lista if o["lcc"]["grupo"] == lcc]
     chave = {"valor": lambda o: -(float(o["valor"] or 0)),
              "perto": lambda o: o["km"] if o["km"] is not None else 9999}.get(ordem) or (lambda o: o["encerramento"])
     lista.sort(key=chave)
     ultima, abertas = _ultima_busca(conn, agora)
     return render(req, "servicos.html", lista=lista[:300], total=len(lista), q=q, raio=raio, tipo=tipo, ordem=ordem,
-                  ordens=ORDENS_SERV, modo=modo, acessos=ACESSOS, contagem=contagem, cfg=cfg, agora=agora,
+                  ordens=ORDENS_SERV, modo=modo, acessos=ACESSOS, contagem=contagem, lcc=lcc, resumo_lcc=resumo_lcc, cfg=cfg, agora=agora,
                   ultima=ultima, abertas=abertas, fase_nome=FASE_NOME, tarefa=TAREFA, sync=req.query_params.get("sync"),
                   semana=sum(1 for o in lista if (o["encerramento"] - agora).total_seconds() < 7 * 86400),
                   valor_total=sum(float(o["valor"] or 0) for o in lista))
@@ -409,7 +438,7 @@ PERIODOS = [("90", "Últimos 90 dias"), ("180", "Últimos 6 meses"), ("365", "Ú
 
 @app.get("/encerradas", response_class=HTMLResponse)
 def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "365", res: str = "",
-                     modo: str = "disputaveis", sis: str = "entregavel",
+                     modo: str = "disputaveis", sis: str = "entregavel", lcc: str = "",
                      u=Depends(usuario), conn=Depends(conexao)):
     """Licitações de sistemas que já fecharam: quem ganhou, por quanto e o desconto sobre o estimado."""
     agora = db.agora()
@@ -435,7 +464,7 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
         ORDER BY quando DESC""", dict(agora=agora, desde=desde, mods=mods, q=q, ql=f"%{q}%")).fetchall()
     cols = ["id", "municipio", "orgao", "modalidade", "disputa", "quando", "objeto", "estimado", "situacao", "resultado_ok",
             "plataforma", "vencedores", "total_venc", "itens_venc", "n_itens", "est_venc", "n_forn", "acesso"]
-    lista, ranking, descontos = [], {}, []
+    lista = []
     cont_modo = {}  # quantas em cada modo de acesso (dentro do filtro de tipo de sistema), para o seletor
     for r in rows:
         o = dict(zip(cols, r))
@@ -457,13 +486,17 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
         o["desconto"] = (1 - float(o["total_venc"]) / float(o["est_venc"])) if o["total_venc"] and o["est_venc"] else None
         if res == "com" and not o["vencedores"] or res == "sem" and o["vencedores"]:
             continue
-        if o["desconto"] is not None and -0.5 < o["desconto"] < 0.95:
-            descontos.append(o["desconto"])
+        lista.append(o)
+    _marcar_lcc(conn, lista)
+    resumo_lcc = _resumo_lcc(lista)
+    if lcc:
+        lista = [o for o in lista if o["lcc"]["grupo"] == lcc]
+    descontos = [o["desconto"] for o in lista if o["desconto"] is not None and -0.5 < o["desconto"] < 0.95]
+    ranking = {}
+    for o in lista:
         for v in (o["vencedores"] or "").split(" | "):
             if v:
-                k = ranking.setdefault(v, [0, 0.0])
-                k[0] += 1
-        lista.append(o)
+                ranking.setdefault(v, [0, 0.0])[0] += 1
     for r in conn.execute(f"""SELECT r.fornecedor, sum(r.valor_total) FROM compras c JOIN compra_resultados r ON r.compra_id = c.id
                               WHERE c.id = ANY(%s) AND coalesce(r.ordem, 1) = 1 AND coalesce(r.situacao, '') NOT ILIKE 'cancel%%'
                               GROUP BY 1""", ([o["id"] for o in lista],)).fetchall():
@@ -472,7 +505,7 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
     import statistics
     top = sorted(ranking.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:12]
     return render(req, "encerradas.html", lista=lista[:400], total=len(lista), q=q, tipo=tipo, periodo=periodo, res=res,
-                  modo=modo, sis=sis, cont_modo=cont_modo, modos=MODOS_ENC,
+                  modo=modo, sis=sis, lcc=lcc, resumo_lcc=resumo_lcc, cont_modo=cont_modo, modos=MODOS_ENC,
                   periodos=PERIODOS, top=top, agora=agora,
                   com_venc=sum(1 for o in lista if o["vencedores"]), n_empresas=len(ranking),
                   desc_med=statistics.median(descontos) if descontos else None, n_desc=len(descontos))
@@ -820,6 +853,8 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
         if achados:
             sugestoes[n] = achados
     lista = sorted(casados.values(), key=lambda m: m["numero"])
+    lida, exige = habilitacao.lidas(conn, [cid]).get(cid, (False, {}))
+    hab = habilitacao.situacao(lida, exige, c.get("valor"), habilitacao.empresa(conn))
     cats_serv = [] if lista else servicos.classificar(c["objeto"], " | ".join(i[1] or "" for i in itens))
     if a["composicao"]:
         soltos = {i["numero"] for i in a["soltos"]}
@@ -838,7 +873,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, buscando_arqs=cid in ARQ_BUSCANDO,
+                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
                   lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
 
 

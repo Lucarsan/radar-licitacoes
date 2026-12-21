@@ -74,6 +74,14 @@ def tirar_revenda(conn):
     return len(ids)
 
 
+def tirar_fora(conn):
+    """Compras conferidas uma a uma que não são sistema nosso (equipamento, licença de terceiro, outro serviço)."""
+    with open(db.RAIZ / "dados" / "fora_sistemas.csv", encoding="utf-8") as f:
+        ids = [r["id_pncp"] for r in csv.DictReader(f, delimiter=";")]
+    conn.execute("UPDATE compras SET eh_sistema = false WHERE id = ANY(%s) AND eh_sistema IS NOT FALSE", (ids,))
+    conn.commit()
+
+
 def preparar(conn):
     _migrar(conn)
     if not conn.execute("SELECT 1 FROM acesso_conhecido LIMIT 1").fetchone():
@@ -85,6 +93,7 @@ def preparar(conn):
                 cur.executemany("INSERT INTO acesso_conhecido VALUES (%s,%s) ON CONFLICT DO NOTHING", linhas)
     conn.commit()
     tirar_revenda(conn)
+    tirar_fora(conn)
 
 
 def _migrar(conn):
