@@ -154,6 +154,8 @@ def _preparar():
         c.close()
         if PRODUTOS_LIGADO:  # margens dos produtos: pesava no arranque do servidor e não serve para sistemas
             _em_segundo_plano("Recalcular margens", _recalcular)
+    if os.environ.get("GITHUB_TOKEN") and os.environ.get("DATABASE_URL"):
+        threading.Thread(target=_relogio_coleta, daemon=True).start()
     # diagnóstico no log: este servidor alcança o portal de compras do Estado?
     threading.Thread(target=lambda: print("portal CE alcançável a partir do painel:", portal_ce.alcancavel(), flush=True),
                      daemon=True).start()
@@ -1702,6 +1704,32 @@ def _disparar_github(o_que, dias=None):
     TAREFA.update(nome=nome, inicio=agora, fim=agora, erro=None,
                   saida="Enviado ao robô do GitHub; o resultado aparece em Últimas buscas em uns 10 minutos.")
     return True
+
+
+INTERVALO_COLETA_MIN = 30
+
+
+def _relogio_coleta():
+    """Relógio da coleta: o agendamento do GitHub atrasa horas (em 21/12/2026 rodava a cada 3 a 4 h), então este
+    servidor, que fica sempre ligado, manda o GitHub rodar o coletor a cada 30 min, das 6h às 22h de Fortaleza.
+    Não dispara se uma coleta começou há menos de 30 min (pelo agendamento do GitHub ou pelo botão)."""
+    import time as _t
+    _t.sleep(120)
+    while True:
+        try:
+            agora = db.agora()  # horário de Fortaleza
+            if 6 <= agora.hour <= 22:
+                with db.pool().connection() as c:
+                    ult = c.execute("SELECT max(inicio) FROM coletas").fetchone()[0]
+                idade = (datetime.now(ult.tzinfo) - ult).total_seconds() / 60 if ult else 9999
+                if idade >= INTERVALO_COLETA_MIN:
+                    print(f"relógio: última coleta há {idade:.0f} min; disparando o coletor no GitHub", flush=True)
+                    if not _disparar_github("licitacoes"):
+                        print("relógio: o GitHub não aceitou o disparo (GITHUB_TOKEN?)", flush=True)
+                    _t.sleep(15 * 60)  # dá tempo da coleta começar e gravar o início
+        except Exception as ex:  # noqa: BLE001
+            print("relógio da coleta falhou:", ex, flush=True)
+        _t.sleep(60)
 
 
 def _disparar(o_que="licitacoes", dias=None):
