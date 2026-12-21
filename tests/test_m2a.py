@@ -51,3 +51,10 @@ def test_pedidos_vazio():
     from radar import m2a_conta
     assert m2a_conta.ler_pedidos("") == []
     assert m2a_conta.ler_pedidos('<div>Nenhum registro encontrado</div>') == []
+
+
+def test_pedidos_cabecalho_nao_conta():
+    from radar import m2a_conta
+    h = ("<table><thead><tr><th>Entidade solicitante</th><th>Descrição</th><th>Data do pedido</th>"
+         "<th>Data da solicitação</th><th>Situação</th><th>Ações</th></tr></thead><tbody></tbody></table>")
+    assert m2a_conta.ler_pedidos(h) == []
