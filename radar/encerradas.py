@@ -25,6 +25,8 @@ MIGRACOES = [
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS valor_homologado numeric",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS resultado_em timestamptz",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS resultado_ok boolean NOT NULL DEFAULT false",
+    # última busca do contrato assinado no PNCP (quando o órgão não manda o resultado por item)
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS contrato_em timestamptz",
     """CREATE TABLE IF NOT EXISTS compra_resultados (
          compra_id text REFERENCES compras(id) ON DELETE CASCADE, item int, seq int, fornecedor text, cnpj_forn text,
          porte text, quantidade numeric, valor_unit numeric, valor_total numeric, ordem int, situacao text, data date,
@@ -253,6 +255,62 @@ def importar(conn, arquivo):
     print(f"importar: {n} gravadas", flush=True)
 
 
+def _contratos_orgao(cnpj, desde, ate, cache):
+    """Contratos publicados no PNCP pelo órgão entre duas datas (cache por rodada)."""
+    k = (cnpj, desde, ate)
+    if k not in cache:
+        out = []
+        for p in range(1, 6):
+            d = pncp.get(f"{pncp.BASE}/consulta/v1/contratos?dataInicial={desde:%Y%m%d}&dataFinal={ate:%Y%m%d}"
+                         f"&cnpjOrgao={cnpj}&pagina={p}&tamanhoPagina=500", tentativas=2) or {}
+            out += d.get("data") or []
+            if p >= (d.get("totalPaginas") or 0):
+                break
+        cache[k] = out
+    return cache[k]
+
+
+def contratos(conn, limite=60, segundos=300):
+    """Vencedor pelo contrato: muito órgão (ASSESI, BNC, ASP, BLL...) nunca manda o resultado por item ao PNCP, mas
+    publica lá o contrato assinado, que aponta para a compra (numeroControlePncpCompra). Grava como item 0
+    ("contrato inteiro"). Confere 1x por semana as encerradas há mais de 10 dias sem resultado."""
+    pend = conn.execute("""
+        SELECT id, cnpj, encerramento FROM compras c
+        WHERE eh_sistema AND duplicata_de IS NULL AND cnpj <> '' AND encerramento < now() - interval '10 days'
+          AND coalesce(situacao, '') !~* '^(revogada|anulada)'
+          AND NOT EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id)
+          AND (contrato_em IS NULL OR contrato_em < now() - interval '7 days')
+        ORDER BY encerramento DESC LIMIT %s""", (limite,)).fetchall()
+    fim = time.time() + segundos
+    cache, achou, lidas = {}, 0, 0
+    hoje = db.agora().date()
+    for cid, cnpj, enc in pend:
+        if time.time() > fim:
+            break
+        desde = enc.date()
+        try:
+            cs = [x for x in _contratos_orgao(cnpj, desde, min(hoje, desde + timedelta(days=180)), cache)
+                  if x.get("numeroControlePncpCompra") == cid]
+        except Exception as ex:  # noqa: BLE001 (PNCP lento: tenta na próxima semana)
+            print("contratos do PNCP falharam:", cid, ex, flush=True)
+            cs = None
+        lidas += 1
+        if cs:
+            with conn.cursor() as cur:
+                cur.executemany("""INSERT INTO compra_resultados (compra_id, item, seq, fornecedor, cnpj_forn, valor_total,
+                                   ordem, situacao, data) VALUES (%s, 0, %s, %s, %s, %s, 1, 'Contrato (PNCP)', %s)
+                                   ON CONFLICT DO NOTHING""",
+                                [(cid, k + 1, x.get("nomeRazaoSocialFornecedor"), x.get("niFornecedor"),
+                                  x.get("valorGlobal") or x.get("valorInicial"), (x.get("dataAssinatura") or "")[:10] or None)
+                                 for k, x in enumerate(cs)])
+            conn.execute("UPDATE compras SET resultado_ok = true WHERE id = %s", (cid,))
+            achou += 1
+        conn.execute("UPDATE compras SET contrato_em = now() WHERE id = %s", (cid,))
+        conn.commit()
+    print(f"contratos no PNCP: {achou} vencedores achados em {lidas} licitações conferidas", flush=True)
+    return achou, lidas
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--importar")
@@ -265,3 +323,8 @@ if __name__ == "__main__":
         importar(cx, a.importar)
     else:
         atualizar(cx, a.limite)
+        try:
+            contratos(cx)
+        except Exception as ex:  # noqa: BLE001
+            cx.rollback()
+            print("contratos falhou:", ex)
