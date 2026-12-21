@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% set menu_encerrada = c.encerramento and c.encerramento < agora %}
 {% from "_itens.html" import tabela %}
 {% import "_grupos.html" as gr %}
 {% block title %}{{ c.municipio }} · {{ c.orgao }}{% endblock %}
@@ -107,7 +108,7 @@
     Quem mais participou, os lances e os motivos de desclassificação estão na ata da sessão{% if arqs %}: veja os arquivos acima{% endif %}.</p>
 </section>
 {% elif c.encerramento and c.encerramento < agora %}
-<div class="panel small muted">Esta licitação já fechou. O resultado ainda não foi publicado no PNCP (o robô confere todo dia).</div>
+<div class="panel small muted">Esta licitação já fechou. O órgão ainda não publicou o resultado no PNCP. O robô continua conferindo (todo dia nos primeiros 5 meses, depois toda semana); nas cotações do Estado o resultado às vezes só aparece no Portal de Compras do Ceará.</div>
 {% endif %}
 
 {% if notas %}
