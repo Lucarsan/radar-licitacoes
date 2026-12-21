@@ -293,3 +293,55 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .saude-coleta .ponto{width:8px;height:8px;border-radius:50%;background:#22c55e;flex:none}
 .saude-coleta.aviso .ponto{background:#f59e0b}
 .saude-coleta.atraso .ponto,.saude-coleta.erro .ponto{background:#ef4444}
+
+/* ---------- plano de ação ---------- */
+.pl-topo{gap:18px}
+.pl-nums{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:flex-end}
+.pl-nums > div{display:flex;flex-direction:column}
+.pl-num{font-family:var(--display);font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}
+.pl-num small{font-size:14px;color:var(--muted);font-weight:500}
+.pl-nums .pl-falta{display:block;flex:1 1 260px;color:var(--muted)}
+.pl-falta b{color:var(--fg)}
+.pl-niveis{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pl-niveis a{display:flex;flex-direction:column;gap:2px;color:var(--muted);font-size:13px}
+.pl-niveis a:hover{text-decoration:none;color:var(--fg)}
+.pl-niveis b{font-family:var(--display);font-size:17px;color:var(--fg)}
+.pl-barra{height:8px;border-radius:99px;background:#e2e8f0;overflow:hidden;margin-bottom:6px}
+.pl-barra i{display:block;height:100%;background:var(--accent)}
+.pl-niveis .ok .pl-barra i{background:var(--ok)}
+.pl-niveis .prox b{color:var(--accent)}
+.pl-passo{border-color:#93c5fd;background:#eff6ff}
+.pl-passo-t{font-size:18px;font-weight:600;margin:0;line-height:1.35}
+.pl-passo form{margin:0}
+.pl-trava{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 28px}
+.pl-trava a{font-weight:600}
+.pl-fases{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.pl-fase{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);scroll-margin-top:12px}
+.pl-fase.agora{border-color:#93c5fd}
+.pl-fase > summary{display:flex;align-items:center;gap:12px;padding:14px 18px;min-height:60px;cursor:pointer;list-style:none;color:var(--fg)}
+.pl-fase > summary::-webkit-details-marker,.pl-fase > summary::before{display:none}
+.pl-fase > summary::after{content:"";width:8px;height:8px;margin-left:auto;flex:none;border-right:2px solid var(--faint);border-bottom:2px solid var(--faint);transform:rotate(45deg)}
+.pl-fase[open] > summary::after{transform:rotate(-135deg)}
+.pl-n{width:32px;height:32px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--soft);color:var(--muted)}
+.pl-fase.agora .pl-n{background:var(--accent);color:#fff}
+.pl-fase.ok .pl-n{background:var(--ok-bg);color:var(--ok)}
+.pl-t{display:flex;flex-direction:column;min-width:0}
+.pl-t b{font-size:16px}
+.pl-t small,.pl-tx small{color:var(--muted);font-size:12.5px;font-weight:400}
+.pl-sobre{margin:0;padding:0 18px 12px 62px;color:var(--muted);max-width:80ch}
+.pl-itens{list-style:none;margin:0;padding:0 18px 8px}
+.pl-itens li{display:flex;align-items:flex-start;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+.pl-itens form{margin:0;display:flex}
+.pl-itens input[type=checkbox]{width:20px;height:20px;margin:1px 5px;flex:none;accent-color:var(--ok)}
+.pl-tx{flex:1;min-width:0}
+.pl-tx small{display:block}
+.pl-itens li.ok .pl-tx{color:var(--muted)}
+.pl-tag{font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;white-space:nowrap;background:var(--accent-soft);color:var(--acc-fg)}
+.pl-tag.claude{background:var(--info-bg);color:var(--info)}
+.pl-tag.juntos{background:var(--soft);color:#334155}
+@media (max-width:820px){
+  .pl-niveis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pl-sobre{padding-left:18px}
+}
+.pl-check{width:20px;height:20px;margin:1px 5px;flex:none;border-radius:4px;border:1px dashed #94a3b8;display:grid;place-items:center;font-size:13px;font-weight:700;line-height:1;color:#fff}
+.pl-itens li.ok .pl-check{background:var(--ok);border:1px solid var(--ok)}

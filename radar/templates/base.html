@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css?v=2">
+<link rel="stylesheet" href="/static/style.css?v=3">
 </head>
 <body>
 {% set p = request.url.path %}
@@ -19,6 +19,7 @@
     </a>
     <div class="menu">
       <a href="/" class="{{ 'on' if p == '/' or (p.startswith('/compra') and not menu_encerrada) }}">Oportunidades</a>
+      <a href="/plano" class="{{ 'on' if p.startswith('/plano') }}">Plano de ação</a>
       <a href="/encerradas" class="{{ 'on' if p.startswith('/encerradas') or (p.startswith('/compra') and menu_encerrada) }}">Encerradas</a>
       <a href="/acompanhamento" class="{{ 'on' if p.startswith('/acompanhamento') }}">Acompanhando</a>
       <a href="/raiox" class="{{ 'on' if p.startswith('/raiox') }}">Raio-X</a>
