@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8"/>
+		<title>PCA</title>
+		<base href="/"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1"/>
+		<link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+		<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
+		<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
+		<link rel="manifest" href="assets/img/favicon/site.webmanifest">
+
+		<meta name="DC.title" content="SilGov - Sistema Integrado de Licitações">
+		<meta name="DC.description" content="A rede integrada com o PNCP para gestão administrativa dos processos licitatório, pesquisas de preços e muito mais.">
+
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:site" content="@silgov">
+		<meta name="twitter:creator" content="@yourTwAccount">
+		<meta name="twitter:title" content="SilGov - Sistema Integrado de Licitações">
+		<meta name="twitter:description" content="A rede integrada com o PNCP para gestão administrativa dos processos licitatório, pesquisas de preços e muito mais.">
+		<meta name="twitter:image" content="https://app.silgov.com.br/assets/img/logo.png">
+
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="SilGov - Sistema Integrado de Licitações">
+
+		<meta name="author" content="SilGov">
+		<meta property="og:url" content="https://silgov.com">
+		<meta property="og:title" content="SilGov - Sistema Integrado de Licitações">
+		<meta property="og:image" content="https://app.silgov.com.br/assets/img/logo.png">
+		<meta property="og:description" content="A rede integrada com o PNCP para gestão administrativa dos processos licitatório, pesquisas de preços e muito mais.">
+
+		<!--
+			Preloader central do carregamento inicial (27/09/2026, ver AppPreloaderService). Estilo próprio e
+			inline: no build de stg/prd o CSS do Angular chega depois do primeiro paint. As cores são as do
+			fundo do app em cada tema (body-bg do tema compilado) e o verde é o primário da marca.
+		-->
+		<style>
+			.app-preloader {
+				position: fixed;
+				inset: 0;
+				z-index: 2000;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				gap: 1.25rem;
+				padding: 1rem;
+				background: #212832;
+				color: #d4dae3;
+				font-family: "Metropolis", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+				text-align: center;
+				transition: opacity 0.3s ease, visibility 0.3s ease;
+			}
+
+			body[data-bs-theme="light"] .app-preloader {
+				background: #f2f6fc;
+				color: #69707a;
+			}
+
+			.app-preloader--done {
+				opacity: 0;
+				visibility: hidden;
+				pointer-events: none;
+			}
+
+			.app-preloader__mark {
+				position: relative;
+				display: grid;
+				place-items: center;
+				width: 88px;
+				height: 88px;
+			}
+
+			.app-preloader__mark img {
+				width: 42px;
+				height: auto;
+			}
+
+			.app-preloader__ring {
+				position: absolute;
+				inset: 0;
+				border-radius: 50%;
+				border: 3px solid rgba(2, 181, 107, 0.18);
+				border-top-color: #02b56b;
+				animation: app-preloader-spin 0.9s linear infinite;
+			}
+
+			.app-preloader__wordmark {
+				width: auto;
+				height: 24px;
+			}
+
+			.app-preloader__wordmark--light,
+			body[data-bs-theme="light"] .app-preloader__wordmark--dark {
+				display: none;
+			}
+
+			body[data-bs-theme="light"] .app-preloader__wordmark--light {
+				display: block;
+			}
+
+			.app-preloader__message {
+				margin: 0;
+				max-width: 320px;
+				font-size: 0.875rem;
+			}
+
+			.app-preloader__retry {
+				display: none;
+				padding: 0.5rem 1.25rem;
+				border: 0;
+				border-radius: 0.5rem;
+				background: #02b56b;
+				color: #fff;
+				font: inherit;
+				font-weight: 600;
+				cursor: pointer;
+			}
+
+			.app-preloader--error .app-preloader__ring {
+				animation: none;
+				border-color: rgba(232, 21, 0, 0.35);
+			}
+
+			.app-preloader--error .app-preloader__retry {
+				display: inline-block;
+			}
+
+			@keyframes app-preloader-spin {
+				to {
+					transform: rotate(360deg);
+				}
+			}
+
+			@media (prefers-reduced-motion: reduce) {
+				.app-preloader {
+					transition: none;
+				}
+
+				.app-preloader__ring {
+					animation-duration: 2.4s;
+				}
+			}
+		</style>
+	<link rel="stylesheet" href="styles-P4FUG2R2.css"></head>
+	<body data-bs-theme="dark">
+		<!-- Tema salvo e botão "Recarregar" do preloader, num arquivo próprio por causa do CSP (sem script inline). -->
+		<script src="assets/js/app-preloader.js"></script>
+		<div id="app-preloader" class="app-preloader" role="status" aria-live="polite" aria-busy="true">
+			<div class="app-preloader__mark">
+				<span class="app-preloader__ring" aria-hidden="true"></span>
+				<img src="assets/img/logo-brand.png" alt=""/>
+			</div>
+			<img class="app-preloader__wordmark app-preloader__wordmark--dark" src="assets/img/logo-blank.png" alt="SilGov"/>
+			<img class="app-preloader__wordmark app-preloader__wordmark--light" src="assets/img/logo-black.png" alt="SilGov"/>
+			<p class="app-preloader__message" data-app-preloader-message="">Preparando seu ambiente…</p>
+			<button type="button" class="app-preloader__retry">Recarregar</button>
+		</div>
+		<app-root></app-root>
+	<link rel="modulepreload" href="chunk-BESCKZY5.js"><link rel="modulepreload" href="chunk-K7JK3MMA.js"><link rel="modulepreload" href="chunk-UWSITQVA.js"><link rel="modulepreload" href="chunk-5RWTVEX2.js"><link rel="modulepreload" href="chunk-ZGYSUYXF.js"><link rel="modulepreload" href="chunk-LSVSMUPP.js"><link rel="modulepreload" href="chunk-2VBYYCN7.js"><link rel="modulepreload" href="chunk-N2Z35MMI.js"><link rel="modulepreload" href="chunk-KTPVUKBU.js"><link rel="modulepreload" href="chunk-VYTXJI4U.js"><script src="polyfills-TVGE7H65.js" type="module"></script><script src="scripts-YWPLSHE3.js" defer></script><script src="main-U2LXSDYH.js" type="module"></script></body>
+</html>
