@@ -1,5 +1,1 @@
-m2a_idx 200 https://compras.m2atecnologia.com.br/processos/index/ 30824
-m2a_idx_sis 200 https://compras.m2atecnologia.com.br/processos/index/?search=sistema 30850
-m2a_idx_p2 200 https://compras.m2atecnologia.com.br/processos/index/?page=2 30824
-silgov_main 200 https://silgov.com.br/main-NVHTIJ7U.js 168293
-silgov_scripts 200 https://silgov.com.br/scripts-T366XSF4.js 591569
+m2a_ufs 500 https://compras.m2atecnologia.com.br/processos/unidades_federativas/2/ 2514
