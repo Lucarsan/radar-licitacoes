@@ -20,6 +20,7 @@ import requests
 
 BASE = "https://s2gpr.sefaz.ce.gov.br/licita-web/paginas/licita/"
 PLATAFORMA = "Secretaria do Planejamento e Gestão do Ceará"
+CNPJ_ESTADO = "07954480000179"  # Estado do Ceará: vencedor das cotações vem do Licitaweb
 MAX_ARQ = int(float(os.environ.get("PORTAL_MAX_MB") or 25) * 1_000_000)  # arquivo maior que isso fica só o nome
 UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 TIMEOUT = (10, 45)   # (conectar, esperar resposta): se o portal não responde, desiste rápido

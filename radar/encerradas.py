@@ -17,7 +17,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 
-from . import acesso, db, modulos, pncp, servicos
+from . import acesso, db, modulos, pncp, portal_ce, servicos
 
 MIGRACOES = [
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS eh_sistema boolean",
@@ -260,9 +260,9 @@ def _contratos_orgao(cnpj, desde, ate, cache):
     k = (cnpj, desde, ate)
     if k not in cache:
         out = []
-        for p in range(1, 6):
+        for p in range(1, 4):
             d = pncp.get(f"{pncp.BASE}/consulta/v1/contratos?dataInicial={desde:%Y%m%d}&dataFinal={ate:%Y%m%d}"
-                         f"&cnpjOrgao={cnpj}&pagina={p}&tamanhoPagina=500", tentativas=2) or {}
+                         f"&cnpjOrgao={cnpj}&pagina={p}&tamanhoPagina=200", tentativas=2) or {}
             out += d.get("data") or []
             if p >= (d.get("totalPaginas") or 0):
                 break
@@ -280,7 +280,8 @@ def contratos(conn, limite=60, segundos=300):
           AND coalesce(situacao, '') !~* '^(revogada|anulada)'
           AND NOT EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id)
           AND (contrato_em IS NULL OR contrato_em < now() - interval '7 days')
-        ORDER BY encerramento DESC LIMIT %s""", (limite,)).fetchall()
+          AND cnpj <> %s
+        ORDER BY contrato_em NULLS FIRST, encerramento LIMIT %s""", (portal_ce.CNPJ_ESTADO, limite)).fetchall()
     fim = time.time() + segundos
     cache, achou, lidas = {}, 0, 0
     hoje = db.agora().date()
@@ -289,12 +290,13 @@ def contratos(conn, limite=60, segundos=300):
             break
         desde = enc.date()
         try:
-            cs = [x for x in _contratos_orgao(cnpj, desde, min(hoje, desde + timedelta(days=180)), cache)
+            cs = [x for x in _contratos_orgao(cnpj, desde, min(hoje, desde + timedelta(days=120)), cache)
                   if x.get("numeroControlePncpCompra") == cid]
         except Exception as ex:  # noqa: BLE001 (PNCP lento: tenta na próxima semana)
             print("contratos do PNCP falharam:", cid, ex, flush=True)
             cs = None
         lidas += 1
+        print(f"contrato {cid}: {'achou ' + str(len(cs)) if cs else 'nada'}", flush=True)
         if cs:
             with conn.cursor() as cur:
                 cur.executemany("""INSERT INTO compra_resultados (compra_id, item, seq, fornecedor, cnpj_forn, valor_total,
