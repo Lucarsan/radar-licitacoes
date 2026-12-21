@@ -56,6 +56,8 @@ def ler_pedidos(h):
     blocos = re.findall(r"<tr\b[^>]*>(.*?)</tr>", h, flags=re.S) or re.split(r'<div class="kt-portlet', h)
     out = []
     for b in blocos:
+        if "<th" in b:  # cabeçalho: Entidade solicitante | Descrição | Data do pedido | Data da solicitação | Situação | Ações
+            continue
         t = _texto(b)
         if len(t) < 20 or re.match(r"^(Ir para|Nenhum|\d+ registros)", t):
             continue
