@@ -1,0 +1,14 @@
+m2a_home 200 https://compras.m2atecnologia.com.br/ 52811
+m2a_processos 404 https://compras.m2atecnologia.com.br/processos/ 2514
+m2a_pub 404 https://compras.m2atecnologia.com.br/processos/publicacao/03b9968b40334a19a2f15a40de6ea9b1/contratacao-de-empresa-para-prestacao-de-servicos/None 2514
+curl: (28) Connection timed out after 40000 milliseconds
+m2a_pr_home 000 https://precodereferencia.m2atecnologia.com.br/ 0
+m2a_pr_home FALHOU
+m2a_pr_c 200 http://precodereferencia.m2atecnologia.com.br/c/zml5FmVjStK739HHX0-ZOA.BvIac393aphx/ 155399
+m2a_robots 404 https://compras.m2atecnologia.com.br/robots.txt 2514
+m2a_sitemap 404 https://compras.m2atecnologia.com.br/sitemap.xml 2514
+silgov_home 200 https://silgov.com.br/ 2243
+curl: (35) TLS connect error: error:0A000410:SSL routines::ssl/tls alert handshake failure
+silgov_www 000 https://www.silgov.com.br/ 0
+silgov_www FALHOU
+silgov_robots 200 https://silgov.com.br/robots.txt 2243
