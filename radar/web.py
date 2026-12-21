@@ -5,7 +5,7 @@ import os
 import threading
 import re
 import secrets
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, pncp, portal_ce, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -1638,6 +1638,45 @@ def documento_baixar(did: int, u=Depends(usuario), conn=Depends(conexao)):
         raise HTTPException(404)
     return Response(bytes(r[0]), media_type=r[2] or "application/octet-stream",
                     headers={"Content-Disposition": f'inline; filename="{r[1] or "documento"}"'})
+
+
+# ------------------------------------------------------------------ plano de ação (passo a passo e níveis de faturamento)
+@app.get("/plano", response_class=HTMLResponse)
+def plano_pagina(req: Request, f: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    return render(req, "plano.html", d=plano.ler(conn), aberta=f, quem=plano.QUEM, tipos=plano.TIPOS,
+                  tipo_nome=plano.TIPO_NOME, dispensa_ano=plano.DISPENSA_ANO, pregao_ano=plano.PREGAO_ANO)
+
+
+@app.post("/plano/item/{item}")
+def plano_item(item: str, feito: str = Form(""), fase: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    if not plano.marcar(conn, item, bool(feito)):
+        raise HTTPException(404, "Item não encontrado")
+    conn.commit()
+    fase = fase if re.fullmatch(r"[\w-]+", fase, re.ASCII) else ""
+    return RedirectResponse(f"/plano?f={fase}#{fase}" if fase else "/plano", status_code=303)
+
+
+@app.post("/plano/contrato")
+def plano_contrato(cliente: str = Form(...), tipo: str = Form("dispensa"), valor: str = Form(...), inicio: date = Form(...),
+                   fim: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    v = _valor(valor if "," in valor or not re.search(r"\.\d{3}$", valor.strip()) else valor.replace(".", ""))  # "3.100" = 3100
+    try:
+        fim_d = date.fromisoformat(fim) if fim else None
+    except ValueError:
+        raise HTTPException(422, "Data de fim inválida")
+    if not cliente.strip() or not v or v <= 0 or tipo not in plano.TIPO_NOME or (fim_d and fim_d < inicio):
+        raise HTTPException(422, "Confira o cliente, o valor por mês e as datas")
+    conn.execute("INSERT INTO contratos(cliente, tipo, valor_mensal, inicio, fim) VALUES (%s,%s,%s,%s,%s)",
+                 (cliente.strip(), tipo, v, inicio, fim_d))
+    conn.commit()
+    return RedirectResponse("/plano#contratos", status_code=303)
+
+
+@app.post("/plano/contrato/{cid}/apagar")
+def plano_contrato_apagar(cid: int, u=Depends(usuario), conn=Depends(conexao)):
+    conn.execute("DELETE FROM contratos WHERE id=%s", (cid,))
+    conn.commit()
+    return RedirectResponse("/plano#contratos", status_code=303)
 
 
 # ------------------------------------------------------------------ portais de compras (cadastros da empresa)

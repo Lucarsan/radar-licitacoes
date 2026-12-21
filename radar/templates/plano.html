@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+{% block title %}Plano de ação{% endblock %}
+{% macro mil(v) %}R$ {{ (v / 1000)|round|int }} mil{% endmacro %}
+{% macro reais(v) %}{{ brl(v)|replace(',00', '') }}{% endmacro %}
+{% block body %}
+{% if not d.fases %}<div class="panel muted">O plano ainda não foi carregado no banco.</div>{% else %}
+<section class="panel pl-topo">
+  <div class="pl-nums">
+    <div><span class="kpi-r">Contratos ativos da LCC</span><b class="pl-num">{{ reais(d.receita) }}<small>/mês</small></b></div>
+    {% if d.prox %}<div><span class="kpi-r">Próximo nível</span><b class="pl-num">{{ mil(d.prox.meta) }}<small>/mês</small></b></div>
+    <div class="pl-falta">Faltam <b>{{ reais(d.falta.valor) }}/mês</b>: umas {{ d.falta.dispensas }} dispensas ou {{ d.falta.pregoes }} {{ 'pregão' if d.falta.pregoes == 1 else 'pregões' }} de tamanho típico.</div>
+    {% else %}<div class="pl-falta">Você passou de todos os níveis do plano. Hora de definir a próxima meta.</div>{% endif %}
+  </div>
+  <ol class="pl-niveis">
+  {% for n in d.niveis %}
+    <li class="{{ 'ok' if n.ok else ('prox' if d.prox and n.n == d.prox.n) }}">
+      <a href="/plano?f={{ n.fase }}#{{ n.fase }}">
+        <span class="pl-barra"><i style="width:{{ n.pct }}%"></i></span>
+        <b>{{ mil(n.meta) }}</b>
+        <span>{{ n.mistura[0] }} dispensas{% if n.mistura[1] %} + {{ n.mistura[1] }} {{ 'pregão' if n.mistura[1] == 1 else 'pregões' }}{% endif %}</span>
+        <span>{{ n.equipe }}</span>
+      </a>
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+
+{% if d.passo %}
+<section class="panel pl-passo">
+  <h3>Seu próximo passo</h3>
+  <p class="pl-passo-t">{{ d.passo.texto }}</p>
+  <div class="row">
+    <b class="pl-tag {{ d.passo.quem }}">{{ quem[d.passo.quem] }}</b>
+    {% if not d.passo.auto %}<form method="post" action="/plano/item/{{ d.passo.id }}"><input type="hidden" name="feito" value="1"><button class="pri">Feito</button></form>{% endif %}
+    {% if d.passo.link %}<a href="{{ d.passo.link }}">Abrir</a>{% endif %}
+  </div>
+  {% if d.esperando %}<p class="small muted" style="margin:0">Esperando resposta: {% for i in d.esperando %}{{ i.texto.split(':')[0].split(' (')[0] }} ({{ i.espera }}){{ '; ' if not loop.last }}{% endfor %}.</p>{% endif %}
+</section>
+{% endif %}
+
+{% if d.trava and d.prox %}
+<section class="panel">
+  <h3>O que falta para chegar em {{ mil(d.prox.meta) }}/mês</h3>
+  <ul class="pl-trava">
+  {% for t in d.trava %}<li><a href="/plano?f={{ t.fase.id }}#{{ t.fase.id }}">{{ t.fase.titulo }}</a> <span class="muted">{{ t.abertos|length }} de {{ t.fase.total }} em aberto</span></li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<ol class="pl-fases">
+{% for f in d.fases %}{% set completa = f.feitos == f.total %}
+  <li>
+  <details id="{{ f.id }}" class="pl-fase {{ 'ok' if completa else ('agora' if f.id == d.atual) }}" {{ 'open' if f.id == (aberta or d.atual) }}>
+    <summary><span class="pl-n">{{ '✓' if completa else loop.index }}</span>
+      <span class="pl-t"><b>{{ f.titulo }}{% if f.nivel %}: {{ mil(f.nivel) }}/mês{% endif %}</b><small>{{ 'Concluída' if completa else f.feitos ~ ' de ' ~ f.total }}{{ ' · etapa atual' if f.id == d.atual and not completa }}</small></span></summary>
+    <p class="pl-sobre">{{ f.sobre }}</p>
+    <ul class="pl-itens">
+    {% for i in f.itens %}
+      <li class="{{ 'ok' if i.ok }}">
+        {% if i.auto %}<span class="pl-check" role="img" aria-label="{{ 'Feito' if i.ok else 'Em aberto' }}">{{ '✓' if i.ok }}</span>
+        {% else %}<form method="post" action="/plano/item/{{ i.id }}"><input type="hidden" name="fase" value="{{ f.id }}"><input type="checkbox" name="feito" value="1" {{ 'checked' if i.ok }} onchange="this.form.submit()" aria-label="{{ i.texto }}"></form>{% endif %}
+        <span class="pl-tx">{{ i.texto }}
+          <small>{% if i.obs %}{{ i.obs }}{% endif %}{% if not i.ok and i.espera %}{{ ' · ' if i.obs }}esperando: {{ i.espera }}{% endif %}{% if i.auto %}{{ ' · ' if i.obs or (not i.ok and i.espera) }}marca sozinho{% endif %}{% if i.link and not i.ok %} · <a href="{{ i.link }}">abrir</a>{% endif %}</small></span>
+        <b class="pl-tag {{ i.quem }}">{{ quem[i.quem] }}</b>
+      </li>
+    {% endfor %}
+    </ul>
+  </details>
+  </li>
+{% endfor %}
+</ol>
+
+<section class="panel" id="contratos">
+  <h3>Contratos da LCC</h3>
+  <p class="small muted" style="margin:0">É daqui que sai o seu nível. Anote cada contrato quando assinar; passou do fim, ele para de contar.</p>
+  {% if d.contratos %}
+  <div class="tbl"><table>
+    <thead><tr><th>Cliente</th><th>Tipo</th><th class="r">Por mês</th><th>Início</th><th>Fim</th><th></th></tr></thead>
+    <tbody>{% for c in d.contratos %}
+      <tr><td>{{ c.cliente }}{% if c.id not in d.ativos %} <span class="badge">{{ 'encerrado' if c.fim and c.fim < d.hoje else 'ainda não começou' }}</span>{% endif %}</td><td>{{ tipo_nome[c.tipo] }}</td><td class="r">{{ brl(c.valor_mensal) }}</td>
+        <td>{{ c.inicio.strftime('%d/%m/%Y') }}</td><td>{{ c.fim.strftime('%d/%m/%Y') if c.fim else '—' }}</td>
+        <td class="r"><form method="post" action="/plano/contrato/{{ c.id }}/apagar" onsubmit="return confirm('Apagar este contrato da lista?')"><button class="link">Apagar</button></form></td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+  <form method="post" action="/plano/contrato" class="filters">
+    <label style="flex:2 1 220px">Cliente<input name="cliente" required placeholder="Ex.: Câmara de Sobral"></label>
+    <label>Tipo<select name="tipo">{% for k, n in tipos %}<option value="{{ k }}">{{ n }}</option>{% endfor %}</select></label>
+    <label>Valor por mês<input name="valor" required inputmode="decimal" placeholder="3.100,00"></label>
+    <label>Início<input type="date" name="inicio" required></label>
+    <label>Fim<input type="date" name="fim"></label>
+    <button class="pri">Adicionar</button>
+  </form>
+  <p class="tiny muted" style="margin:0">Tamanho típico: metade das dispensas de sistemas do Ceará em 2026 fechou acima de {{ reais(dispensa_ano) }} e metade dos pregões acima de {{ reais(pregao_ano) }}. A conta por mês supõe contrato de 12 meses. A equipe de cada nível é uma sugestão, ajuste conforme a carga real.</p>
+</section>
+{% endif %}
+{% endblock %}
