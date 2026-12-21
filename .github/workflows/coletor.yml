@@ -30,6 +30,13 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           PAINEL_URL: ${{ vars.PAINEL_URL }}
         run: python -u -m radar.coletor
+      - name: Pedidos de cotação da M2A (conta da LCC)
+        if: always()
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          M2A_SENHA: ${{ secrets.M2A_SENHA }}
+        run: python -m radar.m2a_conta || true
       - name: Resultados das licitações de sistemas encerradas
         if: always()
         env:

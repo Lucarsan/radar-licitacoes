@@ -45,3 +45,9 @@ def test_mesma_licitacao_no_pncp_e_na_m2a():
     do_pncp = ("07535446000160-1-000102/2026", "07535446000160", "123", link_pncp,
                datetime(2027, 1, 9), 900, False, False, False, 1, None, False, "1", 2026, 8, 102)
     assert set(duplicadas._chaves(da_m2a)) & set(duplicadas._chaves(do_pncp))
+
+
+def test_pedidos_vazio():
+    from radar import m2a_conta
+    assert m2a_conta.ler_pedidos("") == []
+    assert m2a_conta.ler_pedidos('<div>Nenhum registro encontrado</div>') == []
