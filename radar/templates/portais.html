@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% block title %}Portais{% endblock %}
+{% block body %}
+{% set rotulo = {"ok": ("b-ok", "enviado"), "vence": ("b-warn", "enviado, vence logo"), "vencido": ("b-bad", "vencido lá: reenviar"),
+                 "renovado": ("b-warn", "renovado no cofre: reenviar"),
+                 "enviar": ("b-warn", "falta enviar"), "tirar": ("b-bad", "falta tirar")} %}
+{% set cor_sit = {"pronto": "b-ok", "andamento": "b-warn", "nao_iniciado": ""} %}
+
+<p class="muted small" style="margin:0">Onde a empresa está cadastrada para receber avisos e disputar, com que login entra (a senha fica com você, nunca aqui) e o que cada portal ainda pede. As validades vêm da página <a href="/documentos">Documentos</a>: renovou uma certidão lá, aqui aparece onde reenviar.</p>
+
+<table class="tbl">
+  <thead><tr><th>Portal</th><th>Cadastro</th><th>Entra com</th><th>Documentos</th><th>Próximo passo</th></tr></thead>
+  <tbody>
+  {% for p in portais %}{% set r = p.resumo %}
+    <tr>
+      <td><a href="#p{{ p.id }}"><b>{{ p.nome }}</b></a></td>
+      <td><span class="badge {{ cor_sit.get(p.situacao, '') }}">{{ situacao_nome.get(p.situacao, p.situacao) }}</span></td>
+      <td class="small">{{ p.login or '—' }}</td>
+      <td class="small">{{ r.enviados }} de {{ r.pede }} enviados
+        {% if r.vencido %}<span class="badge b-bad">{{ r.vencido }} vencido{{ 's' if r.vencido > 1 }}</span>{% endif %}
+        {% if r.renovado %}<span class="badge b-warn">{{ r.renovado }} a reenviar</span>{% endif %}
+        {% if r.vence %}<span class="badge b-warn">{{ r.vence }} vence{{ 'm' if r.vence > 1 }} logo</span>{% endif %}
+        {% if r.enviar %}<span class="badge b-warn">{{ r.enviar }} a enviar</span>{% endif %}
+        {% if r.tirar %}<span class="badge b-bad">{{ r.tirar }} a tirar</span>{% endif %}
+      </td>
+      <td class="small">{{ p.proximo or '' }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+{% if tirar %}
+<section class="panel">
+  <h3>Documentos que ainda faltam tirar</h3>
+  <p class="small muted" style="margin:0">Pedidos por pelo menos um portal. Depois de tirar, salve o arquivo e a validade em <a href="/documentos">Documentos</a> e marque o envio em cada portal.</p>
+  <ul class="small" style="margin:0">
+  {% for d in tirar %}<li><b>{{ d.nome }}</b>{% if d.obs %} <span class="muted">· {{ d.obs }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% for p in portais %}
+<form method="post" action="/portais/{{ p.id }}" id="p{{ p.id }}" class="panel">
+  <div class="spread">
+    <h3 style="margin:0">{{ p.nome }} <span class="badge {{ cor_sit.get(p.situacao, '') }}">{{ situacao_nome.get(p.situacao, p.situacao) }}</span></h3>
+    {% if p.url %}<a class="small" href="{{ p.url }}" target="_blank" rel="noopener">Abrir o portal</a>{% endif %}
+  </div>
+  <div class="filters">
+    <label>Cadastro<select name="situacao">{% for k, n in situacoes %}<option value="{{ k }}" {{ 'selected' if k == p.situacao }}>{{ n }}</option>{% endfor %}</select></label>
+    <label>Entra com<input name="login" value="{{ p.login or '' }}" placeholder="CNPJ, e-mail, gov.br (sem senha)"></label>
+    <label style="flex:1 1 220px">Endereço<input name="url" value="{{ p.url or '' }}"></label>
+  </div>
+  <div class="filters">
+    <label style="flex:1 1 260px">Próximo passo<input name="proximo" value="{{ p.proximo or '' }}"></label>
+    <label style="flex:2 1 320px">Obs.<input name="obs" value="{{ p.obs or '' }}"></label>
+  </div>
+
+  {% if p.docs %}
+  <table class="tbl small">
+    <thead><tr><th>Documento que o portal pede</th><th>Situação</th><th>Validade</th><th>Enviado ao portal (mudar a data = reenviou)</th><th></th></tr></thead>
+    <tbody>
+    {% for d in p.docs %}{% set rr = rotulo[d.estado] %}
+      <tr>
+        <td>{{ d.nome }}</td>
+        <td><span class="badge {{ rr[0] }}">{{ rr[1] }}</span></td>
+        {% set vv = d.validade_enviada or d.validade %}
+        <td>{% if d.falta %}ainda não tem{% elif d.validade_enviada and d.validade and d.validade != d.validade_enviada %}no portal {{ d.validade_enviada.strftime('%d/%m/%Y') }}<br>no cofre {{ d.validade.strftime('%d/%m/%Y') }}{% elif vv %}{{ vv.strftime('%d/%m/%Y') }}{% else %}—{% endif %}</td>
+        <td style="white-space:nowrap">
+          <input type="checkbox" name="env_{{ d.id }}" {{ 'checked' if d.enviado_em }} {{ 'disabled' if d.falta }} aria-label="Enviado">
+          <input type="date" name="data_{{ d.id }}" value="{{ d.enviado_em.isoformat() if d.enviado_em else '' }}" {{ 'disabled' if d.falta }}>
+        </td>
+        <td><button name="tirar" value="{{ d.id }}" class="tiny" style="white-space:nowrap;padding:2px 8px" title="Tirar da lista deste portal">não pede</button></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+
+  <div class="filters">
+    {% if p.outros %}
+    <label style="flex:1 1 260px">O portal também pede<select name="pedir"><option value="">—</option>{% for d in p.outros %}<option value="{{ d.id }}">{{ d.nome }}</option>{% endfor %}</select></label>
+    {% endif %}
+    <button class="pri">Salvar</button>
+  </div>
+</form>
+{% endfor %}
+
+<form method="post" action="/portais/novo/criar" class="panel filters">
+  <label style="flex:2 1 260px">Outro portal<input name="nome" required placeholder="Ex.: Licitanet, Portal de Compras Públicas"></label>
+  <button>Adicionar</button>
+</form>
+<p class="tiny muted">Documento que nenhum item do cofre cobre (ex.: DRE, inscrição municipal)? Crie primeiro em <a href="/documentos">Documentos</a> e depois marque aqui que o portal pede.</p>
+{% endblock %}
