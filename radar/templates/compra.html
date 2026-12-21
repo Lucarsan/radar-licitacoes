@@ -89,9 +89,10 @@
 
 <section class="panel" id="habilitacao">
   <h2>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</h2>
-  <div><span class="badge {{ 'b-ok' if hab.grupo == 'entrava' else ('' if hab.grupo == 'sem_leitura' else 'b-warn') }}">{{ hab.nome }}</span>
+  <div><span class="badge {{ 'b-ok' if hab.grupo == 'entrava' else ('' if hab.grupo in ('sem_leitura', 'lendo') else 'b-warn') }}">{{ hab.nome }}</span>
     {% if hab.avisos %}<span class="small muted">Também pede {{ hab.avisos|join(' e ') }}.</span>{% endif %}</div>
-  {% if hab.grupo == 'sem_leitura' %}<div class="small muted">O robô ainda não achou a parte de habilitação nos arquivos publicados. Confira no edital.</div>{% endif %}
+  {% if hab.grupo == 'sem_leitura' %}<div class="small muted">Os arquivos publicados não têm uma lista de documentos legível. Abra o edital e confira o que ele pede.</div>
+  {% elif hab.grupo == 'lendo' %}<div class="small muted">O robô ainda vai ler este edital para dizer se a LCC pode entrar. O resultado aparece aqui sozinho.</div>{% endif %}
   {% for k, (rotulo, ajuda) in hab_nomes.items() if hab_exige.get(k) and k != 'patrimonio' %}
     <div class="small" style="margin-top:6px"><b>{{ ajuda }}</b><div class="tiny muted">Trecho: “…{{ hab_exige[k][:320] }}…”</div></div>
   {% endfor %}
