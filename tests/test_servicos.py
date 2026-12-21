@@ -15,3 +15,21 @@ def test_whatsapp_saas_maracanau():
 def test_licenciamento_de_veiculo_nao_e_sistema():
     assert servicos.SISTEMAS not in servicos.classificar("Pagamento de licenciamento anual dos veículos da frota",
                                                          "LICENCIAMENTO DE VEICULO")
+
+
+def test_livros_e_marketing_nao_sao_sistema():
+    from radar import servicos
+    nao = [
+        ("Aquisição de acervo bibliográfico físico para o funcionamento dos cursos: análise e desenvolvimento de sistemas",
+         "ENGENHARIA DE SOFTWARE. - ROGER S. PRESSMAN. (UNIDADE)"),
+        ("Contratação de serviços de assessoria de marketing para o controle e gerenciamento das mídias digitais do CPSMC "
+         "(Instagram e site institucional)", "Consultoria e Assessoria - Marketing"),
+        ("CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE LIVROS DIDÁTICOS PARA EDUCAÇÃO INCLUSIVA, COM PLATAFORMA DIGITAL", ""),
+        ("CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SERVIÇOS OPERACIONAIS DE MÍDIA DIGITAL, COMPREENDENDO CRIAÇÃO DE ARTES "
+         "GRÁFICAS, GERENCIAMENTO OPERACIONAL DE REDES SOCIAIS E ENVIO DE CONTEÚDO PARA O SITE OFICIAL", ""),
+    ]
+    for obj, itens in nao:
+        assert servicos.SISTEMAS not in servicos.classificar(obj, itens), obj
+    sim = ("Contratação de uma solução profissional de Gerenciamento de Ativos de Mídia (MAM – Media Asset Management), "
+           "incluindo fornecimento de hardware, software, instalação")
+    assert servicos.SISTEMAS in servicos.classificar(sim, "")
