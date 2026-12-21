@@ -1,1 +1,1 @@
-m2a_ufs https://compras.m2atecnologia.com.br/processos/unidades_federativas/2
+m2a_ufs_q https://compras.m2atecnologia.com.br/processos/unidades_federativas/?regiao=2

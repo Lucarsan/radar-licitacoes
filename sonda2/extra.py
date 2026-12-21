@@ -1,36 +1,28 @@
-import json, re, urllib.request, time
+import json, re, urllib.request, time, traceback
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0", "X-Requested-With": "XMLHttpRequest"}
 B = "https://compras.m2atecnologia.com.br"
+log = open("sonda2/out/extra_log.txt", "w")
 def get(u):
-    r = urllib.request.urlopen(urllib.request.Request(B + u, headers=UA), timeout=40)
-    return r.read().decode("utf-8", "replace")
-out = {}
-ufs = json.loads(get("/processos/unidades_federativas/2"))
-out["ufs"] = ufs
-ce = [x["id"] for x in ufs["results"] if "Cear" in str(x.get("value"))]
-uf = ce[0] if ce else ""
-out["uf_ce"] = uf
-try:
-    out["municipios"] = json.loads(get(f"/processos/municipios/{uf}"))
-except Exception as e:
-    out["municipios"] = str(e)
-for nome, q in [("abertas_ce", f"search=&regiao=2&uf={uf}&municipio=&modalidade=&modo_disputa=&situacao=4&page=1"),
-                ("dispensa_ce", f"search=&regiao=2&uf={uf}&municipio=&modalidade=9&modo_disputa=&situacao=&page=1"),
-                ("abertas_ce_p2", f"search=&regiao=2&uf={uf}&municipio=&modalidade=&modo_disputa=&situacao=4&page=2")]:
     try:
-        t = get("/processos/tabela/?" + q)
-        open(f"sonda2/out/{nome}.json", "w").write(t)
+        r = urllib.request.urlopen(urllib.request.Request(B + u, headers=UA), timeout=40)
+        t = r.read().decode("utf-8", "replace"); log.write(f"{u} 200 {len(t)}\n"); return t
     except Exception as e:
-        open(f"sonda2/out/{nome}.json", "w").write("ERRO " + str(e))
+        log.write(f"{u} ERRO {e}\n"); return ""
+for nome, q in [("abertas_ne", "search=&regiao=2&uf=&municipio=&modalidade=&modo_disputa=&situacao=4&page=1"),
+                ("abertas_ne_p2", "search=&regiao=2&uf=&municipio=&modalidade=&modo_disputa=&situacao=4&page=2"),
+                ("todas", "search=&regiao=&uf=&municipio=&modalidade=&modo_disputa=&situacao=&page=1"),
+                ("sistema_abertas", "search=sistema&regiao=&uf=&municipio=&modalidade=&modo_disputa=&situacao=4&page=1")]:
+    t = get("/processos/tabela/?" + q)
+    open(f"sonda2/out/{nome}.json", "w").write(t)
     time.sleep(2)
-# primeiro link de processo da lista aberta, para ver a página de detalhe
 try:
-    h = json.loads(open("sonda2/out/abertas_ce.json").read())["html_table"]
+    h = json.loads(open("sonda2/out/abertas_ne.json").read())["html_table"]
     links = sorted(set(re.findall(r'href="([^"]+)"', h)))
-    out["links"] = links[:40]
-    for i, l in enumerate([l for l in links if l.startswith("/processos/")][:2]):
-        open(f"sonda2/out/detalhe_{i}.html", "w").write(get(l))
-        time.sleep(2)
-except Exception as e:
-    out["links_erro"] = str(e)
-json.dump(out, open("sonda2/out/extra.json", "w"), ensure_ascii=False, indent=1)
+    log.write("LINKS " + json.dumps(links[:60]) + "\n")
+    det = [l for l in links if "/processos/" in l][:2]
+    for i, l in enumerate(det):
+        l = l.replace(B, "")
+        open(f"sonda2/out/detalhe_{i}.html", "w").write(get(l)); time.sleep(2)
+except Exception:
+    log.write(traceback.format_exc())
+log.close()
