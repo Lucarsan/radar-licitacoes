@@ -89,3 +89,10 @@ def test_arquivo_que_nao_existe_e_pulado(monkeypatch):
         raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
     monkeypatch.setattr(H.J, "baixar", sumiu)
     assert H.examinar([("Edital", "Edital", "http://x")]) == (False, {}, "sem arquivo legível")
+
+
+def test_conselho_de_texto_padrao_nao_conta():
+    padrao = ("Regularidade fiscal: FGTS. Empresas estrangeiras deverão apresentar, conforme o caso, o registro perante a "
+              "entidade profissional competente no Brasil.")
+    assert "conselho" not in H.analisar(padrao)[1]
+    assert "conselho" in H.analisar(padrao + " " + "x " * 150 + "Prova de registro da licitante no CRA.")[1]
