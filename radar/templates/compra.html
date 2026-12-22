@@ -4,48 +4,58 @@
 {% set estudo = menu_encerrada and not (ac and ac[0] != "interesse") and not part %}
 {% from "_itens.html" import tabela %}
 {% import "_grupos.html" as gr %}
-{% block title %}{{ c.municipio }} · {{ c.orgao }}{% endblock %}
+{% block title %}{{ c.titulo }} · {{ c.quem }}{% endblock %}
 {% block topo %}<a class="voltar js-voltar" href="/">← Voltar</a>{% endblock %}
 {% block body %}
-<div class="spread">
+{% set ac_tipo, ac_nome = acesso(c.disputa) %}
+{% set aberta = c.encerramento and c.encerramento > agora %}
+<section class="lic-cab">
   <div>
-    <h1>{{ c.municipio }}{% if c.km is not none %} <span class="muted small" style="font-weight:400">· {{ c.km }} km</span>{% endif %}</h1>
-    <div class="muted">{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · {{ c.unidade }}{% endif %}</div>
+    <div class="muted">{{ c.quem }}{% if c.km %}, {{ c.km }} km{% endif %}</div>
+    <h1>{{ c.titulo }}</h1>
   </div>
-  {% if lucro %}<div style="text-align:right"><div class="lucro">{{ brl(lucro, 0) }}</div><div class="tiny muted">{{ 'lucro dos grupos que se pagam' if a.composicao else 'lucro no preço histórico' }} · custo final {{ brl(custo, 0) }}</div></div>{% endif %}
-</div>
+  <dl class="fatos">
+    <div><dt>{{ 'Encerrada em' if not aberta else 'Propostas até' }}</dt><dd class="{{ 'urg' if aberta and (c.encerramento - agora).total_seconds() < 172800 }}">{{ dt(c.encerramento) }}<small>{% if aberta %}{{ falta(c.encerramento, agora) }}{% if c.abertura %}, aberta desde {{ dt(c.abertura) }}{% endif %}{% endif %}</small></dd></div>
+    <div><dt>Valor estimado</dt><dd>{% set v = c.valor_edital if c.valor_edital_tipo == 'meses' else c.valor %}{{ brl(v, 0) if v else 'Sem valor' }}{% if c.valor_edital_tipo == 'meses' %}<small>por {{ c.valor_edital_meses }} meses</small>{% endif %}</dd></div>
+    <div><dt>Como entra</dt><dd title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome if aberta else c.acesso_nome }}</dd></div>
+    <div><dt>Tipo</dt><dd>{{ c.modalidade|modalidade }}{% if c.numero %}<small>nº {{ c.numero }}{% if c.processo %}, processo {{ c.processo }}{% endif %}</small>{% endif %}</dd></div>
+    <div><dt>Portal</dt><dd>{{ c.plataforma or 'Não informado' }}</dd></div>
+    <div><dt>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</dt><dd><a href="#habilitacao">{{ hab.nome }}</a></dd></div>
+    {% if lucro %}<div><dt>Lucro calculado</dt><dd>{{ brl(lucro, 0) }}<small>{{ 'dos grupos que se pagam' if a.composicao else 'no preço histórico' }}, custo final {{ brl(custo, 0) }}</small></dd></div>{% endif %}
+  </dl>
+  <div class="acoes">
+    {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
+    {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
+    {% if not ac and not estudo %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
+    {% if observada %}<a class="btn" href="/raiox/{{ c.id }}">Ver raio-X</a>{% endif %}
+    <form class="inline" method="post" action="/compra/{{ c.id }}/observar"><button title="Acompanhar até o resultado: quem ganhou, quem participou, por que perderam">{{ 'Tirar do raio-X' if observada else 'Raio-X' }}</button></form>
+    <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">{{ 'Voltar a mostrar no radar' if c.descartada else 'Não me interessa' }}</button></form>
+  </div>
+  {% if c.srp or c.descartada or a.grupos %}<div class="row small">
+    {{ gr.selo(a) }}
+    {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
+    {% if c.descartada %}<span class="badge b-bad">Marcada como "não me interessa"</span>{% endif %}
+  </div>{% endif %}
+</section>
 
-{% if c.duplicata_de %}<div class="panel small" style="border-left:3px solid var(--warn)"><b>Publicação repetida no PNCP.</b> O órgão publicou esta mesma licitação duas vezes (mesmo processo, prazo e valor). O radar mostra só a outra: <a href="/compra/{{ c.duplicata_de }}">abrir a principal</a>.</div>{% endif %}
-<div class="row small">
-  {{ gr.selo(a) }}
-  <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
-  {% set ac_tipo, ac_nome = acesso(c.disputa) %}
-  {% if c.encerramento and c.encerramento > agora %}<span class="badge {{ 'b-ok' if ac_tipo == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome }}</span>
-  {% else %}<span class="badge {{ 'b-info' if c.disputavel else 'b-bad' }}" title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ c.acesso_nome }}</span>{% endif %}
-  {% if c.srp %}<span class="badge b-warn">Registro de preços: a quantidade é o máximo</span>{% endif %}
-  {% if c.descartada %}<span class="badge b-bad">Marcada como "não me interessa"</span>{% endif %}
-  {% if estudo %}<span>Encerrada em <b>{{ dt(c.encerramento) }}</b></span>
-  {% else %}<span>Propostas de {{ dt(c.abertura) }} até <b>{{ dt(c.encerramento) }}</b> ({{ falta(c.encerramento, agora) }})</span>{% endif %}
-  <span class="muted">· {{ c.plataforma }}{% if c.processo %} · processo {{ c.processo }}{% endif %}</span>
-</div>
+<nav class="saltos" aria-label="Partes da página">
+  <a href="#objeto">Objeto</a><a href="#arquivos">Arquivos</a><a href="#habilitacao">Documentos</a><a href="#modulos">Sistemas pedidos</a>
+  {% if resultado %}<a href="#resultado">Resultado</a>{% endif %}<a href="#disputa">Disputa</a>
+  {% if (not a.composicao or a.soltos) and not estudo %}<a href="#escolher">Itens</a>{% endif %}
+  {% if part %}<a href="#participacao">Sua proposta</a>{% endif %}{% if ac and not estudo %}<a href="#checklist">O que falta</a><a href="#prazos">Prazos</a>{% endif %}
+</nav>
 
-{% if not c.disputavel and not (c.encerramento and c.encerramento > agora) %}<div class="panel small" style="border-left:3px solid var(--bad)"><b>Não dava para disputar.</b>
+{% if c.duplicata_de %}<div class="panel small"><span><b>Publicação repetida no PNCP.</b> O órgão publicou esta mesma licitação duas vezes (mesmo processo, prazo e valor). O radar mostra só a outra: <a href="/compra/{{ c.duplicata_de }}">abrir a principal</a>.</span></div>{% endif %}
+
+{% if not c.disputavel and not (c.encerramento and c.encerramento > agora) %}<div class="panel small" style="background:var(--bad-bg)"><b>Não dava para disputar.</b>
   {% if c.acesso == 'tarde' %}O aviso pedia propostas até {{ dt(c.acesso_prazo) }}, mas só chegou ao PNCP depois disso (o radar não tinha como ver a tempo).
   {% elif c.acesso == 'direta' %}Contratação direta, sem aviso para outros fornecedores.
   {% else %}Nenhum documento publicado prova que havia aviso com prazo para outras empresas mandarem proposta.{% endif %}
   Por isso ela não aparece nas listas do radar.{% if c.acesso_trecho %} <span class="muted">Trecho: “{{ c.acesso_trecho }}”</span>{% endif %}</div>{% endif %}
-<div class="row">
-  {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
-  {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
-  {% if not ac and not estudo %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
-  {% if observada %}<a class="btn" href="/raiox/{{ c.id }}">Ver raio-X</a>{% endif %}
-  <form class="inline" method="post" action="/compra/{{ c.id }}/observar"><button title="Acompanhar até o resultado: quem ganhou, quem participou, por que perderam">{{ 'Tirar do raio-X' if observada else 'Raio-X' }}</button></form>
-  <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">{{ 'Voltar a mostrar no radar' if c.descartada else 'Não me interessa' }}</button></form>
-</div>
-
-<section class="panel">
-  <h3>Objeto</h3>
-  <div>{{ c.objeto }}</div>
+<section class="panel" id="objeto">
+  <h2>Objeto</h2>
+  <div>{{ frase(c.objeto) }}</div>
+  <div class="small muted">{{ c.orgao }}{% if c.unidade and c.unidade != c.orgao %} · {{ c.unidade }}{% endif %}</div>
   <h3 style="margin-top:6px" id="valor">Valor estimado</h3>
   {% if c.valor_edital_tipo == 'meses' %}
     <div><b class="lucro">{{ brl(c.valor_edital) }}</b> <span class="small">para {{ c.valor_edital_meses }} meses, lido no edital</span></div>
@@ -96,6 +106,13 @@
   {% for k, (rotulo, ajuda) in hab_nomes.items() if hab_exige.get(k) and k != 'patrimonio' %}
     <div class="small" style="margin-top:6px"><b>{{ ajuda }}</b><div class="tiny muted">Trecho: “…{{ hab_exige[k][:320] }}…”</div></div>
   {% endfor %}
+</section>
+
+<section class="panel" id="modulos">
+  <h2>Sistemas que ela pede</h2>
+  {% if c.lcc.modulos %}<ul class="check">{% for m in c.lcc.modulos %}<li><span style="flex:1">{{ m }}</span>
+    <span class="badge {{ 'b-warn' if m in c.lcc.modulos_faltam else 'b-ok' }}">{{ 'Falta construir' if m in c.lcc.modulos_faltam else 'Pronto' }}</span></li>{% endfor %}</ul>
+  {% else %}<div class="small muted">O radar não reconheceu nenhum módulo nosso no texto. Confira no edital.</div>{% endif %}
 </section>
 
 {% if resultado %}

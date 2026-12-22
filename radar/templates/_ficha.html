@@ -1,0 +1,65 @@
+{# O quadro da direita: tudo que ajuda a decidir se vale abrir a licitação. O título leva para a página dela. #}
+{% import "_abas.html" as ab %}
+{% set seg = (c.encerramento - agora).total_seconds() if c.encerramento else 0 %}
+<div class="f-quem">{{ c.quem }}{% if c.km %}, {{ c.km }} km{% endif %}</div>
+<h2 class="f-tit"><a href="/compra/{{ c.id }}">{{ c.titulo }}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></h2>
+
+<div class="f-duo">
+  <div class="f-prazo {{ 'urg' if seg < 172800 }}"><b>{{ falta(c.encerramento, agora) }}</b><span>até {{ dt(c.encerramento) }}</span></div>
+  <div><b>{{ brl(c.valor, 0) if c.valor else 'Sem valor' }}</b><span>
+    {%- if c.valor_edital_tipo == 'meses' %}por {{ c.valor_edital_meses }} meses, lido no edital
+    {%- elif c.valor_edital_tipo == 'diferente' %}o edital fala em {{ brl(c.valor_edital, 0) }}
+    {%- elif c.valor %}valor estimado{% else %}o órgão não divulgou{% endif %}</span></div>
+</div>
+
+<div class="acoes">
+  <a class="btn pri" href="/compra/{{ c.id }}">Abrir licitação</a>
+  {% if fase %}<span class="btn fav">{{ fase }}</span>
+  {% else %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button>Acompanhar</button></form>{% endif %}
+</div>
+
+<p class="f-obj">{{ frase(c.objeto) }}</p>
+
+<dl class="f-dados">
+  <div><dt>Tipo</dt><dd>{{ c.modalidade|modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}{% if c.srp %}, registro de preços{% endif %}</dd></div>
+  <div><dt>Como entra</dt><dd>{{ como }}</dd></div>
+  <div><dt>Portal</dt><dd>{{ c.plataforma or 'Não informado' }}</dd></div>
+  {% if c.abertura %}<div><dt>Aberta desde</dt><dd>{{ dt(c.abertura) }}</dd></div>{% endif %}
+  {% if c.unidade and c.unidade|lower|truncate(10, true, '')|trim in ('secretaria', 'gabinete d', 'fundo muni') %}<div><dt>Setor</dt><dd>{{ frase(c.unidade) }}</dd></div>{% endif %}
+</dl>
+
+<section>
+  <h3>A LCC entra?</h3>
+  <p><b>{{ c.lcc.nome }}</b>{% if c.lcc.avisos %}<br><span class="muted">Também pede {{ c.lcc.avisos|join(' e ') }}.</span>{% endif %}</p>
+</section>
+
+<section>
+  <h3>Sistemas que ela pede</h3>
+  {% if c.lcc.modulos %}<ul class="f-mods">{% for m in c.lcc.modulos %}
+    <li class="{{ 'nao' if m in c.lcc.modulos_faltam else 'sim' }}">{{ m }}<span>{{ 'falta' if m in c.lcc.modulos_faltam else 'pronto' }}</span></li>{% endfor %}</ul>
+  {% else %}<p class="muted">O radar não reconheceu nenhum módulo nosso no texto. Confira no edital.</p>{% endif %}
+</section>
+
+{% if itens %}
+<section>
+  <h3>{{ itens|length }} {{ 'item' if itens|length == 1 else 'itens' }}</h3>
+  <ol class="f-itens">{% for n, desc, qtd, un, vu, vt in itens[:5] %}
+    <li><span>{{ frase((desc or '')[:110]) }}{% if (desc or '')|length > 110 %}…{% endif %}</span>{% if vt %}<b>{{ brl(vt, 0) }}</b>{% endif %}</li>{% endfor %}</ol>
+  {% if itens|length > 5 %}<a href="/compra/{{ c.id }}#escolher">Ver os {{ itens|length }} itens</a>{% endif %}
+</section>
+{% endif %}
+
+{% if arqs %}
+<section>
+  <h3>Arquivos</h3>
+  <ul class="f-arqs">{% for seq, tit, tipo, url in arqs[:4] %}
+    <li><a href="{{ ('/arquivo/' ~ seq ~ '?c=' ~ (c.id|urlencode)) if (url or '').startswith('http') else url }}" target="_blank" rel="noopener">{{ tipo if tipo and tipo != 'Outros Documentos' else tit }}</a></li>{% endfor %}</ul>
+  {% if arqs|length > 4 %}<a href="/compra/{{ c.id }}#arquivos">Ver os {{ arqs|length }} arquivos</a>{% endif %}
+</section>
+{% endif %}
+
+<div class="acoes fim">
+  {% if c.link %}<a class="btn" href="{{ c.link }}" target="_blank" rel="noopener">Ir ao portal</a>{% endif %}
+  {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
+  <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">Não me interessa</button></form>
+</div>
