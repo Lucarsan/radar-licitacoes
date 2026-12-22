@@ -137,7 +137,7 @@
     svg.appendChild(camada); svg.appendChild(hastes);
   }
 
-  var z = 1, tx = 0, ty = 0, zMin = 0.25;   // posição na tela = ponto do mapa * z + (tx, ty)
+  var z = 1, tx = 0, ty = 0, zMin = 0.25, zInteiro = 1;   // posição na tela = ponto do mapa * z + (tx, ty)
   function livre() {   // pedaço do mapa que não está embaixo dos painéis
     var r = mapa.getBoundingClientRect(), l = 16, t = 16, rr = r.width - 16, b = r.height - 16;
     if (!celular.matches) {
@@ -151,7 +151,7 @@
     var a = livre(), larg = Math.max(80, a.r - a.l), alt = Math.max(80, a.b - a.t);
     var w = caixa[2] - caixa[0], h = caixa[3] - caixa[1];
     z = Math.min(larg / w, alt / h) * 0.95;
-    zMin = z / 3;
+    zMin = z / 3; zInteiro = z;
     tx = a.l + (larg - w * z) / 2 - caixa[0] * z;
     ty = a.t + (alt - h * z) / 2 - caixa[1] * z;
   }
@@ -178,6 +178,7 @@
       if (!pontos[g.ibge]) {   // o ponto é da cidade: órgãos da mesma cidade saem do mesmo ponto
         var p = pontos[g.ibge] = document.createElement("span");
         p.className = "ponto-mapa";
+        p.dataset.ibge = g.ibge;
         pinos.appendChild(p);
       }
       if (urg) pontos[g.ibge].classList.add("urg");
@@ -213,15 +214,50 @@
     return { x: r.left - m.left, y: r.top - m.top, w: r.width, h: r.height };
   }
 
+  /* Nomes: de longe ou com pino demais na tela ficam só os pontos; ao aproximar, os nomes aparecem. O botão força mostrar
+     ou ocultar; quando a escolha volta a ser igual ao automático, o automático reassume. */
+  var MUITOS = 25, olhado = null, forcado = null, botaoNomes = document.getElementById("nomes");
+  try { forcado = localStorage.getItem("radar-nomes"); } catch (e) {}
+  function nomesAuto(a) {
+    return z > zInteiro * 0.8 && grupos.filter(function (g) {
+      var x = g.x * z + tx, y = g.y * z + ty;
+      return x > a.l && x < a.r && y > a.t && y < a.b;
+    }).length <= MUITOS;
+  }
+  function comNomes(a) { return forcado ? forcado === "sim" : nomesAuto(a); }
+  botaoNomes.addEventListener("click", function () {
+    var a = livre(), quer = !comNomes(a);
+    forcado = quer === nomesAuto(a) ? null : quer ? "sim" : "nao";
+    try { if (forcado) localStorage.setItem("radar-nomes", forcado); else localStorage.removeItem("radar-nomes"); } catch (e) {}
+    desenhar();
+  });
+  pinos.addEventListener("pointerover", function (ev) { olhar(ev, true); });
+  pinos.addEventListener("pointerout", function (ev) { olhar(ev, false); });
+  function olhar(ev, sim) {   // passar o mouse no ponto mostra o nome dele
+    var p = ev.target.closest(".ponto-mapa");
+    if (!p || ev.pointerType !== "mouse") return;
+    olhado = sim ? p.dataset.ibge : null;
+    desenhar();
+  }
+  pinos.addEventListener("click", function (ev) {   // clicar no ponto abre a licitação; de novo, a próxima da mesma cidade
+    var p = ev.target.closest(".ponto-mapa");
+    if (!p) return;
+    var da = [];
+    grupos.forEach(function (g) { if (g.ibge === p.dataset.ibge) da = da.concat(g.itens); });
+    escolher(da[(da.indexOf(sel) + 1) % da.length], "mapa");
+  });
+
   var pedido = 0;
   function desenhar() { if (!pedido) pedido = requestAnimationFrame(function () { pedido = 0; pintar(); }); }
   function pintar() {
     if (!mapa.offsetWidth) return;
     camada.setAttribute("transform", "translate(" + tx + " " + ty + ") scale(" + z + ")");
     hastes.textContent = "";
-    var a = livre(), postas = [ocupado(document.querySelector('.zoom'))], linhas = [], cidades = [];
+    var a = livre(), postas = [ocupado(document.querySelector('.controles'))], linhas = [], cidades = [], nomes = comNomes(a);
+    botaoNomes.textContent = nomes ? "Ocultar nomes" : "Mostrar nomes";
     grupos.forEach(function (g) {
       g.px = g.x * z + tx; g.py = g.y * z + ty; g.on = g.itens.indexOf(sel) >= 0;
+      g.mostra = nomes || g.on || g.ibge === olhado;
       g.ponto.style.transform = "translate(" + g.px + "px," + g.py + "px)";
       cidades.push({ x: g.px - 10, y: g.py - 10, w: 20, h: 20, de: g.ibge });
     });
@@ -231,7 +267,7 @@
     // quem está escolhido e quem fecha antes escolhe lugar primeiro
     grupos.slice().sort(function (p, q) { return q.on - p.on || p.itens[0].seg - q.itens[0].seg; }).forEach(function (g) {
       var melhor = null;
-      var dentro = g.px > a.l - 30 && g.px < a.r + 30 && g.py > a.t - 30 && g.py < a.b + 30;
+      var dentro = g.mostra && g.px > a.l - 30 && g.px < a.r + 30 && g.py > a.t - 30 && g.py < a.b + 30;
       // a escolhida aparece sempre: sem lugar limpo, pode cobrir outra cidade
       for (var folga = 0; dentro && !melhor && folga < (g.on ? 2 : 1); folga++) dists.forEach(function (d) {
         if (melhor && melhor.nota < d) return;
@@ -249,7 +285,6 @@
       });
       g.tag.classList.toggle("on", g.on);
       g.tag.hidden = !melhor;
-      g.ponto.title = g.quem;
       if (!melhor) return;
       postas.push(melhor.r);
       linhas.push({ p: { x: g.px, y: g.py }, q: melhor.e });
@@ -317,7 +352,7 @@
   }, { passive: false });
   var arrasto = null;
   mapa.addEventListener("pointerdown", function (ev) {
-    if (ev.pointerType !== "mouse" || ev.button || ev.target.closest("button")) return;
+    if (ev.pointerType !== "mouse" || ev.button || ev.target.closest("button,.ponto-mapa")) return;
     arrasto = { x: ev.clientX - tx, y: ev.clientY - ty };
     mapa.setPointerCapture(ev.pointerId);
     mapa.classList.add("puxando");
