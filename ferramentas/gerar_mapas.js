@@ -31,6 +31,7 @@ const ponto = ([lon, lat]) => [Math.round((lon + 41.45) * 199.24), Math.round((-
 function traco(coords) {   // anéis em coordenadas inteiras relativas: metade do tamanho das absolutas
   let d = "";
   for (const poly of coords) for (const r of poly) {
+    if (r[0][0] > -34) continue;   // Fernando de Noronha e Trindade: a 350 km ou mais da costa, viram um ponto solto no mar
     const p = r.map(ponto).filter((q, i, a) => !i || q[0] !== a[i - 1][0] || q[1] !== a[i - 1][1]);
     if (p.length > 1 && p[0][0] === p[p.length - 1][0] && p[0][1] === p[p.length - 1][1]) p.pop();
     if (p.length < 3) continue;
@@ -41,7 +42,7 @@ function traco(coords) {   // anéis em coordenadas inteiras relativas: metade d
 const caixa = (geo) => {
   let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
   geo.coordinates.forEach((q) => q.forEach((r) => r.forEach((c) => {
-    if (c[0] > -34) return;   // ilhas oceânicas não entram no enquadramento
+    if (c[0] > -34) return;
     const [x, y] = ponto(c); x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
   })));
   return [x0, y0, x1, y1];

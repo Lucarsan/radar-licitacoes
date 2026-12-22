@@ -381,7 +381,7 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .divisa{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linejoin:round;pointer-events:none}
 .mapa line{stroke:var(--fg);stroke-width:2}
 #pinos{position:absolute;left:0;top:0}
-.ponto-mapa{position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 1px 4px rgba(18,32,43,.45)}
+.ponto-mapa{cursor:pointer;position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 1px 4px rgba(18,32,43,.45)}
 .ponto-mapa.urg{background:#e5341d}
 .ponto-mapa.chama::before,.ponto-mapa.chama::after{content:"";position:absolute;inset:-3px;border-radius:50%;background:#e5341d;z-index:-1;animation:chama 2.4s ease-out infinite}
 .ponto-mapa.chama::after{animation-delay:1.2s}
@@ -393,7 +393,9 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .tag.urg b{color:var(--urg)}
 .tag.on{background:var(--accent);z-index:2}.tag.on,.tag.on.urg,.tag.on b{color:#fff}
 .tag.on.urg{background:#cf2b13}
-.zoom{position:absolute;left:490px;bottom:20px;display:grid;background:#fff;border-radius:var(--pil);box-shadow:var(--sombra);overflow:hidden}
+.controles{position:absolute;left:490px;bottom:20px;display:flex;align-items:flex-end;gap:8px}
+#nomes{min-height:44px;border:0;box-shadow:var(--sombra)}
+.zoom{display:grid;background:#fff;border-radius:var(--pil);box-shadow:var(--sombra);overflow:hidden}
 .zoom button{width:44px;height:44px;border:0;border-radius:0;padding:0;font-size:22px;font-weight:500;line-height:1}
 .painel{position:absolute;z-index:3;left:20px;top:84px;bottom:20px;width:450px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b5c0c7 transparent;background:#fff;border-radius:26px;box-shadow:0 6px 26px rgba(18,32,43,.24);padding:10px}
 .estados .folha{left:0;right:auto;width:560px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 90px);overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px}
@@ -454,7 +456,7 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .f-itens b{white-space:nowrap}
 .f-arqs li{padding:3px 0}
 [data-vista=mapa] .painel{display:none}
-[data-vista=mapa] .zoom{left:20px}
+[data-vista=mapa] .controles{left:20px}
 [data-vista=lista] .mapa{visibility:hidden}
 [data-vista=lista] .painel{width:auto;right:20px}
 .com-ficha [data-vista=lista] .painel{right:440px}
@@ -471,7 +473,7 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
   .no-mapa .seg span{padding:0 10px}
   .no-mapa .solto > summary,.filtros > .dd{padding:0 13px}
   .painel{width:380px}
-  .zoom{left:416px}
+  .controles{left:416px}
   .ficha{width:360px}
   .com-ficha [data-vista=lista] .painel{right:400px}
 }
@@ -489,7 +491,7 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
   .filtros .seg label{flex:1 0 auto;text-align:center}
   .vista{flex:1 1 100%;margin:0}.vista label{flex:1;text-align:center}
   .mapa{position:relative;height:112vw;max-height:600px}
-  .zoom{left:auto;right:12px;bottom:14px}[data-vista=mapa] .zoom{left:auto}
+  .controles{left:auto;right:12px;bottom:14px;flex-direction:row-reverse}[data-vista=mapa] .controles{left:auto}
   .tag{padding:3px 10px;border-radius:13px}.tag b{font-size:13px;max-width:160px}.tag span{font-size:12px}
   .painel,[data-vista=lista] .painel,.com-ficha [data-vista=lista] .painel{position:relative;inset:auto;width:auto;margin:0 12px 24px}
   [data-vista=lista] .mapa{display:none}

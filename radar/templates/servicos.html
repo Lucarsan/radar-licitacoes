@@ -3,9 +3,9 @@
 {% set rodando = tarefa.nome and not tarefa.fim %}
 {% block title %}Oportunidades de sistemas{% endblock %}
 {% block classe %}no-mapa{% endblock %}
-{% block cabeca %}<script src="/static/mapas/brasil.js?v=1" defer></script>
-{% for uf in ufs %}<script src="/static/mapas/{{ uf }}.js?v=1" defer></script>
-{% endfor %}<script src="/static/mapa.js?v=2" defer></script>{% endblock %}
+{% block cabeca %}<script src="/static/mapas/brasil.js?v=2" defer></script>
+{% for uf in ufs %}<script src="/static/mapas/{{ uf }}.js?v=2" defer></script>
+{% endfor %}<script src="/static/mapa.js?v=3" defer></script>{% endblock %}
 {% block status %}{% if ultima %}Última busca no PNCP: {{ dt(ultima) }}, olhando {{ ufs_extenso }}{% else %}O robô ainda não rodou{% endif %}{% endblock %}
 {% block menu_pe %}<form method="post" action="/atualizar"><input type="hidden" name="voltar" value="servicos">
   <button {{ 'disabled' if rodando }}>{{ 'Sincronizando…' if rodando else 'Sincronizar agora' }}</button></form>{% endblock %}
@@ -54,7 +54,8 @@
   <div class="mapa" id="mapa" aria-label="Mapa ({{ ufs_extenso }}) com os órgãos que têm licitação aberta">
     <svg id="mapa-svg" aria-hidden="true"></svg>
     <div id="pinos"></div>
-    <div class="zoom"><button type="button" data-zoom="1.5" aria-label="Aproximar">+</button><button type="button" data-zoom="0.667" aria-label="Afastar">−</button></div>
+    <div class="controles"><div class="zoom"><button type="button" data-zoom="1.5" aria-label="Aproximar">+</button><button type="button" data-zoom="0.667" aria-label="Afastar">−</button></div>
+      <button type="button" id="nomes">Ocultar nomes</button></div>
   </div>
 
   <section class="painel" aria-label="Lista de licitações">
