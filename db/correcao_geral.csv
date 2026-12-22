@@ -1332,3 +1332,8 @@ Oferecer atualizacao autornatica de versao;Geral;Folha de pagamento / RH
 Permitir as atualizacoes de licenca de uso automaticamente, buscando as informacoes remotamente;Geral;Folha de pagamento / RH
 Fornecer uma interacao com o usuario por meio de interface web;Geral;Folha de pagamento / RH
 Oferecer atualizacao automatica de versao, com verificacao remota de novas versoes disponiveis e atualizacao automatica ao iniciar o sistema;Geral;Folha de pagamento / RH
+Permitir o registro de ocorrencias durante a viagem;Geral;Frota / combustível
+Ter funcionalidade que permita o registro do horario de chegada nos destinos;Geral;Frota / combustível
+Relatorio da ficha do proprietario;Geral;Gestão comercial de água (faturamento, leitura)
+Possibilidade de avaliar os terceirizados na zelado ria e poder emitir notificacoes aos mesmos;Geral;Gestão e fiscalização de contratos
+Permite a associacao dos campos customizados a arvore organizacional do cliente, evitando assim exibir campos desnecessarios conforme o tipo de documento;Geral;Gestão de documentos / digitalização
