@@ -48,7 +48,7 @@ a:hover{text-decoration:underline}
 .mais .folha .dd{width:100%}
 
 /* todo <select> vira este botão; a lista que desce tem o mesmo desenho (static/menus.js) */
-.dd-nativo{position:absolute !important;width:1px !important;height:1px !important;min-height:0 !important;padding:0 !important;border:0 !important;opacity:0;pointer-events:none}
+.dd-nativo{display:none !important}
 .dd{display:inline-flex;align-items:center;justify-content:space-between;text-align:left;font-weight:600;max-width:100%}
 .dd-lista{position:fixed;z-index:60;max-width:min(420px,calc(100vw - 16px));overflow-y:auto;background:#fff;border-radius:var(--pil);padding:8px;box-shadow:0 10px 32px rgba(18,32,43,.28);display:flex;flex-direction:column;gap:2px}
 .dd-lista button{flex:none;border:0;background:none;text-align:left;border-radius:18px;padding:9px 16px;font-size:15px;font-weight:500}
@@ -491,3 +491,6 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .panel{scroll-margin-top:16px}
 @media (max-width:820px){.lic-cab{padding:20px}.lic-cab h1{font-size:26px}}
 @media (prefers-reduced-motion:reduce){*{transition:none !important}.ponto-mapa.chama::before,.ponto-mapa.chama::after{animation:none;transform:scale(2);opacity:.3}.ponto-mapa.chama::after{display:none}}
+.tabela-lics{position:relative}
+@media (max-width:820px){table.tbl{display:block}}
+@media (max-width:900px){.mais{position:static}.mais .folha{left:12px;right:12px;top:auto;width:auto;margin-top:6px}}
