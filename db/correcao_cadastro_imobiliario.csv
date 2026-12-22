@@ -1,0 +1,64 @@
+requisito;de;para
+Possuir funcoes de zoom-in, zoom-out e exibicao panoramica;Cadastro imobiliário / geoprocessamento;(juntado em: Exibir o mapa cadastral do municipio no navegador, com imagem de satelite ou mapa de ruas ao fundo, aproximar, afastar, arrastar, vista geral e voltar/avancar enquadramentos)
+Permitir a atualizacao digital das feicoes;Cadastro imobiliário / geoprocessamento;(juntado em: Permitir a atualizacao digital das feicoes (mover, criar e apagar vertices, excluir e restaurar))
+Permite a inclusao, exclusao e edicao, individual ou em massa, dos dados geograficos, alem da atualizacao digital das feicoes diretamente na plataforma;Cadastro imobiliário / geoprocessamento;(juntado em: Edicao em massa dos dados geograficos e dos atributos das feicoes)
+Exibir o mapa cadastral do municipio no navegador, com imagem de satelite ou mapa de ruas ao fundo, aproximar, afastar, arrastar, vista geral e voltar/avancar enquadramentos;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Permitir ligar e desligar cada camada cadastral e tematica, com legenda;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Pesquisa unica no mapa por inscricao imobiliaria, endereco, nome do contribuinte, quadra, logradouro, bairro, loteamento e setor, levando o mapa ao desenho encontrado;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Localizar o imovel por endereco ou por coordenadas no mapa;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Informar a escala, as coordenadas geograficas e UTM do ponto e a posicao do usuario por GPS;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Consulta de todos os dados do imovel (cadastro, titulares, fotos, debitos) clicando no lote;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Imprimir o mapa ou a planta de quadra em PDF, com legenda, escala e identificacao dos imoveis;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Visualizacao tridimensional das edificacoes, com altura pelo numero de pavimentos, inclinacao e rotacao;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Mapa publico na internet para qualquer cidadao navegar, sem dados pessoais;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Lembrar, por usuario, as camadas, o fundo e a posicao do mapa em qualquer computador;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Desenhar no mapa poligonos, linhas e pontos (distritos, setores, bairros, loteamentos, quadras, lotes, edificacoes, eixos de logradouro, faces e unidades);(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Permitir a atualizacao digital das feicoes (mover, criar e apagar vertices, excluir e restaurar);(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Encaixar o desenho nos vertices vizinhos e informar numericamente o comprimento de cada lado;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Dividir um lote por uma linha e unir lotes da mesma quadra;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Criar lotes pelas medidas de testada e profundidade, gerar os lotes que faltam de uma quadra e ocupar a sobra da quadra;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Calculo automatico da area, do perimetro e da testada de cada desenho;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Consistencia topologica: impedir sobreposicao entre lotes, exigir lote dentro da quadra e quadra dentro do setor, corrigir geometria invalida e recusar desenho fora do municipio;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Historico de cada desenho com autor, data e versao anterior, e desfazer/refazer a operacao completa;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Revisao dos desenhos: rascunho, em revisao, aprovado e devolvido com comentario no mapa, com permissao propria de revisor;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Criar camadas tematicas proprias (ponto, linha ou area), com atributos, cores e rotulo, a partir de modelos prontos (zoneamento, areas de risco, iluminacao publica, equipamentos, coleta de lixo);(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Edicao em massa dos dados geograficos e dos atributos das feicoes;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Vincular com poucos cliques o imovel ja cadastrado ao lote ou a edificacao no mapa, com a area calculada;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Associar os imoveis a distritos, setores e bairros automaticamente pela localizacao no mapa, ou manualmente;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Numerar os lotes de uma quadra em sequencia e indicar as unidades de cada edificacao;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Apontar divergencias entre o desenho e o cadastro: area do terreno, testada, area construida, construcao nao cadastrada, lote sem imovel, imovel sem desenho, bairro divergente;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Apontar inconsistencias do proprio cadastro, como inscricoes e logradouros repetidos e dados que faltam;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Estimar o impacto na arrecadacao das divergencias encontradas;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Painel de cobertura do mapeamento por distrito e setor e relacao das pendencias, exportavel em planilha;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Aprovar ou rejeitar as alteracoes cadastrais por usuario autorizado, com o lancamento automatico das aprovadas no cadastro tributario;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Alterar imoveis em massa por planilha, com previa linha a linha antes de confirmar;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Conferir face de quadra e segmento de logradouro e mostrar no mapa o valor do metro quadrado da planta de valores;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Mapas tematicos prontos: inadimplencia, valor venal por m2, isentos e imunes, terrenos vagos, sem CIB, uso do solo, tempo sem alteracao cadastral;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Exigir permissao especifica para ver no mapa dados protegidos por sigilo fiscal;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Servicos urbanos no mapa (coleta, iluminacao, pavimentacao): lotes atendidos e nao atendidos pela distancia, com planilha;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Simular a contribuicao de melhoria de uma obra, com faixas de influencia e rateio por testada, area ou valor venal;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Exibir no mapa os estabelecimentos economicos ligados aos imoveis, por atividade e situacao;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Importar arquivos vetoriais (shapefile, GeoPackage, KML/KMZ, GeoJSON, GPX, DXF e planilha com coordenadas), com previa no mapa e conversao para SIRGAS 2000;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Relatorio da importacao com feicoes gravadas, vinculadas, ja existentes e recusadas com o motivo, sem duplicar o mesmo arquivo;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Exportar as camadas em shapefile, GeoPackage, GeoJSON, KML, DXF e CSV, em SIRGAS 2000 ou UTM, sem dados pessoais;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Sobrepor ortofoto ou imagem de drone georreferenciada (GeoTIFF) ao mapa, com opacidade, brilho e contraste;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Comparar duas imagens da mesma area lado a lado, com divisoria deslizante;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Receber ortomosaico de grande volume (ate 200 GB) e converter para leitura parcial pela web (COG);(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Carregar logradouros e edificacoes de bases publicas (OpenStreetMap) como sugestoes para aceitar ou rejeitar;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+API REST em JSON para outros sistemas consultarem e enviarem imoveis, feicoes e alteracoes aprovadas;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Banco de dados com indice espacial e geometrias de ponto, linha e poligono;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Cadastro do imovel com localizacao (logradouro, numero, bairro, distrito, setor, quadra, lote, face, loteamento, condominio e coordenadas) e caracteristicas fisicas;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Informacoes complementares do imovel: ligacao de agua e medidor, inscricao anterior, matricula, cartorio e tombamento;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Vincular ao imovel proprietario, coproprietarios, possuidor e inquilino, com historico e transferencia de titularidade;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Fotos, croquis e documentos ligados ao imovel;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Desativar e reativar imovel, com motivo;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Emitir o boletim de cadastro imobiliario (BCI) do imovel;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Filtros avancados e relacao de imoveis em PDF e em planilha eletronica;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Guardar o historico de todas as alteracoes cadastrais do imovel e permitir averbacoes com data e hora;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Desmembrar e remembrar imoveis pelo mapa ou pela ficha, com consulta dos processos;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Replicar um imovel e cadastrar em massa as unidades de um loteamento ou condominio;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Cadastro de bairros, distritos, setores, quadras e logradouros (nome oficial, popular e anterior), com relacoes em PDF e planilha;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Importar a base de imoveis do sistema atual da prefeitura (planilha ou CSV);(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Coleta em campo pelo celular: ficha do imovel, medidas, fotos e coordenada, com roteiro por quadra e controle de visitas;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Gerar o arquivo de envio dos imoveis ao SINTER/CIB (ndJSON no leiaute da Receita Federal) e guardar o CIB devolvido;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
+Restringir o acesso por perfil: quem consulta, quem desenha, quem revisa, quem aprova e quem administra;(novo: lido nos TRs de geoprocessamento/cadastro);Cadastro imobiliário / geoprocessamento
