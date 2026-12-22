@@ -3,7 +3,7 @@
       é ele que vai no formulário e que dispara o "change".
    2. Os quadros <details class="solto"> (Menu, Filtros) fecham ao clicar fora ou apertar Esc. */
 (function () {
-  var aberta = null;   // {select, botao, lista}
+  var aberta = null;   // {select, botao, lista, rotulos}
 
   function fechar(foco) {
     if (!aberta) return;
@@ -50,7 +50,7 @@
       lista.style.top = r.bottom + 6 + "px";
     }
     botao.setAttribute("aria-expanded", "true");
-    aberta = { select: sel, botao: botao, lista: lista };
+    aberta = { select: sel, botao: botao, lista: lista, rotulos: Array.prototype.slice.call(sel.labels || []) };
     var atual = lista.querySelector('[aria-selected="true"]') || lista.querySelector("button");
     if (atual) atual.focus();
     lista.addEventListener("keydown", function (ev) {
@@ -69,9 +69,9 @@
   function vestir(sel) {
     if (sel.multiple || sel.dataset.vestido) return;
     sel.dataset.vestido = "1";
-    var rotulo = sel.getAttribute("aria-label");
-    if (!rotulo && sel.labels && sel.labels[0]) {
-      rotulo = Array.prototype.map.call(sel.labels[0].childNodes, function (n) { return n.nodeType === 3 ? n.textContent : ""; }).join(" ").trim();
+    var rotulo = sel.getAttribute("aria-label"), rotulos = Array.prototype.slice.call(sel.labels || []);
+    if (!rotulo && rotulos[0]) {
+      rotulo = Array.prototype.map.call(rotulos[0].childNodes, function (n) { return n.nodeType === 3 ? n.textContent : ""; }).join(" ").trim();
     }
     var botao = document.createElement("button");
     botao.type = "button";
@@ -89,13 +89,15 @@
     sel.addEventListener("atualizar", mostrar);
     if (sel.form) sel.form.addEventListener("reset", function () { setTimeout(mostrar); });
     sel.classList.add("dd-nativo");
-    sel.tabIndex = -1;
-    sel.setAttribute("aria-hidden", "true");
-    sel.addEventListener("focus", function () { botao.focus(); });
     sel.insertAdjacentElement("afterend", botao);
-    botao.addEventListener("click", function (ev) {
+    function alternar(ev) {
       ev.preventDefault();
-      if (aberta && aberta.select === sel) fechar(true); else abrir(sel, botao);
+      if (aberta && aberta.select === sel) fechar(true); else if (!botao.disabled) abrir(sel, botao);
+    }
+    botao.addEventListener("click", alternar);
+    // clicar no título do campo abre a lista arredondada; sem isto o navegador abriria a dele, reta
+    rotulos.forEach(function (l) {
+      l.addEventListener("click", function (ev) { if (!botao.contains(ev.target)) alternar(ev); });
     });
     botao.addEventListener("keydown", function (ev) {
       if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); abrir(sel, botao); }
@@ -105,7 +107,7 @@
   document.querySelectorAll("select").forEach(vestir);
 
   document.addEventListener("pointerdown", function (ev) {
-    var naLista = aberta && (aberta.lista.contains(ev.target) || aberta.botao.contains(ev.target));
+    var naLista = aberta && (aberta.lista.contains(ev.target) || aberta.botao.contains(ev.target) || aberta.rotulos.some(function (l) { return l.contains(ev.target); }));
     if (naLista) return;
     fechar();
     document.querySelectorAll("details.solto[open]").forEach(function (d) { if (!d.contains(ev.target)) d.open = false; });
