@@ -1,0 +1,37 @@
+requisito;de;para
+Cadastro dos servicos, links e tags;Carta de serviços;"(juntado em: Cadastro e gerenciamento de servicos publicos; Cadastro de links; Cadastro de tags)"
+Ser mostrada uma pagina que contenha pelo menos os seguintes servicos;Carta de serviços;(removido: titulo da lista do portal tributario, ja coberta em Portal do contribuinte)
+Cadastrar formularios eletronicos dinamicos, cada um dos formularios devera ser atribuido posteriormente a uma etapa, formando uma sequencia de processos a serem executados no fluxo;Carta de serviços;(removido: central de chamados de TI do Estado, nao e carta de servicos)
+Cadastro de links;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Cadastro de tags;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Vinculacao do perfil do usuario a que cada servico se destina;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Permitir avaliacao do ouvidor na pagina da carta de servicos;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Relatorios estatisticos de servicos mais acessados e avaliados;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Relatorio com modelo em branco padrao de cadastro;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Geracao automatica de relatorios de criticas, alertas e pendencias da carta de servicos;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Elaboracao de pagina web, publica e responsiva, contendo todos os servicos cadastrados;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Detalhamento de cada servico conforme o art. 7 da Lei 13.460/2017: requisitos, documentos, etapas, prazos, taxas, formas de prestacao e setor responsavel;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Categorizacao dos servicos por area (saude, educacao, financas, assistencia);(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Indicacao do local de atendimento presencial, horario e link para servico digital;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Busca rapida de servicos por palavra-chave, tag, categoria e orgao prestador;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Avaliacao de satisfacao do usuario sobre a prestacao de cada servico;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Download e impressao da carta de servicos em PDF consolidado;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Solicitacao online do servico com formulario eletronico proprio, envio de documentos e numero de protocolo;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Acompanhamento da solicitacao pelo cidadao, com situacao e historico por etapa;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Agendamento online do atendimento, com confirmacao, cancelamento e reagendamento;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Avisos ao cidadao por e-mail e no aplicativo sobre andamento, agendamentos e pendencias;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Emissao de documentos digitais do atendimento (comprovantes, declaracoes, certidoes) em PDF com QR Code e codigo de validacao;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Cadastro do cidadao com login proprio, atualizacao dos dados e preferencias de comunicacao;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Registro dos atendimentos presenciais do balcao, com cadastro de usuarios, tipos de atendimento e relatorio estatistico;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Participacao do cidadao em consultas publicas e enquetes propostas pela casa;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Criacao de questionarios de avaliacao com varias perguntas e escalas (satisfacao, NPS, multipla escolha e texto), versionados e ligados a unidades e pontos de atendimento;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Cadastro de areas, unidades, pontos de atendimento e atendentes com foto, ativados e inativados sem perda do historico;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Avaliacao por QR Code proprio de cada unidade ou ponto de atendimento, sem aplicativo e sem cadastro, com cartaz para impressao;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Coleta de avaliacoes em tablet ou totem (modo quiosque), com funcionamento sem internet e sincronizacao sem duplicidade;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Painel de satisfacao em tempo real com indice, NPS, distribuicao, evolucao historica, ranking e comparacao entre unidades, pontos e atendentes;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Filtros integrados por periodo, area, unidade, ponto, questionario, atendente e classificacao da avaliacao;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Relatorios de satisfacao por periodo e estrutura administrativa, com exportacao em CSV, XLSX e PDF;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Alerta automatico ao gestor quando for registrada avaliacao critica, conforme limite configurado;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Bloqueio de respostas em serie e de mais de uma resposta para o mesmo atendimento;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Acesso da equipe restrito aos resultados da propria unidade;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
+Integracao por API com os sistemas do orgao, com vinculo opcional da pesquisa ao atendimento;(novo: lido nos TRs de carta de servicos, balcao do cidadao e pesquisa de satisfacao);Carta de serviços
