@@ -20,15 +20,20 @@ def _titulo_caso(s):
     return " ".join(out)
 
 
-def orgao(nome, unidade="", municipio=""):
-    """Nome curto do órgão, como a gente fala: Prefeitura de X, Câmara de X, Governo do Estado."""
+def orgao(nome, unidade="", municipio="", uf="CE"):
+    """Nome curto do órgão, como a gente fala: Prefeitura de X, Câmara de X, Governo do Estado.
+    Fora do Ceará leva a sigla: Prefeitura de Picos, PI."""
+    if uf and uf != "CE":
+        return f"{orgao(nome, unidade, municipio)}, {uf}"
     n, u = norm(nome or ""), norm(unidade or "")
     mun = municipio or ""
     if "ASSEMBLEIA LEGISLATIVA" in n:
         return "Assembleia Legislativa"
+    if re.search(r"\bCAMARA (DOS DEPUTADOS|LEGISLATIVA)\b", n):
+        return "Câmara dos Deputados" if "DEPUTADOS" in n else "Câmara Legislativa"
     if re.search(r"\bCAMARA\b", n) and mun:
         return f"Câmara de {mun}"
-    if re.match(r"(GOVERNO DO )?ESTADO DO CEARA", n):
+    if re.match(r"(GOVERNO DO )?ESTADO D[AEO]\b", n):
         return "Governo do Estado" if not u or "GOVERNO" in u or u == n else _corta(_titulo_caso(unidade.strip()), 34)
     if mun and re.search(r"\bFUNDO MUNICIPAL\b", n):
         area = re.search(r"FUNDO MUNICIPAL (?:DE |DA |DO |DOS )?(SAUDE|EDUCACAO|ASSISTENCIA SOCIAL)", n)
@@ -49,7 +54,7 @@ def _corta(s, n):
 
 def frase(s):
     """Texto todo em maiúsculas vira frase normal; o que já vem escrito direito fica como está."""
-    s = " ".join((s or "").split())
+    s = re.sub(r"^\[[^\]]*\]\s*-\s*", "", " ".join((s or "").split()))   # "[Portal de Compras Públicas] - "
     letras = [c for c in s if c.isalpha()]
     if not letras or sum(c.isupper() for c in letras) / len(letras) < 0.5:
         return s
@@ -69,7 +74,7 @@ _PALAVRAS = (r"(?:contrata[çc][ãa]o|presta[çc](?:[ãa]o|[õo]es)|modelo de so
 _ADJ = (r"(?:\s+(?:especializad[ao]s?|t[ée]cnic[ao]s?|profissionais|continuad[ao]s?|cont[íi]nu[ao]s?|comuns?|tempor[áa]ri[ao]|"
         r"integrad[ao]s?|informatizad[ao]s?|tecnol[óo]gic[ao]s?|permanente|mensal|futur[ao]s?|eventua(?:l|is)|sob demanda|e(?=\s+eventua))|\s*,\s*sob demanda)*")
 _LIGA = r"(?:\s*,)?(?:\s+(?:de uma?|com|nos|nas|de|do|da|dos|das|para|por|pela|visando|com vistas|compost[ao]s? por|destinad[ao]s?|que|em|no ramo|na|no|ao|à|a|o|as|os))+\s+"
-_ABRE = re.compile(r"^(?:o presente \w+ tem (?:por|como) objeto|o objeto da presente \w+ [ée]|objeto\s*:|registro de pre[çc]os?" + _LIGA + r")\s*(?:a |o )?", re.I)
+_ABRE = re.compile(r"^(?:o presente \w+ tem (?:por|como) objeto|o objeto da presente \w+ [ée]|objeto\s*:|(?:sistema de )?registro de pre[çc]os?" + _LIGA + r")\s*(?:a |o )?", re.I)
 _PREFIXO = re.compile(rf"^(?:a |o )?(?:futuras? e eventua(?:l|is) |eventua(?:l|is) )?{_PALAVRAS}{_ADJ}(?:{_E}{_PALAVRAS}{_ADJ})*{_LIGA}", re.I)
 _FIM = re.compile(r"\s*(?:,|;|\.\s|–|\s-\s|\()|\s+(?:para (?:atender|atendimento|suprir|a secretaria|as secretarias|o munic|uso d)|"
                   r"visando|(?:no|em) modelo\b|destinad[ao]s? (?:a|ao|à|às)\b|de interesse|junto (?:a|à|ao)\b|conforme|nas condi|no munic[íi]pio|do munic[íi]pio|"

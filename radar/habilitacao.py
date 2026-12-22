@@ -257,7 +257,7 @@ def pendentes(conn, todas=False):
           AND (c.encerramento > %(agora)s OR ({encerradas.ACESSO_SQL}) = ANY(%(disp)s))
           AND (%(todas)s OR h.compra_id IS NULL OR h.versao < %(v)s
                OR (c.encerramento > %(agora)s AND h.lido_em < now() - interval '12 hours'))
-        ORDER BY coalesce(c.encerramento > %(agora)s, false) DESC, (c.modalidade_id = 8) DESC,
+        ORDER BY coalesce(c.encerramento > %(agora)s, false) DESC, (coalesce(c.uf, 'CE') = 'CE') DESC, (c.modalidade_id = 8) DESC,
                  coalesce(c.encerramento, c.publicado) DESC""",
         dict(agora=db.agora(), disp=list(encerradas.DISPUTAVEIS), todas=todas, v=VERSAO)).fetchall()
     conn.commit()

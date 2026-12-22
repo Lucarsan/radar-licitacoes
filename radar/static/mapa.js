@@ -1,10 +1,10 @@
-/* Oportunidades: mapa do Ceará com um pino por órgão, lista e ficha. O servidor manda todas as licitações abertas;
+/* Oportunidades: mapa dos estados marcados com um pino por órgão, lista e ficha. O servidor manda todas as licitações abertas;
    os filtros rodam aqui e ficam no endereço (dá para voltar e para salvar o link). */
 (function () {
   var palco = document.getElementById("palco"), mapa = document.getElementById("mapa"), svg = document.getElementById("mapa-svg"),
       pinos = document.getElementById("pinos"), lista = document.getElementById("lista"), form = document.getElementById("filtros"),
       ficha = document.getElementById("ficha"), corpo = document.getElementById("ficha-corpo"), painel = document.querySelector(".painel");
-  var NS = "http://www.w3.org/2000/svg", LARG = 842, ALT = 1026;
+  var NS = "http://www.w3.org/2000/svg", caixa;   // caixa = [x0, y0, x1, y1] dos estados marcados
   var URGENTE = 2 * 86400, CHAMANDO = 86400;
   var celular = matchMedia("(max-width:900px)");
   var L = Array.prototype.map.call(lista.children, function (el) {
@@ -122,14 +122,22 @@
     return pai.appendChild(p);
   }
   function montarMapa() {
-    traco(window.MAPA_CE.vizinhos, "viz", camada);
-    var m = window.MAPA_CE.municipios;
-    traco(Object.keys(m).map(function (k) { return m[k]; }).join(""), "borda", camada);
-    Object.keys(m).forEach(function (k) { municipios[k] = traco(m[k], "terra", camada); });
+    var marcados = Object.keys(window.MAPAS || {});
+    Object.keys(window.MAPA_BRASIL).forEach(function (uf) { if (marcados.indexOf(uf) < 0) traco(window.MAPA_BRASIL[uf], "viz", camada); });
+    marcados.forEach(function (uf) {
+      var c = window.MAPAS[uf].caixa;
+      caixa = caixa ? [Math.min(caixa[0], c[0]), Math.min(caixa[1], c[1]), Math.max(caixa[2], c[2]), Math.max(caixa[3], c[3])] : c;
+      traco(window.MAPAS[uf].contorno, "borda", camada);
+    });
+    marcados.forEach(function (uf) {
+      var m = window.MAPAS[uf].municipios;
+      Object.keys(m).forEach(function (k) { municipios[k] = traco(m[k], "terra", camada); });
+    });
+    if (marcados.length > 1) marcados.forEach(function (uf) { traco(window.MAPAS[uf].contorno, "divisa", camada); });
     svg.appendChild(camada); svg.appendChild(hastes);
   }
 
-  var z = 1, tx = 0, ty = 0;   // posição na tela = ponto do mapa * z + (tx, ty)
+  var z = 1, tx = 0, ty = 0, zMin = 0.25;   // posição na tela = ponto do mapa * z + (tx, ty)
   function livre() {   // pedaço do mapa que não está embaixo dos painéis
     var r = mapa.getBoundingClientRect(), l = 16, t = 16, rr = r.width - 16, b = r.height - 16;
     if (!celular.matches) {
@@ -141,12 +149,14 @@
   }
   function enquadrar() {
     var a = livre(), larg = Math.max(80, a.r - a.l), alt = Math.max(80, a.b - a.t);
-    z = Math.min(larg / LARG, alt / ALT) * 0.97;
-    tx = a.l + (larg - LARG * z) / 2;
-    ty = a.t + (alt - ALT * z) / 2;
+    var w = caixa[2] - caixa[0], h = caixa[3] - caixa[1];
+    z = Math.min(larg / w, alt / h) * 0.95;
+    zMin = z / 3;
+    tx = a.l + (larg - w * z) / 2 - caixa[0] * z;
+    ty = a.t + (alt - h * z) / 2 - caixa[1] * z;
   }
   function aproximar(f, px, py) {
-    var novo = Math.max(0.25, Math.min(9, z * f));
+    var novo = Math.max(zMin, Math.min(9, z * f));
     tx = px - (px - tx) * novo / z; ty = py - (py - ty) * novo / z; z = novo;
     desenhar();
   }
@@ -216,12 +226,14 @@
       cidades.push({ x: g.px - 10, y: g.py - 10, w: 20, h: 20, de: g.ibge });
     });
     Object.keys(municipios).forEach(function (k) { municipios[k].classList.toggle("on", !!sel && sel.ibge === k); });
+    // com muitos pinos, haste comprida vira emaranhado: quem não acha lugar perto fica só com o ponto (aparece ao aproximar)
+    var dists = grupos.length > 14 ? [18, 40, 66, 96] : [18, 40, 66, 96, 130, 170, 215];
     // quem está escolhido e quem fecha antes escolhe lugar primeiro
     grupos.slice().sort(function (p, q) { return q.on - p.on || p.itens[0].seg - q.itens[0].seg; }).forEach(function (g) {
       var melhor = null;
       var dentro = g.px > a.l - 30 && g.px < a.r + 30 && g.py > a.t - 30 && g.py < a.b + 30;
       // a escolhida aparece sempre: sem lugar limpo, pode cobrir outra cidade
-      for (var folga = 0; dentro && !melhor && folga < (g.on ? 2 : 1); folga++) [18, 40, 66, 96, 130, 170, 215].forEach(function (d) {
+      for (var folga = 0; dentro && !melhor && folga < (g.on ? 2 : 1); folga++) dists.forEach(function (d) {
         if (melhor && melhor.nota < d) return;
         for (var i = 0; i < 16; i++) {
           var ang = i * Math.PI / 8, cx = Math.cos(ang), cy = Math.sin(ang);
@@ -247,6 +259,27 @@
       hastes.appendChild(ln);
     });
   }
+
+  /* ---------- estados ---------- */
+  var fEst = document.getElementById("form-estados"), marcas = Array.prototype.slice.call(fEst.querySelectorAll("[name=uf]")),
+      inicio = marcas.filter(function (i) { return i.defaultChecked; }).map(function (i) { return i.value; }).join(" ");
+  function marcados() { return marcas.filter(function (i) { return i.checked; }).map(function (i) { return i.value; }); }
+  function estados() {
+    var m = marcados(), b = document.getElementById("mostrar-ufs");
+    b.disabled = !m.length || m.join(" ") === inicio;
+    b.textContent = !m.length ? "Marque pelo menos um" : m.length === 1 ? "Mostrar 1 estado" : "Mostrar " + m.length + " estados";
+    fEst.querySelectorAll("[data-ufs]").forEach(function (a) {
+      a.setAttribute("aria-pressed", a.dataset.ufs.split(" ").sort().join() === m.slice().sort().join() ? "true" : "false");
+    });
+  }
+  fEst.addEventListener("change", estados);
+  fEst.addEventListener("click", function (ev) {
+    var a = ev.target.closest("[data-ufs]");
+    if (!a) return;
+    marcas.forEach(function (i) { i.checked = a.dataset.ufs.split(" ").indexOf(i.value) >= 0; });
+    estados();
+  });
+  estados();
 
   /* ---------- ligações ---------- */
   function vista(v) {

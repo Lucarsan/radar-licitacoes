@@ -1,6 +1,6 @@
 # Radar de Licitações — LK Infortech
 
-Sistema que acompanha sozinho as licitações do Ceará no PNCP, cruza os itens com o catálogo de preços cotados e avisa no Telegram.
+Sistema que acompanha sozinho as licitações do Ceará (e dos outros estados marcados em Oportunidades) no PNCP, cruza os itens com o catálogo de preços cotados e avisa no Telegram.
 
 ## Como funciona
 

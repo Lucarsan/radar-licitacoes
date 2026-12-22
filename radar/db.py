@@ -88,7 +88,8 @@ DOCS_PADRAO = [
 
 PADRAO = {"imposto_pct": 7, "frete_pct": 3, "margem_min_pct": 10, "taxas_pct": 0, "desconto_sem_historico_pct": 20,
           "validade_proposta_dias": 60, "empresa": {}, "cidade_base_ibge": "2304400",
-          "raio_km": None, "modalidades": [8, 6, 7], "alertas_ativos": True, "resumo_hora": 7}
+          "raio_km": None, "modalidades": [8, 6, 7], "alertas_ativos": True, "resumo_hora": 7,
+          "ufs": ["CE"], "ufs_telegram": ["CE"], "ufs_buscadas": {}}  # estados: radar/estados.py
 
 
 def agora():
@@ -125,8 +126,8 @@ def preparar(conn):
     # depois de um deploy e travavam um ao outro (deadlock). Só roda a migração que ainda falta.
     existentes = {(t, c) for t, c in conn.execute(
         "SELECT table_name, column_name FROM information_schema.columns WHERE table_schema = current_schema()").fetchall()}
-    from . import modulos, plano, portais  # catálogo dos módulos do sistema de governo (import aqui: modulos usa db)
-    for m in MIGRACOES + modulos.MIGRACOES + portais.MIGRACOES + plano.MIGRACOES:
+    from . import estados, modulos, plano, portais  # catálogo dos módulos do sistema de governo (import aqui: modulos usa db)
+    for m in MIGRACOES + modulos.MIGRACOES + portais.MIGRACOES + plano.MIGRACOES + estados.MIGRACOES:
         x = re.match(r"ALTER TABLE (\w+) ADD COLUMN IF NOT EXISTS (\w+)", m)
         if x and (x.group(1), x.group(2)) in existentes:
             continue
@@ -144,6 +145,7 @@ def preparar(conn):
         seed = "\n".join(l for l in seed.splitlines() if l.strip() not in ("BEGIN;", "COMMIT;"))
         conn.execute(seed)
     conn.commit()
+    estados.carregar_municipios(conn)
 
 
 def cfg(conn):
@@ -167,8 +169,19 @@ def set_cfg(conn, chave, valor):
                  (chave, json.dumps(valor, ensure_ascii=False)))
 
 
+def marcar_buscada(conn, uf, quando):
+    """Anota que a lista do estado ficou completa (soma na config sem apagar o que a tela mudou no meio da rodada)."""
+    conn.execute("""INSERT INTO config(chave, valor, atualizado) VALUES ('ufs_buscadas', jsonb_build_object(%s::text, %s::text), now())
+                    ON CONFLICT (chave) DO UPDATE SET valor = config.valor || excluded.valor, atualizado = now()""",
+                 (uf, quando.isoformat(timespec="seconds")))
+
+
+def data_pncp(s):
+    return datetime.fromisoformat(s) if s else None
+
+
 def distancias(conn, base_ibge):
-    """{ibge: km até a cidade-base} para todos os municípios do CE."""
+    """{ibge: km até a cidade-base} para todos os municípios do Brasil."""
     rows = conn.execute("SELECT ibge, lat, lon FROM municipios").fetchall()
     pos = {r[0]: (r[1], r[2]) for r in rows}
     if base_ibge not in pos:

@@ -1,6 +1,7 @@
 """Robô do radar: roda a cada 30 minutos (GitHub Actions).
 
-1. Busca no PNCP as licitações do Ceará com proposta em aberto, e na M2A as que ainda não chegaram ao PNCP.
+1. Busca no PNCP as licitações do Ceará com proposta em aberto (e as de sistemas dos outros estados marcados na tela),
+   e na M2A as que ainda não chegaram ao PNCP.
 2. Baixa os itens das novas (e das que foram alteradas).
 3. Cruza com o catálogo e calcula margens.
 4. Lista os arquivos (edital, termo de referência) das que deram match.
@@ -12,7 +13,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, duplicadas, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
+from . import db, duplicadas, estados, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -20,8 +21,7 @@ PAINEL = os.environ.get("PAINEL_URL", "").rstrip("/")
 MAX_ALERTAS = 8
 
 
-def _ts(s):
-    return datetime.fromisoformat(s) if s else None
+_ts = db.data_pncp
 
 
 def gravar_compras(conn, lista):
@@ -213,9 +213,14 @@ def alertar_novas(conn, cfg, primeira):
     return enviados
 
 
+def _cidade(o):
+    """Cidade, com a sigla quando não é do Ceará."""
+    return o["municipio"] if (o["uf"] or estados.BASE) == estados.BASE else f"{o['municipio']}/{o['uf']}"
+
+
 def msg_sistema(o):
     agora = db.agora()
-    linhas = [f"<b>Sistema pronto pra disputar em {e(o['municipio'])}</b>", e(o["orgao"]),
+    linhas = [f"<b>Sistema pronto pra disputar em {e(_cidade(o))}</b>", e(o["orgao"]),
               f"{e(o['modalidade'])}" + (f" | {e(o['plataforma'])}" if o["plataforma"] else ""),
               f"Propostas até {dt(o['encerramento'])} ({falta(o['encerramento'], agora)})",
               f"Valor estimado: {brl(o['valor'], 0) if o['valor'] else 'não informado'}", "",
@@ -227,7 +232,9 @@ def msg_sistema(o):
 
 def alertar_sistemas(conn, cfg):
     """Licitações de sistemas que pedem só módulos prontos e ainda não foram avisadas."""
-    ops = [o for o in modulos.abertas(conn, cfg) if o["situacao"] == "pode" and not o["notificado"]]
+    avisa = estados.telegram(cfg)
+    todas = [o for o in modulos.abertas(conn, cfg, ufs=list(estados.NOMES)) if o["situacao"] == "pode" and not o["notificado"]]
+    ops = [o for o in todas if (o["uf"] or estados.BASE) in avisa]
     habilitacao.marcar(conn, ops)
     enviados = 0
     if cfg.get("alertas_ativos", True):
@@ -237,8 +244,8 @@ def alertar_sistemas(conn, cfg):
         if len(ops) > MAX_ALERTAS:
             telegram.enviar(conn, f"E mais {len(ops) - MAX_ALERTAS} licitações com o sistema pronto." +
                                   (f'\n<a href="{PAINEL}/modulos">Abrir os módulos</a>' if PAINEL else ""))
-    if ops:
-        conn.execute("UPDATE compras SET notificado_sistema=true WHERE id = ANY(%s)", ([o["id"] for o in ops],))
+    if todas:  # as de estado que não avisa também ficam marcadas: ligar o estado depois não despeja as antigas
+        conn.execute("UPDATE compras SET notificado_sistema=true WHERE id = ANY(%s)", ([o["id"] for o in todas],))
     conn.commit()
     return enviados
 
@@ -287,12 +294,12 @@ def resumo_manha(conn, cfg):
         for o in ops[:5]:
             linhas.append(f"{e(o['municipio'])}: lucro {brl(o['lucro'], 0)}, {e(o['a']['rotulo'].lower())}, até {dt(o['encerramento'])}")
     try:
-        sis = modulos.abertas(conn, cfg)
+        sis = modulos.abertas(conn, cfg, ufs=estados.telegram(cfg))
         pode = [o for o in sis if o["situacao"] == "pode"]
         quase = [o for o in sis if o["situacao"] == "quase"]
         linhas += ["", f"<b>Sistemas</b>: sistema pronto em {len(pode)} das abertas; {len(quase)} ficam a 1 módulo."]
         for o in habilitacao.marcar(conn, pode[:5]):
-            linhas.append(f"{e(o['municipio'])}: {brl(o['valor'], 0) if o['valor'] else 'sem valor'}, até {dt(o['encerramento'])}. "
+            linhas.append(f"{e(_cidade(o))}: {brl(o['valor'], 0) if o['valor'] else 'sem valor'}, até {dt(o['encerramento'])}. "
                           + e(habilitacao.texto_juntar(o["lcc"])))
     except Exception as ex:  # o resumo não pode deixar de sair por causa dos módulos
         conn.rollback()
@@ -339,7 +346,7 @@ def rodar():
         conn.commit()
         novas, alteradas = gravar_compras(conn, lista)
         try:  # M2A: as dispensas aparecem lá semanas antes de chegar ao PNCP
-            m_novas, m_atual, m_junt = m2a.sincronizar(conn)
+            m_novas, m_atual, m_junt = m2a.sincronizar(conn, ["CE"] + estados.de_fora(cfg))
             novas += m_novas
             print(f"M2A: {len(m_novas)} novas, {len(m_atual)} atualizadas, {m_junt} já chegaram ao PNCP")
             db.registrar_fonte(conn, "M2A pública", True, f"{len(m_novas)} novas, {len(m_atual)} atualizadas", cid)
@@ -347,6 +354,16 @@ def rodar():
             conn.rollback()
             print("M2A falhou:", ex)
             db.registrar_fonte(conn, "M2A pública", False, ex, cid)
+        conn.commit()
+        try:
+            fora = estados.coletar(conn, cfg, mods, gravar_compras) if lista else None  # PNCP fora do ar: nem tenta
+            if fora:
+                novas += fora[0]
+                db.registrar_fonte(conn, "PNCP (outros estados)", not fora[2], fora[1], cid)
+        except Exception as ex:
+            conn.rollback()
+            print("outros estados falhou:", ex)
+            db.registrar_fonte(conn, "PNCP (outros estados)", False, ex, cid)
         conn.commit()
         n_itens = baixar_itens(conn)
         try:
@@ -409,7 +426,7 @@ def rodar():
         else:
             alertas = 0  # sem Telegram ligado: não acumula alertas antigos
             conn.execute("UPDATE compras SET notificado=true WHERE encerramento > %s", (db.agora(),))
-            ops = [o["id"] for o in modulos.abertas(conn, cfg) if o["situacao"] == "pode"]
+            ops = [o["id"] for o in modulos.abertas(conn, cfg, ufs=list(estados.NOMES)) if o["situacao"] == "pode"]
             conn.execute("UPDATE compras SET notificado_sistema=true WHERE id = ANY(%s)", (ops,))
         try:
             from . import raiox

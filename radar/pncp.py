@@ -34,7 +34,7 @@ def get(url, tentativas=5):
     raise RuntimeError(f"PNCP não respondeu: {url} ({erro})")
 
 
-def abertas(uf="CE", modalidades=(8, 6, 7)):
+def abertas(uf="CE", modalidades=(8, 6, 7), tentativas=5):
     """Contratações com prazo de proposta em aberto."""
     fim = (date.today() + timedelta(days=365)).strftime("%Y%m%d")
     out = []
@@ -42,7 +42,7 @@ def abertas(uf="CE", modalidades=(8, 6, 7)):
         p = 1
         while True:
             j = get(f"{BASE}/consulta/v1/contratacoes/proposta?dataFinal={fim}&uf={uf}"
-                    f"&codigoModalidadeContratacao={mod}&pagina={p}&tamanhoPagina=50")
+                    f"&codigoModalidadeContratacao={mod}&pagina={p}&tamanhoPagina=50", tentativas)
             if not j or not j.get("data"):
                 break
             out += j["data"]
@@ -52,10 +52,10 @@ def abertas(uf="CE", modalidades=(8, 6, 7)):
     return out
 
 
-def itens(cnpj, ano, seq):
+def itens(cnpj, ano, seq, tentativas=5):
     out, p = [], 1
     while True:
-        j = get(f"{BASE}/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/itens?pagina={p}&tamanhoPagina=500")
+        j = get(f"{BASE}/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/itens?pagina={p}&tamanhoPagina=500", tentativas)
         if not j:
             break
         out += j

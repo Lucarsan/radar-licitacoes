@@ -7,7 +7,7 @@ A M2A publica a lista de processos na página pública "Processos" (sem login, s
   /processos/tabela/?regiao=2&situacao=4&page=N   lista (JSON com o HTML dos cartões), 10 por página
   /processos/publicacao/<uuid>/<slug>/            página do processo: prazos, itens, documentos, link do PNCP
 
-O robô lê a lista do Nordeste com situação "Recebendo propostas", fica com as do CE e abre só as que parecem
+O robô lê a lista do Nordeste com situação "Recebendo propostas", fica com as dos estados marcados e abre só as que parecem
 sistemas (mesma regra das Oportunidades). Cada uma entra em `compras` com id "M2A-<uuid>" e cnpj vazio.
 
 Regras do radar mantidas:
@@ -157,8 +157,8 @@ def ler_detalhe(h):
                 pncp=(pncp.group(1), int(pncp.group(2)), int(pncp.group(3))) if pncp else None)
 
 
-def coletar(uf="CE", filtro=None, max_paginas=40, pausa=1.0, log=print):
-    """Processos da M2A recebendo propostas no estado, com o detalhe dos que passam no filtro(objeto)."""
+def coletar(ufs=("CE",), filtro=None, max_paginas=40, pausa=1.0, log=print):
+    """Processos da M2A recebendo propostas nos estados (só do Nordeste), com o detalhe dos que passam no filtro(objeto)."""
     sess = requests.Session()
     cartoes, p, total = [], 1, 1
     while p <= min(total, max_paginas):
@@ -174,7 +174,7 @@ def coletar(uf="CE", filtro=None, max_paginas=40, pausa=1.0, log=print):
         time.sleep(pausa)
     vistos, out = set(), []
     for c in cartoes:
-        if c["uuid"] in vistos or c["uf"] != uf:
+        if c["uuid"] in vistos or c["uf"] not in ufs:
             continue
         vistos.add(c["uuid"])
         if filtro and not filtro(c["objeto"]):
@@ -189,7 +189,7 @@ def coletar(uf="CE", filtro=None, max_paginas=40, pausa=1.0, log=print):
         c.update({k: v for k, v in ler_detalhe(h).items() if v or k not in c})
         out.append(c)
         time.sleep(pausa)
-    log(f"M2A: {len(cartoes)} processos recebendo propostas no Nordeste, {len(vistos)} no {uf}, {len(out)} lidos")
+    log(f"M2A: {len(cartoes)} processos recebendo propostas no Nordeste, {len(vistos)} em {', '.join(ufs)}, {len(out)} lidos")
     return out
 
 
@@ -223,7 +223,7 @@ def gravar(conn, lista, agora):
              c["link"], PLATAFORMA, c.get("situacao"), agora, agora))
         if c.get("pncp"):  # a M2A já mandou para o PNCP: chave para juntar com a de lá (radar/duplicadas.py)
             conn.execute("UPDATE compras SET processo=%s WHERE id=%s", ("PNCP %s/%s/%s" % c["pncp"], cid))
-        ib = _ibge(conn).get(_norm(c.get("municipio"))) if c.get("uf") == "CE" else None
+        ib = _ibge(conn).get((c.get("uf"), _norm(c.get("municipio"))))
         if ib:
             conn.execute("UPDATE compras SET ibge=%s WHERE id=%s", (ib, cid))
         conn.execute("DELETE FROM compra_itens WHERE compra_id=%s", (cid,))
@@ -249,9 +249,9 @@ def _norm(s):
 
 
 def _ibge(conn):
-    """{nome normalizado: ibge} dos municípios do CE (a M2A traz só o nome)."""
+    """{(uf, nome normalizado): ibge} dos municípios (a M2A traz só o nome)."""
     if not _MUN:
-        _MUN.update({_norm(n): i for i, n in conn.execute("SELECT ibge, nome FROM municipios").fetchall()})
+        _MUN.update({(u, _norm(n)): i for i, n, u in conn.execute("SELECT ibge, nome, uf FROM municipios").fetchall()})
     return _MUN
 
 
@@ -269,9 +269,9 @@ def ligar_ao_pncp(conn):
     return n
 
 
-def sincronizar(conn):
+def sincronizar(conn, ufs=("CE",)):
     """Uma rodada: lê a M2A e grava. Só sistemas (o resto da M2A não interessa ao radar)."""
     from . import db, servicos
-    lista = coletar(filtro=lambda obj: servicos.SISTEMAS in servicos.classificar(obj, ""))
+    lista = coletar(ufs, filtro=lambda obj: servicos.SISTEMAS in servicos.classificar(obj, ""))
     novas, atualizadas = gravar(conn, lista, db.agora())
     return novas, atualizadas, ligar_ao_pncp(conn)

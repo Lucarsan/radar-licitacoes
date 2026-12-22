@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, estados, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -320,7 +320,7 @@ def _marcar_lcc(conn, lista):
         sit, faltam = modulos.situacao(pedidos, est)
         o["lcc"].update(sistema=sit, modulos_faltam=faltam, modulos=[m for m in pedidos if m != modulos.FORA])
         o["titulo"] = rotulos.compra(o["objeto"], o["lcc"]["modulos"])
-        o["quem"] = rotulos.orgao(o["orgao"], o.get("unidade"), o["municipio"])
+        o["quem"] = rotulos.orgao(o["orgao"], o.get("unidade"), o["municipio"], o.get("uf"))
 
 
 def _resumo_lcc(lista):
@@ -343,11 +343,12 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
                 WHERE ci.compra_id = c.id) itens,
                c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
                c.plataforma, c.cnpj, c.ano, c.seq, """ + VALOR_SQL + """ valor_estimado, c.srp, a.fase,
-               c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses
+               c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses, c.uf
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
         WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
-          AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)""",
-        dict(agora=agora, mods=mods, q=q, ql=f"%{q}%")).fetchall()
+          AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
+          AND coalesce(c.uf, 'CE') = ANY(%(ufs)s)""",
+        dict(agora=agora, mods=mods, q=q, ql=f"%{q}%", ufs=estados.marcados(cfg))).fetchall()
     dist = _distancias(conn, cfg)
     raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
     alvo = set(cats)
@@ -361,7 +362,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
             continue
         o = dict(zip(["id", "objeto", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento",
                       "link", "plataforma", "cnpj", "ano", "seq", "valor", "srp", "fase", "valor_edital", "valor_edital_tipo",
-                      "valor_edital_meses"], (r[0], r[2]) + tuple(r[4:])))
+                      "valor_edital_meses", "uf"], (r[0], r[2]) + tuple(r[4:])))
         o["valor_pncp"] = o["valor"]
         o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
         o["km"] = dist.get(o["ibge"])
@@ -411,7 +412,7 @@ def _no_mapa(conn, lista):
 @app.get("/", response_class=HTMLResponse)
 def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ordem: str = "prazo", modo: str = "",
                   lcc: str = "", c: str = "", u=Depends(usuario), conn=Depends(conexao)):
-    """Oportunidades: licitações abertas de sistemas no CE, no mapa e na lista. A página recebe todas; quem filtra é o
+    """Oportunidades: licitações abertas de sistemas nos estados marcados, no mapa e na lista. A página recebe todas; quem filtra é o
     navegador (static/mapa.js), e o endereço guarda os filtros."""
     cfg = db.cfg(conn)
     agora = db.agora()
@@ -428,7 +429,31 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     ultima, abertas = _ultima_busca(conn, agora)
     return render(req, "servicos.html", lista=lista, q=q, raio=raio or str(int(cfg.get("raio_km") or 0)), tipo=tipo,
                   ordem=ordem, ordens=ORDENS_SERV, tipos=TIPOS, modo=modo, acessos=ACESSOS, lcc=lcc, resumo_lcc=_resumo_lcc(lista),
-                  sel=c, agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"))
+                  sel=c, agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"), **_estados_tela(conn, cfg))
+
+
+def _estados_tela(conn, cfg):
+    """O que a tela precisa para o botão de estados, o mapa e a distância."""
+    ufs = estados.marcados(cfg)
+    base = conn.execute("SELECT nome FROM municipios WHERE ibge = %s", (cfg.get("cidade_base_ibge") or "2304400",)).fetchone()
+    return dict(ufs=ufs, ufs_nome=estados.resumo(ufs), ufs_extenso=estados.extenso(ufs), regioes=estados.REGIOES,
+                nomes_uf=estados.NOMES, atalhos=estados.ATALHOS, base_nome=base[0] if base else "Fortaleza",
+                buscando=[estados.NOMES[u] for u in ufs if u != estados.BASE and u not in (cfg.get("ufs_buscadas") or {})])
+
+
+@app.post("/estados")
+async def estados_salvar(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    """Troca os estados que o radar olha. Estado novo já dispara uma busca, sem esperar a próxima rodada."""
+    ufs = estados.limpar((await req.form()).getlist("uf"))
+    antes = estados.de_fora(db.cfg(conn))
+    db.set_cfg(conn, "ufs", ufs)
+    agora = estados.de_fora(db.cfg(conn))
+    # quem saiu perde a marca de "já buscado": se voltar, a tela avisa que está buscando de novo
+    conn.execute("UPDATE config SET valor = valor - %s::text[] WHERE chave = 'ufs_buscadas'", ([x for x in antes if x not in agora],))
+    conn.commit()
+    if set(agora) - set(antes):
+        _disparar("licitacoes")
+    return RedirectResponse("/", status_code=303)
 
 
 @app.get("/ficha", response_class=HTMLResponse)
@@ -476,7 +501,8 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
     mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) or [4, 6, 7, 8]
     desde = agora - timedelta(days=int(periodo)) if periodo.isdigit() else datetime(2000, 1, 1)
     rows = conn.execute(f"""
-        SELECT c.id, c.municipio, c.orgao, c.modalidade, c.disputa, coalesce(c.encerramento, c.publicado) quando,
+        SELECT c.id, CASE WHEN coalesce(c.uf, 'CE') = 'CE' THEN c.municipio ELSE c.municipio || '/' || c.uf END municipio,
+               c.orgao, c.modalidade, c.disputa, coalesce(c.encerramento, c.publicado) quando,
                c.objeto, {VALOR_SQL} estimado, c.situacao, c.resultado_ok, c.plataforma,
                (SELECT string_agg(DISTINCT r.fornecedor, ' | ') {_resultado_sql()}) vencedores,
                (SELECT sum(r.valor_total) {_resultado_sql()}) total_venc,
@@ -490,9 +516,11 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
         FROM compras c {encerradas.ACESSO_JOIN}
         WHERE c.eh_sistema AND c.duplicata_de IS NULL AND coalesce(c.encerramento, c.publicado) < %(agora)s
           AND coalesce(c.encerramento, c.publicado) >= %(desde)s AND c.modalidade_id = ANY(%(mods)s)
+          AND coalesce(c.uf, 'CE') = ANY(%(ufs)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s
                OR EXISTS (SELECT 1 FROM compra_resultados r WHERE r.compra_id = c.id AND r.fornecedor ILIKE %(ql)s))
-        ORDER BY quando DESC""", dict(agora=agora, desde=desde, mods=mods, q=q, ql=f"%{q}%")).fetchall()
+        ORDER BY quando DESC""", dict(agora=agora, desde=desde, mods=mods, q=q, ql=f"%{q}%",
+                                              ufs=estados.marcados(db.cfg(conn)))).fetchall()
     cols = ["id", "municipio", "orgao", "modalidade", "disputa", "quando", "objeto", "estimado", "situacao", "resultado_ok",
             "plataforma", "vencedores", "total_venc", "itens_venc", "n_itens", "est_venc", "n_forn", "acesso"]
     lista = []
@@ -695,7 +723,7 @@ def _compra(conn, cid):
                         c.abertura, c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.srp, c.numero,
                         c.situacao, c.descartada, c.processo, c.modalidade_id, c.valor_edital, c.valor_edital_tipo,
                         c.valor_edital_meses, c.valor_edital_trecho, c.valor_edital_fonte, c.valor_edital_ok, c.duplicata_de,
-                        c.subitens_ok, {encerradas.ACESSO_SQL}, p.prazo, p.trecho_prazo, p.fonte
+                        c.subitens_ok, {encerradas.ACESSO_SQL}, p.prazo, p.trecho_prazo, p.fonte, c.uf
                         FROM compras c {encerradas.ACESSO_JOIN} WHERE c.id=%s""", (cid,)).fetchone()
     if not r:
         raise HTTPException(404, "Licitação não encontrada")
@@ -703,7 +731,7 @@ def _compra(conn, cid):
                   "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
                   "descartada", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
                   "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de", "subitens_ok",
-                  "acesso", "acesso_prazo", "acesso_trecho", "acesso_fonte"], r))
+                  "acesso", "acesso_prazo", "acesso_trecho", "acesso_fonte", "uf"], r))
     c["acesso_nome"] = encerradas.ACESSO_NOME.get(c["acesso"], c["acesso"])
     c["disputavel"] = c["acesso"] in encerradas.DISPUTAVEIS
     return c
@@ -1585,7 +1613,10 @@ def conhecimento_apagar(req: Request, nid: int, u=Depends(usuario), conn=Depends
 @app.get("/config", response_class=HTMLResponse)
 def config(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     cfg = db.cfg(conn)
-    muns = conn.execute("SELECT ibge, nome FROM municipios ORDER BY nome").fetchall()
+    # a lista do Brasil inteiro tem 5.571 cidades: só as dos estados marcados e a que já está escolhida
+    muns = conn.execute("""SELECT ibge, CASE WHEN uf = 'CE' THEN nome ELSE nome || ', ' || uf END FROM municipios
+                           WHERE uf = ANY(%s) OR ibge = %s ORDER BY nome""",
+                        (estados.marcados(cfg), cfg.get("cidade_base_ibge") or "2304400")).fetchall()
     coletas = conn.execute("""SELECT inicio, fim, novas, com_match, alertas, erro, (fim IS NULL AND inicio < now() - interval '1 hour')
                               FROM coletas ORDER BY id DESC LIMIT 12""").fetchall()
     tg = bool(os.environ.get("TELEGRAM_TOKEN"))
@@ -1594,14 +1625,16 @@ def config(req: Request, u=Depends(usuario), conn=Depends(conexao)):
     pv = conn.execute("""SELECT (SELECT count(*) FROM precos_lidos), (SELECT count(*) FROM precos_vencedores),
                          (SELECT count(*) FROM refs WHERE grupo='todos'), (SELECT max(atualizado) FROM refs)""").fetchone()
     return render(req, "config.html", cfg=cfg, muns=muns, coletas=coletas, tg=tg, tg_chat=cfg.get("telegram_chat_id"),
-                  tarefa=TAREFA, pv=pv, robo_url=robo_url)
+                  tarefa=TAREFA, pv=pv, robo_url=robo_url,
+                  ufs_tg=[(x, estados.NOMES[x], x in estados.telegram(cfg)) for x in
+                          estados.limpar([estados.BASE] + estados.marcados(cfg) + estados.telegram(cfg))])
 
 
 @app.post("/config")
 def config_salvar(req: Request, imposto_pct: str = Form(...), frete_pct: str = Form(...), margem_min_pct: str = Form(...),
                   cidade_base_ibge: str = Form("2304400"), raio_km: str = Form(""), mod8: str = Form(""), mod6: str = Form(""),
                   mod7: str = Form(""), alertas_ativos: str = Form(""), resumo_hora: str = Form("7"),
-                  taxas_pct: str = Form("0"), desconto_sem_historico_pct: str = Form("20"),
+                  taxas_pct: str = Form("0"), desconto_sem_historico_pct: str = Form("20"), tg_uf: list[str] = Form([]),
                   u=Depends(usuario), conn=Depends(conexao)):
     f = lambda s: float(s.replace(",", "."))
     db.set_cfg(conn, "imposto_pct", f(imposto_pct))
@@ -1613,6 +1646,7 @@ def config_salvar(req: Request, imposto_pct: str = Form(...), frete_pct: str = F
     db.set_cfg(conn, "raio_km", f(raio_km) if raio_km.strip() else None)
     db.set_cfg(conn, "modalidades", [m for m, v in ((8, mod8), (6, mod6), (7, mod7)) if v] or [8])
     db.set_cfg(conn, "alertas_ativos", bool(alertas_ativos))
+    db.set_cfg(conn, "ufs_telegram", estados.limpar(tg_uf, padrao=()))
     db.set_cfg(conn, "resumo_hora", int(resumo_hora or 7))
     match.recalcular(conn, db.cfg(conn))
     conn.commit()

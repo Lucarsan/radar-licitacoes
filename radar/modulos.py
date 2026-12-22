@@ -15,6 +15,7 @@ import json
 import re
 
 from . import db, servicos, valor_edital
+from . import estados as estados_br  # aqui `estados` já é o estado de cada módulo
 from .normaliza import norm
 
 SOFTWARE = "Software / sistemas / licenças"
@@ -250,8 +251,8 @@ def estados(conn):
     return dict(conn.execute("SELECT nome, estado FROM sis_modulos").fetchall())
 
 
-def abertas(conn, cfg, agora=None):
-    """Licitações de sistemas abertas no CE, com os módulos pedidos e a situação de cada uma."""
+def abertas(conn, cfg, agora=None, ufs=None):
+    """Licitações de sistemas abertas nos estados marcados (ou em ufs), com os módulos pedidos e a situação de cada uma."""
     agora = agora or db.agora()
     mods = list(cfg.get("modalidades") or [8, 6, 7]) + [m for m in servicos.MODALIDADES_EXTRAS
                                                          if m not in (cfg.get("modalidades") or [8, 6, 7])]
@@ -263,11 +264,12 @@ def abertas(conn, cfg, agora=None):
                CASE WHEN coalesce(c.valor_estimado, 0) = 0 THEN coalesce((SELECT nullif(sum(coalesce(nullif(x.valor_total, 0),
                     x.quantidade * x.valor_unit_est)), 0) FROM compra_itens x WHERE x.compra_id = c.id), c.valor_estimado)
                     ELSE c.valor_estimado END,
-               c.valor_edital, c.valor_edital_tipo, a.fase, m.modulos, c.notificado_sistema
+               c.valor_edital, c.valor_edital_tipo, a.fase, m.modulos, c.notificado_sistema, c.uf
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
              LEFT JOIN sis_compra_modulos m ON m.compra_id = c.id
-        WHERE c.encerramento > %s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%s)""",
-        (agora, mods)).fetchall()
+        WHERE c.encerramento > %s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%s)
+          AND coalesce(c.uf, 'CE') = ANY(%s)""",
+        (agora, mods, estados_br.marcados(cfg) if ufs is None else ufs)).fetchall()
     est = estados(conn)
     out = []
     for r in rows:
@@ -286,7 +288,7 @@ def abertas(conn, cfg, agora=None):
         sit, faltam = situacao(pedidos, est, terceiro)
         out.append(dict(id=r[0], objeto=r[2], orgao=r[4], unidade=r[5], municipio=r[6], modalidade=r[7], encerramento=r[8],
                         plataforma=r[9], cnpj=r[10], ano=r[11], seq=r[12], valor=valor_edital.melhor(r[13], r[14], r[15]),
-                        fase=r[16], modulos=pedidos, manual=manual, situacao=sit, faltam=faltam, notificado=r[18],
+                        fase=r[16], modulos=pedidos, manual=manual, situacao=sit, faltam=faltam, notificado=r[18], uf=r[19],
                         sem_atestado=[m for m in pedidos if m in est and est[m] != "cliente"]))
     out.sort(key=lambda o: o["encerramento"])
     return out

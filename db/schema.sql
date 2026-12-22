@@ -8,7 +8,7 @@ CREATE TABLE IF NOT EXISTS config (
   atualizado timestamptz NOT NULL DEFAULT now()
 );
 
--- Municípios do Ceará com coordenadas (para o filtro de raio)
+-- Municípios com coordenadas (os do Brasil inteiro vêm de db/municipios_br.csv, radar/estados.py)
 CREATE TABLE IF NOT EXISTS municipios (
   ibge  text PRIMARY KEY,
   nome  text NOT NULL,

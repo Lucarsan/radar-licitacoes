@@ -268,7 +268,7 @@ def pendentes(conn, limite=400, ocr=False):
                           AND x.criado_em > coalesce(c.valor_edital_em, '-infinity'))
                -- escaneado lido no painel (sem OCR): o robô lê de novo por OCR
                OR (%s AND c.valor_edital_fonte = 'edital escaneado (imagem)'))
-        ORDER BY c.encerramento LIMIT %s""", (db.agora(), ocr, limite)).fetchall()
+        ORDER BY coalesce(c.uf, 'CE') <> 'CE', c.encerramento LIMIT %s""", (db.agora(), ocr, limite)).fetchall()
     conn.commit()
     return [r[0] for r in rows if r[3] or servicos.classificar(r[1], r[2])]
 
