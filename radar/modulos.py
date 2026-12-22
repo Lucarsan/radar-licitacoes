@@ -69,7 +69,10 @@ REGRAS = {
     "E-mail institucional": r"E-?MA[I1]LS? (INSTITUCION|CORPORATIV|OFICIA)|WEBMAIL|CORREIO ELETRONICO (INSTITUCION|CORPORATIV|OFICIA)"
                             r"|CAIXAS? (POSTA|DE E-?MAIL)|HOSPEDAGEM DE E-?MAIL|SISTEMA (WEB )?DE E-?MAIL",
     "Diário oficial eletrônico": r"DIARIO OFICIAL",
-    "Carta de serviços": r"CARTA DE SERVICOS",
+    # Também o balcão do cidadão (serviços, pedidos e agendamento) e a pesquisa de satisfação dos serviços (Lei 13.460,
+    # art. 23). "Carta de serviço" no singular aparece em Tauá.
+    "Carta de serviços": r"CARTAS? DE SERVICO|PESQUISAS? DE SATISFACAO|BALCAO (DA CIDADANIA|DO CIDADAO)"
+                         r"|QUALIDADE DO ATENDIMENTO PRESTADO AO CIDADAO",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
     "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
     "Votação e presença eletrônica / painel": r"VOTACAO|SESSO(ES|AO) PLENARIA(?!S VIRTUA)|PAINEL ELETRONICO (DE VOTACAO|APREGOADOR)|PAINEL DE VOTACAO|PRESENCA (DIGITAL|ELETRONICA)|PRESENCA DOS (VEREADORES|PARLAMENTARES)",
