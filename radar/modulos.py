@@ -68,7 +68,10 @@ REGRAS = {
     # relatório por e-mail), e Google Workspace/Microsoft 365 já caem em _TERCEIROS.
     "E-mail institucional": r"E-?MA[I1]LS? (INSTITUCION|CORPORATIV|OFICIA)|WEBMAIL|CORREIO ELETRONICO (INSTITUCION|CORPORATIV|OFICIA)"
                             r"|CAIXAS? (POSTA|DE E-?MAIL)|HOSPEDAGEM DE E-?MAIL|SISTEMA (WEB )?DE E-?MAIL",
-    "Diário oficial eletrônico": r"DIARIO OFICIAL",
+    # "Diário Oficial" sozinho pegava onde o aviso saiu, assessoria que alimenta o diário e anúncio pago em jornal/DOE/DOU.
+    "Diário oficial eletrônico": r"(SISTEMA|SOFTWARE|PLATAFORMA|MODULO|LICENCA|FERRAMENTA)S?\b[^.;|]{0,120}\bDIARIOS? OFICIA(L|IS)(?! (DO ESTADO|DA UNIAO))"
+                                 r"|SOLUC(AO|OES)\b[^.;|]{0,120}\bDIARIOS? OFICIA(L|IS)(?! (DO ESTADO|DA UNIAO))"
+                                 r"|DIARIOS? OFICIA(L|IS) (ELETRONIC|DIGITA)|OUVIDORIA E DIARIO\b",
     "Carta de serviços": r"CARTA DE SERVICOS",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
     "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
