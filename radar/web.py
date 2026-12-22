@@ -567,7 +567,7 @@ def modulos_painel(req: Request, ver: str = "pode", cat: str = "", u=Depends(usu
     cfg = db.cfg(conn)
     agora = db.agora()
     mods = modulos.lista(conn)
-    lics = modulos.abertas(conn, cfg, agora)
+    lics = habilitacao.marcar(conn, modulos.abertas(conn, cfg, agora))
     por_sit = {"pode": [], "quase": [], "demais": []}
     for o in lics:
         por_sit[o["situacao"] if o["situacao"] in ("pode", "quase") else "demais"].append(o)
@@ -592,7 +592,7 @@ def modulos_painel(req: Request, ver: str = "pode", cat: str = "", u=Depends(usu
     ver = ver if ver in por_sit else "pode"
     return render(req, "modulos.html", categorias=categorias, mods=mods, estados=modulos.ESTADOS,
                   estado_nome=modulos.ESTADO_NOME, estado_por_nome={m["nome"]: m["estado"] for m in mods}, cont_estado=cont_estado, abertas_mod=abertas_mod, por_sit=por_sit,
-                  sit_grupos=SIT_GRUPOS, sit_nome=modulos.SITUACAO_NOME, ver=ver, lista=por_sit[ver], destrava=destrava,
+                  sit_grupos=SIT_GRUPOS, sit_nome=modulos.SITUACAO_NOME, texto_juntar=habilitacao.texto_juntar, ver=ver, lista=por_sit[ver], destrava=destrava,
                   agora=agora, fase_nome=FASE_NOME, nomes_mod=[m["nome"] for m in mods if m["nome"] != modulos.GERAL],
                   fora=modulos.FORA, geral=modulos.GERAL, salvo=req.query_params.get("salvo"),
                   manifesto=cfg.get("manifesto") or {}, manifesto_url=modulos.manifesto_url(cfg),

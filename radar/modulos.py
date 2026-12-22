@@ -29,15 +29,17 @@ GERAL = "Geral"  # requisitos de todo sistema; não é um módulo que a licitaç
 REGRAS = {
     # Painel de planejamento/execução orçamentária (KPIs de receita e despesa) é leitura da contabilidade.
     "Contabilidade pública (SIM/TCE, MSC, SICONFI)": r"CONTABIL|PLANEJAMENTO ORCAMENTARIO|EXECUCAO ORCAMENTARIA",
-    "Folha de pagamento / RH": r"FOLHA DE PAGAMENTO|FOLHA WEB|\bFOLHA\b|RECURSOS HUMANOS|GESTAO DE PESSOAS",
+    # "Gestão de pessoas para o controle de frequência" é ponto, não folha (Várzea Alegre).
+    "Folha de pagamento / RH": r"FOLHA DE PAGAMENTO|FOLHA WEB|\bFOLHA\b|RECURSOS HUMANOS|GESTAO DE PESSOAS(?! PARA O CONTROLE DE:? FREQUENCIA)",
     "Patrimônio": r"PATRIMONI",
     "Almoxarifado / estoque": r"ALMOXARIF|ESTOQUE",
     "Frota / combustível": r"FROTA|VEICULOS SIM|CONTROLE DE VEICULOS",
     "Licitações e compras": r"\bLICITAC(AO|OES)\b(?! E CONTRATOS ADMINISTRATIVOS)|COMPRAS E CONTROLE",
     "Ponto eletrônico / frequência": r"PONTO ELETRONICO|REGISTRO (ELETRONICO )?DE PONTO|CONTROLE DE FREQUENCIA|FREQUENCIA DOS SERVIDORES|RELOGIO DE PONTO",
-    "Protocolo / processo eletrônico": r"PROTOCOLO|PROCESSOS? (ADMINISTRATIVOS? )?ELETRONICOS?|TRAMITACAO",
+    "Protocolo / processo eletrônico": r"PROTOCOLO|PROCESSOS? (ADMINISTRATIVOS? )?ELETRONICOS?|TRAMITACAO"
+                                       r"|GESTAO ELETRONICA DE PROCESSOS|PROCESSOS DIGITAIS",
     "Assinatura eletrônica/digital": r"ASSINATURA (ELETRONICA|DIGITAL)",
-    "Gestão de documentos / digitalização": r"DIGITALIZAC|GESTAO (ELETRONICA )?(DE )?DOCUMENT|GED\b|ARQUIVO",
+    "Gestão de documentos / digitalização": r"DIGITALIZAC|GESTAO (ELETRONICA )?(DE )?(PROCESSOS E )?DOCUMENT|GED\b|ARQUIVO",
     # "Auditoria" sozinha pegava ponto (auditoria da frequência), SAAE, PAM e a auditoria ISO da CGE; "controladoria"
     # é nome de órgão. Só o que é controle interno de verdade.
     "Controle interno / auditoria": r"CONTROLE INTERNO|AUDITORIAS? (INTERNAS?|GOVERNAMENTA\w+|DE CONFORMIDADE|DE REGULARIDADE)"
@@ -62,7 +64,8 @@ REGRAS = {
                                                    r"(CONTRATAC(AO|OES) DIRETAS?|DISPENSAS? DE LICITAC)",
     "Publicação no PNCP / atas": r"\bPNCP\b|ATAS? DE REGISTRO",
     "Portal da transparência / LAI": r"TRANSPARENCIA|ACESSO A INFORMACAO|\bLAI\b",
-    "Site oficial": r"\bSITES?\b|SITIO ELETRONICO|PORTAL (OFICIAL|INSTITUCIONAL)",
+    # "Manutenção on-site" é atendimento no local, não página na internet (alarme do BNB).
+    "Site oficial": r"(?<!ON-)(?<!ON )\bSITES?\b|SITIO ELETRONICO|PORTAL (OFICIAL|INSTITUCIONAL)",
     "e-SIC / ouvidoria": r"E-?SIC|OUVIDORIA",
     # Só caixa postal/webmail do órgão. "E-mail" sozinho pegava qualquer sistema que manda e-mail (recuperar senha,
     # relatório por e-mail), e Google Workspace/Microsoft 365 já caem em _TERCEIROS.
@@ -76,8 +79,12 @@ REGRAS = {
     # art. 23). "Carta de serviço" no singular aparece em Tauá.
     "Carta de serviços": r"CARTAS? DE SERVICO|PESQUISAS? DE SATISFACAO|BALCAO (DA CIDADANIA|DO CIDADAO)"
                          r"|QUALIDADE DO ATENDIMENTO PRESTADO AO CIDADAO",
-    "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
-    "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
+    # Só quando se compra o aplicativo: "sistema operacional Android" é do aparelho (rádio de Cascavel) e "painel, app"
+    # é acessório da plataforma de WhatsApp (Maracanaú).
+    "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|(?<!PAINEL, )\bAPP\b"
+                        r"|(?<!SISTEMA OPERACIONAL )ANDROID|\bIOS\b",
+    # Nome de quem compra não conta: Assembleia Legislativa, Poder Legislativo, Escola Legislativa.
+    "Gestão legislativa (proposituras, pautas, atas)": r"(?<!ASSEMBLEIA )(?<!ESCOLA )(?<!PODER )LEGISLATIV|PROPOSITUR|PAUTA",
     "Votação e presença eletrônica / painel": r"VOTACAO|SESSO(ES|AO) PLENARIA(?!S VIRTUA)|PAINEL ELETRONICO (DE VOTACAO|APREGOADOR)|PAINEL DE VOTACAO|PRESENCA (DIGITAL|ELETRONICA)|PRESENCA DOS (VEREADORES|PARLAMENTARES)",
     "Transmissão de sessões": r"TRANSMISS|STREAMING",
     "Administração tributária (IPTU, ISS, dívida ativa)": r"TRIBUT|IPTU|\bISS\b|DIVIDA ATIVA|ARRECADA",
@@ -95,20 +102,25 @@ REGRAS = {
     # "Indicadores" sozinho pegava painel orçamentário (Assaré, R2X), gestão escolar e proteção social: só o que é APS.
     "Atenção primária / e-SUS / indicadores": r"E-?SUS\b|ATENCAO PRIMARIA|ATENCAO BASICA|PREVINE|AGENTES? COMUNITARIOS? DE SAUDE"
                                               r"|INDICADORES DE SAUDE|NOVO FINANCIAMENTO DA APS|INTEGRADO COM (O )?PEC\b",
-    "Gestão escolar / educacional": r"EDUCAC|ESCOLA|ALUNOS?|PEDAGOG|MATRICULA|ENSINO",
+    # Só o sistema que administra a rede (matrícula, diário, notas, merenda). "Educação"/"ensino" sozinhos pegavam curso
+    # EAD e plataforma de conteúdo (Ipu), material didático, sala multissensorial (Pires Ferreira) e nome de secretaria.
+    "Gestão escolar / educacional": r"GESTAO (INTEGRADA )?(ESCOLAR|EDUCACIONAL|ACADEMICA|PEDAGOGICA|DA (REDE|EDUCACAO|SECRETARIA DE EDUCACAO)|DE ACOES PEDAGOGICAS)"
+                                    r"|ADMINISTRACAO ESCOLAR|(CONTROLE|SISTEMA|SOFTWARE) (ACADEMICO|ESCOLAR)|DIARIO (DIGITAL|ELETRONICO|ONLINE)\b|DIARIOS? (DE CLASSE|ESCOLAR)"
+                                    r"|MATRICULAS?\b|(MERENDA|ALIMENTACAO) ESCOLAR|(GESTAO|GERENCIAMENTO) D[EO] TRANSPORTE ESCOLAR|SOFTWARE EDUCACIONAL INTEGRADO",
     # "Assistência social" sozinho é nome de secretaria (que também compra GED, ponto, IA, Adobe...): só o que é
     # sistema do CadÚnico / SUAS.
     "Gestão da assistência social / CadÚnico": r"CADASTRO UNICO|CADUNICO|SISTEMAS INFORMATIZADOS DO \(?MINISTERIO DO DESENVOLVIMENTO"
                                                r"|VIGILANCIA SOCIOASSISTENCIAL|GESTAO (DO )?SUAS|PRONTUARIO (ELETRONICO )?(DO )?SUAS"
                                                r"|BENEFICIOS EVENTUAIS|BOLSA FAMILIA|PROTECAO SOCIAL ESPECIAL|PROJETOS E SERVICOS DA SECRETARIA DO TRABALHO E DESENVOLVIMENTO SOCIAL",
-    "Licenciamento ambiental / obras": r"AMBIENTA|OBRAS|FISCALIZACAO DE OBRAS|URBANIS",
+    "Licenciamento ambiental / obras": r"(?<!SANEAMENTO )(?<!IMPACTOS )AMBIENTA(L|IS)\b|(?<!SERVICOS E )\bOBRAS\b"
+                                       r"|(?<!ARQUITETURA E )URBANIS",
     # Só o que é sistema comercial de água: "SAAE"/"ÁGUA E ESGOTO" é o nome do órgão (o SAAE também compra folha,
     # site, GED...), e "faturamento"/"leitura" sozinhos pegavam faturamento SUS e leitura de documentos.
     "Gestão comercial de água (faturamento, leitura)": r"GESTAO COMERCIAL|SISTEMA COMERCIAL|CONTAS? D.?AGUA|CONSUMO DE AGUA"
                                                        r"|HIDROMETRO|COLETA DE LEITURAS?|FATURAS? SIMULTANEA|FATURAMENTO SIMULTANEO"
                                                        r"|EMISSAO SIMULTANEA|LEITURA E IMPRESSAO SIMULTANEA|COMERCIAL (DE|EM) SANEAMENTO",
     "Hospedagem / nuvem / backup (como serviço à parte)": r"HOSPEDAGEM DE (SISTEMAS|DADOS|SITE)|BACKUP EM NUVEM|SERVICOS? DE (HOSPEDAGEM|NUVEM)|PROVIMENTO DE RECURSOS DE TI EM NUVEM|NUVEM POR DEMANDA",
-    "Acesso remoto / segurança da informação": r"ACESSO REMOTO|SEGURANCA DA INFORMACAO|FIREWALL",
+    "Acesso remoto / segurança da informação": r"ACESSO REMOTO|SEGURANCA DA INFORMACAO|SEGURANCA D[EO] AMBIENTE TECNOLOGICO|FIREWALL",
     "Inteligência artificial": r"INTELIGENCIA ARTIFICIAL|\bIA\b",
 }
 _REGRAS = [(m, re.compile(p)) for m, p in REGRAS.items()]
@@ -116,6 +128,11 @@ _REGRAS = [(m, re.compile(p)) for m, p in REGRAS.items()]
 # Nome do órgão que contrata não é módulo pedido: "...junto à Secretaria de Educação" não pede gestão escolar.
 _ORGAO = re.compile(r"(SECRETARIAS?|FUNDOS?|FUNDACAO|AUTARQUIA|DEPARTAMENTO|COORDENADORIA)( MUNICIPA(L|IS))?( D[EOA]S?)? "
                     r"[A-Z ,]{0,60}?(EDUCAC\w*|SAUDE|ASSISTENCIA SOCIAL|MEIO AMBIENTE|OBRAS|INFRAESTRUTURA|FINANCAS|ADMINISTRACAO)")
+
+# Consultoria de TI é hora de profissional: cita o portal que o órgão já tem, não compra um (Ipu, PNTP/ATRICON).
+_CONSULTORIA = re.compile(r"CONSULTORIA (TECNICA )?(ESPECIALIZADA )?EM (TI\b|TECNOLOGIA DA INFORMACAO)")
+_DO_PORTAL = {"Portal da transparência / LAI", "Site oficial"}
+_LICENCA = re.compile(r"LICENC|LOCACAO|CESSAO|\bSAAS\b|SOFTWARE COMO SERVICO")
 
 # Produto de outra empresa revendido (Office, antivírus, AutoCAD...): não é sistema que a gente entrega.
 _TERCEIROS = re.compile(
@@ -204,8 +221,10 @@ def _sincronizar_requisitos(conn, dados):
 # ------------------------------------------------------------------ licitações
 def modulos_pedidos(objeto, itens=""):
     """Módulos que a licitação pede, lidos no objeto e nos itens."""
-    t = _ORGAO.sub(" ", norm((objeto or "") + " | " + (itens or "")))
-    return [m for m, p in _REGRAS if p.search(t)]
+    t = norm((objeto or "") + " | " + (itens or ""))
+    so_consultoria = _CONSULTORIA.search(t) and not _LICENCA.search(t)
+    t = _ORGAO.sub(" ", t)
+    return [m for m, p in _REGRAS if p.search(t) and not (so_consultoria and m in _DO_PORTAL)]
 
 
 def e_terceiro(objeto):

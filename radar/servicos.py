@@ -25,6 +25,9 @@ _NAO_SOFTWARE = (r"COMBUSTIV|ABASTECIMENTO|\bFROTA|RAIOS?[ -]X|RADIOLOG|TOMOGRAF
                  r"|VIDEOMONITORAMENTO|\bCFTV\b|^AQUISICAO DE EQUIPAMENTOS"
                  # livros e marketing/redes sociais: citam "software", "plataforma digital" ou "site", mas não são sistema
                  r"|ACERVO BIBLIOGRAFICO|LIVROS DIDATICOS|FORNECIMENTO DE E-?BOOKS|MARKETING|SOCIAL MEDIA"
+                 # equipamento ou equipe que vem com um programa junto: sala multissensorial, alarme, rádio PTT, apoio ao SUAS
+                 r"|SALAS? MULTISSENSORIA|SISTEMA INTEGRADO DE SEGURANCA ELETRONICA|PUSH[ -]TO[ -]TALK"
+                 r"|APOIO TECNICO, OPERACIONAL E ADMINISTRATIVO AO ACOMPANHAMENTO DOS SISTEMAS"
                  r"|(GERENCIAMENTO|GESTAO)( OPERACIONAL)? D[AEO]S? (REDES|MIDIAS) SOCIAIS")
 
 GRUPOS = [

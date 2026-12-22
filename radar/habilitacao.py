@@ -132,11 +132,13 @@ def empresa(conn, hoje=None):
 
     crc = conn.execute("SELECT 1 FROM portais WHERE nome ILIKE 'Estado do Cear%' AND situacao = 'pronto'").fetchone()
     return dict(atestado=tem(r"^ATESTADO"), atestado_publico=tem(r"^ATESTADO.*PUBLICO"), balanco=tem(r"^BALANCO"),
-                conselho=tem(r"CONSELHO|\bCRA\b|\bCREA\b"), crc_ce=bool(crc))
+                conselho=tem(r"CONSELHO|\bCRA\b|\bCREA\b"), crc_ce=bool(crc), falencia=tem(r"FALENCIA"))
 
 
 def situacao(lida, exige, valor, tem):
-    """dict(grupo, nome, faltam=[rótulos], avisos=[...]) de uma licitação para a empresa de hoje."""
+    """dict(grupo, nome, faltam=[rótulos], avisos=[...], juntar) de uma licitação para a empresa de hoje.
+
+    juntar = documentos que ainda falta providenciar para uma licitação aberta (None = edital sem leitura)."""
     exige = exige or {}
     avisos = []
     if "poc" in exige:
@@ -145,7 +147,7 @@ def situacao(lida, exige, valor, tem):
         avisos.append("certidão de falência")
     if not lida:   # None = ainda não foi lida; False = leu os arquivos e não achou a lista de documentos
         g = "lendo" if lida is None else "sem_leitura"
-        return dict(grupo=g, nome=GRUPO_NOME[g], faltam=[], avisos=avisos)
+        return dict(grupo=g, nome=GRUPO_NOME[g], faltam=[], avisos=avisos, juntar=None)
     faltam = [k for k in ("atestado", "balanco", "conselho", "crc_ce") if k in exige and not tem.get(k)]
     if "atestado_publico" in exige and not tem.get("atestado_publico"):
         faltam = ["atestado_publico"] + [k for k in faltam if k != "atestado"]
@@ -154,8 +156,16 @@ def situacao(lida, exige, valor, tem):
     grupo = {(): "entrava", ("balanco",): "so_balanco", ("crc_ce",): "so_crc", ("atestado",): "so_atestado",
              ("atestado", "balanco"): "atestado_balanco"}.get(tuple(faltam), "outros")
     rotulos = [EXIGENCIAS[k][0] for k in faltam]
-    return dict(grupo=grupo, faltam=rotulos, avisos=avisos,
+    juntar = rotulos + (["certidão de falência"] if "falencia" in exige and not tem.get("falencia") else [])
+    return dict(grupo=grupo, faltam=rotulos, avisos=avisos, juntar=juntar,
                 nome="LCC entrava" if grupo == "entrava" else "Faltou " + " + ".join(rotulos))
+
+
+def texto_juntar(lcc):
+    """Frase curta para licitação aberta. Documento que falta é aviso: não tira a licitação da lista."""
+    if lcc["juntar"] is None:
+        return "Documentos: ainda lendo o edital" if lcc["grupo"] == "lendo" else "Documentos: abrir o edital e conferir"
+    return "Falta juntar: " + ", ".join(lcc["juntar"]) if lcc["juntar"] else "Documentos: a LCC já tem os principais"
 
 
 def lidas(conn, ids):
