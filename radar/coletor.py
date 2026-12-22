@@ -12,7 +12,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, duplicadas, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
+from . import db, duplicadas, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -215,13 +215,12 @@ def alertar_novas(conn, cfg, primeira):
 
 def msg_sistema(o):
     agora = db.agora()
-    linhas = [f"<b>Sistemas: dá pra disputar em {e(o['municipio'])}</b>", e(o["orgao"]),
+    linhas = [f"<b>Sistema pronto pra disputar em {e(o['municipio'])}</b>", e(o["orgao"]),
               f"{e(o['modalidade'])}" + (f" | {e(o['plataforma'])}" if o["plataforma"] else ""),
               f"Propostas até {dt(o['encerramento'])} ({falta(o['encerramento'], agora)})",
               f"Valor estimado: {brl(o['valor'], 0) if o['valor'] else 'não informado'}", "",
               e((o["objeto"] or "")[:300]), "", "Módulos pedidos (todos prontos): " + e(", ".join(o["modulos"]))]
-    if o["sem_atestado"]:
-        linhas.append("Ainda sem cliente usando (atestado): " + e(", ".join(o["sem_atestado"])))
+    linhas.append(e(habilitacao.texto_juntar(o["lcc"])))
     linhas.append(f'<a href="{link_compra(o)}">Abrir no painel</a>')
     return "\n".join(linhas)
 
@@ -229,13 +228,14 @@ def msg_sistema(o):
 def alertar_sistemas(conn, cfg):
     """Licitações de sistemas que pedem só módulos prontos e ainda não foram avisadas."""
     ops = [o for o in modulos.abertas(conn, cfg) if o["situacao"] == "pode" and not o["notificado"]]
+    habilitacao.marcar(conn, ops)
     enviados = 0
     if cfg.get("alertas_ativos", True):
         for o in ops[:MAX_ALERTAS]:
             if telegram.enviar(conn, msg_sistema(o)):
                 enviados += 1
         if len(ops) > MAX_ALERTAS:
-            telegram.enviar(conn, f"E mais {len(ops) - MAX_ALERTAS} licitações de sistemas que dá pra disputar." +
+            telegram.enviar(conn, f"E mais {len(ops) - MAX_ALERTAS} licitações com o sistema pronto." +
                                   (f'\n<a href="{PAINEL}/modulos">Abrir os módulos</a>' if PAINEL else ""))
     if ops:
         conn.execute("UPDATE compras SET notificado_sistema=true WHERE id = ANY(%s)", ([o["id"] for o in ops],))
@@ -290,9 +290,10 @@ def resumo_manha(conn, cfg):
         sis = modulos.abertas(conn, cfg)
         pode = [o for o in sis if o["situacao"] == "pode"]
         quase = [o for o in sis if o["situacao"] == "quase"]
-        linhas += ["", f"<b>Sistemas</b>: dá pra disputar {len(pode)} das abertas; {len(quase)} ficam a 1 módulo."]
-        for o in pode[:5]:
-            linhas.append(f"{e(o['municipio'])}: {brl(o['valor'], 0) if o['valor'] else 'sem valor'}, até {dt(o['encerramento'])}")
+        linhas += ["", f"<b>Sistemas</b>: sistema pronto em {len(pode)} das abertas; {len(quase)} ficam a 1 módulo."]
+        for o in habilitacao.marcar(conn, pode[:5]):
+            linhas.append(f"{e(o['municipio'])}: {brl(o['valor'], 0) if o['valor'] else 'sem valor'}, até {dt(o['encerramento'])}. "
+                          + e(habilitacao.texto_juntar(o["lcc"])))
     except Exception as ex:  # o resumo não pode deixar de sair por causa dos módulos
         conn.rollback()
         print("resumo de sistemas falhou:", ex)

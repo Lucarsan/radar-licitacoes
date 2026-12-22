@@ -7,11 +7,11 @@
 <div class="kpis">
   {{ ab.kpi('Módulos prontos', prontos ~ ' de ' ~ nomes_mod|length, 'ok' if prontos else '') }}
   {{ ab.kpi('Em construção', cont_estado.construcao) }}
-  {{ ab.kpi('Licitações de sistemas que dá pra disputar', por_sit.pode|length, 'ok' if por_sit.pode else '') }}
+  {{ ab.kpi('Licitações com o sistema pronto', por_sit.pode|length, 'ok' if por_sit.pode else '') }}
   {{ ab.kpi('Quase (falta 1 módulo)', por_sit.quase|length) }}
 </div>
 
-<p class="small muted">O estado de cada módulo e os requisitos cumpridos vêm sozinhos do próprio sistema (manifesto gerado pelos testes que passam), não se marca à mão. <b>Pronto pra demonstrar</b> já conta para disputar; <b>pronto com cliente usando</b> é o que rende atestado de capacidade técnica (pedido em quase todas as dispensas). As licitações de sistemas abertas no CE são cruzadas com os módulos que pedem: <b>pode disputar</b> quando todos estão prontos, <b>quase</b> quando falta um. O Telegram avisa só das que dá pra disputar.</p>
+<p class="small muted">O estado de cada módulo e os requisitos cumpridos vêm sozinhos do próprio sistema (manifesto gerado pelos testes que passam), não se marca à mão. <b>Pronto pra demonstrar</b> já conta para disputar; <b>pronto com cliente usando</b> é o que rende atestado de capacidade técnica (pedido em quase todas as dispensas). As licitações de sistemas abertas no CE são cruzadas com os módulos que pedem: <b>pode disputar</b> quando todos estão prontos, <b>quase</b> quando falta um. Documento que falta não tira nenhuma da lista: em cada uma aparece o que ainda falta juntar. O Telegram avisa das que têm o sistema pronto.</p>
 
 <h2 id="licitacoes">Licitações de sistemas abertas</h2>
 <nav class="abas abas-sub" aria-label="Situação">
@@ -37,7 +37,8 @@
         {% else %}{% for m in o.modulos %}{{ badge_mod(m) }} {% endfor %}{% endif %}
         {% if o.situacao == 'quase' %}<div class="tiny" style="color:var(--warn)">Falta: {{ o.faltam[0] }}</div>
         {% elif o.situacao == 'longe' %}<div class="tiny muted">Faltam {{ o.faltam|length }} módulos</div>
-        {% elif o.situacao == 'pode' and o.sem_atestado %}<div class="tiny muted" title="Quase todas as dispensas pedem atestado de capacidade técnica">Sem cliente usando ainda (atestado): {{ o.sem_atestado|join(', ') }}</div>{% endif %}
+        {% endif %}
+        {% if o.situacao not in ('terceiro', 'fora') %}<div class="tiny muted">{{ texto_juntar(o.lcc) }}</div>{% endif %}
         {% if o.manual %}<div class="tiny muted">corrigido à mão</div>{% endif %}
         {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}
         <details class="tiny"><summary>Corrigir módulos</summary>

@@ -64,6 +64,21 @@ def _chaves(r):
     return out
 
 
+def _m2a_pelo_processo(rows):
+    """[(id M2A, id PNCP)] quando o PNCP só guarda a página inicial da M2A (sem o uuid): mesmo prazo e o número da M2A
+    igual ao processo do PNCP ou começo dele (Pires Ferreira: "PMPF.01.261126.PE" e "PMPF.01.261126.PE.SME")."""
+    out = []
+    pncp = [(r[0], r[4], _proc(r[2])) for r in rows if not r[0].startswith(m2a.PREFIXO)]
+    for r in rows:
+        n = _proc(r[12])
+        if not r[0].startswith(m2a.PREFIXO) or len(n) < 10:
+            continue
+        achou = [cid for cid, enc, p in pncp if enc == r[4] and p.startswith(n)]
+        if len(achou) == 1:
+            out.append((r[0], achou[0]))
+    return out
+
+
 def marcar(conn):
     """Recalcula as duplicatas das licitações abertas. Devolve quantas ficaram escondidas."""
     rows = conn.execute("""
@@ -90,6 +105,8 @@ def marcar(conn):
                 pai[raiz(r[0])] = raiz(dono[k])
             else:
                 dono[k] = r[0]
+    for a, b in _m2a_pelo_processo(rows):
+        pai[raiz(a)] = raiz(b)
     grupos = {}
     for r in rows:
         grupos.setdefault(raiz(r[0]), []).append(r)
