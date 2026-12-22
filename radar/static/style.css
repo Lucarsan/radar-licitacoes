@@ -365,7 +365,7 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .filtros .busca{flex:0 1 250px}
 .filtros .busca input{width:100%;height:48px;border:0;border-radius:var(--pil);padding:0 20px;box-shadow:var(--sombra);font-size:15px}
 .filtros .busca input::placeholder{color:#4a5963;opacity:1}
-.filtros > .dd{height:48px;border:0;padding:0 20px;box-shadow:var(--sombra);font-size:15px}
+.filtros > .dd{flex:none;white-space:nowrap;height:48px;border:0;padding:0 20px;box-shadow:var(--sombra);font-size:15px}
 .vista{margin-left:auto}
 .vista ~ .menu{margin-left:0}
 .palco{position:static}
@@ -378,6 +378,7 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .terra{fill:#fdfdf8;stroke:#dcd8c8;stroke-width:1;transition:fill .2s}
 .terra.alvo{fill:#cfe0ff;stroke:#a9c3f5}
 .terra.on{fill:var(--accent)}
+.divisa{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linejoin:round;pointer-events:none}
 .mapa line{stroke:var(--fg);stroke-width:2}
 #pinos{position:absolute;left:0;top:0}
 .ponto-mapa{position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 1px 4px rgba(18,32,43,.45)}
@@ -395,6 +396,22 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .zoom{position:absolute;left:490px;bottom:20px;display:grid;background:#fff;border-radius:var(--pil);box-shadow:var(--sombra);overflow:hidden}
 .zoom button{width:44px;height:44px;border:0;border-radius:0;padding:0;font-size:22px;font-weight:500;line-height:1}
 .painel{position:absolute;z-index:3;left:20px;top:84px;bottom:20px;width:450px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b5c0c7 transparent;background:#fff;border-radius:26px;box-shadow:0 6px 26px rgba(18,32,43,.24);padding:10px}
+.estados .folha{left:0;right:auto;width:560px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 90px);overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px}
+.atalhos{display:flex;flex-wrap:wrap;gap:8px}
+.atalhos button{min-height:40px;border:0;background:var(--soft)}
+.atalhos button[aria-pressed=true]{background:var(--fg);color:#fff}
+.ufs{display:grid;gap:12px}
+.ufs fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.ufs legend{padding:0 0 5px;font-size:14px;color:var(--muted)}
+.ufs label{position:relative;display:block;color:var(--fg);font-size:15px}
+.ufs input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ufs span{display:block;padding:6px 14px;border-radius:18px;background:var(--soft);font-weight:500}
+.ufs label:hover span{background:var(--accent-soft)}
+.ufs input:checked + span{background:var(--accent);color:#fff;font-weight:600}
+.ufs input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+#mostrar-ufs{position:sticky;bottom:0;min-height:46px}
+#mostrar-ufs:disabled{opacity:1;background:#aab9ee}
+.buscando{margin:4px 4px 6px;padding:10px 14px;border-radius:18px;background:var(--accent-soft);color:var(--acc-fg);font-weight:500}
 .soma{margin:0;padding:8px 14px;font-weight:600}
 .vazio{margin:0;padding:8px 14px}
 #lista{display:flex;flex-direction:column}
@@ -450,20 +467,23 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 @media (min-width:901px) and (max-width:1500px){
   .cima{gap:8px;padding:14px 16px}
   .filtros{gap:8px}
-  .filtros .busca{flex-basis:190px}
-  .no-mapa .seg span{padding:0 11px}
-  .no-mapa .solto > summary,.filtros > .dd{padding:0 15px}
+  .filtros .busca{flex:0 1 190px;min-width:90px}.filtros .busca input{padding:0 15px}
+  .no-mapa .seg span{padding:0 10px}
+  .no-mapa .solto > summary,.filtros > .dd{padding:0 13px}
   .painel{width:380px}
   .zoom{left:416px}
   .ficha{width:360px}
   .com-ficha [data-vista=lista] .painel{right:400px}
 }
+@media (min-width:1341px){.no-mapa .cima{flex-wrap:nowrap}}
+@media (max-width:1500px){.estados .qual{display:inline-block;max-width:104px;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}}
 @media (min-width:901px) and (max-width:1340px){.painel,.ficha{top:140px}.no-mapa .cima{padding-right:16px}}
 @media (max-width:900px){
   .no-mapa{height:auto;overflow:visible}
   .no-mapa .cima{padding:12px}
   .no-mapa .marca{order:-2}
   .no-mapa .menu{order:-1;margin-left:auto}
+  .no-mapa .estados{order:-2;position:static}.estados .folha{left:12px;right:12px;top:72px;width:auto;max-width:none}
   .filtros{flex-wrap:wrap}.filtros,.filtros .busca{flex:1 1 100%}
   .filtros .seg{flex:1 1 100%;min-width:0;overflow-x:auto;scrollbar-width:none}
   .filtros .seg label{flex:1 0 auto;text-align:center}

@@ -28,6 +28,9 @@ _NAO_SOFTWARE = (r"COMBUSTIV|ABASTECIMENTO|\bFROTA|RAIOS?[ -]X|RADIOLOG|TOMOGRAF
                  # equipamento ou equipe que vem com um programa junto: sala multissensorial, alarme, rádio PTT, apoio ao SUAS
                  r"|SALAS? MULTISSENSORIA|SISTEMA INTEGRADO DE SEGURANCA ELETRONICA|PUSH[ -]TO[ -]TALK"
                  r"|APOIO TECNICO, OPERACIONAL E ADMINISTRATIVO AO ACOMPANHAMENTO DOS SISTEMAS"
+                 # som de evento, aparelho médico, irrigação, engenharia clínica e laboratório escolar (vistos nos estados vizinhos)
+                 r"|SISTEMAS? (E EQUIPAMENTOS )?DE SONORIZACAO|ULTRASSONOGRAF|ECOCARDIOGRAF|ENGENHARIA CLINICA|SISTEMAS? DE IRRIGACAO|DIAGNOSTICO LABORATORIAL"
+                 r"|^LOCACAO DE EQUIPAMENTOS|AMBIENTE TECNOLOGICO DE EDUCACAO CIENTIFICA"
                  r"|(GERENCIAMENTO|GESTAO)( OPERACIONAL)? D[AEO]S? (REDES|MIDIAS) SOCIAIS")
 
 GRUPOS = [

@@ -33,3 +33,13 @@ def test_livros_e_marketing_nao_sao_sistema():
     sim = ("Contratação de uma solução profissional de Gerenciamento de Ativos de Mídia (MAM – Media Asset Management), "
            "incluindo fornecimento de hardware, software, instalação")
     assert servicos.SISTEMAS in servicos.classificar(sim, "")
+
+
+def test_vistos_nos_vizinhos_nao_sao_sistema():
+    for obj in ("Contratação, por sistema de registro de preços, de sistemas de irrigação para agricultores",
+                "Registro de preços para locação de sistemas e equipamentos de sonorização e iluminação para eventos",
+                "Fornecimento de 01 equipamento de ultrassonografia cardiovascular com software de análise",
+                "Serviço de engenharia clínica, utilizando software de gestão de equipamentos"):
+        assert servicos.SISTEMAS not in servicos.classificar(obj, "SERVICO DE LICENCIAMENTO DE SOFTWARE"), obj
+    # iluminação pública com sistema de verdade continua
+    assert servicos.SISTEMAS in servicos.classificar("Aquisição de software para gestão de iluminação pública", "")

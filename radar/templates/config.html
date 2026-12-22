@@ -20,7 +20,7 @@
   <div class="filters">
     <label>Cidade-base (para medir distância)
       <select name="cidade_base_ibge">{% for ib, nome in muns %}<option value="{{ ib }}" {{ 'selected' if ib == (cfg.cidade_base_ibge or '2304400') }}>{{ nome }}</option>{% endfor %}</select></label>
-    <label>Raio máximo (km, vazio = CE todo)<input name="raio_km" value="{{ cfg.raio_km|int if cfg.raio_km else '' }}" inputmode="numeric"></label>
+    <label>Raio máximo (km, vazio = sem limite)<input name="raio_km" value="{{ cfg.raio_km|int if cfg.raio_km else '' }}" inputmode="numeric"></label>
   </div>
   <div class="row">
     <label class="chk"><input type="checkbox" name="mod8" value="1" {{ 'checked' if 8 in cfg.modalidades }}> Dispensas</label>
@@ -33,6 +33,8 @@
     {% if tg_chat %} Conversa conectada.{% elif tg %} Mande /start para o bot para conectar.{% endif %}</div>
   <div class="filters">
     <label class="chk"><input type="checkbox" name="alertas_ativos" value="1" {{ 'checked' if cfg.alertas_ativos }}> avisar oportunidades novas</label>
+    <span class="small muted">Avisar e resumir as licitações de:</span>
+    {% for uf, nome, on in ufs_tg %}<label class="chk"><input type="checkbox" name="tg_uf" value="{{ uf }}" {{ 'checked' if on }}> {{ nome }}</label>{% endfor %}
     <label>Hora do resumo da manhã<input name="resumo_hora" value="{{ cfg.resumo_hora }}" inputmode="numeric" style="width:70px"></label>
   </div>
   <button class="pri">Salvar</button>
