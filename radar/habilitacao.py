@@ -29,6 +29,8 @@ MIGRACOES = [
     # a versão 1 gravava como lida mesmo quando o PNCP recusava o arquivo: só vale a que já achou atestado e balanço
     "DELETE FROM habilitacao_lida WHERE versao = 1 AND (exige->'atestado' IS NULL OR exige->'balanco' IS NULL)",
     "UPDATE habilitacao_lida SET versao = 2 WHERE versao = 1",
+    # registro em conselho tirado de texto padrão (empresa estrangeira, "quando for o caso"): o robô lê de novo
+    "DELETE FROM habilitacao_lida WHERE exige->>'conselho' ~ 'ESTRANGEIR|(QUANDO|SE) FOR O CASO|CONFORME O CASO|QUANDO APLICAVEL'",
 ]
 VERSAO = 2   # suba quando a regra mudar: o robô relê as antigas
 
@@ -55,6 +57,8 @@ _PATRIMONIO = re.compile(r"(PATRIMONIO LIQUIDO|CAPITAL SOCIAL|CAPITAL) MINIMO[^;
 _CONSELHO = re.compile(
     r"(REGISTRO|INSCRICAO|REGISTRAD[AO])[^.;]{0,110}?(\bCRA\b|\bCREA\b|CONSELHO REGIONAL DE (ADMINISTRACAO|ENGENHARIA)"
     r"|ENTIDADE (DE CLASSE|PROFISSIONAL) COMPETENTE|CONSELHO DE CLASSE)")
+# texto padrão que não exige registro: empresa estrangeira, "quando for o caso"
+_SEM_CONSELHO = re.compile(r"ESTRANGEIR|(QUANDO|SE) FOR O CASO|CONFORME O CASO|QUANDO APLICAVEL")
 _CRC_CE = re.compile(r"(REGULAR(IDADE)?|INSCREVER-SE|INSCRIT[AO]S?)[^.;]{0,40}CADASTRO DE FORNECEDORES DO (GOVERNO DO )?ESTADO")
 _SEM_POC = re.compile(r"NAO (SERA|SERAO|HAVERA)[^.;]{0,40}PROVA DE CONCEITO")
 _POC = re.compile(r"PROVA ?DE CONCEITO|PROVA DE AMOSTRA|DEMONSTRACAO D[EO]S? (SISTEMA|SOFTWARE|SOLUCAO)")
@@ -86,7 +90,10 @@ def analisar(texto):
         exige["balanco"] = _trecho(sem_mei, m)
     for chave, regra in (("patrimonio", _PATRIMONIO), ("conselho", _CONSELHO), ("crc_ce", _CRC_CE), ("poc", _POC),
                          ("falencia", _FALENCIA)):
-        m = regra.search(t)
+        achados = regra.finditer(t)
+        if chave == "conselho":
+            achados = (a for a in achados if not _SEM_CONSELHO.search(_trecho(t, a, 160, 200)))
+        m = next(achados, None)
         if m and not (chave == "poc" and _SEM_POC.search(t)):
             exige[chave] = _trecho(t, m)
     if "patrimonio" in exige:
