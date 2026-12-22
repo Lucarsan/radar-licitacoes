@@ -56,7 +56,10 @@ REGRAS = {
                                  r"|FASE (INTERNA|PREPARATORIA)",
     "Mapa / gestão de riscos": r"MAPA DE RISCO|GESTAO DE RISCO|GERENCIAMENTO DE RISCO",
     "Gestão e fiscalização de contratos": r"GESTAO (E ACOMPANHAMENTOS? )?DE CONTRATOS|FISCALIZACAO DE CONTRATOS|ACOMPANHAMENTO DE CONTRATOS|SALDOS? DE CONTRATOS",
-    "Dispensa eletrônica (plataforma de disputa)": r"DISPENSA ELETRONICA|DISPENSA COM E SEM DISPUTA|PLATAFORMA DE (DISPUTA|LICITAC)|PREGAO ELETRONICO",
+    # "Pregão eletrônico" sozinho é a modalidade da própria compra, não o que se compra (Jaguaribara: georreferenciamento).
+    "Dispensa eletrônica (plataforma de disputa)": r"DISPENSAS? ELET\w*\b(?! N)|COM E SEM DISPUTA|PLATAFORMA (ELETRONICA )?DE (DISPUTA|LICITAC)"
+                                                   r"|PLATAFORMA (DE )?PREGAO|(PLATAFORMA|SISTEMA|SOFTWARE|LICENCA|MODULO|SOLUCAO)S?\b[^.;|]{0,80}"
+                                                   r"(CONTRATAC(AO|OES) DIRETAS?|DISPENSAS? DE LICITAC)",
     "Publicação no PNCP / atas": r"\bPNCP\b|ATAS? DE REGISTRO",
     "Portal da transparência / LAI": r"TRANSPARENCIA|ACESSO A INFORMACAO|\bLAI\b",
     "Site oficial": r"\bSITES?\b|SITIO ELETRONICO|PORTAL (OFICIAL|INSTITUCIONAL)",
