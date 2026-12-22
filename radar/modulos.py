@@ -72,7 +72,10 @@ REGRAS = {
     "Diário oficial eletrônico": r"(SISTEMA|SOFTWARE|PLATAFORMA|MODULO|LICENCA|FERRAMENTA)S?\b[^.;|]{0,120}\bDIARIOS? OFICIA(L|IS)(?! (DO ESTADO|DA UNIAO))"
                                  r"|SOLUC(AO|OES)\b[^.;|]{0,120}\bDIARIOS? OFICIA(L|IS)(?! (DO ESTADO|DA UNIAO))"
                                  r"|DIARIOS? OFICIA(L|IS) (ELETRONIC|DIGITA)|OUVIDORIA E DIARIO\b",
-    "Carta de serviços": r"CARTA DE SERVICOS",
+    # Também o balcão do cidadão (serviços, pedidos e agendamento) e a pesquisa de satisfação dos serviços (Lei 13.460,
+    # art. 23). "Carta de serviço" no singular aparece em Tauá.
+    "Carta de serviços": r"CARTAS? DE SERVICO|PESQUISAS? DE SATISFACAO|BALCAO (DA CIDADANIA|DO CIDADAO)"
+                         r"|QUALIDADE DO ATENDIMENTO PRESTADO AO CIDADAO",
     "Aplicativo móvel": r"APLICATIVOS? (MOVEL|MOBILE|PARA (CELULAR|SMARTPHONE|DISPOSITIVOS))|\bAPP\b|ANDROID|\bIOS\b",
     "Gestão legislativa (proposituras, pautas, atas)": r"LEGISLATIV|PROPOSITUR|PAUTA",
     "Votação e presença eletrônica / painel": r"VOTACAO|SESSO(ES|AO) PLENARIA(?!S VIRTUA)|PAINEL ELETRONICO (DE VOTACAO|APREGOADOR)|PAINEL DE VOTACAO|PRESENCA (DIGITAL|ELETRONICA)|PRESENCA DOS (VEREADORES|PARLAMENTARES)",
