@@ -1,89 +1,70 @@
 {% extends "base.html" %}
 {% import "_abas.html" as ab %}
+{% set rodando = tarefa.nome and not tarefa.fim %}
 {% block title %}Oportunidades de sistemas{% endblock %}
-{% block status %}{% if ultima %}<span>Última busca no PNCP</span> <b>{{ dt(ultima) }}</b> <span><i>· </i>{{ abertas }} abertas no CE</span>{% else %}O robô ainda não rodou{% endif %}{% endblock %}
-{% block topo %}{{ ab.topo('servicos', none, total, tarefa) }}{% endblock %}
+{% block classe %}no-mapa{% endblock %}
+{% block cabeca %}<script src="/static/mapa-ce.js?v=1" defer></script>
+<script src="/static/mapa.js?v=1" defer></script>{% endblock %}
+{% block status %}{% if ultima %}Última busca no PNCP: {{ dt(ultima) }}, {{ abertas }} licitações abertas no CE{% else %}O robô ainda não rodou{% endif %}{% endblock %}
+{% block menu_pe %}<form method="post" action="/atualizar"><input type="hidden" name="voltar" value="servicos">
+  <button {{ 'disabled' if rodando }}>{{ 'Sincronizando…' if rodando else 'Sincronizar agora' }}</button></form>{% endblock %}
 
-{% block barra %}
-<form class="barra" method="get" id="filtros">
-  <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar município, órgão, objeto"></label>
-  <label>Ordenar
-    <select name="ordem" onchange="this.form.submit()">
-      {% for v, n in ordens %}<option value="{{ v }}" {{ 'selected' if ordem == v }}>{{ n }}</option>{% endfor %}
-    </select></label>
-  <label>Tipo
-    <select name="tipo" onchange="this.form.submit()">
-      {% for v, n in [('', 'Todos'), ('dispensa', 'Dispensa'), ('pregao', 'Pregão'), ('concorrencia', 'Concorrência')] %}<option value="{{ v }}" {{ 'selected' if tipo == v }}>{{ n }}</option>{% endfor %}
-    </select></label>
-  <label>Como entra
-    <select name="modo" onchange="this.form.submit()">
-      {% for v, n in acessos %}<option value="{{ v }}" {{ 'selected' if modo == v }}>{{ n }}{% if v %} ({{ contagem.get(v, 0) }}){% endif %}</option>{% endfor %}
-    </select></label>
-  <label>Raio
-    <select name="raio" onchange="this.form.submit()">
-      <option value="" {{ 'selected' if raio == '' }}>Padrão ({{ (cfg.raio_km|int ~ ' km') if cfg.raio_km else 'CE todo' }})</option>
-      <option value="0" {{ 'selected' if raio == '0' }}>CE todo</option>
-      {% for k in [50, 100, 150, 200, 300] %}<option value="{{ k }}" {{ 'selected' if raio == k|string }}>até {{ k }} km</option>{% endfor %}
-    </select></label>
-  <input type="hidden" name="lcc" value="{{ lcc }}">
+{% block cima %}
+<form class="filtros" id="filtros" role="search">
+  <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar" aria-label="Buscar cidade, órgão ou sistema" autocomplete="off"></label>
+  <div class="seg" role="radiogroup" aria-label="Tipo de licitação">
+    {% for v, n in tipos %}<label><input type="radio" name="tipo" value="{{ v }}" {{ 'checked' if tipo == v }}><span>{{ n }} <i data-conta="{{ v }}"></i></span></label>{% endfor %}
+  </div>
+  <select name="ordem" aria-label="Ordenar">{% for v, n in ordens %}<option value="{{ v }}" {{ 'selected' if ordem == v }}>{{ n }}</option>{% endfor %}</select>
+  <details class="solto mais">
+    <summary>Filtros<b id="n-filtros" hidden></b></summary>
+    <div class="folha">
+      <label>Como entra
+        <select name="modo">{% for v, n in acessos %}<option value="{{ v }}" {{ 'selected' if modo == v }}>{{ n }}</option>{% endfor %}</select></label>
+      <label>Distância de Fortaleza
+        <select name="raio">{% for k in [0, 50, 100, 150, 200, 300] %}<option value="{{ k }}" {{ 'selected' if raio == k|string }}>{{ 'até ' ~ k ~ ' km' if k else 'Ceará todo' }}</option>{% endfor %}
+          {% if raio not in ['0', '50', '100', '150', '200', '300'] %}<option value="{{ raio }}" selected>até {{ raio }} km</option>{% endif %}</select></label>
+      <label>A LCC entra?
+        <select name="lcc"><option value="">Tanto faz</option>{% for g, nome, n, prontas in resumo_lcc %}<option value="{{ g }}" {{ 'selected' if lcc == g }}>{{ nome }} ({{ n }})</option>{% endfor %}</select></label>
+      <button type="button" id="limpar">Limpar filtros</button>
+    </div>
+  </details>
 </form>
+<div class="seg vista" role="radiogroup" aria-label="Como ver">
+  {% for v, n in [('dois', 'Os dois'), ('mapa', 'Mapa'), ('lista', 'Lista')] %}<label><input type="radio" name="vista" value="{{ v }}" {{ 'checked' if v == 'dois' }}><span>{{ n }}</span></label>{% endfor %}
+</div>
 {% endblock %}
 
-{% block body %}
-{{ ab.aviso_tarefa(tarefa, sync) }}
-<div class="kpis">
-  {{ ab.kpi('Licitações de sistemas abertas', total) }}
-  {{ ab.kpi('Com disputa de lances', contagem.get('lances', 0)) }}
-  {{ ab.kpi('Fecham em 7 dias', semana, 'urg' if semana else '') }}
-  {{ ab.kpi('Valor estimado somado', brl(valor_total, 0)) }}
-</div>
-{{ ab.lcc_resumo(resumo_lcc, lcc, '/?q=' ~ (q|urlencode) ~ '&raio=' ~ raio ~ '&tipo=' ~ tipo ~ '&ordem=' ~ ordem ~ '&modo=' ~ modo) }}
-<p class="tiny muted">Só entram licitações com prazo de proposta aberto no PNCP: todas aqui dá para disputar. Contratação direta
-  (inexigibilidade ou dispensa sem aviso) nunca aparece. "Aviso público" é a dispensa em que o órgão recebe propostas
-  sem fase de lances: ganha o menor preço enviado.</p>
+{% block tela %}
+<main class="palco" id="palco" data-sel="{{ sel }}">
+  <h1 class="sr">Oportunidades de sistemas</h1>
+  <div class="mapa" id="mapa" aria-label="Mapa do Ceará com os órgãos que têm licitação aberta">
+    <svg id="mapa-svg" aria-hidden="true"></svg>
+    <div id="pinos"></div>
+    <div class="zoom"><button type="button" data-zoom="1.5" aria-label="Aproximar">+</button><button type="button" data-zoom="0.667" aria-label="Afastar">−</button></div>
+  </div>
 
-{% if lista %}
-<div class="tabela-lics">
-<table class="lics serv">
-  <thead><tr>
-    <th>Propostas até</th>
-    <th>Município · órgão</th>
-    <th>Objeto</th>
-    <th>A LCC entra?</th>
-    <th>Como entra</th>
-    <th>Portal</th>
-    <th class="r">Valor estimado</th>
-    <th><span class="sr">Ações</span></th>
-  </tr></thead>
-  <tbody>
-  {% for o in lista %}
-    {% set seg = (o.encerramento - agora).total_seconds() %}
-    <tr>
-      <td class="nowrap"><b>{{ dt(o.encerramento) }}</b><div class="tiny {{ 'urg' if seg < 7 * 86400 else 'muted' }}">{{ falta(o.encerramento, agora) }}</div></td>
-      <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>{% if o.km is not none %}<span class="muted small"> · {{ o.km }} km</span>{% endif %}
-        <div class="tiny muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
-        <div class="tiny muted">{{ o.modalidade }}{% if o.srp %} · registro de preços{% endif %}</div></td>
-      <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:180] }}{% if (o.objeto or '')|length > 180 %}…{% endif %}</td>
-      <td class="small" style="min-width:150px">{{ ab.lcc(o) }}</td>
-      <td><span class="badge {{ 'b-ok' if o.acesso == 'lances' else 'b-info' }}" title="Modo de disputa no PNCP: {{ o.disputa or 'não informado' }}">{{ o.acesso_nome }}</span>
-        {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}</td>
-      <td class="small">{{ o.plataforma or '—' }}</td>
-      <td class="r nowrap"><span class="lucro">{{ brl(o.valor, 0) if o.valor else '—' }}</span>
-        {% if o.valor_edital_tipo == 'meses' %}<div class="tiny muted" title="O PNCP tem só o valor de um mês ({{ brl(o.valor_pncp) }}); o total de {{ o.valor_edital_meses }} meses foi lido no edital/TR">edital · {{ o.valor_edital_meses }} meses<br>PNCP: {{ brl(o.valor_pncp, 0) }}/mês</div>
-        {% elif o.valor_edital_tipo == 'diferente' %}<div class="tiny" style="color:var(--warn)" title="O edital/TR fala em outro valor total. Confira na página da licitação.">edital: {{ brl(o.valor_edital, 0) }}?</div>{% endif %}</td>
-      <td class="nowrap acoes-linha">
-        <a class="btn pri" href="/compra/{{ o.id }}">Abrir</a>
-        {% if o.cnpj %}<a class="btn" href="{{ link_pncp(o.cnpj, o.ano, o.seq) }}" target="_blank" rel="noopener">PNCP</a>{% elif o.link %}<a class="btn" href="{{ o.link }}" target="_blank" rel="noopener" title="Ainda não chegou ao PNCP: aviso lido direto na M2A">M2A</a>{% endif %}
-        {% if not o.fase %}<form class="inline" method="post" action="/compra/{{ o.id }}/acompanhar"><button class="estrela" title="Acompanhar: vai para o menu Acompanhando, com fases, tarefas e prazos" aria-label="Acompanhar {{ o.municipio }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg>Acompanhar</button></form>{% endif %}
-      </td>
-    </tr>
-  {% endfor %}
-  </tbody>
-</table>
-</div>
-{% if total > lista|length %}<p class="small muted">Mostrando {{ lista|length }} de {{ total }}. Use a busca ou os filtros para afunilar.</p>{% endif %}
-{% else %}
-<div class="panel muted">Nenhuma licitação de sistemas aberta com esses filtros. Tente "CE todo" ou tire a busca.</div>
-{% endif %}
-<p class="tiny muted">O portal reconhece as licitações de sistemas (software, plataformas, licenças, sites, nuvem) pelo objeto e pela descrição dos itens no PNCP. O valor é o estimado pelo órgão. Quando o PNCP traz só o valor de um mês (serviço contínuo), o radar mostra o total lido no edital/TR.</p>
+  <section class="painel" aria-label="Lista de licitações">
+    {{ ab.aviso_tarefa(tarefa, sync) }}
+    <p class="soma" id="soma" aria-live="polite"></p>
+    <div id="lista">
+    {% for o in lista %}
+      <button type="button" class="car{{ ' urg' if o.segundos < 172800 }}" data-id="{{ o.id }}" data-tipo="{{ o.tipo }}" data-modo="{{ o.acesso }}"
+        data-lcc="{{ o.lcc.grupo }}" data-km="{{ o.km if o.km is not none else '' }}" data-valor="{{ (o.valor or 0)|float }}" data-seg="{{ o.segundos|int }}"
+        data-ibge="{{ o.ibge or '' }}" data-lat="{{ o.lat if o.lat is not none else '' }}" data-lon="{{ o.lon if o.lon is not none else '' }}"
+        data-quem="{{ o.quem }}" data-falta="{{ falta(o.encerramento, agora) }}" data-busca="{{ o.busca }}">
+        <span class="tt">{{ o.titulo }}</span><span class="vv">{{ brl(o.valor, 0) if o.valor else 'Sem valor' }}</span>
+        <span class="oo">{{ o.quem }}{% if o.km %}, {{ o.km }} km{% endif %}</span><span class="pz">{{ falta(o.encerramento, agora) }}</span>
+        <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="oo ate">{{ dt(o.encerramento) }}</span>
+      </button>
+    {% endfor %}
+    </div>
+    <p class="vazio" id="vazio" hidden>Nenhuma licitação com esses filtros. <button type="button" class="link" id="limpar2">Limpar filtros</button></p>
+  </section>
+
+  <aside class="ficha" id="ficha" aria-label="Detalhes da licitação" hidden>
+    <button type="button" class="fechar" aria-label="Fechar detalhes">×</button>
+    <div id="ficha-corpo" aria-live="polite"></div>
+  </aside>
+</main>
 {% endblock %}

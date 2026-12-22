@@ -6,46 +6,54 @@
 <title>{% block title %}Licitações de sistemas{% endblock %}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css?v=4">
+<script src="/static/menus.js?v=1" defer></script>
+{% block cabeca %}{% endblock %}
 </head>
-<body>
+<body class="{% block classe %}{% endblock %}">
 {% set p = request.url.path %}
-<div class="app">
-  <nav class="lado" aria-label="Menu">
-    <a class="marca" href="/" aria-label="Início">
-      <span class="logo">LK</span>
-      <span class="marca-txt"><b>Licitações</b><span>Sistemas · CE</span></span>
-    </a>
-    <div class="menu">
-      <a href="/" class="{{ 'on' if p == '/' or (p.startswith('/compra') and not menu_encerrada) }}">Oportunidades</a>
-      <a href="/plano" class="{{ 'on' if p.startswith('/plano') }}">Plano de ação</a>
-      <a href="/encerradas" class="{{ 'on' if p.startswith('/encerradas') or (p.startswith('/compra') and menu_encerrada) }}">Encerradas</a>
-      <a href="/acompanhamento" class="{{ 'on' if p.startswith('/acompanhamento') }}">Acompanhando</a>
-      <a href="/raiox" class="{{ 'on' if p.startswith('/raiox') }}">Raio-X</a>
-      <a href="/modulos" class="{{ 'on' if p.startswith('/modulos') }}">Módulos</a>
-      <a href="/documentos" class="{{ 'on' if p.startswith('/documentos') }}">Documentos</a>
-      <a href="/portais" class="{{ 'on' if p.startswith('/portais') }}">Portais</a>
-      <a href="/conhecimento" class="{{ 'on' if p.startswith('/conhecimento') }}">Conhecimento</a>
-      <a href="/config" class="{{ 'on' if p.startswith('/config') }}">Ajustes</a>
+{% set na_compra = p.startswith('/compra') %}
+{% set paginas = [
+  ('/', 'Oportunidades', p == '/' or (na_compra and not menu_encerrada)),
+  ('/plano', 'Plano de ação', p.startswith('/plano')),
+  ('/encerradas', 'Encerradas', p.startswith('/encerradas') or (na_compra and menu_encerrada)),
+  ('/acompanhamento', 'Acompanhando', p.startswith('/acompanhamento')),
+  ('/raiox', 'Raio-X', p.startswith('/raiox')),
+  ('/modulos', 'Módulos', p.startswith('/modulos')),
+  ('/documentos', 'Documentos', p.startswith('/documentos')),
+  ('/portais', 'Portais', p.startswith('/portais')),
+  ('/conhecimento', 'Conhecimento', p.startswith('/conhecimento')),
+  ('/config', 'Ajustes', p.startswith('/config'))] %}
+<header class="cima">
+  <a class="marca" href="/">Radar</a>
+  {% block cima %}<nav class="linha" aria-label="Páginas">
+    {% for u, n, on in paginas %}<a href="{{ u }}"{% if on %} class="on" aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}
+  </nav>{% endblock %}
+  {% set sc = saude_coleta() %}
+  <details class="solto menu{{ ' atencao' if sc and sc.nivel in ('atraso', 'erro') }}">
+    <summary>Menu</summary>
+    <div class="folha">
+      <nav aria-label="Menu">{% for u, n, on in paginas %}<a href="{{ u }}"{% if on %} class="on" aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}</nav>
+      <div class="menu-pe">
+        {% if sc %}<a href="/coleta" class="saude-coleta {{ sc.nivel }}">
+          <span class="ponto"></span>{% if sc.nivel == "ok" %}Coleta há {{ sc.idade|round|int }} min
+          {%- elif sc.nivel == "aviso" %}Coleta ok, fonte falhou{% elif sc.nivel == "atraso" %}Coleta atrasada{% else %}Coleta com erro{% endif %}</a>{% endif %}
+        {% if self.status().strip() %}<div class="tiny muted">{% block status %}{% endblock %}</div>{% endif %}
+        {% block menu_pe %}{% endblock %}
+      </div>
     </div>
-    {% set sc = saude_coleta() %}
-    {% if sc %}<a href="/coleta" class="saude-coleta {{ sc.nivel }}{{ ' on' if p.startswith('/coleta') }}" title="Situação da coleta">
-      <span class="ponto"></span>{% if sc.nivel == "ok" %}Coleta há {{ sc.idade|round|int }} min
-      {%- elif sc.nivel == "aviso" %}Coleta ok, fonte falhou{% elif sc.nivel == "atraso" %}Coleta atrasada{% else %}Coleta com erro{% endif %}</a>{% endif %}
-    {% if self.status().strip() %}<div class="lado-status">{% block status %}{% endblock %}</div>{% endif %}
-  </nav>
-
-  <div class="conteudo">
-    <header class="topo">
-      {% block topo %}<h1>{{ self.title() }}</h1>{% endblock %}
-    </header>
-    {% if self.barra().strip() %}<div class="barra-filtros">{% block barra %}{% endblock %}</div>{% endif %}
-    <main>
-      {% block body %}{% endblock %}
-    </main>
-  </div>
+  </details>
+</header>
+{% block tela %}
+<div class="conteudo">
+  <div class="topo">{% block topo %}<h1>{{ self.title() }}</h1>{% endblock %}</div>
+  {% if self.barra().strip() %}<div class="barra-filtros">{% block barra %}{% endblock %}</div>{% endif %}
+  <main>
+    {% block body %}{% endblock %}
+  </main>
 </div>
+{% endblock %}
 <script>
 /* "Voltar" leva à página de onde você veio (radar, licitação, catálogo...), não a uma página fixa.
    A origem fica guardada por página, para não se perder depois de salvar um formulário nela. */

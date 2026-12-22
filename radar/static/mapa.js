@@ -1,0 +1,313 @@
+/* Oportunidades: mapa do Ceará com um pino por órgão, lista e ficha. O servidor manda todas as licitações abertas;
+   os filtros rodam aqui e ficam no endereço (dá para voltar e para salvar o link). */
+(function () {
+  var palco = document.getElementById("palco"), mapa = document.getElementById("mapa"), svg = document.getElementById("mapa-svg"),
+      pinos = document.getElementById("pinos"), lista = document.getElementById("lista"), form = document.getElementById("filtros"),
+      ficha = document.getElementById("ficha"), corpo = document.getElementById("ficha-corpo"), painel = document.querySelector(".painel");
+  var NS = "http://www.w3.org/2000/svg", LARG = 842, ALT = 1026;
+  var URGENTE = 2 * 86400, CHAMANDO = 86400;
+  var celular = matchMedia("(max-width:900px)");
+  var L = Array.prototype.map.call(lista.children, function (el) {
+    var d = el.dataset;
+    return { el: el, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, seg: +d.seg,
+      ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
+      x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
+  });
+  var visiveis = [], sel = null, grupos = [];
+
+  /* ---------- filtros ---------- */
+  function semAcento(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  function campo(n) { return form.elements[n].value; }
+  function reais(v) { return "R$ " + Math.round(v).toString().replace(/\B(?=(\d{3})+$)/g, "."); }
+  function curto(v) {
+    if (!v) return "sem valor";
+    if (v >= 1e6) return "R$ " + (v / 1e6).toFixed(1).replace(".", ",").replace(",0", "") + " mi";
+    return v >= 1e3 ? "R$ " + Math.round(v / 1e3) + " mil" : reais(v);
+  }
+
+  function filtrar() {
+    var termos = semAcento(campo("q")).split(/\s+/).filter(Boolean), raio = +campo("raio"), modo = campo("modo"), lcc = campo("lcc"),
+        tipo = campo("tipo"), ordem = campo("ordem");
+    var antesDoTipo = L.filter(function (o) {
+      return termos.every(function (t) { return o.busca.indexOf(t) >= 0; }) && (!raio || o.km === null || o.km <= raio) &&
+        (!modo || o.modo === modo) && (!lcc || o.lcc === lcc);
+    });
+    form.querySelectorAll("[data-conta]").forEach(function (i) {
+      var t = i.dataset.conta;
+      i.textContent = antesDoTipo.filter(function (o) { return !t || o.tipo === t; }).length;
+    });
+    visiveis = antesDoTipo.filter(function (o) { return !tipo || o.tipo === tipo; });
+    visiveis.sort(ordem === "valor" ? function (a, b) { return b.valor - a.valor; }
+      : ordem === "perto" ? function (a, b) { return (a.km === null ? 9999 : a.km) - (b.km === null ? 9999 : b.km) || a.seg - b.seg; }
+      : function (a, b) { return a.seg - b.seg; });
+    L.forEach(function (o) { o.el.hidden = true; });
+    visiveis.forEach(function (o) { o.el.hidden = false; lista.appendChild(o.el); });
+    document.getElementById("vazio").hidden = visiveis.length > 0;
+    var soma = visiveis.reduce(function (s, o) { return s + o.valor; }, 0), semana = visiveis.filter(function (o) { return o.seg < 7 * 86400; }).length;
+    document.getElementById("soma").textContent = !visiveis.length ? "" :
+      visiveis.length + (visiveis.length === 1 ? " aberta" : " abertas") + (soma ? ", " + curto(soma) + " somados" : "") +
+      (semana ? ". " + semana + (semana === 1 ? " fecha" : " fecham") + " em 7 dias." : ".");
+    var n = (raio ? 1 : 0) + (modo ? 1 : 0) + (lcc ? 1 : 0), marca = document.getElementById("n-filtros");
+    marca.hidden = !n; marca.textContent = n;
+    if (sel && visiveis.indexOf(sel) < 0) escolher(null);
+    endereco();
+    agrupar();
+    desenhar();
+  }
+
+  function endereco() {
+    var p = new URLSearchParams();
+    ["q", "tipo", "ordem", "modo", "lcc"].forEach(function (k) { var v = campo(k); if (v && !(k === "ordem" && v === "prazo")) p.set(k, v); });
+    if (campo("raio") !== raioInicial) p.set("raio", campo("raio"));
+    if (sel) p.set("c", sel.id);
+    history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
+  }
+  // o raio padrão vem dos Ajustes; só vai para o endereço quando é outro
+  var raioInicial = new URLSearchParams(location.search).has("raio") ? null : campo("raio");
+
+  function limpar() {
+    form.elements.q.value = "";
+    form.querySelector('[name=tipo][value=""]').checked = true;
+    [["modo", ""], ["raio", "0"], ["lcc", ""]].forEach(function (x) {
+      form.elements[x[0]].value = x[1];
+      form.elements[x[0]].dispatchEvent(new Event("atualizar"));
+    });
+    filtrar();
+  }
+
+  /* ---------- ficha ---------- */
+  var guardadas = {};
+  function buscarFicha(id) {
+    if (!guardadas[id]) {
+      guardadas[id] = fetch("/ficha?c=" + encodeURIComponent(id), { credentials: "same-origin" }).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.text();
+      });
+      guardadas[id].catch(function () { delete guardadas[id]; });
+    }
+    return guardadas[id];
+  }
+
+  function escolher(o, deOnde) {
+    sel = o;
+    L.forEach(function (x) { x.el.classList.toggle("on", x === o); x.el.setAttribute("aria-pressed", x === o ? "true" : "false"); });
+    var abria = ficha.hidden;
+    ficha.hidden = !o;
+    document.body.classList.toggle("com-ficha", !!o);
+    if (o) {
+      var espera = setTimeout(function () { corpo.innerHTML = '<p class="muted">Abrindo…</p>'; }, 150);
+      buscarFicha(o.id).then(function (html) {
+        clearTimeout(espera);
+        if (sel === o) { corpo.innerHTML = html; ficha.scrollTop = 0; }
+      }, function () {
+        clearTimeout(espera);
+        if (sel !== o) return;
+        corpo.textContent = "Não deu para carregar os detalhes. ";
+        var a = document.createElement("a");
+        a.href = "/compra/" + o.id; a.textContent = "Abrir a página da licitação";
+        corpo.appendChild(a);
+      });
+      if (deOnde !== "lista") o.el.scrollIntoView({ block: "nearest" });
+    }
+    endereco();
+    if (abria !== !o) enquadrar();
+    desenhar();
+  }
+
+  /* ---------- mapa ---------- */
+  var camada = document.createElementNS(NS, "g"), hastes = document.createElementNS(NS, "g"), municipios = {};
+  function traco(d, classe, pai) {
+    var p = document.createElementNS(NS, "path");
+    p.setAttribute("d", d); p.setAttribute("class", classe);
+    return pai.appendChild(p);
+  }
+  function montarMapa() {
+    traco(window.MAPA_CE.vizinhos, "viz", camada);
+    var m = window.MAPA_CE.municipios;
+    traco(Object.keys(m).map(function (k) { return m[k]; }).join(""), "borda", camada);
+    Object.keys(m).forEach(function (k) { municipios[k] = traco(m[k], "terra", camada); });
+    svg.appendChild(camada); svg.appendChild(hastes);
+  }
+
+  var z = 1, tx = 0, ty = 0;   // posição na tela = ponto do mapa * z + (tx, ty)
+  function livre() {   // pedaço do mapa que não está embaixo dos painéis
+    var r = mapa.getBoundingClientRect(), l = 16, t = 16, rr = r.width - 16, b = r.height - 16;
+    if (!celular.matches) {
+      t = document.querySelector(".cima").getBoundingClientRect().bottom - r.top + 8;
+      if (painel.offsetParent) l = painel.getBoundingClientRect().right - r.left + 16;
+      if (!ficha.hidden) rr = ficha.getBoundingClientRect().left - r.left - 16;
+    }
+    return { l: l, t: t, r: rr, b: b };
+  }
+  function enquadrar() {
+    var a = livre(), larg = Math.max(80, a.r - a.l), alt = Math.max(80, a.b - a.t);
+    z = Math.min(larg / LARG, alt / ALT) * 0.97;
+    tx = a.l + (larg - LARG * z) / 2;
+    ty = a.t + (alt - ALT * z) / 2;
+  }
+  function aproximar(f, px, py) {
+    var novo = Math.max(0.25, Math.min(9, z * f));
+    tx = px - (px - tx) * novo / z; ty = py - (py - ty) * novo / z; z = novo;
+    desenhar();
+  }
+
+  function agrupar() {   // um pino por órgão; várias licitações do mesmo órgão dividem o pino
+    var por = {};
+    grupos = [];
+    visiveis.forEach(function (o) {
+      if (o.x === null) return;
+      var k = o.ibge + "|" + o.quem;
+      if (!por[k]) grupos.push(por[k] = { quem: o.quem, ibge: o.ibge, x: o.x, y: o.y, itens: [] });
+      por[k].itens.push(o);
+    });
+    pinos.textContent = "";
+    var pontos = {};
+    grupos.forEach(function (g) {
+      g.itens.sort(function (a, b) { return a.seg - b.seg; });
+      var urg = g.itens[0].seg < URGENTE;
+      if (!pontos[g.ibge]) {   // o ponto é da cidade: órgãos da mesma cidade saem do mesmo ponto
+        var p = pontos[g.ibge] = document.createElement("span");
+        p.className = "ponto-mapa";
+        pinos.appendChild(p);
+      }
+      if (urg) pontos[g.ibge].classList.add("urg");
+      if (g.itens[0].seg < CHAMANDO) pontos[g.ibge].classList.add("chama");
+      g.ponto = pontos[g.ibge];
+      var b = g.tag = document.createElement("button");
+      b.type = "button"; b.className = "tag" + (urg ? " urg" : "");
+      var n = document.createElement("b"), i = document.createElement("span");
+      n.textContent = g.quem;
+      i.textContent = (g.itens.length > 1 ? g.itens.length + " licitações" : curto(g.itens[0].valor)) + ", " + g.itens[0].falta;
+      b.appendChild(n); b.appendChild(i);
+      b.addEventListener("click", function () {
+        var k = g.itens.indexOf(sel);
+        escolher(g.itens[(k + 1) % g.itens.length], "mapa");
+      });
+      pinos.appendChild(b);
+      g.w = b.offsetWidth; g.h = b.offsetHeight;
+    });
+    Object.keys(municipios).forEach(function (k) { municipios[k].classList.toggle("alvo", !!pontos[k]); });
+  }
+
+  function cruza(a, b, f) { return a.x < b.x + b.w + f && b.x < a.x + a.w + f && a.y < b.y + b.h + f && b.y < a.y + a.h + f; }
+  function segCruza(p, q, r) {   // a haste passa por cima de uma etiqueta?
+    for (var i = 1; i < 12; i++) {
+      var x = p.x + (q.x - p.x) * i / 12, y = p.y + (q.y - p.y) * i / 12;
+      if (x > r.x && x < r.x + r.w && y > r.y && y < r.y + r.h) return true;
+    }
+    return false;
+  }
+
+  function ocupado(el) {
+    var r = el.getBoundingClientRect(), m = mapa.getBoundingClientRect();
+    return { x: r.left - m.left, y: r.top - m.top, w: r.width, h: r.height };
+  }
+
+  var pedido = 0;
+  function desenhar() { if (!pedido) pedido = requestAnimationFrame(function () { pedido = 0; pintar(); }); }
+  function pintar() {
+    if (!mapa.offsetWidth) return;
+    camada.setAttribute("transform", "translate(" + tx + " " + ty + ") scale(" + z + ")");
+    hastes.textContent = "";
+    var a = livre(), postas = [ocupado(document.querySelector('.zoom'))], linhas = [], cidades = [];
+    grupos.forEach(function (g) {
+      g.px = g.x * z + tx; g.py = g.y * z + ty; g.on = g.itens.indexOf(sel) >= 0;
+      g.ponto.style.transform = "translate(" + g.px + "px," + g.py + "px)";
+      cidades.push({ x: g.px - 10, y: g.py - 10, w: 20, h: 20, de: g.ibge });
+    });
+    Object.keys(municipios).forEach(function (k) { municipios[k].classList.toggle("on", !!sel && sel.ibge === k); });
+    // quem está escolhido e quem fecha antes escolhe lugar primeiro
+    grupos.slice().sort(function (p, q) { return q.on - p.on || p.itens[0].seg - q.itens[0].seg; }).forEach(function (g) {
+      var melhor = null;
+      var dentro = g.px > a.l - 30 && g.px < a.r + 30 && g.py > a.t - 30 && g.py < a.b + 30;
+      // a escolhida aparece sempre: sem lugar limpo, pode cobrir outra cidade
+      for (var folga = 0; dentro && !melhor && folga < (g.on ? 2 : 1); folga++) [18, 40, 66, 96, 130, 170, 215].forEach(function (d) {
+        if (melhor && melhor.nota < d) return;
+        for (var i = 0; i < 16; i++) {
+          var ang = i * Math.PI / 8, cx = Math.cos(ang), cy = Math.sin(ang);
+          var e = { x: g.px + cx * d, y: g.py + cy * d };   // ponta da haste; a etiqueta cresce para fora
+          var r = { x: e.x + (cx > 0.3 ? 0 : cx < -0.3 ? -g.w : -g.w / 2), y: e.y + (cy > 0.3 ? 0 : cy < -0.3 ? -g.h : -g.h / 2), w: g.w, h: g.h };
+          if (folga) r.x = Math.max(a.l, Math.min(a.r - r.w, r.x));
+          if (r.x < a.l || r.y < a.t || r.x + r.w > a.r || r.y + r.h > a.b) continue;
+          if (postas.some(function (p) { return cruza(r, p, 6); }) || (!folga && cidades.some(function (c) { return cruza(r, c, 2); }))) continue;
+          if (postas.some(function (p) { return segCruza({ x: g.px, y: g.py }, e, p); }) || linhas.some(function (l) { return segCruza(l.p, l.q, r); })) continue;
+          var nota = d + (Math.abs(cy) > 0.95 ? 4 : 0) + (cy > 0.3 ? 3 : 0);
+          if (!melhor || nota < melhor.nota) melhor = { nota: nota, r: r, e: e };
+        }
+      });
+      g.tag.classList.toggle("on", g.on);
+      g.tag.hidden = !melhor;
+      g.ponto.title = g.quem;
+      if (!melhor) return;
+      postas.push(melhor.r);
+      linhas.push({ p: { x: g.px, y: g.py }, q: melhor.e });
+      g.tag.style.transform = "translate(" + Math.round(melhor.r.x) + "px," + Math.round(melhor.r.y) + "px)";
+      var ln = document.createElementNS(NS, "line");
+      ln.setAttribute("x1", g.px); ln.setAttribute("y1", g.py); ln.setAttribute("x2", melhor.e.x); ln.setAttribute("y2", melhor.e.y);
+      hastes.appendChild(ln);
+    });
+  }
+
+  /* ---------- ligações ---------- */
+  function vista(v) {
+    palco.dataset.vista = v;
+    try { localStorage.setItem("radar-vista", v); } catch (e) {}
+    enquadrar(); desenhar();
+  }
+
+  montarMapa();
+  lista.addEventListener("click", function (ev) {
+    var b = ev.target.closest(".car");
+    if (b) escolher(L.find(function (o) { return o.el === b; }), "lista");
+  });
+  lista.addEventListener("pointerover", function (ev) {   // adianta a ficha de quem está embaixo do mouse
+    var b = ev.target.closest(".car");
+    if (b && ev.pointerType === "mouse") buscarFicha(b.dataset.id);
+  });
+  ficha.querySelector(".fechar").addEventListener("click", function () { var o = sel; escolher(null); if (o) o.el.focus(); });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && sel && !document.querySelector(".dd-lista, details.solto[open]")) escolher(null);
+  }, true);
+  form.addEventListener("input", function (ev) { if (ev.target.name === "q") filtrar(); });
+  form.addEventListener("change", filtrar);
+  form.addEventListener("submit", function (ev) { ev.preventDefault(); });
+  document.getElementById("limpar").addEventListener("click", limpar);
+  document.getElementById("limpar2").addEventListener("click", limpar);
+  document.querySelectorAll("[name=vista]").forEach(function (r) { r.addEventListener("change", function () { vista(r.value); }); });
+  document.querySelectorAll("[data-zoom]").forEach(function (b) {
+    b.addEventListener("click", function () { var a = livre(); aproximar(+b.dataset.zoom, (a.l + a.r) / 2, (a.t + a.b) / 2); });
+  });
+  mapa.addEventListener("wheel", function (ev) {
+    ev.preventDefault();
+    var r = mapa.getBoundingClientRect();
+    aproximar(Math.exp(-ev.deltaY * (ev.deltaMode ? 0.05 : 0.0016)), ev.clientX - r.left, ev.clientY - r.top);
+  }, { passive: false });
+  var arrasto = null;
+  mapa.addEventListener("pointerdown", function (ev) {
+    if (ev.pointerType !== "mouse" || ev.button || ev.target.closest("button")) return;
+    arrasto = { x: ev.clientX - tx, y: ev.clientY - ty };
+    mapa.setPointerCapture(ev.pointerId);
+    mapa.classList.add("puxando");
+  });
+  mapa.addEventListener("pointermove", function (ev) {
+    if (!arrasto) return;
+    tx = ev.clientX - arrasto.x; ty = ev.clientY - arrasto.y;
+    desenhar();
+  });
+  ["pointerup", "pointercancel"].forEach(function (e) {
+    mapa.addEventListener(e, function () { arrasto = null; mapa.classList.remove("puxando"); });
+  });
+  addEventListener("resize", function () { enquadrar(); desenhar(); });
+
+  var v = "dois";
+  try { v = localStorage.getItem("radar-vista") || v; } catch (e) {}
+  var radio = document.querySelector('[name=vista][value="' + v + '"]');
+  if (radio) radio.checked = true; else v = "dois";
+  palco.dataset.vista = v;
+  var pedida = palco.dataset.sel;
+  filtrar();
+  var primeira = pedida ? visiveis.find(function (o) { return o.id === pedida; }) : celular.matches ? null : visiveis[0];
+  if (primeira) escolher(primeira);
+  enquadrar(); desenhar();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { agrupar(); enquadrar(); desenhar(); });
+})();

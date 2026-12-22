@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -318,7 +318,9 @@ def _marcar_lcc(conn, lista):
     for o in lista:
         pedidos = manual.get(o["id"]) or modulos.modulos_pedidos(o["objeto"], itens.get(o["id"]))
         sit, faltam = modulos.situacao(pedidos, est)
-        o["lcc"].update(sistema=sit, modulos_faltam=faltam)
+        o["lcc"].update(sistema=sit, modulos_faltam=faltam, modulos=[m for m in pedidos if m != modulos.FORA])
+        o["titulo"] = rotulos.compra(o["objeto"], o["lcc"]["modulos"])
+        o["quem"] = rotulos.orgao(o["orgao"], o.get("unidade"), o["municipio"])
 
 
 def _resumo_lcc(lista):
@@ -385,36 +387,65 @@ def _distancias(conn, cfg):
     return _DIST[base]
 
 
-ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("perto", "Mais próximas primeiro")]
+ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("perto", "Mais perto")]
 tpl.env.globals["acesso"] = acesso
+tpl.env.globals["frase"] = rotulos.frase
+tpl.env.filters["modalidade"] = lambda m: (m or "").replace(" - E", " e")   # "Pregão - Eletrônico" -> "Pregão eletrônico"
 ACESSOS = [("", "Todas"), ("lances", "Só com lances"), ("aviso", "Só aviso público (proposta)"), ("fechada", "Só proposta fechada")]
+TIPOS = [("", "Todas"), ("dispensa", "Dispensas"), ("pregao", "Pregões"), ("concorrencia", "Concorrências")]
+
+
+def tipo_compra(modalidade):
+    """'Pregão - Eletrônico' -> 'pregao': o filtro que fica em cima do mapa."""
+    m = norm(modalidade or "")
+    return "dispensa" if "DISPENSA" in m else "pregao" if "PREGAO" in m else "concorrencia" if "CONCORRENCIA" in m else "outra"
+
+
+def _no_mapa(conn, lista):
+    """{ibge: (lat, lon)} dos municípios da lista."""
+    return {i: (float(la), float(lo)) for i, la, lo in conn.execute(
+        "SELECT ibge, lat, lon FROM municipios WHERE ibge = ANY(%s) AND lat IS NOT NULL AND lon IS NOT NULL",
+        (list({o["ibge"] for o in lista if o["ibge"]}),)).fetchall()}
 
 
 @app.get("/", response_class=HTMLResponse)
 def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ordem: str = "prazo", modo: str = "",
-                  lcc: str = "", u=Depends(usuario), conn=Depends(conexao)):
-    """Oportunidades: licitações abertas de sistemas (software, plataformas, licenças) no CE."""
+                  lcc: str = "", c: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    """Oportunidades: licitações abertas de sistemas no CE, no mapa e na lista. A página recebe todas; quem filtra é o
+    navegador (static/mapa.js), e o endereço guarda os filtros."""
     cfg = db.cfg(conn)
     agora = db.agora()
-    lista = _servicos(conn, cfg, agora, [servicos.SISTEMAS], q=q, raio=raio, tipo=tipo)
-    contagem = {}
-    for o in lista:
-        contagem[o["acesso"]] = contagem.get(o["acesso"], 0) + 1
-    if modo:
-        lista = [o for o in lista if o["acesso"] == modo]
+    lista = _servicos(conn, cfg, agora, [servicos.SISTEMAS], raio="0")
     _marcar_lcc(conn, lista)
-    resumo_lcc = _resumo_lcc(lista)
-    if lcc:
-        lista = [o for o in lista if o["lcc"]["grupo"] == lcc]
-    chave = {"valor": lambda o: -(float(o["valor"] or 0)),
-             "perto": lambda o: o["km"] if o["km"] is not None else 9999}.get(ordem) or (lambda o: o["encerramento"])
-    lista.sort(key=chave)
+    lista.sort(key=lambda o: o["encerramento"])
+    onde = _no_mapa(conn, lista)
+    for o in lista:
+        o["tipo"] = tipo_compra(o["modalidade"])
+        o["segundos"] = (o["encerramento"] - agora).total_seconds()
+        o["lat"], o["lon"] = onde.get(o["ibge"], (None, None))
+        o["busca"] = norm(" ".join(str(o.get(k) or "") for k in ("titulo", "objeto", "quem", "orgao", "unidade", "municipio",
+                                                                  "plataforma"))).lower()
     ultima, abertas = _ultima_busca(conn, agora)
-    return render(req, "servicos.html", lista=lista[:300], total=len(lista), q=q, raio=raio, tipo=tipo, ordem=ordem,
-                  ordens=ORDENS_SERV, modo=modo, acessos=ACESSOS, contagem=contagem, lcc=lcc, resumo_lcc=resumo_lcc, cfg=cfg, agora=agora,
-                  ultima=ultima, abertas=abertas, fase_nome=FASE_NOME, tarefa=TAREFA, sync=req.query_params.get("sync"),
-                  semana=sum(1 for o in lista if (o["encerramento"] - agora).total_seconds() < 7 * 86400),
-                  valor_total=sum(float(o["valor"] or 0) for o in lista))
+    return render(req, "servicos.html", lista=lista, q=q, raio=raio or str(int(cfg.get("raio_km") or 0)), tipo=tipo,
+                  ordem=ordem, ordens=ORDENS_SERV, tipos=TIPOS, modo=modo, acessos=ACESSOS, lcc=lcc, resumo_lcc=_resumo_lcc(lista),
+                  sel=c, agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"))
+
+
+@app.get("/ficha", response_class=HTMLResponse)
+def ficha(req: Request, c: str, u=Depends(usuario), conn=Depends(conexao)):
+    """O quadro que abre ao clicar numa licitação do mapa ou da lista."""
+    o = _compra(conn, c)
+    cfg = db.cfg(conn)
+    o["km"] = _distancias(conn, cfg).get(o["ibge"])
+    o["valor_pncp"] = o["valor"]
+    o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
+    _marcar_lcc(conn, [o])
+    itens = conn.execute("""SELECT numero, descricao, quantidade, unidade, valor_unit_est, valor_total FROM compra_itens
+                            WHERE compra_id=%s ORDER BY numero""", (c,)).fetchall()
+    arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (c,)).fetchall()
+    ac = conn.execute("SELECT fase FROM acompanhamento WHERE compra_id=%s", (c,)).fetchone()
+    return render(req, "_ficha.html", c=o, itens=itens, arqs=arqs, fase=FASE_NOME.get(ac[0], ac[0]) if ac else None,
+                  agora=db.agora(), como=acesso(o["disputa"])[1])
 
 
 @app.get("/servicos")
@@ -870,6 +901,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     lista = sorted(casados.values(), key=lambda m: m["numero"])
     lida, exige = habilitacao.lidas(conn, [cid]).get(cid, (None, {}))
     hab = habilitacao.situacao(lida, exige, c.get("valor"), habilitacao.empresa(conn))
+    _marcar_lcc(conn, [c])   # título curto, órgão e módulos pedidos, para o cabeçalho
     cats_serv = [] if lista else servicos.classificar(c["objeto"], " | ".join(i[1] or "" for i in itens))
     if a["composicao"]:
         soltos = {i["numero"] for i in a["soltos"]}
