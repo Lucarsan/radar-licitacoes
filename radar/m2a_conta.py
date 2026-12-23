@@ -14,7 +14,7 @@ import re
 
 import requests
 
-BASE = "https://precodereferencia.m2atecnologia.com.br"
+BASE = "http://precodereferencia.m2atecnologia.com.br"  # só responde em http (443 não abre)
 USUARIO = "70752717000175"  # CNPJ da LCC Tecnologia, só números
 UA = "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0"
 TIMEOUT = (15, 60)
@@ -128,8 +128,10 @@ if __name__ == "__main__":
         passageira = isinstance(ex, requests.exceptions.ConnectionError)
         ant = c.execute("""SELECT fontes -> %s FROM coletas WHERE fim IS NOT NULL AND fontes ? %s
                            ORDER BY id DESC LIMIT 1""", (nome, nome)).fetchone()
-        if passageira and (not ant or not ant[0] or ant[0].get("ok")):
-            db.registrar_fonte(c, nome, True, "a M2A não respondeu nesta rodada; tenta de novo na próxima")
+        NOTA = "a M2A não respondeu nesta rodada; tenta de novo na próxima"
+        anterior_ok = ant and ant[0] and ant[0].get("ok") and ant[0].get("txt") != NOTA
+        if passageira and (not ant or not ant[0] or anterior_ok):
+            db.registrar_fonte(c, nome, True, NOTA)
         else:
             db.registrar_fonte(c, nome, False, ex)
         c.commit()
