@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_defaultCurrency" xlink:label="defaultCurrency"/>
+<label xlink:type="resource" xlink:label="label_defaultCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_defaultCurrency">在此可以输入与金额相关的默认币种，而不是用XBRL实例的指定方式设定币种。在多币种的情况下尤为重要。推荐采用ISO 4217编码表示方法。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="defaultCurrency" xlink:to="label_defaultCurrency"/>
+<label xlink:type="resource" xlink:label="label_defaultCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_defaultCurrency_2">默认币种</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="defaultCurrency" xlink:to="label_defaultCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountCurrency" xlink:label="amountCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountCurrency">在此可以输入与额度相关的币种，而不是用XBRL实例的指定方式设定币种。在多币种的情况下尤为重要。推荐采用ISO 4217编码方法。 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountCurrency" xlink:to="label_amountCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountCurrency_2">币种</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountCurrency" xlink:to="label_amountCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalExchangeRateDate" xlink:label="amountOriginalExchangeRateDate"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRateDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalExchangeRateDate">用来记录原始交易的汇率的日期。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRateDate" xlink:to="label_amountOriginalExchangeRateDate"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRateDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalExchangeRateDate_2">原始汇率日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRateDate" xlink:to="label_amountOriginalExchangeRateDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalAmount" xlink:label="amountOriginalAmount"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalAmount" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalAmount">原始币种（相对于本币）的额度，用于多币种跟踪。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalAmount" xlink:to="label_amountOriginalAmount"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalAmount_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalAmount_2">原始币种额度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalAmount" xlink:to="label_amountOriginalAmount_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalCurrency" xlink:label="amountOriginalCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalCurrency">用于跟踪原始额度的币种，相对于本币。推荐采用ISO 4217编码方法。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalCurrency" xlink:to="label_amountOriginalCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalCurrency_2">原始币种</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalCurrency" xlink:to="label_amountOriginalCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalExchangeRate" xlink:label="amountOriginalExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalExchangeRate">在原始交易时刻的汇率（用本币除以原始币种来表示）。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRate" xlink:to="label_amountOriginalExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalExchangeRate_2">原始汇率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRate" xlink:to="label_amountOriginalExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalExchangeRateSource" xlink:label="amountOriginalExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRateSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalExchangeRateSource">汇率的来源。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRateSource" xlink:to="label_amountOriginalExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRateSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalExchangeRateSource_2">原始汇率来源</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRateSource" xlink:to="label_amountOriginalExchangeRateSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalExchangeRateComment" xlink:label="amountOriginalExchangeRateComment"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRateComment" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalExchangeRateComment">有关用于记录原始交易的汇率的说明。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRateComment" xlink:to="label_amountOriginalExchangeRateComment"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalExchangeRateComment_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalExchangeRateComment_2">原始汇率说明</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalExchangeRateComment" xlink:to="label_amountOriginalExchangeRateComment_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalTriangulationAmount" xlink:label="amountOriginalTriangulationAmount"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationAmount" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalTriangulationAmount">如果采用三边，表示以三边币种计的额度，用于多币种跟踪。借项记入为正，贷项记入为负。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationAmount" xlink:to="label_amountOriginalTriangulationAmount"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationAmount_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalTriangulationAmount_2">以三边币种计的原始额度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationAmount" xlink:to="label_amountOriginalTriangulationAmount_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalTriangulationCurrency" xlink:label="amountOriginalTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalTriangulationCurrency">如果采用三边，表示三边币种。通常可以是EUR或者USD。推荐采用ISO 4217编码方法。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationCurrency" xlink:to="label_amountOriginalTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalTriangulationCurrency_2">原始三边币种</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationCurrency" xlink:to="label_amountOriginalTriangulationCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalTriangulationExchangeRate" xlink:label="amountOriginalTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalTriangulationExchangeRate">在原始交易时刻，本币与三边币种之间的汇率（用本币除以三边币种来表示）。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationExchangeRate" xlink:to="label_amountOriginalTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalTriangulationExchangeRate_2">本币对三边币种的汇率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationExchangeRate" xlink:to="label_amountOriginalTriangulationExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalTriangulationExchangeRateSource" xlink:label="amountOriginalTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationExchangeRateSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalTriangulationExchangeRateSource">在原始交易时刻，对三边额度的汇率来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationExchangeRateSource" xlink:to="label_amountOriginalTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationExchangeRateSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalTriangulationExchangeRateSource_2">本币对三边币种的汇率来源</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationExchangeRateSource" xlink:to="label_amountOriginalTriangulationExchangeRateSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalTriangulationExchangeRateType" xlink:label="amountOriginalTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationExchangeRateType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountOriginalTriangulationExchangeRateType">在原始交易时刻，对三边额度的汇率类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationExchangeRateType" xlink:to="label_amountOriginalTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalTriangulationExchangeRateType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountOriginalTriangulationExchangeRateType_2">本币对三边币种的汇率类型</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalTriangulationExchangeRateType" xlink:to="label_amountOriginalTriangulationExchangeRateType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_originalTriangulationExchangeRate" xlink:label="originalTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_originalTriangulationExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originalTriangulationExchangeRate">在原始交易时刻，原始币种与三边币种之间的汇率（用原始币种除以三边币种来表示）。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originalTriangulationExchangeRate" xlink:to="label_originalTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_originalTriangulationExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originalTriangulationExchangeRate_2">原始币种对三边币种的汇率 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originalTriangulationExchangeRate" xlink:to="label_originalTriangulationExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_originalExchangeRateTriangulationSource" xlink:label="originalExchangeRateTriangulationSource"/>
+<label xlink:type="resource" xlink:label="label_originalExchangeRateTriangulationSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originalExchangeRateTriangulationSource">在原始交易时刻，从原始币种到三边币种的三边汇率来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originalExchangeRateTriangulationSource" xlink:to="label_originalExchangeRateTriangulationSource"/>
+<label xlink:type="resource" xlink:label="label_originalExchangeRateTriangulationSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originalExchangeRateTriangulationSource_2">原始币种对三边币种的汇率来源 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originalExchangeRateTriangulationSource" xlink:to="label_originalExchangeRateTriangulationSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_originalExchangeRateTriangulationType" xlink:label="originalExchangeRateTriangulationType"/>
+<label xlink:type="resource" xlink:label="label_originalExchangeRateTriangulationType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originalExchangeRateTriangulationType">在原始交易时刻，从原始币种到三边币种的三边汇率类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originalExchangeRateTriangulationType" xlink:to="label_originalExchangeRateTriangulationType"/>
+<label xlink:type="resource" xlink:label="label_originalExchangeRateTriangulationType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originalExchangeRateTriangulationType_2">原始币种对三边币种的汇率类型 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originalExchangeRateTriangulationType" xlink:to="label_originalExchangeRateTriangulationType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_multicurrencyDetail" xlink:label="multicurrencyDetail"/>
+<label xlink:type="resource" xlink:label="label_multicurrencyDetail" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_multicurrencyDetail">当本币与原始币种不同时，本区域提供与本币有关以及与汇率有关的附加信息。通常用于记录多个币种以及/或者多个日期的汇率和额度，而不是原始交易的汇率和额度。本结构允许使用第三方币种作为三边币种记录汇率。经常采用EUR，但也不限于此。如果必要的话，这个结构可以重复多次使用，来记录同一日期或者不同日期的外币金额。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="multicurrencyDetail" xlink:to="label_multicurrencyDetail"/>
+<label xlink:type="resource" xlink:label="label_multicurrencyDetail_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_multicurrencyDetail_2">多币种明细</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="multicurrencyDetail" xlink:to="label_multicurrencyDetail_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_multicurrencyDetailExchangeRateDate" xlink:label="multicurrencyDetailExchangeRateDate"/>
+<label xlink:type="resource" xlink:label="label_multicurrencyDetailExchangeRateDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_multicurrencyDetailExchangeRateDate">汇率的日期（并非原始交易日期），在这个日期的额度表达为“换算额度”（amountRestatedAmount）或者“以三边币种计的额度”（amountTriangulationAmount）。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="multicurrencyDetailExchangeRateDate" xlink:to="label_multicurrencyDetailExchangeRateDate"/>
+<label xlink:type="resource" xlink:label="label_multicurrencyDetailExchangeRateDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_multicurrencyDetailExchangeRateDate_2">汇率日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="multicurrencyDetailExchangeRateDate" xlink:to="label_multicurrencyDetailExchangeRateDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountRestatedAmount" xlink:label="amountRestatedAmount"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedAmount" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountRestatedAmount">在“汇率日期”（multicurrencyDetailExchangeRateDate），以“换算额度的币种”（amountRestatedCurrency）标识的外币额度。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedAmount" xlink:to="label_amountRestatedAmount"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedAmount_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountRestatedAmount_2">换算额度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedAmount" xlink:to="label_amountRestatedAmount_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountRestatedCurrency" xlink:label="amountRestatedCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountRestatedCurrency">表示“换算额度”（amountRestatedAmount）的币种。推荐采用ISO 4217编码方法。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedCurrency" xlink:to="label_amountRestatedCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountRestatedCurrency_2">换算额度的币种</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedCurrency" xlink:to="label_amountRestatedCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountRestatedExchangeRate" xlink:label="amountRestatedExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountRestatedExchangeRate">在“汇率日期”（multicurrencyDetailExchangeRateDate），用于换算“换算额度”（amountRestatedAmount）的汇率（用本币除以外币来表示）。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedExchangeRate" xlink:to="label_amountRestatedExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountRestatedExchangeRate_2">换算额度汇率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedExchangeRate" xlink:to="label_amountRestatedExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountRestatedExchangeRateSource" xlink:label="amountRestatedExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedExchangeRateSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountRestatedExchangeRateSource">换算额度的汇率的来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedExchangeRateSource" xlink:to="label_amountRestatedExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedExchangeRateSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountRestatedExchangeRateSource_2">换算额度汇率来源</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedExchangeRateSource" xlink:to="label_amountRestatedExchangeRateSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountRestatedExchangeRateType" xlink:label="amountRestatedExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedExchangeRateType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountRestatedExchangeRateType">换算额度的汇率类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedExchangeRateType" xlink:to="label_amountRestatedExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_amountRestatedExchangeRateType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountRestatedExchangeRateType_2">换算额度汇率类型</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountRestatedExchangeRateType" xlink:to="label_amountRestatedExchangeRateType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountTriangulationAmount" xlink:label="amountTriangulationAmount"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationAmount" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountTriangulationAmount">在“汇率日期”（multicurrencyDetailExchangeRateDate），以“三边币种”（amountTriangulationCurrency）识别的三边币种的额度。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationAmount" xlink:to="label_amountTriangulationAmount"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationAmount_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountTriangulationAmount_2">以三边币种计的额度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationAmount" xlink:to="label_amountTriangulationAmount_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountTriangulationCurrency" xlink:label="amountTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountTriangulationCurrency">用在“换算额度的币种”（amountRestatedCurrency）与本币之间的三边币种。推荐采用ISO 4217编码方法。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationCurrency" xlink:to="label_amountTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountTriangulationCurrency_2">三边币种</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationCurrency" xlink:to="label_amountTriangulationCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountTriangulationExchangeRate" xlink:label="amountTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountTriangulationExchangeRate">在“汇率日期”（multicurrencyDetailExchangeRateDate），用于换算“以三边币种计的额度”（amountTriangulationAmount）的汇率（用本币除以三边币种来表示）。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationExchangeRate" xlink:to="label_amountTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountTriangulationExchangeRate_2">三边汇率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationExchangeRate" xlink:to="label_amountTriangulationExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountTriangulationExchangeRateSource" xlink:label="amountTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationExchangeRateSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountTriangulationExchangeRateSource">对三边额度的汇率的来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationExchangeRateSource" xlink:to="label_amountTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationExchangeRateSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountTriangulationExchangeRateSource_2">三边汇率来源 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationExchangeRateSource" xlink:to="label_amountTriangulationExchangeRateSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountTriangulationExchangeRateType" xlink:label="amountTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationExchangeRateType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_amountTriangulationExchangeRateType">对三边额度的汇率类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationExchangeRateType" xlink:to="label_amountTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_amountTriangulationExchangeRateType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_amountTriangulationExchangeRateType_2">三边汇率类型 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountTriangulationExchangeRateType" xlink:to="label_amountTriangulationExchangeRateType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_restatedTriangulationExchangeRate" xlink:label="restatedTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_restatedTriangulationExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_restatedTriangulationExchangeRate">在“汇率日期”（multicurrencyDetailExchangeRateDate）用于从“换算额度”（amountRestatedAmount）换算到“以三边币种计的额度”（amountTriangulationAmount）的汇率（用外币除以三边币种来表示）。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="restatedTriangulationExchangeRate" xlink:to="label_restatedTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_restatedTriangulationExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_restatedTriangulationExchangeRate_2">换算三边汇率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="restatedTriangulationExchangeRate" xlink:to="label_restatedTriangulationExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_restatedExchangeRateTriangulationSource" xlink:label="restatedExchangeRateTriangulationSource"/>
+<label xlink:type="resource" xlink:label="label_restatedExchangeRateTriangulationSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_restatedExchangeRateTriangulationSource">在外币和三边币种之间换算的汇率的来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="restatedExchangeRateTriangulationSource" xlink:to="label_restatedExchangeRateTriangulationSource"/>
+<label xlink:type="resource" xlink:label="label_restatedExchangeRateTriangulationSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_restatedExchangeRateTriangulationSource_2">换算三边汇率来源</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="restatedExchangeRateTriangulationSource" xlink:to="label_restatedExchangeRateTriangulationSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_restatedExchangeRateTriangulationType" xlink:label="restatedExchangeRateTriangulationType"/>
+<label xlink:type="resource" xlink:label="label_restatedExchangeRateTriangulationType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_restatedExchangeRateTriangulationType">在外币和三边币种之间换算的汇率的类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="restatedExchangeRateTriangulationType" xlink:to="label_restatedExchangeRateTriangulationType"/>
+<label xlink:type="resource" xlink:label="label_restatedExchangeRateTriangulationType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_restatedExchangeRateTriangulationType_2">换算三边汇率类型</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="restatedExchangeRateTriangulationType" xlink:to="label_restatedExchangeRateTriangulationType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_multicurrencyDetailComment" xlink:label="multicurrencyDetailComment"/>
+<label xlink:type="resource" xlink:label="label_multicurrencyDetailComment" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_multicurrencyDetailComment">描述包含在“多币种明细”（multicurrencyDetail）元组内的内容的说明。例如，说明为何记录附加的汇率，而不采用原始交易时刻的汇率。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="multicurrencyDetailComment" xlink:to="label_multicurrencyDetailComment"/>
+<label xlink:type="resource" xlink:label="label_multicurrencyDetailComment_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_multicurrencyDetailComment_2">多币种明细说明</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="multicurrencyDetailComment" xlink:to="label_multicurrencyDetailComment_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxAmountForeignCurrency" xlink:label="taxAmountForeignCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxAmountForeignCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxAmountForeignCurrency">如果用外币计税费，这就是以那个币种计的税费额度。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxAmountForeignCurrency" xlink:to="label_taxAmountForeignCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxAmountForeignCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxAmountForeignCurrency_2">以外币计的税费额度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxAmountForeignCurrency" xlink:to="label_taxAmountForeignCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxCurrency" xlink:label="taxCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxCurrency">如果用外币计税费，这就是那个币种。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxCurrency" xlink:to="label_taxCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxCurrency_2">税费外币</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxCurrency" xlink:to="label_taxCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxExchangeRateDate" xlink:label="taxExchangeRateDate"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxExchangeRateDate">如果用外币计税费，这就是所用汇率的日期或者日期时间。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateDate" xlink:to="label_taxExchangeRateDate"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxExchangeRateDate_2">税费汇率日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateDate" xlink:to="label_taxExchangeRateDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxExchangeRate" xlink:label="taxExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxExchangeRate">[弃用。“税费兑换比率”（taxExchangeRate）应该用在gl-muc调色板中。]用原始币种跟踪外币的额度。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRate" xlink:to="label_taxExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxExchangeRate_2">税费兑换比率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRate" xlink:to="label_taxExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxExchangeRateSource" xlink:label="taxExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxExchangeRateSource">如果用外币计税费，这就是汇率的来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateSource" xlink:to="label_taxExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxExchangeRateSource_2">税费汇率来源</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateSource" xlink:to="label_taxExchangeRateSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxExchangeRateType" xlink:label="taxExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxExchangeRateType">如果用外币计税费，这就是汇率的类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateType" xlink:to="label_taxExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxExchangeRateType_2">税费汇率类型</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateType" xlink:to="label_taxExchangeRateType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxExchangeRateComment" xlink:label="taxExchangeRateComment"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateComment" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxExchangeRateComment">如果用外币计税费，这就是关于所用汇率的说明。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateComment" xlink:to="label_taxExchangeRateComment"/>
+<label xlink:type="resource" xlink:label="label_taxExchangeRateComment_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxExchangeRateComment_2">税费汇率说明</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxExchangeRateComment" xlink:to="label_taxExchangeRateComment_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxAmountTriangulationCurrency" xlink:label="taxAmountTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxAmountTriangulationCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxAmountTriangulationCurrency">如果用外币和三边计税费，这就是以三边币种计的税费的额度。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxAmountTriangulationCurrency" xlink:to="label_taxAmountTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxAmountTriangulationCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxAmountTriangulationCurrency_2">以三边币种计的税费额度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxAmountTriangulationCurrency" xlink:to="label_taxAmountTriangulationCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxTriangulationCurrency" xlink:label="taxTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxTriangulationCurrency">如果用外币和三边计税费，这就是三边币种。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationCurrency" xlink:to="label_taxTriangulationCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxTriangulationCurrency_2">税费三边币种</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationCurrency" xlink:to="label_taxTriangulationCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxTriangulationExchangeRate" xlink:label="taxTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxTriangulationExchangeRate">如果用外币和三边计税费，这就是用本币除以三边币种来表示的所用汇率。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationExchangeRate" xlink:to="label_taxTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxTriangulationExchangeRate_2">税费三边币种汇率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationExchangeRate" xlink:to="label_taxTriangulationExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxTriangulationExchangeRateSource" xlink:label="taxTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationExchangeRateSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxTriangulationExchangeRateSource">如果用外币和三边计税费，这就是汇率的来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationExchangeRateSource" xlink:to="label_taxTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationExchangeRateSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxTriangulationExchangeRateSource_2">税费三边币种汇率来源</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationExchangeRateSource" xlink:to="label_taxTriangulationExchangeRateSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxTriangulationExchangeRateType" xlink:label="taxTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationExchangeRateType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxTriangulationExchangeRateType">如果用外币和三边计税费，这就是汇率的类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationExchangeRateType" xlink:to="label_taxTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_taxTriangulationExchangeRateType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxTriangulationExchangeRateType_2">税费三边币种汇率类型</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxTriangulationExchangeRateType" xlink:to="label_taxTriangulationExchangeRateType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxForeignTriangulationExchangeRate" xlink:label="taxForeignTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_taxForeignTriangulationExchangeRate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxForeignTriangulationExchangeRate">如果用外币和三边计税费，这就是用外币除以三边币种来表示的所用汇率。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxForeignTriangulationExchangeRate" xlink:to="label_taxForeignTriangulationExchangeRate"/>
+<label xlink:type="resource" xlink:label="label_taxForeignTriangulationExchangeRate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxForeignTriangulationExchangeRate_2">税费外币对三边币种汇率</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxForeignTriangulationExchangeRate" xlink:to="label_taxForeignTriangulationExchangeRate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxForeignTriangulationExchangeRateSource" xlink:label="taxForeignTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_taxForeignTriangulationExchangeRateSource" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxForeignTriangulationExchangeRateSource">如果用外币和三边计税费，这就是汇率的来源。例如，路透社、彭博社。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxForeignTriangulationExchangeRateSource" xlink:to="label_taxForeignTriangulationExchangeRateSource"/>
+<label xlink:type="resource" xlink:label="label_taxForeignTriangulationExchangeRateSource_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxForeignTriangulationExchangeRateSource_2">税费外币对三边币种汇率来源 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxForeignTriangulationExchangeRateSource" xlink:to="label_taxForeignTriangulationExchangeRateSource_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxForeignTriangulationExchangeRateType" xlink:label="taxForeignTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_taxForeignTriangulationExchangeRateType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_taxForeignTriangulationExchangeRateType">如果用外币和三边计税费，这就是汇率的类型。例如，即期汇率、期货合同等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxForeignTriangulationExchangeRateType" xlink:to="label_taxForeignTriangulationExchangeRateType"/>
+<label xlink:type="resource" xlink:label="label_taxForeignTriangulationExchangeRateType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_taxForeignTriangulationExchangeRateType_2">税费外币对三边币种汇率类型 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxForeignTriangulationExchangeRateType" xlink:to="label_taxForeignTriangulationExchangeRateType_2"/>
+  </labelLink>
+</linkbase>

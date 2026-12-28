@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountCurrency" xlink:label="amountCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="fi" id="label_amountCurrency">Rahamääräan liittyvä valuutta. Tärkeä, mikäli käytetään useampaa valuuttaa. Suositellaan käytettäväksi ISO 4217-koodeja.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountCurrency" xlink:to="label_amountCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="fi" id="label_amountCurrency_2">Valuutta</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountCurrency" xlink:to="label_amountCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalAmount" xlink:label="amountOriginalAmount"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalAmount" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="fi" id="label_amountOriginalAmount">Rahamäärä alkuperäisessä valuutassa (ei kirjanpitovaluutassa) seurantaa varten.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalAmount" xlink:to="label_amountOriginalAmount"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalAmount_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="fi" id="label_amountOriginalAmount_2">Rahamäärä alkuperäisessä valuutassa</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalAmount" xlink:to="label_amountOriginalAmount_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_amountOriginalCurrency" xlink:label="amountOriginalCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="fi" id="label_amountOriginalCurrency">Valuutta, jota käytetty alkuperäisten rahasummien, ei-kirjanpitovaluutassa olevien rahasummien esittämiseen. Suositellaan käytettäväksi ISO 4217-koodeja.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalCurrency" xlink:to="label_amountOriginalCurrency"/>
+<label xlink:type="resource" xlink:label="label_amountOriginalCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="fi" id="label_amountOriginalCurrency_2">Alkuperäisen rahamäärän valuutta</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="amountOriginalCurrency" xlink:to="label_amountOriginalCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxAmountForeignCurrency" xlink:label="taxAmountForeignCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxAmountForeignCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="fi" id="label_taxAmountForeignCurrency">Mikäli alkuperäinen tapahtuma on vieraassa valuutassa, veron määrä vieraassa valuutassa</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxAmountForeignCurrency" xlink:to="label_taxAmountForeignCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxAmountForeignCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="fi" id="label_taxAmountForeignCurrency_2">ALV:n rahamäärä vieraassa valuutassa</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxAmountForeignCurrency" xlink:to="label_taxAmountForeignCurrency_2"/>
+<loc xlink:type="locator" xlink:href="../gl-muc-2015-03-25.xsd#gl-muc_taxCurrency" xlink:label="taxCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxCurrency" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="fi" id="label_taxCurrency">Mikäli arvonlisäverot ovat vieraassa valuutassa, kyseinen valuutta. Suositellaan käytettäväksi ISO 4217-koodeja.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxCurrency" xlink:to="label_taxCurrency"/>
+<label xlink:type="resource" xlink:label="label_taxCurrency_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="fi" id="label_taxCurrency_2">ALV valuutta</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="taxCurrency" xlink:to="label_taxCurrency_2"/>
+  </labelLink>
+</linkbase>

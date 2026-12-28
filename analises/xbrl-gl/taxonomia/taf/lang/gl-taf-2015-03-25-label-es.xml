@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_tickingField" xlink:label="tickingField"/>
+<label xlink:type="resource" xlink:label="label_tickingField" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_tickingField">Significa que un elemento (dato) ya tiene el visto bueno.  Es una señal para marcar la terminación de la revisión. Tambien se puede utilizar para cuadrar y comprobar un pago o DR/CR de un documento original.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="tickingField" xlink:to="label_tickingField"/>
+<label xlink:type="resource" xlink:label="label_tickingField_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_tickingField_2">Marca de Comprobación</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="tickingField" xlink:to="label_tickingField_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_documentRemainingBalance" xlink:label="documentRemainingBalance"/>
+<label xlink:type="resource" xlink:label="label_documentRemainingBalance" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_documentRemainingBalance">Saldo pendiente del documento en cuestión</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="documentRemainingBalance" xlink:to="label_documentRemainingBalance"/>
+<label xlink:type="resource" xlink:label="label_documentRemainingBalance_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_documentRemainingBalance_2">Saldo Pendiente del Documento</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="documentRemainingBalance" xlink:to="label_documentRemainingBalance_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_uniqueConsignmentReference" xlink:label="uniqueConsignmentReference"/>
+<label xlink:type="resource" xlink:label="label_uniqueConsignmentReference" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_uniqueConsignmentReference">Una Referencia Unica de Envío (Unique Consignment Reference-UCR).  Un código de referencia para indicar el punto de origen al punto de  destino para envíos internacionales. (http://www.wcoomd.org/ie/EN/press/UCR_new_e.pdf)</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="uniqueConsignmentReference" xlink:to="label_uniqueConsignmentReference"/>
+<label xlink:type="resource" xlink:label="label_uniqueConsignmentReference_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_uniqueConsignmentReference_2">UCR</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="uniqueConsignmentReference" xlink:to="label_uniqueConsignmentReference_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentStructure" xlink:label="originatingDocumentStructure"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentStructure" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_originatingDocumentStructure">Tupla: Esta sección recoge el flujo del proceso del negocio, que se puede repetir para varios tipos de transacciones.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentStructure" xlink:to="label_originatingDocumentStructure"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentStructure_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_originatingDocumentStructure_2">Información sobre el Documento Original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentStructure" xlink:to="label_originatingDocumentStructure_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentType" xlink:label="originatingDocumentType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_originatingDocumentType">El tipo de documento original, por ej., pedido, confirmación, envío, entrega/recibo, factura, pago, etc. 
+[valores enumerados] 
+(check: cheque), (debit-memo: nota de débito), (credit-memo: nota de crédito), (finance-charge: factura gastos financieros), (invoice: factura), (order-customer: pedido de cliente), (order-vendor: pedido de vendedor), (payment-other: pago-otro), (reminder: recordatorio), (tegata), (voucher), (shipment: envío), (receipt: entrega/comprobante/recibo), (manual-adjustment: ajuste manual), (other: otro)</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentType" xlink:to="label_originatingDocumentType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_originatingDocumentType_2">Tipo del Documento Original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentType" xlink:to="label_originatingDocumentType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentNumber" xlink:label="originatingDocumentNumber"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentNumber" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_originatingDocumentNumber">Número del documento original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentNumber" xlink:to="label_originatingDocumentNumber"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentNumber_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_originatingDocumentNumber_2">Número del Documento Original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentNumber" xlink:to="label_originatingDocumentNumber_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentDate" xlink:label="originatingDocumentDate"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_originatingDocumentDate">La fecha del documento original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentDate" xlink:to="label_originatingDocumentDate"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_originatingDocumentDate_2">Fecha del Documento Original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentDate" xlink:to="label_originatingDocumentDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentIdentifierType" xlink:label="originatingDocumentIdentifierType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_originatingDocumentIdentifierType">El tipo de identificador del documento original. 
+[valores enumerados] 
+(C: cliente), (customer: cliente), (E: empleado), (employee: empleado), (V: vendedor), (vendor: vendedor), (O: otro), (other: otro), (I: vendedor-interno), (salesperson-internal: vendedor-interno), (X: vendedor-externo), (salesperson-external: vendedor-externo), (N), (contractor: contratista)</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierType" xlink:to="label_originatingDocumentIdentifierType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_originatingDocumentIdentifierType_2">Clase del Identificador del Documento Original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierType" xlink:to="label_originatingDocumentIdentifierType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentIdentifierCode" xlink:label="originatingDocumentIdentifierCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_originatingDocumentIdentifierCode">El código para identificar el documento original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierCode" xlink:to="label_originatingDocumentIdentifierCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_originatingDocumentIdentifierCode_2">Identificador del Documento Original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierCode" xlink:to="label_originatingDocumentIdentifierCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentIdentifierTaxCode" xlink:label="originatingDocumentIdentifierTaxCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierTaxCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_originatingDocumentIdentifierTaxCode">El código fiscal para identificar el documento original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierTaxCode" xlink:to="label_originatingDocumentIdentifierTaxCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierTaxCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_originatingDocumentIdentifierTaxCode_2">Código Fiscal del Documento Original</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierTaxCode" xlink:to="label_originatingDocumentIdentifierTaxCode_2"/>
+  </labelLink>
+</linkbase>

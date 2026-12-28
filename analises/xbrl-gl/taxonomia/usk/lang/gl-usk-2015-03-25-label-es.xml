@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reversingStdId" xlink:label="reversingStdId"/>
+<label xlink:type="resource" xlink:label="label_reversingStdId" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_reversingStdId">El identificador de un asiento maestro, o para invertir o cancelar un asiento previo.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingStdId" xlink:to="label_reversingStdId"/>
+<label xlink:type="resource" xlink:label="label_reversingStdId_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_reversingStdId_2">Identificador del Asiento de Reversión Estándar o Asiento Maestro</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingStdId" xlink:to="label_reversingStdId_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_recurringStdDescription" xlink:label="recurringStdDescription"/>
+<label xlink:type="resource" xlink:label="label_recurringStdDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_recurringStdDescription">La descipción del identificador recurrente estándar</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="recurringStdDescription" xlink:to="label_recurringStdDescription"/>
+<label xlink:type="resource" xlink:label="label_recurringStdDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_recurringStdDescription_2">Descripción del Identificador del Asiento Recurrente Estándar </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="recurringStdDescription" xlink:to="label_recurringStdDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_frequencyInterval" xlink:label="frequencyInterval"/>
+<label xlink:type="resource" xlink:label="label_frequencyInterval" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_frequencyInterval">Para asientos estándares o periódicos, la frecuencia de dicho asiento .  Por ej., cada 7 (intervalo) días (unidad), o cada 1 (intervalo) trimestre (unidad). Este elemento representa el intervalo.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyInterval" xlink:to="label_frequencyInterval"/>
+<label xlink:type="resource" xlink:label="label_frequencyInterval_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_frequencyInterval_2">Intervalo de Frecuencia</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyInterval" xlink:to="label_frequencyInterval_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_frequencyUnit" xlink:label="frequencyUnit"/>
+<label xlink:type="resource" xlink:label="label_frequencyUnit" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_frequencyUnit">Para asientos estándares o periódicos, la frecuencia de dicho asiento .  Por ej., cada 7 (intervalo) días (unidad), o cada 1 (intervalo) trimestre (unidad). Este elemento representa la unidad.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyUnit" xlink:to="label_frequencyUnit"/>
+<label xlink:type="resource" xlink:label="label_frequencyUnit_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_frequencyUnit_2">Unidad de Frecuencia</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyUnit" xlink:to="label_frequencyUnit_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_repetitionsRemaining" xlink:label="repetitionsRemaining"/>
+<label xlink:type="resource" xlink:label="label_repetitionsRemaining" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_repetitionsRemaining">Número de veces que se repetirá todavía el asiento recurrente </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="repetitionsRemaining" xlink:to="label_repetitionsRemaining"/>
+<label xlink:type="resource" xlink:label="label_repetitionsRemaining_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_repetitionsRemaining_2">Asientos Recurrentes Restantes</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="repetitionsRemaining" xlink:to="label_repetitionsRemaining_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_nextDateRepeat" xlink:label="nextDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_nextDateRepeat" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_nextDateRepeat">La proxima fecha de un asiento estándar o currente</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="nextDateRepeat" xlink:to="label_nextDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_nextDateRepeat_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_nextDateRepeat_2">Próxima Fecha de Asiento Recurrente</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="nextDateRepeat" xlink:to="label_nextDateRepeat_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_lastDateRepeat" xlink:label="lastDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_lastDateRepeat" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_lastDateRepeat">Ultima fecha de un asiento periódico que se repite</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="lastDateRepeat" xlink:to="label_lastDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_lastDateRepeat_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_lastDateRepeat_2">Ultima Fecha de Asiento Recurrente</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="lastDateRepeat" xlink:to="label_lastDateRepeat_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_endDateRepeatingEntry" xlink:label="endDateRepeatingEntry"/>
+<label xlink:type="resource" xlink:label="label_endDateRepeatingEntry" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_endDateRepeatingEntry">Fecha de finalización de un asiento periódico que se repite</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="endDateRepeatingEntry" xlink:to="label_endDateRepeatingEntry"/>
+<label xlink:type="resource" xlink:label="label_endDateRepeatingEntry_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_endDateRepeatingEntry_2">Fecha de Finalización del Asiento Recurrente</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="endDateRepeatingEntry" xlink:to="label_endDateRepeatingEntry_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reverse" xlink:label="reverse"/>
+<label xlink:type="resource" xlink:label="label_reverse" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_reverse">Hace falta una reversión del asiento?</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reverse" xlink:to="label_reverse"/>
+<label xlink:type="resource" xlink:label="label_reverse_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_reverse_2">Reversión</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reverse" xlink:to="label_reverse_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reversingDate" xlink:label="reversingDate"/>
+<label xlink:type="resource" xlink:label="label_reversingDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_reversingDate">La fecha de reversión</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingDate" xlink:to="label_reversingDate"/>
+<label xlink:type="resource" xlink:label="label_reversingDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_reversingDate_2">Fecha de la Reversión</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingDate" xlink:to="label_reversingDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobCode" xlink:label="jobCode"/>
+<label xlink:type="resource" xlink:label="label_jobCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_jobCode">Código o número de la tarea. Puede incorporarse en una cuenta, pero muchos sistemas mantienen un sistema de costes a parte del plan de cuentas. </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobCode" xlink:to="label_jobCode"/>
+<label xlink:type="resource" xlink:label="label_jobCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_jobCode_2">Identificador de la Tarea</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobCode" xlink:to="label_jobCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobDescription" xlink:label="jobDescription"/>
+<label xlink:type="resource" xlink:label="label_jobDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_jobDescription">Descripción de la tarea</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobDescription" xlink:to="label_jobDescription"/>
+<label xlink:type="resource" xlink:label="label_jobDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_jobDescription_2">Descripción de la Tarea</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobDescription" xlink:to="label_jobDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobPhaseCode" xlink:label="jobPhaseCode"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_jobPhaseCode">Código de tarea, etapa, actividad. Permite más amplitud de los pormenores que un simple número y se puede configuar a nivel de costes.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseCode" xlink:to="label_jobPhaseCode"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_jobPhaseCode_2">Etapa de la Tarea</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseCode" xlink:to="label_jobPhaseCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobPhaseDescription" xlink:label="jobPhaseDescription"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_jobPhaseDescription">Descripcion de los codigos, fases y actividades de las tareas.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseDescription" xlink:to="label_jobPhaseDescription"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_jobPhaseDescription_2">Descripción de la  Etapa de la Tarea</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseDescription" xlink:to="label_jobPhaseDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobActive" xlink:label="jobActive"/>
+<label xlink:type="resource" xlink:label="label_jobActive" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="es" id="label_jobActive">Booleano para indicar si la tarea está en activo (="verdad") u inactiva (="falso")</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobActive" xlink:to="label_jobActive"/>
+<label xlink:type="resource" xlink:label="label_jobActive_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="es" id="label_jobActive_2">Tarea en Activo</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobActive" xlink:to="label_jobActive_2"/>
+  </labelLink>
+</linkbase>

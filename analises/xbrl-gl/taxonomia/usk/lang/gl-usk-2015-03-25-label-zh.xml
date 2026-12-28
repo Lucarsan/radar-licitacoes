@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reversingStdId" xlink:label="reversingStdId"/>
+<label xlink:type="resource" xlink:label="label_reversingStdId" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_reversingStdId">与标准分录、转回分录、主分录、撤销分录或者其它分录相关联的标识符。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingStdId" xlink:to="label_reversingStdId"/>
+<label xlink:type="resource" xlink:label="label_reversingStdId_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_reversingStdId_2">转回分录、标准分录或者主分录的标识符</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingStdId" xlink:to="label_reversingStdId_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_recurringStdDescription" xlink:label="recurringStdDescription"/>
+<label xlink:type="resource" xlink:label="label_recurringStdDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_recurringStdDescription">带有标准标识符或者经常性标识符的描述。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="recurringStdDescription" xlink:to="label_recurringStdDescription"/>
+<label xlink:type="resource" xlink:label="label_recurringStdDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_recurringStdDescription_2">经常性标准描述</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="recurringStdDescription" xlink:to="label_recurringStdDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_frequencyInterval" xlink:label="frequencyInterval"/>
+<label xlink:type="resource" xlink:label="label_frequencyInterval" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_frequencyInterval">对于标准日记账或者经常性日记账，可以制作分录的频繁程度。例如，每7（间隔）天（单位）或者每1（间隔）季度（单位）。这个域表示其中的间隔。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyInterval" xlink:to="label_frequencyInterval"/>
+<label xlink:type="resource" xlink:label="label_frequencyInterval_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_frequencyInterval_2">频度间隔</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyInterval" xlink:to="label_frequencyInterval_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_frequencyUnit" xlink:label="frequencyUnit"/>
+<label xlink:type="resource" xlink:label="label_frequencyUnit" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_frequencyUnit">对于标准日记账或者经常性日记账，可以制作分录的频繁程度。例如，每7（间隔）天（单位）或者每1（间隔）季度（单位）。这个域表示其中的单位。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyUnit" xlink:to="label_frequencyUnit"/>
+<label xlink:type="resource" xlink:label="label_frequencyUnit_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_frequencyUnit_2">频度单位</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyUnit" xlink:to="label_frequencyUnit_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_repetitionsRemaining" xlink:label="repetitionsRemaining"/>
+<label xlink:type="resource" xlink:label="label_repetitionsRemaining" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_repetitionsRemaining">经常性分录可以重复的次数。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="repetitionsRemaining" xlink:to="label_repetitionsRemaining"/>
+<label xlink:type="resource" xlink:label="label_repetitionsRemaining_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_repetitionsRemaining_2">重复保持</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="repetitionsRemaining" xlink:to="label_repetitionsRemaining_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_nextDateRepeat" xlink:label="nextDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_nextDateRepeat" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_nextDateRepeat">下一次重复或者标准过账的日期时间。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="nextDateRepeat" xlink:to="label_nextDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_nextDateRepeat_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_nextDateRepeat_2">下一次重复日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="nextDateRepeat" xlink:to="label_nextDateRepeat_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_lastDateRepeat" xlink:label="lastDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_lastDateRepeat" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_lastDateRepeat">上一次重复或者标准过账的日期时间。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="lastDateRepeat" xlink:to="label_lastDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_lastDateRepeat_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_lastDateRepeat_2">上一次重复日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="lastDateRepeat" xlink:to="label_lastDateRepeat_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_endDateRepeatingEntry" xlink:label="endDateRepeatingEntry"/>
+<label xlink:type="resource" xlink:label="label_endDateRepeatingEntry" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_endDateRepeatingEntry">对于标准日记账或者经常性日记账，重复性分录的停止日期/时间。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="endDateRepeatingEntry" xlink:to="label_endDateRepeatingEntry"/>
+<label xlink:type="resource" xlink:label="label_endDateRepeatingEntry_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_endDateRepeatingEntry_2">重复分录的终止日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="endDateRepeatingEntry" xlink:to="label_endDateRepeatingEntry_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reverse" xlink:label="reverse"/>
+<label xlink:type="resource" xlink:label="label_reverse" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_reverse">分录是否应该转回？</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reverse" xlink:to="label_reverse"/>
+<label xlink:type="resource" xlink:label="label_reverse_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_reverse_2">转回与否</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reverse" xlink:to="label_reverse_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reversingDate" xlink:label="reversingDate"/>
+<label xlink:type="resource" xlink:label="label_reversingDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_reversingDate">分录应该转回的日期时间。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingDate" xlink:to="label_reversingDate"/>
+<label xlink:type="resource" xlink:label="label_reversingDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_reversingDate_2">转回日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingDate" xlink:to="label_reversingDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobCode" xlink:label="jobCode"/>
+<label xlink:type="resource" xlink:label="label_jobCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_jobCode">关联的作业号或者作业代码。可以在科目中构建，但是许多系统还维护一个单独的作业代码系统。如果作业识别是一个单独的系统，并且不考虑作为会计科目表的一部分，则主要采用这种机制。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobCode" xlink:to="label_jobCode"/>
+<label xlink:type="resource" xlink:label="label_jobCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_jobCode_2">作业标识符</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobCode" xlink:to="label_jobCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobDescription" xlink:label="jobDescription"/>
+<label xlink:type="resource" xlink:label="label_jobDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_jobDescription">对作业的描述。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobDescription" xlink:to="label_jobDescription"/>
+<label xlink:type="resource" xlink:label="label_jobDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_jobDescription_2">作业描述</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobDescription" xlink:to="label_jobDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobPhaseCode" xlink:label="jobPhaseCode"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_jobPhaseCode">作业代码、作业阶段、作业活动。与一个简单的作业号相比，允许有更多的颗粒度。虽然只从作业向下延伸到作业阶段，但也可以自定义向下延展到成本代码。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseCode" xlink:to="label_jobPhaseCode"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_jobPhaseCode_2">作业阶段</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseCode" xlink:to="label_jobPhaseCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobPhaseDescription" xlink:label="jobPhaseDescription"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_jobPhaseDescription">对作业代码、作业阶段、作业活动的描述。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseDescription" xlink:to="label_jobPhaseDescription"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_jobPhaseDescription_2">作业阶段描述</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseDescription" xlink:to="label_jobPhaseDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobActive" xlink:label="jobActive"/>
+<label xlink:type="resource" xlink:label="label_jobActive" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_jobActive">表明作业是有效（="true"）抑或无效（="false"）的布尔值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobActive" xlink:to="label_jobActive"/>
+<label xlink:type="resource" xlink:label="label_jobActive_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_jobActive_2">作业有效性</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobActive" xlink:to="label_jobActive_2"/>
+  </labelLink>
+</linkbase>

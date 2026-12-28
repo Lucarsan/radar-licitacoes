@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reversingStdId" xlink:label="reversingStdId"/>
+<label xlink:type="resource" xlink:label="label_reversingStdId" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_reversingStdId">Codice identificativo associato a voci standard, di inversione, master, di cancellazione o altre.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingStdId" xlink:to="label_reversingStdId"/>
+<label xlink:type="resource" xlink:label="label_reversingStdId_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_reversingStdId_2">Codice per voci standard, invertite o master</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingStdId" xlink:to="label_reversingStdId_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_recurringStdDescription" xlink:label="recurringStdDescription"/>
+<label xlink:type="resource" xlink:label="label_recurringStdDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_recurringStdDescription">Descrizione relativa al codice identificativo standard o ricorrente.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="recurringStdDescription" xlink:to="label_recurringStdDescription"/>
+<label xlink:type="resource" xlink:label="label_recurringStdDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_recurringStdDescription_2">Descrizione del codice standard o ricorrente</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="recurringStdDescription" xlink:to="label_recurringStdDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_frequencyInterval" xlink:label="frequencyInterval"/>
+<label xlink:type="resource" xlink:label="label_frequencyInterval" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_frequencyInterval">Con quale frequenza una voce deve essere registrata nei registri contabili standard o ricorrenti: ogni 'frequencyInterval' (intervallo di frequenza) e ' frequencyUnit' (unità di frequenza), come per esempio ogni 7 (intervallo) giorni oppure ogni 1 (intervallo) trimestre (unità). Questo campo rappresenta l'intervallo.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyInterval" xlink:to="label_frequencyInterval"/>
+<label xlink:type="resource" xlink:label="label_frequencyInterval_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_frequencyInterval_2">Intervallo di frequenza</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyInterval" xlink:to="label_frequencyInterval_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_frequencyUnit" xlink:label="frequencyUnit"/>
+<label xlink:type="resource" xlink:label="label_frequencyUnit" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_frequencyUnit">Con quale frequenza una voce deve essere registrata nei libri contabili standard o ricorrenti: ogni 'frequencyInterval' (intervallo di frequenza) e ' frequencyUnit' (unità di frequenza), come per esempio ogni 7 (intervallo) giorni oppure ogni 1 (intervallo) trimestre (unità). Questo campo rappresenta l'unità.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyUnit" xlink:to="label_frequencyUnit"/>
+<label xlink:type="resource" xlink:label="label_frequencyUnit_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_frequencyUnit_2">Unità di frequenza</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="frequencyUnit" xlink:to="label_frequencyUnit_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_repetitionsRemaining" xlink:label="repetitionsRemaining"/>
+<label xlink:type="resource" xlink:label="label_repetitionsRemaining" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_repetitionsRemaining">Numero di volte che la voce ricorrente sarà ripetuta.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="repetitionsRemaining" xlink:to="label_repetitionsRemaining"/>
+<label xlink:type="resource" xlink:label="label_repetitionsRemaining_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_repetitionsRemaining_2">Ripetizioni rimanenti</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="repetitionsRemaining" xlink:to="label_repetitionsRemaining_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_nextDateRepeat" xlink:label="nextDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_nextDateRepeat" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_nextDateRepeat">Data della prossima registrazione standard o ripetuta.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="nextDateRepeat" xlink:to="label_nextDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_nextDateRepeat_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_nextDateRepeat_2">Prossima data di ripetizione</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="nextDateRepeat" xlink:to="label_nextDateRepeat_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_lastDateRepeat" xlink:label="lastDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_lastDateRepeat" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_lastDateRepeat">Data dell'ultima registrazione standard o ripetuta.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="lastDateRepeat" xlink:to="label_lastDateRepeat"/>
+<label xlink:type="resource" xlink:label="label_lastDateRepeat_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_lastDateRepeat_2">Ultima data di ripetizione</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="lastDateRepeat" xlink:to="label_lastDateRepeat_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_endDateRepeatingEntry" xlink:label="endDateRepeatingEntry"/>
+<label xlink:type="resource" xlink:label="label_endDateRepeatingEntry" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_endDateRepeatingEntry">Data/ora finale per voci ripetitive in libri contabili standard o ricorrenti.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="endDateRepeatingEntry" xlink:to="label_endDateRepeatingEntry"/>
+<label xlink:type="resource" xlink:label="label_endDateRepeatingEntry_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_endDateRepeatingEntry_2">Data di fine ripetizione della voce</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="endDateRepeatingEntry" xlink:to="label_endDateRepeatingEntry_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reverse" xlink:label="reverse"/>
+<label xlink:type="resource" xlink:label="label_reverse" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_reverse">La voce deve essere invertita?</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reverse" xlink:to="label_reverse"/>
+<label xlink:type="resource" xlink:label="label_reverse_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_reverse_2">Inversione</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reverse" xlink:to="label_reverse_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_reversingDate" xlink:label="reversingDate"/>
+<label xlink:type="resource" xlink:label="label_reversingDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_reversingDate">Data in cui la voce dovrebbe essere invertita.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingDate" xlink:to="label_reversingDate"/>
+<label xlink:type="resource" xlink:label="label_reversingDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_reversingDate_2">Data di inversione</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reversingDate" xlink:to="label_reversingDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobCode" xlink:label="jobCode"/>
+<label xlink:type="resource" xlink:label="label_jobCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_jobCode">Codice identificativo o numero associato all'attività lavorativa. Questo codice può essere inserito nel conto, ma molti sistemi conservano una codifica separata per le attività lavorative. Il campo è utilizzato principalmente se l'identificazione dell'attività lavorativa è in un sistema separato e non  è considerata parte del piano dei conti.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobCode" xlink:to="label_jobCode"/>
+<label xlink:type="resource" xlink:label="label_jobCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_jobCode_2">Identificativo dell'attività lavorativa</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobCode" xlink:to="label_jobCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobDescription" xlink:label="jobDescription"/>
+<label xlink:type="resource" xlink:label="label_jobDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_jobDescription">Descrizione dell'attività lavorativa.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobDescription" xlink:to="label_jobDescription"/>
+<label xlink:type="resource" xlink:label="label_jobDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_jobDescription_2">Descrizione dell'attività lavorativa</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobDescription" xlink:to="label_jobDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobPhaseCode" xlink:label="jobPhaseCode"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_jobPhaseCode">Codice della fase lavorativa/attività. Permette una maggior dettaglio rispetto al semplice codice assegnato all'attività lavorativa. Sebbene sia possibile scendere solamento da livello di attività lavorativa a livello di fase lavorativa, il campo può essere personalizzato ed esteso fino a raggiungere i codici di costo.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseCode" xlink:to="label_jobPhaseCode"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_jobPhaseCode_2">Fase dell'attività lavorativa</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseCode" xlink:to="label_jobPhaseCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobPhaseDescription" xlink:label="jobPhaseDescription"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_jobPhaseDescription">Descrizione del codice della fase lavorativa/attività.</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseDescription" xlink:to="label_jobPhaseDescription"/>
+<label xlink:type="resource" xlink:label="label_jobPhaseDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_jobPhaseDescription_2">Descrizione della fase dell'attività lavorativa</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobPhaseDescription" xlink:to="label_jobPhaseDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-usk-2015-03-25.xsd#gl-usk_jobActive" xlink:label="jobActive"/>
+<label xlink:type="resource" xlink:label="label_jobActive" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="it" id="label_jobActive">Campo booleano per indicare se l'attività lavorativa è attiva (="true") o inattiva (="false").</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobActive" xlink:to="label_jobActive"/>
+<label xlink:type="resource" xlink:label="label_jobActive_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="it" id="label_jobActive_2">Attività lavorativa attiva</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="jobActive" xlink:to="label_jobActive_2"/>
+  </labelLink>
+</linkbase>

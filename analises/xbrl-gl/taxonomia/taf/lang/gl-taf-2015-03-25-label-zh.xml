@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_tickingField" xlink:label="tickingField"/>
+<label xlink:type="resource" xlink:label="label_tickingField" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_tickingField">标记某一项已经清除、完结、完成。当需要对账时，出现在这个域里的记号或者字母表示对账完毕。也可用于标记支付或者借记/贷记通知单对应的原始文档已经核对完毕。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="tickingField" xlink:to="label_tickingField"/>
+<label xlink:type="resource" xlink:label="label_tickingField_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_tickingField_2">记号域</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="tickingField" xlink:to="label_tickingField_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_documentRemainingBalance" xlink:label="documentRemainingBalance"/>
+<label xlink:type="resource" xlink:label="label_documentRemainingBalance" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_documentRemainingBalance">在文档上保留的余额。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="documentRemainingBalance" xlink:to="label_documentRemainingBalance"/>
+<label xlink:type="resource" xlink:label="label_documentRemainingBalance_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_documentRemainingBalance_2">文档保留余额</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="documentRemainingBalance" xlink:to="label_documentRemainingBalance_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_uniqueConsignmentReference" xlink:label="uniqueConsignmentReference"/>
+<label xlink:type="resource" xlink:label="label_uniqueConsignmentReference" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_uniqueConsignmentReference">唯一托运编号或UCR。用于国际托运的“从始发地到目的地”的参考代码，由世界海关组织与国际物品编码协会（EAN）联合开发。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="uniqueConsignmentReference" xlink:to="label_uniqueConsignmentReference"/>
+<label xlink:type="resource" xlink:label="label_uniqueConsignmentReference_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_uniqueConsignmentReference_2">唯一托运编号</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="uniqueConsignmentReference" xlink:to="label_uniqueConsignmentReference_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentStructure" xlink:label="originatingDocumentStructure"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentStructure" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originatingDocumentStructure">用于获取业务过程中相关文件流的工具。有些最终用户需要与交易有关的更多的历史文档，特别是在增值税审计领域。包含一个相关文档的重复性结构。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentStructure" xlink:to="label_originatingDocumentStructure"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentStructure_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originatingDocumentStructure_2">原始文档结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentStructure" xlink:to="label_originatingDocumentStructure_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentType" xlink:label="originatingDocumentType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originatingDocumentType">原始文档类型，包括：订单、回单、确认书、装运单、交货单/收据、发票、支付单据，等。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentType" xlink:to="label_originatingDocumentType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originatingDocumentType_2">原始文档类型</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentType" xlink:to="label_originatingDocumentType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentNumber" xlink:label="originatingDocumentNumber"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentNumber" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originatingDocumentNumber">原始文档号。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentNumber" xlink:to="label_originatingDocumentNumber"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentNumber_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originatingDocumentNumber_2">原始文档号</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentNumber" xlink:to="label_originatingDocumentNumber_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentDate" xlink:label="originatingDocumentDate"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originatingDocumentDate">原始文档的日期。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentDate" xlink:to="label_originatingDocumentDate"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originatingDocumentDate_2">原始文档日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentDate" xlink:to="label_originatingDocumentDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentIdentifierType" xlink:label="originatingDocumentIdentifierType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierType" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originatingDocumentIdentifierType">原始文档标识符类型，列举值包括： 
+C：客户
+customer：客户
+E：员工
+employee：员工
+V：供应商
+vendor：供应商
+O：其它
+other：其他
+I：内部销售人员
+salesperson-internal：内部销售人员
+X：外部销售人员
+salesperson-external：外部销售人员
+N：承包商
+contractor：承包商</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierType" xlink:to="label_originatingDocumentIdentifierType"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierType_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originatingDocumentIdentifierType_2">原始文档标识符类型</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierType" xlink:to="label_originatingDocumentIdentifierType_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentIdentifierCode" xlink:label="originatingDocumentIdentifierCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originatingDocumentIdentifierCode">原始文档标识符的代码。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierCode" xlink:to="label_originatingDocumentIdentifierCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originatingDocumentIdentifierCode_2">原始文档标识符代码</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierCode" xlink:to="label_originatingDocumentIdentifierCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-taf-2015-03-25.xsd#gl-taf_originatingDocumentIdentifierTaxCode" xlink:label="originatingDocumentIdentifierTaxCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierTaxCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_originatingDocumentIdentifierTaxCode">原始文档标识符的税费代码。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierTaxCode" xlink:to="label_originatingDocumentIdentifierTaxCode"/>
+<label xlink:type="resource" xlink:label="label_originatingDocumentIdentifierTaxCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_originatingDocumentIdentifierTaxCode_2">原始文档标识符税费代码</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="originatingDocumentIdentifierTaxCode" xlink:to="label_originatingDocumentIdentifierTaxCode_2"/>
+  </labelLink>
+</linkbase>

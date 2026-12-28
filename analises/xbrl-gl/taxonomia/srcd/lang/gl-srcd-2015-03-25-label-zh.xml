@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- (c) XBRL International.  See http://www.xbrl.org/legal -->
+<linkbase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" xmlns="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <labelLink xlink:type="extended" xlink:role="http://www.xbrl.org/2003/role/link">
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryReportingTaxonomies" xlink:label="summaryReportingTaxonomies"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomies" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryReportingTaxonomies">标识并且提供有关一个或者多个目标报告分类标准信息的元组，即，这个文件里表示的数据要上卷到哪个或者哪些分类标准中去。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomies" xlink:to="label_summaryReportingTaxonomies"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomies_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryReportingTaxonomies_2">汇总报告分类标准结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomies" xlink:to="label_summaryReportingTaxonomies_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryReportingTaxonomyID" xlink:label="summaryReportingTaxonomyID"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyID" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryReportingTaxonomyID">标识一个目标报告分类标准，例如，可以在“XBRL信息”（xbrlInfo）一级的“汇总报告分类标准标识符参考”（summaryReportingTaxonomyIDRef）数据域里引用这个标识符。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyID" xlink:to="label_summaryReportingTaxonomyID"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyID_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryReportingTaxonomyID_2">汇总报告分类标准标识符</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyID" xlink:to="label_summaryReportingTaxonomyID_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryReportingTaxonomySchemaRefHref" xlink:label="summaryReportingTaxonomySchemaRefHref"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomySchemaRefHref" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryReportingTaxonomySchemaRefHref">目标报告分类标准中schemaRef的Href属性的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomySchemaRefHref" xlink:to="label_summaryReportingTaxonomySchemaRefHref"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomySchemaRefHref_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryReportingTaxonomySchemaRefHref_2">汇总报告分类标准schemaRef Href</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomySchemaRefHref" xlink:to="label_summaryReportingTaxonomySchemaRefHref_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryReportingTaxonomyHeader" xlink:label="summaryReportingTaxonomyHeader"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyHeader" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryReportingTaxonomyHeader">一个通用的数据域，如果必要的信息过于复杂以至于不能在别处定义的话，就放在这里。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyHeader" xlink:to="label_summaryReportingTaxonomyHeader"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyHeader_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryReportingTaxonomyHeader_2">汇总报告分类标准标头</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyHeader" xlink:to="label_summaryReportingTaxonomyHeader_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryReportingTaxonomyDescription" xlink:label="summaryReportingTaxonomyDescription"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryReportingTaxonomyDescription">供人们使用的对分类标准的描述。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyDescription" xlink:to="label_summaryReportingTaxonomyDescription"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryReportingTaxonomyDescription_2">汇总报告分类标准描述</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyDescription" xlink:to="label_summaryReportingTaxonomyDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryTuplePath" xlink:label="summaryTuplePath"/>
+<label xlink:type="resource" xlink:label="label_summaryTuplePath" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryTuplePath">对父级元组结构的特定过滤器。这个值必须是有效的XPath。并且XPath的结果必须解析到一个节点。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryTuplePath" xlink:to="label_summaryTuplePath"/>
+<label xlink:type="resource" xlink:label="label_summaryTuplePath_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryTuplePath_2">汇总元组路径</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryTuplePath" xlink:to="label_summaryTuplePath_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_detailedContentFilter" xlink:label="detailedContentFilter"/>
+<label xlink:type="resource" xlink:label="label_detailedContentFilter" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_detailedContentFilter">过滤机制。这个值必须是有效的XPath。并且XPath的结果必须解析到布尔值。如果结果值是假（false），那么分录不得映射到财务报告里的特定事实中。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="detailedContentFilter" xlink:to="label_detailedContentFilter"/>
+<label xlink:type="resource" xlink:label="label_detailedContentFilter_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_detailedContentFilter_2">明细内容过滤器</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="detailedContentFilter" xlink:to="label_detailedContentFilter_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_reportingDateSelector" xlink:label="reportingDateSelector"/>
+<label xlink:type="resource" xlink:label="label_reportingDateSelector" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_reportingDateSelector">这包含GL数据中的概念，用于创建财务报告上下文。其值必须是一个QName列表。每一个QName都必须解析到GL项。这些GL项的顺序定义了访问的优先次序。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reportingDateSelector" xlink:to="label_reportingDateSelector"/>
+<label xlink:type="resource" xlink:label="label_reportingDateSelector_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_reportingDateSelector_2">报告日期选择符</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="reportingDateSelector" xlink:to="label_reportingDateSelector_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryPrecisionDecimals" xlink:label="summaryPrecisionDecimals"/>
+<label xlink:type="resource" xlink:label="label_summaryPrecisionDecimals" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryPrecisionDecimals">这个结构可以明确地表明在财务报告实例中一个事实的精度或者小数属性的值。只能用到这个结构中的四个元素中的一个。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPrecisionDecimals" xlink:to="label_summaryPrecisionDecimals"/>
+<label xlink:type="resource" xlink:label="label_summaryPrecisionDecimals_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryPrecisionDecimals_2">汇总精度小数结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPrecisionDecimals" xlink:to="label_summaryPrecisionDecimals_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryPrecision" xlink:label="summaryPrecision"/>
+<label xlink:type="resource" xlink:label="label_summaryPrecision" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryPrecision">这一项表明在财务报告实例中的事实有一个精度属性，这一项的值就是精度属性的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPrecision" xlink:to="label_summaryPrecision"/>
+<label xlink:type="resource" xlink:label="label_summaryPrecision_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryPrecision_2">汇总精度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPrecision" xlink:to="label_summaryPrecision_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryPrecisionINF" xlink:label="summaryPrecisionINF"/>
+<label xlink:type="resource" xlink:label="label_summaryPrecisionINF" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryPrecisionINF">在用到时，这一项没有值。这一项的存在只表明在财务报告实例中的事实有一个精度属性，属性的值是无穷大。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPrecisionINF" xlink:to="label_summaryPrecisionINF"/>
+<label xlink:type="resource" xlink:label="label_summaryPrecisionINF_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryPrecisionINF_2">汇总精度无穷大</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPrecisionINF" xlink:to="label_summaryPrecisionINF_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryDecimals" xlink:label="summaryDecimals"/>
+<label xlink:type="resource" xlink:label="label_summaryDecimals" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryDecimals">这一项表明在财务报告实例中的事实有一个小数属性，这一项的值就是小数属性的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryDecimals" xlink:to="label_summaryDecimals"/>
+<label xlink:type="resource" xlink:label="label_summaryDecimals_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryDecimals_2">汇总小数</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryDecimals" xlink:to="label_summaryDecimals_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryDecimalsINF" xlink:label="summaryDecimalsINF"/>
+<label xlink:type="resource" xlink:label="label_summaryDecimalsINF" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryDecimalsINF">在用到时，这一项没有值。这一项的存在只表明在财务报告实例中的事实有一个小数属性，属性的值是无穷大。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryDecimalsINF" xlink:to="label_summaryDecimalsINF"/>
+<label xlink:type="resource" xlink:label="label_summaryDecimalsINF_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryDecimalsINF_2">汇总小数无穷大 </label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryDecimalsINF" xlink:to="label_summaryDecimalsINF_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryContext" xlink:label="summaryContext"/>
+<label xlink:type="resource" xlink:label="label_summaryContext" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryContext">这个结构可以明确地表明在财务报告实例中一个事实的上下文信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryContext" xlink:to="label_summaryContext"/>
+<label xlink:type="resource" xlink:label="label_summaryContext_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryContext_2">汇总上下文结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryContext" xlink:to="label_summaryContext_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryEntity" xlink:label="summaryEntity"/>
+<label xlink:type="resource" xlink:label="label_summaryEntity" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryEntity">这个结构可以明确地表明在财务报告实例中一个事实的实体信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryEntity" xlink:to="label_summaryEntity"/>
+<label xlink:type="resource" xlink:label="label_summaryEntity_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryEntity_2">汇总实体结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryEntity" xlink:to="label_summaryEntity_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryIdentifier" xlink:label="summaryIdentifier"/>
+<label xlink:type="resource" xlink:label="label_summaryIdentifier" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryIdentifier">实体标识符的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryIdentifier" xlink:to="label_summaryIdentifier"/>
+<label xlink:type="resource" xlink:label="label_summaryIdentifier_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryIdentifier_2">汇总实体标识符</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryIdentifier" xlink:to="label_summaryIdentifier_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScheme" xlink:label="summaryScheme"/>
+<label xlink:type="resource" xlink:label="label_summaryScheme" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScheme">实体方案的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScheme" xlink:to="label_summaryScheme"/>
+<label xlink:type="resource" xlink:label="label_summaryScheme_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScheme_2">汇总实体方案</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScheme" xlink:to="label_summaryScheme_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegment" xlink:label="summarySegment"/>
+<label xlink:type="resource" xlink:label="label_summarySegment" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegment">这个结构可以明确地表明在财务报告实例中与一个事实的上下文中分段有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegment" xlink:to="label_summarySegment"/>
+<label xlink:type="resource" xlink:label="label_summarySegment_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegment_2">汇总实体分段结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegment" xlink:to="label_summarySegment_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentExplicitDimension" xlink:label="summarySegmentExplicitDimension"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimension" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentExplicitDimension">这个结构可以明确地表明在财务报告实例中与一个事实的上下文片段中一个明确维度有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimension" xlink:to="label_summarySegmentExplicitDimension"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimension_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentExplicitDimension_2">汇总片段明确维度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimension" xlink:to="label_summarySegmentExplicitDimension_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentExplicitDimensionElement" xlink:label="summarySegmentExplicitDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimensionElement" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentExplicitDimensionElement">这个QName值必须解析到在片段中使用的一个有效的明确维度数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimensionElement" xlink:to="label_summarySegmentExplicitDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimensionElement_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentExplicitDimensionElement_2">汇总片段明确维度元素</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimensionElement" xlink:to="label_summarySegmentExplicitDimensionElement_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentExplicitDimensionValue" xlink:label="summarySegmentExplicitDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimensionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentExplicitDimensionValue">这个QName值必须解析到有效的成员数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimensionValue" xlink:to="label_summarySegmentExplicitDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimensionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentExplicitDimensionValue_2">汇总片段明确维度值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimensionValue" xlink:to="label_summarySegmentExplicitDimensionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentExplicitDimensionExpressionValue" xlink:label="summarySegmentExplicitDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimensionExpressionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentExplicitDimensionExpressionValue">这个值必须是XPath表达式的计算结果，并必须解析到有效的成员数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimensionExpressionValue" xlink:to="label_summarySegmentExplicitDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentExplicitDimensionExpressionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentExplicitDimensionExpressionValue_2">汇总片段明确维度XPath表达式值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentExplicitDimensionExpressionValue" xlink:to="label_summarySegmentExplicitDimensionExpressionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentTypedDimension" xlink:label="summarySegmentTypedDimension"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimension" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentTypedDimension">这个结构可以明确地表明在财务报告实例中与一个事实的上下文片段中一个类型化维度有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimension" xlink:to="label_summarySegmentTypedDimension"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimension_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentTypedDimension_2">汇总片段类型化维度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimension" xlink:to="label_summarySegmentTypedDimension_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentTypedDimensionElement" xlink:label="summarySegmentTypedDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimensionElement" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentTypedDimensionElement">这个QName值必须解析到在片段中使用的一个有效的类型化维度数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimensionElement" xlink:to="label_summarySegmentTypedDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimensionElement_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentTypedDimensionElement_2">汇总片段类型化维度元素</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimensionElement" xlink:to="label_summarySegmentTypedDimensionElement_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentTypedDimensionValue" xlink:label="summarySegmentTypedDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimensionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentTypedDimensionValue">这个值必须是CDATA，并且是一个有效的XML片段，而且对一个适当的类型化维度模式还是模式有效的。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimensionValue" xlink:to="label_summarySegmentTypedDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimensionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentTypedDimensionValue_2">汇总片段类型化维度值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimensionValue" xlink:to="label_summarySegmentTypedDimensionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentTypedDimensionExpressionValue" xlink:label="summarySegmentTypedDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimensionExpressionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentTypedDimensionExpressionValue">这个值必须是XPath表达式的计算结果，，并且这个结果必须是一个有效的XML片段，而且对一个适当的类型化维度模式还是模式有效的。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimensionExpressionValue" xlink:to="label_summarySegmentTypedDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentTypedDimensionExpressionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentTypedDimensionExpressionValue_2">汇总片段类型化维度XPath表达式值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentTypedDimensionExpressionValue" xlink:to="label_summarySegmentTypedDimensionExpressionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentSimpleElementContent" xlink:label="summarySegmentSimpleElementContent"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentSimpleElementContent" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentSimpleElementContent">这个结构可以明确地表明在财务报告实例中与一个事实的上下文片段中一个简单元素有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentSimpleElementContent" xlink:to="label_summarySegmentSimpleElementContent"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentSimpleElementContent_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentSimpleElementContent_2">汇总片段简单元素内容</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentSimpleElementContent" xlink:to="label_summarySegmentSimpleElementContent_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentSimpleElementContentElement" xlink:label="summarySegmentSimpleElementContentElement"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentSimpleElementContentElement" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentSimpleElementContentElement">这个片段简单元素的QName。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentSimpleElementContentElement" xlink:to="label_summarySegmentSimpleElementContentElement"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentSimpleElementContentElement_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentSimpleElementContentElement_2">汇总片段简单元素</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentSimpleElementContentElement" xlink:to="label_summarySegmentSimpleElementContentElement_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentSimpleElementValue" xlink:label="summarySegmentSimpleElementValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentSimpleElementValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentSimpleElementValue">这个片段简单元素内容的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentSimpleElementValue" xlink:to="label_summarySegmentSimpleElementValue"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentSimpleElementValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentSimpleElementValue_2">汇总片段简单元素值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentSimpleElementValue" xlink:to="label_summarySegmentSimpleElementValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summarySegmentContents" xlink:label="summarySegmentContents"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentContents" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summarySegmentContents">这个值必须是CDATA，并且是一个有效的XML片段。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentContents" xlink:to="label_summarySegmentContents"/>
+<label xlink:type="resource" xlink:label="label_summarySegmentContents_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summarySegmentContents_2">汇总片段非维度内容</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summarySegmentContents" xlink:to="label_summarySegmentContents_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryPeriod" xlink:label="summaryPeriod"/>
+<label xlink:type="resource" xlink:label="label_summaryPeriod" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryPeriod">这个结构可以明确地表明在财务报告实例中一个事实的期间信息。时点的、期间起始/终止的，以及永久的，都是可以选择的。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPeriod" xlink:to="label_summaryPeriod"/>
+<label xlink:type="resource" xlink:label="label_summaryPeriod_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryPeriod_2">汇总期间结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryPeriod" xlink:to="label_summaryPeriod_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryInstant" xlink:label="summaryInstant"/>
+<label xlink:type="resource" xlink:label="label_summaryInstant" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryInstant">时点日期时间的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryInstant" xlink:to="label_summaryInstant"/>
+<label xlink:type="resource" xlink:label="label_summaryInstant_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryInstant_2">汇总期间时点</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryInstant" xlink:to="label_summaryInstant_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryStartDate" xlink:label="summaryStartDate"/>
+<label xlink:type="resource" xlink:label="label_summaryStartDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryStartDate">期间的起始日期时间的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryStartDate" xlink:to="label_summaryStartDate"/>
+<label xlink:type="resource" xlink:label="label_summaryStartDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryStartDate_2">汇总期间起始日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryStartDate" xlink:to="label_summaryStartDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryEndDate" xlink:label="summaryEndDate"/>
+<label xlink:type="resource" xlink:label="label_summaryEndDate" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryEndDate">期间的终止日期时间的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryEndDate" xlink:to="label_summaryEndDate"/>
+<label xlink:type="resource" xlink:label="label_summaryEndDate_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryEndDate_2">汇总期间终止日期</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryEndDate" xlink:to="label_summaryEndDate_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryForever" xlink:label="summaryForever"/>
+<label xlink:type="resource" xlink:label="label_summaryForever" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryForever">如果上下文应表明“永久的”，就必须使用这个概念。可以无值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryForever" xlink:to="label_summaryForever"/>
+<label xlink:type="resource" xlink:label="label_summaryForever_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryForever_2">汇总期间永久</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryForever" xlink:to="label_summaryForever_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenario" xlink:label="summaryScenario"/>
+<label xlink:type="resource" xlink:label="label_summaryScenario" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenario">这个结构可以明确地表明在财务报告实例中一个事实的情境信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenario" xlink:to="label_summaryScenario"/>
+<label xlink:type="resource" xlink:label="label_summaryScenario_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenario_2">汇总情境结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenario" xlink:to="label_summaryScenario_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioExplicitDimension" xlink:label="summaryScenarioExplicitDimension"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimension" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioExplicitDimension">这个结构可以明确地表明在财务报告实例中与一个事实的上下文情境中一个明确维度有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimension" xlink:to="label_summaryScenarioExplicitDimension"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimension_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioExplicitDimension_2">汇总情境明确维度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimension" xlink:to="label_summaryScenarioExplicitDimension_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioExplicitDimensionElement" xlink:label="summaryScenarioExplicitDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimensionElement" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioExplicitDimensionElement">这个QName值必须解析到在情境中使用的一个有效的明确维度数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimensionElement" xlink:to="label_summaryScenarioExplicitDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimensionElement_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioExplicitDimensionElement_2">汇总情境明确维度元素</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimensionElement" xlink:to="label_summaryScenarioExplicitDimensionElement_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioExplicitDimensionValue" xlink:label="summaryScenarioExplicitDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimensionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioExplicitDimensionValue">这个QName值必须解析到有效的成员数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimensionValue" xlink:to="label_summaryScenarioExplicitDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimensionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioExplicitDimensionValue_2">汇总情境明确维度值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimensionValue" xlink:to="label_summaryScenarioExplicitDimensionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioExplicitDimensionExpressionValue" xlink:label="summaryScenarioExplicitDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimensionExpressionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioExplicitDimensionExpressionValue">这个值必须是XPath表达式的计算结果，并必须解析到有效的成员数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimensionExpressionValue" xlink:to="label_summaryScenarioExplicitDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioExplicitDimensionExpressionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioExplicitDimensionExpressionValue_2">汇总情境明确维度XPath表达式值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioExplicitDimensionExpressionValue" xlink:to="label_summaryScenarioExplicitDimensionExpressionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioTypedDimension" xlink:label="summaryScenarioTypedDimension"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimension" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioTypedDimension">这个结构可以明确地表明在财务报告实例中与一个事实的上下文情境中一个类型化维度有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimension" xlink:to="label_summaryScenarioTypedDimension"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimension_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioTypedDimension_2">汇总情境类型化维度</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimension" xlink:to="label_summaryScenarioTypedDimension_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioTypedDimensionElement" xlink:label="summaryScenarioTypedDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimensionElement" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioTypedDimensionElement">这个QName值必须解析到在情境中使用的一个有效的类型化维度数据项。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimensionElement" xlink:to="label_summaryScenarioTypedDimensionElement"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimensionElement_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioTypedDimensionElement_2">汇总情境类型化维度元素</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimensionElement" xlink:to="label_summaryScenarioTypedDimensionElement_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioTypedDimensionValue" xlink:label="summaryScenarioTypedDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimensionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioTypedDimensionValue">这个值必须是CDATA，并且是一个有效的XML片段，而且对一个适当的类型化维度模式还是模式有效的。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimensionValue" xlink:to="label_summaryScenarioTypedDimensionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimensionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioTypedDimensionValue_2">汇总情境类型化维度值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimensionValue" xlink:to="label_summaryScenarioTypedDimensionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioTypedDimensionExpressionValue" xlink:label="summaryScenarioTypedDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimensionExpressionValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioTypedDimensionExpressionValue">这个值必须是XPath表达式的计算结果，并且这个结果必须是一个有效的XML片段，而且对一个适当的类型化维度模式还是模式有效的。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimensionExpressionValue" xlink:to="label_summaryScenarioTypedDimensionExpressionValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioTypedDimensionExpressionValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioTypedDimensionExpressionValue_2">汇总情境类型化维度XPath表达式值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioTypedDimensionExpressionValue" xlink:to="label_summaryScenarioTypedDimensionExpressionValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioSimpleElementContent" xlink:label="summaryScenarioSimpleElementContent"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioSimpleElementContent" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioSimpleElementContent">这个结构可以明确地表明在财务报告实例中与一个事实的上下文情境中一个简单元素有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioSimpleElementContent" xlink:to="label_summaryScenarioSimpleElementContent"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioSimpleElementContent_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioSimpleElementContent_2">汇总情境简单元素内容</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioSimpleElementContent" xlink:to="label_summaryScenarioSimpleElementContent_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioSimpleElementContentElement" xlink:label="summaryScenarioSimpleElementContentElement"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioSimpleElementContentElement" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioSimpleElementContentElement">这个情境简单元素的QName。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioSimpleElementContentElement" xlink:to="label_summaryScenarioSimpleElementContentElement"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioSimpleElementContentElement_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioSimpleElementContentElement_2">汇总情境简单元素</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioSimpleElementContentElement" xlink:to="label_summaryScenarioSimpleElementContentElement_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioSimpleElementValue" xlink:label="summaryScenarioSimpleElementValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioSimpleElementValue" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioSimpleElementValue">这个情境简单元素内容的值。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioSimpleElementValue" xlink:to="label_summaryScenarioSimpleElementValue"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioSimpleElementValue_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioSimpleElementValue_2">汇总情境简单元素值</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioSimpleElementValue" xlink:to="label_summaryScenarioSimpleElementValue_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryScenarioContents" xlink:label="summaryScenarioContents"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioContents" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryScenarioContents">这个值必须是CDATA，并且是一个有效的XML片段。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioContents" xlink:to="label_summaryScenarioContents"/>
+<label xlink:type="resource" xlink:label="label_summaryScenarioContents_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryScenarioContents_2">汇总情境非维度内容</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryScenarioContents" xlink:to="label_summaryScenarioContents_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryUnit" xlink:label="summaryUnit"/>
+<label xlink:type="resource" xlink:label="label_summaryUnit" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryUnit">这个结构可以明确地表明在财务报告实例中与一个事实的单位有关的信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryUnit" xlink:to="label_summaryUnit"/>
+<label xlink:type="resource" xlink:label="label_summaryUnit_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryUnit_2">汇总单位结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryUnit" xlink:to="label_summaryUnit_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryNumerator" xlink:label="summaryNumerator"/>
+<label xlink:type="resource" xlink:label="label_summaryNumerator" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryNumerator">这个域包含单位分子的度量信息列表。这个值必须是一个QName列表。每一个QName必须解析到一个诸如iso4217:usd之类的度量信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryNumerator" xlink:to="label_summaryNumerator"/>
+<label xlink:type="resource" xlink:label="label_summaryNumerator_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryNumerator_2">汇总单位分子</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryNumerator" xlink:to="label_summaryNumerator_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryDenominator" xlink:label="summaryDenominator"/>
+<label xlink:type="resource" xlink:label="label_summaryDenominator" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryDenominator">这个域包含单位分母的度量信息列表。这个值必须是一个QName列表。每一个QName必须解析到一个诸如iso4217:usd之类的度量信息。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryDenominator" xlink:to="label_summaryDenominator"/>
+<label xlink:type="resource" xlink:label="label_summaryDenominator_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryDenominator_2">汇总单位分母</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryDenominator" xlink:to="label_summaryDenominator_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_summaryReportingTaxonomyIDRef" xlink:label="summaryReportingTaxonomyIDRef"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyIDRef" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_summaryReportingTaxonomyIDRef">引用相关的目标报告分类标准的标识符，定义在“文档信息”（documentInfo）一级的“汇总报告分类标准结构”（summaryReportingTaxonomies）里。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyIDRef" xlink:to="label_summaryReportingTaxonomyIDRef"/>
+<label xlink:type="resource" xlink:label="label_summaryReportingTaxonomyIDRef_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_summaryReportingTaxonomyIDRef_2">汇总报告分类标准标识符参考</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="summaryReportingTaxonomyIDRef" xlink:to="label_summaryReportingTaxonomyIDRef_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_richTextComment" xlink:label="richTextComment"/>
+<label xlink:type="resource" xlink:label="label_richTextComment" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_richTextComment">接受包括XHTML在内的格式文本。可以用于不同的目的，诸如在XBRL实例里创建附注，或者为一个文档或者分录创建说明。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextComment" xlink:to="label_richTextComment"/>
+<label xlink:type="resource" xlink:label="label_richTextComment_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_richTextComment_2">格式文本说明结构</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextComment" xlink:to="label_richTextComment_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_richTextCommentCode" xlink:label="richTextCommentCode"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentCode" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_richTextCommentCode">标识格式文本说明的用途的列举代码。列举值包括：
+link_footnote：链接附注
+footnote：附注
+source_document：原文档
+source_journal：原日记账
+batch：批量
+other：其它</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentCode" xlink:to="label_richTextCommentCode"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentCode_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_richTextCommentCode_2">格式文本说明代码</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentCode" xlink:to="label_richTextCommentCode_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_richTextCommentDescription" xlink:label="richTextCommentDescription"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentDescription" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_richTextCommentDescription">对格式文本说明代码的描述，不限格式。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentDescription" xlink:to="label_richTextCommentDescription"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentDescription_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_richTextCommentDescription_2">格式文本说明描述</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentDescription" xlink:to="label_richTextCommentDescription_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_richTextCommentContent" xlink:label="richTextCommentContent"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentContent" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_richTextCommentContent">格式文本说明的内容。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentContent" xlink:to="label_richTextCommentContent"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentContent_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_richTextCommentContent_2">格式文本说明内容</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentContent" xlink:to="label_richTextCommentContent_2"/>
+<loc xlink:type="locator" xlink:href="../gl-srcd-2015-03-25.xsd#gl-srcd_richTextCommentLocator" xlink:label="richTextCommentLocator"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentLocator" xlink:role="http://www.xbrl.org/2003/role/documentation" xml:lang="zh" id="label_richTextCommentLocator">标识与该说明相关项的XPath表达式。</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentLocator" xlink:to="label_richTextCommentLocator"/>
+<label xlink:type="resource" xlink:label="label_richTextCommentLocator_2" xlink:role="http://www.xbrl.org/2003/role/label" xml:lang="zh" id="label_richTextCommentLocator_2">格式文本说明定位符</label>
+<labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="richTextCommentLocator" xlink:to="label_richTextCommentLocator_2"/>
+  </labelLink>
+</linkbase>
