@@ -1,0 +1,517 @@
+      MINISTÉRIO DA FAZENDA
+ SECRETARIA DO TESOURO NACIONAL
+
+
+
+
+Matriz de Saldos Contábeis
+                      Taxonomia XBRL - GL
+
+
+
+
+             2017
+                                              Matriz de Saldos Contábeis
+
+
+
+MINISTRO DE ESTADO DA FAZENDA
+Henrique de Campos Meirelles
+
+
+SECRETÁRIO-EXECUTIVO
+Eduardo Refinetti Guardia
+
+
+SECRETÁRIO DO TESOURO NACIONAL
+Ana Paula Vitali Janes Vescovi
+
+
+SUBSECRETÁRIO DE CONTABILIDADE PÚBLICA
+Gildenora Batista Dantas Milhomem
+
+
+COORDENADOR-GERAL DE NORMAS DE
+CONTABILIDADE APLAPLICADAS À FEDERAÇÃO
+Leonardo Silveira do Nascimento
+
+
+COORDENADOR DE SUPORTE ÀS NORMAS DE
+CONTABILIDADE APLICADAS À FEDERAÇÃO
+Bruno Ramos Mangualde
+
+
+CHEFE DO NÚCLEO DE INFORMAÇÕES CONTÁBEIS
+E FISCAIS DA FEDERAÇÃO
+Renato Perez Pucci
+
+
+
+EQUIPE TÉCNICA
+
+Aldemir Nunes da Cunha
+Alison de Oliveira Barcelos
+Rafael Danilo de Sales Leal
+
+
+
+
+Correio Eletrônico: siconfi@tesouro.gov.br
+                    cconf.df.stn@fazenda.gov.br
+Página Eletrônica: www.tesouro.fazenda.gov.br
+                    www.siconfi.tesouro.gov.br
+
+
+
+
+        2 Matriz de Saldos Contábeis
+Sumário
+
+ PREFÁCIO                                                       4
+ O QUE É MATRIZ DE SALDOS CONTÁBEIS?                            4
+ FORMAS DE ENVIO                                                4
+ XBRL                                                           5
+ ESTRUTURA DA TAXONOMIA XBRL GL                                 6
+ ESTRUTURA DA INSTÂNCIA MASTERFILE                              7
+ ESTRUTURA DA INSTÂNCIA TRIALBALANCE                           10
+ PROCESSO DE GERAÇÃO DE RELATÓRIOS                             12
+
+
+
+
+                                       Matriz de Saldos Contábeis   3
+                                    Matriz de Saldos Contábeis
+
+
+
+PREFÁCIO
+
+
+  O presente documento tem o objetivo de trazer informações técnicas e de negócio a
+  respeito da Matriz de Saldos Contábeis, comumente conhecida como MSC.
+
+  A MSC foi idealizada pela Secretaria do Tesouro Nacional como principal ferramenta
+  no auxílio à melhoria da qualidade da informação no Setor Público Brasileiro. E essa
+  busca incessante tem base na dificuldade de grande parte da população em obter
+  informações financeiras consistentes e confiáveis a respeito dos entes da Federação.
+
+  O cenário atual obteve uma melhora significativa com a recepção das informações
+  contábeis e fiscais por meio do Sistema de Informações Contábeis e Fiscais do Setor
+  Público Brasileiro, o Siconfi, que inovou na forma de obtenção, validação e
+  disponibilização das informações ao público em geral. E o próximo passo do Siconfi é
+  justamente a implantação da MSC.
+
+
+
+O QUE É MATRIZ DE SALDOS CONTÁBEIS?
+
+
+  A MSC é uma estrutura padronizada apta a representar informações detalhadas
+  extraídas diretamente da contabilidade do Ente, evitando possíveis falhas no processo
+  de preenchimento, com o objetivo de gerar relatórios contábeis e fiscais previstos na
+  Lei de Responsabilidade Fiscal. Essa estrutura reúne uma relação de contas contábeis
+  e de informações complementares, produzida a partir do Plano de Contas Aplicado ao
+  Setor Público – PCASP Estendido, semelhante a um balancete de verificação.
+
+  Além disso, as informações enviadas na MSC passarão a ser comparáveis, já que se
+  converterão em relatórios padronizados de acordo com a metodologia definida no
+  Manual de Demonstrativos Fiscais e no Manual de Contabilidade Aplicada ao Setor
+  Público, ambos produzidos pela Secretaria do Tesouro Nacional.
+
+
+FORMAS DE ENVIO
+
+
+  A Matriz de Saldos Contábeis é baseada no padrão XBRL, acrônimo de eXtensible
+  Business Reporting Language, que é um acordo de utilização da linguagem eXtensible
+  Markup Language - XML otimizada para representação de informações financeiras.
+  Porém, sua utilização ainda é incipiente no Brasil, o que pode proporcionar
+  dificuldades na geração de instâncias.
+
+  Com o objetivo de não tornar o XBRL empecilho para o envio da MSC, o Siconfi
+  disponibilizará duas formas de envio desses dados detalhados: a instância XBRL
+  Global Ledger, conhecida como XBRL GL, e o arquivo em formato “.csv”.
+     4 Matriz de Saldos Contábeis
+  O foco deste documento é justamente abordar as questões relativas ao envio da MSC
+  por meio de instâncias XBRL GL.
+
+
+
+XBRL
+
+
+  Para que o envio da MSC por meio de instâncias XBRL GL seja possível, é necessário
+  compreender, primeiramente, alguns conceitos à cerca do padrão XBRL.
+
+  XBRL, ou eXtensible Business Reporting Language, é um acordo de utilização da
+  linguagem de marcação XML (eXtensible Markup Language) otimizado para a
+  representação de informações financeiras. Em outras palavras, o XBRL é um padrão
+  que utiliza a linguagem XML para o intercâmbio mais eficiente de informações
+  financeiras. Importante ressaltar que o XBRL, por ser um padrão aberto e estruturado,
+  pode ser utilizado para representação de quaisquer informações, não sendo limitado
+  apenas à representação de informações financeiras.
+
+  Esse padrão foi criado no final dos anos 90, nos Estados Unidos. Desde então, foi criado
+  o Consórcio Internacional XBRL, organização responsável pela manutenção do padrão
+  e seu desenvolvimento, agregando algumas especificações à especificação conceitual,
+  com o objetivo de adaptar cada vez mais o padrão à realidade e às mudanças ocorridas.
+  Podemos citar como exemplo as especificações Dimensions 1.0 e Formula 1.0, que
+  revolucionaram a forma como os relatórios são estruturados e validados, agregando
+  mais informações aos dados a serem representados.
+
+  Com o passar do tempo, porém, viu-se a necessidade de representar as informações
+  em vários níveis de detalhe, não apenas de forma agregada. Isso porque no processo
+  de geração de demonstrativos, em algum momento, existe perda de informação,
+  principalmente em relação à trilha de auditoria responsável por traçar quais dados
+  foram responsáveis pela geração da informação em nível mais agregado, a depender
+  dos sistemas envolvidos nessa atividade.
+
+  Com isso, um grupo de colaboradores do Consórcio XBRL criou uma taxonomia que
+  poderia ser utilizada com esse fim, sem que houvesse perda de informação. Essa
+  taxonomia ganhou o nome de XBRL GL, por ter a ideia de um livro razão, ou “general
+  ledger”. Porém, como a intenção é que a taxonomia seja genérica ao ponto de
+  representar informações em qualquer nível de detalhe, optou-se pela definição de
+  “Global Ledger”.
+
+
+
+
+                                                                  Matriz de Saldos Contábeis   5
+                                    Matriz de Saldos Contábeis
+
+
+
+ESTRUTURA DA TAXONOMIA XBRL GL
+
+  O padrão XBRL foi criado tendo como base duas estruturas básicas: a taxonomia e as
+  instâncias. A taxonomia é considerada a parte abstrata do XBRL, que se aplica à
+  definição propriamente dita da estrutura dos relatórios e às relações entre os
+  elementos. Já a instância é o documento composto pelos fatos reais contextualizados
+  de acordo com quem está reportando as informações.
+
+  No caso da taxonomia XBRL GL, sua estrutura foi definida pelo próprio Consórcio
+  XBRL, e é dividida em módulos criados para representar tipos de informações
+  distintas, como segue no quadro abaixo:
+
+
+                                        Módulos
+                                         Bus
+                                          Cor
+                                         Muc
+                                         Usk
+                                          Taf
+                                         srcd
+
+
+  Assim, a depender do tipo de informação a ser representada, incluindo o nível de
+  detalhe, são utilizados perfis, que são na verdade combinações de utilização desses
+  módulos. Os perfis são os seguintes:
+
+
+                                          Perfis
+                                          Case-c
+                                         Case-c-b
+                                        Case-c-b-m
+                                       Case-c-b-m-u
+                                      Case-c-b-m-u-t
+                                     Case-c-b-m-u-t-s
+                                        Case-c-b-t
+                                         Case-c-t
+
+
+  A taxonomia XBRL GL ainda possui uma pasta responsável por conter instâncias.
+  Interessante ressaltarmos que, no caso da taxonomia XBRL GL, existem dois tipos de
+  instâncias: as “fundacionais” e as instâncias que conterão os dados a serem
+  reportados, como, por exemplo, as do tipo “trialbalance” (balancete de verificação). As
+  instâncias fundacionais são criadas pelos responsáveis pela edição (ou extensão) da
+  taxonomia, como, por exemplo, o “masterfile”, arquivo responsável por conter as
+  regras de agregação da informação.
+
+
+
+     6 Matriz de Saldos Contábeis
+       ESTRUTURA DA INSTÂNCIA MASTERFILE
+
+      O documento conhecido como “Masterfile”, ou arquivo mestre, é uma instância responsável
+      por fazer o mapeamento dos dados detalhados para os relatórios agregados e é criada pela
+      Secretaria do Tesouro Nacional. Sua estrutura é simples e utiliza elementos definidos na camada
+      de definição da taxonomia GL. Abaixo, segue a relação dos elementos utilizados no Masterfile:
+
+
+Elemento                                                                 Descrição
+                                             Responsável pela criação do contexto único, dado que toda
+xbrli:context
+                                             instância necessita de informações contextuais.
+xbrli:entity                                 Elemento que contém o elemento identificador
+                                             Identifica quem é o reportante. Nesse caso, quem definiu as
+xbrli:identifier
+                                             regras contidas no Masterfile
+xbrli:period                                 Identifica o período no qual as regras foram criadas
+xbrli:instant                                Elemento responsável por definir a data.
+                                             Agrega os elementos responsáveis por definir a unidade a ser
+xbrli:unit
+                                             utilizada.
+xbrli:measure                                Identifica a unidade de medida. Ex: Reais = iso4217:BRL
+                                             Responsável por conter os elementos que definem as entradas
+gl-cor:accountingEntries
+                                             de registros detalhados. Definido na taxonomia XBRL GL
+                                             Agrega o elemento responsável por definir qual o tipo de
+gl-cor:documentInfo
+                                             documento (ou instância)
+gl-cor:entriesType                           Define qual o tipo de instância: masterfile, trialbalance
+gl-cor:entryHeader                           Agrega os elementos que contém as definições das regras
+                                             É o elemento que representa um registro ou definição de
+gl-cor:entryDetail                           regra. Cada mapeamento será representado por um
+                                             "entryDetail".
+gl-cor:xbrlInfo                              Agrega informações do relatório sumarizado.
+                                             Corresponde ao elemento definido da taxonomia FR (nível de
+gl-cor:summaryReportingElement
+                                             relatório).
+                                              Elemento que contém a expressão XPath responsável pelo
+gl-srcd:detailedContentFilter                mapeamento entre a informação detalhada e o relatório
+                                             sumarizado.
+                                             Agrega informações relacionadas a atributos de precisão e
+gl-srcd:summaryPrecisionDecimals             decimais referentes aos elementos a serem utilizados no
+                                             relatório.
+                                             Elemento que define o valor dos decimais do elemento
+gl-srcd:summaryDecimals
+                                             utilizado no relatório sumarizado.
+                                             Elemento que agrega as informações contextuais a serem
+gl-srcd:summaryContext
+                                             levadas para a instância do relatório sumarizado.
+                                             Define as informações relacionadas à entidade e dimensões a
+gl-srcd:summaryEntity
+                                             serem utilizadas no relatório sumarizado.
+                                             Agrega as relações dimensionais a serem utilizadas no relatório
+gl-srcd:summarySegment
+                                             sumarizado.
+
+
+                                                                              Matriz de Saldos Contábeis       7
+                                            Matriz de Saldos Contábeis
+
+
+                                               Agrega informações de quais dimensões explícitas a serem
+gl-srcd:summarySegmentExplicitDimension
+                                               utilizadas no relatório sumarizado.
+gl-
+                                               Define qual a dimensão a ser utilizada no relatório sumarizado.
+srcd:summarySegmentExplicitDimensionElement
+                                               Define qual o membro de domínio a ser utilizado no relatório
+gl-srcd:summarySegmentExplicitDimensionValue
+                                               sumarizado.
+                                               Agrega informações a respeito do período a ser considerado no
+gl-srcd:summaryPeriod
+                                               relatório sumarizado.
+                                               Define o período relacionado aos dados de estoque no
+gl-srcd:summaryInstant
+                                               relatório sumarizado.
+                                               Define o período inicial relacionado aos dados de fluxo no
+gl-srcd:summaryStartDate
+                                               relatório sumarizado.
+                                               Define o período final relacionado aos dados de fluxo no
+gl-srcd:summaryEndDate
+                                               relatório sumarizado.
+                                               Agrega informações a respeito da unidade dos dados no
+gl-srcd:summaryUnit
+                                               relatório sumarizado.
+gl-srcd:summaryNumerator                       Define a unidade a ser considerada no relatório sumarizado.
+                                               Define o ID, somente para melhor entendimento, do relatório
+gl-srcd:summaryReportingTaxonomyIDRef
+                                               sumarizado a ser representado. Ex.: DCA, RREO...
+
+
+         Para uma melhor visualização do masterfile, seguem alguns exemplos da estrutura:
+
+
+
+
+             8 Matriz de Saldos Contábeis
+Matriz de Saldos Contábeis   9
+                                           Matriz de Saldos Contábeis
+
+
+
+     ESTRUTURA DA INSTÂNCIA TRIALBALANCE
+
+
+         O documento conhecido como “Trialbalance”, ou balancete, é a instância que será enviada
+     pelos entes da Federação. Em outras palavras, ela é a Matriz de Saldos Contábeis e, por esse
+     motivo, trará os registros das contas contábeis e informações complementares. Assim como a
+     instância Masterfile, o trialbalance possui uma estrutura simples e utiliza elementos definidos
+     na camada de definição da taxonomia GL. Isso faz com que, em termos de desenvolvimento de
+     sistema, acabe sendo mais efetivo, tendo em vista que a estrutura não se altera, independente
+     de possíveis alterações na estrutura de contas contábeis e informações contábeis. Abaixo, segue
+     a relação dos elementos utilizados nesse documento:
+
+
+Elemento                                                           Descrição
+                               Responsável pela criação do contexto único, dado que toda instância necessita
+xbrli:context
+                               de informações contextuais.
+xbrli:entity                   Elemento que contém o elemento identificador
+                               Identifica quem é a entidade reportante. Deve ser utilizado o Código de
+xbrli:identifier
+                               Instituições Siconfi.
+xbrli:period                   Identifica o período ao qual as regras se referem.
+xbrli:instant                  Elemento responsável por definir a data.
+xbrli:unit                     Agrega os elementos responsáveis por definir a unidade a ser utilizada.
+xbrli:measure                  Identifica a unidade de medida. Ex: Reais = iso4217:BRL.
+                               Responsável por conter os elementos que definem as entradas de registros
+gl-cor:accountingEntries
+                               detalhados. Definido na taxonomia XBRL GL.
+                               Agrega o elemento responsável por definir qual o tipo de documento (ou
+gl-cor:documentInfo
+                               instância).
+gl-cor:entriesType             Define o tipo de documento. Ex: trialbalance.
+gl-cor:entityInformation       Agrega informações sobre a entidade.
+gl-cor:reportingCalendar       Agrega informações sobre o período dos dados reportados.
+gl-bus:reportingCalendarPeriod Agrega informações sobre o período dos dados reportados.
+gl-bus:periodIdentifier        Define o mês ao qual os dados se referem. Ex.: 2017-01
+                               Descrição do mês. Usualmente, utiliza-se o primeiro dia do período. Ex.: 2017-
+gl-bus:periodDescription
+                               01-01
+gl-bus:periodStart             Define o primeiro dia do período. Ex.: 2017-01-01
+gl-bus:periodEnd               Define o último dia do período. Ex.: 2017-01-31
+gl-cor:entryHeader             Agrega os elementos que contém as definições das regras.
+                               É o elemento que representa um registro. Cada registro será representado por
+gl-cor:entryDetail
+                               um "entryDetail".
+gl-cor:lineNumberCounter       Contador de registros.
+                               Agrega os elementos que conterão informações a respeito do registro ligados
+gl-cor:account
+                               às contas contábeis e informações complementares.
+gl-cor:accountMainID           Elemento responsável por receber o código das contas contábeis.
+gl-cor:accountSub              Elemento que agrega as informações complementares.
+gl-cor:accountSubID            Responsável por receber os códigos das informações complementares.
+
+           10 Matriz de Saldos Contábeis
+gl-cor:accountSubType        Responsável por receber o tipo das informações complementares.
+gl-cor:amount                Recebe o valor do registro.
+gl-cor:debitCreditCode       Recebe o atributo débito ou crédito.
+gl-cor:xbrlInfo              Elemento que contém o elemento que define o tipo de registro.
+                             Define o tipo de registro: beginning_balance, period_change ou
+gl-cor:xbrlInclude
+                             ending_balance.
+
+
+     Para uma melhor visualização da instância da MSC (trialbalance), seguem alguns exemplos
+     da estrutura:
+
+
+
+
+                                                                          Matriz de Saldos Contábeis   11
+                                   Matriz de Saldos Contábeis
+
+
+
+
+PROCESSO DE GERAÇÃO DE RELATÓRIOS
+
+  Como dito anteriormente, o principal objetivo da MSC é representar informações
+  detalhadas extraídas diretamente da contabilidade dos entes, os quais serão capazes de
+  gerar os relatórios e demonstrativos contábeis e fiscais exigidos principalmente pela Lei
+  de Responsabilidade Fiscal. No entanto, para que isso seja possível para todos os entes,
+  em alguns casos, será necessário executar o procedimento de mapeamento de contas no
+  Siconfi. As etapas do processo completo de geração de rascunhos dos relatórios a partir
+  da MSC estão descritas a seguir.
+
+   12 Matriz de Saldos Contábeis
+1 – Carregamento do Plano de Contas da instituição:
+
+A base da MSC é o PCASP Estendido para Estados e Municípios. Sabemos que o PCASP
+é padronizado até o 5º nível (Subtítulo). O PCASP Estendido é uma sugestão de
+utilização do Item e Subitem para Estados e Municípios. Porém, isso não impede que
+essa abertura seja diferente para cada Ente, ou até que seja desmembrado além do 7º
+nível.
+
+Por outro lado, é de suma importância que as informações sejam padronizadas,
+principalmente as contas contábeis, sob pena de não ser possível a geração dos
+relatórios a partir dos mapeamentos.
+
+Assim, o ente que possuir informações que não estão de acordo com as
+disponibilizadas pela Secretaria do Tesouro Nacional, poderão utilizar a ferramenta
+“De-Para” do Siconfi, uma única vez no ano. Para que isso seja possível, deverão
+carregar no sistema o plano de contas da instituição.
+
+Após o “De-Para”, o ente poderá atualizar periodicamente as contas contábeis que
+surjam ou que sofram modificações no seu plano de contas.
+
+O layout a ser carregado deve conter duas colunas detalhando o código e a descrição,
+nessa ordem. Vale ressaltar que o sistema não leva em consideração a utilização de
+pontos, sendo utilizados apenas como formatação, e o formato do arquivo deve ser
+“.xls”.
+
+2 – Carregamento das informações complementares utilizadas pela instituição:
+
+Da mesma forma do plano de contas, o mesmo ocorre com as informações
+complementares. Os entes que possuírem detalhamentos distintos dos definidos pela
+STN, poderão utilizar a ferramenta “De-Para” do Siconfi, sendo necessário o
+carregamento das informações complementares.
+
+Após o “De-Para”, o ente poderá atualizar periodicamente as informações
+complementares que surjam ou que sofram modificações.
+
+O layout, assim como no caso do plano de contas, deve conter duas colunas, sendo que
+a primeira detalha o código e a segunda a descrição, necessariamente nessa ordem. O
+formato do arquivo também deve ser “.xls” e o ponto utilizado apenas como
+formatação.
+
+3 - Realização do “De-Para” pela instituição:
+
+Tendo feito o carregamento do plano de contas e das informações complementares da
+instituição no Siconfi, o ente está apto a utilizar a ferramenta “De-Para”. Vale ressaltar
+que, caso as informações do ente não sejam alteradas durante o período, o “De-Para”
+
+
+                                                                  Matriz de Saldos Contábeis   13
+                                 Matriz de Saldos Contábeis
+
+
+
+será feito apenas uma vez e somente para as informações que não estejam
+padronizadas.
+
+Assim, tendo feito o “De-Para”, toda MSC que for carregada após esse processo será
+automaticamente convertida utilizando o mapeamento realizado pelo próprio ente.
+Importante destacar que os valores contidos antes do mapeamento poderão ser
+checados na instância XBRL GL disponível para download na área restrita da
+instituição, por meio dos elementos “gl-cor:accountMainDescription” (no caso de
+contas contábeis) e “gl-cor:accountSubDescription” (no caso das informações
+complementares).
+
+4 - Carregamento da MSC:
+
+Esta etapa consiste no carregamento da MSC no Siconfi. A instituição deve atentar para
+o correto preenchimento dos filtros no Siconfi. A Matriz de Saldos Contábeis será
+mensal e, portanto, o filtro Mês deverá ser selecionado, indicando a qual mês as
+informações fazem referência.
+
+A instância deve ser compactada (zipada) para ser carregada no Siconfi.
+
+É nessa etapa que o sistema fará a substituição automática das contas mapeadas pela
+instituição, quando da utilização do “De-Para”.
+
+5 – Conversão da MSC:
+
+A conversão da Matriz de Saldos Contábeis nos relatórios ocorrerá automaticamente,
+quando a última MSC de um determinado período for carregada no sistema. Por
+exemplo, o Relatório Resumido de Execução Orçamentária do 1º bimestre é formado
+pelas informações dos meses de janeiro e fevereiro. Assim, quando a instituição
+carregar a última MSC referente a esse período, o Siconfi irá automaticamente
+converter as informações da matriz no relatório.
+
+Isso quer dizer que, embora a melhor prática seja o envio dos arquivos seguindo a
+lógica temporal, o sistema não impede que um ente carregue primeiro a MSC de
+fevereiro e depois a de janeiro.
+
+O relatório convertido será disponibilizado em formato de rascunho na área restrita
+do ente. Com isso, o ente poderá, caso seja necessário, alterar ou incluir informações
+no relatório.
+
+
+
+
+ 14 Matriz de Saldos Contábeis
+

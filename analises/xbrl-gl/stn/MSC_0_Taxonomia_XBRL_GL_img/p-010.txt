@@ -1,0 +1,34 @@
+<gl-cor:entryleader>
+<gl-cor:entryDecail>
+<gl-cor: LineNumberCounter contextRe:
+<gl-cor:aceount>
+<gl-cor:accountMainID contexcRe£="C1">111110100</91-cor:accountMainID>
+<gl-cor:aceountSub>
+<gl-cor:accountSubID concexcRes=
+<gl-cor:aceountSubType contexcRe:
+</gl-cor:accouncSub>
+<gl-cor:aceountSub>
+<gl-cor:accountSubID contexcRe:
+<gl-cor:aceountSubType contexcRe:
+</gl-cor:accouncSub>
+
+"CL" decimals="0" unicre:
+
+(C1º>10131</91-cor:aceouncSubID>
+(C1">PO</gl-cor:accountSubType>
+
+(C1º>1</g1-cor:aceountSubID>
+(C1">EP</gl-cor:aceountSubType>
+
+'C1º>1001</g1-cor:aceountSubID>
+"C1">FR</g1-cor:accountSubType>
+</gl-cor:accounrSub>
+</gl-cor:aceount>
+<gl-cor:amount contexcRef="C1" decimals="2" unicRef="BRL">140.00</g1-cor:amount>
+<gl-cor:debitCreditCode contexcRef="C1">D</g1-cor:debitCreditCode>
+<gl-cor:ubrlInto>
+<gl-cor:xbrlInclude contextRe:
+</gl-cor:ubrlInto>
+</gl-corsentryDecail>
+
+'C1">begimning balance</g1-cor:xbrlInclude>

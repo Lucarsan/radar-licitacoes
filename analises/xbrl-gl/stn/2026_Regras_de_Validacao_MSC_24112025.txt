@@ -1,0 +1,315 @@
+                    MINISTÉRIO DA FAZENDA
+               SECRETARIA DO TESOURO NACIONAL
+
+
+
+
+           Matriz de Saldos Contábeis
+                   Validações de consistência da MSC - 2026
+
+
+
+
+                                     2025
+O presente documento possui a finalidade de proporcionar compreensao em relaçao
+as verificaçoes de consistencia da Matriz de Saldos Contabeis – MSC a ser enviada ao
+Siconfi. Com o objetivo de garantir a consistencia dos dados enviados, alem de auxiliar
+o usuario, ao realizar uma verificaçao previa tanto em relaçao a estrutura do arquivo
+quanto em relaçao as informaçoes contidas na MSC.
+                                   Matriz de Saldos Contábeis
+
+  ALCANCE
+
+  Assim como ja acontece desde o exercício 2020, as validaçoes de estrutura e conteudo
+  serao de observancia obrigatoria para Uniao, Estados, Distrito Federal e Municípios
+  no exercício 2025.
+
+
+VALIDAÇÕES DE CONSISTÊNCIA DA MSC
+
+  As verificaçoes a serem executadas quando do carregamento da MSC no Siconfi, tanto
+  para arquivos em formato “.CSV” quanto “.XBRL”, sao divididas em verificaçoes de
+  estrutura, as quais analisam a boa formaçao do arquivo enviado, e verificaçoes de
+  conteudo, que analisam as informaçoes contidas na MSC, como por exemplo as contas
+  contabeis, informaçoes complementares (IC) e outros dados informados. As
+  verificaçoes irao impedir o carregamento de acordo com o escopo e exercício,
+  conforme detalhado na seçao “Alcance”.
+
+
+
+
+  VERIFICAÇÕES DE ESTRUTURA
+
+
+  O grupo de verificaçoes de estrutura e formado pelas seguintes validaçoes:
+
+
+  a) Código Siconfi
+
+     Esta validaçao verificara se o codigo da instituiçao Siconfi referente ao ente que
+     esta enviando a MSC e informado corretamente. Este codigo e formado pelo
+     respectivo codigo IBGE seguido da sigla “EX” (que remete ao poder executivo). A
+     codificaçao esta disposta no arquivo denominado “Codigo das Instituiçoes”,
+     disponível na area publica do Siconfi, na seçao de documentaçao da Taxonomia.
+
+
+  b) Período
+
+    Busca garantir que o período informado na Matriz e o mesmo selecionado no Siconfi
+   quando do carregamento do arquivo. No arquivo em formato “.CSV”, o período a que se
+    refere a MSC devera ser informado no formato ano-mes (aaaamm). Ja no arquivo em
+   formato “.XBRL”, a informaçao do período, localizada dentro do contexto, no elemento
+    xbrli:period, na tag xbrli:instant, devera seguir o formato ano-mes-dia (aaaa-mm-dd),
+                 onde deve constar o ultimo dia do mes de referencia da MSC.
+
+
+
+
+    2 Matriz de Saldos Contábeis
+c) Quantidade de colunas
+
+   No arquivo em formato .CSV, devera ser informada a quantidade de colunas
+   prevista no leiaute da MSC para cada exercício, ainda que nao sejam utilizadas pelo
+   ente. Para a MSC enviada no formato “.XBRL”, essa verificaçao sera feita analisando
+   a quantidade maxima de IC que podem estar associadas as contas contabeis para
+   cada exercício.
+
+
+d) Linha guia (cabeçalho)
+
+   Logo apos a primeira linha da MSC que contem o codigo da instituiçao Siconfi e o
+   período de referencia, para os arquivos .CSV, e apresentada uma linha-guia das
+   informaçoes a serem geradas. Esta linha deve apresentar as seguintes informaçoes nas
+   colunas: conta; combinaçao dos pares de informaçoes complementares, contendo os
+   codigos e o tipo das informaçoes, denominadas no leiaute como ICx e TIPOx; valor; tipo
+   de valor; natureza do valor.
+
+   Exemplo do cabeçalho para o exercício de 2026, onde deverao ser informadas sete
+   combinaçoes de informaçoes complementares:
+
+
+
+
+   Para o exercício de 2026, deverao ser informadas seis combinaçoes de
+   informaçoes complementares:
+
+   Vale ressaltar que esta validaçao se aplica somente ao arquivo em formato .CSV.
+
+
+e) Separação por ponto e vírgula
+
+   Nos arquivos em formato “.CSV”, os campos devem ser separados pelo delimitador
+   ponto e vírgula ";".
+
+
+f) Regras de boa formação do arquivo “.XBRL”(XML)
+
+   Deverao ser respeitadas as regras de boa formaçao do arquivo “.XML”, como por
+   exemplo: apresentar a declaraçao XML, elemento raiz, tags corretamente fechadas,
+   elementos corretamente aninhados e atributos entre aspas.
+
+
+
+
+                                                               Matriz de Saldos Contábeis   3
+                                       Matriz de Saldos Contábeis
+
+      g) Valor
+
+         No campo “Valor” devera ser reportado apenas numeros, sem separadores de
+         milhares e outros caracteres especiais. Devera ser utilizado, como separador de
+         decimais, o ponto “.”.
+
+
+
+      h) Tipo de Valor
+
+            O     campo        “Tipo_valor” podera        possuir      somente       os
+                   seguintes    valores: beginning_balance,       period_change       e
+      ending_balance.     A     informaçao beginning_balance representa o saldo inicial;
+period_change representa a movimentaçao dentro do período; ending_balance representa o
+                                                                            saldo final.
+
+
+      i) Natureza do Valor
+
+         O campo “Natureza_valor” devera possuir apenas os seguintes valores: “D” ou “C”.
+         A informaçao “D” representa debito e “C” representa credito.
+
+      j) Informações complementares
+
+         As informaçoes complementares deverao ser enviadas em pares de “IC” (codigo da
+         informaçao complementar) e “Tipo” (tipo de informaçao complementar). Isso
+         quer dizer que para cada codigo de “IC” devera existir uma descriçao do “Tipo”
+         correspondente e vice-versa. A relaçao dos codigos e os tipos das informaçoes
+         estao contidos no leiaute da MSC para cada exercício.
+
+
+
+      VERIFICAÇÕES DE CONTEÚDO
+
+
+      O grupo de verificaçoes de conteudo e formado pelas seguintes validaçoes:
+
+
+      a) Contas contábeis
+
+         As contas contabeis que tiverem saldo deverao ser reportadas na MSC. Para isso,
+         as contas contabeis contidas na MSC devem estar no padrao definido no leiaute da
+         MSC para cada exercício, cuja base e o PCASP Estendido. Vale ressaltar que serao
+         utilizadas as contas de ultimo nível de detalhamento do PCASP Estendido, de
+         acordo com o disposto no leiaute da MSC.
+
+
+
+
+        4 Matriz de Saldos Contábeis
+b) Informações complementares
+
+   As informaçoes complementares deverao ser reportadas de acordo com o padrao
+   definido no leiaute da MSC para cada exercício. Essa verificaçao e feita tanto para
+   a “IC” quanto para o “Tipo”. Vale ressaltar que esta validaçao verifica se a
+   informaçao complementar esta no padrao definido, e nao a obrigatoriedade de
+   envio na MSC.
+
+
+c) Relação Contas Contábeis-Informações complementares
+
+   As informaçoes complementares deverao estar associadas as contas contabeis
+   corretas conforme o leiaute da MSC para cada exercício. O leiaute traz as relaçoes
+   possíveis entre as contas contabeis e as informaçoes complementares. Assim, esta
+   validaçao verifica se determinada conta contabil esta associada corretamente a
+   uma informaçao complementar. Abaixo, segue um exemplo:
+
+
+
+
+   No exemplo acima, as contas contabeis “1.1.1.1.1.01.00” e “1.1.1.1.1.02.00” podem
+   estar associadas as informaçoes complementares “PO”, “FP”, “FR” e “CO”. Assim,
+   essas contas nao podem se associar, por exemplo, a informaçao complementar
+   “NR” ou “ND”.
+
+   Importante destacar, portanto, que essa validaçao nao ira obrigar o envio de todas
+   as informaçoes complementares associadas as contas contabeis, definidas de
+   acordo com o leiaute da MSC.
+
+
+d) Registros de PO (Poder ou Órgão)
+
+   Para garantir que todos os registros sejam atribuídos a um orgao ou poder, todos
+   os registros deverao possuir a informaçao complementar PO associada as contas
+   contabeis.
+
+
+e) Verificação de Saldos – Débitos iguais aos Créditos
+
+   Com base nas definiçoes contidas no Manual de Contabilidade Aplicada ao Setor
+   Publico, essa verificaçao busca garantir que o registro contabil seja feito pelo
+   metodo das partidas dobradas, debitando e creditando contas de mesma natureza
+   de informaçao.
+
+                                                               Matriz de Saldos Contábeis   5
+                                   Matriz de Saldos Contábeis
+
+
+     Assim, o total dos debitos deve ser igual ao total dos creditos para as contas de
+     mesma natureza de informaçao: patrimonial - classes 1, 2, 3 e 4; orçamentaria -
+     classes 5 e 6; e de controle - classes 7 e 8.
+
+     Importante ressaltar que essa verificaçao será observada como obrigatória a
+     partir no ano de 2025 para todos os entes da Federaçao.
+
+
+  f) Verificação de Saldos – Consistência dos saldos
+
+     Tambem sera verificada a consistencia dos saldos de cada conjunto de conta
+     contabil/informaçao complementar, ou seja, se o saldo final corresponde ao saldo
+     inicial mais ou menos as movimentaçoes para cada um desses conjuntos. Essa
+     verificaçao podera ser visualizada por meio de um balancete disponibilizado em
+     arquivo “.XLS”.
+
+     Importante ressaltar que essa verificaçao será observada como obrigatória a
+     partir do ano de 2025 para os entes da Federaçao e impedira o carregamento da
+     MSC.
+
+  g) Verificação de valores
+
+     A MSC deve ser preenchida com valores e estes nao poderao ser negativos.
+
+     Importante ressaltar que essa verificaçao sera observada como obrigatoria a partir
+     do ano de 2025 para todos os entes da Federaçao e impedira o carregamento da
+     MSC.
+
+  h) MSC com valores
+
+     A MSC deve possuir valores. Nao e permitido o carregamento de uma MSC que
+     contem apenas o cabeçalho.
+
+     Importante ressaltar que essa verificaçao sera observada como obrigatoria a partir
+     do ano de 2025 para todos os entes da Federaçao e impedira o carregamento da
+     MSC.
+
+
+A MSC NO RANKING DA QUALIDADE DA INFORMAÇÃO NO SICONFI
+
+     O Tesouro Nacional divulga anualmente um estudo que analisa a consistencia dos
+     dados inseridos no Siconfi pelos entes da Federaçao. O Ranking da Qualidade da
+     Informaçao      no     Siconfi      pode     ser      acessado     no     link:
+     https://rankingmunicipios.tesouro.gov.br/
+
+
+    6 Matriz de Saldos Contábeis
+   A partir de 2021, no Ranking que analisou os dados de 2020, a MSC passou a
+   compor o rol de informaçoes analisadas.
+
+   A metodologia do Ranking pode ser acessada no link:
+   https://rankingmunicipios.tesouro.gov.br/metodologia
+
+   Resumidamente, as verificaçoes da MSC no Ranking sao tres grandes grupos:
+
+a) Envio dos dados
+
+   E avaliado se o ente enviou todas as matrizes do exercício analisado, inclusive a
+   matriz de encerramento.
+
+b) Estrutura das matrizes
+
+   E avaliado se as matrizes enviadas pelos entes possuem os dados que se espera:
+
+      •   MSCs com valores negativos: nao devem ser inseridos valores negativos na
+          MSC. Nos casos de inversao de saldos da conta, deve ser invertida a
+          natureza contabil do saldo;
+      •   MSCs com movimentaçoes inconsistentes: avaliaçao por conta contabil se
+          o saldo final informado corresponde a soma do saldo inicial mais a
+          movimentaçao do período;
+      •   MSCs com codigo PO incorreto: avalia se, por exemplo, um município
+          enviou algum PO da esfera estadual;
+      •   MSCs com todos os codigos PO que deveriam existir: avalia se a MSC possui
+          o detalhamento de PO que deveria possuir;
+      •   MSCs com diferenças entre saldos: avalia se o saldo final de cada uma das
+          contas contabeis de um mes e igual ao saldo inicial do mes subsequente;
+      •   MSCs com contas de ativo com natureza incorretamente invertida: avalia se
+          as contas contabeis do ativo foram informadas com a natureza contabil
+          invertida em comparaçao ao PCASP estendido;
+      •   MSCs com dados do executivo repetidos entre meses;
+      •   MSCs com dados do legislativo repetidos entre meses.
+
+
+c) Cruzamento de valores das MSCs com outras declarações inseridas no Siconfi
+
+
+   E efetuado o cruzamento de valores entre:
+       • MSC de dezembro e o RREO do 6º bimestre;
+       • MSC de encerramento e a DCA do exercício.
+
+                                                             Matriz de Saldos Contábeis   7
+                               Matriz de Saldos Contábeis
+
+ Por enquanto, sao analisados dados de arrecadaçao e despesas orçamentarias. No
+ entanto, serao acrescentadas novas verificaçoes para os proximos exercícios.
+
+
+
+
+8 Matriz de Saldos Contábeis
+

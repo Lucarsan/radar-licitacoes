@@ -1,0 +1,36 @@
+<gl-cor:accountingEntries>
+<gl-cor:documentInto>
+<gl-corzentriesType contexcRe:
+</gl-cor:documentInio>
+<gl-cor:entryleader>
+<gl-cor:entryDecail>
+<gl-cor:ubrlInto>
+<gl-cor: summaryReportingElement contexcRef="C1">giconfâ-gor:P1.1.1.1.1.00.00</g1-cor: sumaryReporcingElement>
+<gl-srcd:detailedContentFilter contexcRe£="C1">g]-çor:account [gl-cor:accountMainID[starts-with(.,'11111")]]
+and gl-cor:xbrlInfo [gl-cor:xbrlInclude="ending balance']</g1-srcd:detailedContentFilter>
+<gl-arcd: ummaryPrecisionDecimals>
+<gl-srcd: summaryDecimals contexcre:
+</gl-arcd: summaryPrecisionDecimals>
+<gl-srcd: summaryConcexe>
+<gl-srcd: summaryEncicy/>
+<gl-srcd: summaryPeriod>
+<gl-arcd: summaryInstant contexcRe:
+</gl-srcd: summaryPeriod>
+</gl-srcd: summaryConcexe>
+<gl-srcd: summaryOnic>
+<gl-srcd: summaryllumerator contexcRef="C1">1804217:BRL</g1-srcd: surmaryltumerator>
+</gl-srcd: summaryUnic>
+<gl-srcd: summaryReportingTaxonomyIDRe£ concexcRef="C1">DCA</g1-srcd: surmaryReportingTaxonomyIDRes>
+</gl-cor:ubrlInto>
+«</gl-corzentryDetail>
+
+C1">master filec/gl-cor:entriesType>
+
+'C1" decimals="0" unicre:
+
+'BRL">2</gl-srcd:
+
+ummaryDecimals>
+
+"C1">2015-12-31</g1-srcd: summaryTnstant>
+

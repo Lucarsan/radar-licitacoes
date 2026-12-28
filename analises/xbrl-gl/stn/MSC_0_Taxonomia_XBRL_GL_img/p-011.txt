@@ -1,0 +1,17 @@
+<gl-cor:accountingêntries>
+<gl-cor:documentInto>
+<gl-corzentriesType contexcRe:
+</gl-cor:documentInio>
+<gl-cor:entityInformacion>
+<gl-bus:reporcingCalendar>
+<gl-bus:reportingCalendarPeriod>
+<gl-bus:periodidentifier contexcRef="C1">2015-01</91-bus:periodidencizier>
+<gl-bus:periodDescriprion contexcRef="C1">2015-01-01</91-bus:periodDescriprion>
+<gl-bus:periodStart contexcRe£="C1">2015-01-01</91-bus:periodstare>
+<gl-bus:periodEnd contexcRef="C1">2015-12-31</91-bus:periodend>
+</gl-bus:reportingCalendarPeriod>
+</gl-bus:reportingCalendar>
+</gl-cor:entityInformation>
+
+'C1">trialbalançe</g1-cor:entriesType>
+

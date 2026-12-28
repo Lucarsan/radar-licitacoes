@@ -1,0 +1,37 @@
+<gl-corientryDetail>
+<g1-cor:xbrlInto>
+<gl-cor: sumaryReportingElement contextRef="C1">gigonfi-Gor:DO4.5.90.92.00.00</91-cor: surmaryReportingelement>
+<g1-arcd:detailedContentFilter contextRef="C1">g]-cor:accomt [gl-cor:accountMainTD [starts-with(. , '6221307')1
+amd ((gl-gor:accountSubf (g]-cor:accountSubType = "WD" and gl-cor:accoumtSubID [starts-mith(., '455082")1)1))]
+aná gl-cor:xbriTnfo[gl-cor:xbrlInclude="beginning balance']</g1-srcd:deteiledContentFilter>
+<g1-srcd: summaryPrecisionDecimals>
+<g1-srcd: summaryDecimels contextRef="C1" decimals="0" unitRe
+</g1-srcd: summaryPrecisionDecimala>
+<g1-srcd: summaryContext>
+<gl-srcd: sumaryEncicy>
+<g1-srcd: summarySegment>
+<g1-srcd: summarySegnentExplicitDimension>
+<g1-srcd: summarySegrentExplicitDimensionElement contextRef="C1">gjconfi-dim:ExecucaoDaDespesanxis
+</g1-srcd: summarySegrentExplicitDimensionElement>
+<g1-srcd: summarySegrentExplicitDimensionValue contextRe:
+</g1-srcd: surmarySegmentExplicitDimensionValue>
+</gl-srcd: sumarySegnentExplicitDimension>
+</g1-srcd: summarySegnent>
+</gl-srcd: sumaryEntity>
+<gl-srcd: sumaryPeriod>
+<g1-srcd: summaryStartDate contextRef="C1"2015-01-01</g1-srcd: summaryStartDate>
+<g1-srcd: summaryEndDate contextRet="C1">2015-12-31</g1-srcd: summaryEndDate>
+</gl-srcd: sumaryPeriod>
+</gl-srcd: summaryContext>
+<g1-srcd: summaryOnit>
+<g1-srcd: summarylumerator contextRef="C1">1s04217:BRL</91-srcd: summaryitumerator>
+</g1-srcd: summaryOnit>
+<gl-srcd: sumaryReportingTaxonoryIDRet contexcRe:
+</al-cor:xbriTnto»
+</gl-corsentryDecail>
+
+'BRL">9</g1-arcd: summaryDecimals>
+
+C1">siconfi-dim:RestosAPagarProcessadosMenher
+
+"CI">DEAC/g1-srcd: sunmaryReportingTaxonomyTDRe£>
