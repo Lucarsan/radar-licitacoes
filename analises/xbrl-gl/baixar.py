@@ -19,12 +19,10 @@ def baixar(url, destino):
     open(destino, "wb").write(r.content)
     return r.content
 
-RAIZ = "http://www.xbrl.org/int/gl/"
-fila = ["http://www.xbrl.org/int/gl/plt/case-c-b-m-u-t-s/gl-plt-all-2015-03-25.xsd",
-        "http://www.xbrl.org/int/gl/plt/case-c-b-m-u-t-s-r/gl-plt-all-2015-03-25.xsd",
-        "http://www.xbrl.org/int/gl/cor/gl-cor-2015-03-25.xsd",
-        "http://www.xbrl.org/int/gl/bus/gl-bus-2015-03-25.xsd",
-        "http://www.xbrl.org/int/gl/srcd/gl-srcd-2015-03-25.xsd"]
+RAIZ = "http://www.xbrl.org/taxonomy/int/gl/2015-03-25/"
+baixar("http://www.xbrl.org/int/gl/2015-03-25/XBRL-GL-REC-2015-03-25.zip", os.path.join(OUT, "XBRL-GL-REC-2015-03-25.zip"))
+fila = [RAIZ + "plt/case-c-b-m-u-t-s/gl-plt-all-2015-03-25.xsd", RAIZ + "srcd/gl-srcd-2015-03-25.xsd",
+        RAIZ + "ids/BP_TrialBalance.xml"]
 visto = set()
 while fila:
     u = fila.pop()
