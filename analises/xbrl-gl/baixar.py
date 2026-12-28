@@ -20,8 +20,11 @@ def baixar(url, destino):
     return r.content
 
 RAIZ = "http://www.xbrl.org/int/gl/"
-fila = ["http://www.xbrl.org/int/gl/plt/2016-12-01/gl-plt-all-2016-12-01.xsd",
-        "http://www.xbrl.org/int/gl/plt/2015-03-25/gl-plt-all-2015-03-25.xsd"]
+fila = ["http://www.xbrl.org/int/gl/plt/case-c-b-m-u-t-s/gl-plt-all-2015-03-25.xsd",
+        "http://www.xbrl.org/int/gl/plt/case-c-b-m-u-t-s-r/gl-plt-all-2015-03-25.xsd",
+        "http://www.xbrl.org/int/gl/cor/gl-cor-2015-03-25.xsd",
+        "http://www.xbrl.org/int/gl/bus/gl-bus-2015-03-25.xsd",
+        "http://www.xbrl.org/int/gl/srcd/gl-srcd-2015-03-25.xsd"]
 visto = set()
 while fila:
     u = fila.pop()
@@ -33,7 +36,7 @@ while fila:
         for ref in re.findall(rb'(?:schemaLocation|xlink:href)="([^"#]+)', c):
             fila.append(urllib.parse.urljoin(u, ref.decode()))
 
-for u in sys.argv[1:]:
+for u in sys.argv[1:] if os.environ.get("PDFS") else []:
     nome = u.rsplit("/", 1)[-1]
     d = os.path.join(OUT, "stn", nome)
     if baixar(u, d) and nome.lower().endswith(".pdf"):
@@ -45,7 +48,7 @@ for u in sys.argv[1:]:
             if f.endswith(".png"):
                 subprocess.run(["tesseract", os.path.join(img, f), os.path.join(img, f[:-4]), "-l", "por"], capture_output=True)
 
-for nome, u in [("brasilapi", "https://brasilapi.com.br/api/cnpj/v1/00000000000191"),
+for nome, u in [] if not os.environ.get("CNPJ") else [("brasilapi", "https://brasilapi.com.br/api/cnpj/v1/00000000000191"),
                 ("receitaws", "https://receitaws.com.br/v1/cnpj/00000000000191"),
                 ("cnpjws", "https://publica.cnpj.ws/cnpj/00000000000191"),
                 ("minhareceita", "https://minhareceita.org/00000000000191")]:
