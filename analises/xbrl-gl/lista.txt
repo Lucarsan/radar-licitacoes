@@ -1,0 +1,4 @@
+https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/MSC_0_Taxonomia_XBRL_GL.pdf
+https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/2026_Anexo_I_Portaria_STN_642_Regras_Gerais_MSC.pdf
+https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/2026_Regras_de_Validacao_MSC_24112025.pdf
+https://siconfi.tesouro.gov.br/siconfi/pages/public/arquivo/conteudo/Manual_de_Procedimentos_Declaracoes_e_MSC_20_12_2024.pdf
