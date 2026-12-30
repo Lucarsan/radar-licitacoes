@@ -69,7 +69,8 @@ def ler(t):
             continue
         # só o que vem logo depois de "acompanhado de"; "que comprove..." já fala de outra coisa
         seg = re.split(r"\bDEVENDO\b|\bO ATESTADO DEVERA\b|\bREFERENTE A PRESENTE\b", t[m.end():fim])[0][:170]
-        nivel = "opcional" if _PODE.search(antes[-70:]) else "duvida" if _CLAREZA.search(antes) else \
+        # "atestado OU, alternativamente, nota fiscal acompanhada de contrato": troca o atestado, não vai com ele
+        nivel = "opcional" if _PODE.search(antes[-70:]) or "ALTERNATIVAMENTE" in antes else "duvida" if _CLAREZA.search(antes) else \
                 "pedido" if _PEDIDO.search(t[ini:fim]) else "junto"
         for doc, regra in (("contrato", _CONTRATO), ("nota", _NOTA)):
             if regra.search(seg):

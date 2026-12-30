@@ -113,13 +113,15 @@ TAMBORIL = """Poderá, facultativamente, vir acompanhado junto ao atestado de ca
 fiscal/contrato de prestação de serviço respectivos ao qual o atestado faz vinculação."""
 AQUIRAZ = """O licitante disponibilizará todas as informações necessárias à comprovação da legitimidade dos atestados,
 apresentando, quando solicitado pela Administração, cópia do contrato que deu suporte à contratação, endereço atual."""
+ARACAJU = """atestado de capacidade técnica fornecido por pessoa jurídica de direito público ou privado ou, alternativamente,
+nota fiscal acompanhada de contrato/ordem de serviço que comprove a execução anterior de objeto compatível."""
 JOAO_PESSOA = """A licitante deverá disponibilizar as informações necessárias à comprovação da legitimidade dos atestados, e a
 Administração poderá realizar diligências, exigindo cópia do contrato, notas fiscais, relatórios descaracterizados e o contato."""
 
 
 @pytest.mark.parametrize("texto, contrato, nota", [
     (ITAITINGA, "junto", "junto"), (ITAREMA, None, "junto"), (CEDRO, "junto", None), (SOBRAL, "duvida", None),
-    (TAMBORIL, "opcional", "opcional"), (AQUIRAZ, "pedido", None), (JOAO_PESSOA, "pedido", "pedido"), (AQUIRAZ + " " + CEDRO, "junto", None)])
+    (TAMBORIL, "opcional", "opcional"), (AQUIRAZ, "pedido", None), (JOAO_PESSOA, "pedido", "pedido"), (ARACAJU, "opcional", None), (AQUIRAZ + " " + CEDRO, "junto", None)])
 def test_contrato_e_nota_junto_do_atestado(texto, contrato, nota):
     p = H.analisar(texto)[1]["provas"]
     assert (p.get("contrato", [None])[0], p.get("nota", [None])[0]) == (contrato, nota)
