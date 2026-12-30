@@ -288,9 +288,10 @@ def pendentes(conn, todas=False):
 
 
 def gravar(conn, cid, lida, exige, fonte):
+    # alguns PDFs trazem o caractere nulo no texto, e o Postgres não aceita
     conn.execute("""INSERT INTO habilitacao_lida (compra_id, lida, exige, fonte, versao, lido_em) VALUES (%s,%s,%s,%s,%s,now())
                     ON CONFLICT (compra_id) DO UPDATE SET lida=EXCLUDED.lida, exige=EXCLUDED.exige, fonte=EXCLUDED.fonte,
-                      versao=EXCLUDED.versao, lido_em=now()""", (cid, lida, json.dumps(exige, ensure_ascii=False), fonte, VERSAO))
+                      versao=EXCLUDED.versao, lido_em=now()""", (cid, lida, json.dumps(exige, ensure_ascii=False).replace("\\u0000", " "), fonte.replace("\0", " "), VERSAO))
     conn.commit()
 
 
