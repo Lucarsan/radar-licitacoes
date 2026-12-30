@@ -4,6 +4,7 @@ import urllib.error
 import pytest
 
 from radar import habilitacao as H
+from radar import provas_atestado as P
 
 NADA = dict(atestado=False, atestado_publico=False, balanco=False, conselho=False, crc_ce=False)
 
@@ -96,3 +97,52 @@ def test_conselho_de_texto_padrao_nao_conta():
               "entidade profissional competente no Brasil.")
     assert "conselho" not in H.analisar(padrao)[1]
     assert "conselho" in H.analisar(padrao + " " + "x " * 150 + "Prova de registro da licitante no CRA.")[1]
+
+
+# ---- contrato e nota fiscal junto do atestado (trechos reais)
+ITAITINGA = """QUALIFICAÇÃO TÉCNICA: atestado de capacidade técnica emitido por pessoa jurídica de direito público ou privado, que
+comprove que a licitante esteja exercendo ou tenha exercido serviços condizentes com o objeto desta licitação, acompanhado da
+via do contrato de prestação de serviços e das notas fiscais referente ao período da capacidade técnica. 8.2. Conforme a Lei"""
+ITAREMA = """comprovado através de atestado fornecido por pessoas jurídicas de direito público acompanhado de: a) Nota fiscal
+compatível com o serviço prestado declarado no atestado. 8.32. Registro"""
+CEDRO = """atestado fornecido por pessoa jurídica de direito público ou privado, comprovando que a licitante prestou serviços
+compatíveis com o objeto da licitação, acompanhado de cópia de contrato que gerou tal atesto, com a firma reconhecida."""
+SOBRAL = """Caso o(s) atestado(s) não explicite(m) com clareza os serviços prestados, este(s) deverá(ão) ser acompanhado do
+respectivo contrato ou instrumento congênere que comprove o objeto da contratação."""
+TAMBORIL = """Poderá, facultativamente, vir acompanhado junto ao atestado de capacidade técnica instrumento de nota
+fiscal/contrato de prestação de serviço respectivos ao qual o atestado faz vinculação."""
+AQUIRAZ = """O licitante disponibilizará todas as informações necessárias à comprovação da legitimidade dos atestados,
+apresentando, quando solicitado pela Administração, cópia do contrato que deu suporte à contratação, endereço atual."""
+
+
+@pytest.mark.parametrize("texto, contrato, nota", [
+    (ITAITINGA, "junto", "junto"), (ITAREMA, None, "junto"), (CEDRO, "junto", None), (SOBRAL, "duvida", None),
+    (TAMBORIL, "opcional", "opcional"), (AQUIRAZ, "pedido", None), (AQUIRAZ + " " + CEDRO, "junto", None)])
+def test_contrato_e_nota_junto_do_atestado(texto, contrato, nota):
+    p = H.analisar(texto)[1]["provas"]
+    assert (p.get("contrato", [None])[0], p.get("nota", [None])[0]) == (contrato, nota)
+
+
+@pytest.mark.parametrize("texto", [
+    "O recebimento provisório ocorrerá mediante apresentação da nota fiscal ou documento de cobrança equivalente "
+    "acompanhada do relatório técnico da contratada.",
+    "A avaliação da execução do objeto através de relatório de execução acompanhado da nota fiscal, devidamente atestada.",
+    "Atestado de capacidade técnica compatível com o objeto. Contrato social em vigor, acompanhado das alterações.",
+    "cópia da carteira de trabalho CTPS, acompanhada da cópia do livro de registro ou contrato de prestação de serviços."])
+def test_contrato_e_nota_que_nao_sao_do_atestado(texto):
+    assert H.analisar(texto)[1]["provas"] == {}
+
+
+def test_frases_do_atestado_nas_telas():
+    tela = lambda t: H.situacao(*H.analisar(PADRAO + " " + t), 1000, NADA)   # noqa: E731
+    assert tela(ITAITINGA)["act"]["texto"] == "Pede atestado. Contrato e nota fiscal: obrigatório junto"
+    assert tela(TAMBORIL)["act"]["texto"] == "Pede atestado. Contrato ou nota fiscal: opcional"
+    assert H.texto_juntar(tela(CEDRO)).endswith("O atestado vai com contrato")
+    assert "Não achei" in tela("")["act"]["texto"]
+    antiga = H.situacao(True, {"atestado": "x"}, 1000, NADA)   # lida antes desta regra
+    assert antiga["act"]["texto"].endswith("ainda lendo")
+
+
+def test_dois_arquivos_vale_o_mais_forte():
+    a, b = H.analisar(AQUIRAZ)[1]["provas"], H.analisar(ITAITINGA)[1]["provas"]
+    assert P.obrigatorios(P.juntar(a, b)) == P.obrigatorios(P.juntar(b, a)) == "contrato e nota fiscal"

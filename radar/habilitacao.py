@@ -17,7 +17,7 @@ import re
 import time
 import urllib.error
 
-from . import db, encerradas, valor_edital
+from . import db, encerradas, provas_atestado, valor_edital
 from . import julgamento as J
 from .normaliza import norm
 
@@ -32,7 +32,7 @@ MIGRACOES = [
     # registro em conselho tirado de texto padrão (empresa estrangeira, "quando for o caso"): o robô lê de novo
     "DELETE FROM habilitacao_lida WHERE exige->>'conselho' ~ 'ESTRANGEIR|(QUANDO|SE) FOR O CASO|CONFORME O CASO|QUANDO APLICAVEL'",
 ]
-VERSAO = 2   # suba quando a regra mudar: o robô relê as antigas
+VERSAO = 3   # suba quando a regra mudar: o robô relê as antigas
 
 # "exceto para atestados de capacidade técnica" (matriz/filial), o ateste da nota fiscal e o atestado de vistoria
 # não são exigência de atestado
@@ -98,6 +98,7 @@ def analisar(texto):
             exige[chave] = _trecho(t, m)
     if "patrimonio" in exige:
         exige["patrimonio_pct"] = _PATRIMONIO.search(t).group(2)
+    exige["provas"] = provas_atestado.ler(t)   # contrato e nota fiscal junto do atestado; {} = não cita
     lida = bool((_HABILITACAO.search(t) and _CERTIDOES.search(t)) or "atestado" in exige or "crc_ce" in exige)
     return lida, exige
 
@@ -135,8 +136,28 @@ def empresa(conn, hoje=None):
                 conselho=tem(r"CONSELHO|\bCRA\b|\bCREA\b"), crc_ce=bool(crc), falencia=tem(r"FALENCIA"))
 
 
+def _act(lida, exige):
+    """O que o edital pede de atestado (ACT) e o que tem de ir junto dele, já com a frase das telas.
+
+    provas = [(documento, nível, frase)]. relendo = a leitura é de antes desta regra: o robô vai ler de novo."""
+    pede, relendo = "atestado" in exige, "provas" not in exige
+    provas = provas_atestado.resumo(exige.get("provas")) if pede else []
+    if not lida:
+        texto = "Ainda lendo o edital" if lida is None else "Abrir o edital e conferir"
+    elif not pede:
+        texto = "Não achei pedido de atestado"
+    elif relendo:
+        texto = "Pede atestado. Contrato e nota fiscal: ainda lendo"
+    elif not provas:
+        texto = "Pede atestado. Não achei pedido de contrato nem de nota fiscal junto"
+    else:
+        texto = "Pede atestado. " + ". ".join(f"{doc.capitalize()}: {frase}" for doc, _, frase in provas)
+    return dict(pede=pede, provas=provas, relendo=pede and relendo, texto=texto,
+                junto=provas_atestado.obrigatorios(exige.get("provas")) if pede else "")
+
+
 def situacao(lida, exige, valor, tem):
-    """dict(grupo, nome, faltam=[rótulos], avisos=[...], juntar) de uma licitação para a empresa de hoje.
+    """dict(grupo, nome, faltam=[rótulos], avisos=[...], juntar, act) de uma licitação para a empresa de hoje.
 
     juntar = documentos que ainda falta providenciar para uma licitação aberta (None = edital sem leitura)."""
     exige = exige or {}
@@ -145,9 +166,10 @@ def situacao(lida, exige, valor, tem):
         avisos.append("prova de conceito")
     if "falencia" in exige:
         avisos.append("certidão de falência")
+    act = _act(lida, exige)
     if not lida:   # None = ainda não foi lida; False = leu os arquivos e não achou a lista de documentos
         g = "lendo" if lida is None else "sem_leitura"
-        return dict(grupo=g, nome=GRUPO_NOME[g], faltam=[], avisos=avisos, juntar=None)
+        return dict(grupo=g, nome=GRUPO_NOME[g], faltam=[], avisos=avisos, juntar=None, act=act)
     faltam = [k for k in ("atestado", "balanco", "conselho", "crc_ce") if k in exige and not tem.get(k)]
     if "atestado_publico" in exige and not tem.get("atestado_publico"):
         faltam = ["atestado_publico"] + [k for k in faltam if k != "atestado"]
@@ -157,7 +179,7 @@ def situacao(lida, exige, valor, tem):
              ("atestado", "balanco"): "atestado_balanco"}.get(tuple(faltam), "outros")
     rotulos = [EXIGENCIAS[k][0] for k in faltam]
     juntar = rotulos + (["certidão de falência"] if "falencia" in exige and not tem.get("falencia") else [])
-    return dict(grupo=grupo, faltam=rotulos, avisos=avisos, juntar=juntar,
+    return dict(grupo=grupo, faltam=rotulos, avisos=avisos, juntar=juntar, act=act,
                 nome="LCC entrava" if grupo == "entrava" else "Faltou " + " + ".join(rotulos))
 
 
@@ -165,7 +187,8 @@ def texto_juntar(lcc):
     """Frase curta para licitação aberta. Documento que falta é aviso: não tira a licitação da lista."""
     if lcc["juntar"] is None:
         return "Documentos: ainda lendo o edital" if lcc["grupo"] == "lendo" else "Documentos: abrir o edital e conferir"
-    return "Falta juntar: " + ", ".join(lcc["juntar"]) if lcc["juntar"] else "Documentos: a LCC já tem os principais"
+    texto = "Falta juntar: " + ", ".join(lcc["juntar"]) if lcc["juntar"] else "Documentos: a LCC já tem os principais"
+    return texto + (f". O atestado vai com {lcc['act']['junto']}" if lcc["act"]["junto"] else "")
 
 
 def lidas(conn, ids):
@@ -235,17 +258,17 @@ def examinar(arqs, prazo_s=240):
             continue
         for nome, pdf in J._pdfs(dados, titulo or tipo or "arquivo"):
             texto = valor_edital._texto(pdf)
-            if J._escaneado(texto) and J.ocr_disponivel():
+            # já achou o que mais barra: o resto só interessa pelo contrato e a nota do atestado, sem gastar com OCR
+            if J._escaneado(texto) and J.ocr_disponivel() and not ("atestado" in exige and "balanco" in exige):
                 texto = J._ocr(pdf, 45)
             if J._escaneado(texto):
                 continue
             ok, ex = analisar(texto)
             lida = lida or ok
             fontes.append(nome)
+            exige["provas"] = provas_atestado.juntar(exige.get("provas"), ex.pop("provas"))
             for k, v in ex.items():
                 exige.setdefault(k, v)
-        if "atestado" in exige and "balanco" in exige:   # já achou o que mais barra; o resto não muda o resultado
-            break
     return lida, exige, " | ".join(fontes)[:300] or "sem arquivo legível"
 
 

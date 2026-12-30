@@ -31,6 +31,7 @@
 <span class="badge {{ 'b-ok' if l.grupo == 'entrava' else ('' if l.grupo in ('sem_leitura', 'lendo') else ('b-info' if l.grupo in ('so_balanco', 'so_crc') else 'b-warn')) }}" style="white-space:normal">{{ l.nome }}</span>
 <div class="tiny muted">{% if l.sistema == 'pode' %}Sistema pronto{% elif l.modulos_faltam %}Sistema: falta {{ l.modulos_faltam[0] }}{% if l.modulos_faltam|length > 1 %} e mais {{ l.modulos_faltam|length - 1 }}{% endif %}{% else %}Módulo não reconhecido{% endif %}</div>
 {% if l.avisos %}<div class="tiny muted">Pede {{ l.avisos|join(' e ') }}</div>{% endif %}
+{% if l.juntar is not none %}<div class="tiny muted">{{ l.act.texto }}</div>{% endif %}
 {% endmacro %}
 
 {# Quantas a LCC pegava, por motivo. Clicar filtra a lista. `base` = endereço da página com os outros filtros. #}

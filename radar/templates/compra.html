@@ -108,6 +108,18 @@
   {% endfor %}
 </section>
 
+<section class="panel" id="atestado">
+  <h2>Atestado, contrato e nota fiscal</h2>
+  {% if hab.act.provas and hab.juntar is not none %}
+  <ul class="check">
+    <li><span style="flex:1">Atestado de capacidade técnica (ACT)</span><span class="badge b-warn">Pede</span></li>
+    {% for doc, nivel, frase in hab.act.provas %}<li><span style="flex:1">{{ doc|capitalize }}</span><span class="badge {{ 'b-warn' if nivel in ('junto', 'duvida') }}">{{ frase|capitalize }}</span></li>{% endfor %}
+  </ul>
+  {% for trecho in hab_exige.provas.values()|map(attribute=1)|unique %}<div class="tiny muted" style="margin-top:6px">Trecho: “…{{ trecho[-420:] }}…”</div>{% endfor %}
+  {% else %}<div class="small">{{ hab.act.texto }}.</div>{% endif %}
+  <div class="tiny muted" style="margin-top:6px">Leitura automática. Parte dos editais é escaneada: antes de enviar a proposta, confira no edital.</div>
+</section>
+
 <section class="panel" id="modulos">
   <h2>Sistemas que ela pede</h2>
   {% if c.lcc.modulos %}<ul class="check">{% for m in c.lcc.modulos %}<li><span style="flex:1">{{ m }}</span>

@@ -38,7 +38,7 @@
         {% if o.situacao == 'quase' %}<div class="tiny" style="color:var(--warn)">Falta: {{ o.faltam[0] }}</div>
         {% elif o.situacao == 'longe' %}<div class="tiny muted">Faltam {{ o.faltam|length }} módulos</div>
         {% endif %}
-        {% if o.situacao not in ('terceiro', 'fora') %}<div class="tiny muted">{{ texto_juntar(o.lcc) }}</div>{% endif %}
+        {% if o.situacao not in ('terceiro', 'fora') %}<div class="tiny muted">{{ texto_juntar(o.lcc) }}</div>{% if o.lcc.juntar is not none %}<div class="tiny muted">{{ o.lcc.act.texto }}</div>{% endif %}{% endif %}
         {% if o.manual %}<div class="tiny muted">corrigido à mão</div>{% endif %}
         {% if o.fase %}<div><span class="badge b-acc">{{ fase_nome[o.fase] }}</span></div>{% endif %}
         <details class="tiny"><summary>Corrigir módulos</summary>
