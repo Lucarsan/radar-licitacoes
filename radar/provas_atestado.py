@@ -23,6 +23,8 @@ _ACOMP = re.compile(r"(?<!RECEBIMENTO )ACOMPANHAD ?[OA]?S?\b")
 # quem vem acompanhado é outra coisa (carteira de trabalho, nota de cobrança, planilha...)
 _OUTRO = re.compile(r"CTPS|CARTEIRA DE TRABALHO|RECEBIMENTO PROVISORIO|COBRANCA|BALANCO|PROCURACAO|QUADRO PERMANENTE|VINCULO"
                     r"|RELATORIO|PAGAMENTO|FATURA|(LICITANTE|EMPRESA) APRESENTOU|NAO EXIGE")
+# numa frase sobre diligência é normal citar relatório e quadro de pessoal: só estas palavras dizem que o assunto é outro
+_OUTRO_FRASE = re.compile(r"CTPS|CARTEIRA DE TRABALHO|RECEBIMENTO PROVISORIO|COBRANCA|LIQUIDACAO|PAGAMENTO|(LICITANTE|EMPRESA) APRESENTOU")
 _PODE = re.compile(r"FACULT|PODERA|PODERAO|PODENDO|PODE VIR|OPCIONAL|PREFERENCIALMENTE")
 _CLAREZA = re.compile(r"NAO (EXPLICIT|DESCREV|ESPECIFIC|CONTE(NHA|R)|DETALH|FOR(EM)? CLAR|ESTIVER)|(FALTA|AUSENCIA) DE CLAREZA|DUVIDA")
 _PEDIDO = re.compile(
@@ -77,9 +79,9 @@ def ler(t):
             ini, fim = _frase(t, m.start(), 330), _fim(t, m.end(), 200)
             frase = t[ini:fim]
             # o PDF escaneado às vezes corta a frase no meio, mas "contrato que deu suporte à contratação" é do atestado
-            if re.search(r"(DEU|DERAM) SUPORTE A CONTRATACAO", frase) and not _OUTRO.search(frase):
+            if re.search(r"(DEU|DERAM) SUPORTE A CONTRATACAO", frase) and not _OUTRO_FRASE.search(frase):
                 por(doc, "pedido", ini, fim, _alternativa(frase))
-            elif _ATEST.search(frase) and re.search(r"COPIAS?|APRESENTA|DISPONIBILIZ|JUNTA|ENCAMINH|COMPROV", frase) and not _OUTRO.search(frase):
+            elif _ATEST.search(frase) and re.search(r"COPIAS?|APRESENTA|DISPONIBILIZ|JUNTA|ENCAMINH|COMPROV", frase) and not _OUTRO_FRASE.search(frase):
                 if _PEDIDO.search(frase):
                     por(doc, "pedido", ini, fim, _alternativa(frase))
                 elif _PODE.search(frase):
