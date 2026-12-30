@@ -34,6 +34,14 @@
 </section>
 
 <section>
+  <h3>Atestado, contrato e nota fiscal</h3>
+  {% set a = c.lcc.act %}
+  {% if a.provas and c.lcc.juntar is not none %}<ul class="f-mods"><li>Atestado de capacidade técnica<span>pede</span></li>
+    {% for doc, nivel, frase in a.provas %}<li class="{{ 'nao' if nivel == 'junto' }}">{{ doc|capitalize }}<span>{{ frase }}</span></li>{% endfor %}</ul>
+  {% else %}<p>{{ a.texto }}.</p>{% endif %}
+</section>
+
+<section>
   <h3>Sistemas que ela pede</h3>
   {% if c.lcc.modulos %}<ul class="f-mods">{% for m in c.lcc.modulos %}
     <li class="{{ 'nao' if m in c.lcc.modulos_faltam else 'sim' }}">{{ m }}<span>{{ 'falta' if m in c.lcc.modulos_faltam else 'pronto' }}</span></li>{% endfor %}</ul>
