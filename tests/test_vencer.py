@@ -83,3 +83,14 @@ def test_dias_uteis_pulam_fim_de_semana_e_feriado():
 def test_assunto_ignora_palavras_de_todo_edital():
     assert V._assunto("Contratação de empresa especializada em sistema de folha de pagamento") == {"FOLHA", "PAGAME"}
     assert V._assunto("Sítio eletrônico (TIC)") == V._assunto("sites") == {"SITE"}
+
+
+def test_pede_tecnologia_equivalente():
+    """Cocos/BA, pregão 15/2026: SQL Server e Java exigidos em dois itens da mesma página."""
+    ex = dict(exigencias=[dict(tipo="Tecnologia diferente da nossa", detalhe="SQL Server, Java", pagina=90, doc="Edital.pdf", como="",
+                               texto="1.1.2. Os sistemas devem utilizar o SGBD Microsoft SQL Server. / 1.1.4. Os sistemas devem rodar sobre a plataforma JEE.")])
+    curta, p = V.duvidas({}, 1000, None, ex)[0]
+    assert "SQL Server, Java" in curta
+    assert 'Na página 90 (Edital.pdf), o item 1.1.2 diz "Os sistemas devem utilizar o SGBD Microsoft SQL Server" e o item 1.1.4 diz' in p
+    assert "Python com banco de dados PostgreSQL" in p
+    assert V.pedir_equivalente(dict(exigencias=[])) is None

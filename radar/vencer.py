@@ -332,10 +332,33 @@ def outros_totais(d, valor):
     return out
 
 
+def pedir_equivalente(ex):
+    """(curta, pergunta) quando o edital exige banco ou linguagem que não é a nossa (avisos.tecnologia), ou None."""
+    x = next((i for i in (ex or {}).get("exigencias", []) if i.get("tipo") == "Tecnologia diferente da nossa"), None)
+    if not x:
+        return None
+    citas = []
+    for t in x["texto"].split(" / "):
+        m = re.match(r"\W*(\d+(?:\.\d+)*)[.)]?\s+(.+)", t)
+        citas.append(f"o item {m.group(1)} diz \"{m.group(2).strip(' .')}\"" if m else f"consta \"{t.strip(' .')}\"")
+    onde = f"Na página {x['pagina']}" + (f" ({x['doc']})" if x.get("doc") else "")
+    mais = re.search(r"Também na pág\. (\d+)", x.get("como") or "")
+    return (f"Exige {x['detalhe']}, e o nosso sistema usa Python com PostgreSQL",
+            f"{onde}, {' e '.join(citas)}{f' (este na página {mais.group(1)})' if mais else ''}."
+            "\nSerá aceita tecnologia equivalente, no nosso caso Python com banco de dados PostgreSQL, desde que o sistema atenda a todas as funções e aos requisitos "
+            "de segurança, desempenho e integração? O acesso é pelo navegador, e a linguagem e o banco de dados não mudam as funções entregues nem geram custo de licença para o órgão."
+            "\nSe não for aceita, qual é a justificativa técnica e em que parte do Estudo Técnico Preliminar ela consta? "
+            "Se a exigência não for indispensável, pedimos incluir \"ou tecnologia equivalente\" no texto, "
+            "já que o art. 41, I, da Lei nº 14.133/2021 só admite indicar marca com justificativa formal.")
+
+
 def duvidas(d, valor, fim, ex=None, objeto=""):
     """[(curta, pergunta)]: o que o edital deixa em aberto e muda o preço ou o prazo."""
     out = []
     ex = ex or {}
+    tec = pedir_equivalente(ex)
+    if tec:   # vem primeiro: sem resposta positiva não dá para participar
+        out.append(tec)
     outros = outros_totais(d, valor)
     if outros:
         t = outros[0]
@@ -506,7 +529,7 @@ def montar(conn, c, cfg, itens="", hab=None, ex=None, modulos=(), hoje=None):
                 contratado=contratado, fora=fora, construir=construir, folga=bool(teto and minimo and teto > 8 * minimo),
                 passos=passos(c, d, preco, hab, ex, ds, ate, hoje, enviados[0]["frase"] if enviados else f"Perguntado em {perguntado:%d/%m}. Esperando a resposta." if perguntado else None), duvidas=ds, assunto=assunto, texto=texto,
                 emails=enviados, para=(d.get("email") or {}), so_portal=bool(d.get("so_portal")), perguntado=perguntado, campos=CAMPOS, suas=suas,
-                ate=ate, ate_fonte=fonte)
+                ate=ate, ate_fonte=fonte, perguntar_passou=bool(ate and hoje > ate))
 
 
 def veredito(teto, k, costuma, contratado=None):
