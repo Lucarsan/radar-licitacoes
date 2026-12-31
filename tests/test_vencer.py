@@ -59,6 +59,8 @@ def test_duvidas_e_email():
     assunto, texto = V.email(C, [p for _, p in ds], dict(razao_social="LCC", cnpj="1"))
     assert assunto == "Pedido de esclarecimento: Dispensa nº 21/2027, processo 4905488/2026"
     assert "página 3 informa R$ 18.000,00" in texto and texto.endswith("LCC\nCNPJ 1")
+    assert "participar da Dispensa nº 21/2027" in texto
+    assert "participar do Pregão nº 21/2027" in V.email(dict(C, modalidade_id=6, modalidade="Pregão - Eletrônico"), ["?"], {})[1]
     assert V.duvidas({}, 21333.33, C["encerramento"], None, "Sistema de folha") == []
 
 
