@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital, vencer
+from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -148,6 +148,7 @@ def _preparar():
         habilitacao.preparar(c)
         exigencias.preparar(c)
         vencer.preparar(c)
+        proposta.preparar(c)
         if not PRODUTOS_LIGADO:
             _checklist_sistemas(c)
         try:
@@ -1342,13 +1343,13 @@ DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 @app.get("/gerar/proposta")
 def gerar_proposta(c: str, u=Depends(usuario), conn=Depends(conexao)):
     compra_, part, cfg = _dados_doc(conn, c)
-    return _baixar(documentos.proposta(compra_, part, cfg), _nome_arq(compra_, "Proposta_LK", "docx"), DOCX)
+    return _baixar(documentos.proposta(compra_, part, cfg), _nome_arq(compra_, "Proposta_LCC", "docx"), DOCX)
 
 
 @app.get("/gerar/declaracoes")
 def gerar_declaracoes(c: str, u=Depends(usuario), conn=Depends(conexao)):
     compra_, part, cfg = _dados_doc(conn, c)
-    return _baixar(documentos.declaracoes(compra_, cfg), _nome_arq(compra_, "Declaracoes_LK", "docx"), DOCX)
+    return _baixar(documentos.declaracoes(compra_, cfg), _nome_arq(compra_, "Declaracoes_LCC", "docx"), DOCX)
 
 
 @app.get("/gerar/pacote")
@@ -1356,8 +1357,164 @@ def gerar_pacote(c: str, u=Depends(usuario), conn=Depends(conexao)):
     compra_, part, cfg = _dados_doc(conn, c)
     docs = conn.execute("SELECT nome, validade, arquivo, arquivo_nome FROM documentos WHERE arquivo IS NOT NULL ORDER BY ordem, id").fetchall()
     z = documentos.pacote(compra_, part, cfg, docs, (compra_["encerramento"] or db.agora()).date(),
-                          _nome_arq(compra_, "Proposta_LK", "docx"), _nome_arq(compra_, "Declaracoes_LK", "docx"))
-    return _baixar(z, _nome_arq(compra_, "Pacote_LK", "zip"), "application/zip")
+                          _nome_arq(compra_, "Proposta_LCC", "docx"), _nome_arq(compra_, "Declaracoes_LCC", "docx"))
+    return _baixar(z, _nome_arq(compra_, "Pacote_LCC", "zip"), "application/zip")
+
+
+# ------------------------------------------------------------------ proposta: montar, conferir, aprovar e enviar
+def _proposta(conn, cid):
+    """(licitação, itens, config, proposta.montar) da página da proposta."""
+    c, cfg = _compra(conn, cid), db.cfg(conn)
+    itens = conn.execute("""SELECT numero, descricao, quantidade, unidade, valor_unit_est, valor_total FROM compra_itens
+                            WHERE compra_id=%s ORDER BY numero""", (cid,)).fetchall()
+    if not itens:
+        raise HTTPException(409, "O PNCP ainda não mandou os itens desta licitação.")
+    lida, exige = habilitacao.lidas(conn, [cid]).get(cid, (None, {}))
+    hab = habilitacao.situacao(lida, exige, c.get("valor"), habilitacao.empresa(conn))
+    _marcar_lcc(conn, [c])
+    ex = exigencias.resumo(conn, [cid]).get(cid)
+    ven = vencer.montar(conn, c, cfg, " | ".join(i[1] or "" for i in itens), hab, ex, c["lcc"]["modulos"])
+    return c, itens, cfg, proposta.montar(conn, c, cfg, itens, ven, hab, ex), ex
+
+
+def _na_proposta(cid, aviso="", parte=""):
+    return RedirectResponse(f"/proposta?c={cid}" + (f"&aviso={aviso}" if aviso else "") + (f"#{parte}" if parte else ""), status_code=303)
+
+
+@app.get("/proposta", response_class=HTMLResponse)
+def proposta_pagina(req: Request, c: str, aviso: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    compra_, itens, cfg, p, ex = _proposta(conn, c)
+    arqs = proposta.arquivos(compra_, itens, p["lista_precos"], p["d"], cfg, p["canal"]) if p["total"] else []
+    return render(req, "proposta.html", c=compra_, itens=itens, pr=p, ex=ex, arqs=arqs, impede=proposta.impede(p), aviso=aviso, agora=db.agora(),
+                  assinados=proposta.assinados(conn, c, p["marca"]), email_ligado=proposta.email_ligado())
+
+
+@app.post("/proposta/salvar")
+async def proposta_salvar(req: Request, c: str, u=Depends(usuario), conn=Depends(conexao)):
+    """Guarda os preços e o que foi conferido. Com o botão Aprovar, aprova se nada impedir."""
+    form = await req.form()
+    _, itens, _, antes, _ = _proposta(conn, c)
+    if antes["g"]["enviada_em"]:
+        raise HTTPException(409, "Esta proposta já foi enviada.")
+    precos = [dict(n=i[0], ini=_numero(form.get(f"ini_{i[0]}")), min=_numero(form.get(f"min_{i[0]}"))) for i in itens]
+    proposta.salvar(conn, c, precos, set(form.getlist("ok")), (form.get("para") or "").strip().lower(), bool(form.get("hab_ok")))
+    aviso = "salva"
+    if form.get("aprovar"):
+        p = _proposta(conn, c)[3]
+        # o que você viu na tela tem de ser o que está sendo aprovado: preço e e-mail você acabou de mandar, o resto vem do edital
+        mudou = form.get("edital") != p["edital"]
+        if mudou or proposta.impede(p):
+            aviso = "mudou" if mudou else "falta"
+        else:
+            proposta.aprovar(conn, c, p)
+            aviso = "aprovada"
+    conn.commit()
+    return _na_proposta(c, aviso, "aprovar" if aviso in ("falta", "mudou") else "enviar" if aviso == "aprovada" else "precos")
+
+
+@app.get("/proposta/arquivo")
+def proposta_arquivo(c: str, chave: str, tipo: str = "pdf", u=Depends(usuario), conn=Depends(conexao)):
+    compra_, itens, cfg, p, _ = _proposta(conn, c)
+    if chave in (ass := proposta.assinados(conn, c, p["marca"])) and tipo == "pdf":
+        return _baixar(ass[chave], _nome_arq(compra_, "Assinado_" + chave, "pdf"), "application/pdf")
+    a = next((a for a in proposta.arquivos(compra_, itens, p["lista_precos"], p["d"], cfg, p["canal"]) if a["chave"] == chave), None)
+    if not a:
+        raise HTTPException(404)
+    nome = norm(a["nome"]).title().replace(" ", "_")[:50] + "_LCC"
+    return _baixar(proposta.pdf(a["docx"]), _nome_arq(compra_, nome, "pdf"), "application/pdf") if tipo == "pdf" else _baixar(a["docx"], _nome_arq(compra_, nome, "docx"), DOCX)
+
+
+@app.post("/proposta/assinado")
+async def proposta_assinado(req: Request, c: str, u=Depends(usuario), conn=Depends(conexao)):
+    """O PDF assinado no gov.br entra no lugar do gerado, só para a versão aprovada."""
+    form = await req.form()
+    _, _, _, p, _ = _proposta(conn, c)
+    if not p["aprovada"] or p["g"]["enviada_em"]:
+        raise HTTPException(409, "Só dá para trocar os arquivos de uma proposta aprovada e ainda não enviada.")
+    arq = form.get("arquivo")
+    dados = await arq.read() if arq is not None and getattr(arq, "filename", "") else b""
+    if not dados.startswith(b"%PDF") or len(dados) > MAX_ARQ:
+        raise HTTPException(400, "Envie um PDF de até 8 MB.")
+    conn.execute("""INSERT INTO proposta_assinados (compra_id, chave, marca, dados) VALUES (%s,%s,%s,%s)
+                    ON CONFLICT (compra_id, chave) DO UPDATE SET marca=excluded.marca, dados=excluded.dados, criado=now()""",
+                 (c, str(form.get("chave") or ""), p["marca"], dados))
+    conn.commit()
+    return _na_proposta(c, "", "enviar")
+
+
+def _proposta_enviada(conn, cid, total):
+    """A licitação passa para "proposta enviada" nas Etapas."""
+    _garantir_acompanhamento(conn, _compra(conn, cid))
+    conn.execute("INSERT INTO observadas(compra_id, motivo) VALUES (%s, 'acompanhando') ON CONFLICT DO NOTHING", (cid,))
+    conn.execute("UPDATE acompanhamento SET fase='proposta', valor_proposta=%s, atualizado=now() WHERE compra_id=%s", (total, cid))
+    conn.execute("UPDATE prazos SET feito=true WHERE compra_id=%s AND titulo='Fim do envio de propostas'", (cid,))
+
+
+def _pode_enviar(p, marca):
+    if p["g"]["enviada_em"]:
+        raise HTTPException(409, "Esta proposta já foi enviada.")
+    if not p["aprovada"] or marca != p["marca"]:
+        raise HTTPException(409, "Alguma coisa mudou depois da aprovação. Confira e aprove de novo.")
+    if (porque := proposta.impede(p)):   # certidão que venceu ou prazo que acabou depois da aprovação
+        raise HTTPException(409, ". ".join(porque) + ".")
+
+
+@app.post("/proposta/email")
+def proposta_email(c: str, marca: str = Form(...), u=Depends(usuario), conn=Depends(conexao)):
+    """Manda a proposta aprovada para o e-mail do órgão. Uma vez só."""
+    compra_, itens, cfg, p, _ = _proposta(conn, c)
+    _pode_enviar(p, marca)
+    if p["canal"] != "email" or not proposta.email_ligado():
+        raise HTTPException(409, "O envio por e-mail não está ligado para esta licitação.")
+    ass, anexos = proposta.assinados(conn, c, p["marca"]), []
+    for a in proposta.arquivos(compra_, itens, p["lista_precos"], p["d"], cfg, p["canal"]):
+        if a["faltas"] and a["chave"] not in ass:
+            raise HTTPException(409, f"{a['nome']}: falta preencher {', '.join(a['faltas'])}.")
+        anexos.append((a["nome"] + ".pdf", ass.get(a["chave"]) or proposta.pdf(a["docx"])))
+    if p["d"].get("docs_junto"):
+        for nome, validade, dados, arq in conn.execute("SELECT nome, validade, arquivo, arquivo_nome FROM documentos WHERE arquivo IS NOT NULL ORDER BY ordem, id").fetchall():
+            if not validade or validade >= compra_["encerramento"].date():
+                anexos.append((re.sub(r"[/\\]", "-", nome) + "." + (arq or "x.pdf").rsplit(".", 1)[-1], bytes(dados)))
+    if sum(len(b) for _, b in anexos) > 17 * 1024 * 1024:
+        raise HTTPException(409, "Os anexos passam de 17 MB, o limite do e-mail.")
+    msg = proposta.mensagem(compra_, p, cfg.get("empresa") or {}, anexos, os.environ["EMAIL_USUARIO"])
+    if not proposta.reservar(conn, c, p["marca"], "email", p["total"], f"Para {p['para']}, mensagem {msg['Message-ID']}"):
+        raise HTTPException(409, "Esta proposta já foi enviada.")
+    conn.commit()
+    try:
+        proposta.despachar(msg)
+    except Exception as ex:  # noqa: BLE001
+        print("envio da proposta falhou", c, repr(ex), flush=True)
+        proposta.soltar(conn, c)
+        conn.commit()
+        return _na_proposta(c, "falhou", "enviar")
+    _proposta_enviada(conn, c, p["total"])
+    conn.commit()
+    return _na_proposta(c, "enviada", "enviar")
+
+
+@app.post("/proposta/enviei")
+def proposta_enviei(c: str, marca: str = Form(...), comprovante: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    """Você enviou no portal (ou pelo seu e-mail) a proposta aprovada."""
+    _, _, _, p, _ = _proposta(conn, c)
+    _pode_enviar(p, marca)
+    if proposta.reservar(conn, c, p["marca"], "portal" if p["canal"] == "portal" else "fora", p["total"], comprovante.strip()[:300] or None):
+        _proposta_enviada(conn, c, p["total"])
+    conn.commit()
+    return _na_proposta(c, "enviada", "enviar")
+
+
+@app.post("/proposta/nao-enviei")
+def proposta_nao_enviei(c: str, u=Depends(usuario), conn=Depends(conexao)):
+    """Clicou em "já enviei" por engano. O e-mail que saiu daqui não volta."""
+    _, _, _, p, _ = _proposta(conn, c)
+    if p["g"]["enviada_como"] == "email":
+        raise HTTPException(409, "Esta proposta saiu por e-mail: não dá para desfazer.")
+    proposta.soltar(conn, c)
+    conn.execute("UPDATE acompanhamento SET fase='interesse', atualizado=now() WHERE compra_id=%s AND fase='proposta'", (c,))
+    conn.execute("UPDATE prazos SET feito=false WHERE compra_id=%s AND titulo='Fim do envio de propostas'", (c,))
+    conn.commit()
+    return _na_proposta(c, "", "enviar")
 
 
 # ------------------------------------------------------------------ acompanhamento
@@ -1429,6 +1586,8 @@ def etapa_mudar(cid: str, acao: str = Form(...), valor: str = Form(""), u=Depend
     if acao == "proposta":   # proposta mandada: o alerta do fim do envio não faz mais sentido
         conn.execute("UPDATE prazos SET feito=true WHERE compra_id=%s AND titulo='Fim do envio de propostas'", (cid,))
     elif acao == "voltar":
+        conn.execute("""UPDATE propostas SET enviada_em=NULL, enviada_como=NULL, total_enviado=NULL, comprovante=NULL
+                        WHERE compra_id=%s AND enviada_como <> 'email'""", (cid,))
         conn.execute("UPDATE prazos SET feito=false WHERE compra_id=%s AND titulo='Fim do envio de propostas'", (cid,))
     conn.commit()
     return _nas_etapas(cid)

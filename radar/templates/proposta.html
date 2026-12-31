@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% block title %}Proposta · {{ c.titulo }}{% endblock %}
+{% block topo %}<a class="voltar" href="/compra/{{ c.id }}">← Voltar para a licitação</a>{% endblock %}
+{% macro campo(v) %}{{ ('%.2f'|format(v|float))|replace('.', ',') if v else '' }}{% endmacro %}
+{% macro copiar(rotulo, valor, ajuda='') %}<li><div><b>{{ rotulo }}</b><span>{{ valor }}</span>{% if ajuda %}<span class="tiny muted">{{ ajuda }}</span>{% endif %}</div><button type="button" class="js-copiar" data-t="{{ valor }}">Copiar</button></li>{% endmacro %}
+{% set enviada = pr.g.enviada_em %}
+{% block body %}
+<section class="lic-cab">
+  <div><div class="muted">{{ c.quem }}</div><h1>Proposta: {{ c.titulo }}</h1></div>
+  <dl class="fatos">
+    <div><dt>Enviar até</dt><dd>{{ dt(c.encerramento) }}<small>{{ falta(c.encerramento, agora) }}</small></dd></div>
+    <div><dt>Como vai</dt><dd>{% if pr.canal == 'email' %}Por e-mail{% elif pr.canal == 'presencial' %}Entrega no local{% else %}Pelo portal{% endif %}<small>{% if pr.canal == 'portal' %}{{ c.plataforma or 'veja no edital' }}{% elif pr.d.email %}pág. {{ pr.d.email.pagina }}{% endif %}</small></dd></div>
+    <div><dt>Situação</dt><dd>{% if enviada %}Enviada em {{ dt(enviada) }}{% elif pr.aprovada %}Aprovada, falta enviar{% else %}Falta aprovar{% endif %}</dd></div>
+  </dl>
+</section>
+
+{% if aviso == 'falhou' %}<div class="panel alert">O e-mail pode não ter saído. Olhe a pasta Enviados do Gmail antes de tentar de novo, para o órgão não receber duas propostas.</div>
+{% elif aviso == 'mudou' %}<div class="panel alert">O edital ou o prazo mudou enquanto você conferia. Olhe de novo e aprove.</div>
+{% elif pr.caiu %}<div class="panel alert">Alguma coisa mudou depois da sua aprovação. Confira e aprove de novo.</div>{% endif %}
+{% if not pr.lido %}<div class="panel alert">O radar ainda não leu as regras da proposta neste edital. A aprovação abre quando ele terminar.</div>{% endif %}
+
+{% if not enviada %}
+<form method="post" action="/proposta/salvar?c={{ c.id|urlencode }}" id="prop">
+<input type="hidden" name="edital" value="{{ pr.edital }}">
+<section class="panel" id="precos">
+  <h2>1. Preço</h2>
+  {% for i in itens %}{% set v = pr.precos.get(i[0], {}) %}
+  <div class="pr-item">
+    <div><b>{{ i[0] }}. {{ frase((i[1] or '')[:220]) }}{% if (i[1] or '')|length > 220 %}…{% endif %}</b><span class="small muted">{{ num(i[2]) }} {{ (i[3] or '')|lower }}{% if i[4] %}, o PNCP estima {{ brl(i[4]) }} cada{% endif %}</span></div>
+    <label>Preço inicial, por unidade<input name="ini_{{ i[0] }}" inputmode="decimal" value="{{ campo(v.ini) }}"></label>
+    {% if pr.com_lances %}<label>Valor mínimo, por unidade<input name="min_{{ i[0] }}" inputmode="decimal" value="{{ campo(v.min) }}"></label>{% endif %}
+  </div>{% endfor %}
+  <p class="small">Total inicial <b>{{ brl(pr.total) }}</b>{% if pr.com_lances and pr.minimo %}, mínimo <b>{{ brl(pr.minimo) }}</b>{% endif %}{% if pr.teto %}. Teto do órgão {{ brl(pr.teto) }}{% endif %}.{% if itens|length > 1 %} Item sem preço fica fora da proposta.{% endif %}</p>
+  {% if pr.com_lances %}<p class="small muted">{{ 'O próprio portal baixa os lances até o valor mínimo, em segredo.' if pr.automatico else 'Este edital não fala em lance automático: na disputa, você baixa à mão até o valor mínimo.' }}</p>{% endif %}
+  {% for x in pr.erros %}<div class="alert small">{{ x }}.</div>{% endfor %}{% for x in pr.avisos %}<div class="alert small">{{ x }}.</div>{% endfor %}
+  {% if pr.canal == 'email' %}<label class="pr-para">E-mail do órgão<input type="email" name="para" value="{{ pr.para }}"></label>{% endif %}
+</section>
+
+<section class="panel" id="conferir">
+  <h2>2. Conferir</h2>
+  <p class="small muted">As declarações são feitas em nome da LCC e declarar algo falso dá punição. Marque só o que for verdade.</p>
+  <ul class="pr-conf">{% for x in pr.conf %}
+    <li class="{{ 'trava' if x.trava }}"><label><input type="checkbox" name="ok" value="{{ x.k }}" {{ 'checked' if x.k in pr.marcados }}>
+      <span><b>{{ x.titulo }}</b>{% if x.trava %}<span class="pr-trava">{{ x.trava }}</span>{% endif %}{% if x.texto %}<span class="small muted">{{ x.texto }}</span>{% endif %}</span></label>
+      {% if x.pagina %}<span class="tiny muted">pág. {{ x.pagina }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+  {% if not pr.d.declaracoes and pr.lido %}<p class="small muted">Não achei a lista de declarações neste edital. Estas são as que a regra federal pede em toda dispensa eletrônica.</p>{% endif %}
+  {% if pr.conf|selectattr('trava')|list or pr.g.hab_ok %}<label class="chk small"><input type="checkbox" name="hab_ok" value="1" {{ 'checked' if pr.g.hab_ok }}> Li o edital: o radar errou, ele não pede o que está em falta</label>{% endif %}
+  <details class="exig-g"><summary>Documentos no cofre <span class="muted">{{ pr.docs|selectattr('arquivo')|list|length }} de {{ pr.docs|length }} com arquivo</span></summary>
+    <ul class="exig">{% for x in pr.docs %}<li><div>{{ x.nome }}</div><span class="badge {{ 'b-bad' if x.vencido else ('b-ok' if x.arquivo else 'b-warn') }}">{{ 'Vence antes' if x.vencido else ('Pronto' if x.arquivo else 'Sem arquivo') }}</span></li>{% endfor %}</ul>
+    <a href="/documentos">Abrir o cofre</a></details>
+  {% if pr.d.docs_depois and not pr.d.docs_junto %}<p class="small muted">Os documentos só vão se a LCC ficar em primeiro (pág. {{ pr.d.docs_depois.pagina }}).</p>{% elif pr.d.docs_junto %}<p class="small">Confira a pág. {{ pr.d.docs_junto.pagina }}: os documentos parecem ir junto com a proposta.</p>{% endif %}
+</section>
+
+<section class="panel" id="arquivos">
+  <h2>3. Arquivos</h2>
+  {% if arqs %}<ul class="exig">{% for a in arqs %}
+    <li><div><b>{{ a.nome }}</b>{% if a.faltas %}<span class="small pr-trava">Falta preencher: {{ a.faltas|join(', ') }}</span>{% endif %}</div>
+      <span class="row"><a class="btn" href="/proposta/arquivo?c={{ c.id|urlencode }}&amp;chave={{ a.chave }}">PDF</a><a class="btn" href="/proposta/arquivo?c={{ c.id|urlencode }}&amp;chave={{ a.chave }}&amp;tipo=docx">Word</a></span></li>{% endfor %}</ul>
+  <p class="small muted">Prontos com os preços salvos{% if pr.validade %} e validade de {{ pr.validade }} dias{% endif %}. {% if pr.canal == 'portal' %}Use se o portal pedir anexo.{% endif %} Dados da empresa ficam em <a href="/config#empresa">Ajustes</a>.</p>
+  {% else %}<p class="small muted">Salve os preços para gerar os arquivos.</p>{% endif %}
+</section>
+
+<section class="panel" id="aprovar">
+  <h2>4. Aprovar</h2>
+  {% if pr.aprovada %}<p class="v-frase bom">Aprovada em {{ dt(pr.g.aprovada_em) }} por {{ brl(pr.total) }}.</p><p class="small muted">Salvar de novo cancela a aprovação.</p>
+  {% elif impede %}<p>Ainda falta:</p><ul class="v-duvidas">{% for x in impede %}<li>{{ x }}</li>{% endfor %}</ul>
+  {% else %}<p>Tudo conferido.</p>{% endif %}
+  <div class="row"><button name="aprovar" value="1" class="{{ 'pri' if not pr.aprovada }}" {{ 'disabled' if not pr.aberta or not pr.lido }}>Aprovar esta proposta</button><button>Só salvar</button></div>
+  <p class="tiny muted">Aprovar não envia nada.</p>
+</section>
+</form>
+{% endif %}
+
+<section class="panel" id="enviar">
+  <h2>{{ 'Enviada' if enviada else '5. Enviar' }}</h2>
+  {% if enviada %}
+    <p class="v-frase bom">{{ brl(pr.g.total_enviado) }}, em {{ dt(enviada) }}, {{ {'email': 'por e-mail', 'portal': 'pelo portal'}.get(pr.g.enviada_como, 'por fora do radar') }}.</p>
+    {% if pr.g.comprovante %}<p class="small">{{ pr.g.comprovante }}</p>{% endif %}
+    <div class="row"><a class="btn" href="/etapas?id={{ c.id|urlencode }}#sel">Ver nas Etapas</a>
+    {% if pr.g.enviada_como != 'email' %}<form method="post" action="/proposta/nao-enviei?c={{ c.id|urlencode }}"><button class="link">Não enviei, foi engano</button></form>{% endif %}</div>
+  {% elif not pr.aprovada %}<p class="muted">Libera depois da sua aprovação.</p>
+  {% else %}
+    {% if pr.canal == 'email' %}
+      {% set pend = arqs|selectattr('faltas')|rejectattr('chave', 'in', assinados)|list %}
+      <h3>Assinar</h3>
+      <p class="small">Baixe cada PDF acima, assine em <a href="https://assinador.iti.br" target="_blank" rel="noopener">assinador.iti.br</a> com a sua conta gov.br e ponha aqui. Sem trocar, vai o PDF sem assinatura.</p>
+      <ul class="exig">{% for a in arqs %}<li><div><b>{{ a.nome }}</b></div>{% if a.chave in assinados %}<span class="badge b-ok">Assinado</span>{% endif %}
+        <form method="post" action="/proposta/assinado?c={{ c.id|urlencode }}" enctype="multipart/form-data" class="row"><input type="hidden" name="chave" value="{{ a.chave }}"><input type="file" name="arquivo" accept=".pdf" required aria-label="PDF assinado: {{ a.nome }}"><button>Trocar</button></form></li>{% endfor %}</ul>
+      {% if email_ligado %}
+        {% if pend %}<div class="alert small">Falta preencher {{ pend|map(attribute='nome')|join(', ') }}.</div>
+        {% else %}<form method="post" action="/proposta/email?c={{ c.id|urlencode }}" class="js-uma"><input type="hidden" name="marca" value="{{ pr.marca }}"><button class="pri">Enviar proposta de {{ brl(pr.total) }} para {{ pr.para }}</button></form>{% endif %}
+      {% else %}<p class="small">O envio direto pelo radar ainda não está ligado. Mande pelo seu e-mail para <b>{{ pr.para }}</b> com os PDFs e marque abaixo.</p>{% endif %}
+    {% elif pr.canal == 'presencial' %}<p>O edital pede entrega no local. Imprima os arquivos acima.</p>
+    {% else %}
+      <p class="small">Entre no portal com a sua conta e copie campo por campo.{% if pr.d.sem_volta %} <b>Confira antes de confirmar: depois não dá para trocar.</b>{% endif %}</p>
+      {% if c.link %}<p><a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir no portal</a></p>{% endif %}
+      <ul class="exig">{% for i in itens %}{% set v = pr.precos.get(i[0], {}) %}{% if v.ini %}
+        {{ copiar('Item ' ~ i[0] ~ ': descrição', (i[1] or '')) }}
+        {{ copiar('Item ' ~ i[0] ~ ': valor unitário', campo(v.ini), 'Quantidade ' ~ num(i[2])) }}
+        {% if pr.automatico and v.min %}{{ copiar('Item ' ~ i[0] ~ ': valor final mínimo', campo(v.min), 'É o que liga os lances automáticos do portal') }}{% endif %}{% endif %}{% endfor %}
+        {% for x in pr.conf if x.k.startswith('d:') %}<li><div><b>{{ x.titulo }}</b></div><span class="badge b-ok">Sim</span></li>{% endfor %}</ul>
+    {% endif %}
+    <h3>Já enviou?</h3>
+    <form method="post" action="/proposta/enviei?c={{ c.id|urlencode }}" class="et-form"><input type="hidden" name="marca" value="{{ pr.marca }}">
+      <label>Número ou comprovante<input name="comprovante" placeholder="Opcional"></label><button>Já enviei {{ brl(pr.total) }}</button></form>
+  {% endif %}
+</section>
+<script>
+document.querySelectorAll('.js-copiar').forEach(function(b){b.addEventListener('click',function(){navigator.clipboard.writeText(b.dataset.t).then(function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1500)})})});
+document.querySelectorAll('.js-uma').forEach(function(f){f.addEventListener('submit',function(){var b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…'})});
+</script>
+{% endblock %}
