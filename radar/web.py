@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital, vencer
+from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -148,6 +148,7 @@ def _preparar():
         habilitacao.preparar(c)
         exigencias.preparar(c)
         vencer.preparar(c)
+        respostas.preparar(c)
         if not PRODUTOS_LIGADO:
             _checklist_sistemas(c)
         try:
@@ -1200,6 +1201,14 @@ async def conta_salvar(req: Request, cid: str, u=Depends(usuario), conn=Depends(
 def perguntei(cid: str, desfazer: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
     _compra(conn, cid)
     vencer.perguntei(conn, cid, not desfazer)
+    conn.commit()
+    return RedirectResponse(f"/compra/{cid}#perguntar", status_code=303)
+
+
+@app.post("/compra/{cid:path}/resposta-vista")
+def resposta_vista(cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    _compra(conn, cid)
+    respostas.visto(conn, cid)
     conn.commit()
     return RedirectResponse(f"/compra/{cid}#perguntar", status_code=303)
 

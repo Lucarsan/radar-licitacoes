@@ -35,10 +35,18 @@
   {% if not ven.lido %}<div class="small muted">O robô ainda vai ler as regras da disputa neste edital. Os passos abaixo ficam completos sozinhos.</div>{% endif %}
   <ol class="v-passos">{% for p in ven.passos %}<li class="{{ 'alerta' if p.alerta }}"><b>{{ p.titulo }}</b><span>{{ p.texto }}</span></li>{% endfor %}</ol>
 
-  {% if ven.duvidas %}
+  {% if ven.duvidas or ven.emails %}
   <h3 id="perguntar">Perguntar ao órgão</h3>
-  <ul class="v-duvidas">{% for curta, _ in ven.duvidas %}<li>{{ curta }}</li>{% endfor %}</ul>
-  {% if ven.perguntado %}<form method="post" action="/compra/{{ c.id }}/perguntei" class="row"><span class="badge b-ok">Perguntado em {{ ven.perguntado.strftime('%d/%m') }}</span><input type="hidden" name="desfazer" value="1"><button class="link">Desfazer</button></form>{% endif %}
+  {% for e in ven.emails %}<div class="v-resp {{ e.tom }}">
+    <b>{{ e.frase }}</b>
+    {% if e.resumo %}<p>{{ e.resumo }}</p>{% endif %}
+    {% if e.passos %}<ol>{% for p in e.passos %}<li>{{ p }}</li>{% endfor %}</ol>{% endif %}
+    <div class="row">{% if e.link %}<a class="btn" href="{{ e.link }}" target="_blank" rel="noopener">Abrir a conversa</a>{% endif %}
+      {% if e.voce and e.tom != 'atrasado' %}<form method="post" action="/compra/{{ c.id }}/resposta-vista" class="inline"><button>Já vi</button></form>{% endif %}
+      <span class="tiny muted">Para {{ e.para }}{% if e.conferido_em %}. Caixa conferida em {{ e.conferido_em.strftime('%d/%m às %H:%M') }}{% endif %}</span></div>
+  </div>{% endfor %}
+  {% if ven.duvidas %}<ul class="v-duvidas">{% for curta, _ in ven.duvidas %}<li>{{ curta }}</li>{% endfor %}</ul>
+  {% if ven.perguntado and not ven.emails %}<form method="post" action="/compra/{{ c.id }}/perguntei" class="row"><span class="badge b-ok">Perguntado em {{ ven.perguntado.strftime('%d/%m') }}</span><input type="hidden" name="desfazer" value="1"><button class="link">Desfazer</button></form>{% endif %}
   <details {{ 'open' if not ven.perguntado }}>
     <summary>{{ 'Texto para o portal' if ven.so_portal else 'E-mail pronto' }}</summary>
     {% if ven.so_portal %}<p class="small">Este edital só aceita pergunta pelo portal da disputa (pág. {{ ven.d.so_portal.pagina }}). Copie o texto e cole lá.</p>{% endif %}
@@ -65,5 +73,5 @@
       if(navigator.clipboard) navigator.clipboard.writeText(t.value).then(ok); else {t.select();document.execCommand('copy');ok();}});
   })();
   </script>
-  {% endif %}
+  {% endif %}{% endif %}
 </section>

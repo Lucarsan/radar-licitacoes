@@ -13,7 +13,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, duplicadas, estados, etapas, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
+from . import db, duplicadas, estados, etapas, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, respostas, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -330,6 +330,7 @@ def rodar():
         return
     conn = db.conectar()
     db.preparar(conn)
+    respostas.preparar(conn)
     cfg = db.cfg(conn)
     primeira = conn.execute("SELECT count(*) FROM coletas WHERE fim IS NOT NULL").fetchone()[0] == 0
     cid = conn.execute("INSERT INTO coletas DEFAULT VALUES RETURNING id").fetchone()[0]
