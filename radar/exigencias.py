@@ -26,11 +26,11 @@ import time
 import zipfile
 from collections import Counter, defaultdict
 
-from . import db, habilitacao, vencer
+from . import db, habilitacao, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 3   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 4   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -558,7 +558,7 @@ def analisar(docs, uf="CE", catalogo=None):
     if len(pagamento["prazos"]) > 1:
         a, b = pagamento["prazos"][:2]
         contradicoes.append(dict(frase=f"Pagamento: a pág. {a['pagina']} diz {a['prazo']} e a pág. {b['pagina']} diz {b['prazo']}", a=a["trecho"], b=b["trecho"]))
-    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500],
+    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500],
                 paginas=sum(len(p) for _, p in docs))
 
 

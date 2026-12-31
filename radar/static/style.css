@@ -591,6 +591,22 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .v-passos b,.v-passos span{display:block}
 .v-duvidas{margin:0;padding-left:20px}
 .v-email{display:flex;flex-direction:column;gap:12px;margin-top:10px;max-width:760px}
+
+/* proposta */
+#prop{display:contents}
+.pr-item{display:grid;grid-template-columns:minmax(0,1fr) 200px 200px;gap:14px 18px;align-items:end;padding:12px 0;border-top:1px solid var(--line)}
+.pr-item:first-of-type{border-top:0}
+.pr-item>div>*{display:block;overflow-wrap:anywhere}
+.pr-item label,.pr-para{display:flex;flex-direction:column;gap:5px;font-weight:600}
+.pr-para{max-width:420px}
+.pr-conf{list-style:none;margin:0;padding:0}
+.pr-conf li{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.pr-conf li label{display:flex;flex-direction:row;gap:12px;align-items:flex-start;flex:1;min-width:0;cursor:pointer}
+.pr-conf input{flex:none;width:20px;height:20px;margin:1px 0 0}
+.pr-conf label span>*{display:block}
+.pr-conf li>.tiny{flex:none}
+.pr-trava{color:var(--bad);font-weight:600}
+@media(max-width:760px){.pr-item{grid-template-columns:1fr}}
 .v-resp{border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:12px}
 .v-resp p{margin:6px 0}.v-resp ol{margin:6px 0;padding-left:20px}.v-resp .row{margin-top:10px}
 .v-resp.respondido{border-color:var(--ok)}.v-resp.atrasado,.v-resp.voltou{border-color:var(--bad)}
