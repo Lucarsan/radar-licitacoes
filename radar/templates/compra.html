@@ -17,7 +17,7 @@
   <dl class="fatos">
     <div><dt>{{ 'Encerrada em' if not aberta else 'Propostas até' }}</dt><dd class="{{ 'urg' if aberta and (c.encerramento - agora).total_seconds() < 172800 }}">{{ dt(c.encerramento) }}<small>{% if aberta %}{{ falta(c.encerramento, agora) }}{% if c.abertura %}, aberta desde {{ dt(c.abertura) }}{% endif %}{% endif %}</small></dd></div>
     <div><dt>Valor estimado</dt><dd>{% set v = c.valor_edital if c.valor_edital_tipo == 'meses' else c.valor %}{{ brl(v, 0) if v else 'Sem valor' }}{% if c.valor_edital_tipo == 'meses' %}<small>por {{ c.valor_edital_meses }} meses</small>{% endif %}</dd></div>
-    {% if aberta %}<div title="{{ c.mensal.explica }}"><dt>Por mês, se ganharmos</dt><dd>{{ brl(c.mensal.valor, 0) if c.mensal.valor else 'Não dá para dizer' }}<small>{{ c.mensal.nota }}</small></dd></div>{% endif %}
+    {% if aberta %}<div title="{{ c.mensal.explica }}"><dt>Por mês, se ganharmos</dt><dd>{{ brl(c.mensal.valor, 0) if c.mensal.valor else 'Não dá para dizer' }}{% for x in c.mensal.extras or [c.mensal.nota] %}<small>{{ x }}</small>{% endfor %}</dd></div>{% endif %}
     <div><dt>Como entra</dt><dd title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome if aberta else c.acesso_nome }}</dd></div>
     <div><dt>Tipo</dt><dd>{{ c.modalidade|modalidade }}{% if c.numero %}<small>nº {{ c.numero }}{% if c.processo %}, processo {{ c.processo }}{% endif %}</small>{% endif %}</dd></div>
     <div><dt>Portal</dt><dd>{{ portal(c.plataforma, c.link) or 'Não informado' }}{% if cadastro %}<small class="{{ 'ok' if cadastro[0] == 'pronto' else 'nao' }}">{{ cadastro[1] }}</small>{% endif %}</dd></div>

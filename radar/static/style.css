@@ -451,8 +451,14 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .vazio{margin:0;padding:8px 14px}
 #lista{display:flex;flex-direction:column}
 .lin{display:flex;align-items:center;border-radius:18px}
-.lin:hover{background:#eef6f9}
-.lin:has(.car.on){background:var(--accent-soft)}
+/* a cor diz o tipo da licitação; a mesma bolinha está no filtro de cima */
+.lin{--cor:#fff;background:var(--cor);margin-bottom:4px}
+.t-dispensa{--cor:#e0f5e6}.t-pregao{--cor:#efe8fd}.t-concorrencia{--cor:#fdeccb}
+.lin:hover{background:color-mix(in srgb,var(--cor) 94%,#12202b)}
+.lin:has(.car.on){box-shadow:inset 0 0 0 2px var(--accent)}
+.lin.fora{background:color-mix(in srgb,var(--cor) 35%,#fff)}
+.cor{display:inline-block;width:12px;height:12px;margin-right:7px;border-radius:50%;vertical-align:-1px}
+.cor.dispensa{background:#3fae66}.cor.pregao{background:#9068e6}.cor.concorrencia{background:#eda321}
 .marcar{flex:none;align-self:stretch;display:grid;place-items:center;width:40px;margin-right:-8px;cursor:pointer}
 .marcar input{width:20px;height:20px;margin:0;accent-color:var(--accent);cursor:pointer}
 .lin .car{padding-right:4px}
@@ -530,8 +536,8 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .com-ficha [data-vista=lista] .painel{right:440px}
 /* a lista larga vira tabela com títulos; estreita, cada licitação é um cartão */
 @container (min-width:860px){
-  .cab,.lin .car{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1.7fr) minmax(0,1.1fr) 104px 170px 118px;gap:0 16px;align-items:center}
-  .cab{position:sticky;top:-10px;z-index:2;margin:0 42px 4px 32px;padding:9px 4px 9px 16px;background:#fff;box-shadow:0 1px 0 var(--line);font-size:14px;font-weight:600;color:var(--muted)}
+  .cab,.lin .car{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1.7fr) minmax(0,1.1fr) 104px 196px 118px;gap:0 16px;align-items:center}
+  .cab{position:sticky;top:-10px;z-index:2;margin:0 0 4px;padding:9px 46px 9px 48px;background:#fff;box-shadow:0 1px 0 var(--line);font-size:14px;font-weight:600;color:var(--muted)}
   .cab button{min-height:28px;padding:0;border:0;border-radius:6px;background:none;color:inherit;font-size:inherit;font-weight:inherit;text-align:inherit}
   .cab button:hover{color:var(--fg);text-decoration:underline}
   .cab button[aria-pressed=true]{color:var(--accent)}

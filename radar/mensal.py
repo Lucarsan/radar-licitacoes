@@ -17,6 +17,7 @@ SIMBOLICO = 100   # R$ 3 ou R$ 5,52 no PNCP é percentual ou taxa, não o valor 
 _UN_MES = re.compile(r"\bMES(ES)?\b|\bMENSA(L|IS)\b")
 _RECORRE = re.compile(r"LICENC|LOCACAO|CESSAO|HOSPEDAGEM|SUPORTE|MANUTENCAO|ASSINATURA|MENSA(L|IS)\b|SAAS|SOFTWARE COMO SERVICO|DIREITO DE USO|CONTINUAD")
 _SO_UMA_VEZ = re.compile(r"\b(IMPLANTACAO|INSTALACAO|MIGRACAO|TREINAMENTO|CONFIGURACAO|CAPACITACAO|CONVERSAO)\b")
+_SE_PEDIREM = re.compile(r"BANCO DE HORAS|\bHORAS? (TECNIC|DE )|SOB DEMANDA|\bEVENTUA(L|IS)\b|ORDEM DE SERVICO")
 _ENTREGA = re.compile(r"RECADASTRAMENTO|AEROLEVANTAMENTO|LEVANTAMENTO|DIGITALIZACAO|PERPETU|PARCELA UNICA|PAGAMENTO UNICO")
 _PRAZO = re.compile(r"\b(\d{1,2}) ?(?:\([A-Z ]+\) ?)?MESES\b")
 _ANOS = {12, 24, 36, 48, 60}
@@ -41,7 +42,8 @@ def _meses_do_item(qtd, un, desc, meses):
 
 def calcular(valor, itens=(), meses=None, objeto="", tipo=None, meses_edital=None, totais=(), todo_mes=False):
     """valor = o do PNCP; itens = [(descrição, quantidade, unidade, valor unitário, valor total)]; meses = vigência lida no edital.
-    Devolve dict(valor: por mês ou None, nota: a linha pequena da coluna, explica: a frase inteira, parte: o que fica fora da mensalidade)."""
+    Devolve dict(valor: por mês ou None, nota: a linha pequena da coluna, explica: a frase inteira, parte: o que fica fora da mensalidade,
+    extras: uma linha para cada valor de fora, dizendo o que é e quando se recebe)."""
     valor, obj = float(valor or 0), norm(objeto or "")
     m = _PRAZO.search(obj)
     meses = meses or (int(m.group(1)) if m and int(m.group(1)) > 1 else None)
@@ -56,7 +58,7 @@ def calcular(valor, itens=(), meses=None, objeto="", tipo=None, meses_edital=Non
     if tipo == "meses" and meses_edital:
         return dict(valor=valor, nota=f"em {meses_edital} meses", explica=f"O valor publicado no PNCP já é o de um mês. O contrato é de {meses_edital} meses.", parte=0)
 
-    por_mes = parte = 0.0
+    por_mes, fora = 0.0, dict(implantacao=0.0, pedido=0.0, outro=0.0)
     prazos = set()
     for desc, qtd, un, vu, vt in itens:
         qtd, vu, vt = float(qtd or 0), float(vu or 0), float(vt or 0)
@@ -68,7 +70,10 @@ def calcular(valor, itens=(), meses=None, objeto="", tipo=None, meses_edital=Non
             por_mes += vt / n
             prazos.add(n)
         else:
-            parte += vt
+            d = norm(desc or "")
+            k = "pedido" if re.search(r"\bHORAS?\b", norm(un or "")) or _SE_PEDIREM.search(d) else "implantacao" if _SO_UMA_VEZ.search(d) else "outro"
+            fora[k] += vt
+    parte = sum(fora.values())
     if por_mes:
         if prazos == {1}:
             prazo = f"em {meses} meses" if meses else "prazo não lido"
@@ -76,8 +81,14 @@ def calcular(valor, itens=(), meses=None, objeto="", tipo=None, meses_edital=Non
             prazo = f"em {max(prazos)} meses"
         r = dict(valor=por_mes, nota=prazo, explica=f"Mensalidade somada dos itens do órgão, {prazo}.", parte=parte)
         if parte:
-            r["nota"] = f"+ {brl(parte, 0)} à parte"
-            r["explica"] += f" Mais {brl(parte, 0)} fora da mensalidade (implantação, treinamento, horas ou outros itens)."
+            r["extras"] = []
+            for k, linha, frase in (
+                    ("implantacao", "+ {} uma vez, pela implantação", "{} pela implantação (instalar, migrar os dados, treinar): recebe uma vez só, depois de entregar."),
+                    ("pedido", "+ até {}, só se pedirem horas ou serviços", "Até {} em horas ou serviços avulsos: só recebe o que o órgão pedir, e pode não pedir nada."),
+                    ("outro", "+ {} em itens que não são mensais", "{} em outros itens que não são mensais: veja no edital quando cada um é pago.")):
+                if fora[k]:
+                    r["extras"].append(linha.format(brl(fora[k], 0)))
+                    r["explica"] += " " + frase.format(brl(fora[k], 0))
     elif todo_mes and meses and meses > 1:
         r = dict(valor=valor / meses, nota=f"em {meses} meses", parte=0, explica=f"O edital manda pagar todo mês: é o total dividido pelos {meses} meses do contrato.")
     elif _ENTREGA.search(obj) and not _RECORRE.search(obj):

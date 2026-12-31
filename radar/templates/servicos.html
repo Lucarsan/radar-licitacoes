@@ -22,7 +22,7 @@
 <form class="filtros" id="filtros" role="search">
   <label class="busca"><span class="sr">Buscar</span><input type="search" name="q" value="{{ q }}" placeholder="Buscar" aria-label="Buscar cidade, órgão ou sistema" autocomplete="off"></label>
   <div class="seg" role="radiogroup" aria-label="Tipo de licitação">
-    {% for v, n in tipos %}<label><input type="radio" name="tipo" value="{{ v }}" {{ 'checked' if tipo == v }}><span>{{ n }} <i data-conta="{{ v }}"></i></span></label>{% endfor %}
+    {% for v, n in tipos %}<label><input type="radio" name="tipo" value="{{ v }}" {{ 'checked' if tipo == v }}><span>{% if v %}<b class="cor {{ v }}"></b>{% endif %}{{ n }} <i data-conta="{{ v }}"></i></span></label>{% endfor %}
   </div>
   <select name="ordem" aria-label="Ordenar">{% for v, n in ordens %}<option value="{{ v }}" {{ 'selected' if ordem == v }}>{{ n }}</option>{% endfor %}</select>
   <details class="solto mais">
@@ -69,13 +69,13 @@
     </div>
     <div id="lista">
     {% for o in lista %}
-      <div class="lin"><label class="marcar"><input type="checkbox" aria-label="Selecionar: {{ o.titulo }}, {{ o.quem }}"></label>
+      <div class="lin t-{{ o.tipo }}"><label class="marcar"><input type="checkbox" aria-label="Selecionar: {{ o.titulo }}, {{ o.quem }}"></label>
       <button type="button" class="car{{ ' urg' if o.segundos < 172800 }}" data-id="{{ o.id }}" data-lugar="{{ o.lugar }}" data-motivo="{{ o.motivo or '' }}" data-presenca="{{ o.presenca }}" data-tipo="{{ o.tipo }}" data-modo="{{ o.acesso }}"
         data-lcc="{{ o.lcc.grupo }}" data-km="{{ o.km if o.km is not none else '' }}" data-valor="{{ (o.valor or 0)|float }}" data-mes="{{ (o.mensal.valor or 0)|round(2) }}" data-seg="{{ o.segundos|int }}"
         data-ibge="{{ o.ibge or '' }}" data-lat="{{ o.lat if o.lat is not none else '' }}" data-lon="{{ o.lon if o.lon is not none else '' }}"
         data-quem="{{ o.quem }}" data-falta="{{ o.prazo }}" data-busca="{{ o.busca }}">
         <span class="tt">{{ o.titulo }}</span><span class="vv">{{ brl(o.valor, 0) if o.valor else 'Sem valor' }}</span>
-        <span class="oo">{{ o.quem }}{% if o.km %}, {{ o.km }} km{% endif %}</span><span class="mm" title="{{ o.mensal.explica }}">{% if o.mensal.valor %}<b>{{ brl(o.mensal.valor, 0) }}</b><i> por mês</i>{% endif %}<small>{{ o.mensal.nota }}</small></span>
+        <span class="oo">{{ o.quem }}{% if o.km %}, {{ o.km }} km{% endif %}</span><span class="mm" title="{{ o.mensal.explica }}">{% if o.mensal.valor %}<b>{{ brl(o.mensal.valor, 0) }}</b><i> por mês</i>{% endif %}{% for x in o.mensal.extras or [o.mensal.nota] %}<small>{{ x }}</small>{% endfor %}</span>
         <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="pz">{{ o.prazo }}<small>até {{ dt(o.encerramento) }}</small></span>
       </button>
       <button type="button" class="x tirar" aria-label="Descartar: {{ o.titulo }}, {{ o.quem }}" title="Descartar">&times;</button>
