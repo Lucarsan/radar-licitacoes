@@ -21,9 +21,11 @@ def tecnologia(cls):
     """A exigência, no formato de exigencias.SERVICOS, ou None. O mesmo edital costuma falar do banco num item e da linguagem em outro."""
     achou, onde = [], []
     for c in cls:
-        n = _SITE.sub(" ", c["n"])
-        if len(n) > 900 or not _OBRIGA.search(n) or _ACEITA.search(n):
+        n = c["n"]
+        # linha enorme de pontilhado trava a regra do endereço de site: filtrar antes
+        if len(n) > 900 or not any(r.search(n) for _, r in _OUTRAS) or not _OBRIGA.search(n) or _ACEITA.search(n):
             continue
+        n = _SITE.sub(" ", n)
         novas = [nome for nome, r in _OUTRAS if r.search(n) and nome not in achou]
         if novas:
             achou += novas
