@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
+from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, ganhas, habilitacao, julgamento, match, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -1605,6 +1605,21 @@ def _detalhe_etapa(conn, cid, cfg):
                          (cid, cnpj)).fetchone()[0] if cnpj else None
     return dict(km=_distancias(conn, cfg).get(c["ibge"]), checklist=list(a[0] or []) if a else [], anotacoes=a[1] if a else None, proposta=a[2] if a else None, prazos=prazos,
                 link=c["link"], total=ganho or (a[2] if a else None), meses=c["valor_edital_meses"] or 12)
+
+
+@app.get("/ganhas", response_class=HTMLResponse)
+def ganhas_pagina(req: Request, de: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    """Os contratos que a LCC ganhou: previsto e recebido mês a mês, nota e pagamento de cada um."""
+    try:
+        ini = date.fromisoformat(de + "-01")
+        if not 2020 <= ini.year <= 2100:
+            raise ValueError
+    except ValueError:
+        ini = None
+    d = ganhas.ler(conn, ini)
+    ini, prox = d["linhas"][0]["mes"], etapas.soma_meses(d["linhas"][0]["mes"], ganhas.JANELA)
+    return render(req, "ganhas.html", d=d, antes=etapas.soma_meses(ini, -ganhas.JANELA) if d["primeiro"] < ini else None,
+                  depois=prox if d["ultimo"] >= prox else None)
 
 
 @app.get("/calendario", response_class=HTMLResponse)
