@@ -150,3 +150,9 @@ def test_frases_do_atestado_nas_telas():
 def test_dois_arquivos_vale_o_mais_forte():
     a, b = H.analisar(AQUIRAZ)[1]["provas"], H.analisar(ITAITINGA)[1]["provas"]
     assert P.obrigatorios(P.juntar(a, b)) == P.obrigatorios(P.juntar(b, a)) == "contrato e nota fiscal"
+
+
+def test_registro_dns_do_crea_nao_e_registro_em_conselho():
+    t = ("O domínio institucional crea-rn.org.br, bem como a administração de seus servidores e registros DNS, permanecerá sob "
+         "titularidade, controle e gestão do CREA-RN.")
+    assert "conselho" not in H.analisar(t)[1]

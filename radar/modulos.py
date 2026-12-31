@@ -232,6 +232,10 @@ def e_terceiro(objeto):
     return bool(_TERCEIROS.search(norm(objeto or "")))
 
 
+# não é tela para construir: é servidor contratado, cópia de segurança e gente de plantão
+SERVICO = {"Hospedagem / nuvem / backup (como serviço à parte)"}
+
+
 def situacao(pedidos, estados, terceiro=False):
     """(situação, módulos que faltam) para uma licitação, dado {módulo: estado}."""
     if FORA in pedidos:

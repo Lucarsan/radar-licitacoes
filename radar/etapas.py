@@ -154,12 +154,16 @@ def avaliar(x, agora):
     if grupo == "lendo":
         return "identificar", False, "O robô vai ler o edital na próxima rodada."
     if fase is None:
-        if grupo == "sem_leitura":
+        ex = x.get("ex")
+        if ex is None and grupo != "sem_leitura":
+            if x.get("antes") == "identificar" and x.get("dias", 0) >= 1:
+                return "identificar", True, "O robô não conseguiu ler o edital em um dia. Abra e confira o que ele pede."
+            return "identificar", False, "O robô está lendo o edital. Quando terminar, você decide aqui com tudo na tela."
+        if ex and not ex["lida"] or grupo == "sem_leitura" and not ex:
             return "identificar", True, "O robô não conseguiu ler o edital. Abra e confira o que ele pede."
         if not x["modulos"]:
             return "apontar", True, "O radar não reconheceu nenhum sistema nosso no texto. Confira o edital e decida."
-        vai = ((x.get("ex") or {}).get("presenca") or {}).get("resposta") == "sim"
-        return "apontar", True, f"Decidir se vai disputar{ate}." + " O edital exige ir até o local." * vai
+        return "apontar", True, f"Decidir se vai disputar{ate}."
     n_falta = len(faltas(x.get("ex"))[0])
     if n_falta and not x["faltam"]:
         return "construir", True, ("Falta construir 1 exigência do edital" if n_falta == 1
@@ -223,7 +227,9 @@ def ler(conn, agora=None):
         "SELECT DISTINCT ON (compra_id) compra_id, etapa, quando, motivo FROM etapas_log ORDER BY compra_id, id DESC").fetchall()}
     for x in lista:
         pedidos = x.pop("modulos_manual") or modulos.modulos_pedidos(x["objeto"], x.pop("itens", ""))
-        _, x["faltam"] = modulos.situacao(pedidos, est)
+        _, faltam = modulos.situacao(pedidos, est)
+        x["faltam"] = [m for m in faltam if m not in modulos.SERVICO]
+        x["montar"] = [m for m in faltam if m in modulos.SERVICO]
         x["modulos"] = [m for m in pedidos if m != modulos.FORA]
         x["titulo"] = rotulos.compra(x["objeto"], x["modulos"])
         x["quem"] = rotulos.orgao(x["orgao"], x["unidade"], x["municipio"], x["uf"])
@@ -234,10 +240,10 @@ def ler(conn, agora=None):
         x["cob"] = cobranca(x["contrato"], x["notas"], agora.date()) if x["contrato"] else None
         antes, desde, x["motivo"] = ult.get(x["id"], (None, agora, None))
         x["dias"] = (agora - desde).days
+        x["antes"] = antes
         x["etapa"], x["voce"], x["passo"] = avaliar(x, agora)
         if x["etapa"] != antes:
             x["dias"] = 0
-        x["antes"] = antes
     # primeiro o que depende de você; dentro disso, o prazo de proposta mais perto e o que está parado há mais tempo
     lista.sort(key=lambda x: (not x["voce"], x["encerramento"] if x["encerramento"] and x["encerramento"] > agora else agora
                               + timedelta(days=3650), -x["dias"]))

@@ -147,7 +147,7 @@
 <section class="panel" id="modulos">
   <h2>Sistemas que ela pede</h2>
   {% if c.lcc.modulos %}<ul class="check">{% for m in c.lcc.modulos %}<li><span style="flex:1">{{ m }}</span>
-    <span class="badge {{ 'b-warn' if m in c.lcc.modulos_faltam else 'b-ok' }}">{{ 'Falta construir' if m in c.lcc.modulos_faltam else 'Pronto' }}</span></li>{% endfor %}</ul>
+    <span class="badge {{ 'b-warn' if m in c.lcc.modulos_faltam else 'b-ok' }}">{{ 'Serviço a contratar' if m in servico_modulos else ('Falta construir' if m in c.lcc.modulos_faltam else 'Pronto') }}</span></li>{% endfor %}</ul>
   {% else %}<div class="small muted">O radar não reconheceu nenhum módulo nosso no texto. Confira no edital.</div>{% endif %}
 </section>
 

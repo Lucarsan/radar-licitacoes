@@ -1,5 +1,6 @@
 """Etapas (radar/etapas.py): onde cada licitação está, quem precisa agir, notas do contrato e resultado automático."""
 from datetime import date, datetime, timedelta
+from types import SimpleNamespace
 
 from radar import etapas
 
@@ -9,7 +10,8 @@ HOJE = AGORA.date()
 
 def lic(**k):
     return dict(dict(fase=None, encerramento=AGORA + timedelta(days=3), situacao="Divulgada", descartada=False,
-                     lcc=dict(grupo="entrava", juntar=[]), modulos=["Site oficial"], faltam=[], contrato=None, cob=None, dias=0), **k)
+                     lcc=dict(grupo="entrava", juntar=[]), modulos=["Site oficial"], faltam=[], contrato=None, cob=None, dias=0,
+                     ex=dict(lida=True, exigencias=[])), **k)
 
 
 def onde(**k):
@@ -30,13 +32,20 @@ def nota(periodo, vence, recebida=None):
 
 def test_do_edital_a_proposta():
     assert onde(lcc=dict(grupo="lendo", juntar=None)) == ("identificar", False)
-    assert onde(lcc=dict(grupo="sem_leitura", juntar=None)) == ("identificar", True)
     assert onde() == ("apontar", True)
     assert onde(fase="interesse", faltam=["Frota"]) == ("construir", True)
     assert onde(fase="interesse", ex=dict(exigencias=[dict(situacao="falta", modulo="Frota")])) == ("construir", True)
     assert onde(fase="interesse", ex=dict(exigencias=[dict(situacao="falta", tipo="Pessoa nossa no local")])) == ("participar", True)
     assert onde(fase="interesse") == ("participar", True)
     assert onde(fase="proposta") == ("participar", False)
+
+
+def test_so_pede_decisao_com_o_edital_lido():
+    assert onde(ex=None) == ("identificar", False)
+    assert onde(ex=None, antes="identificar", dias=1) == ("identificar", True)      # não fica preso se o robô falhar
+    assert onde(ex=None, lcc=dict(grupo="sem_leitura", juntar=None)) == ("identificar", True)
+    assert onde(ex=dict(lida=False, exigencias=[])) == ("identificar", True)
+    assert onde(lcc=dict(grupo="sem_leitura", juntar=None)) == ("apontar", True)    # leu as exigências, só não achou os documentos
 
 
 def test_prazo_que_passou():
@@ -89,5 +98,17 @@ def test_resultado_oficial():
 
 
 def test_presenca_aparece_na_hora_de_decidir():
-    ex = dict(presenca=dict(resposta="sim"), exigencias=[])
-    assert "exige ir até o local" in etapas.avaliar(lic(ex=ex), AGORA)[2]
+    """O quadro em cima dos botões responde se precisa ir lá, quando paga e o que falta."""
+    from radar import web
+    ex = dict(lida=True, exigencias=[], contagem=dict(conferir=3), contradicoes=["A pág. 1 diz X e a pág. 2 diz Y"],
+              presenca=dict(resposta="sim", frase="Sim, antes de receber: treinamento"), pagamento=dict(frase="Paga em 30 dias"))
+    x = lic(ex=ex, id="1", titulo="Site", quem="Câmara", etapa="apontar", voce=True, passo="Decidir", notas=[], a_construir=[], por_fora=[],
+            montar=[], valor=None, link=None, km=500, checklist=[], prazos=[], anotacoes=None, proposta=None, total=None, meses=12, motivo=None)
+    pagina = lambda: web.tpl.env.get_template("etapas.html").render(  # noqa: E731
+        etapas=etapas.ETAPAS, fim=etapas.FIM, nomes=etapas.NOME, por={k: [] for k in etapas.NOME}, vivas=[x], lista=[x], sel=x, e="",
+        agora=AGORA, hoje=HOJE, rastreadas=1, no_radar=1, coleta=None, n_voce=1, receber=0, recebido=0, na_disputa=etapas._NA_DISPUTA,
+        ganhou=etapas._GANHOU, request=SimpleNamespace(url=SimpleNamespace(path="/etapas"), query_params={}), saude_coleta=lambda: None)
+    html = pagina()
+    assert html.index("Precisa ir lá?") < html.index("Sim, antes de receber: treinamento") < html.index("Paga em 30 dias") < html.index("Vou disputar")
+    x.update(ex=None, etapa="identificar", voce=False)
+    assert "Vou disputar" not in pagina()

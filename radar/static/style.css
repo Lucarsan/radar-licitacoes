@@ -565,3 +565,13 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .exig-g{margin-top:10px}
 .exig-g summary{cursor:pointer;font-weight:700;padding:6px 0}
 .f-mods li.neutro span{color:inherit}
+
+/* o que pesa na decisão, em cima dos botões */
+.et-decidir{margin:0;display:flex;flex-direction:column;background:#fff;border-radius:14px;padding:4px 16px}
+.et-decidir>div{display:grid;grid-template-columns:170px 1fr;gap:4px 14px;padding:11px 0}
+.et-decidir>div+div{border-top:1px solid var(--line)}
+.et-decidir dt{font-weight:700}
+.et-decidir dd{margin:0;overflow-wrap:anywhere}
+.et-decidir .ruim dd{color:var(--bad);font-weight:600}
+.et-decidir .bom dd{color:var(--ok);font-weight:600}
+@media(max-width:640px){.et-decidir>div{grid-template-columns:1fr}}

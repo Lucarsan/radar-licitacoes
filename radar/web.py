@@ -39,6 +39,7 @@ async def _produtos_desligados(req: Request, call_next):
 
 
 tpl = Jinja2Templates(directory=AQUI / "templates")
+tpl.env.globals["servico_modulos"] = modulos.SERVICO
 tpl.env.globals.update(produtos=PRODUTOS_LIGADO, brl=brl, pct=pct, dt=dt, num=num, falta=falta, link_pncp=pncp.link_pncp)
 seguranca = HTTPBasic(realm="Radar de Licitacoes")
 
@@ -1098,6 +1099,7 @@ def acompanhar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)
     # o que eu acompanho entra no raio-X: depois da disputa, o robô traz quem ganhou e por quanto
     conn.execute("INSERT INTO observadas(compra_id, motivo) VALUES (%s, 'acompanhando') ON CONFLICT DO NOTHING", (cid,))
     conn.commit()
+    _ler_edital_agora(conn, cid)
     return voltar(req, f"/compra/{cid}")
 
 
@@ -1250,6 +1252,13 @@ def descartar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao))
 LUGARES = ("radar", "selecionadas", "removidas")
 
 
+def _ler_edital_agora(conn, cid):
+    """Selecionou uma que ainda não foi lida: o robô do GitHub lê só ela já, sem esperar a rodada do coletor."""
+    if conn.execute("SELECT 1 FROM exigencias_lidas WHERE compra_id=%s", (cid,)).fetchone():
+        return
+    threading.Thread(target=_pedir_ao_github, args=("exigencias.yml", {"id": cid}), daemon=True).start()
+
+
 def _por_no_lugar(conn, cid, lugar):
     """Onde a licitação aparece: na primeira visão, em Selecionadas ou nas removidas. Vale para as cópias dela no PNCP."""
     conn.execute("UPDATE compras SET descartada=%s, selecionada=%s WHERE id=%s OR duplicata_de=%s",
@@ -1264,6 +1273,8 @@ def mudar_lugar(cid: str, lugar: str = Form(...), u=Depends(usuario), conn=Depen
         raise HTTPException(400, "Lugar desconhecido")
     _compra(conn, cid)
     _por_no_lugar(conn, cid, lugar)
+    if lugar == "selecionadas":
+        _ler_edital_agora(conn, cid)
     return Response(status_code=204)
 
 
@@ -1361,7 +1372,7 @@ def _detalhe_etapa(conn, cid, cfg):
     ganho = conn.execute("""SELECT sum(valor_unit * quantidade) FROM resultados_item WHERE compra_id=%s
                             AND regexp_replace(cnpj, '\D', '', 'g') = %s AND coalesce(situacao, '') NOT ILIKE 'cancel%%'""",
                          (cid, cnpj)).fetchone()[0] if cnpj else None
-    return dict(checklist=list(a[0] or []) if a else [], anotacoes=a[1] if a else None, proposta=a[2] if a else None, prazos=prazos,
+    return dict(km=_distancias(conn, cfg).get(c["ibge"]), checklist=list(a[0] or []) if a else [], anotacoes=a[1] if a else None, proposta=a[2] if a else None, prazos=prazos,
                 link=c["link"], total=ganho or (a[2] if a else None), meses=c["valor_edital_meses"] or 12)
 
 
@@ -1960,26 +1971,30 @@ def portal_apagar(req: Request, pid: int, u=Depends(usuario), conn=Depends(conex
 
 
 
-def _disparar_github(o_que, dias=None):
-    """Manda o GitHub Actions rodar a busca (o servidor do painel é fraco e dorme no meio do serviço).
-    Precisa da variável GITHUB_TOKEN no Render (token com permissão de Actions neste repositório)."""
+def _pedir_ao_github(workflow, inputs=None):
+    """True se o GitHub aceitou rodar o workflow."""
     import urllib.request
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
-        return None
+        return False
     repo = os.environ.get("GITHUB_REPO", "Lucarsan/radar-licitacoes")
-    wf = "precos.yml" if o_que == "precos" else "coletor.yml"
-    corpo = {"ref": "main"}
-    if o_que == "precos" and dias:
-        corpo["inputs"] = {"dias": str(dias)}
-    r = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/workflows/{wf}/dispatches",
-                               data=json.dumps(corpo).encode(), method="POST",
+    r = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/workflows/{workflow}/dispatches",
+                               data=json.dumps({"ref": "main", **({"inputs": inputs} if inputs else {})}).encode(), method="POST",
                                headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
                                         "X-GitHub-Api-Version": "2022-11-28"})
     try:
         urllib.request.urlopen(r, timeout=20).close()
+        return True
     except Exception as ex:  # noqa: BLE001
-        print("GitHub não aceitou o disparo; rodando aqui mesmo:", ex)
+        print("GitHub não aceitou o disparo de", workflow, ex, flush=True)
+        return False
+
+
+def _disparar_github(o_que, dias=None):
+    """Manda o GitHub Actions rodar a busca (o servidor do painel é fraco e dorme no meio do serviço).
+    Precisa da variável GITHUB_TOKEN no Render (token com permissão de Actions neste repositório)."""
+    if not _pedir_ao_github("precos.yml" if o_que == "precos" else "coletor.yml",
+                            {"dias": str(dias)} if o_que == "precos" and dias else None):
         return None
     nome = "Atualizar preço vencedor" if o_que == "precos" else "Buscar licitações no PNCP"
     agora = db.agora()
