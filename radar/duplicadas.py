@@ -136,6 +136,9 @@ def marcar(conn):
                       AND NOT EXISTS (SELECT 1 FROM acompanhamento x WHERE x.compra_id = d.de)""", (m2a.PREFIXO + "%",))
     conn.execute("""UPDATE prazos p SET compra_id = d.de FROM _dup d
                     WHERE p.compra_id = d.id AND d.de IS NOT NULL AND d.id LIKE %s""", (m2a.PREFIXO + "%",))
+    conn.execute("""UPDATE contratos t SET compra_id = d.de FROM _dup d
+                    WHERE t.compra_id = d.id AND d.de IS NOT NULL AND d.id LIKE %s
+                      AND NOT EXISTS (SELECT 1 FROM contratos x WHERE x.compra_id = d.de)""", (m2a.PREFIXO + "%",))
     conn.execute("""UPDATE compras p SET notificado_sistema = true FROM compras d
                     WHERE d.duplicata_de = p.id AND d.id LIKE %s AND d.notificado_sistema AND NOT p.notificado_sistema""",
                  (m2a.PREFIXO + "%",))

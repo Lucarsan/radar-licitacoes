@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css?v=8">
+<link rel="stylesheet" href="/static/style.css?v=9">
 <script src="/static/menus.js?v=2" defer></script>
 {% block cabeca %}{% endblock %}
 </head>
@@ -16,9 +16,9 @@
 {% set na_compra = p.startswith('/compra') %}
 {% set paginas = [
   ('/', 'Oportunidades', p == '/' or (na_compra and not menu_encerrada)),
+  ('/etapas', 'Etapas', p.startswith('/etapas')),
   ('/plano', 'Plano de ação', p.startswith('/plano')),
   ('/encerradas', 'Encerradas', p.startswith('/encerradas') or (na_compra and menu_encerrada)),
-  ('/acompanhamento', 'Acompanhando', p.startswith('/acompanhamento')),
   ('/raiox', 'Raio-X', p.startswith('/raiox')),
   ('/modulos', 'Módulos', p.startswith('/modulos')),
   ('/documentos', 'Documentos', p.startswith('/documentos')),

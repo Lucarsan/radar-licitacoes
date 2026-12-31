@@ -13,7 +13,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, duplicadas, estados, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
+from . import db, duplicadas, estados, etapas, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -312,10 +312,11 @@ def resumo_manha(conn, cfg):
                            AND validade <= %s ORDER BY validade""", (agora.date() + timedelta(days=15),)).fetchall()
     if docs:
         linhas += ["", "<b>Documentos vencendo</b>"] + [f"{v.strftime('%d/%m')} {e(n)}" for n, v in docs]
-    fases = conn.execute("""SELECT a.fase, count(*) FROM acompanhamento a JOIN compras c ON c.id=a.compra_id
-                            WHERE c.eh_sistema IS NOT FALSE GROUP BY a.fase""").fetchall()
-    if fases:
-        linhas += ["", "Acompanhando: " + ", ".join(f"{n} em {f}" for f, n in fases)]
+    try:
+        linhas += etapas.linhas_resumo(conn)
+    except Exception as ex:
+        conn.rollback()
+        print("resumo das etapas falhou:", ex)
     if PAINEL:
         linhas += ["", f'<a href="{PAINEL}">Abrir o painel</a>']
     telegram.enviar(conn, "\n".join(linhas))
@@ -435,6 +436,11 @@ def rodar():
         except Exception as ex:
             conn.rollback()
             print("raio-x falhou:", ex)
+        try:  # depois do raio-x, que acabou de trazer os resultados: ganhou, perdeu e a etapa de cada uma
+            print("etapas:", etapas.rodada(conn, cfg, telegram.enviar), "licitações mudaram de etapa")
+        except Exception as ex:
+            conn.rollback()
+            print("etapas falhou:", ex)
         com_match = conn.execute("SELECT count(DISTINCT compra_id) FROM matches").fetchone()[0]
         conn.execute("UPDATE coletas SET fim=now(), novas=%s, com_match=%s, alertas=%s WHERE id=%s",
                      (len(novas), com_match, alertas, cid))
