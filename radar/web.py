@@ -340,9 +340,9 @@ def _resumo_lcc(lista):
 
 
 def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
-    """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias. Traz também as removidas
-    (o["lugar"] diz onde cada uma aparece). A que você selecionou aparece sempre, mesmo que mude o filtro, o estado marcado
-    ou o órgão revogue: quem tira de lá é você."""
+    """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias. Traz também as descartadas
+    (o["lugar"] diz onde cada uma aparece). A que você selecionou ou descartou continua na tela até o prazo acabar, mesmo que mude
+    o filtro ou o estado marcado; a selecionada, mesmo que o órgão revogue."""
     mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) \
         or list(cfg.get("modalidades") or [8, 6, 7]) + servicos.MODALIDADES_EXTRAS
     rows = conn.execute("""
@@ -352,11 +352,12 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
                c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
                c.plataforma, c.cnpj, c.ano, c.seq, """ + VALOR_SQL + """ valor_estimado, c.srp, a.fase,
                c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses, c.uf,
-               CASE WHEN c.descartada THEN 'removidas' WHEN c.selecionada THEN 'selecionadas' ELSE 'radar' END, c.situacao
+               CASE WHEN c.descartada THEN 'descartadas' WHEN c.selecionada THEN 'selecionadas' ELSE 'radar' END, c.situacao,
+               c.motivo_descarte
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
         WHERE c.encerramento > %(agora)s AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
-          AND ((c.selecionada AND NOT c.descartada) OR (coalesce(c.uf, 'CE') = ANY(%(ufs)s) AND """ + db.VIVA_SQL + """))""",
+          AND ((c.selecionada AND NOT c.descartada) OR ((c.descartada OR coalesce(c.uf, 'CE') = ANY(%(ufs)s)) AND """ + db.VIVA_SQL + """))""",
         dict(agora=agora, mods=mods, q=q, ql=f"%{q}%", ufs=estados.marcados(cfg))).fetchall()
     dist = _distancias(conn, cfg)
     raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
@@ -367,12 +368,12 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
         if chave not in _CLASSE:
             _CLASSE[chave] = servicos.classificar(r[2], r[3])
         cs = _CLASSE[chave]
-        fica = r[-2] == "selecionadas"
+        fica = r[-3] != "radar"
         if not fica and (not cs or (alvo and not alvo & set(cs))):
             continue
         o = dict(zip(["id", "objeto", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento",
                       "link", "plataforma", "cnpj", "ano", "seq", "valor", "srp", "fase", "valor_edital", "valor_edital_tipo",
-                      "valor_edital_meses", "uf", "lugar", "situacao"], (r[0], r[2]) + tuple(r[4:])))
+                      "valor_edital_meses", "uf", "lugar", "situacao", "motivo"], (r[0], r[2]) + tuple(r[4:])))
         o["valor_pncp"] = o["valor"]
         o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
         o["km"] = dist.get(o["ibge"])
@@ -430,7 +431,11 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     _marcar_lcc(conn, lista)
     lista.sort(key=lambda o: o["encerramento"])
     onde = _no_mapa(conn, lista)
+    presenca = dict(conn.execute("""SELECT compra_id, dados->'presenca'->>'frase' FROM exigencias_lidas
+                                    WHERE compra_id = ANY(%s) AND dados->'presenca'->>'resposta' = 'sim'""",
+                                 ([o["id"] for o in lista],)).fetchall())
     for o in lista:
+        o["presenca"] = presenca.get(o["id"], "")
         o["tipo"] = tipo_compra(o["modalidade"])
         o["segundos"] = (o["encerramento"] - agora).total_seconds()
         o["prazo"] = o["situacao"].lower() if o["situacao"] in ("Revogada", "Anulada") else falta(o["encerramento"], agora)
@@ -440,7 +445,7 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     ultima, abertas = _ultima_busca(conn, agora)
     return render(req, "servicos.html", lista=lista, q=q, raio=raio or str(int(cfg.get("raio_km") or 0)), tipo=tipo,
                   ordem=ordem, ordens=ORDENS_SERV, tipos=TIPOS, modo=modo, acessos=ACESSOS, lcc=lcc, resumo_lcc=_resumo_lcc([o for o in lista if o["lugar"] == "radar"]),
-                  sel=c, agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"), **_estados_tela(conn, cfg))
+                  sel=c, motivos=_motivos(conn), agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"), **_estados_tela(conn, cfg))
 
 
 def _estados_tela(conn, cfg):
@@ -732,7 +737,7 @@ async def compra_modulos(req: Request, cid: str, u=Depends(usuario), conn=Depend
 def _compra(conn, cid):
     r = conn.execute(f"""SELECT c.id, c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento,
                         c.abertura, c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.srp, c.numero,
-                        c.situacao, c.descartada, c.processo, c.modalidade_id, c.valor_edital, c.valor_edital_tipo,
+                        c.situacao, c.descartada, c.motivo_descarte, c.processo, c.modalidade_id, c.valor_edital, c.valor_edital_tipo,
                         c.valor_edital_meses, c.valor_edital_trecho, c.valor_edital_fonte, c.valor_edital_ok, c.duplicata_de,
                         c.subitens_ok, {encerradas.ACESSO_SQL}, p.prazo, p.trecho_prazo, p.fonte, c.uf
                         FROM compras c {encerradas.ACESSO_JOIN} WHERE c.id=%s""", (cid,)).fetchone()
@@ -740,7 +745,7 @@ def _compra(conn, cid):
         raise HTTPException(404, "Licitação não encontrada")
     c = dict(zip(["id", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento", "abertura",
                   "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
-                  "descartada", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
+                  "descartada", "motivo_descarte", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
                   "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de", "subitens_ok",
                   "acesso", "acesso_prazo", "acesso_trecho", "acesso_fonte", "uf"], r))
     c["acesso_nome"] = encerradas.ACESSO_NOME.get(c["acesso"], c["acesso"])
@@ -949,7 +954,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     aberta = c["encerramento"] and c["encerramento"] > db.agora()
     papeis = papelada.montar(ex["papelada"], exige, papelada.dados(conn), c["encerramento"], db.agora()) if ex and ex.get("papelada") else []
     ven = vencer.montar(conn, c, cfg, " | ".join(i[1] or "" for i in itens), hab, ex, c["lcc"]["modulos"]) if aberta else None
-    return render(req, "compra.html", ven=ven, c=c, a=a, itens=itens, casados=casados, lista=lista,
+    return render(req, "compra.html", motivos=_motivos(conn), ven=ven, c=c, a=a, itens=itens, casados=casados, lista=lista,
                   sel=sel, part=part, msgs=msgs, total_part=total_part, arqs=arqs, ac=ac, prazos=prazos, notas=notas,
                   sugestoes=sugestoes, cats_serv=cats_serv,
                   fases=FASES, fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, mm=mm,
@@ -1296,13 +1301,27 @@ def prazo_feito(req: Request, pid: int, u=Depends(usuario), conn=Depends(conexao
 
 
 @app.post("/compra/{cid:path}/descartar")
-def descartar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
-    """Remover do radar / voltar a mostrar, na página da licitação."""
-    _por_no_lugar(conn, cid, "radar" if _compra(conn, cid)["descartada"] else "removidas")
+def descartar(req: Request, cid: str, motivo: str = Form(""), outro: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    """Descartar (com o motivo) / voltar ao radar, na página da licitação."""
+    _por_no_lugar(conn, cid, "radar" if _compra(conn, cid)["descartada"] else "descartadas", outro.strip() or motivo)
     return voltar(req)
 
 
-LUGARES = ("radar", "selecionadas", "removidas")
+LUGARES = ("radar", "selecionadas", "descartadas")
+MOTIVO_INICIAL = "Exige presença física"   # os outros aparecem conforme ele usa
+
+
+def _motivos(conn):
+    """[(motivo, vezes)] de descarte já usados, do mais usado para o menos; viram botões prontos no X."""
+    usados = conn.execute("""SELECT motivo_descarte, count(*) FROM compras WHERE descartada AND duplicata_de IS NULL
+                             AND motivo_descarte IS NOT NULL GROUP BY 1 ORDER BY 2 DESC, 1""").fetchall()
+    return usados + ([] if any(norm(m) == norm(MOTIVO_INICIAL) for m, _ in usados) else [(MOTIVO_INICIAL, 0)])
+
+
+def _motivo_igual(texto, usados):
+    """"presenca fisica" e "Presença física" são o mesmo motivo: fica a escrita que já existe."""
+    texto = re.sub(r"\s+", " ", texto or "").strip()[:80]
+    return next((m for m, _ in usados if norm(m) == norm(texto)), texto[:1].upper() + texto[1:]) or None
 
 
 def _ler_edital_agora(conn, cid):
@@ -1312,20 +1331,21 @@ def _ler_edital_agora(conn, cid):
     threading.Thread(target=_pedir_ao_github, args=("exigencias.yml", {"id": cid}), daemon=True).start()
 
 
-def _por_no_lugar(conn, cid, lugar):
-    """Onde a licitação aparece: na primeira visão, em Selecionadas ou nas removidas. Vale para as cópias dela no PNCP."""
-    conn.execute("UPDATE compras SET descartada=%s, selecionada=%s WHERE id=%s OR duplicata_de=%s",
-                 (lugar == "removidas", lugar == "selecionadas", cid, cid))
+def _por_no_lugar(conn, cid, lugar, motivo=""):
+    """Onde a licitação aparece: na primeira visão, em Selecionadas ou no fim da lista (descartada). Vale para as cópias dela no PNCP."""
+    conn.execute("UPDATE compras SET descartada=%s, selecionada=%s, motivo_descarte=%s WHERE id=%s OR duplicata_de=%s",
+                 (lugar == "descartadas", lugar == "selecionadas",
+                  _motivo_igual(motivo, _motivos(conn)) if lugar == "descartadas" else None, cid, cid))
     conn.commit()
 
 
 @app.post("/compra/{cid:path}/lugar")
-def mudar_lugar(cid: str, lugar: str = Form(...), u=Depends(usuario), conn=Depends(conexao)):
-    """Caixinha e botão Remover das Oportunidades (static/mapa.js)."""
+def mudar_lugar(cid: str, lugar: str = Form(...), motivo: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    """Caixinha e X das Oportunidades (static/mapa.js)."""
     if lugar not in LUGARES:
         raise HTTPException(400, "Lugar desconhecido")
     _compra(conn, cid)
-    _por_no_lugar(conn, cid, lugar)
+    _por_no_lugar(conn, cid, lugar, motivo)
     if lugar == "selecionadas":
         _ler_edital_agora(conn, cid)
     return Response(status_code=204)

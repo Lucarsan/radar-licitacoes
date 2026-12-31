@@ -7,15 +7,15 @@
   var NS = "http://www.w3.org/2000/svg", caixa;   // caixa = [x0, y0, x1, y1] dos estados marcados
   var URGENTE = 2 * 86400, CHAMANDO = 86400;
   var celular = matchMedia("(max-width:900px)");
-  var L = Array.prototype.map.call(lista.querySelectorAll(".car"), function (el) {
+  var L = Array.prototype.map.call(document.querySelectorAll("#lista .car"), function (el) {
     var d = el.dataset;
-    return { el: el, lin: el.parentNode, lugar: d.lugar, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, seg: +d.seg,
+    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, seg: +d.seg,
       ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
       x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
   });
-  var visiveis = [], sel = null, grupos = [];
-  var ver = new URLSearchParams(location.search).get("ver");   // qual painel está aberto: radar, selecionadas ou removidas
-  if (ver !== "selecionadas" && ver !== "removidas") ver = "radar";
+  var visiveis = [], descartadas = [], sel = null, grupos = [];   // as descartadas ficam no fim da lista, fora da conta e do mapa
+  var ver = new URLSearchParams(location.search).get("ver");   // qual painel está aberto: radar ou selecionadas
+  if (ver !== "selecionadas") ver = "radar";
 
   /* ---------- filtros ---------- */
   function semAcento(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
@@ -31,30 +31,36 @@
     var termos = semAcento(campo("q")).split(/\s+/).filter(Boolean), raio = +campo("raio"), modo = campo("modo"), lcc = campo("lcc"),
         tipo = campo("tipo"), ordem = campo("ordem");
     var aqui = L.filter(function (o) { return o.lugar === ver; });
-    var antesDoTipo = aqui.filter(function (o) {
+    function serve(o) {
       return termos.every(function (t) { return o.busca.indexOf(t) >= 0; }) && (!raio || o.km === null || o.km <= raio) &&
         (!modo || o.modo === modo) && (!lcc || o.lcc === lcc);
-    });
+    }
+    var antesDoTipo = aqui.filter(serve);
     form.querySelectorAll("[data-conta]").forEach(function (i) {
       var t = i.dataset.conta;
       i.textContent = antesDoTipo.filter(function (o) { return !t || o.tipo === t; }).length;
     });
-    visiveis = antesDoTipo.filter(function (o) { return !tipo || o.tipo === tipo; });
-    visiveis.sort(ordem === "valor" ? function (a, b) { return b.valor - a.valor; }
+    function doTipo(o) { return !tipo || o.tipo === tipo; }
+    var naOrdem = (ordem === "valor" ? function (a, b) { return b.valor - a.valor; }
       : ordem === "perto" ? function (a, b) { return (a.km === null ? 9999 : a.km) - (b.km === null ? 9999 : b.km) || a.seg - b.seg; }
       : function (a, b) { return a.seg - b.seg; });
+    visiveis = antesDoTipo.filter(doTipo).sort(naOrdem);
+    descartadas = ver === "radar" ? L.filter(function (o) { return o.lugar === "descartadas" && serve(o) && doTipo(o); }).sort(naOrdem) : [];
     L.forEach(function (o) { o.lin.hidden = true; });
+    descartadas.forEach(function (o) { o.lin.hidden = false; document.getElementById("lista-fora").appendChild(o.lin); });
+    document.getElementById("fora").hidden = !descartadas.length;
+    document.querySelector("#fora i").textContent = descartadas.length;
     visiveis.forEach(function (o) { o.lin.hidden = false; lista.appendChild(o.lin); });
     document.getElementById("vazio").hidden = visiveis.length > 0 || (ver !== "radar" && !aqui.length);
     document.getElementById("sem-selecionadas").hidden = ver !== "selecionadas" || aqui.length > 0;
     paineis();
     var soma = visiveis.reduce(function (s, o) { return s + o.valor; }, 0), semana = visiveis.filter(function (o) { return o.seg < 7 * 86400; }).length;
     document.getElementById("soma").textContent = !visiveis.length ? "" :
-      visiveis.length + (ver === "radar" ? " aberta" : ver === "selecionadas" ? " selecionada" : " removida") + (visiveis.length === 1 ? "" : "s") + (soma ? ", " + curto(soma) + " somados" : "") +
+      visiveis.length + (ver === "radar" ? " aberta" : " selecionada") + (visiveis.length === 1 ? "" : "s") + (soma ? ", " + curto(soma) + " somados" : "") +
       (semana ? ". " + semana + (semana === 1 ? " fecha" : " fecham") + " em 7 dias." : ".");
     var n = (raio ? 1 : 0) + (modo ? 1 : 0) + (lcc ? 1 : 0), marca = document.getElementById("n-filtros");
     marca.hidden = !n; marca.textContent = n;
-    if (sel && visiveis.indexOf(sel) < 0) escolher(null);
+    if (sel && visiveis.concat(descartadas).indexOf(sel) < 0) escolher(null);
     endereco();
     agrupar();
     desenhar();
@@ -81,16 +87,14 @@
     filtrar();
   }
 
-  /* ---------- selecionar e remover ---------- */
+  /* ---------- selecionar e descartar ---------- */
   function quantas(lugar) { return L.filter(function (o) { return o.lugar === lugar; }).length; }
   function paineis() {
-    var b = document.getElementById("ver-selecionadas"), n = quantas("selecionadas"), fora = quantas("removidas");
+    var b = document.getElementById("ver-selecionadas"), n = quantas("selecionadas");
     b.setAttribute("aria-pressed", ver === "selecionadas" ? "true" : "false");
     document.getElementById("n-selecionadas").textContent = n || "";
     palco.dataset.ver = ver;
-    document.getElementById("rodape-lista").hidden = ver === "radar" && !fora;
-    document.getElementById("ver-outras").textContent = ver !== "radar" ? "Voltar ao radar"
-      : fora === 1 ? "Ver a removida" : "Ver as " + fora + " removidas";
+    document.getElementById("rodape-lista").hidden = ver === "radar";
   }
   function abrirPainel(qual) {
     ver = qual;
@@ -112,30 +116,101 @@
     aviso.hidden = true;
     if (desfazer) desfazer();
   });
+  /* O X pergunta o motivo. Os já usados viram botões, do mais usado para o menos. */
+  var caixa_m = document.getElementById("motivos"), prontos = caixa_m.querySelector(".prontos"), descartando = null, dono = null,
+      usados = JSON.parse(caixa_m.dataset.usados).map(function (m) { return { t: m[0], n: m[1] }; });
+  function chave(t) { return semAcento(t).replace(/\s+/g, " ").trim(); }
+  function motivoIgual(t) {
+    t = t.replace(/\s+/g, " ").trim();
+    var u = usados.find(function (m) { return chave(m.t) === chave(t); });
+    return u ? u.t : t.charAt(0).toUpperCase() + t.slice(1);
+  }
+  function contar(t, quanto) {
+    if (!t) return;
+    var u = usados.find(function (m) { return m.t === t; });
+    if (!u) usados.push(u = { t: t, n: 0 });
+    u.n = Math.max(0, u.n + quanto);
+  }
+  function perguntar(o, botao) {
+    descartando = o; dono = botao;
+    var lido = document.getElementById("m-edital");
+    lido.hidden = !o.presenca;
+    lido.textContent = "Presença física no edital: " + o.presenca.charAt(0).toLowerCase() + o.presenca.slice(1) + ".";
+    prontos.textContent = "";
+    usados.slice().sort(function (a, b) { return b.n - a.n; }).slice(0, 8).forEach(function (m) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = m.t;
+      b.setAttribute("aria-pressed", o.lugar === "descartadas" && o.motivo === m.t ? "true" : "false");
+      b.addEventListener("click", function () { responder(m.t); });
+      prontos.appendChild(b);
+    });
+    caixa_m.reset();
+    caixa_m.querySelector(".outro button").textContent = o.lugar === "descartadas" ? "Salvar" : "Descartar";
+    caixa_m.hidden = false;
+    var r = botao.getBoundingClientRect(), w = caixa_m.offsetWidth, h = caixa_m.offsetHeight;
+    caixa_m.style.left = Math.max(12, Math.min(r.right - w, innerWidth - w - 12)) + "px";
+    caixa_m.style.top = Math.max(12, r.bottom + 6 + h > innerHeight - 12 ? r.top - h - 6 : r.bottom + 6) + "px";
+    (celular.matches ? prontos.firstElementChild : caixa_m.elements.outro).focus({ preventScroll: true });   // no celular não abre o teclado à toa
+  }
+  function fecharMotivos(foco) {
+    if (caixa_m.hidden) return;
+    caixa_m.hidden = true;
+    if (foco && dono) dono.focus();
+  }
+  function responder(t) {
+    fecharMotivos();
+    levar(descartando, "descartadas", motivoIgual(t));
+  }
+  caixa_m.addEventListener("submit", function (ev) { ev.preventDefault(); responder(caixa_m.elements.outro.value); });
+  document.addEventListener("pointerdown", function (ev) { if (!caixa_m.contains(ev.target)) fecharMotivos(); });
+  painel.addEventListener("scroll", function () { fecharMotivos(); });
+  addEventListener("resize", function () { if (!celular.matches) fecharMotivos(); });
+
   // a linha some na hora; se o servidor não gravar, ela volta e a tela avisa
-  function levar(o, lugar, quieto) {
-    var de = o.lugar;
-    if (de === lugar) return;
-    colocar(o, lugar);
+  function levar(o, lugar, motivo, quieto) {
+    var de = o.lugar, antes = o.motivo;
+    motivo = lugar === "descartadas" ? motivo || "" : "";
+    if (de === lugar && antes === motivo) return;
+    colocar(o, lugar, motivo);
     aviso.hidden = true;
     (o.fila = (o.fila || Promise.resolve()).then(function () {   // um pedido por vez: desfazer rápido não chega antes
-      return fetch("/compra/" + o.id + "/lugar", { method: "POST", credentials: "same-origin", keepalive: true, body: new URLSearchParams({ lugar: lugar }) });
+      return fetch("/compra/" + o.id + "/lugar", { method: "POST", credentials: "same-origin", keepalive: true, body: new URLSearchParams({ lugar: lugar, motivo: motivo }) });
     }).then(function (r) { if (!r.ok) throw new Error(r.status); }).catch(function () {
-      if (o.lugar === lugar) colocar(o, de);
+      if (o.lugar === lugar && o.motivo === motivo) colocar(o, de, antes);
       avisar("Não deu para salvar. Tente de novo.");
     }));
-    if (!quieto) avisar(lugar === "selecionadas" ? "Foi para Selecionadas." : lugar === "removidas" ? "Removida do radar." : "Voltou ao radar.",
-      function () { levar(o, de, true); });
+    if (!quieto) avisar(lugar === "selecionadas" ? "Foi para Selecionadas." : lugar === "descartadas" ? (de === lugar ? "Motivo trocado." : "Foi para o fim da lista.") : "Voltou ao radar.",
+      function () { levar(o, de, antes, true); });
   }
-  function colocar(o, lugar) {
+  function colocar(o, lugar, motivo) {
     var i = visiveis.indexOf(o), era = sel === o;
-    o.lugar = lugar;
-    filtrar();
+    contar(o.motivo, -1); contar(motivo, 1);
+    o.lugar = lugar; o.motivo = motivo;
     marcar(o);
+    filtrar();
+    naFicha();
     // no computador a ficha passa para a próxima da lista; no celular ela fecha
-    if (era && i >= 0 && visiveis.length && !celular.matches) escolher(visiveis[Math.min(i, visiveis.length - 1)]);
+    if (era && i >= 0 && visiveis.length && !celular.matches && visiveis.indexOf(o) < 0) escolher(visiveis[Math.min(i, visiveis.length - 1)]);
+    else if (era && i >= 0 && visiveis.indexOf(o) < 0) escolher(null);
   }
-  function marcar(o) { o.lin.querySelector("input").checked = o.lugar === "selecionadas"; }
+  function marcar(o) {
+    var fora = o.lugar === "descartadas", x = o.lin.querySelector(".tirar"), m = o.lin.querySelector(".motivo");
+    o.lin.querySelector("input").checked = o.lugar === "selecionadas";
+    o.lin.classList.toggle("fora", fora);
+    x.textContent = fora ? "\u21BA" : "\u00D7";
+    x.title = fora ? "Voltar ao radar" : "Descartar";
+    x.setAttribute("aria-label", x.title + ": " + o.el.querySelector(".tt").textContent + ", " + o.quem);
+    m.hidden = !fora;
+    m.textContent = o.motivo || "Pôr o motivo";
+  }
+  function naFicha() {   // os botões e o motivo no quadro da direita seguem o lugar da licitação aberta
+    if (!sel) return;
+    ficha.dataset.em = sel.lugar;
+    var p = corpo.querySelector(".f-motivo");
+    if (!p) return;
+    p.hidden = sel.lugar !== "descartadas";
+    p.textContent = "Descartada" + (sel.motivo ? ": " + sel.motivo : "");
+  }
 
   /* ---------- ficha ---------- */
   var guardadas = {};
@@ -157,10 +232,11 @@
     ficha.hidden = !o;
     document.body.classList.toggle("com-ficha", !!o);
     if (o) {
+      ficha.dataset.em = o.lugar;
       var espera = setTimeout(function () { corpo.innerHTML = '<p class="muted">Abrindo…</p>'; }, 150);
       buscarFicha(o.id).then(function (html) {
         clearTimeout(espera);
-        if (sel === o) { corpo.innerHTML = html; ficha.scrollTop = 0; }
+        if (sel === o) { corpo.innerHTML = html; ficha.scrollTop = 0; naFicha(); }
       }, function () {
         clearTimeout(espera);
         if (sel !== o) return;
@@ -388,28 +464,33 @@
   montarMapa();
   L.forEach(marcar);
   function daLinha(el) { var n = el.closest(".lin"); return L.find(function (o) { return o.lin === n; }); }
-  lista.addEventListener("change", function (ev) {
-    levar(daLinha(ev.target), ev.target.checked ? "selecionadas" : "radar");
+  painel.addEventListener("change", function (ev) {
+    if (ev.target.closest(".lin")) levar(daLinha(ev.target), ev.target.checked ? "selecionadas" : "radar");
   });
-  lista.addEventListener("click", function (ev) {
-    if (ev.target.closest(".tirar")) levar(daLinha(ev.target), "removidas");
+  painel.addEventListener("click", function (ev) {
+    var b = ev.target.closest(".tirar, .motivo"), o = b && daLinha(b);
+    if (!o) return;
+    if (o.lugar === "descartadas" && b.matches(".tirar")) levar(o, "radar");
+    else perguntar(o, b);
   });
   corpo.addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-lugar]");
-    if (b && sel) levar(sel, b.dataset.lugar);
+    if (!b || !sel) return;
+    if (b.dataset.lugar === "descartadas") perguntar(sel, b); else levar(sel, b.dataset.lugar);
   });
   document.getElementById("ver-selecionadas").addEventListener("click", function () { abrirPainel(ver === "selecionadas" ? "radar" : "selecionadas"); });
-  document.getElementById("ver-outras").addEventListener("click", function () { abrirPainel(ver === "radar" ? "removidas" : "radar"); });
-  lista.addEventListener("click", function (ev) {
+  document.getElementById("voltar-radar").addEventListener("click", function () { abrirPainel("radar"); });
+  painel.addEventListener("click", function (ev) {
     var b = ev.target.closest(".car");
     if (b) escolher(L.find(function (o) { return o.el === b; }), "lista");
   });
-  lista.addEventListener("pointerover", function (ev) {   // adianta a ficha de quem está embaixo do mouse
+  painel.addEventListener("pointerover", function (ev) {   // adianta a ficha de quem está embaixo do mouse
     var b = ev.target.closest(".car");
     if (b && ev.pointerType === "mouse") buscarFicha(b.dataset.id);
   });
   ficha.querySelector(".fechar").addEventListener("click", function () { var o = sel; escolher(null); if (o) o.el.focus(); });
   document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && !caixa_m.hidden) { fecharMotivos(true); return; }
     if (ev.key === "Escape" && sel && !document.querySelector(".dd-lista, details.solto[open]")) escolher(null);
   }, true);
   form.addEventListener("input", function (ev) { if (ev.target.name === "q") filtrar(); });
@@ -450,7 +531,7 @@
   palco.dataset.vista = v;
   var pedida = palco.dataset.sel;
   filtrar();
-  var primeira = pedida ? visiveis.find(function (o) { return o.id === pedida; }) : celular.matches ? null : visiveis[0];
+  var primeira = pedida ? visiveis.concat(descartadas).find(function (o) { return o.id === pedida; }) : celular.matches ? null : visiveis[0];
   if (primeira) escolher(primeira);
   enquadrar(); desenhar();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { agrupar(); enquadrar(); desenhar(); });

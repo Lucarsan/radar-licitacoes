@@ -17,10 +17,11 @@
   {% if fase %}<span class="btn fav">{{ fase }}</span>
   {% else %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Abre as tarefas e os prazos dela no menu Acompanhando">Acompanhar</button></form>{% endif %}
 </div>
+<p class="f-motivo" hidden></p>
 <div class="acoes f-lugar">
   <button type="button" data-lugar="selecionadas">Selecionar</button>
   <button type="button" data-lugar="radar">Voltar ao radar</button>
-  <button type="button" data-lugar="removidas">Remover</button>
+  <button type="button" data-lugar="descartadas">Descartar</button>
 </div>
 
 <p class="f-obj">{{ frase(c.objeto) }}</p>

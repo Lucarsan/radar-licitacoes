@@ -145,8 +145,8 @@ def marcar(conn):
     # alerta já mandado por uma cópia vale para a principal (não avisa duas vezes no Telegram)
     conn.execute("""UPDATE compras p SET notificado = true FROM compras d
                     WHERE d.duplicata_de = p.id AND d.notificado AND NOT p.notificado""")
-    # removida ou selecionada numa cópia vale para a principal: a licitação não volta ao radar porque o órgão publicou de novo
-    conn.execute("""UPDATE compras p SET descartada = true FROM compras d
+    # descartada ou selecionada numa cópia vale para a principal: a licitação não volta ao radar porque o órgão publicou de novo
+    conn.execute("""UPDATE compras p SET descartada = true, motivo_descarte = d.motivo_descarte FROM compras d
                     WHERE d.duplicata_de = p.id AND d.descartada AND NOT p.descartada AND NOT p.selecionada""")
     conn.execute("""UPDATE compras p SET selecionada = true FROM compras d
                     WHERE d.duplicata_de = p.id AND d.selecionada AND NOT p.selecionada AND NOT p.descartada""")

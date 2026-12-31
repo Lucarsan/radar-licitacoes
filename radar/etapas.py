@@ -144,7 +144,7 @@ def avaliar(x, agora):
             return "participar", True, "O resultado não saiu no PNCP. Confira no portal da disputa e marque aqui."
         return "participar", True, "Acompanhar os lances e o chat. O resultado o radar busca sozinho no PNCP."
     if x.get("descartada"):
-        return "fora", False, "Você removeu do radar."
+        return "fora", False, "Você descartou."
     if passou:
         if fase is None:
             return "fora", False, "O prazo acabou sem você decidir disputar."
