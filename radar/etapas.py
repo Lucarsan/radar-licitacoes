@@ -88,6 +88,15 @@ def cobranca(contrato, notas, hoje):
                 acabou=bool(contrato["entregue_em"]) and not emitir and not abertas and not proxima)
 
 
+def faltas(ex):
+    """(o que falta construir no sistema, o que se resolve fora dele) da leitura do edital.
+
+    Pessoa no local, equipamento ou diploma não se constrói: pesa na decisão e no preço, mas não segura em "construir"."""
+    itens = [i for i in (ex or {}).get("exigencias", []) if i["situacao"] == "falta"]
+    sistema = [i for i in itens if i.get("modulo") or i.get("tipo") == "Arquivos do Tribunal de Contas"]
+    return sistema, [i for i in itens if i not in sistema]
+
+
 def _lista(nomes):
     nomes = list(nomes)
     return nomes[0] if len(nomes) == 1 else ", ".join(nomes[:-1]) + " e " + nomes[-1] if nomes else ""
@@ -149,11 +158,12 @@ def avaliar(x, agora):
             return "identificar", True, "O robô não conseguiu ler o edital. Abra e confira o que ele pede."
         if not x["modulos"]:
             return "apontar", True, "O radar não reconheceu nenhum sistema nosso no texto. Confira o edital e decida."
-        return "apontar", True, f"Decidir se vai disputar{ate}."
-    n_falta = ((x.get("ex") or {}).get("contagem") or {}).get("falta", 0)
+        vai = ((x.get("ex") or {}).get("presenca") or {}).get("resposta") == "sim"
+        return "apontar", True, f"Decidir se vai disputar{ate}." + " O edital exige ir até o local." * vai
+    n_falta = len(faltas(x.get("ex"))[0])
     if n_falta and not x["faltam"]:
-        return "construir", True, ("Falta resolver 1 exigência do edital" if n_falta == 1
-                                   else f"Falta resolver {n_falta} exigências do edital") + f". A proposta vai{ate}." * bool(ate)
+        return "construir", True, ("Falta construir 1 exigência do edital" if n_falta == 1
+                                   else f"Falta construir {n_falta} exigências do edital") + f". A proposta vai{ate}." * bool(ate)
     if x["faltam"]:
         return "construir", True, f"Falta construir: {_lista(x['faltam'])}." + f" A proposta vai{ate}." * bool(ate)
     juntar = x["lcc"]["juntar"]
@@ -218,6 +228,7 @@ def ler(conn, agora=None):
         x["titulo"] = rotulos.compra(x["objeto"], x["modulos"])
         x["quem"] = rotulos.orgao(x["orgao"], x["unidade"], x["municipio"], x["uf"])
         x["ex"] = ex.get(x["id"])
+        x["a_construir"], x["por_fora"] = faltas(x["ex"])
         x["contrato"] = cts.get(x["id"])
         x["notas"] = notas.get(x["contrato"]["id"], []) if x["contrato"] else []
         x["cob"] = cobranca(x["contrato"], x["notas"], agora.date()) if x["contrato"] else None

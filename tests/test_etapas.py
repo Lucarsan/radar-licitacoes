@@ -33,7 +33,8 @@ def test_do_edital_a_proposta():
     assert onde(lcc=dict(grupo="sem_leitura", juntar=None)) == ("identificar", True)
     assert onde() == ("apontar", True)
     assert onde(fase="interesse", faltam=["Frota"]) == ("construir", True)
-    assert onde(fase="interesse", ex=dict(contagem=dict(falta=2, pronto=9))) == ("construir", True)
+    assert onde(fase="interesse", ex=dict(exigencias=[dict(situacao="falta", modulo="Frota")])) == ("construir", True)
+    assert onde(fase="interesse", ex=dict(exigencias=[dict(situacao="falta", tipo="Pessoa nossa no local")])) == ("participar", True)
     assert onde(fase="interesse") == ("participar", True)
     assert onde(fase="proposta") == ("participar", False)
 
@@ -85,3 +86,8 @@ def test_resultado_oficial():
     assert etapas.decidir(nosso, dois, [(0, outro, None)]) == "perdeu"        # contrato do processo inteiro
     assert etapas.decidir(nosso, dois, [(1, "70752717000175", "Informado")]) == "ganhou"
     assert etapas.decidir(nosso, dois, [(1, nosso, "Cancelado")]) is None
+
+
+def test_presenca_aparece_na_hora_de_decidir():
+    ex = dict(presenca=dict(resposta="sim"), exigencias=[])
+    assert "exige ir até o local" in etapas.avaliar(lic(ex=ex), AGORA)[2]
