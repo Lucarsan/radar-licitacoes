@@ -13,7 +13,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
-from . import db, duplicadas, estados, etapas, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, respostas, servicos, telegram, valor_edital
+from . import calendario, db, duplicadas, estados, etapas, habilitacao, julgamento, m2a, match, modulos, oportunidade, pncp, portal_ce, respostas, servicos, telegram, valor_edital
 from .fmt import brl, pct, dt, falta, num
 from .telegram import e
 
@@ -250,38 +250,6 @@ def alertar_sistemas(conn, cfg):
     return enviados
 
 
-def alertar_prazos(conn):
-    agora = db.agora()
-    rows = conn.execute("""SELECT p.id, p.titulo, p.quando, p.alertas, c.id, c.municipio, c.orgao, c.link_origem
-                           FROM prazos p JOIN compras c ON c.id=p.compra_id
-                           JOIN acompanhamento a ON a.compra_id=c.id
-                           WHERE NOT p.feito AND p.quando > %s AND p.quando <= %s
-                             AND a.fase NOT IN ('perdida','desistiu','pago')
-                             AND c.eh_sistema IS NOT FALSE""",
-                        (agora, agora + timedelta(hours=24))).fetchall()
-    n = 0
-    for pid, titulo, quando, marcas, cid, mun, orgao, link in rows:
-        marcas = list(marcas or [])
-        h = (quando - agora).total_seconds() / 3600
-        marca = "2h" if h <= 2 else "24h"
-        if marca in marcas:
-            continue
-        txt = (f"<b>Prazo {('em ' + str(max(1, int(h * 60))) + ' min') if h < 1 else falta(quando, agora)}: {e(titulo)}</b>\n"
-               f"{e(mun)} | {e(orgao)}\n{dt(quando)}")
-        if PAINEL:
-            txt += f'\n<a href="{PAINEL}/compra/{cid}">Abrir no painel</a>'
-        if link:
-            txt += f' | <a href="{e(link)}">Plataforma</a>'
-        if telegram.enviar(conn, txt):
-            marcas.append(marca)
-            if marca == "2h":
-                marcas.append("24h")
-            conn.execute("UPDATE prazos SET alertas=%s::jsonb WHERE id=%s", (json.dumps(marcas), pid))
-            n += 1
-    conn.commit()
-    return n
-
-
 def resumo_manha(conn, cfg):
     agora = db.agora()
     hoje = agora.date().isoformat()
@@ -304,14 +272,11 @@ def resumo_manha(conn, cfg):
     except Exception as ex:  # o resumo não pode deixar de sair por causa dos módulos
         conn.rollback()
         print("resumo de sistemas falhou:", ex)
-    pr = conn.execute("""SELECT p.titulo, p.quando, c.municipio FROM prazos p JOIN compras c ON c.id=p.compra_id
-                         WHERE NOT p.feito AND p.quando::date = %s AND c.eh_sistema IS NOT FALSE ORDER BY p.quando""", (agora.date(),)).fetchall()
-    if pr:
-        linhas += ["", "<b>Prazos de hoje</b>"] + [f"{q.strftime('%H:%M')} {e(t)} ({e(m)})" for t, q, m in pr]
-    docs = conn.execute("""SELECT nome, validade FROM documentos WHERE arquivo IS NOT NULL AND validade IS NOT NULL
-                           AND validade <= %s ORDER BY validade""", (agora.date() + timedelta(days=15),)).fetchall()
-    if docs:
-        linhas += ["", "<b>Documentos vencendo</b>"] + [f"{v.strftime('%d/%m')} {e(n)}" for n, v in docs]
+    try:
+        linhas += calendario.linhas_resumo(conn)
+    except Exception as ex:
+        conn.rollback()
+        print("resumo dos prazos falhou:", ex)
     try:
         linhas += etapas.linhas_resumo(conn)
     except Exception as ex:
@@ -418,7 +383,11 @@ def rodar():
             print("manifesto do sistema falhou:", ex)
         if telegram.chat_id(conn):
             alertas = alertar_novas(conn, cfg, primeira)
-            alertas += alertar_prazos(conn)
+            try:
+                alertas += calendario.alertar(conn, telegram.enviar, PAINEL)
+            except Exception as ex:
+                conn.rollback()
+                print("alerta de prazos falhou:", ex)
             try:
                 alertas += alertar_sistemas(conn, cfg)
             except Exception as ex:

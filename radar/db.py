@@ -130,8 +130,8 @@ def preparar(conn):
     # depois de um deploy e travavam um ao outro (deadlock). Só roda a migração que ainda falta.
     existentes = {(t, c) for t, c in conn.execute(
         "SELECT table_name, column_name FROM information_schema.columns WHERE table_schema = current_schema()").fetchall()}
-    from . import estados, etapas, modulos, plano, portais  # catálogo dos módulos do sistema de governo (import aqui: modulos usa db)
-    for m in MIGRACOES + modulos.MIGRACOES + portais.MIGRACOES + plano.MIGRACOES + etapas.MIGRACOES + estados.MIGRACOES:
+    from . import calendario, estados, etapas, modulos, plano, portais  # catálogo dos módulos do sistema de governo (import aqui: modulos usa db)
+    for m in MIGRACOES + modulos.MIGRACOES + portais.MIGRACOES + plano.MIGRACOES + etapas.MIGRACOES + estados.MIGRACOES + calendario.MIGRACOES:
         x = re.match(r"ALTER TABLE (\w+) ADD COLUMN IF NOT EXISTS (\w+)", m)
         if x and (x.group(1), x.group(2)) in existentes:
             continue
