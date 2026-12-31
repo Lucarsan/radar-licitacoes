@@ -44,7 +44,7 @@ def _de_que(depois):
 
 
 def _quanto(zona):
-    achou, pag = {}, None
+    achou, pag, todos = {}, None, {}
     for c in zona:
         n = c["n"]
         if not _REQ.search(n) or re.search(r"DISPONIBILIDADE|UPTIME|\bLANCE|VALOR|PRECO", n):
@@ -53,6 +53,9 @@ def _quanto(zona):
             pct = int(m.group(1))
             if 50 <= pct <= 100 and _REQ.search(n[max(0, m.start() - 60):m.end() + 90]) and not re.search(r"^ ?\(?(WEB|SAAS|ONLINE)", n[m.end():]):
                 achou.setdefault(_de_que(n[m.end():]), pct)
+                g = re.search(r"^[^%,;]{0,40}?REQUISITOS (\w+ OBRIGATORIOS|OBRIGATORIOS|ESSENCIAIS)", n[m.end():])
+                if g:
+                    todos.setdefault(g.group(1).lower(), {}).setdefault(pct, c["p"])
                 pag = pag or c["p"]
     c = next((c for c in zona if _ESSENCIAL.search(c["n"])), None)
     if c and achou:
@@ -60,12 +63,19 @@ def _quanto(zona):
     if not achou:
         c = next((c for c in zona if _TUDO.search(c["n"])), None)
         if not c:
-            return None, None
-        return ("tudo o que é essencial" if re.search(r"ESSENCIA|OBRIGATORI", c["n"]) else "tudo o que o edital lista"), c["p"]
+            return None, None, None
+        return ("tudo o que é essencial" if re.search(r"ESSENCIA|OBRIGATORI", c["n"]) else "tudo o que o edital lista"), c["p"], None
     ordem = [k for k in ("dos essenciais", "dos demais", "de cada módulo", "do que o edital lista") if k in achou]
     if len(ordem) > 1 and achou.get("do que o edital lista") in (100, *(achou[k] for k in ordem[:-1])):
         ordem.remove("do que o edital lista")
-    return " e ".join(f"{achou[k]}% {k}" for k in ordem), pag
+    # o mesmo grupo com dois mínimos
+    briga = None
+    for nome, dois in todos.items():
+        if len(dois) > 1:
+            (a, pa), (b, pb) = sorted(dois.items(), reverse=True)[:2]
+            nome = nome.replace("obrigatorios", "obrigatórios").replace("tecnicos", "técnicos")
+            briga = f"Prova de conceito: a pág. {pa} pede {a}% dos requisitos {nome} e {'a mesma página' if pa == pb else f'a pág. {pb}'} pede {b}%"
+    return " e ".join(f"{achou[k]}% {k}" for k in ordem), pag, briga
 
 
 def ler(cls):
@@ -113,6 +123,10 @@ def ler(cls):
     elif longe:
         r["onde"] = "internet"
         por("Onde", "Pela internet", longe[0]["p"])
+    elif any(re.search(r"(DATA|HORARIO)[^.;]{0,30}\bLOCAL\b|\bLOCAL\b[^.;]{0,30}(DATA|HORARIO|DESIGNAD|DIVULGAD)", c["n"]) and "PLATAFORMA D" not in c["n"] for c in dela):
+        c = next(c for c in dela if re.search(r"(DATA|HORARIO)[^.;]{0,30}\bLOCAL\b|\bLOCAL\b[^.;]{0,30}(DATA|HORARIO|DESIGNAD|DIVULGAD)", c["n"]))
+        r["onde"] = "a_marcar"
+        por("Onde", "Em local que o órgão vai marcar. Não diz se aceita pela internet", c["p"])
     else:
         r["onde"] = "nao_diz"
         por("Onde", "O edital não diz: perguntar ao órgão", None)
@@ -128,7 +142,7 @@ def ler(cls):
         quando.append(f"prazo de {'pelo menos' if m.group(1).startswith('MINIM') else 'até'} {d} {un}")
         pag = c["p"]
     por("Quando", ", ".join(quando), pag)
-    quanto, pag = _quanto(zona)
+    quanto, pag, r["contradiz"] = _quanto(zona)
     por("Precisa funcionar", quanto or "O edital não dá um percentual", pag)
     elim = [c for c in zona if _ELIMINA.search(c["n"])]
     elim = next((c for c in elim if c["d"] == principal["d"] and c["p"] >= principal["p"]), elim[0] if elim else None)

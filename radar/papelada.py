@@ -116,6 +116,7 @@ def ler(cls):
         por(k, "documento", regra)
     for k, _, regra, _ in _DE_LA:
         por(k, "documento", regra)
+    por("abertura", "aceita", re.compile(r"BALANCO( PATRIMONIAL)? DE ABERTURA|CONSTITUIDAS?[^.;]{0,60}EXERCICIO[^;]{0,120}ABERTURA"), re.compile(r"VEDAD|NAO SERA"))
     for k, _, regra in DECLARA:
         por(k, "declaracao", regra)
     por("vinculo", "declaracao", _VINCULO)
@@ -202,6 +203,8 @@ def montar(itens, exige, d, quando, agora):
             sit = "conferir" if tem is None else "ok" if d["tem"].get(tem) else "falta"
             out.append(dict(base(por.get(k, dict(trecho=str(exige[k])[:300]))), grupo="documento", nome=nome, situacao=sit,
                             diz={"ok": "Temos no cofre.", "falta": "Ainda não temos.", "conferir": "O patrimônio da LCC é R$ 50 mil. Comparar com o mínimo pedido."}[sit]))
+            if k == "balanco" and "abertura" in por and sit == "falta":
+                out[-1]["diz"] = f"Ainda não temos. Este edital aceita o balanço de abertura para empresa nova (pág. {por['abertura']['pagina']})."
     for k, nome, _ in DECLARA:
         if k in por:
             out.append(dict(base(por[k]), grupo="declaracao", nome=nome, situacao="declarar", diz=""))
