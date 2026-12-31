@@ -30,7 +30,7 @@ from . import db, habilitacao, papelada, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 5   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 6   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -149,6 +149,9 @@ def clausulas(paginas):
             if m and buf and not _FIM.search(buf) and x[m.end():][:1].islower() and x[:1].isdigit():
                 x = x[m.end():]   # o número da coluna ao lado caiu no meio da frase
             maiuscula = x.isupper() and len(x) > 6
+            if re.fullmatch(r"\d+(\.\d+)+[.;]?", x) and re.search(r"\b(e|ou|item|itens|subitem|subitens|cláusula|cláusulas)$|,$", buf.strip()):
+                buf += " " + x   # "nos itens 1.3 e / 1.4.": é continuação, e não item novo
+                continue
             if buf and (_ENUM.match(x) or (_FIM.search(buf) and not _ABREV.search(buf.strip()))
                         or maiuscula != (buf.strip().isupper() and len(buf.strip()) > 6)):
                 fechar()
@@ -334,8 +337,26 @@ _PAGA = re.compile(r"\b(PAGAMENTOS?|PAG[AO]S?)\b(?:[^;]|; DA SEGUINTE){0,330}?\b
 _PAGA_NAO = re.compile(r"MULTA|GARANTIA|APOLICE|REPOSICAO|PROVISORI|DEFESA|ATRASO|RESCI|EXTINCAO|DEVOLV|SUSPEN|IMPUGNA|GUIA|EMPREGAD|SALARI|TRIBUTO|LANCAMENTO|ACEITE|CONTRIBUINT|EFETIVO PAGAMENTO|QUITACAO DAS OBRIGACOES|PROPOSTA|VALIDADE|VENCIMENTO D[AE] (GUIA|FATURA)|JUROS")
 
 
+_DIAS = r"(\d{1,3}|" + "|".join(_EXTENSO) + r") ?(?:\([^)]{0,30}\) ?)?DIAS?( UTEIS| CORRIDOS)?"
+# o órgão primeiro confere a nota (liquidação) e só depois o prazo de pagar começa a contar
+_LIQUIDA = re.compile(r"\bLIQUIDACAO\b[^;]{0,60}?\b(?:EM|NO PRAZO DE|PRAZO MAXIMO DE)( ATE)? " + _DIAS + r"|\bPRAZO DE (?:ATE )?" + _DIAS + r",? PARA (?:FINS DE |A )?LIQUIDACAO")
+_DA_LIQUIDACAO = re.compile(r"^[^;]{0,60}\b(D[AO]|APOS|A PARTIR D[AO]) (?:FINALIZACAO DA |CONCLUSAO DA |TERMINO DA |A |DATA DA |EFETIVA |REGULAR )*LIQUIDACAO")
+_MENSAL = re.compile(r"PARCELAS? MENSA(L|IS)|PAGAMENTOS? (SERA(O)? )?(EFETUAD[AO]S? |REALIZAD[AO]S? )?MENSA|PAG[AO]S? MENSALMENTE|MEDICAO (SERA )?MENSAL|REMUNERACAO[^.;]{0,30}MENSALMENTE")
+
+
+def _liquidacao(cls):
+    for c in cls:
+        m = _LIQUIDA.search(c["n"])
+        if m:
+            d, tipo = (m.group(2), m.group(3)) if m.group(2) else (m.group(4), m.group(5))
+            d = _EXTENSO.get(d) or int(d)
+            if 1 <= d <= 60:
+                return d, (tipo or "").strip() == "UTEIS"
+    return None
+
+
 def _pagamento(cls):
-    vistos = {}
+    vistos, liq = {}, _liquidacao(cls)
     for i, c in enumerate(cls):
         if _FUNCAO.search(c["n"]) or c["n"].startswith("O SISTEMA"):
             continue
@@ -347,12 +368,23 @@ def _pagamento(cls):
         if not 1 <= dias <= 120:
             continue
         rot = f"{'até o ' if m.group(4) else ''}{dias}{'º dia' if m.group(4) else ' dias'}{' úteis' if tipo == 'UTEIS' else ' útil' if tipo == 'UTIL' else ''}"
-        vistos.setdefault(rot, dict(prazo=rot, trecho=_curto(c["t"]), pagina=c["p"], doc=c["d"]))
-    prazos = list(vistos.values())
+        novo = dict(prazo=rot, trecho=_curto(c["t"]), pagina=c["p"], doc=c["d"])
+        if liq and not m.group(4) and _DA_LIQUIDACAO.search(c["n"][m.end():]):
+            uteis = tipo == "UTEIS"
+            total = f"até {liq[0] + dias} dias{' úteis' if uteis else ''}" if liq[1] == uteis else \
+                f"até {liq[0]} dias{' úteis' if liq[1] else ''} mais {dias} dias{' úteis' if uteis else ''}"
+            novo.update(prazo=total, partes=f"{liq[0]} para conferir a nota e {dias} para pagar")
+        # a mesma regra repetida no edital, no termo e no contrato: vale a que explica as duas partes
+        rot = rot if novo.get("partes") is None else novo["prazo"].removeprefix("até ")
+        if rot not in vistos or novo.get("partes") and not vistos[rot].get("partes"):
+            vistos[rot] = novo
+    prazos, mensal = list(vistos.values()), any(_MENSAL.search(c["n"]) and not _FUNCAO.search(c["n"]) for c in cls)
     if not prazos:
-        return dict(frase="Não achei o prazo de pagamento", prazos=[])
+        return dict(frase="Não achei o prazo de pagamento", prazos=[], mensal=mensal)
+    if len(prazos) == 1 and prazos[0].get("partes"):
+        return dict(frase=f"Paga {'todo mês, ' if mensal else ''}em {prazos[0]['prazo']} depois da nota ({prazos[0]['partes']})", prazos=prazos, mensal=mensal)
     return dict(frase=("Paga em " if len(prazos) == 1 else "O edital dá prazos diferentes: ") + " ou ".join(p["prazo"] for p in prazos[:3]),
-                prazos=prazos[:4])
+                prazos=prazos[:4], mensal=mensal)
 
 
 # ------------------------------------------------------------------ exigências de serviço (o que não é tela do sistema)
@@ -374,7 +406,15 @@ SERVICOS = [
      "conferir", "Decidir antes: entregar o código abre mão do nosso produto."),
     ("Escrever normas e atos", re.compile(r"ELABORA\w*[^.;]{0,40}(MINUTAS? DE ATOS|ATOS NORMATIVOS|RESOLUCOES|REGULAMENTOS)"),
      "conferir", "É consultoria, não é sistema. Ver quem escreve e quanto cobra."),
-    ("Prazo para voltar ao ar", re.compile(r"(TEMPO DE RECUPERACAO|\bRTO\b|RESTABELEC|PRAZO DE SOLUCAO|SOLUCAO FINAL)[^;]{0,90}?\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS?|MINUTOS)"),
+    ("Demonstração para o aceite", re.compile(r"(ACEITE|RECEBIMENTO|ACEITACAO)( INICIAL| DEFINITIVO| PROVISORIO| DO OBJETO| DO SERVICO)*[^.;]{0,60}(DEPENDERA|CONDICIONAD|MEDIANTE|APOS)[^.;]{0,40}(DEMONSTRACAO|TESTES?) (FUNCIONA|PRATIC|OPERACIONA)"),
+     "servico", "Depois de contratados, mostrar tudo funcionando. O primeiro pagamento só vem depois disso."),
+    ("Horário do suporte", re.compile(r"(SUPORTE|ATENDIMENTO|CHAMADOS?|HELP ?DESK)[^;]{0,200}\b\d{1,2} ?(H|HS|:00|HORAS)[^;]{0,12} (AS|A|ATE) \d{1,2} ?(H|HS|:00|HORAS)"),
+     "servico", "Alguém nosso precisa atender nesse horário."),
+    ("Prazo de resposta do suporte", re.compile(r"(PRIMEIRA RESPOSTA|TEMPO (DE|MAXIMO DE|MAXIMO PARA)( PRIMEIRO)? (RESPOSTA|ATENDIMENTO)|PRAZO DE (RESPOSTA|ATENDIMENTO)|INICIO D[OE] ATENDIMENTO)[^;]{0,60}?\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS?|MINUTOS)"),
+     "servico", "Quem atende precisa responder nesse tempo. Atraso pode dar desconto ou multa."),
+    ("Quantidade de pessoas ao mesmo tempo", re.compile(r"\b\d{2,6} ?(\([A-Z ]+\) ?)?(PARTICIPANTES|ESPECTADORES|(USUARIOS|ACESSOS|CONEXOES) SIMULTANE[AO]S)"),
+     "conferir", "Testar com esse número antes da proposta: pesa no custo do servidor."),
+    ("Prazo para voltar ao ar", re.compile(r"(TEMPO DE RECUPERACAO|\bRTO\b|RESTABELEC|PRAZO DE SOLUCAO|SOLUCAO FINAL|SOLUCAO (DEFINITIVA )?EM ATE)[^;]{0,90}?\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS?|MINUTOS)"),
      "conferir", "Ver se conseguimos cumprir com o servidor e a equipe de hoje. Atraso dá multa."),
     ("Teste de restauração", re.compile(r"(TESTE|SIMULACAO)[^.;]{0,50}RESTAURA"), "servico", "Restaurar uma cópia em ambiente separado e mandar a evidência no prazo pedido."),
     ("Correção de falhas de segurança", re.compile(r"(CORRECOES (CLASSIFICADAS|CRITICAS|DE SEGURANCA)|PATCH|VULNERABILIDADE)[^;]{0,170}\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS|DIAS)"),
@@ -400,7 +440,8 @@ SERVICOS = [
     ("Proteção de dados (LGPD)", re.compile(r"\bLGPD\b|PROTECAO DE DADOS|13\.?709"), "pronto", "O sistema já tem controle de acesso, registro de uso e as rotinas da LGPD."),
     ("Hospedagem", re.compile(r"HOSPEDAGEM|DATA ?CENTER|INFRAESTRUTURA (EM|DE) NUVEM"), "servico", "É serviço, não se constrói: contratar o servidor em nuvem e pôr o custo mensal no preço."),
 ]
-_DIRETO = {"Prazo para voltar ao ar", "Teste de restauração", "Correção de falhas de segurança", "Aviso de vazamento", "Relatório mensal"}
+PESA = ["Demonstração para o aceite", "Horário do suporte", "Prazo de resposta do suporte", "Prazo para voltar ao ar", "Quantidade de pessoas ao mesmo tempo"]
+_DIRETO = {*PESA, "Prazo para voltar ao ar", "Teste de restauração", "Correção de falhas de segurança", "Aviso de vazamento", "Relatório mensal"}
 _TCE = re.compile(r"TRIBUNA(L|IS) DE CONTAS|\bTC[EM][- /]?[A-Z]{2}\b")
 _NAO_EXIGE = re.compile(r"VEDADA[^.;]{0,60}EXIGENCIA|NAO (SERA|HAVERA|SERAO)[^.;]{0,30}EXIG|EVENTUAL EXIGENCIA|SOMENTE SE DEVIDAMENTE JUSTIFICAD")
 _DA_EMPRESA = re.compile(r"CONTRATAD[AO]\b|LICITANTE|PROVA DE CONCEITO|SUPORTE TECNICO|IMPLANTAC|(TREINAMENTO|CAPACITACAO) (DE|DOS|AOS|PARA|E)\b")
@@ -414,7 +455,11 @@ _PEDE = re.compile(
     r"^\W*(?:[\d.,]+\W+)?(?:(?:O|A|OS|AS) (?:SISTEMA|SOFTWARE|MODULO|FERRAMENTA|SOLUCAO|PLATAFORMA|PORTAL|APLICATIVO)\w*[^.;]{0,60}? )?(?:DEVE(?:RA|M|RAO)? |PRECISA )?(?:SER POSSIVEL |TAMBEM |AINDA )?"
     r"(PERMIT|POSSU|POSSIBILIT|DISPOR|DISPONIBILIZAR (?!A CAMARA|AO MUNIC|EQUIPE|CANA)|GERAR|GERA[CD]|EMITI|EMISSAO|CADASTR|CONTROL|REGISTR|CONTER|TER |INTEGRA|EXIBI|CONSULT|IMPORTA|EXPORTA|CALCUL|OFERECER|MANTER (O |UM )?(HISTORICO|CADASTRO|REGISTRO)|REALIZAR (O |A )?(CALCULO|BAIXA|LANCAMENTO|CONTROLE|INTEGRACAO)|GERENCIA|ACOMPANH|IMPRIMI|NOTIFICA|ALERTA|BLOQUEAR|VALIDA|PARAMETRIZAR|CONFIGURAR|VISUALIZ|PESQUIS|INFORMAR|EFETUAR|SUPORTAR|SER (INTEGRAD|WEB|DESENVOLVID|COMPATIV))")
 _LEGAL = re.compile(r"CADASTRO NACIONAL|REGISTRO COMERCIAL|INTEGRAM ESTE|INTEGRAM O PRESENTE|PROPONENTE|HABILITACAO|SANCAO|SANCOES|IMPEDIMENTO|IDONE|CERTIDAO|CNPJ|RECURSO ADMINISTRATIVO|CATEGORIA PROFISSIONAL|FISCAL DO CONTRATO|EMPENHO D[AO] CONTRATANTE|TRABALHISTA|PREVIDENCIARIOS? E|ESTATUTO|CONTRATO SOCIAL|LICITANTE|PREGOEIRO")
-_ORGAO = re.compile(r"(OBRIGAC(AO|OES)|DEVERES|RESPONSABILIDADES?|COMPETE|INCUMBE|CABE(RA)?)[^.;]{0,30}(D[AO]|AO|A) (CONTRATANTE|ADMINISTRACAO|MUNICIPIO|ORGAO|CAMARA|PREFEITURA)")
+# dever do órgão, do fiscal ou da lei: não é tela do sistema (a não ser que a frase diga que o sistema faz)
+_NAO_TELA = re.compile(r"VALIDADE DA PROPOSTA|SERVIDOR(ES)? DESIGNAD|EFETUAR O PAGAMENTO|DISPONIBILIZAR A (PRESENTE )?CONTRATACAO|ENCERRAMENTO CONTRATUAL|DETERMINAR A CORRECAO"
+                       r"|EMITIR O (TERMO DE )?RECEBIMENTO|ATESTAR A (MEDICAO|NOTA)|APOSTILA|SUBOPERADOR|OPERACOES DE TRATAMENTO|EQUIPAMENTOS? DE PROTECAO INDIVIDUAL")
+_DO_SISTEMA = re.compile(r"\b(SISTEMA|SOFTWARE|MODULO|FERRAMENTA|SOLUCAO|PLATAFORMA|APLICATIVO)\b|^\W*(?:[\d.,]+\W+)?PERMIT")
+_ORGAO = re.compile(r"(OBRIGAC(AO|OES)|DEVERES|RESPONSABILIDADES?|COMPETE|INCUMBE|CABE(RA)?)[^.;]{0,30}(D[AO]|AO|A) (GESTOR|FISCAL|CONTRATANTE|ADMINISTRACAO|MUNICIPIO|ORGAO|CAMARA|PREFEITURA)")
 _EMPRESA = re.compile(r"(OBRIGAC(AO|OES)|DEVERES|RESPONSABILIDADES?)[^.;]{0,30}(D[AO]|AO|A) (CONTRATAD|FORNECEDOR|LICITANTE)")
 _TITULO = re.compile(r"^\W*(?:[\d.]+|CLAUSULA|SECAO|ANEXO|CAPITULO)\b|^[^a-z]{8,}$")
 
@@ -446,7 +491,8 @@ def _exigencias(cls, uf):
         pede = _PEDE.search(n)
         base = dict(texto=_curto(c["t"]), pagina=c["p"], doc=c["d"])
         # prazos de serviço costumam vir em lista, sem "a contratada deverá"
-        direto = next((x for x in SERVICOS if x[0] in _DIRETO and x[0] not in servicos and x[1].search(n)), None)
+        direto = next((x for x in SERVICOS if x[0] in _DIRETO and x[0] not in servicos and x[1].search(n)
+                       and not (x[0].startswith("Quantidade") and re.search(r"TURMA|TREINAMENT|CAPACITAC|CURSO", n))), None)
         if direto:
             servicos[direto[0]] = dict(base, tipo=direto[0], situacao=direto[2], como=direto[3], manda=True)
             continue
@@ -472,6 +518,9 @@ def _exigencias(cls, uf):
                 # fica a frase que manda a contratada fazer, e não a justificativa que só cita o assunto
                 if tipo in servicos and (servicos[tipo]["manda"] or not _MANDA.search(n)):
                     break
+                if tipo == "Treinamento" and re.search(r"PROTECAO INDIVIDUAL|SEUS (EMPREGADOS|FUNCIONARIOS|PROFISSIONAIS)", n) \
+                        or tipo == "Dados de volta no fim do contrato" and re.search(r"SIGILO|CONFIDENCIA", n) and not re.search(r"DEVOLV|ENTREG|EXPORT|DISPONIBILIZ", n):
+                    continue
                 if tipo == "Pessoa nossa no local":
                     if not _LOCAL.search(n):
                         continue
@@ -483,11 +532,34 @@ def _exigencias(cls, uf):
             continue
         if _LEGAL.search(n) and not re.search(r"SISTEMA|SOFTWARE|MODULO|RELATORIO|CADASTRO D[EO] ", n):
             continue
+        if _NAO_TELA.search(n) and not _DO_SISTEMA.search(n):
+            continue
         funcoes.append(dict(base, n=n[:900]))
     for s in servicos.values():
         s.pop("manda", None)
     ordem = [t for t, *_ in SERVICOS]
     return sorted(servicos.values(), key=lambda s: ordem.index(s["tipo"]) if s["tipo"] in ordem else -1), funcoes
+
+
+def _sem_repetir(funcoes):
+    """O estudo, o termo e o contrato repetem o mesmo pedido com outras palavras: fica um só."""
+    out, vistos = [], []
+    for f in funcoes:
+        r = _radicais(f["n"])
+        if len(r) >= 5 and len(vistos) < 400 and any(len(r & v) >= 0.85 * len(r | v) for v in vistos):
+            continue
+        vistos.append(r)
+        out.append(f)
+    return out
+
+
+def _sem_atestado(cls):
+    """Onde o edital diz que não pede atestado. Só vale quando nenhuma outra parte pede."""
+    t = [(c, habilitacao._RUIDO.sub(" ", re.sub(r"\((S|ES)\)", r"\1", c["n"]))) for c in cls]
+    c = next((c for c, n in t if len(n) < 700 and habilitacao._SEM_ATESTADO.search(n) and not re.search(r"\bMEI\b|MICROEMPREENDEDOR|CONSORCI|COOPERATIVA|FILIAL|\bSE\b|\bCASO\b|QUANDO", n)), None)
+    if not c or any(habilitacao._ATESTADO.search(n) and not habilitacao._SEM_ATESTADO.search(n) for _, n in t):
+        return None
+    return dict(trecho=_curto(c["t"]), pagina=c["p"], doc=c["d"])
 
 
 # ------------------------------------------------------------------ comparação com o catálogo do nosso sistema
@@ -556,6 +628,7 @@ def analisar(docs, uf="CE", catalogo=None):
         else:
             presenca["frase"] = "Só achei o aviso, sem o termo de referência: perguntar ao órgão"
     servicos, funcoes = _exigencias(cls, uf or "CE")
+    funcoes = _sem_repetir(funcoes)
     for f in funcoes:
         nota, mod, req, cobre = catalogo.achar(f.pop("n")) if catalogo else (0, None, None, 0)
         if nota >= PARECIDO:
@@ -572,7 +645,7 @@ def analisar(docs, uf="CE", catalogo=None):
     if len(pagamento["prazos"]) > 1:
         a, b = pagamento["prazos"][:2]
         contradicoes.append(dict(frase=f"Pagamento: a pág. {a['pagina']} diz {a['prazo']} e a pág. {b['pagina']} diz {b['prazo']}", a=a["trecho"], b=b["trecho"]))
-    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500],
+    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500], sem_atestado=_sem_atestado(cls),
                 paginas=sum(len(p) for _, p in docs))
 
 
@@ -585,9 +658,34 @@ SITUACOES = {"falta": "Falta", "conferir": "Conferir", "servico": "É serviço n
 _ORDEM = list(SITUACOES)
 
 
+_DETALHE = {"Horário do suporte": r"\bd?as (\d{1,2})[h:]?(\d\d)?\w* ?(?:\([^)]*\) ?)?(?:às|as|até) (?:as |às )?(\d{1,2})[h:]?(\d\d)?",
+            "Prazo de resposta do suporte": r"(\d{1,3}) ?(?:\([^)]*\) ?)?(horas?|minutos)", "Prazo para voltar ao ar": r"(\d{1,3}) ?(?:\([^)]*\) ?)?(horas?|minutos)",
+            "Quantidade de pessoas ao mesmo tempo": r"(\d{2,6}) ?(?:\([^)]*\) ?)?(participantes|espectadores|usuários|acessos|conexões)"}
+
+
+def _resolver(s):
+    """O número que decide, à vista, e o que dá para responder sem perguntar a ninguém."""
+    tipo, t = s.get("tipo"), s["texto"]
+    m = re.search(_DETALHE[tipo], t, re.I) if tipo in _DETALHE else None
+    if m and tipo == "Horário do suporte":
+        a, am, b, bm = m.groups()
+        s["detalhe"] = f"{int(a)}h{(am or '').replace('00', '')} às {int(b)}h{(bm or '').replace('00', '')}" + (", segunda a sexta" if re.search(r"segunda.{0,12}sexta", t, re.I) and not re.search(r"s[áa]bado", t, re.I) else "")
+    elif m:
+        s["detalhe"] = f"{int(m.group(1))} {m.group(2).lower()}"
+        if tipo == "Prazo para voltar ao ar" and m.group(2).lower().startswith("hora") and int(m.group(1)) >= 24:
+            s.update(situacao="servico", como="Dá tempo de resolver no dia seguinte, sem plantão. Atraso dá multa.")
+    if tipo == "Disponibilidade mínima":
+        m = re.search(r"(\d{2}(?:[.,]\d+)?) ?%", t)
+        pct = float(m.group(1).replace(",", ".")) if m else 100
+        if 80 <= pct <= 99.5:
+            h = (100 - pct) * 7.3
+            s.update(situacao="servico", como=f"Permite até {h:.0f} horas fora do ar por mês: servidor em nuvem comum costuma cumprir.")
+    return s
+
+
 def _juntar(dados, feito):
     """Do que foi lido para o que aparece: a situação de cada exigência pelo que o sistema já faz agora."""
-    exig = [dict(s) for s in dados.get("servicos", [])]
+    exig = [_resolver(dict(s)) for s in dados.get("servicos", [])]
     for f in dados.get("funcoes", []):
         x, mod, req = dict(texto=f["texto"], pagina=f["pagina"], doc=f["doc"], modulo=f.get("modulo")), f.get("modulo"), f.get("requisito")
         pronto = feito.get((mod, req)) if req else None
@@ -599,8 +697,20 @@ def _juntar(dados, feito):
         exig.append(x)
     exig.sort(key=lambda x: _ORDEM.index(x["situacao"]))
     cont = Counter(x["situacao"] for x in exig)
-    return dict(lida=dados["lida"], presenca=dados["presenca"], pagamento=dados["pagamento"], contradicoes=[c["frase"] for c in dados["contradicoes"]],
+    d = dados.get("disputa") or {}
+    return dict(sem_atestado=dados.get("sem_atestado"), pesa=[x for t in PESA for x in exig if x.get("tipo") == t],
+                meses=(d.get("vigencia") or {}).get("meses"), totais=[t["valor"] for t in d.get("totais", [])], lida=dados["lida"], presenca=dados["presenca"], pagamento=dados["pagamento"], contradicoes=[c["frase"] for c in dados["contradicoes"]],
                 exigencias=exig, contagem={k: cont[k] for k in _ORDEM if cont[k]}, paginas=dados.get("paginas"), papelada=dados.get("papelada"))
+
+
+def por_mes(c, ex):
+    """(valor por mês, meses) quando o edital confirma que o valor é o total do contrato e o pagamento é mensal."""
+    if c.get("valor_edital_tipo") == "meses" and c.get("valor_edital_meses"):
+        return float(c["valor_edital"]) / c["valor_edital_meses"], c["valor_edital_meses"]
+    v, meses = float(c.get("valor") or 0), (ex or {}).get("meses")
+    if v and meses and meses > 1 and ex["pagamento"].get("mensal") and any(abs(t - v) <= 0.005 * v for t in ex["totais"]):
+        return v / meses, meses
+    return None
 
 
 def resumo(conn, ids):

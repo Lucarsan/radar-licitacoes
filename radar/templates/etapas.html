@@ -60,10 +60,12 @@
           <div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(p.resposta, 'talvez') }}"><dt>Precisa ir lá?</dt><dd>{{ p.frase }}.{% if sel.km and p.resposta in ('sim', 'depende') %} Fica a {{ sel.km }} km de Fortaleza.{% endif %}</dd></div>
           <div class="{{ 'ruim' if sel.docs_faltam else ('bom' if sel.lcc.juntar is not none else 'talvez') }}"><dt>A LCC entra hoje?</dt><dd>{% if sel.docs_faltam %}Não. Falta {{ sel.docs_faltam|join(', ') }}.{% elif sel.lcc.juntar is none %}Não achei a lista de documentos. Confira no edital.{% else %}Sim, os documentos estão em dia.{% endif %}</dd></div>
           {% if sel.sancoes %}<div class="{{ sel.sancoes[0] }}"><dt>Cadastros de punidos</dt><dd>{{ sel.sancoes[1] }}. <a href="/compra/{{ sel.id }}#habilitacao">Ver</a></dd></div>{% endif %}
+          {% if sel.ex.sem_atestado and not sel.lcc.act.pede %}<div class="bom"><dt>Atestado</dt><dd>O edital dispensa, na pág. {{ sel.ex.sem_atestado.pagina }}.</dd></div>{% endif %}
+          {% if sel.ex.pesa %}<div class="talvez"><dt>Também pesa</dt><dd>{% for x in sel.ex.pesa %}{{ x.tipo }}{% if x.detalhe %}: {{ x.detalhe }}{% endif %}{{ '. ' if not loop.last else '.' }}{% endfor %}</dd></div>{% endif %}
           <div><dt>Quando paga?</dt><dd>{{ sel.ex.pagamento.frase }}.</dd></div>
           {% set peso = sel.faltam + sel.a_construir|map(attribute='tipo')|select|list + sel.por_fora|map(attribute='tipo')|select|list %}
           {% set telas = sel.a_construir|rejectattr('tipo', 'defined')|list|length %}
-          <div class="{{ 'ruim' if peso or telas else 'bom' }}"><dt>O que não temos</dt><dd>{{ peso|join(', ') }}{% if telas %}{{ ' e mais ' if peso }}{{ telas }} {{ 'tela ou função' if telas == 1 else 'telas ou funções' }}{% endif %}{% if not peso and not telas %}Não achei nada faltando{% endif %}.{% if sel.ex.contagem.conferir %} Outras {{ sel.ex.contagem.conferir }} para conferir.{% endif %}</dd></div>
+          <div class="{{ 'ruim' if peso or telas else 'talvez' if sel.ex.contagem.conferir else 'bom' }}"><dt>O que não temos</dt><dd>{{ peso|join(', ') }}{% if telas %}{{ ' e mais ' if peso }}{{ telas }} {{ 'tela ou função' if telas == 1 else 'telas ou funções' }}{% endif %}{% if peso or telas %}. {% endif %}{% if sel.ex.contagem.conferir %}{{ sel.ex.contagem.conferir }} {{ 'pedido' if sel.ex.contagem.conferir == 1 else 'pedidos' }} sem item igual no nosso sistema, para conferir.{% elif not peso and not telas %}Não achei nada faltando.{% endif %}</dd></div>
           {% if sel.ex.contradicoes %}<div class="ruim"><dt>O edital se contradiz</dt><dd>{{ sel.ex.contradicoes|join('. ') }}.</dd></div>{% endif %}
         </dl>
         {% endif %}

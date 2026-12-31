@@ -19,7 +19,7 @@
   {% for o in obs %}
     <tr>
       <td><a href="/raiox/{{ o.id }}"><b>{{ o.municipio or o.id }}</b></a><div class="tiny muted">{{ o.orgao or 'buscando no PNCP…' }}{% if o.motivo %} · {{ o.motivo }}{% endif %}</div></td>
-      <td class="small">{{ o.plataforma or '' }}<div class="tiny muted">{{ o.modalidade or '' }}</div></td>
+      <td class="small">{{ portal(o.plataforma, o.link) or '' }}<div class="tiny muted">{{ o.modalidade or '' }}</div></td>
       <td class="small">{{ dt(o.encerramento) if o.encerramento else '' }}{% if o.encerramento and o.encerramento > agora %}<div class="tiny muted">{{ falta(o.encerramento, agora) }}</div>{% endif %}</td>
       <td>{% if o.status == 'analisada' %}<span class="badge b-ok">analisada</span>{% elif o.n_res %}<span class="badge b-acc">com resultado</span>{% elif o.encerramento and o.encerramento > agora %}<span class="badge">em aberto</span>{% else %}<span class="badge b-warn">aguardando resultado</span>{% endif %}</td>
       <td class="r">{{ o.n_res }} de {{ o.n_itens }}</td>

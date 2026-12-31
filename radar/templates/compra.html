@@ -19,8 +19,8 @@
     <div><dt>Valor estimado</dt><dd>{% set v = c.valor_edital if c.valor_edital_tipo == 'meses' else c.valor %}{{ brl(v, 0) if v else 'Sem valor' }}{% if c.valor_edital_tipo == 'meses' %}<small>por {{ c.valor_edital_meses }} meses</small>{% endif %}</dd></div>
     <div><dt>Como entra</dt><dd title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome if aberta else c.acesso_nome }}</dd></div>
     <div><dt>Tipo</dt><dd>{{ c.modalidade|modalidade }}{% if c.numero %}<small>nº {{ c.numero }}{% if c.processo %}, processo {{ c.processo }}{% endif %}</small>{% endif %}</dd></div>
-    <div><dt>Portal</dt><dd>{{ c.plataforma or 'Não informado' }}</dd></div>
-    <div><dt>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</dt><dd><a href="#habilitacao">{{ hab.nome }}</a></dd></div>
+    <div><dt>Portal</dt><dd>{{ portal(c.plataforma, c.link) or 'Não informado' }}{% if cadastro %}<small class="{{ 'ok' if cadastro[0] == 'pronto' else 'nao' }}">{{ cadastro[1] }}</small>{% endif %}</dd></div>
+    <div><dt>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</dt><dd><a href="#habilitacao">{% if aberta %}{{ 'Entra, falta ' ~ hab.juntar|join(' e ') if hab.grupo == 'entrava' and hab.juntar else 'Entra hoje' if hab.grupo == 'entrava' else hab.nome }}{% else %}{{ hab.nome }}{% endif %}</a></dd></div>
     {% if lucro %}<div><dt>Lucro calculado</dt><dd>{{ brl(lucro, 0) }}<small>{{ 'dos grupos que se pagam' if a.composicao else 'no preço histórico' }}, custo final {{ brl(custo, 0) }}</small></dd></div>{% endif %}
   </dl>
   <div class="acoes">
@@ -73,6 +73,7 @@
   {% else %}
     <div><b class="lucro">{{ brl(c.valor) if c.valor else '—' }}</b> <span class="small muted">no PNCP{% if c.valor_edital_tipo == 'igual' %}; o edital confirma{% endif %}</span></div>
   {% endif %}
+  {% set pm = por_mes(c, ex) %}{% if pm %}<div class="small">É o total de {{ pm[1] }} meses: cerca de <b>{{ brl(pm[0]) }}</b> por mês.</div>{% endif %}
   {% if c.valor_edital_trecho %}<div class="tiny muted">Trecho: “…{{ c.valor_edital_trecho }}…” ({{ c.valor_edital_fonte }})</div>
   {% elif lendo_valor or (not c.valor_edital_ok and arqs) %}<div class="tiny muted">Lendo o edital/TR (valor{{ ' e lista de itens' if lendo_subitens }})… em editais grandes leva até 1 minuto; a página se atualiza sozinha.</div>
   {% elif c.valor_edital_ok and c.valor_edital_fonte %}<div class="tiny muted">Edital: {{ c.valor_edital_fonte }}.</div>{% endif %}
@@ -104,7 +105,7 @@
   <div class="tiny muted">Leia o termo de referência: a descrição do painel nem sempre é igual à do TR (embalagem, medida, marca, amostra).</div>
 </section>
 
-{% macro exig(x) %}<li><div><b>{{ x.tipo or x.texto }}</b>{% if x.tipo %}<span class="tiny muted">“{{ x.texto }}”</span>{% endif %}<span class="small">{{ x.como }}</span></div><span class="tiny muted" title="{{ x.doc }}">pág. {{ x.pagina }}</span></li>{% endmacro %}
+{% macro exig(x) %}<li><div><b>{{ x.tipo or x.texto }}{% if x.detalhe %}: {{ x.detalhe }}{% endif %}</b>{% if x.tipo %}<span class="tiny muted">“{{ x.texto }}”</span>{% endif %}<span class="small">{{ x.como }}</span></div><span class="tiny muted" title="{{ x.doc }}">pág. {{ x.pagina }}</span></li>{% endmacro %}
 <section class="panel" id="exigencias">
   <h2>O que o edital exige</h2>
   {% if ex and ex.lida %}
@@ -130,8 +131,9 @@
 
 <section class="panel" id="habilitacao">
   <h2>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</h2>
-  <div><span class="badge {{ 'b-ok' if hab.grupo == 'entrava' else ('' if hab.grupo in ('sem_leitura', 'lendo') else 'b-warn') }}">{{ hab.nome }}</span>
+  <div><span class="badge {{ 'b-ok' if hab.grupo == 'entrava' else ('' if hab.grupo in ('sem_leitura', 'lendo') else 'b-warn') }}">{% if aberta %}{{ 'Entra, falta ' ~ hab.juntar|join(' e ') if hab.grupo == 'entrava' and hab.juntar else 'Entra hoje' if hab.grupo == 'entrava' else hab.nome }}{% else %}{{ hab.nome }}{% endif %}</span>
     {% if hab.avisos %}<span class="small muted">Também pede {{ hab.avisos|join(' e ') }}.</span>{% endif %}</div>
+  {% if ex and ex.sem_atestado and not hab.act.pede %}<div class="f-abre"><b>Não pede atestado.</b> “{{ ex.sem_atestado.trecho }}” <span class="tiny muted">pág. {{ ex.sem_atestado.pagina }}</span></div>{% endif %}
   {% if hab.grupo == 'sem_leitura' %}<div class="small muted">Os arquivos publicados não têm uma lista de documentos legível. Abra o edital e confira o que ele pede.</div>
   {% elif hab.grupo == 'lendo' %}<div class="small muted">O robô ainda vai ler este edital para dizer se a LCC pode entrar. O resultado aparece aqui sozinho.</div>{% endif %}
   {% if papeis %}
@@ -160,7 +162,7 @@
     {% for doc, nivel, frase in hab.act.provas %}<li><span style="flex:1">{{ doc|capitalize }}</span><span class="badge {{ 'b-warn' if nivel in ('junto', 'duvida') }}">{{ frase|capitalize }}</span></li>{% endfor %}
   </ul>
   {% for trecho in hab_exige.provas.values()|map(attribute=1)|unique %}<div class="tiny muted" style="margin-top:6px">Trecho: “…{{ trecho[-420:] }}…”</div>{% endfor %}
-  {% else %}<div class="small">{{ hab.act.texto }}.</div>{% endif %}
+  {% else %}<div class="small">{% if ex and ex.sem_atestado and not hab.act.pede %}O edital dispensa atestado (pág. {{ ex.sem_atestado.pagina }}).{% else %}{{ hab.act.texto }}.{% endif %}</div>{% endif %}
   <div class="tiny muted" style="margin-top:6px">Leitura automática. Parte dos editais é escaneada: antes de enviar a proposta, confira no edital.</div>
 </section>
 

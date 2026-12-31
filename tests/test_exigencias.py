@@ -117,3 +117,58 @@ def test_trechos_reais_que_nao_sao_exigencia():
             "Garantia total de 1 (um) ano on-site, com suporte e atendimento, disponibilizada pelo fabricante.")
     assert not d["presenca"]["momentos"]
     assert not any(s["tipo"] == "Plantão 24 horas" for s in d["servicos"])
+
+
+# dispensa eletrônica 011/2026 do CREF15-PI (videoconferência)
+CREF = ("Valor estimado R$ 1.507,54 (apurado na pesquisa de preços).\n10.4. A vigência da contratação será de 12 (doze) meses, contados da data de assinatura.",
+        "8.5. Qualificação técnica: não será exigida documentação quanto à capacidade técnico-operacional nem quanto à capacidade técnico-profissional.",
+        "7.1. A plataforma deverá manter disponibilidade mensal mínima de 99% (noventa e nove por cento).\n"
+        "7.2. O suporte será prestado, no mínimo, de segunda a sexta-feira, das 8h às 19h, por canal eletrônico com registro de protocolo, observados os seguintes prazos máximos:\n"
+        "• primeira resposta em até 30 (trinta) minutos;\n• solução em até 48 (quarenta e oito) horas.",
+        "8.3. O aceite inicial dependerá de demonstração funcional dos itens previstos nos itens 1.3 e\n1.4.\n"
+        "1.4. A capacidade mínima será de 100 (cem) participantes por reunião e de 100 (cem) participantes por webinar.",
+        "10.1. A medição será mensal e considerará a disponibilidade da plataforma.\n10.3. A liquidação ocorrerá em até 10 (dez) dias úteis do recebimento da nota fiscal, e o pagamento em até 10 (dez) dias úteis da liquidação, mediante crédito em conta ou boleto.",
+        "15.2. Compete ao gestor:\n• manter o histórico da execução e promover o encerramento contratual.\n15.3. Compete ao fiscal técnico:\n• registrar as ocorrências, com data, e determinar a correção das falhas;\n"
+        "• emitir o recebimento provisório e atestar a medição.\n19.2. informar os suboperadores e os países em que os dados são armazenados;\n24.1. O término do Contrato não prejudica as obrigações de sigilo, proteção de dados, transição e indenização.\n"
+        "14.6. Fornecer à equipe alocada para a execução dos serviços os equipamentos de proteção individual adequados à atividade, o necessário treinamento e fiscalizar sua utilização.")
+
+
+def test_cref_pagamento_soma_a_conferencia_da_nota():
+    d = ler(*CREF, uf="PI")
+    assert d["pagamento"]["frase"] == "Paga todo mês, em até 20 dias úteis depois da nota (10 para conferir a nota e 10 para pagar)"
+    d = ler("Recebida a nota fiscal, correrá o prazo de dez dias úteis para fins de liquidação.", "O pagamento será efetuado no prazo de até 30 dias, contados da finalização da liquidação da despesa.")
+    assert d["pagamento"]["prazos"][0]["prazo"] == "até 10 dias úteis mais 30 dias"
+
+
+def test_cref_o_que_pesa_e_valor_por_mes():
+    ex = X._juntar(ler(*CREF, uf="PI"), {})
+    assert [(x["tipo"], x.get("detalhe")) for x in ex["pesa"]] == [
+        ("Demonstração para o aceite", None), ("Horário do suporte", "8h às 19h, segunda a sexta"), ("Prazo de resposta do suporte", "30 minutos"),
+        ("Prazo para voltar ao ar", "48 horas"), ("Quantidade de pessoas ao mesmo tempo", "100 participantes")]
+    assert ex["pesa"][0]["texto"].endswith("1.3 e 1.4.")
+    assert [x["tipo"] for x in ex["exigencias"] if x["situacao"] == "conferir"] == ["Quantidade de pessoas ao mesmo tempo"]
+    assert not {"Treinamento", "Dados de volta no fim do contrato"} & {x.get("tipo") for x in ex["exigencias"]}
+    v, meses = X.por_mes(dict(valor=1507.54), ex)
+    assert (round(v, 2), meses) == (125.63, 12)
+    assert X.por_mes(dict(valor=900), ex) is None   # o edital não confirma esse total
+
+
+def test_dispensa_de_atestado():
+    assert ler(*CREF)["sem_atestado"]["pagina"] == 2
+    assert ler(*CREF, "Apresentar atestado de capacidade técnica emitido por pessoa jurídica de direito público ou privado.")["sem_atestado"] is None
+    assert ler("O fornecedor deverá apresentar os documentos de habilitação.")["sem_atestado"] is None
+
+
+def test_nome_do_portal():
+    from radar import rotulos
+    assert rotulos.portal("ECustomize Consultoria em Software S.A") == "Portal de Compras Públicas"
+    assert rotulos.portal("Licitanet Licitações Eletrônicas LTDA") == "Licitanet"
+    assert rotulos.portal("Sistema da prefeitura") == "Sistema da prefeitura"
+
+
+def test_republicada_com_o_valor():
+    from radar import duplicadas
+    r = lambda cid, proc, num, v, mod=8: (cid, "1", proc, "", "2027-01-05", v, False, False, False, 1, None, False, num, 2026, mod, 1, True)
+    assert duplicadas._sem_valor([r("a", "045/2026", "011", 0), r("b", "45", "11", 1507.54)]) == [("b", "a")]
+    assert not duplicadas._sem_valor([r("a", "045/2026", "011", 0), r("b", "46", "11", 1507.54)])
+    assert not duplicadas._sem_valor([r("a", "45", "11", 10), r("b", "45", "11", 1507.54)])

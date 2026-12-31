@@ -79,6 +79,22 @@ def _m2a_pelo_processo(rows):
     return out
 
 
+def _inteiro(p):
+    m = re.match(r"\D*0*(\d+)", p or "")
+    return int(m.group(1)) if m else None
+
+
+def _sem_valor(rows):
+    """[(id, id)] republicada para pôr o valor: uma saiu com valor 0 e a outra não (CREF15-PI, dispensa 011/2026). Mesmo
+    órgão, modalidade, prazo, número da licitação e número do processo ("045/2026" e "45")."""
+    por = {}
+    for r in rows:
+        num, proc = _numero(r[12], r[13]), _inteiro(r[2])
+        if num and proc and r[1]:
+            por.setdefault((r[1], r[14], r[4], num, proc), []).append(r)
+    return [(a[0], g[0][0]) for g in por.values() if any(not float(r[5] or 0) for r in g) for a in g[1:]]
+
+
 def marcar(conn):
     """Recalcula as duplicatas das licitações abertas. Devolve quantas ficaram escondidas."""
     rows = conn.execute("""
@@ -106,7 +122,7 @@ def marcar(conn):
                 pai[raiz(r[0])] = raiz(dono[k])
             else:
                 dono[k] = r[0]
-    for a, b in _m2a_pelo_processo(rows):
+    for a, b in _m2a_pelo_processo(rows) + _sem_valor(rows):
         pai[raiz(a)] = raiz(b)
     grupos = {}
     for r in rows:
@@ -117,10 +133,10 @@ def marcar(conn):
             marcas[g[0][0]] = None
             continue
         # principal: a que você já acompanha ou cotou; depois a do Compras.gov.br (onde roda a disputa),
-        # a com mais itens, a com valor do edital lido e a publicada por último (costuma ser a corrigida)
+        # a com mais itens, a com valor no PNCP, a com valor do edital lido e a publicada por último (costuma ser a corrigida)
         # a lida na M2A perde sempre para a do PNCP (lá estão os resultados); o acompanhamento passa para a do PNCP
         # a revogada nunca esconde a que ainda está valendo
-        g.sort(key=lambda r: (r[16], not r[0].startswith(m2a.PREFIXO), r[6], r[7], bool(r[8]), r[9] or 0, r[11],
+        g.sort(key=lambda r: (r[16], not r[0].startswith(m2a.PREFIXO), r[6], r[7], bool(r[8]), r[9] or 0, bool(r[5]), r[11],
                               r[10] or db.agora()), reverse=True)
         marcas[g[0][0]] = None
         for r in g[1:]:
