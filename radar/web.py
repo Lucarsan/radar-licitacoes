@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, ganhas, habilitacao, julgamento, match, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
+from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, ganhas, habilitacao, julgamento, match, mensal, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -399,11 +399,10 @@ def _distancias(conn, cfg):
     return _DIST[base]
 
 
-ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("perto", "Mais perto")]
+ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("mensal", "Maior valor por mês"), ("perto", "Mais perto")]
 tpl.env.globals["acesso"] = acesso
 tpl.env.globals["frase"] = rotulos.frase
 tpl.env.globals["portal"] = rotulos.portal
-tpl.env.globals["por_mes"] = exigencias.por_mes
 tpl.env.filters["modalidade"] = lambda m: (m or "").replace(" - E", " e")   # "Pregão - Eletrônico" -> "Pregão eletrônico"
 ACESSOS = [("", "Todas"), ("lances", "Só com lances"), ("aviso", "Só aviso público (proposta)"), ("fechada", "Só proposta fechada")]
 TIPOS = [("", "Todas"), ("dispensa", "Dispensas"), ("pregao", "Pregões"), ("concorrencia", "Concorrências")]
@@ -431,6 +430,7 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     agora = db.agora()
     lista = _servicos(conn, cfg, agora, [servicos.SISTEMAS], raio="0")
     _marcar_lcc(conn, lista)
+    mensal.marcar(conn, lista)
     lista.sort(key=lambda o: o["encerramento"])
     onde = _no_mapa(conn, lista)
     presenca = dict(conn.execute("""SELECT compra_id, dados->'presenca'->>'frase' FROM exigencias_lidas
@@ -483,6 +483,7 @@ def ficha(req: Request, c: str, u=Depends(usuario), conn=Depends(conexao)):
     o["valor_pncp"] = o["valor"]
     o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
     _marcar_lcc(conn, [o])
+    mensal.marcar(conn, [o])
     itens = conn.execute("""SELECT numero, descricao, quantidade, unidade, valor_unit_est, valor_total FROM compra_itens
                             WHERE compra_id=%s ORDER BY numero""", (c,)).fetchall()
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (c,)).fetchall()
@@ -947,6 +948,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     lista = sorted(casados.values(), key=lambda m: m["numero"])
     lida, exige = habilitacao.lidas(conn, [cid]).get(cid, (None, {}))
     hab = habilitacao.situacao(lida, exige, c.get("valor"), habilitacao.empresa(conn))
+    mensal.marcar(conn, [c])
     _marcar_lcc(conn, [c])   # título curto, órgão e módulos pedidos, para o cabeçalho
     cats_serv = [] if lista else servicos.classificar(c["objeto"], " | ".join(i[1] or "" for i in itens))
     if a["composicao"]:
@@ -2360,7 +2362,24 @@ def _saude_cache():
     return _SAUDE["v"]
 
 
-tpl.env.globals["saude_coleta"] = _saude_cache
+def _n_selecionadas():
+    """Quantas estão em Selecionadas, para o menu. A conta é a mesma da tela (ver _servicos)."""
+    try:
+        with db.pool().connection() as c:
+            mods = list(db.cfg(c).get("modalidades") or [8, 6, 7]) + servicos.MODALIDADES_EXTRAS
+            return c.execute("""SELECT count(*) FROM compras WHERE selecionada AND NOT descartada AND encerramento > %s
+                                AND duplicata_de IS NULL AND modalidade_id = ANY(%s)""", (db.agora(), mods)).fetchone()[0]
+    except Exception as ex:  # noqa: BLE001
+        print("contagem das selecionadas falhou:", ex, flush=True)
+        return None
+
+
+def _tem_pagina(caminho):
+    """O menu só mostra a página que já existe."""
+    return any(getattr(r, "path", None) == caminho for r in app.routes)
+
+
+tpl.env.globals.update(saude_coleta=_saude_cache, n_selecionadas=_n_selecionadas, tem_pagina=_tem_pagina, TAREFA=TAREFA)
 
 
 def _vigiar_coleta(c, avisados):

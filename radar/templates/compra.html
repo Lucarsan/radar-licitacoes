@@ -17,6 +17,7 @@
   <dl class="fatos">
     <div><dt>{{ 'Encerrada em' if not aberta else 'Propostas até' }}</dt><dd class="{{ 'urg' if aberta and (c.encerramento - agora).total_seconds() < 172800 }}">{{ dt(c.encerramento) }}<small>{% if aberta %}{{ falta(c.encerramento, agora) }}{% if c.abertura %}, aberta desde {{ dt(c.abertura) }}{% endif %}{% endif %}</small></dd></div>
     <div><dt>Valor estimado</dt><dd>{% set v = c.valor_edital if c.valor_edital_tipo == 'meses' else c.valor %}{{ brl(v, 0) if v else 'Sem valor' }}{% if c.valor_edital_tipo == 'meses' %}<small>por {{ c.valor_edital_meses }} meses</small>{% endif %}</dd></div>
+    {% if aberta %}<div title="{{ c.mensal.explica }}"><dt>Por mês, se ganharmos</dt><dd>{{ brl(c.mensal.valor, 0) if c.mensal.valor else 'Não dá para dizer' }}<small>{{ c.mensal.nota }}</small></dd></div>{% endif %}
     <div><dt>Como entra</dt><dd title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome if aberta else c.acesso_nome }}</dd></div>
     <div><dt>Tipo</dt><dd>{{ c.modalidade|modalidade }}{% if c.numero %}<small>nº {{ c.numero }}{% if c.processo %}, processo {{ c.processo }}{% endif %}</small>{% endif %}</dd></div>
     <div><dt>Portal</dt><dd>{{ portal(c.plataforma, c.link) or 'Não informado' }}{% if cadastro %}<small class="{{ 'ok' if cadastro[0] == 'pronto' else 'nao' }}">{{ cadastro[1] }}</small>{% endif %}</dd></div>
@@ -27,7 +28,7 @@
     {% if aberta and ac %}<a class="btn pri" href="/proposta?c={{ c.id|urlencode }}">Montar a proposta</a>{% endif %}
     {% if c.link %}<a class="btn {{ 'pri' if not (aberta and ac) }}" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
     {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
-    {% if not ac and not estudo %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
+    {% if not ac and not estudo %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para a página Etapas, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
     {% if observada %}<a class="btn" href="/raiox/{{ c.id }}">Ver raio-X</a>{% endif %}
     <form class="inline" method="post" action="/compra/{{ c.id }}/observar"><button title="Acompanhar até o resultado: quem ganhou, quem participou, por que perderam">{{ 'Tirar do raio-X' if observada else 'Raio-X' }}</button></form>
     {% if c.descartada %}<form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button>Voltar ao radar</button></form>
@@ -73,7 +74,7 @@
   {% else %}
     <div><b class="lucro">{{ brl(c.valor) if c.valor else '—' }}</b> <span class="small muted">no PNCP{% if c.valor_edital_tipo == 'igual' %}; o edital confirma{% endif %}</span></div>
   {% endif %}
-  {% set pm = por_mes(c, ex) %}{% if pm %}<div class="small">É o total de {{ pm[1] }} meses: cerca de <b>{{ brl(pm[0]) }}</b> por mês.</div>{% endif %}
+  <div class="small">{% if c.mensal.valor %}<b>{{ brl(c.mensal.valor) }}</b> por mês. {% endif %}{{ c.mensal.explica }}</div>
   {% if c.valor_edital_trecho %}<div class="tiny muted">Trecho: “…{{ c.valor_edital_trecho }}…” ({{ c.valor_edital_fonte }})</div>
   {% elif lendo_valor or (not c.valor_edital_ok and arqs) %}<div class="tiny muted">Lendo o edital/TR (valor{{ ' e lista de itens' if lendo_subitens }})… em editais grandes leva até 1 minuto; a página se atualiza sozinha.</div>
   {% elif c.valor_edital_ok and c.valor_edital_fonte %}<div class="tiny muted">Edital: {{ c.valor_edital_fonte }}.</div>{% endif %}

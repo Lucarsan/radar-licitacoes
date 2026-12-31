@@ -9,7 +9,7 @@
   var celular = matchMedia("(max-width:900px)");
   var L = Array.prototype.map.call(document.querySelectorAll("#lista .car"), function (el) {
     var d = el.dataset;
-    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, seg: +d.seg,
+    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
       ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
       x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
   });
@@ -42,6 +42,7 @@
     });
     function doTipo(o) { return !tipo || o.tipo === tipo; }
     var naOrdem = (ordem === "valor" ? function (a, b) { return b.valor - a.valor; }
+      : ordem === "mensal" ? function (a, b) { return b.mes - a.mes || a.seg - b.seg; }
       : ordem === "perto" ? function (a, b) { return (a.km === null ? 9999 : a.km) - (b.km === null ? 9999 : b.km) || a.seg - b.seg; }
       : function (a, b) { return a.seg - b.seg; });
     visiveis = antesDoTipo.filter(doTipo).sort(naOrdem);
@@ -54,9 +55,12 @@
     document.getElementById("vazio").hidden = visiveis.length > 0 || (ver !== "radar" && !aqui.length);
     document.getElementById("sem-selecionadas").hidden = ver !== "selecionadas" || aqui.length > 0;
     paineis();
+    document.getElementById("cab").hidden = !visiveis.length;
+    document.querySelectorAll("#cab [data-ordem]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.ordem === (ordem || "prazo") ? "true" : "false"); });
+    var mes = visiveis.reduce(function (s, o) { return s + o.mes; }, 0);
     var soma = visiveis.reduce(function (s, o) { return s + o.valor; }, 0), semana = visiveis.filter(function (o) { return o.seg < 7 * 86400; }).length;
     document.getElementById("soma").textContent = !visiveis.length ? "" :
-      visiveis.length + (ver === "radar" ? " aberta" : " selecionada") + (visiveis.length === 1 ? "" : "s") + (soma ? ", " + curto(soma) + " somados" : "") +
+      visiveis.length + (ver === "radar" ? " aberta" : " selecionada") + (visiveis.length === 1 ? "" : "s") + (soma ? ", " + curto(soma) + " somados" : "") + (mes && ver === "selecionadas" ? ", " + reais(mes) + " por mês se ganharmos " + (visiveis.length === 1 ? "" : "todas") : "").trimEnd() +
       (semana ? ". " + semana + (semana === 1 ? " fecha" : " fecham") + " em 7 dias." : ".");
     var n = (raio ? 1 : 0) + (modo ? 1 : 0) + (lcc ? 1 : 0), marca = document.getElementById("n-filtros");
     marca.hidden = !n; marca.textContent = n;
@@ -90,9 +94,12 @@
   /* ---------- selecionar e descartar ---------- */
   function quantas(lugar) { return L.filter(function (o) { return o.lugar === lugar; }).length; }
   function paineis() {
-    var b = document.getElementById("ver-selecionadas"), n = quantas("selecionadas");
-    b.setAttribute("aria-pressed", ver === "selecionadas" ? "true" : "false");
-    document.getElementById("n-selecionadas").textContent = n || "";
+    document.querySelectorAll(".linha [data-ver]").forEach(function (a) {
+      var on = a.dataset.ver === ver;
+      a.classList.toggle("on", on);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    document.getElementById("n-selecionadas").textContent = quantas("selecionadas") || "";
     palco.dataset.ver = ver;
     document.getElementById("rodape-lista").hidden = ver === "radar";
   }
@@ -478,7 +485,19 @@
     if (!b || !sel) return;
     if (b.dataset.lugar === "descartadas") perguntar(sel, b); else levar(sel, b.dataset.lugar);
   });
-  document.getElementById("ver-selecionadas").addEventListener("click", function () { abrirPainel(ver === "selecionadas" ? "radar" : "selecionadas"); });
+  // Oportunidades e Selecionadas são a mesma tela: troca sem recarregar
+  document.querySelector(".linha").addEventListener("click", function (ev) {
+    var a = ev.target.closest("[data-ver]");
+    if (!a || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    ev.preventDefault();
+    abrirPainel(a.dataset.ver);
+  });
+  document.getElementById("cab").addEventListener("click", function (ev) {   // clicar no título da coluna ordena por ela
+    var b = ev.target.closest("[data-ordem]"), s = form.elements.ordem;
+    if (!b) return;
+    s.value = b.dataset.ordem;
+    s.dispatchEvent(new Event("change", { bubbles: true }));
+  });
   document.getElementById("voltar-radar").addEventListener("click", function () { abrirPainel("radar"); });
   painel.addEventListener("click", function (ev) {
     var b = ev.target.closest(".car");
@@ -522,7 +541,11 @@
   ["pointerup", "pointercancel"].forEach(function (e) {
     mapa.addEventListener(e, function () { arrasto = null; mapa.classList.remove("puxando"); });
   });
-  addEventListener("resize", function () { enquadrar(); desenhar(); });
+  // os quadros começam logo abaixo da barra, tenha ela a altura que tiver
+  var barra = document.querySelector(".cima");
+  function altura() { document.body.style.setProperty("--topo", barra.offsetHeight + "px"); }
+  altura();
+  addEventListener("resize", function () { altura(); enquadrar(); desenhar(); });
 
   var v = "dois";
   try { v = localStorage.getItem("radar-vista") || v; } catch (e) {}
@@ -534,5 +557,5 @@
   var primeira = pedida ? visiveis.concat(descartadas).find(function (o) { return o.id === pedida; }) : celular.matches ? null : visiveis[0];
   if (primeira) escolher(primeira);
   enquadrar(); desenhar();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { agrupar(); enquadrar(); desenhar(); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { altura(); agrupar(); enquadrar(); desenhar(); });
 })();

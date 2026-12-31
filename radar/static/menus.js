@@ -106,6 +106,10 @@
 
   document.querySelectorAll("select").forEach(vestir);
 
+  // no celular a linha de páginas rola de lado: a página em que você está fica à vista
+  var linha = document.querySelector(".linha"), atual = linha && linha.querySelector(".on");
+  if (atual) linha.scrollLeft = atual.offsetLeft - (linha.clientWidth - atual.offsetWidth) / 2;
+
   document.addEventListener("pointerdown", function (ev) {
     var naLista = aberta && (aberta.lista.contains(ev.target) || aberta.botao.contains(ev.target) || aberta.rotulos.some(function (l) { return l.contains(ev.target); }));
     if (naLista) return;
