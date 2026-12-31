@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital, vencer, respostas
+from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -1414,6 +1414,56 @@ def _detalhe_etapa(conn, cid, cfg):
                          (cid, cnpj)).fetchone()[0] if cnpj else None
     return dict(km=_distancias(conn, cfg).get(c["ibge"]), checklist=list(a[0] or []) if a else [], anotacoes=a[1] if a else None, proposta=a[2] if a else None, prazos=prazos,
                 link=c["link"], total=ganho or (a[2] if a else None), meses=c["valor_edital_meses"] or 12)
+
+
+@app.get("/calendario", response_class=HTMLResponse)
+def calendario_pagina(req: Request, m: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    """Os prazos das licitações acompanhadas e a validade das certidões, no mês e em lista."""
+    agora = db.agora()
+    hoje = agora.date()
+    com, sem, lista = calendario.ler(conn, agora)
+    evs = sorted(com + calendario.certidoes(conn, hoje), key=lambda v: v["quando"])
+    for v in evs:
+        v["falta"] = calendario.quando_txt(v, agora)
+    pend = [v for v in evs if not v["feito"] and (v["cobra"] or not v["passou"])]
+    try:
+        ini = date.fromisoformat(m + "-01")
+        if not 2000 <= ini.year <= 2100:
+            raise ValueError
+    except ValueError:   # sem mês escolhido: o do próximo prazo, para não abrir uma folha vazia
+        prox = next((v["quando"].date() for v in pend if v["quando"].date() >= hoje), hoje)
+        ini = prox.replace(day=1)
+    perto = [v for v in pend if (v["quando"].date() - hoje).days <= 30]
+    decididas = {x["id"] for x in lista if x["fase"]}
+    sem = [dict(titulo=x["titulo"], quem=x["quem"], id=x["id"], evs=[v for v in sem if v["compra_id"] == x["id"]]) for x in lista if x["id"] in decididas]
+    return render(req, "calendario.html", semanas=calendario.mes(ini.year, ini.month, evs, hoje), nomes_dia=calendario.SEMANA,
+                  mes=f"{calendario.MESES[ini.month - 1]} de {ini.year}", antes=etapas.soma_meses(ini, -1), depois=etapas.soma_meses(ini, 1),
+                  neste=hoje.replace(day=1) == ini, perto=perto, depois_30=[v for v in pend if v not in perto], sem=[g for g in sem if g["evs"]],
+                  vazio=not lista, hoje=hoje, agora=agora, meses3=[x[:3] for x in calendario.MESES])
+
+
+@app.post("/compra/{cid:path}/marco")
+def calendario_marco(cid: str, chave: str = Form(...), quando: str = Form(""), acao: str = Form("chamado"),
+                     u=Depends(usuario), conn=Depends(conexao)):
+    """O dia em que o órgão chamou (o prazo passa a ter data), feito, ou desfazer."""
+    _compra(conn, cid)
+    if chave not in calendario.CHAMADOS or acao not in ("chamado", "feito", "desfazer"):
+        raise HTTPException(400, "Prazo desconhecido")
+    if acao == "desfazer":
+        conn.execute("DELETE FROM calendario_marcos WHERE compra_id=%s AND chave=%s", (cid, chave))
+    elif acao == "feito":
+        conn.execute("UPDATE calendario_marcos SET feito=true WHERE compra_id=%s AND chave=%s", (cid, chave))
+    else:
+        try:
+            q = datetime.fromisoformat(quando).replace(tzinfo=None)
+        except ValueError:
+            raise HTTPException(422, "Data inválida")
+        if q > db.agora():
+            raise HTTPException(422, "Informe quando o órgão chamou, não uma data futura")
+        conn.execute("""INSERT INTO calendario_marcos(compra_id, chave, quando) VALUES (%s,%s,%s)
+                        ON CONFLICT (compra_id, chave) DO UPDATE SET quando=excluded.quando, feito=false""", (cid, chave, q))
+    conn.commit()
+    return RedirectResponse("/calendario", status_code=303)
 
 
 def _nas_etapas(cid):
