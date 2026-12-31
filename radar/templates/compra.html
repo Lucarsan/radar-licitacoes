@@ -39,7 +39,7 @@
 </section>
 
 <nav class="saltos" aria-label="Partes da página">
-  <a href="#objeto">Objeto</a><a href="#arquivos">Arquivos</a><a href="#habilitacao">Documentos</a><a href="#modulos">Sistemas pedidos</a>
+  <a href="#objeto">Objeto</a><a href="#arquivos">Arquivos</a><a href="#exigencias">Exigências</a><a href="#habilitacao">Documentos</a><a href="#modulos">Sistemas pedidos</a>
   {% if resultado %}<a href="#resultado">Resultado</a>{% endif %}<a href="#disputa">Disputa</a>
   {% if (not a.composicao or a.soltos) and not estudo %}<a href="#escolher">Itens</a>{% endif %}
   {% if part %}<a href="#participacao">Sua proposta</a>{% endif %}{% if ac and not estudo %}<a href="#checklist">O que falta</a><a href="#prazos">Prazos</a>{% endif %}
@@ -95,6 +95,30 @@
     {% elif portal_tem %}<div class="tiny muted">Os arquivos marcados "Portal de Compras CE" foram baixados do Licitaweb (CoEP {{ portal_coep }}) e abrem direto do painel.</div>{% endif %}
   {% endif %}
   <div class="tiny muted">Leia o termo de referência: a descrição do painel nem sempre é igual à do TR (embalagem, medida, marca, amostra).</div>
+</section>
+
+{% macro exig(x) %}<li><div><b>{{ x.tipo or x.texto }}</b>{% if x.tipo %}<span class="tiny muted">“{{ x.texto }}”</span>{% endif %}<span class="small">{{ x.como }}</span></div><span class="tiny muted" title="{{ x.doc }}">pág. {{ x.pagina }}</span></li>{% endmacro %}
+<section class="panel" id="exigencias">
+  <h2>O que o edital exige</h2>
+  {% if ex and ex.lida %}
+  <h3>Precisa ir até lá?</h3>
+  <div><b>{{ ex.presenca.frase }}</b></div>
+  {% if c.km and c.km > 100 and ex.presenca.momentos|selectattr('nivel', 'equalto', 'obriga')|selectattr('momento', 'in', ('fixo', 'geral', 'escritorio'))|list %}<div class="small">Fica a {{ c.km }} km de Fortaleza em linha reta. Só fecha com alguém de lá, e isso entra no preço.</div>{% endif %}
+  {% if ex.presenca.momentos %}<ul class="exig">{% for m in ex.presenca.momentos %}<li><div><b>{{ m.nome }}</b><span class="tiny muted">“{{ m.trecho }}”</span></div>
+    <span class="badge {{ 'b-bad' if m.nivel == 'obriga' else 'b-warn' if m.nivel in ('depende', 'nao_diz') }}">{{ {'obriga': 'Obrigatório', 'depende': 'Se chamarem', 'nao_diz': 'Não diz onde', 'facultativa': 'Opcional'}[m.nivel] }}</span><span class="tiny muted" title="{{ m.doc }}">pág. {{ m.pagina }}</span></li>{% endfor %}</ul>{% endif %}
+  <h3>Quando paga?</h3>
+  <div><b>{{ ex.pagamento.frase }}</b>{% for p in ex.pagamento.prazos %} <span class="tiny muted">{{ p.prazo }}: pág. {{ p.pagina }}</span>{% endfor %}</div>
+  {% if ex.contradicoes %}<h3>O edital se contradiz</h3>
+  {% for f in ex.contradicoes %}<div class="small">{{ f }}.</div>{% endfor %}<div class="small">Peça esclarecimento por escrito antes de mandar a proposta.</div>{% endif %}
+  {% for sit, tit in (('falta', 'Não temos'), ('conferir', 'Para conferir'), ('servico', 'Serviço que nós fazemos'), ('pronto', 'Já temos')) %}
+    {% set l = ex.exigencias|selectattr('situacao', 'equalto', sit)|list %}
+    {% if l %}<details class="exig-g" {{ 'open' if sit == 'falta' }}><summary>{{ tit }} <span class="muted">{{ l|length }}</span></summary>
+      {% if sit == 'conferir' %}<div class="small muted">Pedidos sem item igual na nossa lista. Pode ser que o sistema já faça com outro nome.</div>{% endif %}
+      <ul class="exig">{% for x in l %}{{ exig(x) }}{% endfor %}</ul></details>{% endif %}
+  {% endfor %}
+  <div class="tiny muted">Leitura automática de {{ ex.paginas }} páginas. Antes de enviar a proposta, confira a página indicada.</div>
+  {% elif ex %}<div class="small muted">Os arquivos publicados são imagem e o robô não conseguiu ler. Abra o edital e confira.</div>
+  {% else %}<div class="small muted">{{ 'O robô só lê as licitações abertas e as selecionadas.' if menu_encerrada else 'O robô ainda vai ler este edital. O resultado aparece aqui sozinho.' }}</div>{% endif %}
 </section>
 
 <section class="panel" id="habilitacao">

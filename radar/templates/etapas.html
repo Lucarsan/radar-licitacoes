@@ -105,7 +105,7 @@
         {% for m in sel.modulos %}<li class="{{ 'nao' if m in sel.faltam else 'sim' }}">{{ m }}<span>{{ 'falta construir' if m in sel.faltam else 'pronto' }}</span></li>{% endfor %}
         {% for d in sel.lcc.juntar or [] %}<li class="nao">{{ d[0]|upper }}{{ d[1:] }}<span>falta juntar</span></li>{% endfor %}
         {% if sel.ex and sel.ex.presenca %}<li class="{{ 'nao' if sel.ex.presenca.resposta in ('sim', 'depende') }}">Ir até o local<span>{{ {'sim': 'exige', 'depende': 'depende', 'nao': 'não exige'}.get(sel.ex.presenca.resposta, 'não achei') }}</span></li>{% endif %}
-        {% for x in (sel.ex.exigencias if sel.ex else [])|selectattr('situacao', 'equalto', 'falta') %}{% if loop.index <= 5 %}<li class="nao">{{ x.texto }}<span>falta</span></li>{% endif %}{% endfor %}
+        {% for x in (sel.ex.exigencias if sel.ex else [])|selectattr('situacao', 'equalto', 'falta') %}{% if loop.index <= 5 %}<li class="nao">{{ x.tipo or x.texto }}<span>falta</span></li>{% endif %}{% endfor %}
       </ul>
       {% if sel.ex and sel.ex.contagem %}<p class="small muted">Exigências: {{ sel.ex.contagem.get('pronto', 0) }} prontas, {{ sel.ex.contagem.get('falta', 0) }} faltam, {{ sel.ex.contagem.get('conferir', 0) }} para conferir. <a href="/compra/{{ sel.id }}">Ver uma por uma</a></p>
       {% elif not sel.modulos and sel.lcc.juntar is none %}<p class="small muted">Ainda sem leitura. <a href="/compra/{{ sel.id }}#arquivos">Ver os arquivos</a></p>{% endif %}

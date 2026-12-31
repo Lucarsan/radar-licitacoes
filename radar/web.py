@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -145,6 +145,7 @@ def _preparar():
         db.preparar(c)
         encerradas.preparar(c)
         habilitacao.preparar(c)
+        exigencias.preparar(c)
         if not PRODUTOS_LIGADO:
             _checklist_sistemas(c)
         try:
@@ -475,7 +476,7 @@ def ficha(req: Request, c: str, u=Depends(usuario), conn=Depends(conexao)):
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (c,)).fetchall()
     ac = conn.execute("SELECT fase FROM acompanhamento WHERE compra_id=%s", (c,)).fetchone()
     return render(req, "_ficha.html", c=o, itens=itens, arqs=arqs, fase=FASE_NOME.get(ac[0], ac[0]) if ac else None,
-                  agora=db.agora(), como=acesso(o["disputa"])[1])
+                  agora=db.agora(), como=acesso(o["disputa"])[1], ex=exigencias.resumo(conn, [c]).get(c))
 
 
 @app.get("/servicos")
@@ -953,7 +954,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
+                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, ex=exigencias.resumo(conn, [cid]).get(cid), hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
                   lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
 
 

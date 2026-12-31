@@ -34,6 +34,19 @@
 </dl>
 
 <section>
+  <h3>Precisa ir até lá?</h3>
+  {% if ex and ex.lida %}
+  <p><b>{{ ex.presenca.frase }}</b><br><span class="muted">{{ ex.pagamento.frase }}.</span></p>
+  <ul class="f-mods">
+    {% if ex.contagem.falta %}<li class="nao">Exigências que não temos<span>{{ ex.contagem.falta }}</span></li>{% endif %}
+    {% if ex.contagem.conferir %}<li class="neutro">Para conferir<span>{{ ex.contagem.conferir }}</span></li>{% endif %}
+    {% if ex.contradicoes %}<li class="nao">O edital se contradiz<span>{{ ex.contradicoes|length }}</span></li>{% endif %}</ul>
+  <a href="/compra/{{ c.id }}#exigencias">Ver cada exigência</a>
+  {% elif ex %}<p class="muted">Os arquivos são imagem e não deu para ler. Abra o edital.</p>
+  {% else %}<p class="muted">O robô ainda vai ler este edital.</p>{% endif %}
+</section>
+
+<section>
   <h3>A LCC entra?</h3>
   <p><b>{{ c.lcc.nome }}</b>{% if c.lcc.avisos %}<br><span class="muted">Também pede {{ c.lcc.avisos|join(' e ') }}.</span>{% endif %}</p>
 </section>
