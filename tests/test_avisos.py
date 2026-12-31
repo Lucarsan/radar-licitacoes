@@ -41,6 +41,7 @@ def test_o_que_nao_e_exigencia_de_tecnologia():
     for t in ("A aplicação deverá ser desenvolvida em Java ou PHP, ou outra que possa ser acessada pelos navegadores.",
               "A solução deverá utilizar banco de dados relacional, por exemplo Oracle ou PostgreSQL.",
               "Será consultado o cadastro que deverá constar em https://www.cnj.jus.br/improbidade_adm/consultar_requerido.php;",
+              "A solução deve fornecer varredura para aplicativos comerciais, incluindo, mas não limitando-se a: Java, Adobe, Oracle, Apple, Microsoft.",
               "O levantamento do setor de TI indica Microsoft SQL Server e deverá ser confirmado."):
         assert not any(s["tipo"].startswith("Tecnologia") for s in ler(t)["servicos"]), t
 
@@ -55,3 +56,13 @@ def test_linha_de_pontilhado_nao_trava():
     ini = time.time()
     avisos.tecnologia([dict(t="." * 20000, n="." * 20000, p=1, d="Edital")])
     assert time.time() - ini < 1
+
+
+def test_arquivo_retirado_do_pncp_nao_impede_a_leitura(monkeypatch):
+    import urllib.error
+    from radar import habilitacao
+
+    def some(url):
+        raise urllib.error.HTTPError(url, 422, "Unprocessable", {}, None)
+    monkeypatch.setattr(habilitacao.J, "baixar", some)
+    assert habilitacao._baixar("https://pncp.gov.br/x", esperas=()) is None
