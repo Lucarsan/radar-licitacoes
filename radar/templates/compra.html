@@ -39,7 +39,7 @@
 </section>
 
 <nav class="saltos" aria-label="Partes da página">
-  <a href="#objeto">Objeto</a><a href="#arquivos">Arquivos</a><a href="#exigencias">Exigências</a><a href="#habilitacao">Documentos</a><a href="#modulos">Sistemas pedidos</a>
+  {% if ven and not estudo %}<a href="#vencer">Como vencer</a>{% endif %}<a href="#objeto">Objeto</a><a href="#arquivos">Arquivos</a><a href="#exigencias">Exigências</a><a href="#habilitacao">Documentos</a><a href="#modulos">Sistemas pedidos</a>
   {% if resultado %}<a href="#resultado">Resultado</a>{% endif %}<a href="#disputa">Disputa</a>
   {% if (not a.composicao or a.soltos) and not estudo %}<a href="#escolher">Itens</a>{% endif %}
   {% if part %}<a href="#participacao">Sua proposta</a>{% endif %}{% if ac and not estudo %}<a href="#checklist">O que falta</a><a href="#prazos">Prazos</a>{% endif %}
@@ -52,6 +52,7 @@
   {% elif c.acesso == 'direta' %}Contratação direta, sem aviso para outros fornecedores.
   {% else %}Nenhum documento publicado prova que havia aviso com prazo para outras empresas mandarem proposta.{% endif %}
   Por isso ela não aparece nas listas do radar.{% if c.acesso_trecho %} <span class="muted">Trecho: “{{ c.acesso_trecho }}”</span>{% endif %}</div>{% endif %}
+{% if ven and not estudo %}{% include "_vencer.html" %}{% endif %}
 <section class="panel" id="objeto">
   <h2>Objeto</h2>
   <div>{{ frase(c.objeto) }}</div>
