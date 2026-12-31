@@ -242,7 +242,7 @@ def _baixar(url, esperas=(5, 20, 60)):
         try:
             return J.baixar(url)
         except urllib.error.HTTPError as e:
-            if e.code in (404, 410):
+            if e.code in (404, 410, 422):   # 422 é como o PNCP responde quando o órgão retirou o arquivo
                 return None
             erro = e
         except Exception as e:  # noqa: BLE001

@@ -30,7 +30,7 @@ from . import avisos, db, habilitacao, papelada, poc, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 8   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 9   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
