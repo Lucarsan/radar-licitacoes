@@ -13,7 +13,7 @@ import calendar
 import re
 from datetime import date, timedelta
 
-from . import db, habilitacao, modulos, rotulos, valor_edital
+from . import db, habilitacao, modulos, respostas, rotulos, valor_edital
 from .fmt import brl, dt
 
 try:   # leitura do edital exigência por exigência
@@ -222,6 +222,7 @@ def ler(conn, agora=None):
         lista.append(x)
     habilitacao.marcar(conn, lista)
     ex = exigencias.resumo(conn, [x["id"] for x in lista]) if exigencias and lista else {}
+    emails = respostas.ler(conn, [x["id"] for x in lista], {x["id"]: x["encerramento"] for x in lista}, agora) if lista else {}
     est, cts, notas = modulos.estados(conn), _contratos(conn), _notas(conn)
     ult = {r[0]: r[1:] for r in conn.execute(
         "SELECT DISTINCT ON (compra_id) compra_id, etapa, quando, motivo FROM etapas_log ORDER BY compra_id, id DESC").fetchall()}
@@ -242,6 +243,9 @@ def ler(conn, agora=None):
         x["dias"] = (agora - desde).days
         x["antes"] = antes
         x["etapa"], x["voce"], x["passo"] = avaliar(x, agora)
+        x["emails"] = emails.get(x["id"], [])
+        if x["etapa"] in ("identificar", "apontar", "construir", "participar"):
+            x["passo"], x["voce"] = respostas.no_passo(x["emails"], x["passo"], x["voce"])
         if x["etapa"] != antes:
             x["dias"] = 0
     # primeiro o que depende de você; dentro disso, o prazo de proposta mais perto e o que está parado há mais tempo
@@ -326,6 +330,8 @@ def rodada(conn, cfg, enviar=None):
     fechar_pagas(conn, lista)
     conn.commit()
     por_id = {x["id"]: x for x in lista}
+    if enviar and cfg.get("alertas_ativos", True):
+        respostas.avisar(conn, enviar)
     for cid, como, texto in deu:
         x = por_id.get(cid)
         if x and enviar and como != "encerrou" and cfg.get("alertas_ativos", True):

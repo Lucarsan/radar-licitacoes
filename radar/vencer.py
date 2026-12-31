@@ -14,7 +14,7 @@ import time
 from collections import Counter
 from datetime import date, timedelta
 
-from . import db
+from . import db, respostas
 from .fmt import brl
 from .normaliza import norm
 
@@ -386,7 +386,7 @@ def email(c, perguntas, empresa):
     um = len(perguntas) == 1
     return (f"Pedido de esclarecimento: {qual}{proc}",
             f"Olá,\n\nTemos interesse em participar da {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'} antes de enviar a proposta:\n\n"
-            f"{linhas}\n\nA disputa está marcada para {c['encerramento']:%d/%m/%Y}. Agradecemos se puderem responder antes dessa data.\n\nAtenciosamente,\n{quem}"
+            f"{linhas}\n\nReferência no PNCP: {c['id']}. A disputa está marcada para {c['encerramento']:%d/%m/%Y}. Agradecemos se puderem responder antes dessa data.\n\nAtenciosamente,\n{quem}"
             if c.get("encerramento") else
             f"Olá,\n\nTemos interesse em participar da {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'}:\n\n{linhas}\n\nAtenciosamente,\n{quem}")
 
@@ -411,7 +411,7 @@ def _lances(c, d):
     return ("Caprichar no preço da proposta" if disputa == "FECHADO" else "Dar lances"), f"Sessão a partir de {dia}. {regra}".strip()
 
 
-def passos(c, d, preco, hab=None, ex=None, perguntas=(), ate=None, hoje=None):
+def passos(c, d, preco, hab=None, ex=None, perguntas=(), ate=None, hoje=None, andamento=None):
     """[{titulo, texto, alerta}] na ordem em que acontecem."""
     out, ex, hab = [], ex or {}, hab or {}
     fim, portal = c.get("encerramento"), c.get("plataforma") or "portal da disputa"
@@ -419,7 +419,9 @@ def passos(c, d, preco, hab=None, ex=None, perguntas=(), ate=None, hoje=None):
     def por(titulo, texto, alerta=False):
         out.append(dict(titulo=titulo, texto=texto, alerta=alerta))
 
-    if perguntas:
+    if andamento:
+        por("Tirar as dúvidas com o órgão", andamento)
+    elif perguntas:
         passou = ate and hoje and hoje > ate
         por("Tirar as dúvidas com o órgão", "O texto está pronto abaixo." + (
             f" O prazo para perguntar acabou em {ate:%d/%m}." if passou else f" Pergunte até {ate:%d/%m}." if ate else " Quanto antes, melhor."), bool(passou))
@@ -489,6 +491,9 @@ def montar(conn, c, cfg, itens="", hab=None, ex=None, modulos=(), hoje=None):
     ds = duvidas(d, publicado, c.get("encerramento"), ex, c["objeto"])
     if suas.get("teto"):
         ds = [x for x in ds if not x[0].startswith("Dois valores")]
+    enviados = respostas.ler(conn, [c["id"]], {c["id"]: c.get("encerramento")}, db.agora()).get(c["id"], [])
+    if enviados:
+        perguntado = enviados[0]["enviado_em"]
     ate, fonte = limite_perguntar(d, c.get("encerramento"), c.get("modalidade_id"))
     hoje = hoje or db.agora().date()
     fora = [i.get("tipo") for i in (ex or {}).get("exigencias", []) if i["situacao"] == "falta" and i.get("tipo") and not (d.get("plantao") and "plantao" in norm(i["tipo"]).lower())]
@@ -498,8 +503,8 @@ def montar(conn, c, cfg, itens="", hab=None, ex=None, modulos=(), hoje=None):
     return dict(lido=bool(d), d=d, p=p, conta=k, meses=meses, teto=teto, publicado=publicado, teto_menor=bool(outros) and not suas.get("teto"),
                 minimo=minimo, costuma=costuma, parecidas=par["lista"], fica=par["fica"], veredito=veredito(teto, k, costuma, contratado),
                 contratado=contratado, fora=fora, construir=construir, folga=bool(teto and minimo and teto > 8 * minimo),
-                passos=passos(c, d, preco, hab, ex, ds, ate, hoje), duvidas=ds, assunto=assunto, texto=texto,
-                para=(d.get("email") or {}), so_portal=bool(d.get("so_portal")), perguntado=perguntado, campos=CAMPOS, suas=suas,
+                passos=passos(c, d, preco, hab, ex, ds, ate, hoje, enviados[0]["frase"] if enviados else f"Perguntado em {perguntado:%d/%m}. Esperando a resposta." if perguntado else None), duvidas=ds, assunto=assunto, texto=texto,
+                emails=enviados, para=(d.get("email") or {}), so_portal=bool(d.get("so_portal")), perguntado=perguntado, campos=CAMPOS, suas=suas,
                 ate=ate, ate_fonte=fonte)
 
 
