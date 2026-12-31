@@ -48,3 +48,10 @@ def test_o_que_nao_e_exigencia_de_tecnologia():
 def test_inversao_so_quando_e_deste_edital():
     d = ler("Na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 da Lei nº 14.133, o prazo será iniciado na data da ata.")
     assert not any(s["tipo"] == "Documentos antes dos lances" for s in d["servicos"])
+
+
+def test_linha_de_pontilhado_nao_trava():
+    import time
+    ini = time.time()
+    avisos.tecnologia([dict(t="." * 20000, n="." * 20000, p=1, d="Edital")])
+    assert time.time() - ini < 1
