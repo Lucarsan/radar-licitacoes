@@ -76,7 +76,10 @@ def eventos(x, agora):
                     texto="Está no edital." if fonte == "edital" else "Regra da lei: 3 dias úteis antes da disputa. Confira no edital.")
         if x["esperando"]:
             por("cobrar", "Cobrar a resposta do órgão", vencer.soma_uteis(fim.date(), -2), "O e-mail com as dúvidas ainda não foi respondido.")
-        por("proposta", "Fim do envio da proposta", fim, "Proposta já enviada." if enviada else "", feito=enviada)
+        if fase and not enviada:   # some quando você marca "Mandei a proposta"
+            por("enviar", "Mandar a proposta (recomendado)", vencer.soma_uteis(fim.date(), -1),
+                "Recomendação nossa, não é prazo do edital: um dia útil antes do fim, para sobrar tempo se o portal falhar.")
+        por("proposta", "Fim do envio da proposta", fim, "Proposta já enviada." if enviada else "Prazo do edital.", feito=enviada)
         disputa, h = vencer.norm(x["disputa"] or "").replace(" ", ""), d.get("lances")
         if x["modalidade_id"] == 8:
             ini, final = (_hora(h["inicio"]), _hora(h["fim"])) if h else (None, None)
@@ -269,7 +272,7 @@ def linhas_resumo(conn, agora=None):
     com = [v for v in ler(conn, agora)[0] if not v["feito"] and not v["se_ganhar"] and v["decidida"]]
     out = []
     for nome, evs in (("Prazos de hoje", [v for v in com if v["quando"].date() == hoje and not v["passou"]]),
-                      ("Vence amanhã", [v for v in com if v["dia_todo"] and v["quando"].date() == hoje + timedelta(days=1)])):
+                      ("Amanhã", [v for v in com if v["dia_todo"] and v["quando"].date() == hoje + timedelta(days=1)])):
         if evs:
             out += ["", f"<b>{nome}</b>"] + [escape(f"{'' if v['dia_todo'] else v['quando'].strftime('%H:%M') + ' '}{v['titulo']}, {v['quem']}") for v in evs]
     docs = [(v, (v["quando"].date() - hoje).days) for v in certidoes(conn, hoje)]
