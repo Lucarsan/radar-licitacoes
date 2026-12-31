@@ -39,7 +39,7 @@
         <h2>{{ sel.titulo }}</h2>
         <div class="small muted">{{ sel.quem }}{% if sel.valor %}, {{ brl(sel.valor, 0) }} estimados{% endif %}</div>
       </div>
-      <div class="row"><a class="btn" href="/compra/{{ sel.id }}">Abrir licitação</a>{% if sel.link %}<a class="btn" href="{{ sel.link }}" target="_blank" rel="noopener">Portal</a>{% endif %}</div>
+      <div class="row">{% if sel.etapa in ('identificar', 'apontar', 'construir', 'participar') and sel.encerramento and sel.encerramento.date() >= hoje %}<a class="btn" href="/compra/{{ sel.id }}#vencer">Como vencer</a>{% endif %}<a class="btn" href="/compra/{{ sel.id }}">Abrir licitação</a>{% if sel.link %}<a class="btn" href="{{ sel.link }}" target="_blank" rel="noopener">Portal</a>{% endif %}</div>
     </header>
 
     <ol class="et-linha" aria-label="Onde ela está">

@@ -1,0 +1,69 @@
+{# Quadro "Como vencer" (radar/vencer.py): a conta, os passos e a pergunta pronta para o órgão. #}
+{% macro n(v) %}{{ ('%.2f'|format(v)).rstrip('0').rstrip('.')|replace('.', ',') }}{% endmacro %}
+<section class="panel" id="vencer">
+  <h2>Como vencer</h2>
+  <p class="v-frase {{ ven.veredito[0] }}">{{ ven.veredito[1] }}</p>
+  <dl class="fatos">
+    <div><dt>Seu preço mínimo</dt><dd>{{ brl(ven.minimo, 0) if ven.minimo else '—' }}<small>estimativa, {{ ven.meses }} {{ 'mês' if ven.meses == 1 else 'meses' }}{% if ven.minimo and ven.meses > 1 %} ({{ brl(ven.minimo / ven.meses, 0) }} por mês){% endif %}</small></dd></div>
+    <div><dt>Costuma fechar em</dt><dd>{{ brl(ven.costuma, 0) if ven.costuma else 'Sem base' }}<small>{% if ven.costuma %}{% if ven.fica > 0.995 %}as parecidas fecharam no teto{% else %}{{ pct(1 - ven.fica) }} abaixo do teto, pela mediana de {{ ven.parecidas|length }} parecidas{% endif %}{% else %}{{ ven.parecidas|length or 'nenhuma' }} {{ 'parecida' if ven.parecidas|length <= 1 else 'parecidas' }} com resultado{% endif %}</small></dd></div>
+    <div><dt>Teto do órgão</dt><dd>{{ brl(ven.teto, 0) if ven.teto else 'Não divulgou' }}{% if ven.teto_menor %}<small>o edital também fala em {{ brl(ven.publicado if ven.publicado != ven.teto else (ven.d.totais|map(attribute='valor')|reject('equalto', ven.teto)|first or ven.teto), 0) }}; usei o menor</small>{% endif %}</dd></div>
+  </dl>
+  {% if ven.contratado %}<div class="small"><b>O edital exige plantão 24 horas (pág. {{ ven.d.plantao.pagina }}).</b> A conta supõe que você mesmo atende. Contratando alguém, o mínimo sobe para {{ brl(ven.contratado.minimo, 0) }}{% if ven.teto and ven.contratado.empata > ven.teto %} e não se paga{% endif %}.</div>{% endif %}
+  {% if ven.fora or ven.construir %}<div class="small"><b>Fora da conta:</b> {{ ven.fora|join(', ') }}{% if ven.construir %}{{ ' e ' if ven.fora }}construir {{ ven.construir }} {{ 'função que falta' if ven.construir == 1 else 'funções que faltam' }}{% endif %}. Some em "Mudar a conta".</div>{% endif %}
+  {% if ven.folga %}<div class="small">O teto é mais de 8 vezes o seu mínimo. O trabalho deve ser maior que as horas da conta: ajuste antes de confiar nela.</div>{% endif %}
+
+  <details id="conta">
+    <summary>Mudar a conta</summary>
+    <p class="small muted">Estimativas para você corrigir. {% if ven.conta %}Hoje dá {{ brl(ven.conta.mes, 0) }} por mês e {{ brl(ven.conta.inicio, 0) }} para começar, com {{ n(ven.p.imposto) }}% de imposto e {{ n(ven.p.margem) }}% de lucro. Sem lucro nenhum, empata em {{ brl(ven.conta.empata, 0) }}.{% endif %}</p>
+    <form method="post" action="/compra/{{ c.id }}/conta" class="v-conta">
+      {% for k, rot, ajuda in ven.campos %}<label>{{ rot }}<input name="{{ k }}" inputmode="decimal" value="{{ n(ven.p[k]) }}">{% if ajuda and k not in ven.suas %}<small>{{ ajuda }}</small>{% endif %}</label>
+      {% endfor %}
+      <label>Teto confirmado<input name="teto" inputmode="decimal" value="{{ n(ven.suas.teto) if ven.suas.teto else '' }}" placeholder="Vazio usa o do edital"></label>
+      <div class="row v-fim"><button class="pri">Refazer a conta</button>
+        <label class="chk"><input type="checkbox" name="padrao" value="1"> usar servidor, hora, imposto e lucro nas outras também</label>
+        {% if ven.suas %}<button name="voltar" value="1" class="link">Voltar às estimativas</button>{% endif %}</div>
+    </form>
+  </details>
+  {% if ven.parecidas %}<details>
+    <summary>Por quanto fecharam as parecidas</summary>
+    <ul class="exig">{% for x in ven.parecidas %}<li><div><a href="/compra/{{ x.id }}">{{ frase(x.objeto[:150]) }}{% if x.objeto|length > 150 %}…{% endif %}</a><span class="tiny muted">{{ frase(x.orgao) }}{% if x.uf %}, {{ x.uf }}{% endif %}{% if x.quando %}, {{ x.quando.strftime('%m/%Y') }}{% endif %}</span></div>
+      <span class="small nowrap"><b>{{ brl(x.fechou, 0) }}</b> de {{ brl(x.estimado, 0) }}</span></li>{% endfor %}</ul>
+    <p class="tiny muted">Escolhidas pelo texto e pelo tamanho. Confira se o serviço é o mesmo.</p>
+  </details>{% endif %}
+
+  <h3>Passo a passo</h3>
+  {% if not ven.lido %}<div class="small muted">O robô ainda vai ler as regras da disputa neste edital. Os passos abaixo ficam completos sozinhos.</div>{% endif %}
+  <ol class="v-passos">{% for p in ven.passos %}<li class="{{ 'alerta' if p.alerta }}"><b>{{ p.titulo }}</b><span>{{ p.texto }}</span></li>{% endfor %}</ol>
+
+  {% if ven.duvidas %}
+  <h3 id="perguntar">Perguntar ao órgão</h3>
+  <ul class="v-duvidas">{% for curta, _ in ven.duvidas %}<li>{{ curta }}</li>{% endfor %}</ul>
+  {% if ven.perguntado %}<form method="post" action="/compra/{{ c.id }}/perguntei" class="row"><span class="badge b-ok">Perguntado em {{ ven.perguntado.strftime('%d/%m') }}</span><input type="hidden" name="desfazer" value="1"><button class="link">Desfazer</button></form>{% endif %}
+  <details {{ 'open' if not ven.perguntado }}>
+    <summary>{{ 'Texto para o portal' if ven.so_portal else 'E-mail pronto' }}</summary>
+    {% if ven.so_portal %}<p class="small">Este edital só aceita pergunta pelo portal da disputa (pág. {{ ven.d.so_portal.pagina }}). Copie o texto e cole lá.</p>{% endif %}
+    <div class="v-email" id="email">
+      {% if not ven.so_portal %}<label>Para<input type="email" id="em-para" value="{{ ven.para.endereco or '' }}" placeholder="Não achei o e-mail no edital">
+        {% if ven.para.endereco %}<small>{{ 'O edital indica este e-mail para dúvidas' if ven.para.certo else 'Achei este e-mail no edital, mas ele não diz que é o de dúvidas. Confira' }} (pág. {{ ven.para.pagina }}).</small>{% endif %}</label>
+      <label>Assunto<input id="em-assunto" value="{{ ven.assunto }}"></label>{% endif %}
+      <label>Texto<textarea id="em-texto" rows="14">{{ ven.texto }}</textarea></label>
+      <div class="row">
+        {% if not ven.so_portal %}<a class="btn pri" id="em-gmail" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={{ (ven.para.endereco or '')|urlencode }}&amp;su={{ ven.assunto|urlencode }}&amp;body={{ ven.texto|urlencode }}">Abrir no Gmail</a>{% endif %}
+        <button type="button" id="em-copiar" class="{{ 'pri' if ven.so_portal }}">Copiar o texto</button>
+        {% if not ven.perguntado %}<form method="post" action="/compra/{{ c.id }}/perguntei" class="inline"><button>Já perguntei</button></form>{% endif %}
+      </div>
+      {% if not ven.so_portal %}<p class="tiny muted">Abre o e-mail preenchido. Nada sai sem você apertar Enviar.</p>{% endif %}
+    </div>
+  </details>
+  <script>
+  (function(){
+    var v=function(i){var e=document.getElementById(i);return e?e.value:''}, g=document.getElementById('em-gmail'), b=document.getElementById('em-copiar');
+    if(g) g.addEventListener('click',function(){
+      g.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(v('em-para'))+'&su='+encodeURIComponent(v('em-assunto'))+'&body='+encodeURIComponent(v('em-texto'));});
+    b.addEventListener('click',function(){
+      var ok=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar o texto'},1500)}, t=document.getElementById('em-texto');
+      if(navigator.clipboard) navigator.clipboard.writeText(t.value).then(ok); else {t.select();document.execCommand('copy');ok();}});
+  })();
+  </script>
+  {% endif %}
+</section>

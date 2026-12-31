@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital, vencer
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -147,6 +147,7 @@ def _preparar():
         encerradas.preparar(c)
         habilitacao.preparar(c)
         exigencias.preparar(c)
+        vencer.preparar(c)
         if not PRODUTOS_LIGADO:
             _checklist_sistemas(c)
         try:
@@ -941,7 +942,10 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
     if a["composicao"]:
         soltos = {i["numero"] for i in a["soltos"]}
         lista = [m for m in lista if m["numero"] in soltos]
-    return render(req, "compra.html", c=c, a=a, itens=itens, casados=casados, lista=lista,
+    ex = exigencias.resumo(conn, [cid]).get(cid)
+    aberta = c["encerramento"] and c["encerramento"] > db.agora()
+    ven = vencer.montar(conn, c, cfg, " | ".join(i[1] or "" for i in itens), hab, ex, c["lcc"]["modulos"]) if aberta else None
+    return render(req, "compra.html", ven=ven, c=c, a=a, itens=itens, casados=casados, lista=lista,
                   sel=sel, part=part, msgs=msgs, total_part=total_part, arqs=arqs, ac=ac, prazos=prazos, notas=notas,
                   sugestoes=sugestoes, cats_serv=cats_serv,
                   fases=FASES, fase_nome=FASE_NOME, agora=db.agora(), cfg=cfg, mm=mm,
@@ -955,7 +959,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, ex=exigencias.resumo(conn, [cid]).get(cid), hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
+                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, ex=ex, hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
                   lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
 
 
@@ -1171,6 +1175,33 @@ async def participacao_salvar(req: Request, cid: str, u=Depends(usuario), conn=D
                              (conv(form.get(f"{k}_{n}")), cid, n))
     conn.commit()
     return RedirectResponse(f"/compra/{cid}#participacao", status_code=303)
+
+
+def _numero(s):
+    """'1.500', '1.500,50', '1500.5' e 'R$ 300' viram número; vazio ou texto viram None."""
+    s = re.sub(r"[R$%\s]", "", s or "")
+    if "," in s or re.fullmatch(r"\d{1,3}(\.\d{3})+", s):
+        s = s.replace(".", "").replace(",", ".")
+    return float(s) if re.fullmatch(r"\d+(\.\d+)?", s) else None
+
+
+@app.post("/compra/{cid:path}/conta")
+async def conta_salvar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    """As premissas do preço mínimo desta licitação (quadro "Como vencer")."""
+    _compra(conn, cid)
+    form = await req.form()
+    valores = {} if form.get("voltar") else {k: _numero(form.get(k)) for k in [x[0] for x in vencer.CAMPOS] + ["teto"]}
+    vencer.salvar(conn, cid, valores, padrao=bool(form.get("padrao")) and not form.get("voltar"))
+    conn.commit()
+    return RedirectResponse(f"/compra/{cid}#vencer", status_code=303)
+
+
+@app.post("/compra/{cid:path}/perguntei")
+def perguntei(cid: str, desfazer: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    _compra(conn, cid)
+    vencer.perguntei(conn, cid, not desfazer)
+    conn.commit()
+    return RedirectResponse(f"/compra/{cid}#perguntar", status_code=303)
 
 
 @app.post("/compra/{cid:path}/desacompanhar")

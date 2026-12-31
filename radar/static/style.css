@@ -575,3 +575,19 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .et-decidir .ruim dd{color:var(--bad);font-weight:600}
 .et-decidir .bom dd{color:var(--ok);font-weight:600}
 @media(max-width:640px){.et-decidir>div{grid-template-columns:1fr}}
+
+/* como vencer */
+.v-frase{margin:0;font-size:1.1rem;font-weight:700}
+.v-frase.ruim{color:var(--bad)}.v-frase.bom{color:var(--ok)}
+.v-conta{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px 18px;align-items:start}
+.v-conta label:not(.chk),.v-email label{display:flex;flex-direction:column;gap:5px;font-weight:600}
+.v-conta small,.v-email small{font-weight:400;color:var(--muted)}
+.v-conta .v-fim{grid-column:1/-1}
+.v-passos{margin:0;padding:0;list-style:none;counter-reset:passo}
+.v-passos li{counter-increment:passo;position:relative;padding:10px 0 10px 44px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.v-passos li:first-child{border-top:0}
+.v-passos li::before{content:counter(passo);position:absolute;left:0;top:10px;width:28px;line-height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;text-align:center}
+.v-passos li.alerta::before{background:var(--bad-bg);color:var(--bad)}
+.v-passos b,.v-passos span{display:block}
+.v-duvidas{margin:0;padding-left:20px}
+.v-email{display:flex;flex-direction:column;gap:12px;margin-top:10px;max-width:760px}
