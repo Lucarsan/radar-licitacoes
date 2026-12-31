@@ -49,10 +49,19 @@
   {% else %}<p class="muted">O robô ainda vai ler este edital.</p>{% endif %}
 </section>
 
+{% if ex and ex.lida and ex.poc %}
+<section id="f-poc">
+  <h3>Exige prova de conceito (POC)?</h3>
+  <p><b class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(ex.poc.exige, '') }}">{{ ex.poc.frase }}</b>{% if ex.poc.exige == 'sim' %}<br><span class="muted">É mostrar o sistema funcionando antes de aceitarem a proposta. Pág. {{ ex.poc.pagina }}.</span>
+    {% elif ex.poc.exige == 'nao_achei' %}<br><span class="muted">Procurei também por amostra e demonstração do sistema.</span>{% endif %}</p>
+  {% if ex.poc.detalhes %}<dl class="f-dados">{% for d in ex.poc.detalhes if not (ex.poc.elimina and d.rotulo == 'Se não passar') %}<div><dt>{{ d.rotulo }}</dt><dd>{{ d.texto }}{% if d.pagina %} <span class="muted">(pág. {{ d.pagina }})</span>{% endif %}</dd></div>{% endfor %}</dl>{% endif %}
+</section>
+{% endif %}
+
 <section>
   <h3>A LCC entra?</h3>
   {% if ex and ex.sem_atestado and not c.lcc.act.pede %}<p class="f-abre"><b>Não pede atestado</b>, está escrito na pág. {{ ex.sem_atestado.pagina }} do edital.</p>{% endif %}
-  <p><b>{{ 'Entra, falta ' ~ c.lcc.juntar|join(' e ') if c.lcc.grupo == 'entrava' and c.lcc.juntar else 'Entra hoje' if c.lcc.grupo == 'entrava' else c.lcc.nome }}</b>{% if c.lcc.avisos %}<br><span class="muted">Também pede {{ c.lcc.avisos|join(' e ') }}.</span>{% endif %}</p>
+  <p><b>{{ 'Entra, falta ' ~ c.lcc.juntar|join(' e ') if c.lcc.grupo == 'entrava' and c.lcc.juntar else 'Entra hoje' if c.lcc.grupo == 'entrava' else c.lcc.nome|replace('Faltou', 'Falta') }}</b>{% set avisos = c.lcc.avisos|reject('equalto', 'prova de conceito' if ex and ex.poc else '')|list %}{% if avisos %}<br><span class="muted">Também pede {{ avisos|join(' e ') }}.</span>{% endif %}</p>
 </section>
 
 <section>

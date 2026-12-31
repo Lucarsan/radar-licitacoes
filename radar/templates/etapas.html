@@ -58,6 +58,7 @@
         {% if sel.ex and sel.ex.lida %}{% set p = sel.ex.presenca %}
         <dl class="et-decidir">
           <div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(p.resposta, 'talvez') }}"><dt>Precisa ir lá?</dt><dd>{{ p.frase }}.{% if sel.km and p.resposta in ('sim', 'depende') %} Fica a {{ sel.km }} km de Fortaleza.{% endif %}</dd></div>
+          {% if sel.ex.poc %}<div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(sel.ex.poc.exige, 'talvez') }}"><dt>Exige prova de conceito?</dt><dd>{{ sel.ex.poc.frase }}.{% for d in sel.ex.poc.detalhes if d.rotulo != 'Se não passar' %} {{ d.rotulo }}: {{ d.texto[:1]|lower ~ d.texto[1:] }}.{% endfor %}</dd></div>{% endif %}
           <div class="{{ 'ruim' if sel.docs_faltam else ('bom' if sel.lcc.juntar is not none else 'talvez') }}"><dt>A LCC entra hoje?</dt><dd>{% if sel.docs_faltam %}Não. Falta {{ sel.docs_faltam|join(', ') }}.{% elif sel.lcc.juntar is none %}Não achei a lista de documentos. Confira no edital.{% else %}Sim, os documentos estão em dia.{% endif %}</dd></div>
           {% if sel.sancoes %}<div class="{{ sel.sancoes[0] }}"><dt>Cadastros de punidos</dt><dd>{{ sel.sancoes[1] }}. <a href="/compra/{{ sel.id }}#habilitacao">Ver</a></dd></div>{% endif %}
           {% if sel.ex.sem_atestado and not sel.lcc.act.pede %}<div class="bom"><dt>Atestado</dt><dd>O edital dispensa, na pág. {{ sel.ex.sem_atestado.pagina }}.</dd></div>{% endif %}
