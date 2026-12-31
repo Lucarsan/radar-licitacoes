@@ -711,3 +711,5 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
   .gn-tab td,.gn-tab td.r{display:grid;grid-template-columns:120px minmax(0,1fr);gap:0 12px;text-align:left;border:0;padding:4px 0}
   .gn-tab td::before{content:attr(data-t);color:var(--muted);font-size:13px}.gn-tab td > *{grid-column:2}
 }
+#f-poc b.ruim{color:var(--bad)}
+#f-poc b.bom{color:var(--ok)}

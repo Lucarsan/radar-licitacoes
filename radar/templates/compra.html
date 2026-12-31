@@ -21,7 +21,7 @@
     <div><dt>Como entra</dt><dd title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome if aberta else c.acesso_nome }}</dd></div>
     <div><dt>Tipo</dt><dd>{{ c.modalidade|modalidade }}{% if c.numero %}<small>nº {{ c.numero }}{% if c.processo %}, processo {{ c.processo }}{% endif %}</small>{% endif %}</dd></div>
     <div><dt>Portal</dt><dd>{{ portal(c.plataforma, c.link) or 'Não informado' }}{% if cadastro %}<small class="{{ 'ok' if cadastro[0] == 'pronto' else 'nao' }}">{{ cadastro[1] }}</small>{% endif %}</dd></div>
-    <div><dt>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</dt><dd><a href="#habilitacao">{% if aberta %}{{ 'Entra, falta ' ~ hab.juntar|join(' e ') if hab.grupo == 'entrava' and hab.juntar else 'Entra hoje' if hab.grupo == 'entrava' else hab.nome }}{% else %}{{ hab.nome }}{% endif %}</a></dd></div>
+    <div><dt>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</dt><dd><a href="#habilitacao">{% if aberta %}{{ 'Entra, falta ' ~ hab.juntar|join(' e ') if hab.grupo == 'entrava' and hab.juntar else 'Entra hoje' if hab.grupo == 'entrava' else hab.nome|replace('Faltou', 'Falta') }}{% else %}{{ hab.nome }}{% endif %}</a></dd></div>
     {% if lucro %}<div><dt>Lucro calculado</dt><dd>{{ brl(lucro, 0) }}<small>{{ 'dos grupos que se pagam' if a.composicao else 'no preço histórico' }}, custo final {{ brl(custo, 0) }}</small></dd></div>{% endif %}
   </dl>
   <div class="acoes">
@@ -115,6 +115,10 @@
   {% if c.km and c.km > 100 and ex.presenca.momentos|selectattr('nivel', 'equalto', 'obriga')|selectattr('momento', 'in', ('fixo', 'geral', 'escritorio'))|list %}<div class="small">Fica a {{ c.km }} km de Fortaleza em linha reta. Só fecha com alguém de lá, e isso entra no preço.</div>{% endif %}
   {% if ex.presenca.momentos %}<ul class="exig">{% for m in ex.presenca.momentos %}<li><div><b>{{ m.nome }}</b><span class="tiny muted">“{{ m.trecho }}”</span></div>
     <span class="badge {{ 'b-bad' if m.nivel == 'obriga' else 'b-warn' if m.nivel in ('depende', 'nao_diz') }}">{{ {'obriga': 'Obrigatório', 'depende': 'Se chamarem', 'nao_diz': 'Não diz onde', 'facultativa': 'Opcional'}[m.nivel] }}</span><span class="tiny muted" title="{{ m.doc }}">pág. {{ m.pagina }}</span></li>{% endfor %}</ul>{% endif %}
+  {% if ex.poc %}<h3 id="poc">Exige prova de conceito (POC)?</h3>
+  <div><b>{{ ex.poc.frase }}</b>{% if ex.poc.exige == 'nao_achei' %} <span class="small muted">Procurei também por amostra e demonstração do sistema.</span>{% endif %}</div>
+  {% if ex.poc.trecho %}<div class="tiny muted">“{{ ex.poc.trecho }}” <span title="{{ ex.poc.doc }}">pág. {{ ex.poc.pagina }}</span></div>{% endif %}
+  {% if ex.poc.detalhes %}<ul class="exig">{% for d in ex.poc.detalhes %}<li><div><b>{{ d.rotulo }}</b><span class="small">{{ d.texto }}</span></div>{% if d.pagina %}<span class="tiny muted">pág. {{ d.pagina }}</span>{% endif %}</li>{% endfor %}</ul>{% endif %}{% endif %}
   <h3>Quando paga?</h3>
   <div><b>{{ ex.pagamento.frase }}</b>{% for p in ex.pagamento.prazos %} <span class="tiny muted">{{ p.prazo }}: pág. {{ p.pagina }}</span>{% endfor %}</div>
   {% if ex.contradicoes %}<h3>O edital se contradiz</h3>
@@ -132,7 +136,7 @@
 
 <section class="panel" id="habilitacao">
   <h2>A LCC {{ 'entrava' if menu_encerrada else 'entra' }}?</h2>
-  <div><span class="badge {{ 'b-ok' if hab.grupo == 'entrava' else ('' if hab.grupo in ('sem_leitura', 'lendo') else 'b-warn') }}">{% if aberta %}{{ 'Entra, falta ' ~ hab.juntar|join(' e ') if hab.grupo == 'entrava' and hab.juntar else 'Entra hoje' if hab.grupo == 'entrava' else hab.nome }}{% else %}{{ hab.nome }}{% endif %}</span>
+  <div><span class="badge {{ 'b-ok' if hab.grupo == 'entrava' else ('' if hab.grupo in ('sem_leitura', 'lendo') else 'b-warn') }}">{% if aberta %}{{ 'Entra, falta ' ~ hab.juntar|join(' e ') if hab.grupo == 'entrava' and hab.juntar else 'Entra hoje' if hab.grupo == 'entrava' else hab.nome|replace('Faltou', 'Falta') }}{% else %}{{ hab.nome }}{% endif %}</span>
     {% if hab.avisos %}<span class="small muted">Também pede {{ hab.avisos|join(' e ') }}.</span>{% endif %}</div>
   {% if ex and ex.sem_atestado and not hab.act.pede %}<div class="f-abre"><b>Não pede atestado.</b> “{{ ex.sem_atestado.trecho }}” <span class="tiny muted">pág. {{ ex.sem_atestado.pagina }}</span></div>{% endif %}
   {% if hab.grupo == 'sem_leitura' %}<div class="small muted">Os arquivos publicados não têm uma lista de documentos legível. Abra o edital e confira o que ele pede.</div>

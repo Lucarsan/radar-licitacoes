@@ -26,11 +26,11 @@ import time
 import zipfile
 from collections import Counter, defaultdict
 
-from . import db, habilitacao, papelada, proposta, vencer
+from . import db, habilitacao, papelada, poc, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 6   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 7   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -211,7 +211,7 @@ _SESSAO = re.compile(r"SESSAO PUBLICA,? PRESENCIAL|LANCES VERBAIS|(DISPENSA|PREG
 _VISITA = re.compile(r"VISITAS? TECNICAS?|VISTORIA (TECNICA|PREVIA|DO LOCAL|DAS INSTALACOES|OBRIGATORIA)|(REALIZAR|REALIZACAO D[AE]|EXIGENCIA DE|EXIGIDA|EXIGIDO A) VISTORIA")
 _VISITA_NAO = re.compile(r"NAO (SERA|HAVERA|HA|E|SE)[^.;]{0,60}(VISIT|VISTORIA|AVALIACAO PREVIA)|FACULTA|PODERA(O)? (SER )?(REALIZA|AGENDA)|OPCAO PELA NAO|INTERESSAD[AO]S? PODERA|CASO (O|A|OS|AS) (LICITANTE|INTERESSAD)[^.;]{0,30}OPT|NAO REALIZACAO|SUBSTITUI")
 _POC = re.compile(r"PROVA ?DE CONCEITO|\bPOC\b|AVALIACAO DE CONFORMIDADE|\bA DEMONSTRACAO (PODERA|DEVERA|SERA)|DEMONSTRACAO FOR PRESENCIAL|DEMONSTRACAO (TECNICA|PRATICA|D[EOA]S? (SISTEMA|SOFTWARE|SOLUCAO|FUNCIONALIDADE))|SESSAO DE DEMONSTRACAO|TESTE DE CONFORMIDADE")
-_POC_NAO = re.compile(r"(NAO (SERA|HAVERA|HA)|SEM|DISPENSAD)[^.;]{0,80}(PROVA DE CONCEITO|\bPOC\b|AMOSTRA)")
+_POC_NAO = poc.NAO
 _FIXO = re.compile(r"(\d{1,2}|UMA|DUAS|TRES|QUATRO|CINCO)\)? ?(\([A-Z]+\) ?)?(VEZES|DIAS) (POR|NA) SEMANA|TECNICOS? RESIDENTES?"
                    r"|(PROFISSIONA|FUNCIONARI|TECNICO|COLABORADOR|EQUIPE|POSTO)[^.;]{0,120}(A DISPOSICAO|ALOCAD|PERMANENTE|EM TEMPO INTEGRAL|DIARIAMENTE|40 ?(\([A-Z ]+\) ?)?HORAS SEMANAIS)")
 _ESCRITORIO = re.compile(r"(MANTER|POSSUIR|DISPOR DE|INSTALAR|ABRIR)[^.;]{0,50}(ESCRITORIO|FILIAL|REPRESENTACAO|BASE OPERACIONAL|SEDE|UNIDADE DE ATENDIMENTO)[^.;]{0,90}(MUNICIPIO|CIDADE|REGIAO|KM|QUILOMETR|LOCAL)")
@@ -629,6 +629,12 @@ def analisar(docs, uf="CE", catalogo=None):
             presenca["frase"] = "Só achei o aviso, sem o termo de referência: perguntar ao órgão"
     servicos, funcoes = _exigencias(cls, uf or "CE")
     funcoes = _sem_repetir(funcoes)
+    prova = poc.ler(cls)
+    if prova["exige"] != "sim":
+        servicos = [s for s in servicos if s["tipo"] != "Prova de conceito"]
+    elif not any(s["tipo"] == "Prova de conceito" for s in servicos):
+        servicos.append(dict(next(dict(tipo=t, situacao=sit, como=como) for t, _, sit, como in SERVICOS if t == "Prova de conceito"),
+                             texto=_curto(prova["trecho"]), pagina=prova["pagina"], doc=prova["doc"]))
     for f in funcoes:
         nota, mod, req, cobre = catalogo.achar(f.pop("n")) if catalogo else (0, None, None, 0)
         if nota >= PARECIDO:
@@ -645,7 +651,7 @@ def analisar(docs, uf="CE", catalogo=None):
     if len(pagamento["prazos"]) > 1:
         a, b = pagamento["prazos"][:2]
         contradicoes.append(dict(frase=f"Pagamento: a pág. {a['pagina']} diz {a['prazo']} e a pág. {b['pagina']} diz {b['prazo']}", a=a["trecho"], b=b["trecho"]))
-    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500], sem_atestado=_sem_atestado(cls),
+    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500], sem_atestado=_sem_atestado(cls), poc=prova,
                 paginas=sum(len(p) for _, p in docs))
 
 
@@ -698,7 +704,7 @@ def _juntar(dados, feito):
     exig.sort(key=lambda x: _ORDEM.index(x["situacao"]))
     cont = Counter(x["situacao"] for x in exig)
     d = dados.get("disputa") or {}
-    return dict(sem_atestado=dados.get("sem_atestado"), pesa=[x for t in PESA for x in exig if x.get("tipo") == t],
+    return dict(sem_atestado=dados.get("sem_atestado"), poc=dados.get("poc"), pesa=[x for t in PESA for x in exig if x.get("tipo") == t],
                 meses=(d.get("vigencia") or {}).get("meses"), totais=[t["valor"] for t in d.get("totais", [])], lida=dados["lida"], presenca=dados["presenca"], pagamento=dados["pagamento"], contradicoes=[c["frase"] for c in dados["contradicoes"]],
                 exigencias=exig, contagem={k: cont[k] for k in _ORDEM if cont[k]}, paginas=dados.get("paginas"), papelada=dados.get("papelada"))
 
@@ -825,5 +831,5 @@ if __name__ == "__main__":
         cx = db.conectar()
         preparar(cx)
         rodar(cx, a.segundos, primeiro=a.id)
-        if a.id and not habilitacao.lidas(cx, [a.id]):
+        if a.id and not (habilitacao.lidas(cx, [a.id]).get(a.id) or (False,))[0]:
             habilitacao.rodar(cx, [a.id], a.segundos)

@@ -175,7 +175,7 @@ def _pdfs(dados, titulo):
         try:
             z = zipfile.ZipFile(io.BytesIO(dados))
             nomes = [n for n in z.namelist() if n.lower().endswith(".pdf") and z.getinfo(n).file_size <= MAX_PDF]
-            nomes.sort(key=lambda n: _ordem_arquivo(n, ""))
+            nomes.sort(key=lambda n: _ordem_arquivo(os.path.basename(n), ""))   # a pasta "Edital e anexos" fazia todo anexo passar por edital
             return [(f"{titulo} › {os.path.basename(n)}", z.read(n)) for n in nomes[:4]]
         except Exception:
             return []
