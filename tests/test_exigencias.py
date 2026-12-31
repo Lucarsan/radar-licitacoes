@@ -1,5 +1,6 @@
 """Leitura das exigências, com trechos de editais reais (dez/2026)."""
 from radar import exigencias as X
+from radar import mensal
 
 CAT = X.Catalogo([("Contabilidade", "Permitir que os empenhos ordinario, global e estimativo sejam passiveis de anulacao parcial ou total"),
                   ("Contratos", "Emitir relatorio de contratos"), ("Protocolo", "Permitir a consulta de processos pelo cidadao"),
@@ -148,9 +149,8 @@ def test_cref_o_que_pesa_e_valor_por_mes():
     assert ex["pesa"][0]["texto"].endswith("1.3 e 1.4.")
     assert [x["tipo"] for x in ex["exigencias"] if x["situacao"] == "conferir"] == ["Quantidade de pessoas ao mesmo tempo"]
     assert not {"Treinamento", "Dados de volta no fim do contrato"} & {x.get("tipo") for x in ex["exigencias"]}
-    v, meses = X.por_mes(dict(valor=1507.54), ex)
-    assert (round(v, 2), meses) == (125.63, 12)
-    assert X.por_mes(dict(valor=900), ex) is None   # o edital não confirma esse total
+    r = mensal.calcular(1507.54, [("Licença", 1, "Serviço", 1507.54, 1507.54)], ex["meses"], todo_mes=ex["pagamento"]["mensal"])
+    assert r["nota"] == "em 12 meses" and round(r["valor"], 2) == 125.63
 
 
 def test_dispensa_de_atestado():

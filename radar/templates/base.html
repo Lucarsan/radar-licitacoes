@@ -7,44 +7,59 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css?v=18">
-<script src="/static/menus.js?v=2" defer></script>
+<link rel="stylesheet" href="/static/style.css?v=19">
+<script src="/static/menus.js?v=3" defer></script>
 {% block cabeca %}{% endblock %}
 </head>
 <body class="{% block classe %}{% endblock %}">
 {% set p = request.url.path %}
-{% set na_compra = p.startswith('/compra') %}
-{% set paginas = [
-  ('/', 'Oportunidades', p == '/' or (na_compra and not menu_encerrada)),
-  ('/etapas', 'Etapas', p.startswith('/etapas')),
-  ('/calendario', 'Calendário', p.startswith('/calendario')),
-  ('/plano', 'Plano de ação', p.startswith('/plano')),
-  ('/encerradas', 'Encerradas', p.startswith('/encerradas') or (na_compra and menu_encerrada)),
-  ('/raiox', 'Raio-X', p.startswith('/raiox')),
-  ('/modulos', 'Módulos', p.startswith('/modulos')),
-  ('/documentos', 'Documentos', p.startswith('/documentos')),
-  ('/portais', 'Portais', p.startswith('/portais')),
-  ('/conhecimento', 'Conhecimento', p.startswith('/conhecimento')),
-  ('/config', 'Ajustes', p.startswith('/config'))] %}
+{% set na_compra = p.startswith('/compra') or p.startswith('/proposta') %}
+{% set nas_selecionadas = p == '/' and request.query_params.get('ver') == 'selecionadas' %}
+{# O menu é um só, igual em todas as telas, na ordem do trabalho: achar, decidir, disputar, entregar e receber.
+   Os dois grupos juntam o que se consulta de vez em quando. #}
+{% set principais = [
+  ('/', 'Oportunidades', (p == '/' and not nas_selecionadas) or (na_compra and not menu_encerrada), 'radar'),
+  ('/?ver=selecionadas', 'Selecionadas', nas_selecionadas, 'selecionadas'),
+  ('/etapas', 'Etapas', p.startswith('/etapas'), ''),
+  ('/calendario', 'Calendário', p.startswith('/calendario'), '')]
+  + ([('/ganhas', 'Contratos ganhos', p.startswith('/ganhas'), '')] if tem_pagina('/ganhas') else []) %}
+{% set grupos_menu = [
+  ('Mercado', [
+    ('/encerradas', 'Encerradas', 'Quem venceu e por quanto', p.startswith('/encerradas') or (na_compra and menu_encerrada)),
+    ('/raiox', 'Raio-X', 'Disputas que você escolheu estudar', p.startswith('/raiox'))]),
+  ('Empresa', [
+    ('/plano', 'Plano de ação', 'Metas por mês e o próximo passo', p.startswith('/plano')),
+    ('/documentos', 'Documentos', 'Certidões da LCC e quando vencem', p.startswith('/documentos')),
+    ('/portais', 'Portais', 'Cadastro em cada site de disputa', p.startswith('/portais')),
+    ('/modulos', 'Módulos', 'O que o nosso sistema já faz', p.startswith('/modulos')),
+    ('/conhecimento', 'Conhecimento', 'O que aprendemos com cada órgão', p.startswith('/conhecimento')),
+    ('/config', 'Ajustes', 'Dados da empresa, avisos e robô', p.startswith('/config'))])] %}
 <header class="cima">
-  <a class="marca" href="/">Radar</a>
-  {% block cima %}<nav class="linha" aria-label="Páginas">
-    {% for u, n, on in paginas %}<a href="{{ u }}"{% if on %} class="on" aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}
-  </nav>{% endblock %}
-  {% set sc = saude_coleta() %}
-  <details class="solto menu{{ ' atencao' if sc and sc.nivel in ('atraso', 'erro') }}">
-    <summary>Menu</summary>
-    <div class="folha">
-      <nav aria-label="Menu">{% for u, n, on in paginas %}<a href="{{ u }}"{% if on %} class="on" aria-current="page"{% endif %}>{{ n }}</a>{% endfor %}</nav>
-      <div class="menu-pe">
-        {% if sc %}<a href="/coleta" class="saude-coleta {{ sc.nivel }}">
-          <span class="ponto"></span>{% if sc.nivel == "ok" %}Coleta há {{ sc.idade|round|int }} min
-          {%- elif sc.nivel == "aviso" %}Coleta ok, fonte falhou{% elif sc.nivel == "atraso" %}Coleta atrasada{% else %}Coleta com erro{% endif %}</a>{% endif %}
-        {% if self.status().strip() %}<div class="tiny muted">{% block status %}{% endblock %}</div>{% endif %}
-        {% block menu_pe %}{% endblock %}
+  <div class="menu">
+    <a class="marca" href="/">Radar</a>
+    <nav class="linha" aria-label="Páginas">
+      {% for u, n, on, ver in principais %}<a href="{{ u }}"{% if ver %} data-ver="{{ ver }}"{% endif %}{% if on %} class="on" aria-current="page"{% endif %}>{{ n }}{% if ver == 'selecionadas' %} <i id="n-selecionadas">{{ n_selecionadas() or '' }}</i>{% endif %}</a>{% endfor %}
+    </nav>
+    {% for nome, itens_menu in grupos_menu %}
+    <details class="solto grupo-menu{{ ' on' if itens_menu|selectattr(3)|list }}">
+      <summary>{{ nome }}</summary>
+      <nav class="folha" aria-label="{{ nome }}">{% for u, n, sobre, on in itens_menu %}<a href="{{ u }}"{% if on %} class="on" aria-current="page"{% endif %}>{{ n }}<small>{{ sobre }}</small></a>{% endfor %}</nav>
+    </details>
+    {% endfor %}
+    {% set sc = saude_coleta() %}{% if sc %}
+    {% set buscando_agora = TAREFA.nome and not TAREFA.fim %}
+    {% set ruins = sc.fontes.items()|rejectattr('1.ok')|map(attribute='0')|list %}
+    <details class="solto coleta {{ sc.nivel }}">
+      <summary><span class="ponto"></span>{% if sc.nivel == 'erro' %}Busca com erro{% elif sc.nivel == 'atraso' %}Busca atrasada{% elif sc.ultima %}<span class="prefixo">Busca das </span>{{ sc.ultima.strftime('%H:%M') }}{% else %}Sem busca{% endif %}</summary>
+      <div class="folha">
+        <p>{% if sc.ultima %}O robô procurou licitações novas em {{ sc.ultima.strftime('%d/%m às %H:%M') }}. Ele repete a cada 30 minutos, das 6h às 22h.{% else %}O robô ainda não rodou.{% endif %}</p>
+        {% if ruins %}<p><b>{{ ruins|join(', ') }} não respondeu nessa busca.</b> O robô tenta de novo na próxima.</p>{% endif %}
+        <form method="post" action="/atualizar"><input type="hidden" name="voltar" value="servicos"><button class="pri" {{ 'disabled' if buscando_agora }}>{{ 'Buscando…' if buscando_agora else 'Buscar agora' }}</button></form>
+        <a class="btn" href="/coleta">Ver cada fonte</a>
       </div>
-    </div>
-  </details>
+    </details>{% endif %}
+  </div>
+  {% block cima %}{% endblock %}
 </header>
 {% block tela %}
 <div class="conteudo">

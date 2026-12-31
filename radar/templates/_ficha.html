@@ -9,13 +9,14 @@
   <div><b>{{ brl(c.valor, 0) if c.valor else 'Sem valor' }}</b><span>
     {%- if c.valor_edital_tipo == 'meses' %}por {{ c.valor_edital_meses }} meses, lido no edital
     {%- elif c.valor_edital_tipo == 'diferente' %}o edital fala em {{ brl(c.valor_edital, 0) }}
-    {%- elif c.valor %}valor estimado{% else %}o órgão não divulgou{% endif %}{% set pm = por_mes(c, ex) %}{% if pm %}<br>{% if c.valor_edital_tipo != 'meses' %}total de {{ pm[1] }} meses, {% endif %}cerca de {{ brl(pm[0], 0) }} por mês{% endif %}</span></div>
+    {%- elif c.valor %}valor estimado{% else %}o órgão não divulgou{% endif %}</span></div>
 </div>
+{% if c.valor %}<p class="f-mes"><b>{{ brl(c.mensal.valor, 0) ~ ' por mês, se ganharmos no valor máximo.' if c.mensal.valor else 'Por mês: ' ~ c.mensal.nota ~ '.' }}</b> {{ c.mensal.explica }}</p>{% endif %}
 
 <div class="acoes">
   <a class="btn pri" href="/compra/{{ c.id }}">Abrir licitação</a>
   {% if fase %}<span class="btn fav">{{ fase }}</span>
-  {% else %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Abre as tarefas e os prazos dela no menu Acompanhando">Acompanhar</button></form>{% endif %}
+  {% else %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Abre as tarefas e os prazos dela na página Etapas">Acompanhar</button></form>{% endif %}
 </div>
 <p class="f-motivo" hidden></p>
 <div class="acoes f-lugar">

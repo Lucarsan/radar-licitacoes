@@ -703,16 +703,6 @@ def _juntar(dados, feito):
                 exigencias=exig, contagem={k: cont[k] for k in _ORDEM if cont[k]}, paginas=dados.get("paginas"), papelada=dados.get("papelada"))
 
 
-def por_mes(c, ex):
-    """(valor por mês, meses) quando o edital confirma que o valor é o total do contrato e o pagamento é mensal."""
-    if c.get("valor_edital_tipo") == "meses" and c.get("valor_edital_meses"):
-        return float(c["valor_edital"]) / c["valor_edital_meses"], c["valor_edital_meses"]
-    v, meses = float(c.get("valor") or 0), (ex or {}).get("meses")
-    if v and meses and meses > 1 and ex["pagamento"].get("mensal") and any(abs(t - v) <= 0.005 * v for t in ex["totais"]):
-        return v / meses, meses
-    return None
-
-
 def resumo(conn, ids):
     """{id da licitação: leitura}. Quem não aparece ainda não foi lida."""
     ids = list(ids)
