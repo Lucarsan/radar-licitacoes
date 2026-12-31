@@ -26,11 +26,11 @@ import time
 import zipfile
 from collections import Counter, defaultdict
 
-from . import db, habilitacao, vencer
+from . import db, habilitacao, papelada, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 3   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 4   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -374,6 +374,14 @@ SERVICOS = [
      "conferir", "Decidir antes: entregar o código abre mão do nosso produto."),
     ("Escrever normas e atos", re.compile(r"ELABORA\w*[^.;]{0,40}(MINUTAS? DE ATOS|ATOS NORMATIVOS|RESOLUCOES|REGULAMENTOS)"),
      "conferir", "É consultoria, não é sistema. Ver quem escreve e quanto cobra."),
+    ("Prazo para voltar ao ar", re.compile(r"(TEMPO DE RECUPERACAO|\bRTO\b|RESTABELEC|PRAZO DE SOLUCAO|SOLUCAO FINAL)[^;]{0,90}?\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS?|MINUTOS)"),
+     "conferir", "Ver se conseguimos cumprir com o servidor e a equipe de hoje. Atraso dá multa."),
+    ("Teste de restauração", re.compile(r"(TESTE|SIMULACAO)[^.;]{0,50}RESTAURA"), "servico", "Restaurar uma cópia em ambiente separado e mandar a evidência no prazo pedido."),
+    ("Correção de falhas de segurança", re.compile(r"(CORRECOES (CLASSIFICADAS|CRITICAS|DE SEGURANCA)|PATCH|VULNERABILIDADE)[^;]{0,170}\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS|DIAS)"),
+     "servico", "Aplicar a correção no prazo do edital. Precisa de alguém acompanhando."),
+    ("Aviso de vazamento", re.compile(r"(INCIDENTES?|VAZAMENTO)[^;]{0,330}(COMUNICA|NOTIFICA)[^;]{0,170}\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS|DIAS)|(COMUNICAR|NOTIFICAR)[^;]{0,170}\d{1,3} ?(\([A-Z ]+\) ?)?(HORAS|DIAS)[^;]{0,130}INCIDENTE"),
+     "servico", "Avisar o órgão por escrito dentro do prazo do edital."),
+    ("Relatório mensal", re.compile(r"(?<!CONFERIR OS )(?<!EMISSAO DE )(?<!INCLUIR NO )RELATORIOS? MENSA(L|IS)|RELATORIO[^.;]{0,40}MENSALMENTE"), "servico", "Mandar todo mês junto com a nota."),
     ("Prova de conceito", _POC, "servico", "Montar um órgão de demonstração e treinar o roteiro do edital antes da sessão."),
     ("Dados do sistema antigo", re.compile(r"MIGRACAO|CONVERSAO (E IMPORTACAO )?D[EAO]S? (DADOS|BASE|INFORMAC)|IMPORTACAO D[EAO]S? (DADOS|BASE|INFORMAC)"),
      "servico", "Pedir ao órgão uma cópia da base atual antes de fechar o preço; importamos pela rotina do sistema."),
@@ -392,6 +400,7 @@ SERVICOS = [
     ("Proteção de dados (LGPD)", re.compile(r"\bLGPD\b|PROTECAO DE DADOS|13\.?709"), "pronto", "O sistema já tem controle de acesso, registro de uso e as rotinas da LGPD."),
     ("Hospedagem", re.compile(r"HOSPEDAGEM|DATA ?CENTER|INFRAESTRUTURA (EM|DE) NUVEM"), "servico", "É serviço, não se constrói: contratar o servidor em nuvem e pôr o custo mensal no preço."),
 ]
+_DIRETO = {"Prazo para voltar ao ar", "Teste de restauração", "Correção de falhas de segurança", "Aviso de vazamento", "Relatório mensal"}
 _TCE = re.compile(r"TRIBUNA(L|IS) DE CONTAS|\bTC[EM][- /]?[A-Z]{2}\b")
 _NAO_EXIGE = re.compile(r"VEDADA[^.;]{0,60}EXIGENCIA|NAO (SERA|HAVERA|SERAO)[^.;]{0,30}EXIG|EVENTUAL EXIGENCIA|SOMENTE SE DEVIDAMENTE JUSTIFICAD")
 _DA_EMPRESA = re.compile(r"CONTRATAD[AO]\b|LICITANTE|PROVA DE CONCEITO|SUPORTE TECNICO|IMPLANTAC|(TREINAMENTO|CAPACITACAO) (DE|DOS|AOS|PARA|E)\b")
@@ -436,6 +445,11 @@ def _exigencias(cls, uf):
         vistos.add(chave)
         pede = _PEDE.search(n)
         base = dict(texto=_curto(c["t"]), pagina=c["p"], doc=c["d"])
+        # prazos de serviço costumam vir em lista, sem "a contratada deverá"
+        direto = next((x for x in SERVICOS if x[0] in _DIRETO and x[0] not in servicos and x[1].search(n)), None)
+        if direto:
+            servicos[direto[0]] = dict(base, tipo=direto[0], situacao=direto[2], como=direto[3], manda=True)
+            continue
         tce = _TCE.search(n) and _TCE_ENTREGA.search(n) and not _LEGAL.search(n) and not _TCU.search(n)
         if _NAO_EXIGE.search(n):
             continue
@@ -558,7 +572,7 @@ def analisar(docs, uf="CE", catalogo=None):
     if len(pagamento["prazos"]) > 1:
         a, b = pagamento["prazos"][:2]
         contradicoes.append(dict(frase=f"Pagamento: a pág. {a['pagina']} diz {a['prazo']} e a pág. {b['pagina']} diz {b['prazo']}", a=a["trecho"], b=b["trecho"]))
-    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500],
+    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500],
                 paginas=sum(len(p) for _, p in docs))
 
 
@@ -586,7 +600,7 @@ def _juntar(dados, feito):
     exig.sort(key=lambda x: _ORDEM.index(x["situacao"]))
     cont = Counter(x["situacao"] for x in exig)
     return dict(lida=dados["lida"], presenca=dados["presenca"], pagamento=dados["pagamento"], contradicoes=[c["frase"] for c in dados["contradicoes"]],
-                exigencias=exig, contagem={k: cont[k] for k in _ORDEM if cont[k]}, paginas=dados.get("paginas"))
+                exigencias=exig, contagem={k: cont[k] for k in _ORDEM if cont[k]}, paginas=dados.get("paginas"), papelada=dados.get("papelada"))
 
 
 def resumo(conn, ids):

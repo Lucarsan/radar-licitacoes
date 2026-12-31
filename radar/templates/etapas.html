@@ -58,7 +58,8 @@
         {% if sel.ex and sel.ex.lida %}{% set p = sel.ex.presenca %}
         <dl class="et-decidir">
           <div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(p.resposta, 'talvez') }}"><dt>Precisa ir lá?</dt><dd>{{ p.frase }}.{% if sel.km and p.resposta in ('sim', 'depende') %} Fica a {{ sel.km }} km de Fortaleza.{% endif %}</dd></div>
-          <div class="{{ 'ruim' if sel.lcc.juntar else ('bom' if sel.lcc.juntar is not none else 'talvez') }}"><dt>A LCC entra hoje?</dt><dd>{% if sel.lcc.juntar %}Não. Falta {{ sel.lcc.juntar|join(', ') }}.{% elif sel.lcc.juntar is none %}Não achei a lista de documentos. Confira no edital.{% else %}Sim, os documentos estão em dia.{% endif %}</dd></div>
+          <div class="{{ 'ruim' if sel.docs_faltam else ('bom' if sel.lcc.juntar is not none else 'talvez') }}"><dt>A LCC entra hoje?</dt><dd>{% if sel.docs_faltam %}Não. Falta {{ sel.docs_faltam|join(', ') }}.{% elif sel.lcc.juntar is none %}Não achei a lista de documentos. Confira no edital.{% else %}Sim, os documentos estão em dia.{% endif %}</dd></div>
+          {% if sel.sancoes %}<div class="{{ sel.sancoes[0] }}"><dt>Cadastros de punidos</dt><dd>{{ sel.sancoes[1] }}. <a href="/compra/{{ sel.id }}#habilitacao">Ver</a></dd></div>{% endif %}
           <div><dt>Quando paga?</dt><dd>{{ sel.ex.pagamento.frase }}.</dd></div>
           {% set peso = sel.faltam + sel.a_construir|map(attribute='tipo')|select|list + sel.por_fora|map(attribute='tipo')|select|list %}
           {% set telas = sel.a_construir|rejectattr('tipo', 'defined')|list|length %}

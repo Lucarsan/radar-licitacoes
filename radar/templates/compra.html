@@ -128,9 +128,22 @@
     {% if hab.avisos %}<span class="small muted">Também pede {{ hab.avisos|join(' e ') }}.</span>{% endif %}</div>
   {% if hab.grupo == 'sem_leitura' %}<div class="small muted">Os arquivos publicados não têm uma lista de documentos legível. Abra o edital e confira o que ele pede.</div>
   {% elif hab.grupo == 'lendo' %}<div class="small muted">O robô ainda vai ler este edital para dizer se a LCC pode entrar. O resultado aparece aqui sozinho.</div>{% endif %}
+  {% if papeis %}
+  {% for g, tit in (('consulta', 'O órgão consulta antes de aceitar'), ('documento', 'Documentos'), ('declaracao', 'Declarações'), ('prazo', 'Prazos')) %}
+    {% set l = papeis|selectattr('grupo', 'equalto', g)|list %}
+    {% if l %}{% set nf, nc = l|selectattr('situacao', 'equalto', 'falta')|list|length, l|selectattr('situacao', 'equalto', 'conferir')|list|length %}
+    <details class="exig-g" {{ 'open' if nf or nc }}><summary>{{ tit }} <span class="muted">{{ l|length }}{% if nf %}, {{ 'falta' if nf == 1 else 'faltam' }} {{ nf }}{% endif %}{% if nc %}, {{ nc }} para conferir{% endif %}</span></summary>
+    {% if g == 'consulta' and l|selectattr('cadastro', 'defined')|list %}<div class="small muted">Quem tiver punição fica de fora. A consulta do TCU junta todos os cadastros da empresa numa página só.</div>{% endif %}
+    <ul class="exig">{% for x in l %}<li><div><b>{{ x.nome }}</b>{% if x.diz %}<span class="small">{{ x.diz }}</span>{% endif %}{% if x.trecho %}<span class="tiny muted">“{{ x.trecho }}”</span>{% endif %}
+      {% if x.cadastro and x.situacao == 'conferir' %}<span class="row small" style="margin-top:4px"><a class="btn" href="{{ x.link }}" target="_blank" rel="noopener">Consultar no site</a>
+        <form class="inline" method="post" action="/consultas"><input type="hidden" name="compra" value="{{ c.id }}"><input type="hidden" name="cadastro" value="{{ x.cadastro }}"><input type="hidden" name="alvo" value="{{ x.alvo }}"><button name="consta" value="nao">Nada consta</button> <button class="link" name="consta" value="sim">Consta registro</button></form></span>{% endif %}</div>
+      {% if x.situacao in ('ok', 'falta', 'conferir') %}<span class="badge {{ {'ok': 'b-ok', 'falta': 'b-bad', 'conferir': 'b-warn'}[x.situacao] }}">{{ papeis_nome[x.situacao] }}</span>{% endif %}{% if x.pagina %}<span class="tiny muted" title="{{ x.doc }}">pág. {{ x.pagina }}</span>{% endif %}</li>{% endfor %}</ul></details>{% endif %}
+  {% endfor %}
+  {% else %}
   {% for k, (rotulo, ajuda) in hab_nomes.items() if hab_exige.get(k) and k != 'patrimonio' %}
     <div class="small" style="margin-top:6px"><b>{{ ajuda }}</b><div class="tiny muted">Trecho: “…{{ hab_exige[k][:320] }}…”</div></div>
   {% endfor %}
+  {% endif %}
 </section>
 
 <section class="panel" id="atestado">
