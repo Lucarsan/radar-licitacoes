@@ -80,4 +80,4 @@ def test_dias_uteis_pulam_fim_de_semana_e_feriado():
 
 def test_assunto_ignora_palavras_de_todo_edital():
     assert V._assunto("Contratação de empresa especializada em sistema de folha de pagamento") == {"FOLHA", "PAGAME"}
-    assert V._assunto("Sítio eletrônico") == V._assunto("sites") == {"SITE"}
+    assert V._assunto("Sítio eletrônico (TIC)") == V._assunto("sites") == {"SITE"}
