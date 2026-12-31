@@ -33,6 +33,23 @@ _NAO_SOFTWARE = (r"COMBUSTIV|ABASTECIMENTO|\bFROTA|RAIOS?[ -]X|RADIOLOG|TOMOGRAF
                  r"|^LOCACAO DE EQUIPAMENTOS|AMBIENTE TECNOLOGICO DE EDUCACAO CIENTIFICA"
                  r"|(GERENCIAMENTO|GESTAO)( OPERACIONAL)? D[AEO]S? (REDES|MIDIAS) SOCIAIS")
 
+# O objeto manda: quando ele compra uma destas coisas, um "aplicativo" ou "software" perdido na descrição não faz dela sistema
+# (31/12/2026: aparelho CPAP que "sincroniza com o aplicativo", linhas de celular, kit GNSS/RTK, som de plenário).
+_OBJETO_NAO_SISTEMA = re.compile(
+    r"\bCPAP\b|\bBIPAP\b"
+    r"|(SERVICOS?|PLANOS?) DE TELEFONIA|TELEFONIA (MOVEL|FIXA)|\bLINHAS MOVEIS\b"
+    # só no começo do objeto: controle de acesso ao Wi-Fi que traz o link junto é sistema (câmaras de Itapajé e Pindoretama)
+    r"|^.{0,90}(CONEXAO (COM A|A|DE) INTERNET|LINKS? (DEDICADOS? )?(DE (ACESSO (A )?)?)?INTERNET)"
+    r"|AQUISICAO.{0,60}\b(GNSS|RTK)\b"
+    r"|HIPERCONVERG"
+    r"|(INSTALACAO|MANUTENCAO|REESTRUTURACAO|AQUISICAO|EQUIPAMENTOS?)[^.;]{0,60}\bSONORIZACAO"
+    r"|LABORATORIOS? (EDUCACIONA(L|IS) )?MOVE(L|IS)"
+    r"|LOGISTICA INTEGRADA|OPERACAO LOGISTICA"
+    r"|MATERIA(L|IS) (DE APOIO PEDAGOGICO|DIDATICO)|TEMATIZACAO DOS ESPACOS"
+    r"|TRANSPORTE DE PASSAGEIROS"
+    r"|(ASSISTENCIA TECNICA|MANUTENCAO|SUPORTE)( E SUPORTE)? (EM|DE|DOS) EQUIPAMENTOS DE INFORMATICA"
+    r"|TESTES? DE INTRUSAO")
+
 GRUPOS = [
     ("Climatização e refrigeração", [
         ("Ar-condicionado – manutenção e limpeza", _AR, _MANUT + r"|LIMPEZA|HIGIENIZ", r"VEICUL|AMBULANC|ONIBUS"),
@@ -128,6 +145,14 @@ def _casa(texto, regras, obj=""):
 
 
 def classificar(objeto, itens=""):
+    """Categorias da licitação, já sem a de sistemas quando o objeto compra outra coisa (_OBJETO_NAO_SISTEMA)."""
+    out = _classificar(objeto, itens)
+    if SISTEMAS in out and _OBJETO_NAO_SISTEMA.search(norm(objeto or "")):
+        out = [c for c in out if c != SISTEMAS]
+    return out
+
+
+def _classificar(objeto, itens=""):
     """Categorias de serviço da licitação (lista vazia = não é serviço que a LK atende).
 
     O objeto manda. A descrição dos itens só entra quando o objeto é genérico (ex.: "Manutenção e conservação

@@ -15,7 +15,12 @@
 <div class="acoes">
   <a class="btn pri" href="/compra/{{ c.id }}">Abrir licitação</a>
   {% if fase %}<span class="btn fav">{{ fase }}</span>
-  {% else %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button>Acompanhar</button></form>{% endif %}
+  {% else %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Abre as tarefas e os prazos dela no menu Acompanhando">Acompanhar</button></form>{% endif %}
+</div>
+<div class="acoes f-lugar">
+  <button type="button" data-lugar="selecionadas">Selecionar</button>
+  <button type="button" data-lugar="radar">Voltar ao radar</button>
+  <button type="button" data-lugar="removidas">Remover</button>
 </div>
 
 <p class="f-obj">{{ frase(c.objeto) }}</p>
@@ -69,5 +74,4 @@
 <div class="acoes fim">
   {% if c.link %}<a class="btn" href="{{ c.link }}" target="_blank" rel="noopener">Ir ao portal</a>{% endif %}
   {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
-  <form class="inline" method="post" action="/compra/{{ c.id }}/descartar"><button class="link">Não me interessa</button></form>
 </div>

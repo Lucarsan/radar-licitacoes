@@ -417,10 +417,25 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .soma{margin:0;padding:8px 14px;font-weight:600}
 .vazio{margin:0;padding:8px 14px}
 #lista{display:flex;flex-direction:column}
-.car{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 14px;border:0;border-radius:18px;padding:9px 14px;text-align:left;font-weight:400;font-size:14px}
+.lin{display:flex;align-items:center;border-radius:18px}
+.lin:hover{background:#eef6f9}
+.lin:has(.car.on){background:var(--accent-soft)}
+.marcar{flex:none;align-self:stretch;display:grid;place-items:center;width:40px;margin-right:-8px;cursor:pointer}
+.marcar input{width:20px;height:20px;margin:0;accent-color:var(--accent);cursor:pointer}
+.lin .car{padding-right:4px}
+button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%;font-size:22px;color:var(--muted)}
+[data-ver=removidas] .tirar{display:none}
+.f-lugar{margin:-8px 0 16px}
+.f-lugar button{flex:1}
+[data-ver=radar] .f-lugar [data-lugar=radar],[data-ver=selecionadas] .f-lugar [data-lugar=selecionadas],[data-ver=removidas] .f-lugar [data-lugar=removidas]{display:none}
+.selecionadas{flex:none;height:48px;border:0;border-radius:var(--pil);padding:0 20px;box-shadow:var(--sombra);font-size:15px;white-space:nowrap}
+.selecionadas i{font-style:normal;color:var(--muted);margin-left:3px}
+.selecionadas[aria-pressed=true]{background:var(--fg);color:#fff}.selecionadas[aria-pressed=true] i{color:#cbd5da}
+.aviso-fixo{position:fixed;z-index:60;left:50%;bottom:28px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:8px 8px 8px 22px;min-height:56px;border-radius:var(--pil);background:var(--fg);color:#fff;font-weight:500;white-space:nowrap;box-shadow:0 8px 30px rgba(18,32,43,.4)}
+.aviso-fixo span{padding-right:8px}
+.car{flex:1;min-width:0;background:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 14px;border:0;border-radius:18px;padding:9px 14px;text-align:left;font-weight:400;font-size:14px}
 .car.urg,.tag.urg{color:var(--fg);font-weight:400}
-.car:hover{background:#eef6f9}
-.car.on{background:var(--accent-soft)}
+.car:hover{background:none}
 .car .tt{font-size:16px;font-weight:700;line-height:1.25}
 .car .vv{font-weight:700;font-size:15px;text-align:right}
 .car .oo{color:var(--muted)}
@@ -466,20 +481,27 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
   [data-vista=lista] .car .tt{order:1}[data-vista=lista] .car .oo{order:2}[data-vista=lista] .car .dd2{display:block;order:3}
   [data-vista=lista] .car .vv{order:4}
 }
-@media (min-width:901px) and (max-width:1500px){
+@media (min-width:901px) and (max-width:1860px){
   .cima{gap:8px;padding:14px 16px}
   .filtros{gap:8px}
+  .selecionadas{padding:0 14px}
   .filtros .busca{flex:0 1 190px;min-width:90px}.filtros .busca input{padding:0 15px}
   .no-mapa .seg span{padding:0 10px}
   .no-mapa .solto > summary,.filtros > .dd{padding:0 13px}
+}
+@media (min-width:901px) and (max-width:1500px){
   .painel{width:380px}
   .controles{left:416px}
   .ficha{width:360px}
   .com-ficha [data-vista=lista] .painel{right:400px}
 }
-@media (min-width:1341px){.no-mapa .cima{flex-wrap:nowrap}}
-@media (max-width:1500px){.estados .qual{display:inline-block;max-width:104px;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}}
-@media (min-width:901px) and (max-width:1340px){.painel,.ficha{top:140px}.no-mapa .cima{padding-right:16px}}
+@media (min-width:1521px){.no-mapa .cima{flex-wrap:nowrap}}
+@media (max-width:1860px){.estados .qual{display:inline-block;max-width:104px;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}}
+@media (min-width:901px) and (max-width:1520px){.painel,.ficha{top:140px}.no-mapa .cima{padding-right:16px}}
+/* a barra quebra em duas linhas: filtros em cima, vista e Menu embaixo */
+@media (min-width:1201px) and (max-width:1520px){.filtros{flex:1 0 calc(100% - 250px)}}
+@media (min-width:901px) and (max-width:1200px){.filtros{flex-wrap:wrap}.painel,.ficha{top:196px}}
+@media (min-width:901px) and (max-width:1060px){.painel,.ficha{top:252px}}
 @media (max-width:900px){
   .no-mapa{height:auto;overflow:visible}
   .no-mapa .cima{padding:12px}

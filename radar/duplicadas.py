@@ -87,7 +87,8 @@ def marcar(conn):
                EXISTS (SELECT 1 FROM participacao p WHERE p.compra_id=c.id) part,
                c.link_origem ILIKE '%%cnetmobile%%' OR c.plataforma = 'Compras.gov.br' gov,
                (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id=c.id) n_itens,
-               c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido, c.numero, c.ano, c.modalidade_id, c.seq
+               c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido, c.numero, c.ano, c.modalidade_id, c.seq,
+               """ + db.VIVA_SQL + """ viva
         FROM compras c WHERE c.encerramento > %s AND c.encerramento IS NOT NULL""", (db.agora(),)).fetchall()
     # união das licitações que compartilham alguma chave
     pai = {r[0]: r[0] for r in rows}
@@ -118,7 +119,8 @@ def marcar(conn):
         # principal: a que você já acompanha ou cotou; depois a do Compras.gov.br (onde roda a disputa),
         # a com mais itens, a com valor do edital lido e a publicada por último (costuma ser a corrigida)
         # a lida na M2A perde sempre para a do PNCP (lá estão os resultados); o acompanhamento passa para a do PNCP
-        g.sort(key=lambda r: (not r[0].startswith(m2a.PREFIXO), r[6], r[7], bool(r[8]), r[9] or 0, r[11],
+        # a revogada nunca esconde a que ainda está valendo
+        g.sort(key=lambda r: (r[16], not r[0].startswith(m2a.PREFIXO), r[6], r[7], bool(r[8]), r[9] or 0, r[11],
                               r[10] or db.agora()), reverse=True)
         marcas[g[0][0]] = None
         for r in g[1:]:
@@ -140,5 +142,10 @@ def marcar(conn):
     # alerta já mandado por uma cópia vale para a principal (não avisa duas vezes no Telegram)
     conn.execute("""UPDATE compras p SET notificado = true FROM compras d
                     WHERE d.duplicata_de = p.id AND d.notificado AND NOT p.notificado""")
+    # removida ou selecionada numa cópia vale para a principal: a licitação não volta ao radar porque o órgão publicou de novo
+    conn.execute("""UPDATE compras p SET descartada = true FROM compras d
+                    WHERE d.duplicata_de = p.id AND d.descartada AND NOT p.descartada AND NOT p.selecionada""")
+    conn.execute("""UPDATE compras p SET selecionada = true FROM compras d
+                    WHERE d.duplicata_de = p.id AND d.selecionada AND NOT p.selecionada AND NOT p.descartada""")
     conn.commit()
     return sum(1 for v in marcas.values() if v)

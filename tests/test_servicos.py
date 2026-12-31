@@ -43,3 +43,27 @@ def test_vistos_nos_vizinhos_nao_sao_sistema():
         assert servicos.SISTEMAS not in servicos.classificar(obj, "SERVICO DE LICENCIAMENTO DE SOFTWARE"), obj
     # iluminação pública com sistema de verdade continua
     assert servicos.SISTEMAS in servicos.classificar("Aquisição de software para gestão de iluminação pública", "")
+
+
+def test_objeto_que_compra_outra_coisa_nao_vira_sistema():
+    """Vistos por Lucas no radar em 31/12/2026: o "software" ou "aplicativo" estava perdido na descrição."""
+    nao = [
+        ("AQUISIÇÃO EMERGENCIAL DE APARELHO CPAP PARA ATENDIMENTO DE DEMANDA JUDICIAL",
+         "APARELHO CPAP, SINCRONIZAÇÃO DE DADOS COM O APLICATIVO PAP LINK, O SERVIÇO DE MANUTENÇÃO"),
+        ("Contratação de serviços de telefonia móvel corporativa (SMP), com fornecimento de linhas móveis, pacotes de dados",
+         "SERVIÇO DE TELEFONIA MÓVEL, APLICATIVOS DE MENSAGENS INCLUÍDOS"),
+        ("Contratação de empresa para a aquisição de 01 (um) conjunto completo GNSS/RTK (Base + Rover, coletora, software)", ""),
+        ("Serviços de instalação, configuração e reestruturação da Sonorização e Sala de Streaming ao vivo das sessões",
+         "INSTALAÇÃO DE TABLETS, COM ATUALIZAÇÃO DE SOFTWARE"),
+        ("Contratação de empresa especializada em prestação de serviço de conexão com a internet", "LINK, SOFTWARE DE GESTAO"),
+    ]
+    for obj, itens in nao:
+        assert servicos.SISTEMAS not in servicos.classificar(obj, itens), obj
+    sim = [
+        "Locação de sistema de gravação e transmissão de sessões da Câmara Municipal",
+        "Fornecimento, implantação, suporte e manutenção de sistema integrado de autenticação de usuários e análise estatística "
+        "de acessos à rede Wi-Fi pública da Câmara Municipal, incluindo o fornecimento de link de internet",
+        "Licenciamento de uso de sistema web de licenciamento ambiental e de obras",
+    ]
+    for obj in sim:
+        assert servicos.SISTEMAS in servicos.classificar(obj, ""), obj
