@@ -58,3 +58,8 @@ jobs:
           EDITAL_MAX_MB: "80"
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: python -m radar.exigencias --segundos 240
+      - name: A empresa nos cadastros de punidos (CEIS, CNEP, CNJ), uma vez por dia
+        if: always()
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python -m radar.sancoes

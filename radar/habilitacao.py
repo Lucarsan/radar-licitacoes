@@ -206,6 +206,7 @@ def marcar(conn, lista):
     tem, li = empresa(conn), lidas(conn, [o["id"] for o in lista])
     for o in lista:
         lida, exige = li.get(o["id"], (None, {}))
+        o["exige"] = exige
         o["lcc"] = situacao(lida, exige, o.get("estimado") or o.get("valor"), tem)
     return lista
 

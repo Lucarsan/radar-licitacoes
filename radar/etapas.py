@@ -13,7 +13,7 @@ import calendar
 import re
 from datetime import date, timedelta
 
-from . import db, habilitacao, modulos, respostas, rotulos, valor_edital
+from . import db, habilitacao, modulos, papelada, respostas, rotulos, valor_edital
 from .fmt import brl, dt
 
 try:   # leitura do edital exigência por exigência
@@ -223,6 +223,7 @@ def ler(conn, agora=None):
     habilitacao.marcar(conn, lista)
     ex = exigencias.resumo(conn, [x["id"] for x in lista]) if exigencias and lista else {}
     emails = respostas.ler(conn, [x["id"] for x in lista], {x["id"]: x["encerramento"] for x in lista}, agora) if lista else {}
+    papeis = papelada.dados(conn) if lista else {}
     est, cts, notas = modulos.estados(conn), _contratos(conn), _notas(conn)
     ult = {r[0]: r[1:] for r in conn.execute(
         "SELECT DISTINCT ON (compra_id) compra_id, etapa, quando, motivo FROM etapas_log ORDER BY compra_id, id DESC").fetchall()}
@@ -235,6 +236,10 @@ def ler(conn, agora=None):
         x["titulo"] = rotulos.compra(x["objeto"], x["modulos"])
         x["quem"] = rotulos.orgao(x["orgao"], x["unidade"], x["municipio"], x["uf"])
         x["ex"] = ex.get(x["id"])
+        x["papeis"] = papelada.montar(x["ex"]["papelada"], x["exige"], papeis, x["encerramento"], agora) if x["ex"] and x["ex"].get("papelada") else []
+        x["sancoes"] = papelada.frase_consultas(x["papeis"])
+        # certidão vencida, alvará...: o que habilitacao.situacao não olha
+        x["docs_faltam"] = (x["lcc"]["juntar"] or []) + [p["nome"] for p in x["papeis"] if p["situacao"] == "falta" and p.get("chave")]
         x["a_construir"], x["por_fora"] = faltas(x["ex"])
         x["contrato"] = cts.get(x["id"])
         x["notas"] = notas.get(x["contrato"]["id"], []) if x["contrato"] else []

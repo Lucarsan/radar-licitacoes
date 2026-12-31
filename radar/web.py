@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
+from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, habilitacao, julgamento, match, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -147,6 +147,7 @@ def _preparar():
         encerradas.preparar(c)
         habilitacao.preparar(c)
         exigencias.preparar(c)
+        papelada.preparar(c)
         vencer.preparar(c)
         proposta.preparar(c)
         respostas.preparar(c)
@@ -946,6 +947,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
         lista = [m for m in lista if m["numero"] in soltos]
     ex = exigencias.resumo(conn, [cid]).get(cid)
     aberta = c["encerramento"] and c["encerramento"] > db.agora()
+    papeis = papelada.montar(ex["papelada"], exige, papelada.dados(conn), c["encerramento"], db.agora()) if ex and ex.get("papelada") else []
     ven = vencer.montar(conn, c, cfg, " | ".join(i[1] or "" for i in itens), hab, ex, c["lcc"]["modulos"]) if aberta else None
     return render(req, "compra.html", ven=ven, c=c, a=a, itens=itens, casados=casados, lista=lista,
                   sel=sel, part=part, msgs=msgs, total_part=total_part, arqs=arqs, ac=ac, prazos=prazos, notas=notas,
@@ -961,8 +963,18 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, ex=ex, hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
+                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, ex=ex, papeis=papeis, papeis_nome=papelada.SITUACAO, hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
                   lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
+
+
+@app.post("/consultas")
+def consulta_marcar(compra: str = Form(""), cadastro: str = Form(...), alvo: str = Form(...), consta: str = Form(...), u=Depends(usuario), conn=Depends(conexao)):
+    """Você conferiu no site oficial. Vale para todas as licitações por 30 dias."""
+    if cadastro not in papelada.CADASTROS or alvo not in ("empresa", "socio") or consta not in ("sim", "nao"):
+        raise HTTPException(400)
+    papelada.anotar(conn, cadastro, alvo, consta == "sim", "você")
+    conn.commit()
+    return RedirectResponse(f"/compra/{compra}#habilitacao" if compra else "/documentos", status_code=303)
 
 
 VALOR_LENDO = set()
