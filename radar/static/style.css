@@ -555,3 +555,13 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .tabela-lics{position:relative}
 @media (max-width:820px){table.tbl{display:block}}
 @media (max-width:900px){.mais{position:static}.mais .folha{left:12px;right:12px;top:auto;width:auto;margin-top:6px}}
+
+/* exigências do edital */
+.exig{list-style:none;margin:6px 0 0;padding:0}
+.exig li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+.exig li>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.exig li>div>*{display:block}
+.exig li>span{flex:none}
+.exig-g{margin-top:10px}
+.exig-g summary{cursor:pointer;font-weight:700;padding:6px 0}
+.f-mods li.neutro span{color:inherit}
