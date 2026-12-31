@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css?v=12">
+<link rel="stylesheet" href="/static/style.css?v=14">
 <script src="/static/menus.js?v=2" defer></script>
 {% block cabeca %}{% endblock %}
 </head>
@@ -17,6 +17,7 @@
 {% set paginas = [
   ('/', 'Oportunidades', p == '/' or (na_compra and not menu_encerrada)),
   ('/etapas', 'Etapas', p.startswith('/etapas')),
+  ('/calendario', 'Calendário', p.startswith('/calendario')),
   ('/plano', 'Plano de ação', p.startswith('/plano')),
   ('/encerradas', 'Encerradas', p.startswith('/encerradas') or (na_compra and menu_encerrada)),
   ('/raiox', 'Raio-X', p.startswith('/raiox')),

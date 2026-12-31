@@ -100,6 +100,6 @@ def test_arquivos_e_email():
 
 def test_endereco_da_empresa_nao_vira_casa_do_socio():
     emp = dict(razao_social="LCC", endereco="Rua Exemplo, 1", cidade_uf="Fortaleza/CE", representante="Fulano")
-    t = "".join(x for x, _ in proposta.preencher("A empresa ________, com sede à Rua________, representada por ________, residente e domiciliado na ________, declara.", emp))
+    t = "".join(x for x, _ in P.preencher("A empresa ________, com sede à Rua________, representada por ________, residente e domiciliado na ________, declara.", emp))
     assert "sede à Rua Exemplo, 1, Fortaleza/CE" in t
     assert "domiciliado na [preencher endereço do representante]" in t
