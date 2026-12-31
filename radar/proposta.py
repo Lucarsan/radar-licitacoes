@@ -231,6 +231,10 @@ def preencher(texto, emp):
     return [x for x in out if x[0]]
 
 
+def _titulo(t):
+    return re.sub(r"\b(cf|me|epp|lgpd|x{0,3}(ix|iv|v?i{2,3}|vi)|x{2,3})\b", lambda m: m[0].upper(), frase(t), flags=re.I)
+
+
 def _condicoes(modelo):
     """As declarações numeradas do modelo de proposta do órgão, para irem na nossa com as mesmas palavras."""
     from . import exigencias
@@ -336,7 +340,7 @@ def arquivos(c, itens, precos, d, cfg, canal_, conferidos=None):
         por("declaracoes", "Declarações", documentos.declarar(c, cfg, [TEXTO_PADRAO[x["chave"]] for x in lista]))
     for i, m in enumerate(mods):
         if m["tipo"] == "declaracao":
-            por(f"modelo{i}", f"{m['anexo']} {frase(m['titulo'])}", documentos.modelo(c, m["titulo"], preencher(m["texto"], emp)))
+            por(f"modelo{i}", f"{m['anexo']} {_titulo(m['titulo'])}", documentos.modelo(c, m["titulo"], preencher(m["texto"], emp)))
     return out
 
 
