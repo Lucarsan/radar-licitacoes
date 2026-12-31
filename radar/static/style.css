@@ -653,3 +653,7 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .cal-dep{list-style:none;margin:0 0 8px;padding:0}.cal-dep li{padding:8px 0}.cal-dep b,.cal-dep span{display:block}
 @media(max-width:1000px){.cal{grid-template-columns:minmax(0,1fr)}.cal-lado{order:-1}}
 @media(max-width:640px){.cal td{height:52px;padding:3px}.cal-ev{height:8px;padding:0;border-radius:4px;overflow:hidden;text-indent:200%;white-space:nowrap;background:var(--accent)}.cal-ev.doc,.cal-ev.foi{background:var(--borda)}.cal-ev.cobra{background:var(--bad)}}
+
+.f-dados dd small{display:block;font-size:13px;color:var(--muted)}
+.f-dados dd small.nao,.fatos dd small.nao{color:var(--bad)}
+.f-abre{padding:8px 12px;border-radius:12px;background:var(--ok-bg);color:var(--ok)}

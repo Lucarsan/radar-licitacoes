@@ -94,7 +94,7 @@
       <div class="tiny muted">{{ o.orgao }}{% if o.unidade and o.unidade != o.orgao %} · {{ o.unidade }}{% endif %}</div>
       <div class="tiny muted">{{ o.modalidade }}{% if o.disputa %} · {{ o.disputa }}{% endif %}{% if o.srp %} · <span style="color:var(--warn)" title="A quantidade é o máximo que o órgão pode comprar">registro de preços</span>{% endif %}</div></td>
     <td>{{ gr.selo(o.a) }}</td>
-    <td class="small">{{ o.plataforma or '—' }}</td>
+    <td class="small">{{ portal(o.plataforma, o.link) or '—' }}</td>
     <td>{% if o.n_part %}<span class="badge b-ok">Participando · {{ o.n_part }} item(ns)</span>
         {% elif o.fase %}<span class="badge b-acc">{{ fase_nome[o.fase] }}</span>
         {% elif o.a.confirmada %}<span class="badge b-ok">Confirmada</span>

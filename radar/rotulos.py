@@ -119,3 +119,17 @@ def compra(objeto, modulos=()):
         return f"{nomes[0]}, {nomes[1]} e mais {len(nomes) - 2} sistemas"
     nomes = nomes[:1] + [" ".join(p.lower() if p[1:].islower() else p for p in n.split()) for n in nomes[1:]]
     return nomes[0] if len(nomes) == 1 else ", ".join(nomes[:-1]) + " e " + nomes[-1]
+
+
+# o PNCP traz a razão social de quem fez o portal; aqui fica o nome que a gente conhece, com o começo do nome em `portais`
+_PORTAIS = [(r"ECUSTOMIZE|PORTAL DE COMPRAS PUBLICAS", "Portal de Compras Públicas"), (r"LICITANET", "Licitanet"), (r"\bBNC\b|BOLSA NACIONAL DE COMPRAS", "BNC"),
+            (r"BBMNET", "BBMNET"), (r"LICITAR DIGITAL", "Licitar Digital"), (r"LICITACOES-E", "Licitações-e (Banco do Brasil)"), (r"LICITA ?\+ ?BRASIL|LICITA ?MAIS ?BRASIL", "Licita+Brasil"),
+            (r"\bBLL\b", "BLL Compras"), (r"\bM2A\b", "M2A"), (r"BR ?CONECTADO", "BR Conectado"), (r"SILGOV", "SilGov"), (r"COMPRAS\.GOV\.BR|COMPRASNET", "Compras.gov.br")]
+_PELO_LINK = [("portaldecompraspublicas.com", "Portal de Compras Públicas"), ("licitanet.com", "Licitanet"), ("bnc.org", "BNC"), ("bll.org", "BLL Compras"),
+              ("licitamaisbrasil.com", "Licita+Brasil"), ("licitardigital.com", "Licitar Digital"), ("bbmnet", "BBMNET")]
+
+
+def portal(plataforma, link=""):
+    """Nome do portal da disputa: o link diz melhor que a razão social."""
+    achou = next((n for d, n in _PELO_LINK if d in (link or "").lower()), None)
+    return achou or next((n for r, n in _PORTAIS if re.search(r, norm(plataforma or ""))), plataforma or "")

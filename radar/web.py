@@ -402,6 +402,8 @@ def _distancias(conn, cfg):
 ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("perto", "Mais perto")]
 tpl.env.globals["acesso"] = acesso
 tpl.env.globals["frase"] = rotulos.frase
+tpl.env.globals["portal"] = rotulos.portal
+tpl.env.globals["por_mes"] = exigencias.por_mes
 tpl.env.filters["modalidade"] = lambda m: (m or "").replace(" - E", " e")   # "Pregão - Eletrônico" -> "Pregão eletrônico"
 ACESSOS = [("", "Todas"), ("lances", "Só com lances"), ("aviso", "Só aviso público (proposta)"), ("fechada", "Só proposta fechada")]
 TIPOS = [("", "Todas"), ("dispensa", "Dispensas"), ("pregao", "Pregões"), ("concorrencia", "Concorrências")]
@@ -486,7 +488,7 @@ def ficha(req: Request, c: str, u=Depends(usuario), conn=Depends(conexao)):
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (c,)).fetchall()
     ac = conn.execute("SELECT fase FROM acompanhamento WHERE compra_id=%s", (c,)).fetchone()
     return render(req, "_ficha.html", c=o, itens=itens, arqs=arqs, fase=FASE_NOME.get(ac[0], ac[0]) if ac else None,
-                  agora=db.agora(), como=acesso(o["disputa"])[1], ex=exigencias.resumo(conn, [c]).get(c))
+                  agora=db.agora(), como=acesso(o["disputa"])[1], ex=exigencias.resumo(conn, [c]).get(c), cadastro=portais.cadastro(conn, rotulos.portal(o["plataforma"], o["link"])))
 
 
 @app.get("/servicos")
@@ -968,7 +970,7 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
                   portal_ce=c["plataforma"] == portal_ce.PLATAFORMA and c["modalidade_id"] == 8,
                   portal_tem=any((a[2] or "").startswith("Portal de Compras CE") for a in arqs),
                   portal_coep=portal_ce.coep(c["numero"]), portal_st=PORTAL_BUSCAS.get(cid),
-                  resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, ex=ex, papeis=papeis, papeis_nome=papelada.SITUACAO, hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
+                  cadastro=portais.cadastro(conn, rotulos.portal(c["plataforma"], c["link"])), resultado=_resultado_compra(conn, cid), lendo_valor=cid in VALOR_LENDO, subs=subs, hab=hab, ex=ex, papeis=papeis, papeis_nome=papelada.SITUACAO, hab_exige=exige, hab_nomes=habilitacao.EXIGENCIAS, buscando_arqs=cid in ARQ_BUSCANDO,
                   lendo_subitens=bool(arqs) and not c["subitens_ok"] and len(itens) <= 5)
 
 

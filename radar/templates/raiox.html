@@ -8,7 +8,7 @@
       <span class="badge b-info">{{ c.modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}</span>
       {% if c.disputa %}<span class="badge">{{ c.disputa }}</span>{% endif %}
       {% if c.srp %}<span class="badge b-warn">Registro de preços</span>{% endif %}
-      <span>Propostas até <b>{{ dt(c.encerramento) }}</b></span>{% if c.plataforma %}<span class="muted">· {{ c.plataforma }}</span>{% endif %}
+      <span>Propostas até <b>{{ dt(c.encerramento) }}</b></span>{% if c.plataforma %}<span class="muted">· {{ portal(c.plataforma, c.link) }}</span>{% endif %}
     </div>
   </div>
   <div class="row">

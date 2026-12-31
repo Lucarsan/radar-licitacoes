@@ -83,6 +83,16 @@ def carregar(conn):
     return len(PADRAO)
 
 
+def cadastro(conn, nome):
+    """(situação, frase) do cadastro da LCC no portal da disputa, pelo nome de rotulos.portal. None = portal não informado."""
+    if not nome:
+        return None
+    chave = "SICAF" if nome == "Compras.gov.br" else nome
+    r = conn.execute("SELECT situacao FROM portais WHERE nome ILIKE %s ORDER BY ordem LIMIT 1", (chave.replace("%", "") + "%",)).fetchone()
+    s = r[0] if r else "nao_iniciado"
+    return s, {"pronto": "a LCC tem cadastro", "andamento": "cadastro da LCC em andamento"}.get(s, "a LCC ainda não tem cadastro lá")
+
+
 def estado_doc(doc, hoje):
     """Situação de um documento pedido por um portal.
     doc: dict com enviado_em, validade_enviada (a do arquivo que está no portal), validade (a do cofre hoje) e

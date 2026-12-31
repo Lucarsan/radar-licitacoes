@@ -75,7 +75,7 @@
       <td class="nowrap"><b>{{ o.quando.strftime('%d/%m/%Y') if o.quando else '—' }}</b></td>
       <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>
         <div class="tiny muted">{{ o.orgao }}</div>
-        <div class="tiny muted">{{ o.modalidade }}{% if o.plataforma %} · {{ o.plataforma }}{% endif %}</div>
+        <div class="tiny muted">{{ o.modalidade }}{% if o.plataforma %} · {{ portal(o.plataforma, o.link) }}{% endif %}</div>
         <div><span class="badge {{ 'b-ok' if o.acesso == 'lances' else ('b-info' if o.disputavel else 'b-warn') }}">{{ o.acesso_nome }}</span>
 </div></td>
       <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:160] }}{% if (o.objeto or '')|length > 160 %}…{% endif %}</td>

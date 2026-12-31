@@ -14,7 +14,7 @@ import time
 from collections import Counter
 from datetime import date, timedelta
 
-from . import db, respostas
+from . import db, respostas, rotulos
 from .fmt import brl
 from .normaliza import norm
 
@@ -414,7 +414,7 @@ def _lances(c, d):
 def passos(c, d, preco, hab=None, ex=None, perguntas=(), ate=None, hoje=None, andamento=None):
     """[{titulo, texto, alerta}] na ordem em que acontecem."""
     out, ex, hab = [], ex or {}, hab or {}
-    fim, portal = c.get("encerramento"), c.get("plataforma") or "portal da disputa"
+    fim, portal = c.get("encerramento"), rotulos.portal(c.get("plataforma"), c.get("link")) or "portal da disputa"
 
     def por(titulo, texto, alerta=False):
         out.append(dict(titulo=titulo, texto=texto, alerta=alerta))

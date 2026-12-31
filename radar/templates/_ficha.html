@@ -9,7 +9,7 @@
   <div><b>{{ brl(c.valor, 0) if c.valor else 'Sem valor' }}</b><span>
     {%- if c.valor_edital_tipo == 'meses' %}por {{ c.valor_edital_meses }} meses, lido no edital
     {%- elif c.valor_edital_tipo == 'diferente' %}o edital fala em {{ brl(c.valor_edital, 0) }}
-    {%- elif c.valor %}valor estimado{% else %}o órgão não divulgou{% endif %}</span></div>
+    {%- elif c.valor %}valor estimado{% else %}o órgão não divulgou{% endif %}{% set pm = por_mes(c, ex) %}{% if pm %}<br>{% if c.valor_edital_tipo != 'meses' %}total de {{ pm[1] }} meses, {% endif %}cerca de {{ brl(pm[0], 0) }} por mês{% endif %}</span></div>
 </div>
 
 <div class="acoes">
@@ -29,7 +29,7 @@
 <dl class="f-dados">
   <div><dt>Tipo</dt><dd>{{ c.modalidade|modalidade }}{% if c.numero %} nº {{ c.numero }}{% endif %}{% if c.srp %}, registro de preços{% endif %}</dd></div>
   <div><dt>Como entra</dt><dd>{{ como }}</dd></div>
-  <div><dt>Portal</dt><dd>{{ c.plataforma or 'Não informado' }}</dd></div>
+  <div><dt>Portal</dt><dd>{{ portal(c.plataforma, c.link) or 'Não informado' }}{% if cadastro %}<small class="{{ 'ok' if cadastro[0] == 'pronto' else 'nao' }}">{{ cadastro[1] }}</small>{% endif %}</dd></div>
   {% if c.abertura %}<div><dt>Aberta desde</dt><dd>{{ dt(c.abertura) }}</dd></div>{% endif %}
   {% if c.unidade and c.unidade|lower|truncate(10, true, '')|trim in ('secretaria', 'gabinete d', 'fundo muni') %}<div><dt>Setor</dt><dd>{{ frase(c.unidade) }}</dd></div>{% endif %}
 </dl>
@@ -39,8 +39,9 @@
   {% if ex and ex.lida %}
   <p><b>{{ ex.presenca.frase }}</b><br><span class="muted">{{ ex.pagamento.frase }}.</span></p>
   <ul class="f-mods">
+    {% for x in ex.pesa %}<li class="neutro" title="{{ x.texto }}">{{ x.tipo }}<span>{{ x.detalhe or 'pede' }}</span></li>{% endfor %}
     {% if ex.contagem.falta %}<li class="nao">Exigências que não temos<span>{{ ex.contagem.falta }}</span></li>{% endif %}
-    {% if ex.contagem.conferir %}<li class="neutro">Para conferir<span>{{ ex.contagem.conferir }}</span></li>{% endif %}
+    {% if ex.contagem.conferir %}<li class="neutro">Pedidos que não achei no nosso sistema ou precisam de conta<span>{{ ex.contagem.conferir }}</span></li>{% endif %}
     {% if ex.contradicoes %}<li class="nao">O edital se contradiz<span>{{ ex.contradicoes|length }}</span></li>{% endif %}</ul>
   <a href="/compra/{{ c.id }}#exigencias">Ver cada exigência</a>
   {% elif ex %}<p class="muted">Os arquivos são imagem e não deu para ler. Abra o edital.</p>
@@ -49,7 +50,8 @@
 
 <section>
   <h3>A LCC entra?</h3>
-  <p><b>{{ c.lcc.nome }}</b>{% if c.lcc.avisos %}<br><span class="muted">Também pede {{ c.lcc.avisos|join(' e ') }}.</span>{% endif %}</p>
+  {% if ex and ex.sem_atestado and not c.lcc.act.pede %}<p class="f-abre"><b>Não pede atestado</b>, está escrito na pág. {{ ex.sem_atestado.pagina }} do edital.</p>{% endif %}
+  <p><b>{{ 'Entra, falta ' ~ c.lcc.juntar|join(' e ') if c.lcc.grupo == 'entrava' and c.lcc.juntar else 'Entra hoje' if c.lcc.grupo == 'entrava' else c.lcc.nome }}</b>{% if c.lcc.avisos %}<br><span class="muted">Também pede {{ c.lcc.avisos|join(' e ') }}.</span>{% endif %}</p>
 </section>
 
 <section>
@@ -57,6 +59,7 @@
   {% set a = c.lcc.act %}
   {% if a.provas and c.lcc.juntar is not none %}<ul class="f-mods"><li>Atestado de capacidade técnica<span>pede</span></li>
     {% for doc, nivel, frase in a.provas %}<li class="{{ 'nao' if nivel == 'junto' }}">{{ doc|capitalize }}<span>{{ frase }}</span></li>{% endfor %}</ul>
+  {% elif ex and ex.sem_atestado and not a.pede %}<p>O edital dispensa: “{{ ex.sem_atestado.trecho }}”</p>
   {% else %}<p>{{ a.texto }}.</p>{% endif %}
 </section>
 
