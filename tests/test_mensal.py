@@ -19,13 +19,14 @@ def test_item_ja_vem_por_mes():
 def test_implantacao_fica_a_parte():
     r = calcular(83785.46, [("LICENCIAMENTO, SUPORTE", 12, "Serviço", 6553.2, 78638.4),
                             ("CONFIGURAÇÃO, MIGRAÇÃO, TREINAMENTO", 1, "Serviço", 5147.06, 5147.06)], 12)
-    assert round(r["valor"], 2) == 6553.2 and round(r["parte"], 2) == 5147.06 and "à parte" in r["nota"]
+    assert round(r["valor"], 2) == 6553.2 and round(r["parte"], 2) == 5147.06 and r["extras"] == ["+ R$ 5.147 uma vez, pela implantação"]
 
 
 def test_vigencia_maior_que_a_mensalidade():
     r = calcular(507125, [("Implantação, parametrização", 1, "UND", 341825, 341825), ("Cessão do direito de uso", 12, "UND", 12500, 150000),
                           ("Banco de horas", 50, "UNIDADE", 306, 15300)], 15)
     assert r["valor"] == 12500 and r["parte"] == 357125
+    assert r["extras"] == ["+ R$ 341.825 uma vez, pela implantação", "+ até R$ 15.300, só se pedirem horas ou serviços"]
 
 
 def test_postos_por_mes():
