@@ -106,7 +106,7 @@
   <div class="tiny muted">Leia o termo de referência: a descrição do painel nem sempre é igual à do TR (embalagem, medida, marca, amostra).</div>
 </section>
 
-{% macro exig(x) %}<li><div><b>{{ x.tipo or x.texto }}{% if x.detalhe %}: {{ x.detalhe }}{% endif %}</b>{% if x.tipo %}<span class="tiny muted">“{{ x.texto }}”</span>{% endif %}<span class="small">{{ x.como }}</span></div><span class="tiny muted" title="{{ x.doc }}">pág. {{ x.pagina }}</span></li>{% endmacro %}
+{% macro exig(x) %}<li><div><b>{{ x.tipo or x.texto }}{% if x.detalhe %}: {{ x.detalhe }}{% endif %}</b>{% if x.tipo %}<span class="tiny muted">“{{ x.texto }}”</span>{% endif %}<span class="small">{{ x.como }}{% if ven and not estudo and x.tipo == 'Tecnologia diferente da nossa' %} <a href="#perguntar">Ver o pedido pronto</a>{% endif %}</span></div><span class="tiny muted" title="{{ x.doc }}">pág. {{ x.pagina }}</span></li>{% endmacro %}
 <section class="panel" id="exigencias">
   <h2>O que o edital exige</h2>
   {% if ex and ex.lida %}
