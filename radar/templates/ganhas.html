@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block title %}Contratos ganhos{% endblock %}
+{% macro dia(d) %}{{ d.strftime('%d/%m/%Y') }}{% endmacro %}
+{% macro etapa(id) %}/etapas?id={{ id|urlencode }}#sel{% endmacro %}
+{% macro pago(p) %}{% if p is string %}{{ p }}{% elif p[0] == 'atrasado' %}{{ brl(p[1]) }} em atraso desde {{ dia(p[2]) }}{% else %}{{ brl(p[1]) }} até {{ dia(p[2]) }}{% endif %}{% endmacro %}
+{% block topo %}<h1>Contratos ganhos</h1>
+<p class="et-resumo">Licitações que a LCC venceu e quanto cada uma paga por mês.</p>{% endblock %}
+{% block body %}
+{% if not d.contratos and not d.espera %}
+<section class="panel gn-vazio">
+  <h2>A LCC ainda não ganhou nenhuma licitação</h2>
+  <p>Quando ganhar, ela aparece aqui sozinha: o radar confere o resultado no PNCP e avisa no Telegram. Com o contrato registrado, você vê quanto entra em cada mês, o que já caiu na conta e o que o órgão está devendo.</p>
+  <p class="small muted">{% if d.disputa %}{{ d.disputa }} {{ 'proposta enviada esperando' if d.disputa == 1 else 'propostas enviadas esperando' }} resultado.{% else %}Nenhuma proposta esperando resultado agora.{% endif %} O resultado saiu antes no portal da disputa? Marque "Ganhei" na licitação.</p>
+  <div class="row"><a class="btn pri" href="/etapas?e=participar">Ver as que estão em disputa</a></div>
+</section>
+{% else %}
+{% if d.espera %}
+<section class="panel">
+  <h2>Ganhas, sem contrato registrado</h2>
+  <p class="small muted gn-p">Entram na conta dos meses quando você registrar o contrato.</p>
+  <ul class="gn-espera">{% for x in d.espera %}
+    <li><span><b>{{ x.titulo }}</b><small>{{ x.quem }}. {{ x.passo }}</small></span><a class="btn" href="{{ etapa(x.id) }}">Registrar contrato</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% if d.contratos %}
+<div class="kpis">
+  <div class="kpi"><span class="kpi-r">Contratos em vigor, por mês</span><b class="kpi-v">{{ brl(d.mensal) }}</b></div>
+  <div class="kpi"><span class="kpi-r">Ainda entra neste mês</span><b class="kpi-v">{{ brl(d.neste_mes) }}</b></div>
+  <div class="kpi"><span class="kpi-r">Em atraso</span><b class="kpi-v{{ ' urg' if d.atrasado }}">{{ brl(d.atrasado) }}</b></div>
+  <div class="kpi"><span class="kpi-r">Já recebido</span><b class="kpi-v{{ ' ok' if d.recebido }}">{{ brl(d.recebido) }}</b></div>
+</div>
+
+<section class="panel" aria-label="Mês a mês">
+  <div class="gn-cab"><h2>Quanto entra em cada mês</h2>
+    {% if antes %}<a class="btn" href="/ganhas?de={{ antes.strftime('%Y-%m') }}" aria-label="12 meses anteriores">&lsaquo;</a>{% endif %}
+    {% if depois %}<a class="btn" href="/ganhas?de={{ depois.strftime('%Y-%m') }}" aria-label="Próximos 12 meses">&rsaquo;</a>{% endif %}</div>
+  <p class="gn-legenda small"><span><i class="recebido"></i>Recebido</span><span><i class="atrasado"></i>Em atraso</span><span><i class="receber"></i>Previsto</span></p>
+  <div class="gn-meses">
+  {% for m in d.linhas %}
+    {% if m.itens %}<details class="gn-mes">
+      <summary>{% else %}<div class="gn-mes"><div class="gn-nada">{% endif %}
+        <span class="gn-nome{{ ' este' if m.este }}">{{ m.nome[0]|upper }}{{ m.nome[1:] }}{% if m.este %}<small>este mês</small>{% endif %}</span>
+        <span class="gn-barra" aria-hidden="true">{% for t in ('recebido', 'atrasado', 'receber') %}{% if m[t] %}<i class="{{ t }}" style="width:{{ m['p_' ~ t] }}%"></i>{% endif %}{% endfor %}</span>
+        <span class="gn-v">{% if m.itens %}<b>{{ brl(m.total) }}</b>{% if m.recebido and m.recebido < m.total %}<small>{{ brl(m.recebido) }} recebido</small>{% elif m.recebido %}<small>tudo recebido</small>{% endif %}{% if m.atrasado %}<small class="urg">{{ brl(m.atrasado) }} em atraso</small>{% endif %}{% else %}<span class="muted">Nada</span>{% endif %}</span>
+    {% if m.itens %}</summary>
+      <ul>{% for v in m.itens %}<li><span>{{ v.contrato.titulo }}{% if v.contrato.quem %}, {{ v.contrato.quem }}{% endif %}<small>{% if v.tipo == 'recebido' %}Nota {{ v.numero }}, recebida em {{ dia(v.quando) }}{% elif v.tipo == 'atrasado' %}Nota {{ v.numero }}, venceu em {{ dia(v.quando) }}{% elif v.tipo == 'nota' %}Nota {{ v.numero }} emitida, vence em {{ dia(v.quando) }}{% else %}Por volta de {{ dia(v.quando) }}, nota ainda não emitida{% if v.contrato.compra_id and not v.contrato.entregue_em %}. Muda se a entrega atrasar{% endif %}{% endif %}</small></span><b>{{ brl(v.valor) }}</b></li>{% endfor %}</ul>
+    </details>{% else %}</div></div>{% endif %}
+  {% endfor %}
+  </div>
+  <p class="tiny muted gn-p">O previsto conta o fim de cada mês de serviço mais os dias que o órgão tem para pagar. A primeira parcela cai depois do primeiro mês entregue.</p>
+</section>
+
+<section class="panel" aria-label="Contratos">
+  <h2>Cada contrato</h2>
+  <div class="tbl"><table class="gn-tab">
+    <thead><tr><th>Contrato</th><th class="r">Valor por mês</th><th>Início e fim</th><th>Nota fiscal</th><th>Pagamento</th><th class="r">Recebido</th><th class="r">Falta receber</th></tr></thead>
+    <tbody>{% for c in d.contratos %}
+      <tr><td data-t="Contrato"><a href="{{ etapa(c.compra_id) if c.compra_id else '/plano#contratos' }}"><b>{{ c.titulo }}</b></a>{% if c.quem %}<small>{{ c.quem }}</small>{% endif %}{% if c.quando != 'vigor' %}<small>{{ 'Encerrado' if c.quando == 'acabou' else 'Ainda não começou' }}</small>{% endif %}</td>
+        <td class="r" data-t="Valor por mês">{% if c.cobranca == 'unica' %}{{ brl(c.valor_nota or c.valor_mensal) }}<small>uma vez só</small>{% else %}{{ brl(c.valor_mensal) }}{% endif %}</td>
+        <td data-t="Início e fim">{{ dia(c.inicio) }}<small>{{ 'até ' ~ dia(c.fim) if c.fim else 'sem data de fim' }}</small></td>
+        <td data-t="Nota fiscal"><span class="{{ 'gn-cobra' if c.nota[1] == 'cobra' }}">{{ c.nota[0] }}</span></td>
+        <td data-t="Pagamento"><span class="{{ 'gn-cobra' if c.pagamento[1] == 'cobra' }}">{{ pago(c.pagamento[0]) }}</span></td>
+        <td class="r" data-t="Recebido">{{ brl(c.recebido) if c.compra_id else '—' }}</td>
+        <td class="r" data-t="Falta receber">{{ brl(c.falta) if c.fim or c.cobranca == 'unica' else '—' }}</td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  <p class="tiny muted gn-p">Clique no contrato para marcar a entrega, a nota emitida e o pagamento recebido.{% if d.contratos|rejectattr('compra_id')|list %} Os que foram anotados à mão no Plano de ação não têm controle de nota.{% endif %}</p>
+</section>
+{% endif %}
+{% endif %}
+{% endblock %}
