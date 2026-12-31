@@ -55,10 +55,23 @@
         {% if sel.fase in ('perdida', 'desistiu') %}<div class="et-botoes">{{ acao(sel.id, 'voltar', 'Voltar atrás') }}</div>{% endif %}
 
       {% elif sel.etapa in ('identificar', 'apontar') and not sel.fase %}
+        {% if sel.ex and sel.ex.lida %}{% set p = sel.ex.presenca %}
+        <dl class="et-decidir">
+          <div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(p.resposta, 'talvez') }}"><dt>Precisa ir lá?</dt><dd>{{ p.frase }}.{% if sel.km and p.resposta in ('sim', 'depende') %} Fica a {{ sel.km }} km de Fortaleza.{% endif %}</dd></div>
+          <div class="{{ 'ruim' if sel.lcc.juntar else ('bom' if sel.lcc.juntar is not none else 'talvez') }}"><dt>A LCC entra hoje?</dt><dd>{% if sel.lcc.juntar %}Não. Falta {{ sel.lcc.juntar|join(', ') }}.{% elif sel.lcc.juntar is none %}Não achei a lista de documentos. Confira no edital.{% else %}Sim, os documentos estão em dia.{% endif %}</dd></div>
+          <div><dt>Quando paga?</dt><dd>{{ sel.ex.pagamento.frase }}.</dd></div>
+          {% set peso = sel.faltam + sel.a_construir|map(attribute='tipo')|select|list + sel.por_fora|map(attribute='tipo')|select|list %}
+          {% set telas = sel.a_construir|rejectattr('tipo', 'defined')|list|length %}
+          <div class="{{ 'ruim' if peso or telas else 'bom' }}"><dt>O que não temos</dt><dd>{{ peso|join(', ') }}{% if telas %}{{ ' e mais ' if peso }}{{ telas }} {{ 'tela ou função' if telas == 1 else 'telas ou funções' }}{% endif %}{% if not peso and not telas %}Não achei nada faltando{% endif %}.{% if sel.ex.contagem.conferir %} Outras {{ sel.ex.contagem.conferir }} para conferir.{% endif %}</dd></div>
+          {% if sel.ex.contradicoes %}<div class="ruim"><dt>O edital se contradiz</dt><dd>{{ sel.ex.contradicoes|join('. ') }}.</dd></div>{% endif %}
+        </dl>
+        {% endif %}
+        {% if sel.voce %}
         <div class="et-botoes">
           <form method="post" action="/compra/{{ sel.id }}/etapa"><input type="hidden" name="acao" value="voltar"><button class="pri">Vou disputar</button></form>
           <form method="post" action="/compra/{{ sel.id }}/descartar"><button>Não vale a pena</button></form>
         </div>
+        {% elif sel.etapa == 'identificar' %}<script>setTimeout(function(){ location.reload(); }, 30000);</script>{% endif %}
 
       {% elif not c and sel.fase == 'interesse' %}
         <form method="post" action="/compra/{{ sel.id }}/etapa" class="et-form"><input type="hidden" name="acao" value="proposta">
@@ -102,13 +115,13 @@
     <div class="ad-bloco">
       <h3>O que o edital pede</h3>
       <ul class="f-mods">
-        {% for m in sel.modulos %}<li class="{{ 'nao' if m in sel.faltam else 'sim' }}">{{ m }}<span>{{ 'falta construir' if m in sel.faltam else 'pronto' }}</span></li>{% endfor %}
+        {% for m in sel.modulos %}<li class="{{ 'nao' if m in sel.faltam or m in sel.montar else 'sim' }}">{{ m }}<span>{{ 'falta construir' if m in sel.faltam else ('serviço a contratar' if m in sel.montar else 'pronto') }}</span></li>{% endfor %}
         {% for d in sel.lcc.juntar or [] %}<li class="nao">{{ d[0]|upper }}{{ d[1:] }}<span>falta juntar</span></li>{% endfor %}
-        {% if sel.ex and sel.ex.presenca %}<li class="{{ 'nao' if sel.ex.presenca.resposta in ('sim', 'depende') }}">Ir até o local<span>{{ {'sim': 'exige', 'depende': 'depende', 'nao': 'não exige'}.get(sel.ex.presenca.resposta, 'não achei') }}</span></li>{% endif %}
+        {% if sel.fase and sel.ex and sel.ex.presenca %}<li class="{{ 'nao' if sel.ex.presenca.resposta in ('sim', 'depende') }}">Ir até o local<span>{{ {'sim': 'exige', 'depende': 'depende', 'nao': 'não exige'}.get(sel.ex.presenca.resposta, 'não achei') }}</span></li>{% endif %}
         {% for x in sel.a_construir[:5] %}<li class="nao">{{ x.tipo or x.texto }}<span>falta construir</span></li>{% endfor %}
         {% for x in sel.por_fora[:5] %}<li class="nao">{{ x.tipo or x.texto }}<span>resolver por fora</span></li>{% endfor %}
       </ul>
-      {% if sel.ex and sel.ex.contagem %}<p class="small muted">Exigências: {{ sel.ex.contagem.get('pronto', 0) }} prontas, {{ sel.ex.contagem.get('falta', 0) }} faltam, {{ sel.ex.contagem.get('conferir', 0) }} para conferir. <a href="/compra/{{ sel.id }}">Ver uma por uma</a></p>
+      {% if sel.ex and sel.ex.contagem %}<p class="small muted">Exigências: {{ sel.ex.contagem.get('pronto', 0) }} prontas, {{ sel.ex.contagem.get('falta', 0) }} faltam, {{ sel.ex.contagem.get('conferir', 0) }} para conferir. <a href="/compra/{{ sel.id }}#exigencias">Ver uma por uma</a></p>
       {% elif not sel.modulos and sel.lcc.juntar is none %}<p class="small muted">Ainda sem leitura. <a href="/compra/{{ sel.id }}#arquivos">Ver os arquivos</a></p>{% endif %}
     </div>
     {% endif %}

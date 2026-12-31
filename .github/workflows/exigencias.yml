@@ -1,0 +1,33 @@
+name: Ler um edital
+
+# O painel chama quando você seleciona uma licitação que ainda não foi lida: ela não espera a próxima rodada do coletor.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Número de controle do PNCP (vazio = todas as que faltam)"
+        default: ""
+
+concurrency:
+  group: exigencias-${{ inputs.id }}
+  cancel-in-progress: false
+
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Instalar OCR (editais escaneados)
+        run: sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-por poppler-utils > /dev/null
+      - name: Ler
+        env:
+          EDITAL_MAX_MB: "80"
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          ID: ${{ inputs.id }}
+        run: python -u -m radar.exigencias --segundos 1800 --id "$ID"

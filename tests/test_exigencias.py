@@ -96,3 +96,24 @@ def test_edital_corrigido_tira_o_antigo():
 def test_cabecalho_repetido_sai():
     pags = [f"CÂMARA DE UBAITABA - Avenida {i}\nCláusula número {i} trata de assunto {'abcdefgh'[i]} do contrato." for i in range(6)]
     assert not any("Avenida" in t for _, t, _ in X.clausulas(pags))
+
+
+def test_crea_rn_disputa_na_internet_e_plantao():
+    d = ler("4.2. Os fornecedores deverão encaminhar lances exclusivamente por meio de sistema eletrônico, sendo informados do valor.",
+            "4. MODELO DE EXECUÇÃO DO OBJETO\n4.2. O atendimento técnico para incidentes classificados como Crítico / Emergencial será prestado em "
+            "regime ininterrupto 24x7 (24 horas por dia, 7 dias por semana, inclusive sábados, domingos e feriados).\n" + "Texto do termo de referência. " * 60,
+            "Os fornecedores deverão atender aos procedimentos previstos no Manual do Sistema de Dispensa Eletrônica.")
+    assert d["presenca"]["resposta"] == "nao" and "pela internet (pág. 1)" in d["presenca"]["frase"]
+    assert [s["tipo"] for s in d["servicos"]] == ["Plantão 24 horas"]
+
+
+def test_so_o_aviso_nao_garante_que_nao_precisa_ir():
+    assert ler("Aviso de dispensa eletrônica. " * 80)["presenca"]["resposta"] == "nao_achei"
+
+
+def test_trechos_reais_que_nao_sao_exigencia():
+    d = ler("Efetividade: suporte técnico: para solucionar problemas operacionais e garantir o funcionamento ininterrupto.",
+            "3. A contratada fará a realização do leilão, recebendo e estimulando lances em tempo real, via Internet, com interatividade entre os lances verbais e os lances efetuados eletronicamente;",
+            "Garantia total de 1 (um) ano on-site, com suporte e atendimento, disponibilizada pelo fabricante.")
+    assert not d["presenca"]["momentos"]
+    assert not any(s["tipo"] == "Plantão 24 horas" for s in d["servicos"])

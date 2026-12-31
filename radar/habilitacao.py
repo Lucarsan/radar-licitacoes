@@ -31,6 +31,8 @@ MIGRACOES = [
     "UPDATE habilitacao_lida SET versao = 2 WHERE versao = 1",
     # registro em conselho tirado de texto padrão (empresa estrangeira, "quando for o caso"): o robô lê de novo
     "DELETE FROM habilitacao_lida WHERE exige->>'conselho' ~ 'ESTRANGEIR|(QUANDO|SE) FOR O CASO|CONFORME O CASO|QUANDO APLICAVEL'",
+    """DELETE FROM habilitacao_lida WHERE exige->>'conselho' ~
+       '[^A-Z]DNS[^A-Z]|TECNICO-CONTABIL|AREA ?CONTABIL|INADEQUACAO DE EXIGENCIA|CONFEA/CREA|REGISTRO CREA, CATEGORIA'""",
 ]
 VERSAO = 3   # suba quando a regra mudar: o robô relê as antigas
 
@@ -58,7 +60,9 @@ _CONSELHO = re.compile(
     r"(REGISTRO|INSCRICAO|REGISTRAD[AO])[^.;]{0,110}?(\bCRA\b|\bCREA\b|CONSELHO REGIONAL DE (ADMINISTRACAO|ENGENHARIA)"
     r"|ENTIDADE (DE CLASSE|PROFISSIONAL) COMPETENTE|CONSELHO DE CLASSE)")
 # texto padrão que não exige registro: empresa estrangeira, "quando for o caso"
-_SEM_CONSELHO = re.compile(r"ESTRANGEIR|(QUANDO|SE) FOR O CASO|CONFORME O CASO|QUANDO APLICAVEL")
+# nem o que só cita o conselho: registros de DNS do site do CREA, contador que assina o balanço, tela que guarda o nº do CREA
+_SEM_CONSELHO = re.compile(r"ESTRANGEIR|(QUANDO|SE) FOR O CASO|CONFORME O CASO|QUANDO APLICAVEL|\bDNS\b|TECNICO-CONTABIL|AREA ?CONTABIL"
+                           r"|INADEQUACAO DE EXIGENCIA|CONFEA/CREA|REGISTRO CREA, CATEGORIA")
 _CRC_CE = re.compile(r"(REGULAR(IDADE)?|INSCREVER-SE|INSCRIT[AO]S?)[^.;]{0,40}CADASTRO DE FORNECEDORES DO (GOVERNO DO )?ESTADO")
 _SEM_POC = re.compile(r"NAO (SERA|SERAO|HAVERA)[^.;]{0,40}PROVA DE CONCEITO")
 _POC = re.compile(r"PROVA ?DE CONCEITO|PROVA DE AMOSTRA|DEMONSTRACAO D[EO]S? (SISTEMA|SOFTWARE|SOLUCAO)")

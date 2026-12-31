@@ -30,7 +30,7 @@ from . import db, habilitacao
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 1   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 2   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -201,7 +201,7 @@ _NAO_E_PRESENCA = re.compile(
     r"DILIGENCIA[^.;]{0,120}(SEDE|ENDERECO|INSTALACOES) (CADASTRAL )?D[AO] (EMPRESA|LICITANTE)|DOCUMENTO[^.;]{0,60}PRESENCIAL|PROVA PRESENCIAL"
     r"|(ENSINO|AULAS?|ALUNOS?|CURSOS?|DISCIPLINAS?|CONSULTAS?|PACIENTES?|CIDAD(AO|AOS)|MUNICIPES?|CONTRIBUINTES?|USUARIOS? EXTERNOS?)[^.;]{0,50}PRESENCIA"
     r"|PRESENCIA\w+[^.;]{0,40}(DOS ALUNOS|DO CIDADAO|DO PACIENTE|DOS VEREADORES|AOS CIDADAOS|AO CIDADAO)|PREG(AO|OES),? (NA FORMA )?PRESENCIA(L|IS)?,? (E|OU|/) ELETRONIC"
-    r"|DEDICACAO EXCLUSIVA|(DECORRE|JUSTIFICA-SE)( TAMBEM)? (D|PEL)A NECESSIDADE D|DECORRE DA NECESSIDADE|TABELA PADRONIZADA|FORMACAO D[OE] PRECO|FORMADOS CASO A CASO")
+    r"|DEDICACAO EXCLUSIVA|(DECORRE|JUSTIFICA-SE)( TAMBEM)? (D|PEL)A NECESSIDADE D|DECORRE DA NECESSIDADE|ON.?SITE[^.;]{0,90}FABRICANTE|TABELA PADRONIZADA|FORMACAO D[OE] PRECO|FORMADOS CASO A CASO")
 
 _SESSAO = re.compile(r"SESSAO PUBLICA,? PRESENCIAL|LANCES VERBAIS|(DISPENSA|PREGAO|CONCORRENCIA|LICITACAO|SESSAO|CERTAME)[^.;]{0,60}(NA |DE |SOB A )?FORMA PRESENCIAL"
                      r"|^\W*(PREGAO|DISPENSA) PRESENCIAL (N|ELE)")
@@ -222,6 +222,10 @@ _HORAS = re.compile(r"(?:ATE|DE|EM|MAXIMO DE) (\d{1,3}) ?(?:\([A-Z ]+\) ?)?(HORA
 _FORCA = {"obriga": 4, "depende": 3, "nao_diz": 2, "facultativa": 1, "remoto": 0, "nao": 0}
 
 
+_WEB = re.compile(r"EXCLUSIVAMENTE,? POR MEIO D[OE] (UM )?SISTEMA (ELETRONICO|DE DISPENSA)|(DISPENSA|PREGAO|SESSAO)[^.;]{0,50}(FORMA |PUBLICA )?ELETRONIC[AO]|PORTAL DE COMPRAS DO GOVERNO FEDERAL")
+_TR = re.compile(r"MODELO DE EXECUCAO|REQUISITOS DA CONTRATACAO|EXECUCAO D[OA] (OBJETO|SERVICO)|OBRIGACOES D[AO] CONTRATAD|DESCRICAO DA SOLUCAO")
+
+
 def _presenca(cls):
     """Cada trecho do edital que fala de estar no local: [{momento, nivel, texto, pagina, doc}]."""
     out = []
@@ -233,7 +237,7 @@ def _presenca(cls):
         n = c["n"]
         ant = cls[i - 1]["n"][-160:] if i and cls[i - 1]["d"] == c["d"] else ""
         funcao = _FUNCAO.search(n) and not _NOSSO.search(n)
-        if not funcao and _SESSAO.search(n) and not re.search(r"ELETRONICA?,? PRESENCIA|NAO (SERA|HAVERA)|JUSTIFIC|\bATA\b|CIRCUNSTANCIAD", n):
+        if not funcao and _SESSAO.search(n) and not re.search(r"ELETRONICA?,? PRESENCIA|NAO (SERA|HAVERA)|JUSTIFIC|\bATA\b|CIRCUNSTANCIAD|LEIL(AO|OEIRO)|INTERATIVIDADE", n):
             por("sessao", "obriga", c)
             continue
         if not funcao and _VISITA.search(n):
@@ -356,6 +360,8 @@ def _pagamento(cls):
 SERVICOS = [
     ("Pessoa nossa no local", _FIXO, "falta", "Contratar alguém que more na cidade e pôr salário e encargos no preço."),
     ("Escritório na região", _ESCRITORIO, "falta", "Não temos. Some o custo de abrir um ponto lá ou deixe passar."),
+    ("Plantão 24 horas", re.compile(r"(ATENDIMENTO|SUPORTE|CHAMADOS?|PLANTAO)[^;]{0,170}(24 ?X ?7|24 ?(\([A-Z ]+\) ?)?HORAS (POR|AO) DIA|ININTERRUPT[^;]{0,60}(SABADO|DOMINGO|FERIADO))"),
+     "falta", "Precisa de alguém nosso de plantão à noite, no fim de semana e no feriado. Entra no preço."),
     ("Equipamentos por nossa conta", re.compile(r"(FORNEC|DISPONIBILIZ|INSTAL|COMODATO|LOCACAO)[^.;]{0,90}(EQUIPAMENTOS PROPRIOS|SCANNER|COMPUTADORES|IMPRESSORA|RELOGIOS? DE PONTO|TOTE[MN]|CATRACA|COLETORES? DE DADOS|LEITORES? BIOMETRIC)"),
      "falta", "Comprar ou alugar os equipamentos e pôr no preço."),
     ("Alimentar os dados pelo órgão", re.compile(r"LEVANTAMENTO DOCUMENTAL|(REALIZAR|EFETUAR|PRESTACAO|SERVICOS? DE|MANUTENCAO PERIODICA)[^.;]{0,60}(ALIMENTACAO|DIGITACAO|RECADASTRAMENTO)[^.;]{0,60}(DADOS|INFORMACOES|SISTEMA|IMOBILIARI)|DIGITALIZACAO D[EO] (ACERVO|DOCUMENTOS FISICOS)"),
@@ -379,12 +385,12 @@ SERVICOS = [
      "conferir", "Ver se o plano do servidor garante esse percentual."),
     ("Manutenção e atualização", re.compile(r"MANUTENCAO (PREVENTIVA|CORRETIVA|EVOLUTIVA|ADAPTATIVA)|ATUALIZACO?E?S? (DOS? SISTEMAS?|LEGA|DE VERS)"),
      "servico", "Já é a nossa rotina: as correções entram no ar para todos os órgãos."),
-    ("Manual do sistema", re.compile(r"MANUA(L|IS) (DE|DO|D[OA]S|,|TECNIC)|DISPONIBILIZAR MANUAIS"), "servico", "Entregar o manual dos módulos contratados."),
+    ("Manual do sistema", re.compile(r"MANUA(L|IS) (DE|DO|D[OA]S|,|TECNIC)(?! SISTEMA DE DISPENSA| COMPRAS| PREGAO)|DISPONIBILIZAR MANUAIS"), "servico", "Entregar o manual dos módulos contratados."),
     ("Cópia de segurança", re.compile(r"BACK-?UPS?|COPIAS? DE SEGURANCA"), "pronto", "O sistema já faz cópia diária por órgão, com restauração."),
     ("Dados de volta no fim do contrato", re.compile(r"(TERMINO|ENCERRAMENTO|FIM|FINAL)[^.;]{0,60}(CONTRAT|VIGENCIA)[^.;]{0,160}(DADOS|BASE|INFORMACOES)"),
      "pronto", "O sistema já exporta todos os dados do órgão."),
     ("Proteção de dados (LGPD)", re.compile(r"\bLGPD\b|PROTECAO DE DADOS|13\.?709"), "pronto", "O sistema já tem controle de acesso, registro de uso e as rotinas da LGPD."),
-    ("Hospedagem", re.compile(r"HOSPEDAGEM|DATA ?CENTER|INFRAESTRUTURA (EM|DE) NUVEM"), "servico", "Fica no nosso servidor em nuvem; somar o custo mensal no preço."),
+    ("Hospedagem", re.compile(r"HOSPEDAGEM|DATA ?CENTER|INFRAESTRUTURA (EM|DE) NUVEM"), "servico", "É serviço, não se constrói: contratar o servidor em nuvem e pôr o custo mensal no preço."),
 ]
 _TCE = re.compile(r"TRIBUNA(L|IS) DE CONTAS|\bTC[EM][- /]?[A-Z]{2}\b")
 _NAO_EXIGE = re.compile(r"VEDADA[^.;]{0,60}EXIGENCIA|NAO (SERA|HAVERA|SERAO)[^.;]{0,30}EXIG|EVENTUAL EXIGENCIA|SOMENTE SE DEVIDAMENTE JUSTIFICAD")
@@ -527,6 +533,14 @@ def analisar(docs, uf="CE", catalogo=None):
     lida = sum(len(c["t"]) for c in cls) > 1500
     achados = _presenca(cls)
     presenca, pagamento = _resumir_presenca(achados), _pagamento(cls)
+    if presenca["resposta"] == "nao_achei" and lida:
+        # só diz "não" quando leu a parte do serviço (termo de referência), e não apenas o aviso
+        if any(_TR.search(c["n"]) for c in cls):
+            web = next((c for c in cls if _WEB.search(c["n"])), None)
+            presenca.update(resposta="nao", frase="Não" + (f": a disputa é pela internet (pág. {web['p']})" if web else "") + " e nada no edital pede presença"
+                            if web else "Não: nada no edital pede presença")
+        else:
+            presenca["frase"] = "Só achei o aviso, sem o termo de referência: perguntar ao órgão"
     servicos, funcoes = _exigencias(cls, uf or "CE")
     for f in funcoes:
         nota, mod, req, cobre = catalogo.achar(f.pop("n")) if catalogo else (0, None, None, 0)
@@ -629,7 +643,7 @@ def pendentes(conn):
     rows = conn.execute("""
         SELECT c.id, coalesce(c.uf, 'CE'), e.versao, e.arquivos FROM compras c LEFT JOIN exigencias_lidas e ON e.compra_id = c.id
         WHERE c.eh_sistema AND c.duplicata_de IS NULL AND NOT c.descartada AND (c.encerramento > %s OR c.selecionada)
-        ORDER BY (e.compra_id IS NULL) DESC, c.selecionada DESC, (coalesce(c.uf, 'CE') = 'CE') DESC, c.encerramento""", (db.agora(),)).fetchall()
+        ORDER BY (c.selecionada OR EXISTS (SELECT 1 FROM acompanhamento a WHERE a.compra_id = c.id)) DESC, (e.compra_id IS NULL) DESC, (coalesce(c.uf, 'CE') = 'CE') DESC, c.encerramento""", (db.agora(),)).fetchall()
     out = []
     for cid, uf, versao, antes in rows:
         arqs = habilitacao._arquivos(conn, cid)
@@ -648,10 +662,12 @@ def gravar(conn, cid, dados, marca, fonte):
     conn.commit()
 
 
-def rodar(conn, segundos=None, paralelo=3):
+def rodar(conn, segundos=None, paralelo=3, primeiro=None):
     from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
     inicio, fila, cont, recusas, catalogo = time.time(), pendentes(conn), Counter(), 0, _catalogo(conn)
     conn.commit()
+    if primeiro:
+        fila = [x for x in fila if x[0] == primeiro]
     with ThreadPoolExecutor(paralelo) as ex:
         rodando = {}
         while fila or rodando:
@@ -686,6 +702,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--segundos", type=int, default=240)
     ap.add_argument("--arquivo")
+    ap.add_argument("--id", help="só esta licitação (a que você acabou de selecionar)")
     a = ap.parse_args()
     if a.arquivo:
         with open(a.arquivo, "rb") as arq:
@@ -693,4 +710,6 @@ if __name__ == "__main__":
     else:
         cx = db.conectar()
         preparar(cx)
-        rodar(cx, a.segundos)
+        rodar(cx, a.segundos, primeiro=a.id)
+        if a.id and not habilitacao.lidas(cx, [a.id]):
+            habilitacao.rodar(cx, [a.id], a.segundos)
