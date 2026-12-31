@@ -75,3 +75,11 @@ def test_semanas_do_mes():
     v = dict(quando=FIM)
     dias = [d for s in cal.mes(2027, 1, [v], AGORA.date()) for d in s]
     assert dias[0]["dia"] == date(2026, 12, 28) and dias[3]["hoje"] and [d["dia"].day for d in dias if d["evs"]] == [7]
+
+
+def test_dia_recomendado_para_mandar():
+    com, _ = ver()
+    assert com["enviar"]["quando"].date() == date(2027, 1, 6) and com["enviar"]["dia_todo"] and com["proposta"]["quando"] == FIM
+    assert ver(encerramento=datetime(2027, 1, 11, 8, 0))[0]["enviar"]["quando"].date() == date(2027, 1, 8)   # segunda: sexta antes
+    assert "enviar" not in ver(fase="proposta")[0] and "enviar" not in ver(fase=None)[0]
+    assert not ver(datetime(2027, 1, 7, 7, 0))[0]["enviar"]["cobra"]   # passou do recomendado, o prazo do edital segue valendo
