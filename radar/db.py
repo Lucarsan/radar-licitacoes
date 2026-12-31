@@ -68,7 +68,11 @@ MIGRACOES = [
          compra_id text REFERENCES compras(id) ON DELETE CASCADE, numero int, descricao text, unidade text,
          quantidade numeric, fonte text, PRIMARY KEY (compra_id, numero))""",
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS subitens_ok boolean NOT NULL DEFAULT false",
+    # marcada na caixinha das Oportunidades: sai da primeira visão e fica no painel "Selecionadas"
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS selecionada boolean NOT NULL DEFAULT false",
 ]
+# Licitação que o órgão cancelou continua no PNCP com o prazo aberto: não é oportunidade
+VIVA_SQL = "coalesce(c.situacao, '') NOT IN ('Revogada', 'Anulada')"
 
 DOCS_PADRAO = [
     ("Habilitação jurídica", "Contrato social (última alteração consolidada)"),

@@ -7,13 +7,15 @@
   var NS = "http://www.w3.org/2000/svg", caixa;   // caixa = [x0, y0, x1, y1] dos estados marcados
   var URGENTE = 2 * 86400, CHAMANDO = 86400;
   var celular = matchMedia("(max-width:900px)");
-  var L = Array.prototype.map.call(lista.children, function (el) {
+  var L = Array.prototype.map.call(lista.querySelectorAll(".car"), function (el) {
     var d = el.dataset;
-    return { el: el, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, seg: +d.seg,
+    return { el: el, lin: el.parentNode, lugar: d.lugar, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, seg: +d.seg,
       ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
       x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
   });
   var visiveis = [], sel = null, grupos = [];
+  var ver = new URLSearchParams(location.search).get("ver");   // qual painel está aberto: radar, selecionadas ou removidas
+  if (ver !== "selecionadas" && ver !== "removidas") ver = "radar";
 
   /* ---------- filtros ---------- */
   function semAcento(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
@@ -28,7 +30,8 @@
   function filtrar() {
     var termos = semAcento(campo("q")).split(/\s+/).filter(Boolean), raio = +campo("raio"), modo = campo("modo"), lcc = campo("lcc"),
         tipo = campo("tipo"), ordem = campo("ordem");
-    var antesDoTipo = L.filter(function (o) {
+    var aqui = L.filter(function (o) { return o.lugar === ver; });
+    var antesDoTipo = aqui.filter(function (o) {
       return termos.every(function (t) { return o.busca.indexOf(t) >= 0; }) && (!raio || o.km === null || o.km <= raio) &&
         (!modo || o.modo === modo) && (!lcc || o.lcc === lcc);
     });
@@ -40,12 +43,14 @@
     visiveis.sort(ordem === "valor" ? function (a, b) { return b.valor - a.valor; }
       : ordem === "perto" ? function (a, b) { return (a.km === null ? 9999 : a.km) - (b.km === null ? 9999 : b.km) || a.seg - b.seg; }
       : function (a, b) { return a.seg - b.seg; });
-    L.forEach(function (o) { o.el.hidden = true; });
-    visiveis.forEach(function (o) { o.el.hidden = false; lista.appendChild(o.el); });
-    document.getElementById("vazio").hidden = visiveis.length > 0;
+    L.forEach(function (o) { o.lin.hidden = true; });
+    visiveis.forEach(function (o) { o.lin.hidden = false; lista.appendChild(o.lin); });
+    document.getElementById("vazio").hidden = visiveis.length > 0 || (ver !== "radar" && !aqui.length);
+    document.getElementById("sem-selecionadas").hidden = ver !== "selecionadas" || aqui.length > 0;
+    paineis();
     var soma = visiveis.reduce(function (s, o) { return s + o.valor; }, 0), semana = visiveis.filter(function (o) { return o.seg < 7 * 86400; }).length;
     document.getElementById("soma").textContent = !visiveis.length ? "" :
-      visiveis.length + (visiveis.length === 1 ? " aberta" : " abertas") + (soma ? ", " + curto(soma) + " somados" : "") +
+      visiveis.length + (ver === "radar" ? " aberta" : ver === "selecionadas" ? " selecionada" : " removida") + (visiveis.length === 1 ? "" : "s") + (soma ? ", " + curto(soma) + " somados" : "") +
       (semana ? ". " + semana + (semana === 1 ? " fecha" : " fecham") + " em 7 dias." : ".");
     var n = (raio ? 1 : 0) + (modo ? 1 : 0) + (lcc ? 1 : 0), marca = document.getElementById("n-filtros");
     marca.hidden = !n; marca.textContent = n;
@@ -59,6 +64,7 @@
     var p = new URLSearchParams();
     ["q", "tipo", "ordem", "modo", "lcc"].forEach(function (k) { var v = campo(k); if (v && !(k === "ordem" && v === "prazo")) p.set(k, v); });
     if (campo("raio") !== raioInicial) p.set("raio", campo("raio"));
+    if (ver !== "radar") p.set("ver", ver);
     if (sel) p.set("c", sel.id);
     history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
   }
@@ -74,6 +80,62 @@
     });
     filtrar();
   }
+
+  /* ---------- selecionar e remover ---------- */
+  function quantas(lugar) { return L.filter(function (o) { return o.lugar === lugar; }).length; }
+  function paineis() {
+    var b = document.getElementById("ver-selecionadas"), n = quantas("selecionadas"), fora = quantas("removidas");
+    b.setAttribute("aria-pressed", ver === "selecionadas" ? "true" : "false");
+    document.getElementById("n-selecionadas").textContent = n || "";
+    palco.dataset.ver = ver;
+    document.getElementById("rodape-lista").hidden = ver === "radar" && !fora;
+    document.getElementById("ver-outras").textContent = ver !== "radar" ? "Voltar ao radar"
+      : fora === 1 ? "Ver a removida" : "Ver as " + fora + " removidas";
+  }
+  function abrirPainel(qual) {
+    ver = qual;
+    filtrar();
+    if (!sel && visiveis[0] && !celular.matches) escolher(visiveis[0]);
+    painel.scrollTop = 0;
+  }
+
+  var aviso = document.getElementById("aviso"), somir = 0, desfazer = null;
+  function avisar(texto, volta) {
+    clearTimeout(somir);
+    aviso.firstElementChild.textContent = texto;
+    aviso.lastElementChild.hidden = !volta;
+    desfazer = volta;
+    aviso.hidden = false;
+    somir = setTimeout(function () { aviso.hidden = true; }, 9000);
+  }
+  aviso.lastElementChild.addEventListener("click", function () {
+    aviso.hidden = true;
+    if (desfazer) desfazer();
+  });
+  // a linha some na hora; se o servidor não gravar, ela volta e a tela avisa
+  function levar(o, lugar, quieto) {
+    var de = o.lugar;
+    if (de === lugar) return;
+    colocar(o, lugar);
+    aviso.hidden = true;
+    (o.fila = (o.fila || Promise.resolve()).then(function () {   // um pedido por vez: desfazer rápido não chega antes
+      return fetch("/compra/" + o.id + "/lugar", { method: "POST", credentials: "same-origin", keepalive: true, body: new URLSearchParams({ lugar: lugar }) });
+    }).then(function (r) { if (!r.ok) throw new Error(r.status); }).catch(function () {
+      if (o.lugar === lugar) colocar(o, de);
+      avisar("Não deu para salvar. Tente de novo.");
+    }));
+    if (!quieto) avisar(lugar === "selecionadas" ? "Foi para Selecionadas." : lugar === "removidas" ? "Removida do radar." : "Voltou ao radar.",
+      function () { levar(o, de, true); });
+  }
+  function colocar(o, lugar) {
+    var i = visiveis.indexOf(o), era = sel === o;
+    o.lugar = lugar;
+    filtrar();
+    marcar(o);
+    // no computador a ficha passa para a próxima da lista; no celular ela fecha
+    if (era && i >= 0 && visiveis.length && !celular.matches) escolher(visiveis[Math.min(i, visiveis.length - 1)]);
+  }
+  function marcar(o) { o.lin.querySelector("input").checked = o.lugar === "selecionadas"; }
 
   /* ---------- ficha ---------- */
   var guardadas = {};
@@ -324,6 +386,20 @@
   }
 
   montarMapa();
+  L.forEach(marcar);
+  function daLinha(el) { var n = el.closest(".lin"); return L.find(function (o) { return o.lin === n; }); }
+  lista.addEventListener("change", function (ev) {
+    levar(daLinha(ev.target), ev.target.checked ? "selecionadas" : "radar");
+  });
+  lista.addEventListener("click", function (ev) {
+    if (ev.target.closest(".tirar")) levar(daLinha(ev.target), "removidas");
+  });
+  corpo.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-lugar]");
+    if (b && sel) levar(sel, b.dataset.lugar);
+  });
+  document.getElementById("ver-selecionadas").addEventListener("click", function () { abrirPainel(ver === "selecionadas" ? "radar" : "selecionadas"); });
+  document.getElementById("ver-outras").addEventListener("click", function () { abrirPainel(ver === "radar" ? "removidas" : "radar"); });
   lista.addEventListener("click", function (ev) {
     var b = ev.target.closest(".car");
     if (b) escolher(L.find(function (o) { return o.el === b; }), "lista");

@@ -334,7 +334,9 @@ def _resumo_lcc(lista):
 
 
 def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
-    """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias."""
+    """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias. Traz também as removidas
+    (o["lugar"] diz onde cada uma aparece). A que você selecionou aparece sempre, mesmo que mude o filtro, o estado marcado
+    ou o órgão revogue: quem tira de lá é você."""
     mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) \
         or list(cfg.get("modalidades") or [8, 6, 7]) + servicos.MODALIDADES_EXTRAS
     rows = conn.execute("""
@@ -343,11 +345,12 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
                 WHERE ci.compra_id = c.id) itens,
                c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
                c.plataforma, c.cnpj, c.ano, c.seq, """ + VALOR_SQL + """ valor_estimado, c.srp, a.fase,
-               c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses, c.uf
+               c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses, c.uf,
+               CASE WHEN c.descartada THEN 'removidas' WHEN c.selecionada THEN 'selecionadas' ELSE 'radar' END, c.situacao
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
-        WHERE c.encerramento > %(agora)s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
+        WHERE c.encerramento > %(agora)s AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
-          AND coalesce(c.uf, 'CE') = ANY(%(ufs)s)""",
+          AND ((c.selecionada AND NOT c.descartada) OR (coalesce(c.uf, 'CE') = ANY(%(ufs)s) AND """ + db.VIVA_SQL + """))""",
         dict(agora=agora, mods=mods, q=q, ql=f"%{q}%", ufs=estados.marcados(cfg))).fetchall()
     dist = _distancias(conn, cfg)
     raio_km = float(raio) if raio else (float(cfg["raio_km"]) if cfg.get("raio_km") else None)
@@ -358,20 +361,21 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
         if chave not in _CLASSE:
             _CLASSE[chave] = servicos.classificar(r[2], r[3])
         cs = _CLASSE[chave]
-        if not cs or (alvo and not alvo & set(cs)):
+        fica = r[-2] == "selecionadas"
+        if not fica and (not cs or (alvo and not alvo & set(cs))):
             continue
         o = dict(zip(["id", "objeto", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento",
                       "link", "plataforma", "cnpj", "ano", "seq", "valor", "srp", "fase", "valor_edital", "valor_edital_tipo",
-                      "valor_edital_meses", "uf"], (r[0], r[2]) + tuple(r[4:])))
+                      "valor_edital_meses", "uf", "lugar", "situacao"], (r[0], r[2]) + tuple(r[4:])))
         o["valor_pncp"] = o["valor"]
         o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
         o["km"] = dist.get(o["ibge"])
-        if raio_km and raio_km > 0 and o["km"] is not None and o["km"] > raio_km:
+        if raio_km and raio_km > 0 and o["km"] is not None and o["km"] > raio_km and not fica:
             continue
         o["categorias"] = [c for c in cs if not alvo or c in alvo] + [c for c in cs if alvo and c not in alvo]
         o["acesso"], o["acesso_nome"] = acesso(o["disputa"])
         o["terceiro"] = modulos.e_terceiro(o["objeto"])
-        if o["terceiro"] and not PRODUTOS_LIGADO:  # revenda de licença de outra empresa: não é com a gente
+        if o["terceiro"] and not PRODUTOS_LIGADO and not fica:  # revenda de licença de outra empresa: não é com a gente
             continue
         out.append(o)
     return out
@@ -423,12 +427,13 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     for o in lista:
         o["tipo"] = tipo_compra(o["modalidade"])
         o["segundos"] = (o["encerramento"] - agora).total_seconds()
+        o["prazo"] = o["situacao"].lower() if o["situacao"] in ("Revogada", "Anulada") else falta(o["encerramento"], agora)
         o["lat"], o["lon"] = onde.get(o["ibge"], (None, None))
         o["busca"] = norm(" ".join(str(o.get(k) or "") for k in ("titulo", "objeto", "quem", "orgao", "unidade", "municipio",
                                                                   "plataforma"))).lower()
     ultima, abertas = _ultima_busca(conn, agora)
     return render(req, "servicos.html", lista=lista, q=q, raio=raio or str(int(cfg.get("raio_km") or 0)), tipo=tipo,
-                  ordem=ordem, ordens=ORDENS_SERV, tipos=TIPOS, modo=modo, acessos=ACESSOS, lcc=lcc, resumo_lcc=_resumo_lcc(lista),
+                  ordem=ordem, ordens=ORDENS_SERV, tipos=TIPOS, modo=modo, acessos=ACESSOS, lcc=lcc, resumo_lcc=_resumo_lcc([o for o in lista if o["lugar"] == "radar"]),
                   sel=c, agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"), **_estados_tela(conn, cfg))
 
 
@@ -1235,9 +1240,29 @@ def prazo_feito(req: Request, pid: int, u=Depends(usuario), conn=Depends(conexao
 
 @app.post("/compra/{cid:path}/descartar")
 def descartar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
-    conn.execute("UPDATE compras SET descartada = NOT descartada WHERE id=%s", (cid,))
-    conn.commit()
+    """Remover do radar / voltar a mostrar, na página da licitação."""
+    _por_no_lugar(conn, cid, "radar" if _compra(conn, cid)["descartada"] else "removidas")
     return voltar(req)
+
+
+LUGARES = ("radar", "selecionadas", "removidas")
+
+
+def _por_no_lugar(conn, cid, lugar):
+    """Onde a licitação aparece: na primeira visão, em Selecionadas ou nas removidas. Vale para as cópias dela no PNCP."""
+    conn.execute("UPDATE compras SET descartada=%s, selecionada=%s WHERE id=%s OR duplicata_de=%s",
+                 (lugar == "removidas", lugar == "selecionadas", cid, cid))
+    conn.commit()
+
+
+@app.post("/compra/{cid:path}/lugar")
+def mudar_lugar(cid: str, lugar: str = Form(...), u=Depends(usuario), conn=Depends(conexao)):
+    """Caixinha e botão Remover das Oportunidades (static/mapa.js)."""
+    if lugar not in LUGARES:
+        raise HTTPException(400, "Lugar desconhecido")
+    _compra(conn, cid)
+    _por_no_lugar(conn, cid, lugar)
+    return Response(status_code=204)
 
 
 @app.post("/compra/{cid:path}/nota")

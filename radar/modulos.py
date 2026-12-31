@@ -268,7 +268,7 @@ def abertas(conn, cfg, agora=None, ufs=None):
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
              LEFT JOIN sis_compra_modulos m ON m.compra_id = c.id
         WHERE c.encerramento > %s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%s)
-          AND coalesce(c.uf, 'CE') = ANY(%s)""",
+          AND coalesce(c.uf, 'CE') = ANY(%s) AND """ + db.VIVA_SQL,
         (agora, mods, estados_br.marcados(cfg) if ufs is None else ufs)).fetchall()
     est = estados(conn)
     out = []
