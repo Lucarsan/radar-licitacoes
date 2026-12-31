@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+{% block title %}Etapas{% endblock %}
+{% macro dia(d) %}{{ d.strftime('%d/%m/%Y') }}{% endmacro %}
+{% macro acao(cid, a, texto, classe='') %}<form method="post" action="/compra/{{ cid }}/etapa"><input type="hidden" name="acao" value="{{ a }}"><button class="{{ classe }}">{{ texto }}</button></form>{% endmacro %}
+{% block topo %}<h1>Etapas</h1>
+<p class="et-resumo">{% if n_voce %}<b>{{ n_voce }} esperando você.</b>{% elif vivas %}<b>Nada esperando você.</b>{% endif %}
+  {% if receber or recebido %}A receber {{ brl(receber) }}. Recebido {{ brl(recebido) }}.{% endif %}</p>{% endblock %}
+{% block body %}
+<nav class="et-trilho" aria-label="Etapas">
+  {% for k, n in etapas %}
+  {% set qtd = rastreadas if k == 'rastrear' else (no_radar if k == 'filtrar' else por[k]|length) %}
+  {% set com_voce = coleta and coleta.nivel in ('atraso', 'erro') if k == 'rastrear' else (false if k == 'filtrar' else por[k]|selectattr('voce')|list|length > 0) %}
+  <a href="{{ '/coleta' if k == 'rastrear' else ('/' if k == 'filtrar' else '/etapas?e=' ~ k) }}" class="{{ 'on' if e == k }} {{ 'voce' if com_voce }} {{ 'zero' if not qtd }}" {{ 'aria-current=true' if e == k }}>
+    <b>{{ num(qtd) }}</b><span>{{ n }}</span>{% if com_voce %}<i class="sr">{{ 'coleta com problema' if k == 'rastrear' else 'tem coisa esperando você' }}</i>{% endif %}</a>
+  {% endfor %}
+</nav>
+<p class="et-legenda">{% if e %}<a href="/etapas">Ver todas as etapas</a>{% else %}<i class="et-bola"></i>Depende de você{% endif %}
+  {% for k, n in fim %}{% if por[k] %}<a href="/etapas?e={{ k }}" class="{{ 'on' if e == k }}">{{ n }} ({{ por[k]|length }})</a>{% endif %}{% endfor %}</p>
+
+{% if not lista and not sel %}
+<div class="panel muted">{% if e %}Nenhuma licitação nesta etapa agora.{% else %}Nenhuma licitação no caminho ainda. Marque a caixinha das que interessam nas <a href="/">Oportunidades</a> e elas entram aqui, da leitura do edital até o pagamento.{% endif %}</div>
+{% else %}
+<div class="acomp">
+  <ul class="acomp-lista" aria-label="Licitações">
+  {% for x in lista %}
+    <li><a href="/etapas?{{ 'e=' ~ e ~ '&' if e }}id={{ x.id|urlencode }}#sel" class="ac-item {{ 'on' if sel and sel.id == x.id }}" {{ 'aria-current=true' if sel and sel.id == x.id }}>
+      <span class="ac-l1"><b>{{ x.titulo }}</b></span>
+      <span class="tiny muted ac-org">{{ x.quem }}</span>
+      <span class="et-passo {{ 'voce' if x.voce }}">{{ nomes[x.etapa] }}{% if x.dias >= 1 %}, há {{ x.dias }} {{ 'dia' if x.dias == 1 else 'dias' }}{% endif %}</span>
+    </a></li>
+  {% else %}<li class="muted small">Nenhuma nesta etapa agora.</li>
+  {% endfor %}
+  </ul>
+
+  {% if sel %}{% set c = sel.contrato %}
+  <section class="acomp-det" id="sel" aria-label="{{ sel.titulo }}">
+    <header class="ad-cab">
+      <div>
+        <h2>{{ sel.titulo }}</h2>
+        <div class="small muted">{{ sel.quem }}{% if sel.valor %}, {{ brl(sel.valor, 0) }} estimados{% endif %}</div>
+      </div>
+      <div class="row"><a class="btn" href="/compra/{{ sel.id }}">Abrir licitação</a>{% if sel.link %}<a class="btn" href="{{ sel.link }}" target="_blank" rel="noopener">Portal</a>{% endif %}</div>
+    </header>
+
+    <ol class="et-linha" aria-label="Onde ela está">
+      {% set pos = (etapas|map('first')|list).index(sel.etapa) if sel.etapa in etapas|map('first')|list else (9 if sel.etapa == 'concluida' else -1) %}
+      {% for k, n in etapas %}<li class="{{ 'feita' if loop.index0 < pos else ('atual' if loop.index0 == pos) }}" {{ 'aria-current=step' if loop.index0 == pos }}><span>{{ n }}</span></li>{% endfor %}
+    </ol>
+
+    <div class="et-agora {{ 'voce' if sel.voce }}">
+      <h3>{{ nomes[sel.etapa] }}</h3>
+      <p>{{ sel.passo }}</p>
+
+      {% if sel.etapa == 'fora' %}
+        {% if sel.fase in ('perdida', 'desistiu') %}<div class="et-botoes">{{ acao(sel.id, 'voltar', 'Voltar atrás') }}</div>{% endif %}
+
+      {% elif sel.etapa in ('identificar', 'apontar') and not sel.fase %}
+        <div class="et-botoes">
+          <form method="post" action="/compra/{{ sel.id }}/etapa"><input type="hidden" name="acao" value="voltar"><button class="pri">Vou disputar</button></form>
+          <form method="post" action="/compra/{{ sel.id }}/descartar"><button>Não vale a pena</button></form>
+        </div>
+
+      {% elif not c and sel.fase == 'interesse' %}
+        <form method="post" action="/compra/{{ sel.id }}/etapa" class="et-form"><input type="hidden" name="acao" value="proposta">
+          <label>Valor da proposta (total)<input name="valor" inputmode="decimal" placeholder="Opcional" value="{{ ('%.2f'|format(sel.proposta|float))|replace('.', ',') if sel.proposta else '' }}"></label>
+          <button class="pri">Mandei a proposta</button></form>
+
+      {% elif not c and sel.fase in na_disputa %}
+        <div class="et-botoes">{{ acao(sel.id, 'ganhei', 'Ganhei', 'pri') }}{{ acao(sel.id, 'perdi', 'Perdi') }}</div>
+
+      {% elif sel.etapa == 'entregar' and not c %}
+        <form method="post" action="/compra/{{ sel.id }}/contrato" class="et-form">
+          <label>Cobrança<select name="cobranca"><option value="mensal">Todo mês</option><option value="unica">Uma vez só</option></select></label>
+          <label>Valor de cada nota<input name="valor" required inputmode="decimal" value="{{ ('%.2f'|format(sel.total|float / sel.meses))|replace('.', ',') if sel.total else '' }}"></label>
+          <label>Começa em<input type="date" name="inicio" required value="{{ hoje.isoformat() }}"></label>
+          <label>Meses<input type="number" name="meses" min="1" max="120" required value="{{ sel.meses }}"></label>
+          <label>Dias para pagar<input type="number" name="dias" min="0" max="365" required value="30"></label>
+          <button class="pri">Registrar contrato</button></form>
+        {% if sel.total %}<p class="tiny muted">O valor veio de {{ brl(sel.total) }} dividido por {{ sel.meses }} meses. Confira com o contrato. Se for uma vez só, ponha o valor todo.</p>{% endif %}
+
+      {% elif sel.etapa == 'entregar' %}
+        <form method="post" action="/compra/{{ sel.id }}/entregue" class="et-form">
+          <label>Entregue em<input type="date" name="quando" required max="{{ hoje.isoformat() }}" value="{{ hoje.isoformat() }}"></label>
+          <button class="pri">Sistema entregue</button></form>
+
+      {% elif sel.etapa == 'nota' %}{% set p = sel.cob.emitir[0] %}
+        <form method="post" action="/compra/{{ sel.id }}/nota-fiscal" class="et-form"><input type="hidden" name="periodo" value="{{ p[0].isoformat() }}">
+          <label>Número da nota<input name="numero" required></label>
+          <label>Valor<input name="valor" required inputmode="decimal" value="{{ ('%.2f'|format((c.valor_nota or c.valor_mensal)|float))|replace('.', ',') }}"></label>
+          <label>Emitida em<input type="date" name="emitida" required value="{{ hoje.isoformat() }}"></label>
+          <button class="pri">Nota emitida</button></form>
+        <p class="tiny muted">{% if c.cobranca == 'mensal' %}Mês de serviço que começou em {{ dia(p[0]) }}.{% else %}Nota única do contrato.{% endif %}</p>
+
+      {% elif sel.etapa == 'receber' and sel.cob.abertas %}{% set n = sel.cob.abertas[0] %}
+        <form method="post" action="/compra/{{ sel.id }}/nota-fiscal/{{ n.id }}/recebida" class="et-form">
+          <label>Caiu na conta em<input type="date" name="quando" required value="{{ hoje.isoformat() }}"></label>
+          <button class="pri">Recebi {{ brl(n.valor) }}</button></form>
+      {% endif %}
+    </div>
+
+    {% if sel.etapa in ('identificar', 'apontar', 'construir', 'participar') %}
+    <div class="ad-bloco">
+      <h3>O que o edital pede</h3>
+      <ul class="f-mods">
+        {% for m in sel.modulos %}<li class="{{ 'nao' if m in sel.faltam else 'sim' }}">{{ m }}<span>{{ 'falta construir' if m in sel.faltam else 'pronto' }}</span></li>{% endfor %}
+        {% for d in sel.lcc.juntar or [] %}<li class="nao">{{ d[0]|upper }}{{ d[1:] }}<span>falta juntar</span></li>{% endfor %}
+        {% if sel.ex and sel.ex.presenca %}<li class="{{ 'nao' if sel.ex.presenca.resposta in ('sim', 'depende') }}">Ir até o local<span>{{ {'sim': 'exige', 'depende': 'depende', 'nao': 'não exige'}.get(sel.ex.presenca.resposta, 'não achei') }}</span></li>{% endif %}
+        {% for x in (sel.ex.exigencias if sel.ex else [])|selectattr('situacao', 'equalto', 'falta') %}{% if loop.index <= 5 %}<li class="nao">{{ x.texto }}<span>falta</span></li>{% endif %}{% endfor %}
+      </ul>
+      {% if sel.ex and sel.ex.contagem %}<p class="small muted">Exigências: {{ sel.ex.contagem.get('pronto', 0) }} prontas, {{ sel.ex.contagem.get('falta', 0) }} faltam, {{ sel.ex.contagem.get('conferir', 0) }} para conferir. <a href="/compra/{{ sel.id }}">Ver uma por uma</a></p>
+      {% elif not sel.modulos and sel.lcc.juntar is none %}<p class="small muted">Ainda sem leitura. <a href="/compra/{{ sel.id }}#arquivos">Ver os arquivos</a></p>{% endif %}
+    </div>
+    {% endif %}
+
+    {% if c %}
+    <div class="ad-bloco">
+      <h3>Contrato e notas</h3>
+      <p class="small">{{ brl(c.valor_nota or c.valor_mensal) }} {{ 'por mês' if c.cobranca == 'mensal' else 'em nota única' }}, de {{ dia(c.inicio) }} a {{ dia(c.fim) }}. O órgão tem {{ c.dias_pagamento }} dias para pagar.
+        {% if c.entregue_em %}Entregue em {{ dia(c.entregue_em) }}.{% endif %}</p>
+      {% if sel.notas %}<ul class="et-notas">{% for n in sel.notas|reverse %}
+        <li><span><b>Nota {{ n.numero }}</b>, {{ brl(n.valor) }}<small>{% if n.recebida_em %}recebida em {{ dia(n.recebida_em) }}{% else %}vence em {{ dia(n.vence_em) }}{% endif %}</small></span>
+          {% if n.recebida_em %}<form method="post" action="/compra/{{ sel.id }}/nota-fiscal/{{ n.id }}/aberta"><button class="link">Não recebi</button></form>
+          {% else %}<form method="post" action="/compra/{{ sel.id }}/nota-fiscal/{{ n.id }}/apagar" onsubmit="return confirm('Apagar esta nota da lista?')"><button class="link">Apagar</button></form>{% endif %}</li>
+      {% endfor %}</ul>
+      {% elif c.entregue_em %}<form method="post" action="/compra/{{ sel.id }}/entregue"><button class="link">Ainda não entreguei</button></form>
+      {% else %}<form method="post" action="/plano/contrato/{{ c.id }}/apagar" onsubmit="return confirm('Apagar este contrato?')"><button class="link">Apagar este contrato</button></form>{% endif %}
+    </div>
+    {% endif %}
+
+    {% if sel.fase %}{% set volta = '/etapas?id=' ~ (sel.id|urlencode) %}
+    <details>
+      <summary>Tarefas, prazos e anotações</summary>
+      <div class="ad-grade">
+        <div class="ad-bloco">
+          <h3>Tarefas</h3>
+          <ul class="check">
+          {% for t in sel.checklist %}
+            <li>
+              <form class="inline" method="post" action="/compra/{{ sel.id }}/checklist"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="i" value="{{ loop.index0 }}">
+                <input type="checkbox" {{ 'checked' if t.ok }} onchange="this.form.submit()" aria-label="{{ t.t }}"></form>
+              <span class="{{ 'done' if t.ok }}" style="flex:1">{{ t.t }}</span>
+              <form class="inline" method="post" action="/compra/{{ sel.id }}/checklist"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="remover" value="{{ loop.index0 }}"><button class="x" aria-label="Remover tarefa: {{ t.t }}">&times;</button></form>
+            </li>
+          {% endfor %}
+          </ul>
+          <form method="post" action="/compra/{{ sel.id }}/checklist" class="row" style="flex-wrap:nowrap"><input type="hidden" name="volta" value="{{ volta }}">
+            <label class="sr" for="nova-tarefa">Nova tarefa</label><input id="nova-tarefa" name="novo" placeholder="Nova tarefa" style="flex:1" required><button>Adicionar</button></form>
+        </div>
+        <div class="ad-bloco">
+          <h3>Prazos</h3>
+          <p class="tiny muted">O Telegram avisa 24 h e 2 h antes.</p>
+          <ul class="check">
+          {% for p in sel.prazos %}
+            <li><form class="inline" method="post" action="/prazo/{{ p.id }}/feito"><input type="checkbox" {{ 'checked' if p.feito }} onchange="this.form.submit()" aria-label="Feito: {{ p.titulo }}"></form>
+              <span class="{{ 'done' if p.feito }}" style="flex:1"><b>{{ dt(p.quando) }}</b> {{ p.titulo }}</span></li>
+          {% endfor %}
+          </ul>
+          <form method="post" action="/compra/{{ sel.id }}/prazo" class="row"><input type="hidden" name="volta" value="{{ volta }}">
+            <label class="sr" for="prazo-t">O quê</label><input id="prazo-t" name="titulo" placeholder="Ex.: enviar habilitação" style="flex:1 1 160px" required>
+            <label class="sr" for="prazo-q">Quando</label><input id="prazo-q" type="datetime-local" name="quando" required><button>Adicionar</button></form>
+          <form method="post" action="/compra/{{ sel.id }}/salvar" class="ad-bloco ad-notas"><input type="hidden" name="volta" value="{{ volta }}"><input type="hidden" name="fase" value="{{ sel.fase }}">
+            <label>Anotações<textarea name="notas" placeholder="O que o pregoeiro pediu, o que falta">{{ sel.anotacoes or '' }}</textarea></label>
+            <div><button>Salvar anotações</button></div></form>
+        </div>
+      </div>
+    </details>
+    {% if not c %}<div class="row small">
+      {% if sel.fase in na_disputa or sel.fase in ganhou %}{{ acao(sel.id, 'voltar', 'Ainda não mandei a proposta', 'link') }}{% endif %}
+      {% if sel.fase not in ('perdida', 'desistiu') %}{{ acao(sel.id, 'desistir', 'Desistir desta', 'link') }}{% endif %}
+      <form method="post" action="/compra/{{ sel.id }}/desacompanhar" onsubmit="return confirm('Tirar das etapas? As tarefas e os prazos dela serão apagados.')"><button class="link">Tirar das etapas</button></form>
+    </div>{% endif %}
+    {% endif %}
+  </section>
+  {% endif %}
+</div>
+{% endif %}
+{% endblock %}

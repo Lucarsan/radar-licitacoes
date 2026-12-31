@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db, documentos, duplicadas, estados, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
+from . import db, documentos, duplicadas, estados, etapas, portais, encerradas, habilitacao, julgamento, match, modulos, oportunidade, plano, pncp, portal_ce, rotulos, servicos, tabelas, valor_edital
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -1171,20 +1171,21 @@ async def participacao_salvar(req: Request, cid: str, u=Depends(usuario), conn=D
 
 
 @app.post("/compra/{cid:path}/desacompanhar")
-def desacompanhar(req: Request, cid: str, aba: str = Form("andamento"), u=Depends(usuario), conn=Depends(conexao)):
-    """Tira a licitação do Acompanhando (o contrário da estrela): some a fase, o checklist e os prazos dela,
+def desacompanhar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    """Tira a licitação das Etapas (o contrário de Acompanhar): some a fase, o checklist e os prazos dela,
     e ela volta a aparecer no radar com o botão Acompanhar."""
+    if etapas.contrato_de(conn, cid):
+        raise HTTPException(409, "Esta licitação tem contrato registrado: apague o contrato antes")
     conn.execute("DELETE FROM prazos WHERE compra_id=%s", (cid,))
     conn.execute("DELETE FROM acompanhamento WHERE compra_id=%s", (cid,))
     conn.execute("DELETE FROM observadas WHERE compra_id=%s AND motivo='acompanhando' AND status='aguardando'", (cid,))
     conn.commit()
-    aba = aba if aba in {k for k, _, _ in ABAS_ACOMP} else "andamento"
-    return RedirectResponse(f"/acompanhamento?aba={aba}", status_code=303)
+    return RedirectResponse("/etapas", status_code=303)
 
 
 def _de_volta(destino, padrao):
-    """Volta para o Acompanhando quando a ação veio de lá; senão, para a página da licitação."""
-    return RedirectResponse(destino if destino.startswith("/acompanhamento") else padrao, status_code=303)
+    """Volta para as Etapas quando a ação veio de lá; senão, para a página da licitação."""
+    return RedirectResponse(destino if destino.startswith("/etapas") else padrao, status_code=303)
 
 
 @app.post("/compra/{cid:path}/salvar")
@@ -1317,65 +1318,160 @@ def gerar_pacote(c: str, u=Depends(usuario), conn=Depends(conexao)):
 
 
 # ------------------------------------------------------------------ acompanhamento
-ETAPAS = ["interesse", "proposta", "sessao", "habilitacao", "homologada", "empenho", "entregue", "pago"]
-ABAS_ACOMP = [("andamento", "Em andamento", ("interesse", "proposta", "sessao", "habilitacao")),
-              ("ganhas", "Ganhas / entrega", ("homologada", "empenho", "entregue")),
-              ("encerradas", "Encerradas", ("pago", "perdida", "desistiu"))]
-PROXIMO_PASSO = {
-    "interesse": "Ler o termo de referência, conferir requisitos x módulos prontos e cadastrar a proposta na plataforma.",
-    "proposta": "Proposta enviada. Conferir a data da sessão e deixar os documentos de habilitação prontos.",
-    "sessao": "Acompanhar a disputa e o chat do pregoeiro; anexar o que for pedido no prazo.",
-    "habilitacao": "Enviar a documentação de habilitação e responder às diligências.",
-    "homologada": "Ganhou. Aguardar a ata/contrato e a nota de empenho.",
-    "empenho": "Empenho recebido. Combinar a implantação, migrar os dados e treinar os servidores.",
-    "entregue": "Sistema implantado. Emitir a nota fiscal do mês e acompanhar o pagamento.",
-    "pago": "Concluída.",
-    "perdida": "Perdida. Vale ver no Raio-X quem ganhou e por quanto.",
-    "desistiu": "Você desistiu desta licitação.",
-}
+@app.get("/acompanhamento")
+def acompanhamento_antigo(id: str = "", u=Depends(usuario)):
+    from urllib.parse import quote
+    return RedirectResponse("/etapas" + (f"?id={quote(id, safe='')}" if id else ""), status_code=303)
 
 
-@app.get("/acompanhamento", response_class=HTMLResponse)
-def acompanhamento(req: Request, aba: str = "andamento", id: str = "", u=Depends(usuario), conn=Depends(conexao)):
-    agora = db.agora()
-    rows = conn.execute("""
-        SELECT a.compra_id, a.fase, a.checklist, a.valor_proposta, a.notas, a.atualizado,
-               c.municipio, c.orgao, c.unidade, c.modalidade, c.encerramento, c.abertura, c.link_origem, c.plataforma,
-               c.cnpj, c.ano, c.seq, c.objeto,
-               CASE WHEN c.valor_edital_tipo = 'meses' THEN c.valor_edital ELSE """ + VALOR_SQL + """ END, c.numero,
-               (SELECT count(*) FROM participacao p WHERE p.compra_id=c.id) n_part
-        FROM acompanhamento a JOIN compras c ON c.id=a.compra_id
-        """ + ("" if PRODUTOS_LIGADO else "WHERE c.eh_sistema IS NOT FALSE")).fetchall()
-    cols = ["id", "fase", "checklist", "valor", "notas", "atualizado", "municipio", "orgao", "unidade", "modalidade",
-            "encerramento", "abertura", "link", "plataforma", "cnpj", "ano", "seq", "objeto", "estimado", "numero", "n_part"]
-    prazos = {}
-    for pid, cid, t, q, feito in conn.execute("""SELECT p.id, p.compra_id, p.titulo, p.quando, p.feito FROM prazos p
-                                                 JOIN acompanhamento a ON a.compra_id=p.compra_id ORDER BY p.quando""").fetchall():
-        prazos.setdefault(cid, []).append(dict(id=pid, titulo=t, quando=q, feito=feito))
-    todas = []
-    for r in rows:
-        x = dict(zip(cols, r))
-        x["checklist"] = list(x["checklist"] or [])
-        x["feitos"] = sum(1 for t in x["checklist"] if t.get("ok"))
-        x["prazos"] = prazos.get(x["id"], [])
-        abertos = [p for p in x["prazos"] if not p["feito"] and p["quando"] > agora]
-        x["prox"] = abertos[0] if abertos else None
-        x["atrasados"] = [p for p in x["prazos"] if not p["feito"] and p["quando"] <= agora]
-        x["etapa"] = ETAPAS.index(x["fase"]) if x["fase"] in ETAPAS else -1
-        x["proximo_passo"] = PROXIMO_PASSO.get(x["fase"], "")
-        todas.append(x)
-    todas.sort(key=lambda x: (x["prox"]["quando"] if x["prox"] else datetime.max, -(x["atualizado"].timestamp() if x["atualizado"] else 0)))
-    por_aba = {k: [x for x in todas if x["fase"] in fs] for k, _, fs in ABAS_ACOMP}
-    if aba not in por_aba:
-        aba = "andamento"
-    lista = por_aba[aba]
+@app.get("/etapas", response_class=HTMLResponse)
+def etapas_pagina(req: Request, e: str = "", id: str = "", u=Depends(usuario), conn=Depends(conexao)):
+    """As nove etapas, do rastrear ao receber, com quantas licitações estão em cada uma e o que depende de você."""
+    agora, cfg = db.agora(), db.cfg(conn)
+    todas = etapas.ler(conn, agora)
+    if etapas.registrar(conn, todas, agora):
+        etapas.fechar_pagas(conn, todas)
+        conn.commit()
+    por = {k: [x for x in todas if x["etapa"] == k] for k in etapas.NOME}
+    vivas = [x for x in todas if x["etapa"] in etapas.ORDEM]
+    e = e if e in etapas.NOME and e not in ("rastrear", "filtrar") else ""
+    lista = por[e] if e else vivas
     sel = next((x for x in todas if x["id"] == id), None) or (lista[0] if lista else None)
-    ativas = por_aba["andamento"] + por_aba["ganhas"]
-    return render(req, "acompanhamento.html", lista=lista, sel=sel, aba=aba, abas=ABAS_ACOMP, por_aba=por_aba,
-                  fases=FASES, fase_nome=FASE_NOME, etapas=ETAPAS, agora=agora,
-                  n_48h=sum(1 for x in ativas if x["prox"] and (x["prox"]["quando"] - agora).total_seconds() < 48 * 3600),
-                  n_tarefas=sum(len(x["checklist"]) - x["feitos"] for x in ativas),
-                  valor_propostas=sum(float(x["valor"] or 0) for x in por_aba["andamento"]))
+    no_radar = sum(1 for o in _servicos(conn, cfg, agora, [servicos.SISTEMAS], raio="0") if o["lugar"] == "radar" and not o["fase"])
+    rastreadas = conn.execute("""SELECT count(*) FROM compras c WHERE c.encerramento > %s AND c.duplicata_de IS NULL
+                                 AND coalesce(c.uf, 'CE') = ANY(%s)""", (agora, estados.marcados(cfg))).fetchone()[0]
+    if sel:
+        sel.update(_detalhe_etapa(conn, sel["id"], cfg))
+    receber = sum(float(n["valor"]) for x in todas for n in x["notas"] if not n["recebida_em"])
+    recebido = sum(float(n["valor"]) for x in todas for n in x["notas"] if n["recebida_em"])
+    return render(req, "etapas.html", etapas=etapas.ETAPAS, fim=etapas.FIM, nomes=etapas.NOME, por=por, vivas=vivas, lista=lista,
+                  sel=sel, e=e, agora=agora, hoje=agora.date(), rastreadas=rastreadas, no_radar=no_radar, coleta=_saude_cache(),
+                  n_voce=sum(1 for x in vivas if x["voce"]), receber=receber, recebido=recebido, na_disputa=etapas._NA_DISPUTA,
+                  ganhou=etapas._GANHOU)
+
+
+def _detalhe_etapa(conn, cid, cfg):
+    """O que só o quadro da licitação aberta mostra: tarefas, prazos, anotações e a sugestão de contrato."""
+    a = conn.execute("SELECT checklist, notas, valor_proposta FROM acompanhamento WHERE compra_id=%s", (cid,)).fetchone()
+    prazos = [dict(id=i, titulo=t, quando=q, feito=f) for i, t, q, f in conn.execute(
+        "SELECT id, titulo, quando, feito FROM prazos WHERE compra_id=%s ORDER BY quando", (cid,)).fetchall()]
+    c = _compra(conn, cid)
+    cnpj = re.sub(r"\D", "", (cfg.get("empresa") or {}).get("cnpj") or "")
+    ganho = conn.execute("""SELECT sum(valor_unit * quantidade) FROM resultados_item WHERE compra_id=%s
+                            AND regexp_replace(cnpj, '\D', '', 'g') = %s AND coalesce(situacao, '') NOT ILIKE 'cancel%%'""",
+                         (cid, cnpj)).fetchone()[0] if cnpj else None
+    return dict(checklist=list(a[0] or []) if a else [], anotacoes=a[1] if a else None, proposta=a[2] if a else None, prazos=prazos,
+                link=c["link"], total=ganho or (a[2] if a else None), meses=c["valor_edital_meses"] or 12)
+
+
+def _nas_etapas(cid):
+    from urllib.parse import quote
+    return RedirectResponse(f"/etapas?id={quote(cid, safe='')}#sel", status_code=303)
+
+
+# botão da tela -> fase guardada
+_ACOES = {"proposta": "proposta", "ganhei": "homologada", "perdi": "perdida", "desistir": "desistiu", "voltar": "interesse"}
+
+
+@app.post("/compra/{cid:path}/etapa")
+def etapa_mudar(cid: str, acao: str = Form(...), valor: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    if acao not in _ACOES:
+        raise HTTPException(400, "Ação desconhecida")
+    if etapas.contrato_de(conn, cid):
+        raise HTTPException(409, "Já existe contrato registrado para esta licitação. Apague o contrato antes de voltar atrás.")
+    _garantir_acompanhamento(conn, _compra(conn, cid))
+    conn.execute("INSERT INTO observadas(compra_id, motivo) VALUES (%s, 'acompanhando') ON CONFLICT DO NOTHING", (cid,))
+    conn.execute("UPDATE acompanhamento SET fase=%s, valor_proposta=coalesce(%s, valor_proposta), atualizado=now() WHERE compra_id=%s",
+                 (_ACOES[acao], _reais(valor), cid))
+    if acao == "proposta":   # proposta mandada: o alerta do fim do envio não faz mais sentido
+        conn.execute("UPDATE prazos SET feito=true WHERE compra_id=%s AND titulo='Fim do envio de propostas'", (cid,))
+    elif acao == "voltar":
+        conn.execute("UPDATE prazos SET feito=false WHERE compra_id=%s AND titulo='Fim do envio de propostas'", (cid,))
+    conn.commit()
+    return _nas_etapas(cid)
+
+
+def _reais(s):
+    """'3.100' e '3.100,00' = 3100."""
+    s = (s or "").strip()
+    return _valor(s.replace(".", "") if re.search(r"\.\d{3}$", s) else s)
+
+
+@app.post("/compra/{cid:path}/contrato")
+def etapa_contrato(cid: str, valor: str = Form(...), cobranca: str = Form("mensal"), inicio: date = Form(...),
+                   meses: int = Form(12), dias: int = Form(30), u=Depends(usuario), conn=Depends(conexao)):
+    v = _reais(valor)
+    if not v or v <= 0 or cobranca not in ("mensal", "unica") or not 1 <= meses <= 120 or not 0 <= dias <= 365:
+        raise HTTPException(422, "Confira o valor, os meses e os dias para pagar")
+    if etapas.contrato_de(conn, cid):
+        raise HTTPException(409, "Esta licitação já tem contrato registrado")
+    c = _compra(conn, cid)
+    fase = conn.execute("SELECT fase FROM acompanhamento WHERE compra_id=%s", (cid,)).fetchone()
+    if not fase or fase[0] not in etapas._GANHOU:
+        raise HTTPException(409, "Marque primeiro que você ganhou esta licitação")
+    conn.execute("""INSERT INTO contratos(cliente, tipo, valor_mensal, inicio, fim, compra_id, cobranca, valor_nota, dias_pagamento)
+                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                 (rotulos.orgao(c["orgao"], c["unidade"], c["municipio"], c["uf"]),
+                  "dispensa" if tipo_compra(c["modalidade"]) == "dispensa" else "pregao",
+                  round(v / meses, 2) if cobranca == "unica" else v, inicio,
+                  etapas.soma_meses(inicio, meses) - timedelta(days=1), cid, cobranca, v, dias))
+    conn.execute("UPDATE acompanhamento SET fase='empenho', atualizado=now() WHERE compra_id=%s", (cid,))
+    conn.commit()
+    return _nas_etapas(cid)
+
+
+@app.post("/compra/{cid:path}/entregue")
+def etapa_entregue(cid: str, quando: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    """Com data: o sistema foi entregue e as notas passam a contar daí. Sem data: desfaz."""
+    c = etapas.contrato_de(conn, cid)
+    if not c:
+        raise HTTPException(409, "Registre o contrato antes de marcar a entrega")
+    try:
+        dia = date.fromisoformat(quando) if quando else None
+    except ValueError:
+        raise HTTPException(422, "Data inválida")
+    if dia and dia > db.agora().date():
+        raise HTTPException(422, "A entrega não pode ser em data futura")
+    if conn.execute("SELECT 1 FROM notas_fiscais WHERE contrato_id=%s", (c["id"],)).fetchone():
+        raise HTTPException(409, "Já existe nota emitida: apague a nota antes de mudar a entrega")
+    conn.execute("UPDATE contratos SET entregue_em=%s WHERE id=%s", (dia, c["id"]))
+    conn.execute("UPDATE acompanhamento SET fase=%s, atualizado=now() WHERE compra_id=%s", ("entregue" if dia else "empenho", cid))
+    conn.commit()
+    return _nas_etapas(cid)
+
+
+@app.post("/compra/{cid:path}/nota-fiscal")
+def etapa_nota(cid: str, periodo: date = Form(...), numero: str = Form(...), valor: str = Form(...), emitida: date = Form(...),
+               u=Depends(usuario), conn=Depends(conexao)):
+    c, v = etapas.contrato_de(conn, cid), _reais(valor)
+    if not c or not v or v <= 0 or not numero.strip():
+        raise HTTPException(422, "Confira o número e o valor da nota")
+    if periodo not in {p for p, _ in etapas.periodos(c, db.agora().date())}:
+        raise HTTPException(422, "Período fora do contrato")
+    conn.execute("""INSERT INTO notas_fiscais(contrato_id, periodo, numero, valor, emitida_em, vence_em) VALUES (%s,%s,%s,%s,%s,%s)
+                    ON CONFLICT (contrato_id, periodo) DO NOTHING""",
+                 (c["id"], periodo, numero.strip(), v, emitida, emitida + timedelta(days=c["dias_pagamento"])))
+    conn.commit()
+    return _nas_etapas(cid)
+
+
+@app.post("/compra/{cid:path}/nota-fiscal/{nid}/{acao}")
+def etapa_nota_mudar(cid: str, nid: int, acao: str, quando: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    c = etapas.contrato_de(conn, cid)
+    if not c or acao not in ("recebida", "aberta", "apagar"):
+        raise HTTPException(404, "Nota não encontrada")
+    if acao == "apagar":
+        conn.execute("DELETE FROM notas_fiscais WHERE id=%s AND contrato_id=%s", (nid, c["id"]))
+    else:
+        try:
+            dia = (date.fromisoformat(quando) if quando else db.agora().date()) if acao == "recebida" else None
+        except ValueError:
+            raise HTTPException(422, "Data inválida")
+        conn.execute("UPDATE notas_fiscais SET recebida_em=%s WHERE id=%s AND contrato_id=%s", (dia, nid, c["id"]))
+    # a conta reabriu: volta de "pago" para "entregue" (fechar_pagas marca de novo quando tudo for recebido)
+    conn.execute("UPDATE acompanhamento SET fase='entregue', atualizado=now() WHERE compra_id=%s AND fase='pago'", (cid,))
+    conn.commit()
+    return _nas_etapas(cid)
 
 
 # ------------------------------------------------------------------ catálogo
@@ -1780,6 +1876,11 @@ def plano_contrato(cliente: str = Form(...), tipo: str = Form("dispensa"), valor
 
 @app.post("/plano/contrato/{cid}/apagar")
 def plano_contrato_apagar(cid: int, u=Depends(usuario), conn=Depends(conexao)):
+    if conn.execute("SELECT 1 FROM notas_fiscais WHERE contrato_id=%s", (cid,)).fetchone():
+        raise HTTPException(409, "Este contrato tem nota fiscal registrada: apague as notas em Etapas antes")
+    # sem contrato, a licitação volta para "ganhou, esperando o contrato"
+    conn.execute("""UPDATE acompanhamento SET fase='homologada', atualizado=now()
+                    WHERE compra_id = (SELECT compra_id FROM contratos WHERE id=%s)""", (cid,))
     conn.execute("DELETE FROM contratos WHERE id=%s", (cid,))
     conn.commit()
     return RedirectResponse("/plano#contratos", status_code=303)
