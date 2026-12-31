@@ -500,7 +500,7 @@ def montar(conn, c, cfg, itens="", hab=None, ex=None, modulos=(), hoje=None):
     construir = sum(1 for i in (ex or {}).get("exigencias", []) if i["situacao"] == "falta" and not i.get("tipo"))
     contratado = conta(dict(p, plantao=PLANTONISTA), meses) if d.get("plantao") and not p["plantao"] else None
     assunto, texto = email(c, [x[1] for x in ds], cfg.get("empresa") or {}) if ds else ("", "")
-    return dict(lido=bool(d), d=d, p=p, conta=k, meses=meses, teto=teto, publicado=publicado, teto_menor=bool(outros) and not suas.get("teto"),
+    return dict(lido=bool(d), d=d, p=p, conta=k, meses=meses, teto=teto, inicial=preco["inicial"], publicado=publicado, teto_menor=bool(outros) and not suas.get("teto"),
                 minimo=minimo, costuma=costuma, parecidas=par["lista"], fica=par["fica"], veredito=veredito(teto, k, costuma, contratado),
                 contratado=contratado, fora=fora, construir=construir, folga=bool(teto and minimo and teto > 8 * minimo),
                 passos=passos(c, d, preco, hab, ex, ds, ate, hoje, enviados[0]["frase"] if enviados else f"Perguntado em {perguntado:%d/%m}. Esperando a resposta." if perguntado else None), duvidas=ds, assunto=assunto, texto=texto,

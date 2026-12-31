@@ -75,9 +75,10 @@
         {% elif sel.etapa == 'identificar' %}<script>setTimeout(function(){ location.reload(); }, 30000);</script>{% endif %}
 
       {% elif not c and sel.fase == 'interesse' %}
+        {% if sel.encerramento and sel.encerramento > agora %}<div class="et-botoes"><a class="btn pri" href="/proposta?c={{ sel.id|urlencode }}">Montar a proposta</a></div>{% endif %}
         <form method="post" action="/compra/{{ sel.id }}/etapa" class="et-form"><input type="hidden" name="acao" value="proposta">
           <label>Valor da proposta (total)<input name="valor" inputmode="decimal" placeholder="Opcional" value="{{ ('%.2f'|format(sel.proposta|float))|replace('.', ',') if sel.proposta else '' }}"></label>
-          <button class="pri">Mandei a proposta</button></form>
+          <button>Já mandei por fora</button></form>
 
       {% elif not c and sel.fase in na_disputa %}
         <div class="et-botoes">{{ acao(sel.id, 'ganhei', 'Ganhei', 'pri') }}{{ acao(sel.id, 'perdi', 'Perdi') }}</div>

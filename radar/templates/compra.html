@@ -24,7 +24,8 @@
     {% if lucro %}<div><dt>Lucro calculado</dt><dd>{{ brl(lucro, 0) }}<small>{{ 'dos grupos que se pagam' if a.composicao else 'no preço histórico' }}, custo final {{ brl(custo, 0) }}</small></dd></div>{% endif %}
   </dl>
   <div class="acoes">
-    {% if c.link %}<a class="btn pri" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
+    {% if aberta and ac %}<a class="btn pri" href="/proposta?c={{ c.id|urlencode }}">Montar a proposta</a>{% endif %}
+    {% if c.link %}<a class="btn {{ 'pri' if not (aberta and ac) }}" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
     {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
     {% if not ac and not estudo %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para o menu Acompanhando, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
     {% if observada %}<a class="btn" href="/raiox/{{ c.id }}">Ver raio-X</a>{% endif %}
