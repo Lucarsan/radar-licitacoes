@@ -5,7 +5,7 @@
 {% block classe %}no-mapa{% endblock %}
 {% block cabeca %}<script src="/static/mapas/brasil.js?v=2" defer></script>
 {% for uf in ufs %}<script src="/static/mapas/{{ uf }}.js?v=2" defer></script>
-{% endfor %}<script src="/static/mapa.js?v=4" defer></script>{% endblock %}
+{% endfor %}<script src="/static/mapa.js?v=5" defer></script>{% endblock %}
 {% block status %}{% if ultima %}Última busca no PNCP: {{ dt(ultima) }}, olhando {{ ufs_extenso }}{% else %}O robô ainda não rodou{% endif %}{% endblock %}
 {% block menu_pe %}<form method="post" action="/atualizar"><input type="hidden" name="voltar" value="servicos">
   <button {{ 'disabled' if rodando }}>{{ 'Sincronizando…' if rodando else 'Sincronizar agora' }}</button></form>{% endblock %}
@@ -66,7 +66,7 @@
     <div id="lista">
     {% for o in lista %}
       <div class="lin"><label class="marcar"><input type="checkbox" aria-label="Selecionar: {{ o.titulo }}, {{ o.quem }}"></label>
-      <button type="button" class="car{{ ' urg' if o.segundos < 172800 }}" data-id="{{ o.id }}" data-lugar="{{ o.lugar }}" data-tipo="{{ o.tipo }}" data-modo="{{ o.acesso }}"
+      <button type="button" class="car{{ ' urg' if o.segundos < 172800 }}" data-id="{{ o.id }}" data-lugar="{{ o.lugar }}" data-motivo="{{ o.motivo or '' }}" data-presenca="{{ o.presenca }}" data-tipo="{{ o.tipo }}" data-modo="{{ o.acesso }}"
         data-lcc="{{ o.lcc.grupo }}" data-km="{{ o.km if o.km is not none else '' }}" data-valor="{{ (o.valor or 0)|float }}" data-seg="{{ o.segundos|int }}"
         data-ibge="{{ o.ibge or '' }}" data-lat="{{ o.lat if o.lat is not none else '' }}" data-lon="{{ o.lon if o.lon is not none else '' }}"
         data-quem="{{ o.quem }}" data-falta="{{ o.prazo }}" data-busca="{{ o.busca }}">
@@ -74,18 +74,26 @@
         <span class="oo">{{ o.quem }}{% if o.km %}, {{ o.km }} km{% endif %}</span><span class="pz">{{ o.prazo }}</span>
         <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="oo ate">{{ dt(o.encerramento) }}</span>
       </button>
-      <button type="button" class="x tirar" aria-label="Remover do radar: {{ o.titulo }}, {{ o.quem }}" title="Remover do radar">&times;</button></div>
+      <button type="button" class="x tirar" aria-label="Descartar: {{ o.titulo }}, {{ o.quem }}" title="Descartar">&times;</button>
+      <button type="button" class="motivo" title="Mudar o motivo" hidden></button></div>
     {% endfor %}
     </div>
     <p class="vazio" id="vazio" hidden>Nenhuma licitação com esses filtros. <button type="button" class="link" id="limpar2">Limpar filtros</button></p>
     <p class="vazio" id="sem-selecionadas" hidden>Nada selecionado ainda. Marque a caixinha de uma licitação no radar e ela vem para cá.</p>
-    <p class="vazio" id="rodape-lista" hidden><button type="button" class="link" id="ver-outras"></button></p>
+    <section id="fora" hidden><h2>Descartadas <i></i></h2><div id="lista-fora"></div></section>
+    <p class="vazio" id="rodape-lista" hidden><button type="button" class="link" id="voltar-radar">Voltar ao radar</button></p>
   </section>
 
   <aside class="ficha" id="ficha" aria-label="Detalhes da licitação" hidden>
     <button type="button" class="fechar" aria-label="Fechar detalhes">×</button>
     <div id="ficha-corpo" aria-live="polite"></div>
   </aside>
+  <form class="motivos solta" id="motivos" role="dialog" aria-label="Por que descartar?" data-usados="{{ motivos|tojson|forceescape }}" hidden>
+    <b>Por que descartar?</b>
+    <p class="muted" id="m-edital" hidden></p>
+    <div class="prontos"></div>
+    <div class="outro"><input name="outro" maxlength="80" placeholder="Outro motivo" aria-label="Outro motivo" autocomplete="off"><button class="pri">Descartar</button></div>
+  </form>
   <div class="aviso-fixo" id="aviso" role="status" hidden><span></span><button type="button">Desfazer</button></div>
 </main>
 {% endblock %}

@@ -70,6 +70,8 @@ MIGRACOES = [
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS subitens_ok boolean NOT NULL DEFAULT false",
     # marcada na caixinha das Oportunidades: sai da primeira visão e fica no painel "Selecionadas"
     "ALTER TABLE compras ADD COLUMN IF NOT EXISTS selecionada boolean NOT NULL DEFAULT false",
+    # por que o Lucas descartou no X: a licitação desce para o fim da lista com o motivo à vista
+    "ALTER TABLE compras ADD COLUMN IF NOT EXISTS motivo_descarte text",
 ]
 # Licitação que o órgão cancelou continua no PNCP com o prazo aberto: não é oportunidade
 VIVA_SQL = "coalesce(c.situacao, '') NOT IN ('Revogada', 'Anulada')"
