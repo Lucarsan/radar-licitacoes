@@ -40,7 +40,7 @@
   {% if ex and ex.lida %}
   <p><b>{{ ex.presenca.frase }}</b><br><span class="muted">{{ ex.pagamento.frase }}.</span></p>
   <ul class="f-mods">
-    {% for x in ex.pesa %}<li class="neutro" title="{{ x.texto }}">{{ x.tipo }}<span>{{ x.detalhe or 'pede' }}</span></li>{% endfor %}
+    {% for x in ex.pesa %}<li class="{{ 'nao' if x.situacao == 'falta' else 'neutro' }}" title="{{ x.texto }}">{{ x.tipo }}<span>{{ x.detalhe or 'pede' }}</span></li>{% endfor %}
     {% if ex.contagem.falta %}<li class="nao">Exigências que não temos<span>{{ ex.contagem.falta }}</span></li>{% endif %}
     {% if ex.contagem.conferir %}<li class="neutro">Pedidos que não achei no nosso sistema ou precisam de conta<span>{{ ex.contagem.conferir }}</span></li>{% endif %}
     {% if ex.contradicoes %}<li class="nao">O edital se contradiz<span>{{ ex.contradicoes|length }}</span></li>{% endif %}</ul>

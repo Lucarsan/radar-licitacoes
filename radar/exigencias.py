@@ -26,11 +26,11 @@ import time
 import zipfile
 from collections import Counter, defaultdict
 
-from . import db, habilitacao, papelada, poc, proposta, vencer
+from . import avisos, db, habilitacao, papelada, poc, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 7   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 8   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -406,6 +406,8 @@ SERVICOS = [
      "conferir", "Decidir antes: entregar o código abre mão do nosso produto."),
     ("Escrever normas e atos", re.compile(r"ELABORA\w*[^.;]{0,40}(MINUTAS? DE ATOS|ATOS NORMATIVOS|RESOLUCOES|REGULAMENTOS)"),
      "conferir", "É consultoria, não é sistema. Ver quem escreve e quanto cobra."),
+    ("Documentos antes dos lances", re.compile(r"\bCOM INVERSAO D[AE]S? FASES|EM RAZAO DA INVERSAO D[AE]S? FASES|\bA INVERSAO D[AE]S? FASES (MOSTRA-SE|SERA|FOI)"),
+     "servico", "O órgão inverteu as fases: confere os documentos de todos primeiro. Com documento faltando, nem chega aos lances."),
     ("Demonstração para o aceite", re.compile(r"(ACEITE|RECEBIMENTO|ACEITACAO)( INICIAL| DEFINITIVO| PROVISORIO| DO OBJETO| DO SERVICO)*[^.;]{0,60}(DEPENDERA|CONDICIONAD|MEDIANTE|APOS)[^.;]{0,40}(DEMONSTRACAO|TESTES?) (FUNCIONA|PRATIC|OPERACIONA)"),
      "servico", "Depois de contratados, mostrar tudo funcionando. O primeiro pagamento só vem depois disso."),
     ("Horário do suporte", re.compile(r"(SUPORTE|ATENDIMENTO|CHAMADOS?|HELP ?DESK)[^;]{0,200}\b\d{1,2} ?(H|HS|:00|HORAS)[^;]{0,12} (AS|A|ATE) \d{1,2} ?(H|HS|:00|HORAS)"),
@@ -440,7 +442,7 @@ SERVICOS = [
     ("Proteção de dados (LGPD)", re.compile(r"\bLGPD\b|PROTECAO DE DADOS|13\.?709"), "pronto", "O sistema já tem controle de acesso, registro de uso e as rotinas da LGPD."),
     ("Hospedagem", re.compile(r"HOSPEDAGEM|DATA ?CENTER|INFRAESTRUTURA (EM|DE) NUVEM"), "servico", "É serviço, não se constrói: contratar o servidor em nuvem e pôr o custo mensal no preço."),
 ]
-PESA = ["Demonstração para o aceite", "Horário do suporte", "Prazo de resposta do suporte", "Prazo para voltar ao ar", "Quantidade de pessoas ao mesmo tempo"]
+PESA = ["Tecnologia diferente da nossa", "Documentos antes dos lances", "Demonstração para o aceite", "Horário do suporte", "Prazo de resposta do suporte", "Prazo para voltar ao ar", "Quantidade de pessoas ao mesmo tempo"]
 _DIRETO = {*PESA, "Prazo para voltar ao ar", "Teste de restauração", "Correção de falhas de segurança", "Aviso de vazamento", "Relatório mensal"}
 _TCE = re.compile(r"TRIBUNA(L|IS) DE CONTAS|\bTC[EM][- /]?[A-Z]{2}\b")
 _NAO_EXIGE = re.compile(r"VEDADA[^.;]{0,60}EXIGENCIA|NAO (SERA|HAVERA|SERAO)[^.;]{0,30}EXIG|EVENTUAL EXIGENCIA|SOMENTE SE DEVIDAMENTE JUSTIFICAD")
@@ -629,7 +631,8 @@ def analisar(docs, uf="CE", catalogo=None):
             presenca["frase"] = "Só achei o aviso, sem o termo de referência: perguntar ao órgão"
     servicos, funcoes = _exigencias(cls, uf or "CE")
     funcoes = _sem_repetir(funcoes)
-    prova = poc.ler(cls)
+    tec, prova = avisos.tecnologia(cls), poc.ler(cls)
+    servicos = ([tec] if tec else []) + servicos
     if prova["exige"] != "sim":
         servicos = [s for s in servicos if s["tipo"] != "Prova de conceito"]
     elif not any(s["tipo"] == "Prova de conceito" for s in servicos):
@@ -651,7 +654,9 @@ def analisar(docs, uf="CE", catalogo=None):
     if len(pagamento["prazos"]) > 1:
         a, b = pagamento["prazos"][:2]
         contradicoes.append(dict(frase=f"Pagamento: a pág. {a['pagina']} diz {a['prazo']} e a pág. {b['pagina']} diz {b['prazo']}", a=a["trecho"], b=b["trecho"]))
-    return dict(lida=lida, disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500], sem_atestado=_sem_atestado(cls), poc=prova,
+    if prova.get("contradiz"):
+        contradicoes.append(dict(frase=prova["contradiz"], a="", b=""))
+    return dict(lida=lida, capa=avisos.capa(cls), disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500], sem_atestado=_sem_atestado(cls), poc=prova,
                 paginas=sum(len(p) for _, p in docs))
 
 
@@ -719,7 +724,11 @@ def resumo(conn, ids):
         return {}
     feito = {(m, t): f for m, t, f in conn.execute(
         "SELECT m.nome, r.texto, r.feito FROM sis_requisitos r JOIN sis_modulos m ON m.id = r.modulo_id").fetchall()}
-    return {cid: _juntar(d, feito) for cid, d in linhas}
+    out = {cid: _juntar(d, feito) for cid, d in linhas}
+    capas = {cid: d.get("capa") for cid, d in linhas}
+    for cid, fim, numero, ano in conn.execute("SELECT id, encerramento, numero, ano FROM compras WHERE id = ANY(%s)", (list(out),)).fetchall():
+        out[cid]["contradicoes"] = avisos.diferencas(capas[cid], fim, numero, ano) + out[cid]["contradicoes"]
+    return out
 
 
 # ------------------------------------------------------------------ o robô
