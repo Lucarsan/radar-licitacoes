@@ -379,16 +379,17 @@ def email(c, perguntas, empresa):
     """Assunto e texto prontos. Só vai o que é preciso para o órgão saber quem pergunta."""
     tipo = "Dispensa" if c.get("modalidade_id") == 8 else (c.get("modalidade") or "Licitação").split(" - ")[0]
     qual = f"{tipo} nº {c['numero']}/{c['ano']}" if c.get("numero") and "/" not in str(c["numero"]) else f"{tipo} nº {c.get('numero') or ''}".strip()
+    de = "do" if norm(tipo).startswith(("PREG", "LEIL", "CREDENC", "CONCURSO", "DIALOGO")) else "da"
     proc = f", processo {c['processo']}" if c.get("processo") else ""
     linhas = "\n".join(f"{i}. {p}" for i, p in enumerate(perguntas, 1))
     quem = "\n".join(x for x in (empresa.get("representante"), empresa.get("razao_social"),
                                  f"CNPJ {empresa['cnpj']}" if empresa.get("cnpj") else None, empresa.get("telefone")) if x)
     um = len(perguntas) == 1
     return (f"Pedido de esclarecimento: {qual}{proc}",
-            f"Olá,\n\nTemos interesse em participar da {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'} antes de enviar a proposta:\n\n"
+            f"Olá,\n\nTemos interesse em participar {de} {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'} antes de enviar a proposta:\n\n"
             f"{linhas}\n\nReferência no PNCP: {c['id']}. A disputa está marcada para {c['encerramento']:%d/%m/%Y}. Agradecemos se puderem responder antes dessa data.\n\nAtenciosamente,\n{quem}"
             if c.get("encerramento") else
-            f"Olá,\n\nTemos interesse em participar da {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'}:\n\n{linhas}\n\nAtenciosamente,\n{quem}")
+            f"Olá,\n\nTemos interesse em participar {de} {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'}:\n\n{linhas}\n\nAtenciosamente,\n{quem}")
 
 
 # ------------------------------------------------------------------ os passos
