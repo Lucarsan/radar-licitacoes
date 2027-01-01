@@ -450,6 +450,19 @@ button.x:hover{background:var(--bad-bg);color:var(--bad)}
 .soma{margin:0;padding:8px 14px;font-weight:600}
 .vazio{margin:0;padding:8px 14px}
 #lista{display:flex;flex-direction:column}
+.sobre{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#juntar{flex:none;min-height:34px;padding:4px 14px;border:0;border-radius:17px;background:var(--soft);color:var(--acc-fg);font-size:14px;font-weight:600}
+#juntar:hover{background:var(--accent-soft)}
+/* título do grupo: os mesmos números das colunas, somados */
+.grp{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:1px 10px;align-items:center;position:relative;margin:0 0 4px;padding:11px 14px 11px 40px;border:0;border-radius:18px;background:var(--soft);color:var(--muted);font-size:14px;font-weight:400;text-align:left}
+.grp:hover{background:#e2eaee}
+.grp::before{content:"";position:absolute;left:17px;top:50%;width:7px;height:7px;margin-top:-5px;border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);transform:rotate(-45deg)}
+.grp[aria-expanded=true]::before{transform:rotate(45deg)}
+.lin:not([hidden]) + .grp{margin-top:8px}
+.g1{color:var(--fg)}.gn{font-size:16px;font-weight:700}.gq{margin-left:3px;font-size:15px;color:var(--muted)}
+.nova{display:inline-block;margin-left:2px;padding:1px 8px;border-radius:10px;background:var(--accent-soft);color:var(--acc-fg);font-size:13px;font-weight:600;font-style:normal;white-space:nowrap}
+.g6{font-weight:700;color:var(--acc-fg);text-align:right}.g6.urg{color:var(--urg)}
+.g2,.g3,.gp,.g5{display:none}.g4{order:3}
 .lin{display:flex;align-items:center;border-radius:18px}
 /* a cor diz o tipo da licitação; a mesma bolinha está no filtro de cima */
 .lin{--cor:#fff;background:var(--cor);margin-bottom:4px}
@@ -552,6 +565,9 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
   .car .tt,.car .mm{grid-column:auto;white-space:normal}.car .oo{order:2;grid-column:auto}.car .dd2{display:block;order:3}.car .pp{order:4;grid-column:auto}.car .vv{order:5;text-align:right}.car .mm{order:6}.car .pz{order:7}
   .car .mm b,.car .pp b{font-size:15px}.car .mm i,.car .pp i{display:none}.car .pp small{display:block;font-size:13px;line-height:1.3}
   .cab .c5{line-height:1.2}
+  .grp{grid-template-columns:minmax(0,1.9fr) minmax(0,1.7fr) minmax(0,1fr) 128px 96px 172px 112px;gap:0 12px;padding:12px 46px 12px 48px}
+  .g2,.g3,.gp,.g5{display:block}.g4{order:0}
+  .g4,.g5{text-align:right;color:var(--fg);font-weight:700}
   .car .mm small,.car .pz small{display:block}
 }
 @media (min-width:901px) and (max-width:1500px){

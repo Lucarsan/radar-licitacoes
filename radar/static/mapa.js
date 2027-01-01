@@ -9,7 +9,7 @@
   var celular = matchMedia("(max-width:900px)");
   var L = Array.prototype.map.call(document.querySelectorAll("#lista .car"), function (el) {
     var d = el.dataset;
-    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, presencial: d.presencial, titulo: el.querySelector(".tt").textContent, nomeTipo: el.querySelector(".dd2").textContent, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
+    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, presencial: d.presencial, titulo: el.querySelector(".nome").textContent, grupo: d.grupo, nova: !!d.nova, nomeTipo: el.querySelector(".dd2").textContent, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
       ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
       x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
   });
@@ -57,7 +57,87 @@
     });
   }
 
+  /* ---------- grupos por assunto ---------- */
+  /* Cada licitação está em um grupo só (radar/grupos.py). Os grupos abrem fechados e o que você abriu fica guardado neste
+     aparelho. Na busca por texto todos abrem, para o resultado aparecer. */
+  var OUTROS = "Outros sistemas", abertos = {}, fechadosNaBusca = {}, buscaDe = "", junto = false, juntar = document.getElementById("juntar");
+  try { junto = localStorage.getItem("radar-junto") === "sim"; (JSON.parse(localStorage.getItem("radar-grupos")) || []).forEach(function (g) { abertos[g] = true; }); } catch (e) {}
+  function agrupado() { return ver === "radar" && !junto; }
+  function aberto(g) { return campo("q").trim() ? !fechadosNaBusca[g] : !!abertos[g]; }
+  function abrir(g, sim) {
+    if (campo("q").trim()) { fechadosNaBusca[g] = !sim; return; }
+    if (sim) abertos[g] = true; else delete abertos[g];
+    try { localStorage.setItem("radar-grupos", JSON.stringify(Object.keys(abertos))); } catch (e) {}
+  }
+  function plural(n, um, varios) { return n + " " + (n === 1 ? um : varios); }
+  function resumir(nome, itens) {
+    function soma(k) { return itens.reduce(function (s, o) { return s + o[k]; }, 0); }
+    var kms = itens.filter(function (o) { return o.km !== null; }).map(function (o) { return o.km; });
+    return { nome: nome, itens: itens, valor: soma("valor"), mes: soma("mes"), km: kms.length ? Math.min.apply(null, kms) : null,
+      novas: itens.filter(function (o) { return o.nova; }).length, remotas: itens.filter(function (o) { return o.presencial === "nao"; }).length,
+      talvez: itens.filter(function (o) { return o.presencial === "depende"; }).length, comMes: itens.filter(function (o) { return o.mes; }).length,
+      antes: itens.reduce(function (a, o) { return o.seg < a.seg ? o : a; }) };
+  }
+  /* A ordem da coluna vale dentro do grupo e também entre os grupos, pelo número que o título do grupo mostra. */
+  var DO_GRUPO = { prazo: function (g) { return g.antes.seg; }, presencial: function (g) { return -g.remotas * 1000 - g.talvez; }, valor: function (g) { return g.valor || null; },
+    mensal: function (g) { return g.mes || null; }, perto: function (g) { return g.km; }, titulo: function (g) { return g.nome; } };
+  function emGrupos(ordem) {
+    var por = {}, gs = [], v = DO_GRUPO[coluna(ordem)], lado = descendo(ordem) ? -1 : 1;
+    visiveis.forEach(function (o) { if (!por[o.grupo]) { por[o.grupo] = []; gs.push(o.grupo); } por[o.grupo].push(o); });
+    gs = gs.map(function (n) { return resumir(n, por[n]); });
+    gs.sort(function (a, b) {
+      if ((a.nome === OUTROS) !== (b.nome === OUTROS)) return a.nome === OUTROS ? 1 : -1;
+      if (!v) return 0;   // órgão e tipo: na ordem da primeira licitação de cada grupo
+      var x = v(a), y = v(b);
+      if (x === null || y === null) return (x === null) - (y === null);
+      return lado * (typeof x === "string" ? x.localeCompare(y, "pt-BR") : x - y);
+    });
+    return gs;
+  }
+  function pedaco(pai, classe, texto) {
+    var s = document.createElement("span");
+    s.className = classe; s.textContent = texto;
+    return pai.appendChild(s);
+  }
+  var TIPO_NOMES = [["dispensa", "dispensa", "dispensas"], ["pregao", "pregão", "pregões"], ["concorrencia", "concorrência", "concorrências"], ["outra", "outra", "outras"]];
+  function tituloDoGrupo(g) {
+    var b = document.createElement("button"), on = aberto(g.nome), n;
+    b.type = "button"; b.className = "grp"; b.dataset.grupo = g.nome;
+    b.setAttribute("aria-expanded", on ? "true" : "false");
+    n = pedaco(b, "g1", "");
+    pedaco(n, "gn", g.nome);
+    n.appendChild(document.createTextNode(" "));
+    pedaco(n, "gq", g.itens.length);
+    if (g.novas) { n.appendChild(document.createTextNode(" ")); pedaco(n, "nova", plural(g.novas, "nova", "novas")).title = "Chegaram ao radar hoje ou ontem"; }
+    pedaco(b, "g2", g.km === null ? "" : !g.km ? "tem na sua cidade" : g.itens.length > 1 ? "a partir de " + g.km + " km" : g.km + " km");
+    pedaco(b, "g3", TIPO_NOMES.map(function (t) {
+      var q = g.itens.filter(function (o) { return o.tipo === t[0]; }).length;
+      return q ? plural(q, t[1], t[2]) : "";
+    }).filter(Boolean).join(", "));
+    pedaco(b, "gp", g.remotas ? plural(g.remotas, "remota", "remotas") : g.talvez ? g.talvez + " talvez" : "").title = g.remotas ? "Dão para fazer tudo de longe" : g.talvez ? "Nenhuma é toda remota com certeza; nestas o edital deixa dúvida" : "";
+    pedaco(b, "g4", g.valor ? curto(g.valor) : "sem valor");
+    pedaco(b, "g5", g.mes ? reais(g.mes) : "").title = g.mes ? "Soma de " + g.comMes + " de " + g.itens.length + ": só as que dizem quanto pagam por mês" : "";
+    pedaco(b, "g6" + (g.antes.seg < URGENTE ? " urg" : ""), g.antes.falta).title = g.itens.length > 1 ? "A que fecha antes" : "";
+    return b;
+  }
+  function pintarLista() {   // põe as linhas na tela, com ou sem os títulos dos grupos
+    var foco = document.activeElement && document.activeElement.classList.contains("grp") ? document.activeElement.dataset.grupo : null;
+    lista.querySelectorAll(".grp").forEach(function (b) { b.remove(); });
+    juntar.hidden = ver !== "radar" || !visiveis.length;
+    juntar.textContent = junto ? "Agrupar por categoria" : "Ver todas juntas";
+    if (!agrupado()) { visiveis.forEach(function (o) { o.lin.hidden = false; lista.appendChild(o.lin); }); return; }
+    var gs = emGrupos(campo("ordem"));
+    visiveis = [].concat.apply([], gs.map(function (g) { return g.itens; }));
+    gs.forEach(function (g) {
+      var t = lista.appendChild(tituloDoGrupo(g)), on = aberto(g.nome);
+      g.itens.forEach(function (o) { o.lin.hidden = !on; lista.appendChild(o.lin); });
+      if (g.nome === foco) t.focus({ preventScroll: true });
+    });
+  }
+  function vizinhas(o) { return agrupado() ? visiveis.filter(function (x) { return x.grupo === o.grupo; }) : visiveis; }
+
   function filtrar() {
+    if (campo("q") !== buscaDe) { buscaDe = campo("q"); fechadosNaBusca = {}; }
     var termos = semAcento(campo("q")).split(/\s+/).filter(Boolean), raio = +campo("raio"), modo = campo("modo"), lcc = campo("lcc"),
         tipo = campo("tipo"), ordem = campo("ordem");
     var aqui = L.filter(function (o) { return o.lugar === ver; });
@@ -78,7 +158,7 @@
     descartadas.forEach(function (o) { o.lin.hidden = false; document.getElementById("lista-fora").appendChild(o.lin); });
     document.getElementById("fora").hidden = !descartadas.length;
     document.querySelector("#fora i").textContent = descartadas.length;
-    visiveis.forEach(function (o) { o.lin.hidden = false; lista.appendChild(o.lin); });
+    pintarLista();
     document.getElementById("vazio").hidden = visiveis.length > 0 || (ver !== "radar" && !aqui.length);
     document.getElementById("sem-selecionadas").hidden = ver !== "selecionadas" || aqui.length > 0;
     paineis();
@@ -133,7 +213,7 @@
   function abrirPainel(qual) {
     ver = qual;
     filtrar();
-    if (!sel && visiveis[0] && !celular.matches) escolher(visiveis[0]);
+    if (!sel && visiveis[0] && !celular.matches && !agrupado()) escolher(visiveis[0]);
     painel.scrollTop = 0;
   }
 
@@ -217,14 +297,15 @@
       function () { levar(o, de, antes, true); });
   }
   function colocar(o, lugar, motivo) {
-    var i = visiveis.indexOf(o), era = sel === o;
+    var i = vizinhas(o).indexOf(o), era = sel === o, perto;
     contar(o.motivo, -1); contar(motivo, 1);
     o.lugar = lugar; o.motivo = motivo;
     marcar(o);
     filtrar();
     naFicha();
     // no computador a ficha passa para a próxima da lista; no celular ela fecha
-    if (era && i >= 0 && visiveis.length && !celular.matches && visiveis.indexOf(o) < 0) escolher(visiveis[Math.min(i, visiveis.length - 1)]);
+    perto = vizinhas(o);   // com grupos, a próxima é do mesmo grupo
+    if (era && i >= 0 && perto.length && !celular.matches && visiveis.indexOf(o) < 0) escolher(perto[Math.min(i, perto.length - 1)]);
     else if (era && i >= 0 && visiveis.indexOf(o) < 0) escolher(null);
   }
   function marcar(o) {
@@ -233,7 +314,7 @@
     o.lin.classList.toggle("fora", fora);
     x.textContent = fora ? "\u21BA" : "\u00D7";
     x.title = fora ? "Voltar ao radar" : "Descartar";
-    x.setAttribute("aria-label", x.title + ": " + o.el.querySelector(".tt").textContent + ", " + o.quem);
+    x.setAttribute("aria-label", x.title + ": " + o.titulo + ", " + o.quem);
     m.hidden = !fora;
     m.textContent = o.motivo || "Pôr o motivo";
   }
@@ -266,6 +347,7 @@
     ficha.hidden = !o;
     document.body.classList.toggle("com-ficha", !!o);
     if (o) {
+      if (deOnde !== "lista" && agrupado() && o.lugar === "radar" && !aberto(o.grupo)) { abrir(o.grupo, true); pintarLista(); }
       ficha.dataset.em = o.lugar;
       var espera = setTimeout(function () { corpo.innerHTML = '<p class="muted">Abrindo…</p>'; }, 150);
       buscarFicha(o.id).then(function (html) {
@@ -525,6 +607,18 @@
     s.value = s.value === b.dataset.ordem ? "-" + b.dataset.ordem : b.dataset.ordem;
     s.dispatchEvent(new Event("change", { bubbles: true }));
   });
+  lista.addEventListener("click", function (ev) {
+    var b = ev.target.closest(".grp");
+    if (!b) return;
+    abrir(b.dataset.grupo, b.getAttribute("aria-expanded") !== "true");
+    pintarLista();
+  });
+  juntar.addEventListener("click", function () {
+    junto = !junto;
+    try { localStorage.setItem("radar-junto", junto ? "sim" : "nao"); } catch (e) {}
+    filtrar();
+    painel.scrollTop = 0;
+  });
   document.getElementById("voltar-radar").addEventListener("click", function () { abrirPainel("radar"); });
   painel.addEventListener("click", function (ev) {
     var b = ev.target.closest(".car");
@@ -581,7 +675,7 @@
   palco.dataset.vista = v;
   var pedida = palco.dataset.sel;
   filtrar();
-  var primeira = pedida ? visiveis.concat(descartadas).find(function (o) { return o.id === pedida; }) : celular.matches ? null : visiveis[0];
+  var primeira = pedida ? visiveis.concat(descartadas).find(function (o) { return o.id === pedida; }) : celular.matches || agrupado() ? null : visiveis[0];
   if (primeira) escolher(primeira);
   enquadrar(); desenhar();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { altura(); agrupar(); enquadrar(); desenhar(); });

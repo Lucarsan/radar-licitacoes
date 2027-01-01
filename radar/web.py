@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, ganhas, habilitacao, julgamento, match, mensal, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
+from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, ganhas, grupos as assuntos, habilitacao, julgamento, match, mensal, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -325,6 +325,7 @@ def _marcar_lcc(conn, lista):
         pedidos = manual.get(o["id"]) or modulos.modulos_pedidos(o["objeto"], itens.get(o["id"]))
         sit, faltam = modulos.situacao(pedidos, est)
         o["lcc"].update(sistema=sit, modulos_faltam=faltam, modulos=[m for m in pedidos if m != modulos.FORA])
+        o["grupo"] = assuntos.grupo(o["objeto"], pedidos, itens.get(o["id"]))
         o["titulo"] = rotulos.compra(o["objeto"], o["lcc"]["modulos"])
         o["quem"] = rotulos.orgao(o["orgao"], o.get("unidade"), o["municipio"], o.get("uf"))
 
@@ -352,7 +353,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
                c.orgao, c.unidade, c.municipio, c.ibge, c.modalidade, c.disputa, c.encerramento, c.link_origem,
                c.plataforma, c.cnpj, c.ano, c.seq, """ + VALOR_SQL + """ valor_estimado, c.srp, a.fase,
                c.valor_edital, c.valor_edital_tipo, c.valor_edital_meses, c.uf,
-               CASE WHEN c.descartada THEN 'descartadas' WHEN c.selecionada THEN 'selecionadas' ELSE 'radar' END, c.situacao,
+               c.visto_em, CASE WHEN c.descartada THEN 'descartadas' WHEN c.selecionada THEN 'selecionadas' ELSE 'radar' END, c.situacao,
                c.motivo_descarte
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
         WHERE c.encerramento > %(agora)s AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
@@ -373,7 +374,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
             continue
         o = dict(zip(["id", "objeto", "orgao", "unidade", "municipio", "ibge", "modalidade", "disputa", "encerramento",
                       "link", "plataforma", "cnpj", "ano", "seq", "valor", "srp", "fase", "valor_edital", "valor_edital_tipo",
-                      "valor_edital_meses", "uf", "lugar", "situacao", "motivo"], (r[0], r[2]) + tuple(r[4:])))
+                      "valor_edital_meses", "uf", "visto_em", "lugar", "situacao", "motivo"], (r[0], r[2]) + tuple(r[4:])))
         o["valor_pncp"] = o["valor"]
         o["valor"] = valor_edital.melhor(o["valor_pncp"], o["valor_edital"], o["valor_edital_tipo"])
         o["km"] = dist.get(o["ibge"])
@@ -437,6 +438,7 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     _marcar_lcc(conn, lista)
     mensal.marcar(conn, lista)
     lista.sort(key=lambda o: o["encerramento"])
+    ontem = (agora - timedelta(days=1)).date()
     onde = _no_mapa(conn, lista)
     lidas = {r[0]: r[1:] for r in conn.execute("""SELECT compra_id, dados->'presenca', dados->'lida' = 'true'::jsonb FROM exigencias_lidas
                                                   WHERE compra_id = ANY(%s)""", ([o["id"] for o in lista],)).fetchall()}
@@ -444,6 +446,7 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
         o["presencial"] = exigencias.presencial(*lidas.get(o["id"], (None, False)), o["modalidade"], o["objeto"])
         o["presenca"] = o["presencial"][3] if o["presencial"][0] == "sim" else ""
         o["tipo"] = tipo_compra(o["modalidade"])
+        o["nova"] = bool(o["visto_em"]) and o["visto_em"].astimezone(db.TZ).date() >= ontem   # chegou ao radar hoje ou ontem
         o["segundos"] = (o["encerramento"] - agora).total_seconds()
         o["prazo"] = o["situacao"].lower() if o["situacao"] in ("Revogada", "Anulada") else falta(o["encerramento"], agora)
         o["lat"], o["lon"] = onde.get(o["ibge"], (None, None))
