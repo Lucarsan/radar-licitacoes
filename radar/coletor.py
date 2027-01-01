@@ -70,7 +70,7 @@ def reler_paradas(conn, limite=60):
     achadas = []
     for cid, cnpj, ano, seq in pend:
         try:
-            c = pncp.compra(cnpj, ano, seq, tentativas=2)
+            c = pncp.compra(cnpj, ano, seq, tentativas=4)   # logo depois das listas o PNCP costuma responder 429
         except RuntimeError as ex:
             print("situação falhou", cid, ex, flush=True)
             continue
@@ -396,7 +396,7 @@ def rodar():
             print("portal CE (vencedor das cotações do Estado): %s com vencedor, %s falharam" % res)
             falhou = anx[1] + res[1]
             db.registrar_fonte(conn, "Licitaweb (Estado)", not falhou or (anx[0] + res[0]) > 0,
-                               f"{anx[0]} anexos, {res[0]} vencedores" + (f", {falhou} falharam" if falhou else ""), cid)
+                               f"{anx[0]} anexos, {res[0]} vencedores" + (f"; o portal do Estado não abriu {falhou} cotação(ões), tenta de novo em algumas horas" if falhou else ""), cid)
         except Exception as ex:
             conn = db.recuperar(conn)
             print("portal CE falhou:", ex)
