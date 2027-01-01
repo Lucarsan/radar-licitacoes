@@ -87,7 +87,8 @@ REGRAS = {
     # Nome de quem compra não conta: Assembleia Legislativa, Poder Legislativo, Escola Legislativa.
     "Gestão legislativa (proposituras, pautas, atas)": r"(?<!ASSEMBLEIA )(?<!ESCOLA )(?<!PODER )LEGISLATIV|PROPOSITUR|PAUTA",
     "Votação e presença eletrônica / painel": r"VOTACAO|SESSO(ES|AO) PLENARIA(?!S VIRTUA)|PAINEL ELETRONICO (DE VOTACAO|APREGOADOR)|PAINEL DE VOTACAO|PRESENCA (DIGITAL|ELETRONICA)|PRESENCA DOS (VEREADORES|PARLAMENTARES)",
-    "Transmissão de sessões": r"TRANSMISS|STREAMING",
+    "Transmissão de sessões": r"TRANSMISS(AO|OES)\b(?! (DE|DOS|DAS|SEGURA DOS|AUTOMATICA DOS) (DADOS|ARQUIVOS|INFORMACOES))"
+                              r"(?! E GUARDA DE DADOS)(?!, RECEPCAO)(?!: ?\d)(?! ONLINE E GRAVACAO DIGITAL DE VIDEO ?MONITORAMENTO)|STREAMING\b",
     "Administração tributária (IPTU, ISS, dívida ativa)": r"TRIBUT|IPTU|\bISS\b|DIVIDA ATIVA|ARRECADA",
     # NFS-e do município (emissão pelo contribuinte, ISS). Fora: NFC-e/NF-e de venda de produto (lojas Ceart do Estado).
     "NFS-e / nota fiscal eletrônica": r"NFS-?E\b|NOTAS? FISCA(L|IS)(?! ELETRONICAS? (DO CONSUMIDOR|\(NFE\)))",
@@ -99,7 +100,8 @@ REGRAS = {
                                                   r"|(SOFTWARE|SISTEMA)S? (INTEGRADO )?DE GESTAO (PARA |DO |DE )?(O |A )?(HOSPITAL|UNIDADES? DE SAUDE)"
                                                   r"|SOLUCAO INTEGRADA DE SOFTWARE[^|]{0,250}(HOSPITAL|UNIDADES DE SAUDE)"
                                                   r"|AUTOMACAO DE TODAS AS UNIDADES DE SAUDE|CONTAS MEDICAS|\bAIH|\bBPA\b",
-    "Regulação / agendamento / painel de chamada": r"REGULAC|AGENDAMENTO|PAINEL DE CHAMAD|SENHAS?",
+    "Regulação / agendamento / painel de chamada": r"REGULACAO(?! E FISCALIZACAO)|AGENDAMENTO|PAINEL DE CHAMAD"
+                                                   r"|(EMISSAO|CHAMADA|GERENCIA\w+|GESTAO|CONTROLE|PAINEL|FILAS?)( DE| E)? SENHAS|\d SENHAS",
     # "Indicadores" sozinho pegava painel orçamentário (Assaré, R2X), gestão escolar e proteção social: só o que é APS.
     "Atenção primária / e-SUS / indicadores": r"E-?SUS\b|ATENCAO PRIMARIA|ATENCAO BASICA|PREVINE|AGENTES? COMUNITARIOS? DE SAUDE"
                                               r"|INDICADORES DE SAUDE|NOVO FINANCIAMENTO DA APS|INTEGRADO COM (O )?PEC\b",
@@ -107,7 +109,7 @@ REGRAS = {
     # EAD e plataforma de conteúdo (Ipu), material didático, sala multissensorial (Pires Ferreira) e nome de secretaria.
     "Gestão escolar / educacional": r"GESTAO (INTEGRADA )?(ESCOLAR|EDUCACIONAL|ACADEMICA|PEDAGOGICA|DA (REDE|EDUCACAO|SECRETARIA DE EDUCACAO)|DE ACOES PEDAGOGICAS)"
                                     r"|ADMINISTRACAO ESCOLAR|(CONTROLE|SISTEMA|SOFTWARE) (ACADEMICO|ESCOLAR)|DIARIO (DIGITAL|ELETRONICO|ONLINE)\b|DIARIOS? (DE CLASSE|ESCOLAR)"
-                                    r"|MATRICULAS?\b|(MERENDA|ALIMENTACAO) ESCOLAR|(GESTAO|GERENCIAMENTO) D[EO] TRANSPORTE ESCOLAR|SOFTWARE EDUCACIONAL INTEGRADO",
+                                    r"|(PRE-?|REDE DE |GESTAO DE |CONTROLE DE )MATRICULAS?\b|MATRICULAS? (ESCOLAR|DIGITA|ON-?LINE|DE ALUNO|DOS ALUNO)|(MERENDA|ALIMENTACAO) ESCOLAR|(GESTAO|GERENCIAMENTO) D[EO] TRANSPORTE ESCOLAR|SOFTWARE EDUCACIONAL INTEGRADO",
     # "Assistência social" sozinho é nome de secretaria (que também compra GED, ponto, IA, Adobe...): só o que é
     # sistema do CadÚnico / SUAS.
     "Gestão da assistência social / CadÚnico": r"CADASTRO UNICO|CADUNICO|SISTEMAS INFORMATIZADOS DO \(?MINISTERIO DO DESENVOLVIMENTO"
@@ -129,6 +131,9 @@ _REGRAS = [(m, re.compile(p)) for m, p in REGRAS.items()]
 # Nome do órgão que contrata não é módulo pedido: "...junto à Secretaria de Educação" não pede gestão escolar.
 _ORGAO = re.compile(r"(SECRETARIAS?|FUNDOS?|FUNDACAO|AUTARQUIA|DEPARTAMENTO|COORDENADORIA)( MUNICIPA(L|IS))?( D[EOA]S?)? "
                     r"[A-Z ,]{0,60}?(EDUCAC\w*|SAUDE|ASSISTENCIA SOCIAL|MEIO AMBIENTE|OBRAS|INFRAESTRUTURA|FINANCAS|ADMINISTRACAO)")
+
+# A própria compra não é módulo de licitações nem de atas: "A presente licitação tem por objeto...", "detentora da ata de...".
+_ESTA_COMPRA = re.compile(r"(OBJETO D[AE]( PRESENTE)?|PRESENTE|DESTA|EDITAL D[AE]|EM) LICITACAO\b|DETENTORA DA ATA DE REGISTRO")
 
 # Consultoria de TI é hora de profissional: cita o portal que o órgão já tem, não compra um (Ipu, PNTP/ATRICON).
 _CONSULTORIA = re.compile(r"CONSULTORIA (TECNICA )?(ESPECIALIZADA )?EM (TI\b|TECNOLOGIA DA INFORMACAO)")
@@ -238,7 +243,7 @@ def modulos_pedidos(objeto, itens=""):
     """Módulos que a licitação pede, lidos no objeto e nos itens."""
     t = norm((objeto or "") + " | " + (itens or ""))
     so_consultoria = _CONSULTORIA.search(t) and not _LICENCA.search(t)
-    t = _ORGAO.sub(" ", t)
+    t = _ESTA_COMPRA.sub(" ", _ORGAO.sub(" ", t))
     return [m for m, p in _REGRAS if p.search(t) and not (so_consultoria and m in _DO_PORTAL)]
 
 

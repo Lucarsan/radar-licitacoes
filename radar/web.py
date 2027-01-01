@@ -441,7 +441,7 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     lidas = {r[0]: r[1:] for r in conn.execute("""SELECT compra_id, dados->'presenca', dados->'lida' = 'true'::jsonb FROM exigencias_lidas
                                                   WHERE compra_id = ANY(%s)""", ([o["id"] for o in lista],)).fetchall()}
     for o in lista:
-        o["presencial"] = exigencias.presencial(*lidas.get(o["id"], (None, False)), o["modalidade"])
+        o["presencial"] = exigencias.presencial(*lidas.get(o["id"], (None, False)), o["modalidade"], o["objeto"])
         o["presenca"] = o["presencial"][3] if o["presencial"][0] == "sim" else ""
         o["tipo"] = tipo_compra(o["modalidade"])
         o["segundos"] = (o["encerramento"] - agora).total_seconds()
