@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, exigencias, ganhas, grupos as assuntos, habilitacao, julgamento, match, mensal, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
+from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, equipe, exigencias, ganhas, grupos as assuntos, habilitacao, julgamento, match, mensal, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -1628,6 +1628,12 @@ def _detalhe_etapa(conn, cid, cfg):
                          (cid, cnpj)).fetchone()[0] if cnpj else None
     return dict(km=_distancias(conn, cfg).get(c["ibge"]), checklist=list(a[0] or []) if a else [], anotacoes=a[1] if a else None, proposta=a[2] if a else None, prazos=prazos,
                 link=c["link"], total=ganho or (a[2] if a else None), meses=c["valor_edital_meses"] or 12)
+
+
+@app.get("/equipe", response_class=HTMLResponse)
+def equipe_pagina(req: Request, u=Depends(usuario), conn=Depends(conexao)):
+    """Os agentes por área, com qual deles está cada licitação e a fila única do que depende de você."""
+    return render(req, "equipe.html", d=equipe.ler(conn, db.agora(), (_saude_cache() or {}).get("nivel")), estados=equipe.ESTADOS)
 
 
 @app.get("/ganhas", response_class=HTMLResponse)
