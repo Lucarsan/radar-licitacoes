@@ -77,7 +77,7 @@
         data-quem="{{ o.quem }}" data-falta="{{ o.prazo }}" data-busca="{{ o.busca }}">
         <span class="tt"><span class="nome">{{ o.titulo }}</span>{% if o.nova %} <em class="nova" title="Chegou ao radar hoje ou ontem">nova</em>{% endif %}</span><span class="vv">{{ brl(o.valor, 0) if o.valor else 'Sem valor' }}</span>
         <span class="oo">{{ o.quem }}{% if o.km %}, {{ o.km }} km{% endif %}</span><span class="mm" title="{{ o.mensal.explica }}">{% if o.mensal.valor %}<b>{{ brl(o.mensal.valor, 0) }}</b><i> por mês</i>{% endif %}{% for x in o.mensal.extras or [o.mensal.nota] %}<small>{{ x }}</small>{% endfor %}</span>
-        <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="pp p-{{ o.presencial[0] }}" title="{{ o.presencial[3] }}"><i>Presencial: </i><b>{{ o.presencial[1] }}</b>{% if o.presencial[2] %}<i>, </i><small>{{ o.presencial[2] }}</small>{% endif %}</span><span class="pz">{{ o.prazo }}<small>até {{ dt(o.encerramento) }}</small></span>
+        <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="pp p-{{ o.presencial[0] }}" title="{{ o.presencial[3] }}"><i>Presencial: </i><b>{{ o.presencial[1] }}</b>{% if o.presencial[2] %}<i>, </i><small>{{ o.presencial[2] }}</small>{% endif %}</span><span class="pz">{{ o.prazo }}<small>{{ 'sem data nova' if o.parada == 'suspensa' else 'pelo órgão' if o.parada else 'até ' ~ dt(o.encerramento) }}</small></span>
       </button>
       <button type="button" class="x tirar" aria-label="Descartar: {{ o.titulo }}, {{ o.quem }}" title="Descartar">&times;</button>
       <button type="button" class="motivo" title="Mudar o motivo" hidden></button></div>

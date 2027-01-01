@@ -229,7 +229,7 @@ def alertar(conn, enviar, painel=None, agora=None):
     agora = agora or db.agora()
     # a lista de prazos da licitação guarda uma cópia da data: acompanha quando o órgão muda
     conn.execute("""UPDATE prazos p SET quando = c.encerramento FROM compras c WHERE c.id = p.compra_id AND p.titulo = %s
-                    AND c.encerramento IS NOT NULL AND p.quando <> c.encerramento""", (FIM_ENVIO,))
+                    AND c.encerramento IS NOT NULL AND coalesce(c.situacao, '') <> 'Suspensa' AND p.quando <> c.encerramento""", (FIM_ENVIO,))
     com, _, lista = ler(conn, agora)
     ja = {(c, k): v for c, k, v in conn.execute("SELECT compra_id, chave, valor FROM calendario_avisos").fetchall()}
     n = 0

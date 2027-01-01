@@ -65,6 +65,11 @@ def itens(cnpj, ano, seq, tentativas=5):
     return out
 
 
+def compra(cnpj, ano, seq, tentativas=5):
+    """Uma contratação, no mesmo formato da lista de abertas."""
+    return get(f"{BASE}/consulta/v1/orgaos/{cnpj}/compras/{ano}/{seq}", tentativas)
+
+
 def arquivos(cnpj, ano, seq):
     return get(f"{BASE}/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/arquivos") or []
 

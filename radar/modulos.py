@@ -296,7 +296,7 @@ def abertas(conn, cfg, agora=None, ufs=None):
                CASE WHEN coalesce(c.valor_estimado, 0) = 0 THEN coalesce((SELECT nullif(sum(coalesce(nullif(x.valor_total, 0),
                     x.quantidade * x.valor_unit_est)), 0) FROM compra_itens x WHERE x.compra_id = c.id), c.valor_estimado)
                     ELSE c.valor_estimado END,
-               c.valor_edital, c.valor_edital_tipo, a.fase, m.modulos, c.notificado_sistema, c.uf
+               c.valor_edital, c.valor_edital_tipo, a.fase, m.modulos, c.notificado_sistema, c.uf, c.situacao
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
              LEFT JOIN sis_compra_modulos m ON m.compra_id = c.id
         WHERE c.encerramento > %s AND NOT c.descartada AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%s)
@@ -320,7 +320,7 @@ def abertas(conn, cfg, agora=None, ufs=None):
         sit, faltam = situacao(pedidos, est, terceiro)
         out.append(dict(id=r[0], objeto=r[2], orgao=r[4], unidade=r[5], municipio=r[6], modalidade=r[7], encerramento=r[8],
                         plataforma=r[9], cnpj=r[10], ano=r[11], seq=r[12], valor=valor_edital.melhor(r[13], r[14], r[15]),
-                        fase=r[16], modulos=pedidos, manual=manual, situacao=sit, faltam=faltam, notificado=r[18], uf=r[19],
+                        fase=r[16], modulos=pedidos, manual=manual, situacao=sit, faltam=faltam, notificado=r[18], uf=r[19], parada=db.parada(r[20]),
                         sem_atestado=[m for m in pedidos if m in est and est[m] != "cliente"]))
     out.sort(key=lambda o: o["encerramento"])
     return out

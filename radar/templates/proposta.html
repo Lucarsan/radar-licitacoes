@@ -8,7 +8,7 @@
 <section class="lic-cab">
   <div><div class="muted">{{ c.quem }}</div><h1>Proposta: {{ c.titulo }}</h1></div>
   <dl class="fatos">
-    <div><dt>Enviar até</dt><dd>{{ dt(c.encerramento) }}<small>{{ falta(c.encerramento, agora) }}</small></dd></div>
+    <div><dt>Enviar até</dt><dd>{% if c.parada %}{{ c.situacao }}<small>{{ 'sem data nova' if c.parada == 'suspensa' else 'pelo órgão' }}</small>{% else %}{{ dt(c.encerramento) }}<small>{{ falta(c.encerramento, agora) }}</small>{% endif %}</dd></div>
     <div><dt>Como vai</dt><dd>{% if pr.canal == 'email' %}Por e-mail{% elif pr.canal == 'presencial' %}Entrega no local{% else %}Pelo portal{% endif %}<small>{% if pr.canal == 'portal' %}{{ portal(c.plataforma, c.link) or 'veja no edital' }}{% elif pr.d.email %}pág. {{ pr.d.email.pagina }}{% endif %}</small></dd></div>
     <div><dt>Situação</dt><dd>{% if enviada %}Enviada em {{ dt(enviada) }}{% elif pr.aprovada %}Aprovada, falta enviar{% else %}Falta aprovar{% endif %}</dd></div>
   </dl>

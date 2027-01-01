@@ -28,7 +28,7 @@
   {% for o in lista %}
     {% set seg = (o.encerramento - agora).total_seconds() %}
     <tr>
-      <td class="nowrap"><b>{{ dt(o.encerramento) }}</b><div class="tiny {{ 'urg' if seg < 7 * 86400 else 'muted' }}">{{ falta(o.encerramento, agora) }}</div></td>
+      <td class="nowrap">{% if o.parada %}<b>{{ o.parada|capitalize }}</b><div class="tiny muted">sem data nova</div>{% else %}<b>{{ dt(o.encerramento) }}</b><div class="tiny {{ 'urg' if seg < 7 * 86400 else 'muted' }}">{{ falta(o.encerramento, agora) }}</div>{% endif %}</td>
       <td class="col-mun"><a class="mun" href="/compra/{{ o.id }}">{{ o.municipio }}</a>
         <div class="tiny muted">{{ o.orgao }}</div><div class="tiny muted">{{ o.modalidade }}</div></td>
       <td class="col-obj small" title="{{ o.objeto }}">{{ (o.objeto or '')[:200] }}{% if (o.objeto or '')|length > 200 %}…{% endif %}</td>

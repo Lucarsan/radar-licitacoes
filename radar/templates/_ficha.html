@@ -1,11 +1,11 @@
 {# O quadro da direita: tudo que ajuda a decidir se vale abrir a licitação. O título leva para a página dela. #}
 {% import "_abas.html" as ab %}
-{% set seg = (c.encerramento - agora).total_seconds() if c.encerramento else 0 %}
+{% set seg = (c.encerramento - agora).total_seconds() if c.encerramento and not c.parada else 10 ** 9 %}
 <div class="f-quem">{{ c.quem }}{% if c.km %}, {{ c.km }} km{% endif %}</div>
 <h2 class="f-tit"><a href="/compra/{{ c.id }}">{{ c.titulo }}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></h2>
 
 <div class="f-duo">
-  <div class="f-prazo {{ 'urg' if seg < 172800 }}"><b>{{ falta(c.encerramento, agora) }}</b><span>até {{ dt(c.encerramento) }}</span></div>
+  <div class="f-prazo {{ 'urg' if seg < 172800 }}">{% if c.parada %}<b>{{ c.situacao }}</b><span>{{ 'sem data nova' if c.parada == 'suspensa' else 'pelo órgão' }}</span>{% else %}<b>{{ falta(c.encerramento, agora) }}</b><span>até {{ dt(c.encerramento) }}</span>{% endif %}</div>
   <div><b>{{ brl(c.valor, 0) if c.valor else 'Sem valor' }}</b><span>
     {%- if c.valor_edital_tipo == 'meses' %}por {{ c.valor_edital_meses }} meses, lido no edital
     {%- elif c.valor_edital_tipo == 'diferente' %}o edital fala em {{ brl(c.valor_edital, 0) }}

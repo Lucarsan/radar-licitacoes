@@ -75,6 +75,16 @@ MIGRACOES = [
 ]
 # Licitação que o órgão cancelou continua no PNCP com o prazo aberto: não é oportunidade
 VIVA_SQL = "coalesce(c.situacao, '') NOT IN ('Revogada', 'Anulada')"
+# Suspensa: o PNCP continua mostrando o prazo antigo, que não vale mais. Pode voltar com data nova, então a selecionada não some
+# quando o prazo antigo passa
+SUSPENSA = "Suspensa"
+ABERTA_SQL = "(c.encerramento > %(agora)s OR (c.situacao = 'Suspensa' AND c.selecionada AND NOT c.descartada))"
+
+
+def parada(situacao):
+    """'suspensa', 'revogada' ou 'anulada' quando o órgão parou a licitação (o prazo do PNCP não vale); senão ''."""
+    return situacao.lower() if situacao in (SUSPENSA, "Revogada", "Anulada") else ""
+
 
 DOCS_PADRAO = [
     ("Habilitação jurídica", "Contrato social (última alteração consolidada)"),
