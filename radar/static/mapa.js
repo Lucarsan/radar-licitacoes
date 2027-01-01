@@ -9,7 +9,7 @@
   var celular = matchMedia("(max-width:900px)");
   var L = Array.prototype.map.call(document.querySelectorAll("#lista .car"), function (el) {
     var d = el.dataset;
-    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, presencial: d.presencial, titulo: el.querySelector(".nome").textContent, grupo: d.grupo, nova: !!d.nova, nomeTipo: el.querySelector(".dd2").textContent, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
+    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, impede: d.impede, presencial: d.presencial, titulo: el.querySelector(".nome").textContent, grupo: d.grupo, nova: !!d.nova, nomeTipo: el.querySelector(".dd2").textContent, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
       ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
       x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
   });
@@ -30,7 +30,7 @@
   /* Cada coluna: o que comparar e se o primeiro clique vai do maior para o menor. null = não se sabe: fica no fim nos dois sentidos. */
   var COLUNAS = {
     prazo: { v: function (o) { return o.seg; }, sobe: "Prazo mais curto primeiro", desce: "Prazo mais longo primeiro" },
-    presencial: { v: function (o) { return { nao: 0, depende: 1, sim: 2 }[o.presencial]; }, sobe: "As que dão para fazer tudo remoto primeiro", desce: "As que exigem ir até lá primeiro" },
+    presencial: { v: function (o) { return { nao: 0, depende: 1, sim: 2 }[o.presencial]; }, sobe: "As que nada impede primeiro", desce: "As que a LCC não consegue entrar primeiro" },
     valor: { v: function (o) { return o.valor || null; }, maior: true, sobe: "Menor valor primeiro", desce: "Maior valor primeiro" },
     mensal: { v: function (o) { return o.mes || null; }, maior: true, sobe: "Menor valor por mês primeiro", desce: "Maior valor por mês primeiro" },
     perto: { v: function (o) { return o.km; }, sobe: "Mais perto primeiro", desce: "Mais longe primeiro" },
@@ -114,7 +114,7 @@
       var q = g.itens.filter(function (o) { return o.tipo === t[0]; }).length;
       return q ? plural(q, t[1], t[2]) : "";
     }).filter(Boolean).join(", "));
-    pedaco(b, "gp", g.remotas ? plural(g.remotas, "remota", "remotas") : g.talvez ? g.talvez + " talvez" : "").title = g.remotas ? "Dão para fazer tudo de longe" : g.talvez ? "Nenhuma é toda remota com certeza; nestas o edital deixa dúvida" : "";
+    pedaco(b, "gp", g.remotas ? plural(g.remotas, "sem impedimento", "sem impedimento") : g.talvez ? g.talvez + " talvez" : "").title = g.remotas ? "Nada que exija ir lá antes de ganhar, nem equipe grande" : g.talvez ? "Nestas o edital deixa dúvida: conferir antes de entrar" : "";
     pedaco(b, "g4", g.valor ? curto(g.valor) : "sem valor");
     pedaco(b, "g5", g.mes ? reais(g.mes) : "").title = g.mes ? "Soma de " + g.comMes + " de " + g.itens.length + ": só as que dizem quanto pagam por mês" : "";
     pedaco(b, "g6" + (g.antes.seg < URGENTE ? " urg" : ""), g.antes.falta).title = g.itens.length > 1 ? "A que fecha antes" : "";
@@ -248,8 +248,8 @@
   function perguntar(o, botao) {
     descartando = o; dono = botao;
     var lido = document.getElementById("m-edital");
-    lido.hidden = !o.presenca;
-    lido.textContent = "Presença física no edital: " + o.presenca.charAt(0).toLowerCase() + o.presenca.slice(1) + ".";
+    lido.hidden = !o.impede;
+    lido.textContent = "O que impede: " + o.impede.charAt(0).toLowerCase() + o.impede.slice(1) + ".";
     prontos.textContent = "";
     usados.slice().sort(function (a, b) { return b.n - a.n; }).slice(0, 8).forEach(function (m) {
       var b = document.createElement("button");
@@ -293,7 +293,7 @@
       if (o.lugar === lugar && o.motivo === motivo) colocar(o, de, antes);
       avisar("Não deu para salvar. Tente de novo.");
     }));
-    if (!quieto) avisar(lugar === "selecionadas" ? "Foi para Selecionadas." : lugar === "descartadas" ? (de === lugar ? "Motivo trocado." : "Foi para o fim da lista.") : "Voltou ao radar.",
+    if (!quieto) avisar(lugar === "selecionadas" ? "Foi para Selecionadas." + (o.impede ? " Atenção, isto impede a LCC: " + o.impede.charAt(0).toLowerCase() + o.impede.slice(1) + "." : "") : lugar === "descartadas" ? (de === lugar ? "Motivo trocado." : "Foi para o fim da lista.") : "Voltou ao radar.",
       function () { levar(o, de, antes, true); });
   }
   function colocar(o, lugar, motivo) {

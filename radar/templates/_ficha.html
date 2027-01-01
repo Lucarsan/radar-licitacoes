@@ -1,5 +1,6 @@
 {# O quadro da direita: tudo que ajuda a decidir se vale abrir a licitação. O título leva para a página dela. #}
 {% import "_abas.html" as ab %}
+{% import "_impede.html" as im %}
 {% set seg = (c.encerramento - agora).total_seconds() if c.encerramento and not c.parada else 10 ** 9 %}
 <div class="f-quem">{{ c.quem }}{% if c.km %}, {{ c.km }} km{% endif %}</div>
 <h2 class="f-tit"><a href="/compra/{{ c.id }}">{{ c.titulo }}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></h2>
@@ -13,6 +14,7 @@
 </div>
 {% if c.valor %}<p class="f-mes"><b>{{ brl(c.mensal.valor, 0) ~ ' por mês, se ganharmos no valor máximo.' if c.mensal.valor else 'Por mês: ' ~ c.mensal.nota ~ '.' }}</b> {{ c.mensal.explica }}</p>{% endif %}
 
+{% if ex %}{{ im.impede(ex.entrada) }}{% endif %}
 <div class="acoes">
   <a class="btn pri" href="/compra/{{ c.id }}">Abrir licitação</a>
   {% if fase %}<span class="btn fav">{{ fase }}</span>

@@ -57,6 +57,7 @@
       {% elif sel.etapa in ('identificar', 'apontar') and not sel.fase %}
         {% if sel.ex and sel.ex.lida %}{% set p = sel.ex.presenca %}
         <dl class="et-decidir">
+          {% if sel.ex.entrada %}{% set en = sel.ex.entrada %}<div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(en.grau, 'talvez') }}"><dt>O que impede a LCC?</dt><dd>{% for x in en.impede or en.talvez %}{{ x.frase }}{% if x.pagina %} (pág. {{ x.pagina }}){% endif %}. {% else %}{{ 'Nada pela presença nem pela equipe.' if en.grau == 'nao' else 'Não deu para saber. Confira no edital.' }}{% endfor %}</dd></div>{% endif %}
           <div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(p.resposta, 'talvez') }}"><dt>Precisa ir lá?</dt><dd>{{ p.frase }}.{% if sel.km and p.resposta in ('sim', 'depende') %} Fica a {{ sel.km }} km de Fortaleza.{% endif %}</dd></div>
           {% if sel.ex.poc %}<div class="{{ {'sim': 'ruim', 'nao': 'bom'}.get(sel.ex.poc.exige, 'talvez') }}"><dt>Exige prova de conceito?</dt><dd>{{ sel.ex.poc.frase }}.{% for d in sel.ex.poc.detalhes if d.rotulo != 'Se não passar' %} {{ d.rotulo }}: {{ d.texto[:1]|lower ~ d.texto[1:] }}.{% endfor %}</dd></div>{% endif %}
           <div class="{{ 'ruim' if sel.docs_faltam else ('bom' if sel.lcc.juntar is not none else 'talvez') }}"><dt>A LCC entra hoje?</dt><dd>{% if sel.docs_faltam %}Não. Falta {{ sel.docs_faltam|join(', ') }}.{% elif sel.lcc.juntar is none %}Não achei a lista de documentos. Confira no edital.{% else %}Sim, os documentos estão em dia.{% endif %}</dd></div>
@@ -122,7 +123,7 @@
       <ul class="f-mods">
         {% for m in sel.modulos %}<li class="{{ 'nao' if m in sel.faltam or m in sel.montar else 'sim' }}">{{ m }}<span>{{ 'falta construir' if m in sel.faltam else ('serviço a contratar' if m in sel.montar else 'pronto') }}</span></li>{% endfor %}
         {% for d in sel.lcc.juntar or [] %}<li class="nao">{{ d[0]|upper }}{{ d[1:] }}<span>falta juntar</span></li>{% endfor %}
-        {% if sel.fase and sel.ex and sel.ex.presenca %}<li class="{{ 'nao' if sel.ex.presenca.resposta in ('sim', 'depende') }}">Ir até o local<span>{{ {'sim': 'exige', 'depende': 'depende', 'nao': 'não exige'}.get(sel.ex.presenca.resposta, 'não achei') }}</span></li>{% endif %}
+        {% if sel.fase and sel.ex and sel.ex.presenca %}<li class="{{ 'nao' if sel.ex.presenca.resposta in ('sim', 'depende') }}">Ir até o local<span>{{ {'sim': 'antes de ganhar', 'depende': 'conferir', 'nao': 'só depois do contrato' if sel.ex.entrada and (sel.ex.entrada.depois or sel.ex.entrada.depois_talvez) else 'não exige'}.get(sel.ex.presenca.resposta, 'não achei') }}</span></li>{% endif %}
         {% for x in sel.a_construir[:5] %}<li class="nao">{{ x.tipo or x.texto }}<span>falta construir</span></li>{% endfor %}
         {% for x in sel.por_fora[:5] %}<li class="nao">{{ x.tipo or x.texto }}<span>resolver por fora</span></li>{% endfor %}
       </ul>

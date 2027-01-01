@@ -111,12 +111,13 @@
 {% macro exig(x) %}<li><div><b>{{ x.tipo or x.texto }}{% if x.detalhe %}: {{ x.detalhe }}{% endif %}</b>{% if x.tipo %}<span class="tiny muted">“{{ x.texto }}”</span>{% endif %}<span class="small">{{ x.como }}{% if ven and not estudo and x.tipo == 'Tecnologia diferente da nossa' %} <a href="#perguntar">Ver o pedido pronto</a>{% endif %}</span></div><span class="tiny muted" title="{{ x.doc }}">pág. {{ x.pagina }}</span></li>{% endmacro %}
 <section class="panel" id="exigencias">
   <h2>O que o edital exige</h2>
+  {% if ex %}{% import "_impede.html" as im %}{{ im.impede(ex.entrada) }}{% endif %}
   {% if ex and ex.lida %}
   <h3>Precisa ir até lá?</h3>
   <div><b>{{ ex.presenca.frase }}</b></div>
   {% if c.km and c.km > 100 and ex.presenca.momentos|selectattr('nivel', 'equalto', 'obriga')|selectattr('momento', 'in', ('fixo', 'geral', 'escritorio'))|list %}<div class="small">Fica a {{ c.km }} km de Fortaleza em linha reta. Só fecha com alguém de lá, e isso entra no preço.</div>{% endif %}
   {% if ex.presenca.momentos %}<ul class="exig">{% for m in ex.presenca.momentos %}<li><div><b>{{ m.nome }}</b><span class="tiny muted">“{{ m.trecho }}”</span></div>
-    <span class="badge {{ 'b-bad' if m.nivel == 'obriga' else 'b-warn' if m.nivel in ('depende', 'nao_diz') }}">{{ {'obriga': 'Obrigatório', 'depende': 'Se chamarem', 'nao_diz': 'Não diz onde', 'facultativa': 'Opcional'}[m.nivel] }}</span><span class="tiny muted" title="{{ m.doc }}">pág. {{ m.pagina }}</span></li>{% endfor %}</ul>{% endif %}
+    <span class="badge {{ 'b-bad' if m.nivel == 'obriga' and m.momento in ('sessao', 'visita', 'poc') else 'b-warn' if m.nivel in ('depende', 'nao_diz') }}">{{ {'obriga': 'Obrigatório' if m.momento in ('sessao', 'visita', 'poc') else 'Depois do contrato', 'depende': 'Se chamarem', 'nao_diz': 'Não diz onde', 'facultativa': 'Opcional'}[m.nivel] }}</span><span class="tiny muted" title="{{ m.doc }}">pág. {{ m.pagina }}</span></li>{% endfor %}</ul>{% endif %}
   {% if ex.poc %}<h3 id="poc">Exige prova de conceito (POC)?</h3>
   <div><b>{{ ex.poc.frase }}</b>{% if ex.poc.exige == 'nao_achei' %} <span class="small muted">Procurei também por amostra e demonstração do sistema.</span>{% endif %}</div>
   {% if ex.poc.trecho %}<div class="tiny muted">“{{ ex.poc.trecho }}” <span title="{{ ex.poc.doc }}">pág. {{ ex.poc.pagina }}</span></div>{% endif %}

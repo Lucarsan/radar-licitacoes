@@ -26,11 +26,11 @@ import time
 import zipfile
 from collections import Counter, defaultdict
 
-from . import avisos, db, habilitacao, papelada, poc, proposta, vencer
+from . import avisos, db, entrada, habilitacao, papelada, poc, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 10   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 11   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -210,7 +210,8 @@ _SESSAO = re.compile(r"SESSAO PUBLICA,? PRESENCIAL|LANCES VERBAIS|(DISPENSA|PREG
                      r"|^\W*(PREGAO|DISPENSA) PRESENCIAL (N|ELE)")
 _VISITOU = re.compile(r"DECLARACAO[^.;]{0,60}QUE VISITOU")
 _VISITA = re.compile(r"VISITAS? TECNICAS?|QUE VISITOU O LOCAL|VISTORIA (TECNICA|PREVIA|DO LOCAL|DAS INSTALACOES|OBRIGATORIA)|(REALIZAR|REALIZACAO D[AE]|EXIGENCIA DE|EXIGIDA|EXIGIDO A) VISTORIA")
-_VISITA_NAO = re.compile(r"NAO (SERA|HAVERA|HA|E|SE)[^.;]{0,60}(VISIT|VISTORIA|AVALIACAO PREVIA)|FACULTA|PODERA(O)? (SER )?(REALIZA|AGENDA)|OPCAO PELA NAO|INTERESSAD[AO]S? PODERA|CASO (O|A|OS|AS) (LICITANTE|INTERESSAD)[^.;]{0,30}OPT|NAO REALIZACAO|SUBSTITUI")
+_VISITA_NAO = re.compile(r"NAO (E |SERA |SERAO |SAO |CONSTITU\w+ |HA |HAVERA |A )?[^.;]{0,25}OBRIGAT|FACULDADE|DECLIN|CASO OPTE|ALTERNATIVAMENTE|DISPENSA D[AE] VISITA|INDEPENDENTEMENTE D|SE NECESSARIO|QUANDO REALIZADA|DEPENDERA DE SOLICITACAO|NAO (SERA|HAVERA|HA|E|SE)[^.;]{0,60}(VISIT|VISTORIA|AVALIACAO PREVIA)|FACULTA|PODERA(O)? (SER )?(REALIZA|AGENDA)|OPCAO PELA NAO|INTERESSAD[AO]S? PODERA|CASO (O|A|OS|AS) (LICITANTE|INTERESSAD)[^.;]{0,30}OPT|NAO REALIZACAO|SUBSTITUI")
+_VISITA_DEPOIS = re.compile(r"CONTRATAD[AO]S?\b[^.;]{0,60}(DEVE|REALIZA|EFETUA)|(FACILITAR|PERMITIR) [^.;]{0,40}CONTRATANTE|HORAS? DE VISITA|POS[- ]SISTEMA|SUPORTE|ATENDIMENTO|SEM CUSTO|A CADA \w+|MENSA(L|IS)|DATACENTER|DATA CENTER|MONITOR|DA CONTRATANTE PARA FINS")
 _POC = re.compile(r"PROVA ?DE CONCEITO|\bPOC\b|AVALIACAO DE CONFORMIDADE|\bA DEMONSTRACAO (PODERA|DEVERA|SERA)|DEMONSTRACAO FOR PRESENCIAL|DEMONSTRACAO (TECNICA|PRATICA|D[EOA]S? (SISTEMA|SOFTWARE|SOLUCAO|FUNCIONALIDADE))|SESSAO DE DEMONSTRACAO|TESTE DE CONFORMIDADE")
 _POC_NAO = poc.NAO
 _FIXO = re.compile(r"(\d{1,2}|UMA|DUAS|TRES|QUATRO|CINCO)\)? ?(\([A-Z]+\) ?)?(VEZES|DIAS) (POR|NA) SEMANA|TECNICOS? RESIDENTES?"
@@ -244,6 +245,8 @@ def _presenca(cls):
         if not funcao and _SESSAO.search(n) and not re.search(r"ELETRONICA?,? PRESENCIA|NAO (SERA|HAVERA)|JUSTIFIC|\bATA\b|CIRCUNSTANCIAD|LEIL(AO|OEIRO)|INTERATIVIDADE", n):
             por("sessao", "obriga", c)
             continue
+        if not funcao and _VISITA.search(n) and _VISITA_DEPOIS.search(n):
+            continue   # visita de quem já foi contratado
         if not funcao and _VISITA.search(n):
             nivel = "nao" if re.search(r"(NAO (SERA|HAVERA|HA)|AUSENCIA DE|SEM EXIGENCIA)[^.;]{0,60}(VISIT|VISTORIA|AVALIACAO)", n) and "FACULT" not in n else \
                 "facultativa" if _VISITA_NAO.search(n) else \
@@ -252,7 +255,7 @@ def _presenca(cls):
             if nivel:
                 por("visita", nivel, c)
             continue
-        if _ESCRITORIO.search(n) and not funcao and not re.search(r"SITUAD|INSCRIT|SUA SEDE|SEDE LOCAL", n):
+        if _ESCRITORIO.search(n) and not funcao and not re.search(r"SITUAD|INSCRIT|SUA SEDE|SEDE LOCAL|FAZENDA|REGULARIDADE", n):
             por("escritorio", "depende" if _SE_PRECISAR.search(n) else "obriga", c)
             continue
         if _PREPOSTO.search(n):
@@ -303,6 +306,8 @@ def _resumir_presenca(achados):
     momentos = []
     for k, nome in MOMENTOS:
         lista = sorted(por_momento.get(k, []), key=lambda a: -_FORCA[a["nivel"]])
+        if k == "visita" and any(a["nivel"] in ("facultativa", "nao") for a in lista):
+            lista = [a for a in lista if a["nivel"] in ("facultativa", "nao")]   # uma frase que libera vale mais que as regras de quem for
         if lista and lista[0]["nivel"] not in ("remoto", "nao"):
             a = lista[0]
             detalhe = _vezes(a["trecho"]) if k == "fixo" else ""
@@ -332,14 +337,6 @@ def _resumir_presenca(achados):
     return dict(resposta=resposta, frase=frase, momentos=momentos)
 
 
-_SEM_PREPOSTO = re.compile(r"\bNAO (NECESSIT|PRECIS|SERA|E |HAVERA|HA )|DISPENSAD|DISPENSA-SE")
-
-
-def _preposto_la(p):
-    """O edital pede representante no local (e não diz que dispensa)."""
-    return any(m["momento"] == "preposto" and not _SEM_PREPOSTO.search(norm(m["trecho"])) for m in p.get("momentos", []))
-
-
 # o que o objeto compra diz se dá para fazer daqui, mesmo quando o edital não fala em presença
 _NO_LOCAL = re.compile(r"\bAERONAVES?\b|AEROLEVANTAMENTO|TOPOGRAF|ROBOTICA EDUCACIONAL|RECADASTRAMENTO IMOBILIARIO|PESQUISA DE CAMPO|DADOS EM CAMPO"
                        r"|CONFERENCIA TECNICA EM CAMPO|EXECUCAO DAS OBRAS|DOCUMENTOS[/ A-Z]{0,12} FISICOS|MANUTENCAO[^;]{0,120}\bPECAS\b"
@@ -350,62 +347,37 @@ _PELA_INTERNET = re.compile(r"SOFTWARE|\bSISTEMAS? (DE|WEB|INFORMAT|INTEGRAD)|\b
 
 
 def _pelo_objeto(p, objeto):
-    """Edital calado não é "tudo remoto": olha o que está sendo comprado."""
-    o = norm(objeto or "")
-    o = re.sub(r"SISTEMA DE REGISTRO DE( PRECOS?)?", " ", o)
-    if not o or p["resposta"] == "sim":
-        return p
+    """Edital calado não é "tudo remoto": olha o que está sendo comprado. (presença, nome do que é feito lá, se é certo)"""
+    o = re.sub(r"SISTEMA DE REGISTRO DE( PRECOS?)?", " ", norm(objeto or ""))
     if _NO_LOCAL.search(o):
-        return dict(p, resposta="sim", curto="o serviço é no local", frase="Sim: pelo objeto, o serviço é feito no local")
+        return p, "o serviço, pelo objeto", True
     if p["resposta"] == "nao" and _EQUIPAMENTO.search(o):
-        return dict(p, resposta="depende", curto="tem equipamento", frase="Talvez: tem equipamento, e o edital não diz se precisamos ir instalar")
+        return p, "instalar equipamento", False
     if p["resposta"] == "nao" and "nada no edital" in p["frase"]:
         if _PELA_INTERNET.search(o):
-            return dict(p, frase="Não: o edital não pede presença e o serviço é entregue pela internet")
-        return dict(p, resposta="nao_achei", curto="o edital não diz", frase="O edital não diz se dá para fazer à distância: perguntar ao órgão")
-    return p
+            return dict(p, frase="Não: o edital não pede presença e o serviço é entregue pela internet"), "", False
+        return dict(p, calado=True, frase="O edital não fala em presença nem diz se dá para fazer à distância: perguntar ao órgão"), "", False
+    return p, "", False
 
 
-def acertar_presenca(p, modalidade="", objeto=""):
-    """O que foi lido, sem contradizer o resto: licitação presencial sempre exige ir, e "não" não vale quando o edital pede
-    representante no local ou quando o próprio objeto é serviço no local."""
-    p = _pelo_objeto(p, objeto)
-    if "PRESENCIAL" in norm(modalidade or "") and not any(m["momento"] == "sessao" and m["nivel"] == "obriga" for m in p["momentos"]):
-        resto = p["frase"].split("receber: ", 1)[1] if p["resposta"] == "sim" else ""
-        return dict(p, resposta="sim", frase="Sim, antes de receber: a disputa é no local" + (f". Também {resto}" if resto else ""))
-    if p["resposta"] == "nao" and _preposto_la(p):
-        return dict(p, resposta="depende", frase="Pode ser chamado: representante no local")
-    return p
-
-
-PRESENCIAL = dict(nao="Não", depende="Talvez", sim="Sim", sem="Sem resposta", ler="Ainda não lido")
-_MAIS_PESA = ("geral", "fixo", "escritorio", "sessao", "visita", "poc", "implantacao", "treinamento", "suporte", "reuniao", "preposto")
-
-
-def presencial(p, lida, modalidade="", objeto=""):
-    """Coluna Presencial da lista: (grau, resposta, detalhe curto, frase inteira). Só diz "Não" quando o edital foi lido e dá para
-    fazer tudo remoto; p None = o robô ainda não leu."""
-    no_local = "PRESENCIAL" in norm(modalidade or "")
-    if (not p or not lida) and not no_local:
-        g, curto, frase = ("sem", "abrir o edital", "Os arquivos são imagem e não deu para ler") if p else ("ler", "", "O robô ainda vai ler este edital")
-        return g, PRESENCIAL[g], curto, frase
-    p = acertar_presenca(p or dict(resposta="nao_achei", frase="", momentos=[]), modalidade, objeto)
-    g = {"nao_achei": "sem"}.get(p["resposta"], p["resposta"])
-    if g == "nao":
-        curto = "tudo remoto"
-    elif g == "sem":
-        curto = p.get("curto") or "só tem o aviso"
-    elif p.get("curto") and not no_local:
-        curto = p["curto"]
-    else:
-        niveis = ("obriga",) if g == "sim" else ("depende", "nao_diz")
-        ks = {m["momento"] for m in p["momentos"] if m["nivel"] in niveis and (m["momento"] != "preposto" or _preposto_la(p))}
-        ks |= {"sessao"} if no_local else set()
-        if len(ks) > 1:
-            ks.discard("preposto")
-        nomes = [_FRASE[k] for k in _MAIS_PESA if k in ks]
-        curto = " e ".join(nomes) if len(nomes) < 3 else f"{nomes[0]}, {nomes[1]} e mais {len(nomes) - 2}"
-    return g, PRESENCIAL[g], curto, p["frase"]
+def para_entrar(p, lida, modalidade="", objeto="", poc=None, equipe=None, km=None):
+    """O que impede a LCC de entrar (antes de ganhar) separado do que só vem com o contrato. p None = o robô ainda não leu.
+    {impede, talvez, depois, depois_talvez, grau, resposta, curto, frase, presenca}"""
+    if not p:
+        a = entrada.avaliar(None, None, None, modalidade, km)
+        g = ("sim", entrada.SIM["sim"], "disputa no local") if a["impede"] else ("ler", entrada.SIM["ler"], "")
+        frase = entrada.frase(a) or "O robô ainda vai ler este edital"
+        return dict(a, grau=g[0], resposta=g[1], curto=g[2], frase=frase, presenca=dict(resposta="nao_achei", frase=frase, momentos=[]))
+    p, la, certo = _pelo_objeto(p, objeto)
+    a = entrada.avaliar(p, poc if lida else None, equipe if lida else None, modalidade, km)
+    if la and not a["depois"] and (certo or not a["depois_talvez"]):
+        (a["depois"] if certo else a["depois_talvez"]).append(la)
+    grau, resposta, curto = entrada.coluna(a, p["resposta"], lida, p.get("calado"))
+    frase = entrada.frase(a) or ("Os arquivos são imagem e não deu para ler" if not lida else p["frase"])
+    # a resposta da presença olha só as idas: equipe grande impede, mas não é viagem
+    idas = [x for x in a["impede"] if x["tipo"] != "equipe"], [x for x in a["talvez"] if x["tipo"] != "equipe"]
+    r = "sim" if idas[0] else "depende" if idas[1] else "nao_achei" if p["resposta"] == "nao_achei" or p.get("calado") or not lida else "nao"
+    return dict(a, grau=grau, resposta=resposta, curto=curto, frase=frase, presenca=dict(p, resposta=r, frase=frase))
 
 
 # ------------------------------------------------------------------ pagamento
@@ -733,7 +705,7 @@ def analisar(docs, uf="CE", catalogo=None):
         contradicoes.append(dict(frase=f"Pagamento: a pág. {a['pagina']} diz {a['prazo']} e a pág. {b['pagina']} diz {b['prazo']}", a=a["trecho"], b=b["trecho"]))
     if prova.get("contradiz"):
         contradicoes.append(dict(frase=prova["contradiz"], a="", b=""))
-    return dict(lida=lida, capa=avisos.capa(cls), disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500], sem_atestado=_sem_atestado(cls), poc=prova,
+    return dict(lida=lida, capa=avisos.capa(cls), disputa=vencer.ler(cls) if lida else {}, papelada=papelada.ler(cls), proposta=proposta.ler(cls, docs) if lida else {}, presenca=presenca, equipe=entrada.ler_equipe(cls), pagamento=pagamento, contradicoes=contradicoes, servicos=servicos, funcoes=funcoes[:1500], sem_atestado=_sem_atestado(cls), poc=prova,
                 paginas=sum(len(p) for _, p in docs))
 
 
@@ -786,7 +758,7 @@ def _juntar(dados, feito):
     exig.sort(key=lambda x: _ORDEM.index(x["situacao"]))
     cont = Counter(x["situacao"] for x in exig)
     d = dados.get("disputa") or {}
-    return dict(sem_atestado=dados.get("sem_atestado"), poc=dados.get("poc"), pesa=[x for t in PESA for x in exig if x.get("tipo") == t],
+    return dict(sem_atestado=dados.get("sem_atestado"), poc=dados.get("poc"), equipe=dados.get("equipe"), pesa=[x for t in PESA for x in exig if x.get("tipo") == t],
                 meses=(d.get("vigencia") or {}).get("meses"), totais=[t["valor"] for t in d.get("totais", [])], lida=dados["lida"], presenca=dados["presenca"], pagamento=dados["pagamento"], contradicoes=[c["frase"] for c in dados["contradicoes"]],
                 exigencias=exig, contagem={k: cont[k] for k in _ORDEM if cont[k]}, paginas=dados.get("paginas"), papelada=dados.get("papelada"))
 
@@ -803,8 +775,12 @@ def resumo(conn, ids):
         "SELECT m.nome, r.texto, r.feito FROM sis_requisitos r JOIN sis_modulos m ON m.id = r.modulo_id").fetchall()}
     out = {cid: _juntar(d, feito) for cid, d in linhas}
     capas = {cid: d.get("capa") for cid, d in linhas}
-    for cid, fim, numero, ano, modalidade, objeto in conn.execute("SELECT id, encerramento, numero, ano, modalidade, objeto FROM compras WHERE id = ANY(%s)", (list(out),)).fetchall():
-        out[cid]["presenca"] = acertar_presenca(out[cid]["presenca"], modalidade, objeto)
+    compras = conn.execute("SELECT id, encerramento, numero, ano, modalidade, objeto, ibge FROM compras WHERE id = ANY(%s)", (list(out),)).fetchall()
+    dist = db.distancias(conn, "2304400", [c[6] for c in compras if c[6]])
+    for cid, fim, numero, ano, modalidade, objeto, ibge in compras:
+        x = out[cid]
+        x["entrada"] = para_entrar(x["presenca"], x["lida"], modalidade, objeto, x["poc"], x["equipe"], dist.get(ibge))
+        x["presenca"] = x["entrada"]["presenca"]
         out[cid]["contradicoes"] = avisos.diferencas(capas[cid], fim, numero, ano) + out[cid]["contradicoes"]
     return out
 

@@ -401,8 +401,8 @@ def _distancias(conn, cfg):
 
 
 # (valor, nome, aparece no menu). O "-" é o sentido contrário: vem do segundo clique no título da coluna
-ORDENS_SERV = [("prazo", "Prazo mais curto", 1), ("-prazo", "Prazo mais longo", 0), ("presencial", "Remotas primeiro", 1),
-               ("-presencial", "Presenciais primeiro", 0), ("valor", "Maior valor", 1), ("-valor", "Menor valor", 0),
+ORDENS_SERV = [("prazo", "Prazo mais curto", 1), ("-prazo", "Prazo mais longo", 0), ("presencial", "O que dá para entrar primeiro", 1),
+               ("-presencial", "O que impede primeiro", 0), ("valor", "Maior valor", 1), ("-valor", "Menor valor", 0),
                ("mensal", "Maior valor por mês", 1), ("-mensal", "Menor valor por mês", 0), ("perto", "Mais perto", 1),
                ("-perto", "Mais longe", 0), ("titulo", "Licitação, A a Z", 0), ("-titulo", "Licitação, Z a A", 0),
                ("orgao", "Órgão, A a Z", 0), ("-orgao", "Órgão, Z a A", 0), ("tipo", "Tipo, A a Z", 0), ("-tipo", "Tipo, Z a A", 0)]
@@ -440,11 +440,12 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     lista.sort(key=lambda o: (bool(db.parada(o["situacao"])), o["encerramento"] or agora))
     ontem = (agora - timedelta(days=1)).date()
     onde = _no_mapa(conn, lista)
-    lidas = {r[0]: r[1:] for r in conn.execute("""SELECT compra_id, dados->'presenca', dados->'lida' = 'true'::jsonb FROM exigencias_lidas
+    lidas = {r[0]: r[1:] for r in conn.execute("""SELECT compra_id, dados->'presenca', dados->'lida' = 'true'::jsonb, dados->'poc', dados->'equipe' FROM exigencias_lidas
                                                   WHERE compra_id = ANY(%s)""", ([o["id"] for o in lista],)).fetchall()}
     for o in lista:
-        o["presencial"] = exigencias.presencial(*lidas.get(o["id"], (None, False)), o["modalidade"], o["objeto"])
-        o["presenca"] = o["presencial"][3] if o["presencial"][0] == "sim" else ""
+        presenca, lida, poc, equipe = lidas.get(o["id"], (None, False, None, None))
+        o["entrada"] = exigencias.para_entrar(presenca, lida, o["modalidade"], o["objeto"], poc, equipe, o["km"])
+        o["impede"] = ". ".join(x["frase"] for x in o["entrada"]["impede"])
         o["tipo"] = tipo_compra(o["modalidade"])
         o["nova"] = bool(o["visto_em"]) and o["visto_em"].astimezone(db.TZ).date() >= ontem   # chegou ao radar hoje ou ontem
         o["parada"] = db.parada(o["situacao"])

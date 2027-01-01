@@ -1,54 +1,84 @@
-"""Coluna Presencial da lista de oportunidades: só diz "Não" quando dá mesmo para fazer tudo remoto."""
-from radar.exigencias import acertar_presenca, presencial
+"""O que impede a LCC de entrar: só o que é exigido antes de ganhar, e equipe grande. Depois do contrato não impede."""
+from radar.exigencias import analisar, para_entrar
 
 
 def _p(resposta, *momentos, frase="x"):
-    return dict(resposta=resposta, frase=frase, momentos=[dict(momento=m, nivel=n, trecho=t) for m, n, t in momentos])
+    return dict(resposta=resposta, frase=frase, momentos=[dict(momento=m, nivel=n, trecho=t, pagina=1) for m, n, t in momentos])
 
 
-def test_sem_leitura_nunca_parece_remoto():
-    assert presencial(None, False, "Dispensa")[0] == "ler"
-    assert presencial(_p("nao_achei"), False, "Dispensa")[0] == "sem"
-    assert presencial(_p("depende", ("treinamento", "depende", "")), False, "Dispensa")[0] == "sem"
-    assert presencial(_p("nao_achei"), True, "Dispensa")[:2] == ("sem", "Sem resposta")
+def ve(*a, **k):
+    r = para_entrar(*a, **k)
+    return r["grau"], r["curto"]
 
 
-def test_remoto_talvez_e_sim():
-    assert presencial(_p("nao"), True, "Dispensa")[:3] == ("nao", "Não", "tudo remoto")
-    assert presencial(_p("nao", ("visita", "facultativa", "")), True)[0] == "nao"
-    assert presencial(_p("depende", ("suporte", "depende", ""), ("preposto", "depende", "preposto no local da obra")), True)[:3] == ("depende", "Talvez", "suporte")
-    sim = _p("sim", ("sessao", "obriga", ""), ("geral", "obriga", ""), ("suporte", "obriga", ""), ("treinamento", "depende", ""))
-    assert presencial(sim, True)[:3] == ("sim", "Sim", "todo o serviço, disputa e mais 1")
+def test_sem_leitura_nunca_parece_livre():
+    assert ve(None, False, "Dispensa")[0] == "ler"
+    assert ve(_p("nao_achei"), False, "Dispensa")[0] == "sem"
+    assert ve(_p("depende", ("treinamento", "depende", "")), False, "Dispensa")[0] == "sem"
+    assert ve(_p("nao_achei"), True, "Dispensa") == ("sem", "só tem o aviso")
 
 
-def test_pregao_presencial_e_sempre_sim():
-    assert presencial(None, False, "Pregão - Presencial")[:3] == ("sim", "Sim", "disputa")
-    p = acertar_presenca(_p("depende", ("suporte", "depende", "")), "Pregão - Presencial")
-    assert p["resposta"] == "sim" and "disputa" in p["frase"]
-    assert presencial(_p("nao"), True, "Pregão - Eletrônico")[0] == "nao"
+def test_depois_do_contrato_nao_impede():
+    assert ve(_p("nao"), True, "Dispensa") == ("nao", "tudo remoto")
+    r = para_entrar(_p("sim", ("suporte", "obriga", ""), ("treinamento", "obriga", ""), ("geral", "obriga", "")), True, "Dispensa")
+    assert (r["grau"], r["curto"]) == ("nao", "ir lá só se ganhar") and r["frase"].startswith("Só se ganhar: ")
+    assert r["presenca"]["resposta"] == "nao"
+    assert ve(_p("depende", ("suporte", "depende", "")), True, "Dispensa") == ("nao", "ir lá só se ganhar e chamarem")
 
 
-def test_representante_no_local():
-    pede = ("preposto", "depende", "Manter preposto aceito pela Administração no local da obra ou do serviço")
-    dispensa = ("preposto", "depende", "O Contratado não necessitará manter preposto da empresa no local da execução do objeto")
-    assert presencial(_p("nao", pede), True)[:3] == ("depende", "Talvez", "representante no local")
-    assert presencial(_p("nao", dispensa), True)[0] == "nao"
+def test_antes_de_ganhar_impede():
+    r = para_entrar(_p("sim", ("visita", "obriga", ""), ("suporte", "obriga", "")), True, "Dispensa")
+    assert (r["grau"], r["curto"]) == ("sim", "visita técnica obrigatória")
+    assert r["frase"] == "Sim, antes de ganhar: visita técnica obrigatória. Depois do contrato: suporte"
+    assert ve(_p("nao", ("visita", "facultativa", "")), True)[0] == "nao"
+    assert ve(_p("sim", ("visita", "obriga", "")), True, km=20)[0] == "depende"   # perto de Fortaleza dá para ir
 
 
-def test_edital_calado_nao_e_tudo_remoto():
-    """Manutenção de avião (Polícia Civil do RS) saiu como "Não, tudo remoto" porque o edital não usa a palavra presencial."""
+def test_pregao_presencial_impede_e_eletronico_nao():
+    assert ve(None, False, "Pregão - Presencial") == ("sim", "disputa no local")
+    assert ve(_p("depende", ("suporte", "depende", "")), True, "Pregão - Presencial")[0] == "sim"
+    assert ve(_p("sim", ("sessao", "obriga", "")), True, "Pregão - Eletrônico")[0] == "nao"
+    assert ve(_p("sim", ("sessao", "obriga", "")), True, "Dispensa") == ("sim", "disputa no local")
+
+
+def test_demonstracao_pelo_lugar():
+    poc = lambda onde, t="": dict(exige="sim", onde=onde, pagina=3, trecho=t, doc="TR", detalhes=[])  # noqa: E731
+    assert ve(_p("nao"), True, "", "", poc("local")) == ("sim", "demonstração no local")
+    assert ve(_p("nao"), True, "", "", poc("nao_diz"))[0] == "depende"
+    assert ve(_p("nao"), True, "", "", poc("internet"))[0] == "nao"
+    assert ve(_p("nao"), True, "", "", poc("local", "ocorrerá preferencialmente de forma presencial"))[0] == "depende"
+
+
+def test_edital_calado_usa_o_objeto():
+    """Manutenção de avião saiu como "tudo remoto" porque o edital não usa a palavra presencial."""
     calado = _p("nao", frase="Não: a disputa é pela internet (pág. 1) e nada no edital pede presença")
-    def ve(obj, p=calado):
-        return presencial(p, True, "Dispensa", obj)[:3]
-    assert ve("Manutenção preventiva e corretiva, com peças, das aeronaves Baron 58") == ("sim", "Sim", "o serviço é no local")
-    assert ve("Locação de relógios de ponto com software") == ("depende", "Talvez", "tem equipamento")
-    assert ve("Administração de benefícios de vale-refeição") == ("sem", "Sem resposta", "o edital não diz")
-    assert ve("Licença de uso de sistema de gestão em nuvem") == ("nao", "Não", "tudo remoto")
-    assert ve("Recadastramento imobiliário do município", _p("nao", frase="Não: o edital aceita o serviço à distância"))[0] == "sim"
+    def o(obj):
+        return ve(calado, True, "Dispensa", obj)
+    assert o("Manutenção preventiva e corretiva, com peças, das aeronaves Baron 58") == ("nao", "ir lá só se ganhar")
+    assert o("Locação de relógios de ponto com software") == ("nao", "ir lá só se ganhar e chamarem")
+    assert o("Administração de benefícios de vale-refeição") == ("nao", "não fala em presença")
+    assert o("Licença de uso de sistema de gestão em nuvem") == ("nao", "tudo remoto")
+
+
+def _eq(*ts):
+    return analisar([("TR", ["\n".join(ts)])], "SP")["equipe"]
+
+
+def test_equipe():
+    e = _eq("Equipe composta por, pelo menos, 10 (dez) técnicos previdenciários aptos a atuarem no processo de auditoria.")
+    assert e["n"] == 10
+    assert ve(_p("nao"), True, "", "", None, e) == ("sim", "equipe de 10 pessoas")
+    assert ve(_p("nao"), True, "", "", None, dict(e, n=2))[0] == "depende"
+    assert para_entrar(_p("nao"), True, "", "", None, e)["presenca"]["resposta"] == "nao"   # equipe não é viagem
+    assert _eq("Serão contratados 368 Postos de Serviço-mês.", "Desenvolvimento por equipe alocada 16 profissionais simultâneos;")["n"] == 16
+    assert _eq("O sistema deve permitir cadastrar equipe composta por no mínimo 5 técnicos.") is None
+    assert _eq("A contratada deverá realizar treinamento para no mínimo 20 funcionários da Prefeitura.") is None
+    assert _eq("Serviço sem dedicação exclusiva de mão de obra.") is None
 
 
 def test_visita_e_base_na_regiao():
-    from radar.exigencias import analisar
     d = analisar([("TR", ["a) Declaração do licitante de que visitou o local designado, com pleno conhecimento da área.\n"
                           "3.9 Serão admitidas propostas de empresas que possuam base operacional para atendimento do objeto localizadas em um raio de até 500 km da base da CONTRATANTE."])], "RS")
     assert {m["momento"] for m in d["presenca"]["momentos"] if m["nivel"] == "obriga"} == {"visita", "escritorio"}
+    r = para_entrar(d["presenca"], True)
+    assert {x["tipo"] for x in r["impede"]} == {"visita", "base"}

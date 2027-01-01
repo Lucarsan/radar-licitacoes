@@ -220,9 +220,9 @@ def data_pncp(s):
     return datetime.fromisoformat(s) if s else None
 
 
-def distancias(conn, base_ibge):
-    """{ibge: km até a cidade-base} para todos os municípios do Brasil."""
-    rows = conn.execute("SELECT ibge, lat, lon FROM municipios").fetchall()
+def distancias(conn, base_ibge, so=None):
+    """{ibge: km até a cidade-base} para todos os municípios do Brasil, ou só os pedidos em `so`."""
+    rows = conn.execute("SELECT ibge, lat, lon FROM municipios WHERE %s::text[] IS NULL OR ibge = ANY(%s)", (None if so is None else [base_ibge, *so],) * 2).fetchall()
     pos = {r[0]: (r[1], r[2]) for r in rows}
     if base_ibge not in pos:
         return {}

@@ -1,0 +1,6 @@
+{# O que impede a LCC de entrar, com o motivo e a página. Presença só depois do contrato não entra aqui. #}
+{% macro impede(e) %}
+{% if e.impede %}<div class="imp ruim"><b>Impede a LCC de entrar</b><ul>{% for x in e.impede %}<li>{{ x.frase }}{% if x.pagina %} <span title="{{ x.trecho }}">(pág. {{ x.pagina }})</span>{% endif %}</li>{% endfor %}</ul></div>
+{% elif e.talvez %}<div class="imp duvida"><b>Pode impedir, conferir antes</b><ul>{% for x in e.talvez %}<li>{{ x.frase }}{% if x.pagina %} <span title="{{ x.trecho }}">(pág. {{ x.pagina }})</span>{% endif %}</li>{% endfor %}</ul></div>
+{% elif e.grau == 'nao' %}<div class="imp bom"><b>Nada impede pela presença nem pela equipe</b></div>{% endif %}
+{% endmacro %}
