@@ -28,6 +28,7 @@
   <div class="acoes">
     {% if aberta and ac %}<a class="btn pri" href="/proposta?c={{ c.id|urlencode }}">Montar a proposta</a>{% endif %}
     {% if c.link %}<a class="btn {{ 'pri' if not (aberta and ac) }}" href="{{ c.link }}" target="_blank" rel="noopener">Abrir na plataforma</a>{% endif %}
+    {% if aberta or c.parada == 'suspensa' or c.selecionada %}<form class="inline" method="post" action="/compra/{{ c.id }}/selecionar"><button class="selecionar" aria-pressed="{{ 'true' if c.selecionada else 'false' }}" title="{{ 'Está no painel Selecionadas. Clique para devolver ao radar' if c.selecionada else 'Vai para o painel Selecionadas, igual à caixinha da lista' }}">{{ 'Selecionada' if c.selecionada else 'Selecionar' }}</button></form>{% endif %}
     {% if c.cnpj %}<a class="btn" href="{{ link_pncp(c.cnpj, c.ano, c.seq) }}" target="_blank" rel="noopener">Ver no PNCP</a>{% endif %}
     {% if not ac and not estudo %}<form class="inline" method="post" action="/compra/{{ c.id }}/acompanhar"><button title="Vai para a página Etapas, com prazos e checklist, e para o raio-X">Acompanhar</button></form>{% endif %}
     {% if observada %}<a class="btn" href="/raiox/{{ c.id }}">Ver raio-X</a>{% endif %}

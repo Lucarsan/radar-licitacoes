@@ -606,6 +606,9 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .lic-cab h1{font-size:34px;line-height:1.12;font-weight:800;max-width:30em;text-wrap:balance}
 .lic-cab .acoes{margin:0}
 .lic-cab .acoes .pri{flex:0 0 auto}
+.selecionar::before{content:"";display:inline-block;box-sizing:border-box;width:16px;height:16px;margin:0 8px -3px 0;border:2px solid currentColor;border-radius:4px}
+.selecionar[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--acc-fg)}
+.selecionar[aria-pressed=true]::before{border-color:var(--accent);background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 6.4l2.7 2.7L10 3.4'/%3E%3C/svg%3E") center/12px no-repeat}
 .fatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px 26px}
 .fatos dt{font-size:14px;color:var(--muted)}
 .fatos dd{margin:0;font-size:20px;font-weight:700;line-height:1.25}
