@@ -141,10 +141,24 @@ _TERCEIROS = re.compile(
     r"|ANTIVIRUS|ANTI-VIRUS|KASPERSKY|\bESET\b|SOPHOS|BITDEFENDER|TREND MICRO|NORTON|MCAFEE|SYMANTEC|ENDPOINT"
     r"|AUTOCAD|AUTODESK|REVIT|SKETCHUP|CORELDRAW|\bCOREL\b|ARCGIS|\bESRI\b|\bSPSS\b|MATLAB|SOLIDWORKS"
     r"|VEEAM|VMWARE|ORACLE|SQL SERVER|RED HAT|FORTINET|FORTIGATE|FIREWALL|PALO ALTO|CISCO"
-    r"|FIGMA|\bJIRA\b|JOTFORM|ISTOCK|ENVATO|CLAUDE TEAM|ANTHROPIC"
+    r"|FIGMA|\bJIRA\b|JOTFORM|ISTOCK|SHUTTERSTOCK|ENVATO|CLAUDE (TEAM|MAX|PRO|CODE|ENTERPRISE)\b|ANTHROPIC"
+    r"|VEGAS PRO|PREMIERE PRO|FINAL CUT|DAVINCI RESOLVE|FILMORA|DEVEXPRESS|COMMVAULT|AEC COLLECTION"
+    r"|(CREDITOS|RECURSOS)[^;]{0,120}GOOGLE CLOUD|(LICENCAS?|ASSINATURAS?)[^.;|]{0,60}BANCOS? DE IMAGENS"
+    r"|\b(SOFTWARES?|PROGRAMAS?) (DE|PARA) EDICAO (DE|E TRATAMENTO DE) (VIDEO|IMAGE|AUDIO|FOTO)"
+    r"|PROTECAO (DE|PARA) ESTACOES DE TRABALHO|PACKS? DE LICENCIAMENTO"
+    r"|SOLUCAO( INTEGRADA)? DE SEGURANCA CIBERNETICA|INSPECAO DE TRAFEGO|MANAGED SECURITY"
+    r"|AQUISICAO DE (SOFTWARES|LICENCAS DE SOFTWARES?) PARA ATENDER"
     r"|VIRTUAL PATCHING|ZERO TRUST|ACESSO PRIVILEGIADO|APPLICATION SECURITY TESTING"
     r"|POWER ?BI|CAPCUT|TABLEAU|SAP\b|TOTVS|ZOOM|CANVA|CHATGPT|OPENAI|COPILOT|DROPBOX|CERTIFICADOS? DIGITA|SUBSCRIC|LICENCAS? ORIGINA"
     r"|ASSINATURA (ANUAL )?DE (REVISTA|JORNAL|PERIODICO|PLATAFORMA DE (CONTEUDO|PESQUISA)|BASE DE DADOS)")
+
+# Licença de um programa chamado pelo nome ("15 licenças de uso do software RadiAnt"): é produto pronto de outra empresa.
+# Quando depois de "software" vem o que ele faz ("software de gestão", "software integrado"), é sistema que a gente pode entregar.
+_LICENCA_DE_MARCA = re.compile(r"\bLICENCAS (DE USO )?D[EO] SOFTWARE (?!(DE|DO|DA|DOS|DAS|PARA|E|EM|COM|QUE|WEB|COMO|INTEGRADO|"
+                               r"ESPECIALIZADO|ESPECIFICO|PUBLICO|LIVRE|DESTINADO|INFORMATIZADO|CORPORATIVO|EDUCACIONAL)\b)[A-Z]")
+# Objeto que só fala em licença ou software, sem dizer de quê: aí quem conta é o item ("Shutterstock", "solução de endpoint").
+_SO_LICENCA = re.compile(r"LICENC|SOFTWARE|ASSINATURA|SUBSCRIC")
+_SISTEMA_NOSSO = re.compile(r"GESTAO|GERENCIAMENTO|HOSPEDAGEM|SISTEMAS? |PLATAFORMA WEB|TERMINAL SERVER")
 
 SITUACOES = [("pode", "Pode disputar"), ("quase", "Quase (falta 1 módulo)"), ("longe", "Faltam 2 ou mais módulos"),
              ("sem_modulo", "Módulo não reconhecido"), ("terceiro", "Licença de terceiro (revenda)"),
@@ -228,8 +242,17 @@ def modulos_pedidos(objeto, itens=""):
     return [m for m, p in _REGRAS if p.search(t) and not (so_consultoria and m in _DO_PORTAL)]
 
 
-def e_terceiro(objeto):
-    return bool(_TERCEIROS.search(norm(objeto or "")))
+def e_terceiro(objeto, itens=""):
+    """Revenda de programa pronto de outra empresa. O objeto manda; os itens só contam quando o objeto não diz o que o software
+    faz (o texto padrão do catálogo de compras cita "antivírus" até em item de sistema de tributos)."""
+    o = norm(objeto or "")
+    if _TERCEIROS.search(o) or _LICENCA_DE_MARCA.search(o):
+        return True
+    if not itens or not _SO_LICENCA.search(o) or _SISTEMA_NOSSO.search(o):
+        return False
+    if set(modulos_pedidos(objeto)) - {"Inteligência artificial"}:
+        return False
+    return bool(_TERCEIROS.search(norm(itens).replace("ANTIVIRUS CORPORATIVO", " ")))
 
 
 # não é tela para construir: é servidor contratado, cópia de segurança e gente de plantão
@@ -280,7 +303,7 @@ def abertas(conn, cfg, agora=None, ufs=None):
         chave = (r[0], r[1])
         if chave not in _CACHE:
             soft = SOFTWARE in servicos.classificar(r[2], r[3])
-            _CACHE[chave] = (soft, modulos_pedidos(r[2], r[3]) if soft else [], e_terceiro(r[2]) if soft else False)
+            _CACHE[chave] = (soft, modulos_pedidos(r[2], r[3]) if soft else [], e_terceiro(r[2], r[3]) if soft else False)
         soft, pedidos, terceiro = _CACHE[chave]
         if not soft:
             continue
