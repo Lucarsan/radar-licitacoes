@@ -1,0 +1,52 @@
+"""Garimpo: o parecer de cada licitação nova (vale disputar ou não, por quê e o que falta).
+
+Quem lê o edital e grava o parecer é a rotina do Claude, de manhã, à tarde e à noite, nos dias úteis; ela escreve direto no
+banco. Aqui ficam as tabelas, o que a tela mostra e a conta que diz se uma rodada deixou de acontecer.
+"""
+from datetime import datetime, time, timedelta
+
+from . import db, modulos, rotulos
+
+MIGRACOES = [
+    # veredito: vale | nao | sem_leitura (o edital não abriu: a rotina tenta de novo)
+    """CREATE TABLE IF NOT EXISTS garimpo (
+         compra_id text PRIMARY KEY REFERENCES compras(id) ON DELETE CASCADE,
+         veredito text NOT NULL CHECK (veredito IN ('vale', 'nao', 'sem_leitura')), porque text NOT NULL,
+         falta jsonb NOT NULL DEFAULT '[]'::jsonb, ordem int NOT NULL DEFAULT 100, conferido_em timestamptz NOT NULL DEFAULT now())""",
+    """CREATE TABLE IF NOT EXISTS garimpo_rodadas (
+         id serial PRIMARY KEY, quando timestamptz NOT NULL DEFAULT now(), lidas int NOT NULL DEFAULT 0, valem int NOT NULL DEFAULT 0)""",
+]
+HORAS = (8, 14, 20)      # horário de Fortaleza, de segunda a sexta
+TOLERANCIA = 2           # horas até dizer que a rodada não aconteceu
+
+
+def esperada(agora):
+    """Horário da última rodada que já devia ter terminado."""
+    limite = agora - timedelta(hours=TOLERANCIA)
+    dia = limite.date()
+    while True:
+        if dia.weekday() < 5:
+            for h in reversed(HORAS):
+                if datetime.combine(dia, time(h)) <= limite:
+                    return datetime.combine(dia, time(h))
+        dia -= timedelta(days=1)
+
+
+def atrasado(ultima, agora):
+    """A rodada mais recente não aconteceu? Sem nenhuma rodada ainda, não há o que cobrar."""
+    return bool(ultima) and ultima < esperada(agora)
+
+
+def ler(conn, agora):
+    """dict(valem=[...], ultima, lidas): só as abertas que você ainda não selecionou nem descartou."""
+    valem = []
+    for cid, objeto, orgao, unidade, mun, uf, fim, porque, falta in conn.execute("""
+            SELECT c.id, c.objeto, c.orgao, c.unidade, c.municipio, c.uf, c.encerramento, g.porque, g.falta
+            FROM garimpo g JOIN compras c ON c.id = g.compra_id LEFT JOIN acompanhamento a ON a.compra_id = c.id
+            WHERE g.veredito = 'vale' AND c.encerramento > %s AND NOT c.descartada AND NOT c.selecionada AND a.compra_id IS NULL
+              AND c.duplicata_de IS NULL AND coalesce(c.situacao, '') NOT IN ('Revogada', 'Anulada', 'Suspensa')
+            ORDER BY g.ordem, c.encerramento""", (agora,)).fetchall():
+        valem.append(dict(id=cid, titulo=rotulos.compra(objeto, [m for m in modulos.modulos_pedidos(objeto, "") if m != modulos.FORA]), quem=rotulos.orgao(orgao, unidade, mun, uf), fim=fim,
+                          porque=porque, falta=falta or []))
+    r = conn.execute("SELECT quando, lidas FROM garimpo_rodadas ORDER BY id DESC LIMIT 1").fetchone()
+    return dict(valem=valem, ultima=r[0].astimezone(db.TZ).replace(tzinfo=None) if r else None, lidas=r[1] if r else 0)

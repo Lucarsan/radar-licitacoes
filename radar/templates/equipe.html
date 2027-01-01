@@ -17,9 +17,18 @@
     <h2>Fiscal: o que precisa de atenção</h2>
     {% if d.fiscal %}<ul class="eq-fila">{% for t, l in d.fiscal %}<li><a href="{{ l }}">{{ t }}</a></li>{% endfor %}</ul>
     {% else %}<p class="muted">Busca em dia, documentos válidos e nenhuma ficha parada.</p>{% endif %}
-    <p class="tiny muted">Confere a busca, a validade dos documentos e as fichas paradas há 7 dias ou mais. Ainda não revisa preço, proposta nem nota.</p>
+    <p class="tiny muted">Confere a busca, o Garimpo, a validade dos documentos e as fichas paradas há 7 dias ou mais. Ainda não revisa preço, proposta nem nota.</p>
   </section>
 </div>
+
+<section class="panel" id="garimpo">
+  <h2>Garimpo: as que valem disputar</h2>
+  {% if d.garimpo.valem %}<ul class="eq-fila">{% for x in d.garimpo.valem %}
+    <li><a href="/compra/{{ x.id }}"><b>{{ x.titulo }}</b></a><small>{{ x.quem }}. Até {{ dt(x.fim) }}</small><span>{{ x.porque }}</span>
+      {% if x.falta %}<span><b>Falta:</b> {{ x.falta|join(', ') }}.</span>{% endif %}</li>{% endfor %}</ul>
+  {% else %}<p class="muted">Nenhuma esperando sua decisão.</p>{% endif %}
+  <p class="tiny muted">{% if d.garimpo.ultima %}Última rodada em {{ dt(d.garimpo.ultima) }}, com {{ d.garimpo.lidas }} {{ 'licitação conferida' if d.garimpo.lidas == 1 else 'licitações conferidas' }}.{% else %}Ainda não rodou.{% endif %} Ao selecionar ou descartar, ela sai daqui.</p>
+</section>
 
 <div class="eq-areas">
 {% for area, ags in d.areas %}

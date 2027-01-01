@@ -9,15 +9,14 @@ Ficha é a licitação selecionada ou acompanhada (a mesma de Etapas): aqui não
 """
 from datetime import timedelta
 
-from . import calendario, etapas
+from . import calendario, etapas, garimpo
 
 ESTADOS = {"funciona": "Funciona", "parte": "Em parte", "criar": "A criar"}
 
 # (área, [(chave, nome, estado, o que faz hoje, o que falta, página)])
 AREAS = [
     ("Ganhar", [
-        ("garimpo", "Garimpo", "parte", "Busca licitações novas a cada 30 minutos e separa por categoria.",
-         "Dar o parecer de cada uma sem você pedir.", "/"),
+        ("garimpo", "Garimpo", "funciona", "Lê as licitações novas de manhã, à tarde e à noite, nos dias úteis, e separa as que valem.", "", "#garimpo"),
         ("edital", "Edital", "funciona", "Lê o edital das selecionadas e diz o que temos e o que falta.", "", "/etapas?e=apontar"),
         ("documentos", "Documentos", "parte", "Guarda as certidões e avisa quando vencem.",
          "Tirar sozinho as certidões que não pedem captcha nem senha.", "/documentos"),
@@ -60,11 +59,14 @@ def com_quem(x):
     return DA_ETAPA.get(e)
 
 
-def fiscal(lista, docs, coleta, hoje):
-    """[(texto, link)] do que o Fiscal achou. docs: calendario.certidoes. coleta: nível da saúde da busca, ou None."""
+def fiscal(lista, docs, coleta, hoje, garimpo_parado=False):
+    """[(texto, link)] do que o Fiscal achou. docs: calendario.certidoes. coleta: nível da saúde da busca, ou None.
+    garimpo_parado: a última rodada do Garimpo não aconteceu."""
     out = []
     if coleta in ("erro", "atraso"):
         out.append(("A busca de licitações novas está com problema.", "/coleta"))
+    if garimpo_parado:
+        out.append(("O Garimpo não fez a última rodada.", "#garimpo"))
     for d in docs:
         dia = d["quando"].date()
         if dia <= hoje + timedelta(days=VENCE_LOGO):
@@ -103,6 +105,8 @@ def ler(conn, agora, coleta=None):
             passagens.append(dict(x=x, de=NOMES[a], para=NOMES[b], quando=quando))
     areas = [(area, [dict(chave=k, nome=n, estado=e, faz=faz, falta=falta, link=link, fichas=[x for x in vivas if x["agente"] == k])
                      for k, n, e, faz, falta, link in lista]) for area, lista in AREAS]
+    g = garimpo.ler(conn, agora)
     conta = {e: sum(a["estado"] == e for _, ags in areas for a in ags) for e in ESTADOS}
-    return dict(areas=areas, conta=conta, fila=[x for x in vivas if x["voce"]], vivas=vivas, passagens=passagens[:6],
-                fiscal=fiscal(vivas, calendario.certidoes(conn, agora.date()), coleta, agora.date()))
+    return dict(areas=areas, conta=conta, fila=[x for x in vivas if x["voce"]], vivas=vivas, passagens=passagens[:6], garimpo=g,
+                fiscal=fiscal(vivas, calendario.certidoes(conn, agora.date()), coleta, agora.date(),
+                              garimpo.atrasado(g["ultima"], agora)))
