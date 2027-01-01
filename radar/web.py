@@ -752,7 +752,7 @@ def _compra(conn, cid):
                         c.abertura, c.link_origem, c.plataforma, c.cnpj, c.ano, c.seq, c.objeto, c.valor_estimado, c.srp, c.numero,
                         c.situacao, c.descartada, c.motivo_descarte, c.processo, c.modalidade_id, c.valor_edital, c.valor_edital_tipo,
                         c.valor_edital_meses, c.valor_edital_trecho, c.valor_edital_fonte, c.valor_edital_ok, c.duplicata_de,
-                        c.subitens_ok, {encerradas.ACESSO_SQL}, p.prazo, p.trecho_prazo, p.fonte, c.uf
+                        c.subitens_ok, {encerradas.ACESSO_SQL}, p.prazo, p.trecho_prazo, p.fonte, c.uf, c.selecionada
                         FROM compras c {encerradas.ACESSO_JOIN} WHERE c.id=%s""", (cid,)).fetchone()
     if not r:
         raise HTTPException(404, "Licitação não encontrada")
@@ -760,7 +760,7 @@ def _compra(conn, cid):
                   "link", "plataforma", "cnpj", "ano", "seq", "objeto", "valor", "srp", "numero", "situacao",
                   "descartada", "motivo_descarte", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
                   "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de", "subitens_ok",
-                  "acesso", "acesso_prazo", "acesso_trecho", "acesso_fonte", "uf"], r))
+                  "acesso", "acesso_prazo", "acesso_trecho", "acesso_fonte", "uf", "selecionada"], r))
     c["parada"] = db.parada(c["situacao"])
     c["prazo_antigo"] = c["encerramento"]
     if c["situacao"] == db.SUSPENSA:   # o prazo do PNCP não vale mais: nenhuma conta da página pode usar
@@ -1329,6 +1329,18 @@ def descartar(req: Request, cid: str, motivo: str = Form(""), outro: str = Form(
     """Descartar (com o motivo) / voltar ao radar, na página da licitação."""
     _por_no_lugar(conn, cid, "radar" if _compra(conn, cid)["descartada"] else "descartadas", outro.strip() or motivo)
     return voltar(req)
+
+
+@app.post("/compra/{cid:path}/selecionar")
+def selecionar(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    """Selecionar / tirar das selecionadas, na página da licitação: o mesmo que a caixinha da lista."""
+    c = _compra(conn, cid)
+    principal = c["duplicata_de"] or cid   # a lista só mostra a principal; as cópias vão junto
+    lugar = "radar" if c["selecionada"] else "selecionadas"
+    _por_no_lugar(conn, principal, lugar)
+    if lugar == "selecionadas":
+        _ler_edital_agora(conn, principal)
+    return voltar(req, f"/compra/{cid}")
 
 
 LUGARES = ("radar", "selecionadas", "descartadas")
