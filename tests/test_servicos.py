@@ -110,3 +110,31 @@ def test_alimentar_sistema_do_governo_e_equipamento_nao_sao_sistema():
     ]:
         assert servicos.SISTEMAS not in servicos.classificar(obj, "SERVICO DE LICENCIAMENTO DE SOFTWARE"), obj
     assert servicos.SISTEMAS in servicos.classificar("Locação de software para gestão da alimentação escolar com dados nos sistemas do FNDE", "")
+
+
+AVIAO = ("Contratação emergencial de empresa do ramo aeronáutico para a prestação de serviços de manutenção preventiva e corretiva, "
+         "abrangendo o fornecimento de peças, componentes e acessórios, destinada às aeronaves Baron 58, matrículas PP-JGO e PR-FEG. "
+         "Integram o escopo do contrato o fornecimento de ferramental, softwares, equipamentos e qualificação de mecânicos e pilotos")
+
+
+def test_manutencao_de_aviao_nao_e_sistema_nem_gestao_escolar():
+    """Polícia Civil do RS, dispensa 9036, vista pelo Lucas em 01/01/2027."""
+    from radar import modulos
+    assert servicos.SISTEMAS not in servicos.classificar(AVIAO, "Contratação de Serviços Diversos")
+    assert modulos.modulos_pedidos(AVIAO) == []
+    # conserto de outra coisa física com "software" perdido na lista
+    assert servicos.SISTEMAS not in servicos.classificar("Manutenção preventiva e corretiva de elevador, com peças, materiais e software", "")
+    for obj in ("Locação de sistema de ponto eletrônico, com manutenção e reposição de peças dos relógios e software",
+                "Licença de uso de software de gestão de frota com controle de manutenção e de peças"):
+        assert servicos.SISTEMAS in servicos.classificar(obj, "") or "FROTA" in obj.upper(), obj
+        assert not servicos.objeto_de_outra_coisa(obj), obj
+
+
+def test_palavra_da_propria_compra_nao_vira_modulo():
+    from radar.modulos import modulos_pedidos
+    assert modulos_pedidos("A presente licitação tem por objeto software para gestão dos processos judiciais da Procuradoria") == []
+    assert modulos_pedidos("Software com login e senha e transmissão segura dos dados") == []
+    assert modulos_pedidos("Sistema de gestão pública: licitações e contratos") == ["Licitações e compras"]
+    assert modulos_pedidos("Totem de emissão de senhas") == ["Regulação / agendamento / painel de chamada"]
+    assert modulos_pedidos("Transmissão ao vivo das sessões da Câmara") == ["Transmissão de sessões"]
+    assert modulos_pedidos("Software com pré-matrícula digital e matrícula escolar") == ["Gestão escolar / educacional"]

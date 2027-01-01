@@ -30,7 +30,7 @@ from . import avisos, db, habilitacao, papelada, poc, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 9   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 10   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -208,13 +208,14 @@ _NAO_E_PRESENCA = re.compile(
 
 _SESSAO = re.compile(r"SESSAO PUBLICA,? PRESENCIAL|LANCES VERBAIS|(DISPENSA|PREGAO|CONCORRENCIA|LICITACAO|SESSAO|CERTAME)[^.;]{0,60}(NA |DE |SOB A )?FORMA PRESENCIAL"
                      r"|^\W*(PREGAO|DISPENSA) PRESENCIAL (N|ELE)")
-_VISITA = re.compile(r"VISITAS? TECNICAS?|VISTORIA (TECNICA|PREVIA|DO LOCAL|DAS INSTALACOES|OBRIGATORIA)|(REALIZAR|REALIZACAO D[AE]|EXIGENCIA DE|EXIGIDA|EXIGIDO A) VISTORIA")
+_VISITOU = re.compile(r"DECLARACAO[^.;]{0,60}QUE VISITOU")
+_VISITA = re.compile(r"VISITAS? TECNICAS?|QUE VISITOU O LOCAL|VISTORIA (TECNICA|PREVIA|DO LOCAL|DAS INSTALACOES|OBRIGATORIA)|(REALIZAR|REALIZACAO D[AE]|EXIGENCIA DE|EXIGIDA|EXIGIDO A) VISTORIA")
 _VISITA_NAO = re.compile(r"NAO (SERA|HAVERA|HA|E|SE)[^.;]{0,60}(VISIT|VISTORIA|AVALIACAO PREVIA)|FACULTA|PODERA(O)? (SER )?(REALIZA|AGENDA)|OPCAO PELA NAO|INTERESSAD[AO]S? PODERA|CASO (O|A|OS|AS) (LICITANTE|INTERESSAD)[^.;]{0,30}OPT|NAO REALIZACAO|SUBSTITUI")
 _POC = re.compile(r"PROVA ?DE CONCEITO|\bPOC\b|AVALIACAO DE CONFORMIDADE|\bA DEMONSTRACAO (PODERA|DEVERA|SERA)|DEMONSTRACAO FOR PRESENCIAL|DEMONSTRACAO (TECNICA|PRATICA|D[EOA]S? (SISTEMA|SOFTWARE|SOLUCAO|FUNCIONALIDADE))|SESSAO DE DEMONSTRACAO|TESTE DE CONFORMIDADE")
 _POC_NAO = poc.NAO
 _FIXO = re.compile(r"(\d{1,2}|UMA|DUAS|TRES|QUATRO|CINCO)\)? ?(\([A-Z]+\) ?)?(VEZES|DIAS) (POR|NA) SEMANA|TECNICOS? RESIDENTES?"
                    r"|(PROFISSIONA|FUNCIONARI|TECNICO|COLABORADOR|EQUIPE|POSTO)[^.;]{0,120}(A DISPOSICAO|ALOCAD|PERMANENTE|EM TEMPO INTEGRAL|DIARIAMENTE|40 ?(\([A-Z ]+\) ?)?HORAS SEMANAIS)")
-_ESCRITORIO = re.compile(r"(MANTER|POSSUIR|DISPOR DE|INSTALAR|ABRIR)[^.;]{0,50}(ESCRITORIO|FILIAL|REPRESENTACAO|BASE OPERACIONAL|SEDE|UNIDADE DE ATENDIMENTO)[^.;]{0,90}(MUNICIPIO|CIDADE|REGIAO|KM|QUILOMETR|LOCAL)")
+_ESCRITORIO = re.compile(r"(MANTER|POSSUIR|POSSUAM?|DISPOR DE|INSTALAR|ABRIR)[^.;]{0,50}(ESCRITORIO|FILIAL|REPRESENTACAO|BASE OPERACIONAL|SEDE|UNIDADE DE ATENDIMENTO)[^.;]{0,90}(MUNICIPIO|CIDADE|REGIAO|KM|QUILOMETR|LOCAL)")
 _PREPOSTO = re.compile(r"PREPOSTO[^.;]{0,60}NO LOCAL D[AOE]")
 _ASSUNTO = [("poc", _POC), ("treinamento", re.compile(r"TREINAMENT|CAPACITAC|CAPACITAR|OFICINA")),
             ("fixo", _FIXO), ("reuniao", re.compile(r"REUNI(AO|OES)")),
@@ -247,7 +248,7 @@ def _presenca(cls):
             nivel = "nao" if re.search(r"(NAO (SERA|HAVERA|HA)|AUSENCIA DE|SEM EXIGENCIA)[^.;]{0,60}(VISIT|VISTORIA|AVALIACAO)", n) and "FACULT" not in n else \
                 "facultativa" if _VISITA_NAO.search(n) else \
                 "depende" if _SE_PRECISAR.search(n) else \
-                "obriga" if re.search(r"OBRIGAT|DEVERA(O)? (REALIZAR|EFETUAR|FAZER|APRESENTAR)|SERA EXIGID|HAVERA EXIGENCIA", n) else None
+                "obriga" if _VISITOU.search(n) or re.search(r"OBRIGAT|DEVERA(O)? (REALIZAR|EFETUAR|FAZER|APRESENTAR)|SERA EXIGID|HAVERA EXIGENCIA", n) else None
             if nivel:
                 por("visita", nivel, c)
             continue
@@ -339,9 +340,36 @@ def _preposto_la(p):
     return any(m["momento"] == "preposto" and not _SEM_PREPOSTO.search(norm(m["trecho"])) for m in p.get("momentos", []))
 
 
-def acertar_presenca(p, modalidade=""):
+# o que o objeto compra diz se dá para fazer daqui, mesmo quando o edital não fala em presença
+_NO_LOCAL = re.compile(r"\bAERONAVES?\b|AEROLEVANTAMENTO|TOPOGRAF|ROBOTICA EDUCACIONAL|RECADASTRAMENTO IMOBILIARIO|PESQUISA DE CAMPO|DADOS EM CAMPO"
+                       r"|CONFERENCIA TECNICA EM CAMPO|EXECUCAO DAS OBRAS|DOCUMENTOS[/ A-Z]{0,12} FISICOS|MANUTENCAO[^;]{0,120}\bPECAS\b"
+                       r"|MOBILIARIO URBANO")
+_EQUIPAMENTO = re.compile(r"\bEQUIPAMENTOS?\b|RELOGIOS?\b|REGISTRADORES ELETRONICOS|\bHARDWARES?\b|\bTOTENS\b|\bSWITCHES\b|INFRAESTRUTURA DE REDE"
+                          r"|RECONHECIMENTO FACIAL|CONTROLE DE ACESSO|\bMAQUINAS\b")
+_PELA_INTERNET = re.compile(r"SOFTWARE|\bSISTEMAS? (DE|WEB|INFORMAT|INTEGRAD)|\bSAAS\b|PLATAFORMA|HOSPEDAGEM|NUVEM|LICENCA|INFORMACOES CADASTRAIS|\bAPI\b|ON-?LINE|PROTECAO AO CREDITO")
+
+
+def _pelo_objeto(p, objeto):
+    """Edital calado não é "tudo remoto": olha o que está sendo comprado."""
+    o = norm(objeto or "")
+    o = re.sub(r"SISTEMA DE REGISTRO DE( PRECOS?)?", " ", o)
+    if not o or p["resposta"] == "sim":
+        return p
+    if _NO_LOCAL.search(o):
+        return dict(p, resposta="sim", curto="o serviço é no local", frase="Sim: pelo objeto, o serviço é feito no local")
+    if p["resposta"] == "nao" and _EQUIPAMENTO.search(o):
+        return dict(p, resposta="depende", curto="tem equipamento", frase="Talvez: tem equipamento, e o edital não diz se precisamos ir instalar")
+    if p["resposta"] == "nao" and "nada no edital" in p["frase"]:
+        if _PELA_INTERNET.search(o):
+            return dict(p, frase="Não: o edital não pede presença e o serviço é entregue pela internet")
+        return dict(p, resposta="nao_achei", curto="o edital não diz", frase="O edital não diz se dá para fazer à distância: perguntar ao órgão")
+    return p
+
+
+def acertar_presenca(p, modalidade="", objeto=""):
     """O que foi lido, sem contradizer o resto: licitação presencial sempre exige ir, e "não" não vale quando o edital pede
-    representante no local."""
+    representante no local ou quando o próprio objeto é serviço no local."""
+    p = _pelo_objeto(p, objeto)
     if "PRESENCIAL" in norm(modalidade or "") and not any(m["momento"] == "sessao" and m["nivel"] == "obriga" for m in p["momentos"]):
         resto = p["frase"].split("receber: ", 1)[1] if p["resposta"] == "sim" else ""
         return dict(p, resposta="sim", frase="Sim, antes de receber: a disputa é no local" + (f". Também {resto}" if resto else ""))
@@ -354,19 +382,21 @@ PRESENCIAL = dict(nao="Não", depende="Talvez", sim="Sim", sem="Sem resposta", l
 _MAIS_PESA = ("geral", "fixo", "escritorio", "sessao", "visita", "poc", "implantacao", "treinamento", "suporte", "reuniao", "preposto")
 
 
-def presencial(p, lida, modalidade=""):
+def presencial(p, lida, modalidade="", objeto=""):
     """Coluna Presencial da lista: (grau, resposta, detalhe curto, frase inteira). Só diz "Não" quando o edital foi lido e dá para
     fazer tudo remoto; p None = o robô ainda não leu."""
     no_local = "PRESENCIAL" in norm(modalidade or "")
     if (not p or not lida) and not no_local:
         g, curto, frase = ("sem", "abrir o edital", "Os arquivos são imagem e não deu para ler") if p else ("ler", "", "O robô ainda vai ler este edital")
         return g, PRESENCIAL[g], curto, frase
-    p = acertar_presenca(p or dict(resposta="nao_achei", frase="", momentos=[]), modalidade)
+    p = acertar_presenca(p or dict(resposta="nao_achei", frase="", momentos=[]), modalidade, objeto)
     g = {"nao_achei": "sem"}.get(p["resposta"], p["resposta"])
     if g == "nao":
         curto = "tudo remoto"
     elif g == "sem":
-        curto = "só tem o aviso"
+        curto = p.get("curto") or "só tem o aviso"
+    elif p.get("curto") and not no_local:
+        curto = p["curto"]
     else:
         niveis = ("obriga",) if g == "sim" else ("depende", "nao_diz")
         ks = {m["momento"] for m in p["momentos"] if m["nivel"] in niveis and (m["momento"] != "preposto" or _preposto_la(p))}
@@ -773,8 +803,8 @@ def resumo(conn, ids):
         "SELECT m.nome, r.texto, r.feito FROM sis_requisitos r JOIN sis_modulos m ON m.id = r.modulo_id").fetchall()}
     out = {cid: _juntar(d, feito) for cid, d in linhas}
     capas = {cid: d.get("capa") for cid, d in linhas}
-    for cid, fim, numero, ano, modalidade in conn.execute("SELECT id, encerramento, numero, ano, modalidade FROM compras WHERE id = ANY(%s)", (list(out),)).fetchall():
-        out[cid]["presenca"] = acertar_presenca(out[cid]["presenca"], modalidade)
+    for cid, fim, numero, ano, modalidade, objeto in conn.execute("SELECT id, encerramento, numero, ano, modalidade, objeto FROM compras WHERE id = ANY(%s)", (list(out),)).fetchall():
+        out[cid]["presenca"] = acertar_presenca(out[cid]["presenca"], modalidade, objeto)
         out[cid]["contradicoes"] = avisos.diferencas(capas[cid], fim, numero, ano) + out[cid]["contradicoes"]
     return out
 

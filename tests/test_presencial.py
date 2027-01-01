@@ -33,3 +33,22 @@ def test_representante_no_local():
     dispensa = ("preposto", "depende", "O Contratado não necessitará manter preposto da empresa no local da execução do objeto")
     assert presencial(_p("nao", pede), True)[:3] == ("depende", "Talvez", "representante no local")
     assert presencial(_p("nao", dispensa), True)[0] == "nao"
+
+
+def test_edital_calado_nao_e_tudo_remoto():
+    """Manutenção de avião (Polícia Civil do RS) saiu como "Não, tudo remoto" porque o edital não usa a palavra presencial."""
+    calado = _p("nao", frase="Não: a disputa é pela internet (pág. 1) e nada no edital pede presença")
+    def ve(obj, p=calado):
+        return presencial(p, True, "Dispensa", obj)[:3]
+    assert ve("Manutenção preventiva e corretiva, com peças, das aeronaves Baron 58") == ("sim", "Sim", "o serviço é no local")
+    assert ve("Locação de relógios de ponto com software") == ("depende", "Talvez", "tem equipamento")
+    assert ve("Administração de benefícios de vale-refeição") == ("sem", "Sem resposta", "o edital não diz")
+    assert ve("Licença de uso de sistema de gestão em nuvem") == ("nao", "Não", "tudo remoto")
+    assert ve("Recadastramento imobiliário do município", _p("nao", frase="Não: o edital aceita o serviço à distância"))[0] == "sim"
+
+
+def test_visita_e_base_na_regiao():
+    from radar.exigencias import analisar
+    d = analisar([("TR", ["a) Declaração do licitante de que visitou o local designado, com pleno conhecimento da área.\n"
+                          "3.9 Serão admitidas propostas de empresas que possuam base operacional para atendimento do objeto localizadas em um raio de até 500 km da base da CONTRATANTE."])], "RS")
+    assert {m["momento"] for m in d["presenca"]["momentos"] if m["nivel"] == "obriga"} == {"visita", "escritorio"}
