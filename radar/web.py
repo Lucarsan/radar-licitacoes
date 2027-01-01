@@ -381,7 +381,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
             continue
         o["categorias"] = [c for c in cs if not alvo or c in alvo] + [c for c in cs if alvo and c not in alvo]
         o["acesso"], o["acesso_nome"] = acesso(o["disputa"])
-        o["terceiro"] = modulos.e_terceiro(o["objeto"])
+        o["terceiro"] = modulos.e_terceiro(o["objeto"], r[3])
         if o["terceiro"] and not PRODUTOS_LIGADO and not fica:  # revenda de licença de outra empresa: não é com a gente
             continue
         out.append(o)

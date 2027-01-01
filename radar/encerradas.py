@@ -68,8 +68,22 @@ DESISTE_DIAS = 150
 def tirar_revenda(conn):
     """Revenda de licença de outra empresa (Office, antivírus, Power BI...) não é sistema que a gente entrega:
     eh_sistema = false, e assim some do Raio-X, do Acompanhando e dos alertas."""
-    rows = conn.execute("SELECT id, objeto FROM compras WHERE eh_sistema IS NOT FALSE AND objeto IS NOT NULL").fetchall()
-    ids = [i for i, obj in rows if modulos.e_terceiro(obj)]
+    rows = conn.execute("""
+        SELECT c.id, c.objeto, (SELECT left(string_agg(ci.descricao, ' | ' ORDER BY ci.numero), 4000)
+                                FROM compra_itens ci WHERE ci.compra_id = c.id)
+        FROM compras c WHERE c.eh_sistema IS NOT FALSE AND c.objeto IS NOT NULL""").fetchall()
+    ids = [i for i, obj, itens in rows if modulos.e_terceiro(obj, itens)]
+    if ids:
+        conn.execute("UPDATE compras SET eh_sistema = false WHERE id = ANY(%s)", (ids,))
+    conn.commit()
+    return len(ids)
+
+
+def tirar_outra_coisa(conn):
+    """Regra nova vale para trás: a que já estava marcada como sistema, mas cujo objeto compra outra coisa, sai também.
+    A que foi selecionada à mão fica."""
+    rows = conn.execute("SELECT id, objeto FROM compras WHERE eh_sistema AND NOT selecionada AND objeto IS NOT NULL").fetchall()
+    ids = [i for i, obj in rows if servicos.objeto_de_outra_coisa(obj)]
     if ids:
         conn.execute("UPDATE compras SET eh_sistema = false WHERE id = ANY(%s)", (ids,))
     conn.commit()
@@ -95,6 +109,7 @@ def preparar(conn):
                 cur.executemany("INSERT INTO acesso_conhecido VALUES (%s,%s) ON CONFLICT DO NOTHING", linhas)
     conn.commit()
     tirar_revenda(conn)
+    tirar_outra_coisa(conn)
     tirar_fora(conn)
 
 

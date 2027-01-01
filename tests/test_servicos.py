@@ -67,3 +67,45 @@ def test_objeto_que_compra_outra_coisa_nao_vira_sistema():
     ]
     for obj in sim:
         assert servicos.SISTEMAS in servicos.classificar(obj, ""), obj
+
+
+def test_licenca_de_programa_de_outra_empresa_nao_aparece():
+    """01/01/2027: Vegas Pro (Funed-MG) apareceu nas Oportunidades; outras parecidas vieram com os estados novos."""
+    from radar import modulos
+    for obj, itens in [
+        ("AQUISIÇÃO DE 2 (DUAS) LICENÇAS DE USO DO SOFTWARE DE EDIÇÃO DE VÍDEO VEGAS PRO", "LICENCA DE USO PERPETUO DE SOFTWARE VEGAS PRO"),
+        ("Aquisição de 3 licenças do software de edição de vídeo", ""),
+        ("Licença anual de uso da plataforma de IA Claude Max 5x, processamento avançado de documentos extensos", ""),
+        ("Aquisição de 15 (quinze) licenças de uso do software RadiAnt DICOM Viewer, para utilização por 60 meses", ""),
+        ("Contratação de licenças de uso do software AEC Collection, conforme condições do Edital", ""),
+        ("CONTRATAÇÃO DA PRESTAÇÃO DE SERVIÇOS E LOCAÇÃO DE SOFTWARE", "SUBSCRICAO DE LICENCA SOFTWARE SEGURANCA DE ENDPOINTS"),
+        ("Aquisição de licenças de uso de software de inteligência artificial generativa (SaaS)", "ASSINATURA CLAUDE TEAM"),
+    ]:
+        assert modulos.e_terceiro(obj, itens), obj
+
+
+def test_licenca_de_uso_de_sistema_de_gestao_continua():
+    from radar import modulos
+    catalogo = '"Software" aplicação: informática, características adicionais: antivírus corporativo, atualização contínua'
+    for obj in [
+        "Contratação de serviços de licença de uso de sistemas informatizados diversos (software), junto à Câmara Municipal",
+        "Licença de uso do sistema de tributos municipais e nota fiscal eletrônica",
+        "Locação de licenças de uso do software de gestão pública, abrangendo contabilidade e folha de pagamento",
+        "Aquisição de licenças de uso do software integrado de patrimônio e almoxarifado",
+        "Licença de uso de software de sistema de votação digital, com gravação e edição de vídeo das sessões",
+        "Licença de uso de software web de pesquisa de preços",
+    ]:
+        assert not modulos.e_terceiro(obj, catalogo), obj
+        assert servicos.SISTEMAS in servicos.classificar(obj, ""), obj
+
+
+def test_alimentar_sistema_do_governo_e_equipamento_nao_sao_sistema():
+    for obj in [
+        "Prestação de serviço técnico para alimentação e gestão do sistema informatizado CADPREV e elaboração dos demonstrativos",
+        "Serviços técnicos de processamento de dados, alimentação, conferência e transmissão de informações nos sistemas COLARE/TCM-GO",
+        "Locação de sistema de bombeamento em módulo flutuante, gerador e transformador",
+        "Aquisição de estações de trabalho (workstations) para execução de softwares técnicos",
+        "Prestação de serviços de extensão de garantia do fabricante Dell, com cobertura de hardware e software",
+    ]:
+        assert servicos.SISTEMAS not in servicos.classificar(obj, "SERVICO DE LICENCIAMENTO DE SOFTWARE"), obj
+    assert servicos.SISTEMAS in servicos.classificar("Locação de software para gestão da alimentação escolar com dados nos sistemas do FNDE", "")

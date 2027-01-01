@@ -48,7 +48,22 @@ _OBJETO_NAO_SISTEMA = re.compile(
     r"|MATERIA(L|IS) (DE APOIO PEDAGOGICO|DIDATICO)|TEMATIZACAO DOS ESPACOS"
     r"|TRANSPORTE DE PASSAGEIROS"
     r"|(ASSISTENCIA TECNICA|MANUTENCAO|SUPORTE)( E SUPORTE)? (EM|DE|DOS) EQUIPAMENTOS DE INFORMATICA"
-    r"|TESTES? DE INTRUSAO")
+    r"|TESTES? DE INTRUSAO"
+    # alimentar o sistema que o governo já tem é serviço de gente, não fornecimento de sistema (CADPREV, COLARE)
+    r"|ALIMENTACAO (E GESTAO )?D[EO]S? SISTEMAS?\b|\bALIMENTACAO\b(?! ESCOLAR)[^.;]{0,120}\bNOS SISTEMAS\b"
+    # equipamento, obra, material e serviço de outro ramo que os estados novos trouxeram (01/01/2027)
+    r"|SISTEMAS? DE BOMBEAMENTO|TIRAS REAGENTES|REAGENTES, INSUMOS|FOTOVOLTAIC|\bWORKSTATIONS?\b|VIDEO ?WALL|NOBREAKS? (TRIFASICO|MODULAR)"
+    r"|AQUISICAO (DE|CENTRALIZADA)[^.;]{0,90}\b(SMARTPHONES?|SWITCHES|STORAGE|COLETOR PORTATIL)|SWITCHES SAN|SERVIDORES X86"
+    r"|FORNECIMENTO DE SERVIDOR FISICO|SERVIDOR DE ALTA PERFORMANCE|EXTENSAO DE GARANTIA|ACELERADOR LINEAR"
+    r"|SUSCEPTIBILIDADE A ANTIMICROBIANOS|MICROBIOLOGIA CLINICA|SERVICOS MEDICOS ESPECIALIZADOS"
+    r"|PASSAGENS AEREAS|BENEFICIOS DE VALE[ -]?ALIMENTACAO|(REALIZACAO|EXECUCAO)[^.;]{0,30} DE CONCURSO PUBLICO|AQUISICAO DE MAQUINAS"
+    r"|SUSTENTACAO DA CENTRAL TELEFONICA|TELEFONIA (IP|CORPORATIVA)|OPENSCAPE|MOBILIARIO URBANO|DISTRIBUICAO DE ENERGIA ELETRICA"
+    r"|SISTEMA DE GESTAO DA QUALIDADE NO")
+
+
+def objeto_de_outra_coisa(objeto):
+    return bool(_OBJETO_NAO_SISTEMA.search(norm(objeto or "")))
+
 
 GRUPOS = [
     ("Climatização e refrigeração", [
@@ -147,7 +162,7 @@ def _casa(texto, regras, obj=""):
 def classificar(objeto, itens=""):
     """Categorias da licitação, já sem a de sistemas quando o objeto compra outra coisa (_OBJETO_NAO_SISTEMA)."""
     out = _classificar(objeto, itens)
-    if SISTEMAS in out and _OBJETO_NAO_SISTEMA.search(norm(objeto or "")):
+    if SISTEMAS in out and objeto_de_outra_coisa(objeto):
         out = [c for c in out if c != SISTEMAS]
     return out
 
