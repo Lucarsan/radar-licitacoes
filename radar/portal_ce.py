@@ -365,7 +365,8 @@ def resultados(conn, limite=25, tempo_max=180):
             conn.rollback()
             falhas += 1
             print(f"resultado no portal CE {numero}: {ex}")
-            conn.execute("UPDATE compras SET portal_res_em=now() WHERE id=%s", (cid,))
+            # o portal recusa de vez em quando (403): tenta de novo em 3 h, não só no dia seguinte
+            conn.execute("UPDATE compras SET portal_res_em=now() - interval '17 hours' WHERE id=%s", (cid,))
             conn.commit()
             continue
         st = (status or "").lower()
