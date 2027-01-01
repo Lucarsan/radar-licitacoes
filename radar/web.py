@@ -399,7 +399,12 @@ def _distancias(conn, cfg):
     return _DIST[base]
 
 
-ORDENS_SERV = [("prazo", "Prazo mais curto"), ("valor", "Maior valor"), ("mensal", "Maior valor por mês"), ("perto", "Mais perto")]
+# (valor, nome, aparece no menu). O "-" é o sentido contrário: vem do segundo clique no título da coluna
+ORDENS_SERV = [("prazo", "Prazo mais curto", 1), ("-prazo", "Prazo mais longo", 0), ("presencial", "Remotas primeiro", 1),
+               ("-presencial", "Presenciais primeiro", 0), ("valor", "Maior valor", 1), ("-valor", "Menor valor", 0),
+               ("mensal", "Maior valor por mês", 1), ("-mensal", "Menor valor por mês", 0), ("perto", "Mais perto", 1),
+               ("-perto", "Mais longe", 0), ("titulo", "Licitação, A a Z", 0), ("-titulo", "Licitação, Z a A", 0),
+               ("orgao", "Órgão, A a Z", 0), ("-orgao", "Órgão, Z a A", 0), ("tipo", "Tipo, A a Z", 0), ("-tipo", "Tipo, Z a A", 0)]
 tpl.env.globals["acesso"] = acesso
 tpl.env.globals["frase"] = rotulos.frase
 tpl.env.globals["portal"] = rotulos.portal
@@ -433,11 +438,11 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     mensal.marcar(conn, lista)
     lista.sort(key=lambda o: o["encerramento"])
     onde = _no_mapa(conn, lista)
-    presenca = dict(conn.execute("""SELECT compra_id, dados->'presenca'->>'frase' FROM exigencias_lidas
-                                    WHERE compra_id = ANY(%s) AND dados->'presenca'->>'resposta' = 'sim'""",
-                                 ([o["id"] for o in lista],)).fetchall())
+    lidas = {r[0]: r[1:] for r in conn.execute("""SELECT compra_id, dados->'presenca', dados->'lida' = 'true'::jsonb FROM exigencias_lidas
+                                                  WHERE compra_id = ANY(%s)""", ([o["id"] for o in lista],)).fetchall()}
     for o in lista:
-        o["presenca"] = presenca.get(o["id"], "")
+        o["presencial"] = exigencias.presencial(*lidas.get(o["id"], (None, False)), o["modalidade"])
+        o["presenca"] = o["presencial"][3] if o["presencial"][0] == "sim" else ""
         o["tipo"] = tipo_compra(o["modalidade"])
         o["segundos"] = (o["encerramento"] - agora).total_seconds()
         o["prazo"] = o["situacao"].lower() if o["situacao"] in ("Revogada", "Anulada") else falta(o["encerramento"], agora)

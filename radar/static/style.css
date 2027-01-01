@@ -496,8 +496,10 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .car .mm{text-align:right;color:var(--muted)}.car .mm b{color:var(--fg)}.car .mm i{font-style:normal}
 .car .mm small,.car .pz small{display:none;font-size:13px;font-weight:400;line-height:1.3;color:var(--muted)}
 .car .mm > small:first-child{display:block}
-/* cartão: título e prazo, órgão, valores */
-.car .tt{order:1;grid-column:span 2}.car .pz{order:2}.car .oo{order:3;grid-column:1/-1}.car .vv{order:4;text-align:left}.car .mm{order:5;grid-column:span 2;white-space:nowrap}.car .dd2{display:none}
+.car .pp{color:var(--muted)}.car .pp i{font-style:normal}.car .pp small{font-size:inherit}
+.car .pp b{color:var(--fg)}.car .p-nao b{color:#12693a}.car .p-sim b{color:var(--urg)}.car .p-depende b{color:#855200}.car .p-sem b,.car .p-ler b{color:var(--muted);font-weight:600}
+/* cartão: título e prazo, órgão, presencial, valores */
+.car .tt{order:1;grid-column:span 2}.car .pz{order:2}.car .oo{order:3;grid-column:1/-1}.car .pp{order:3;grid-column:1/-1}.car .vv{order:4;text-align:left}.car .mm{order:5;grid-column:span 2;white-space:nowrap}.car .dd2{display:none}
 .cab{display:none}
 .f-mes{margin:14px 0 0 !important;padding:12px 16px;border-radius:18px;background:var(--soft);font-size:14px;color:var(--muted)}
 .f-mes b{display:block;font-size:16px;color:var(--fg)}
@@ -535,17 +537,21 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 [data-vista=lista] .painel{width:auto;right:20px}
 .com-ficha [data-vista=lista] .painel{right:440px}
 /* a lista larga vira tabela com títulos; estreita, cada licitação é um cartão */
-@container (min-width:860px){
-  .cab,.lin .car{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1.7fr) minmax(0,1.1fr) 104px 196px 118px;gap:0 16px;align-items:center}
+@container (min-width:900px){
+  .cab,.lin .car{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1.7fr) minmax(0,1fr) 128px 96px 172px 112px;gap:0 12px;align-items:center}
   .cab{position:sticky;top:-10px;z-index:2;margin:0 0 4px;padding:9px 46px 9px 48px;background:#fff;box-shadow:0 1px 0 var(--line);font-size:14px;font-weight:600;color:var(--muted)}
   .cab button{min-height:28px;padding:0;border:0;border-radius:6px;background:none;color:inherit;font-size:inherit;font-weight:inherit;text-align:inherit}
   .cab button:hover{color:var(--fg);text-decoration:underline}
   .cab button[aria-pressed=true]{color:var(--accent)}
-  .cab button[aria-pressed=true]::after{content:"";display:inline-block;width:6px;height:6px;margin:0 2px 3px 7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg)}
+  /* toda coluna ordena: seta apagada nas outras, viva na que está valendo (para cima = do menor para o maior) */
+  .cab button::after{content:"";display:inline-block;width:6px;height:6px;margin:0 2px 0 6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-135deg);opacity:.35}
+  .cab button[aria-pressed=true]::after{opacity:1}
+  .cab button.desce::after{margin-bottom:3px;transform:rotate(45deg)}
   .cab .c4,.cab .c5,.cab .c6{text-align:right}
   .lin .car{padding:10px 4px 10px 16px}
-  .car .tt,.car .mm{grid-column:auto;white-space:normal}.car .oo{order:2;grid-column:auto}.car .dd2{display:block;order:3}.car .vv{order:4;text-align:right}.car .mm{order:5}.car .pz{order:6}
-  .car .mm b{font-size:15px}.car .mm i{display:none}
+  .car .tt,.car .mm{grid-column:auto;white-space:normal}.car .oo{order:2;grid-column:auto}.car .dd2{display:block;order:3}.car .pp{order:4;grid-column:auto}.car .vv{order:5;text-align:right}.car .mm{order:6}.car .pz{order:7}
+  .car .mm b,.car .pp b{font-size:15px}.car .mm i,.car .pp i{display:none}.car .pp small{display:block;font-size:13px;line-height:1.3}
+  .cab .c5{line-height:1.2}
   .car .mm small,.car .pz small{display:block}
 }
 @media (min-width:901px) and (max-width:1500px){
