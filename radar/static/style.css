@@ -482,7 +482,14 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .lin.fora .tt,.lin.fora .vv,.lin.fora .pz,.lin.fora .car.urg .pz{color:var(--muted)}
 .lin.fora .tirar{font-size:20px}.lin.fora .tirar:hover{background:var(--accent-soft);color:var(--acc-fg)}
 #fora{margin-top:12px;padding-top:8px;border-top:1px solid var(--line)}
-#fora h2{margin:0;padding:6px 14px;font-size:15px;font-weight:600}#fora h2 i{font-style:normal;font-weight:500;color:var(--muted);margin-left:3px}
+/* o título abre e fecha todas; fica à vista enquanto a lista passa, para contrair de qualquer ponto */
+#fora h2{position:sticky;top:-10px;z-index:1;margin:0 0 4px;padding:2px 0;background:#fff;font-size:15px;font-weight:600}
+#abre-fora{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;width:100%;min-height:44px;padding:6px 14px 6px 40px;border:0;border-radius:18px;background:var(--soft);color:var(--fg);font-size:16px;font-weight:700;text-align:left}
+#abre-fora:hover{background:#e2eaee}
+#abre-fora::before{content:"";position:absolute;left:17px;top:50%;width:7px;height:7px;margin-top:-5px;border-right:2px solid var(--fg);border-bottom:2px solid var(--fg);transform:rotate(-45deg)}
+#abre-fora[aria-expanded=true]::before{transform:rotate(45deg)}
+#abre-fora b{color:var(--acc-fg);font-size:14px;font-weight:600}
+#fora h2 i{font-style:normal;font-weight:500;color:var(--muted);margin-left:3px}
 .motivos{display:flex;flex-direction:column;gap:12px;padding:18px}
 .motivos p{margin:-6px 0 0;font-size:14px}
 .motivos.solta{position:fixed;z-index:70;width:360px;max-width:calc(100vw - 24px);background:#fff;border-radius:26px;box-shadow:0 10px 32px rgba(18,32,43,.34)}
@@ -553,6 +560,7 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 @container (min-width:900px){
   .cab,.lin .car{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1.7fr) minmax(0,1fr) 128px 96px 172px 112px;gap:0 12px;align-items:center}
   .cab{position:sticky;top:-10px;z-index:2;margin:0 0 4px;padding:9px 46px 9px 48px;background:#fff;box-shadow:0 1px 0 var(--line);font-size:14px;font-weight:600;color:var(--muted)}
+  #fora h2{top:calc(var(--cab,44px) - 10px)}#abre-fora{padding-left:48px}   /* logo abaixo dos títulos das colunas */
   .cab button{min-height:28px;padding:0;border:0;border-radius:6px;background:none;color:inherit;font-size:inherit;font-weight:inherit;text-align:inherit}
   .cab button:hover{color:var(--fg);text-decoration:underline}
   .cab button[aria-pressed=true]{color:var(--accent)}
@@ -596,7 +604,8 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
   .mapa{position:relative;height:112vw;max-height:600px}
   .controles{left:auto;right:12px;bottom:14px;flex-direction:row-reverse}[data-vista=mapa] .controles{left:auto}
   .tag{padding:3px 10px;border-radius:13px}.tag b{font-size:13px;max-width:160px}.tag span{font-size:12px}
-  .painel,[data-vista=lista] .painel,.com-ficha [data-vista=lista] .painel{position:relative;inset:auto;width:auto;margin:0 12px 24px}
+  .painel,[data-vista=lista] .painel,.com-ficha [data-vista=lista] .painel{position:relative;inset:auto;width:auto;margin:0 12px 24px;overflow:visible}   /* quem rola é a página */
+  #fora h2{top:0}
   [data-vista=lista] .mapa{display:none}
   .ficha{position:fixed;inset:auto 0 0 0;width:auto;max-height:82dvh;border-radius:26px 26px 0 0;z-index:40;box-shadow:0 -8px 30px rgba(18,32,43,.35)}
 }

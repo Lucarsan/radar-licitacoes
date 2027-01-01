@@ -69,6 +69,14 @@
     if (sim) abertos[g] = true; else delete abertos[g];
     try { localStorage.setItem("radar-grupos", JSON.stringify(Object.keys(abertos))); } catch (e) {}
   }
+  /* As descartadas abrem e fecham juntas, pela mesma regra dos grupos: começam fechadas, a escolha fica guardada e a busca abre. */
+  var FORA = "Descartadas", abreFora = document.getElementById("abre-fora");
+  function pintarFora() {
+    var on = aberto(FORA);
+    abreFora.setAttribute("aria-expanded", on ? "true" : "false");
+    abreFora.querySelector("b").textContent = on ? "Contrair todas" : "Expandir todas";
+    document.getElementById("lista-fora").hidden = !on;
+  }
   function plural(n, um, varios) { return n + " " + (n === 1 ? um : varios); }
   function resumir(nome, itens) {
     function soma(k) { return itens.reduce(function (s, o) { return s + o[k]; }, 0); }
@@ -158,6 +166,7 @@
     descartadas.forEach(function (o) { o.lin.hidden = false; document.getElementById("lista-fora").appendChild(o.lin); });
     document.getElementById("fora").hidden = !descartadas.length;
     document.querySelector("#fora i").textContent = descartadas.length;
+    pintarFora();
     pintarLista();
     document.getElementById("vazio").hidden = visiveis.length > 0 || (ver !== "radar" && !aqui.length);
     document.getElementById("sem-selecionadas").hidden = ver !== "selecionadas" || aqui.length > 0;
@@ -293,7 +302,7 @@
       if (o.lugar === lugar && o.motivo === motivo) colocar(o, de, antes);
       avisar("Não deu para salvar. Tente de novo.");
     }));
-    if (!quieto) avisar(lugar === "selecionadas" ? "Foi para Selecionadas." + (o.impede ? " Atenção, isto impede a LCC: " + o.impede.charAt(0).toLowerCase() + o.impede.slice(1) + "." : "") : lugar === "descartadas" ? (de === lugar ? "Motivo trocado." : "Foi para o fim da lista.") : "Voltou ao radar.",
+    if (!quieto) avisar(lugar === "selecionadas" ? "Foi para Selecionadas." + (o.impede ? " Atenção, isto impede a LCC: " + o.impede.charAt(0).toLowerCase() + o.impede.slice(1) + "." : "") : lugar === "descartadas" ? (de === lugar ? "Motivo trocado." : "Foi para Descartadas, no fim da lista.") : "Voltou ao radar.",
       function () { levar(o, de, antes, true); });
   }
   function colocar(o, lugar, motivo) {
@@ -348,6 +357,7 @@
     document.body.classList.toggle("com-ficha", !!o);
     if (o) {
       if (deOnde !== "lista" && agrupado() && o.lugar === "radar" && !aberto(o.grupo)) { abrir(o.grupo, true); pintarLista(); }
+      if (deOnde !== "lista" && o.lugar === "descartadas" && !aberto(FORA)) { abrir(FORA, true); pintarFora(); }
       ficha.dataset.em = o.lugar;
       var espera = setTimeout(function () { corpo.innerHTML = '<p class="muted">Abrindo…</p>'; }, 150);
       buscarFicha(o.id).then(function (html) {
@@ -613,6 +623,10 @@
     abrir(b.dataset.grupo, b.getAttribute("aria-expanded") !== "true");
     pintarLista();
   });
+  abreFora.addEventListener("click", function () {
+    abrir(FORA, !aberto(FORA));
+    pintarFora();
+  });
   juntar.addEventListener("click", function () {
     junto = !junto;
     try { localStorage.setItem("radar-junto", junto ? "sim" : "nao"); } catch (e) {}
@@ -666,6 +680,9 @@
   var barra = document.querySelector(".cima");
   function altura() { document.body.style.setProperty("--topo", barra.offsetHeight + "px"); }
   altura();
+  // "Descartadas" para logo abaixo dos títulos das colunas, que ocupam uma ou duas linhas
+  var cab = document.getElementById("cab");
+  new ResizeObserver(function () { painel.style.setProperty("--cab", cab.offsetHeight + "px"); }).observe(cab);
   addEventListener("resize", function () { altura(); enquadrar(); desenhar(); });
 
   var v = "dois";
