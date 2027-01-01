@@ -138,3 +138,35 @@ def test_palavra_da_propria_compra_nao_vira_modulo():
     assert modulos_pedidos("Totem de emissão de senhas") == ["Regulação / agendamento / painel de chamada"]
     assert modulos_pedidos("Transmissão ao vivo das sessões da Câmara") == ["Transmissão de sessões"]
     assert modulos_pedidos("Software com pré-matrícula digital e matrícula escolar") == ["Gestão escolar / educacional"]
+
+
+def test_servico_que_so_cita_software_nos_estados_novos():
+    """01/01/2027: das 73 abertas de SP marcadas como sistema, várias eram limpeza, impressão, motobomba, câmera..."""
+    for obj, itens in [
+        ("Contratação de empresa especializada para prestação dos serviços de limpeza, higienização e conservação predial, com sistema de "
+         "gestão de qualidade e apoio tecnológico (software e hardware)", "Limpeza e conservação predial"),
+        ("Locação de sistema motobomba para drenagem do bairro residencial Cambuí", "Locação de conjunto de moto bomba"),
+        ("Registro de preços de kits DPA e DPAC adulto e infantil em bolsa de plástico flexível", "Sistema integrado de bolsas de infusão"),
+        ("Prestação de serviços de impressão corporativa, por meio de outsourcing, com disponibilização de software de gerenciamento", ""),
+        ("Fornecimento parcelado de câmeras de vídeo monitoramento e demais acessórios incluindo licenças de software", ""),
+        ("Locação de equipamentos destinados a fiscalização eletrônica de trânsito e sistemas de gestão de mobilidade urbana", ""),
+        ("Confecção de próteses odontológicas removíveis utilizando tecnologia digital", "Escaneamento através de software CAD"),
+        ("Teleconsultas médicas em tempo real, por meio de plataforma tecnológica própria, com disponibilização de profissionais médicos", ""),
+    ]:
+        assert servicos.SISTEMAS not in servicos.classificar(obj, itens), obj
+    for obj in [
+        "Solução tecnológica integrada para gestão da central de ambulância, com plataforma SaaS, radiocomunicação e treinamento",
+        "Licença de uso de software para fiscalização e gerenciamento de obras públicas",
+        "Locação de software para gestão dos serviços de limpeza urbana",
+        "Locação de software para transmissão das sessões da Câmara, com câmeras",
+        "Locação de software de telemedicina para teleconsultas médicas da rede municipal",
+    ]:
+        assert servicos.SISTEMAS in servicos.classificar(obj, ""), obj
+
+
+def test_licenca_de_equipamento_de_rede_escritorio_e_acesso_remoto_e_revenda():
+    from radar.modulos import e_terceiro
+    assert e_terceiro("Aquisição de licenças para ponto de acesso Huawei Air-Engine")
+    assert e_terceiro("Aquisição de pacotes de aplicativo de escritório para as unidades de saúde")
+    assert e_terceiro("Aquisição de licença de software para acesso remoto")
+    assert not e_terceiro("Licença de uso de software de gestão pública com acesso remoto pela internet")
