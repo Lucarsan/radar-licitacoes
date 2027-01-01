@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Equipe{% endblock %}
+{% block topo %}<h1>Equipe</h1>
+<p class="et-resumo">{% if d.fila %}<b>{{ d.fila|length }} {{ 'ficha esperando' if d.fila|length == 1 else 'fichas esperando' }} você.</b>{% else %}<b>Nada esperando você.</b>{% endif %}
+  {{ d.vivas|length }} {{ 'licitação' if d.vivas|length == 1 else 'licitações' }} no caminho. Dos {{ d.conta.values()|sum }} agentes, {{ d.conta.funciona }} {{ 'funciona' if d.conta.funciona == 1 else 'funcionam' }}, {{ d.conta.parte }} em parte e {{ d.conta.criar }} a criar.</p>{% endblock %}
+{% block body %}
+<div class="eq-cima">
+  <section class="panel">
+    <h2>Coordenador: o que depende de você</h2>
+    {% if d.fila %}<ul class="eq-fila">{% for x in d.fila[:6] %}
+      <li><a href="{{ x.link_etapa }}"><b>{{ x.titulo }}</b></a><small>{{ x.quem }}</small><span>{{ x.passo }}</span></li>{% endfor %}</ul>
+    {% if d.fila|length > 6 %}<details class="eq-mais"><summary>Ver mais {{ d.fila|length - 6 }}</summary><ul class="eq-fila">{% for x in d.fila[6:] %}
+      <li><a href="{{ x.link_etapa }}"><b>{{ x.titulo }}</b></a><small>{{ x.quem }}</small><span>{{ x.passo }}</span></li>{% endfor %}</ul></details>{% endif %}
+    {% else %}<p class="muted">Nenhuma decisão pendente. {% if not d.vivas %}Marque uma licitação nas <a href="/">Oportunidades</a> e ela entra aqui.{% endif %}</p>{% endif %}
+  </section>
+  <section class="panel">
+    <h2>Fiscal: o que precisa de atenção</h2>
+    {% if d.fiscal %}<ul class="eq-fila">{% for t, l in d.fiscal %}<li><a href="{{ l }}">{{ t }}</a></li>{% endfor %}</ul>
+    {% else %}<p class="muted">Busca em dia, documentos válidos e nenhuma ficha parada.</p>{% endif %}
+    <p class="tiny muted">Confere a busca, a validade dos documentos e as fichas paradas há 7 dias ou mais. Ainda não revisa preço, proposta nem nota.</p>
+  </section>
+</div>
+
+<div class="eq-areas">
+{% for area, ags in d.areas %}
+  <section aria-label="{{ area }}">
+    <h2>{{ loop.index }}. {{ area }}</h2>
+    {% for a in ags %}
+    <article class="eq-ag {{ a.estado }}">
+      <header><h3>{% if a.link and a.estado != 'criar' %}<a href="{{ a.link }}">{{ a.nome }}</a>{% else %}{{ a.nome }}{% endif %}</h3><span class="eq-est">{{ estados[a.estado] }}</span></header>
+      {% if a.faz %}<p>{{ a.faz }}</p>{% endif %}
+      {% if a.falta %}<p class="eq-falta"><b>{{ 'Vai fazer' if a.estado == 'criar' else 'Falta' }}:</b> {{ a.falta }}</p>{% endif %}
+      {% if a.fichas %}<details><summary>{{ a.fichas|length }} {{ 'ficha' if a.fichas|length == 1 else 'fichas' }} com ele{% if a.estado == 'criar' %}, feito à mão por enquanto{% endif %}</summary>
+        <ul>{% for x in a.fichas %}<li><a href="{{ x.link_etapa }}">{{ x.titulo }}</a><small>{{ x.quem }}</small></li>{% endfor %}</ul></details>{% endif %}
+    </article>
+    {% endfor %}
+  </section>
+{% endfor %}
+</div>
+
+{% if d.passagens %}
+<section class="panel">
+  <h2>Últimas passagens</h2>
+  <ul class="eq-fila">{% for p in d.passagens %}<li><a href="{{ p.x.link_etapa }}"><b>{{ p.x.titulo }}</b></a><small>{{ p.x.quem }}</small><span>{{ p.de }} passou para {{ p.para }} em {{ p.quando.strftime('%d/%m às %H:%M') }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

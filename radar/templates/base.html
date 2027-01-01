@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css?v=23">
+<link rel="stylesheet" href="/static/style.css?v=24">
 <script src="/static/menus.js?v=3" defer></script>
 {% block cabeca %}{% endblock %}
 </head>
@@ -21,6 +21,7 @@
   ('/', 'Oportunidades', (p == '/' and not nas_selecionadas) or (na_compra and not menu_encerrada), 'radar'),
   ('/?ver=selecionadas', 'Selecionadas', nas_selecionadas, 'selecionadas'),
   ('/etapas', 'Etapas', p.startswith('/etapas'), ''),
+  ('/equipe', 'Equipe', p.startswith('/equipe'), ''),
   ('/calendario', 'Calendário', p.startswith('/calendario'), '')]
   + ([('/ganhas', 'Contratos ganhos', p.startswith('/ganhas'), '')] if tem_pagina('/ganhas') else []) %}
 {% set grupos_menu = [
