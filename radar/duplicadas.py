@@ -95,6 +95,18 @@ def _sem_valor(rows):
     return [(a[0], g[0][0]) for g in por.values() if any(not float(r[5] or 0) for r in g) for a in g[1:]]
 
 
+def _republicada(rows):
+    """[(id, id)] o mesmo pregão publicado por dois sistemas com prazo e valor diferentes (Colinas/RS, pregão 14/2026: o sistema
+    da prefeitura lançou 04/01 e R$ 585 mil, o Portal de Compras Públicas lançou 12/01 e R$ 521 mil, e o edital confirma a segunda).
+    Mesmo órgão, modalidade, ano, número da licitação e número do processo."""
+    por = {}
+    for r in rows:
+        num, proc = _numero(r[12], r[13]), _inteiro(r[2])
+        if num and proc and r[1] and not r[0].startswith(m2a.PREFIXO):
+            por.setdefault((r[1], r[14], num, proc), []).append(r[0])
+    return [(a, g[0]) for g in por.values() for a in g[1:]]
+
+
 def marcar(conn):
     """Recalcula as duplicatas das licitações abertas. Devolve quantas ficaram escondidas."""
     rows = conn.execute("""
@@ -104,7 +116,10 @@ def marcar(conn):
                c.link_origem ILIKE '%%cnetmobile%%' OR c.plataforma = 'Compras.gov.br' gov,
                (SELECT count(*) FROM compra_itens ci WHERE ci.compra_id=c.id) n_itens,
                c.publicado, c.valor_edital_tipo IS NOT NULL valor_lido, c.numero, c.ano, c.modalidade_id, c.seq,
-               """ + db.VIVA_SQL + """ viva
+               """ + db.VIVA_SQL + """ viva,
+               EXISTS (SELECT 1 FROM exigencias_lidas e, jsonb_array_elements(CASE jsonb_typeof(e.dados->'capa'->'sessao')
+                         WHEN 'array' THEN e.dados->'capa'->'sessao' ELSE '[]' END) s
+                       WHERE e.compra_id = c.id AND abs((s->>0)::date - c.encerramento::date) <= 2) data_bate
         FROM compras c WHERE c.encerramento > %s AND c.encerramento IS NOT NULL""", (db.agora(),)).fetchall()
     # união das licitações que compartilham alguma chave
     pai = {r[0]: r[0] for r in rows}
@@ -122,7 +137,7 @@ def marcar(conn):
                 pai[raiz(r[0])] = raiz(dono[k])
             else:
                 dono[k] = r[0]
-    for a, b in _m2a_pelo_processo(rows) + _sem_valor(rows):
+    for a, b in _m2a_pelo_processo(rows) + _sem_valor(rows) + _republicada(rows):
         pai[raiz(a)] = raiz(b)
     grupos = {}
     for r in rows:
@@ -135,8 +150,9 @@ def marcar(conn):
         # principal: a que você já acompanha ou cotou; depois a do Compras.gov.br (onde roda a disputa),
         # a com mais itens, a com valor no PNCP, a com valor do edital lido e a publicada por último (costuma ser a corrigida)
         # a lida na M2A perde sempre para a do PNCP (lá estão os resultados); o acompanhamento passa para a do PNCP
+        # a que tem o prazo igual à data escrita no edital ganha da que não tem
         # a revogada nunca esconde a que ainda está valendo
-        g.sort(key=lambda r: (r[16], not r[0].startswith(m2a.PREFIXO), r[6], r[7], bool(r[8]), r[9] or 0, bool(r[5]), r[11],
+        g.sort(key=lambda r: (r[16], not r[0].startswith(m2a.PREFIXO), r[6], r[7], r[17], bool(r[8]), r[9] or 0, bool(r[5]), r[11],
                               r[10] or db.agora()), reverse=True)
         marcas[g[0][0]] = None
         for r in g[1:]:

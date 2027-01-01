@@ -56,11 +56,11 @@ def test_veredito():
 def test_duvidas_e_email():
     ds = V.duvidas(ler(*CREA), 21333.33, C["encerramento"], None, C["objeto"])
     assert ds[0][0] == "Dois valores máximos: R$ 21.333,33 e R$ 18.000,00"
-    assunto, texto = V.email(C, [p for _, p in ds], dict(razao_social="LCC", cnpj="1"))
+    assunto, texto = V.email(C, [x[1:] for x in ds], dict(razao_social="LCC", cnpj="1"))
     assert assunto == "Pedido de esclarecimento: Dispensa nº 21/2027, processo 4905488/2026"
-    assert "página 3 informa R$ 18.000,00" in texto and texto.endswith("LCC\nCNPJ 1")
+    assert "página 3 do edital informa R$ 18.000,00" in texto and "LCC\nCNPJ 1" in texto
     assert "participar da Dispensa nº 21/2027" in texto
-    assert "participar do Pregão nº 21/2027" in V.email(dict(C, modalidade_id=6, modalidade="Pregão - Eletrônico"), ["?"], {})[1]
+    assert "participar do Pregão nº 21/2027" in V.email(dict(C, modalidade_id=6, modalidade="Pregão - Eletrônico"), [("Prazo", "?")], {})[1]
     assert V.duvidas({}, 21333.33, C["encerramento"], None, "Sistema de folha") == []
 
 
@@ -89,8 +89,30 @@ def test_pede_tecnologia_equivalente():
     """Cocos/BA, pregão 15/2026: SQL Server e Java exigidos em dois itens da mesma página."""
     ex = dict(exigencias=[dict(tipo="Tecnologia diferente da nossa", detalhe="SQL Server, Java", pagina=90, doc="Edital.pdf", como="",
                                texto="1.1.2. Os sistemas devem utilizar o SGBD Microsoft SQL Server. / 1.1.4. Os sistemas devem rodar sobre a plataforma JEE.")])
-    curta, p = V.duvidas({}, 1000, None, ex)[0]
+    curta, _, p = V.duvidas({}, 1000, None, ex)[0]
     assert "SQL Server, Java" in curta
     assert 'Na página 90 (Edital.pdf), o item 1.1.2 diz "Os sistemas devem utilizar o SGBD Microsoft SQL Server" e o item 1.1.4 diz' in p
     assert "Python com banco de dados PostgreSQL" in p
     assert V.pedir_equivalente(dict(exigencias=[])) is None
+
+
+def test_email_sem_repeticao_nem_comentario_nosso():
+    """Colinas/RS, pregão 14/2026: o texto antigo repetia "Encontramos esta diferença no edital" em cada item."""
+    ex = dict(contradicoes=["Data: a pág. 1 do edital marca a sessão para 12/01/2027 e o PNCP diz 04/01/2027. Pode ter sido adiada",
+                            "Implantação: a pág. 13 exige presença e a pág. 6 aceita à distância ou só quando necessário",
+                            "Pagamento: a pág. 14 diz 10 dias e a pág. 65 diz 10 dias úteis"])
+    c = dict(C, modalidade_id=6, modalidade="Pregão - Eletrônico", encerramento=datetime(2027, 1, 4, 9))
+    _, texto = V.email(c, [x[1:] for x in V.duvidas({}, 1000, c["encerramento"], ex)], {})
+    assert "1. Data da disputa\nA página 1 do edital marca a sessão para 12/01/2027 e o PNCP informa 04/01/2027. Qual é a data correta?" in texto
+    assert "2. Implantação\nA página 13 exige presença e a página 6 admite" in texto and "A implantação poderá ser feita à distância?" in texto
+    assert "3. Prazo de pagamento\nA página 14 prevê 10 dias e a página 65 prevê 10 dias úteis. Qual é o prazo correto?" in texto
+    assert not any(x in texto for x in ("Encontramos", "regra vale", "adiada", "pág.", "marcada para"))
+
+
+def test_perguntas_das_outras_diferencas():
+    assert V.perguntar_diferenca("Pagamento: a pág. 19 diz até o 10º dia úteis e a pág. 19 diz 30 dias útil")[1] \
+        == "A página 19 prevê até o 10º dia útil e a mesma página prevê 30 dias úteis. Qual é o prazo correto?"
+    assert V.perguntar_diferenca("Prova de conceito: a pág. 5 pede 90% dos requisitos obrigatórios e a pág. 7 pede 80%")[1] \
+        == "A página 5 pede 90% dos requisitos obrigatórios e a página 7 pede 80%. Qual é o percentual mínimo correto?"
+    assert V.perguntar_diferenca("Número: a capa do edital diz 14/2026 e a pág. 3 e o PNCP dizem 15/2026")[0] == "Número da licitação"
+    assert V.perguntar_diferenca("Algo novo sem regra")[0] == "Divergência no edital"

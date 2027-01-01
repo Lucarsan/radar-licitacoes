@@ -333,7 +333,7 @@ def outros_totais(d, valor):
 
 
 def pedir_equivalente(ex):
-    """(curta, pergunta) quando o edital exige banco ou linguagem que não é a nossa (avisos.tecnologia), ou None."""
+    """(curta, assunto, pergunta) quando o edital exige banco ou linguagem que não é a nossa (avisos.tecnologia), ou None."""
     x = next((i for i in (ex or {}).get("exigencias", []) if i.get("tipo") == "Tecnologia diferente da nossa"), None)
     if not x:
         return None
@@ -343,7 +343,7 @@ def pedir_equivalente(ex):
         citas.append(f"o item {m.group(1)} diz \"{m.group(2).strip(' .')}\"" if m else f"consta \"{t.strip(' .')}\"")
     onde = f"Na página {x['pagina']}" + (f" ({x['doc']})" if x.get("doc") else "")
     mais = re.search(r"Também na pág\. (\d+)", x.get("como") or "")
-    return (f"Exige {x['detalhe']}, e o nosso sistema usa Python com PostgreSQL",
+    return (f"Exige {x['detalhe']}, e o nosso sistema usa Python com PostgreSQL", "Tecnologia equivalente",
             f"{onde}, {' e '.join(citas)}{f' (este na página {mais.group(1)})' if mais else ''}."
             "\nSerá aceita tecnologia equivalente, no nosso caso Python com banco de dados PostgreSQL, desde que o sistema atenda a todas as funções e aos requisitos "
             "de segurança, desempenho e integração? O acesso é pelo navegador, e a linguagem e o banco de dados não mudam as funções entregues nem geram custo de licença para o órgão."
@@ -352,8 +352,54 @@ def pedir_equivalente(ex):
             "já que o art. 41, I, da Lei nº 14.133/2021 só admite indicar marca com justificativa formal.")
 
 
+# contradição de presença: (assunto, pergunta) pelo nome que exigencias.MOMENTOS dá a cada momento
+_A_DISTANCIA = {
+    "Implantação": ("Implantação", "A implantação poderá ser feita à distância?"),
+    "Treinamento": ("Treinamento", "O treinamento poderá ser feito à distância?"),
+    "Suporte": ("Suporte técnico", "O suporte poderá ser prestado à distância?"),
+    "Todo o serviço no local": ("Local da execução", "Os serviços poderão ser prestados à distância?"),
+    "Alguém nosso no local toda semana": ("Presença no local", "Será preciso manter alguém no local toda semana?"),
+}
+
+
+def _prazo(t):
+    """'30 dias útil' e 'até o 10º dia úteis' na concordância certa."""
+    t = re.sub(r"\bdias útil\b", "dias úteis", re.sub(r"º dia úteis\b", "º dia útil", t.strip()))
+    return re.sub(r"\b1 dias( úteis)?\b", lambda m: "1 dia" + (" útil" if m.group(1) else ""), t)
+
+
+def _paginas(a, b, diz_a, diz_b):
+    return f"A página {a} {diz_a} e a mesma página {diz_b}" if a == b else f"A página {a} {diz_a} e a página {b} {diz_b}"
+
+
+def perguntar_diferenca(f):
+    """(assunto, pergunta) para o órgão, da frase de contradição que o radar mostra. Nenhum comentário nosso vai junto."""
+    m = re.match(r"Data: a pág\. (\d+) do edital marca a sessão para ([\d/]+) e o PNCP diz ([\d/]+)", f)
+    if m:
+        return DATA_EM_DUVIDA, f"A página {m[1]} do edital marca a sessão para {m[2]} e o PNCP informa {m[3]}. Qual é a data correta?"
+    m = re.match(r"Número: a capa do edital diz (\S+) e a pág\. (\d+) e o PNCP dizem (\S+)", f)
+    if m:
+        return "Número da licitação", f"A capa do edital traz o número {m[1]}. A página {m[2]} e o PNCP trazem {m[3]}. Qual é o número correto?"
+    m = re.match(r"Pagamento: a pág\. (\d+) diz (.+) e a pág\. (\d+) diz (.+)", f)
+    if m:
+        return "Prazo de pagamento", _paginas(m[1], m[3], f"prevê {_prazo(m[2])}", f"prevê {_prazo(m[4])}") + ". Qual é o prazo correto?"
+    m = re.match(r"(.+): a pág\. (\d+) exige presença e a pág\. (\d+) aceita à distância", f)
+    if m:
+        assunto, pergunta = _A_DISTANCIA.get(m[1], (m[1], "Poderá ser à distância?"))
+        return assunto, _paginas(m[2], m[3], "exige presença", "admite atendimento à distância ou presença só quando necessário") + f". {pergunta}"
+    m = re.match(r"Prova de conceito: a pág\. (\d+) (pede .+) e (?:a mesma página|a pág\. (\d+)) (pede \d+%)", f)
+    if m:
+        return "Prova de conceito", _paginas(m[1], m[3] or m[1], m[2], m[4]) + ". Qual é o percentual mínimo correto?"
+    assunto, _, resto = f.partition(": ")
+    resto = (resto or f).replace("pág.", "página")
+    return (assunto if _ else "Divergência no edital"), resto[0].upper() + resto[1:].rstrip(".") + ". Qual informação está correta?"
+
+
+DATA_EM_DUVIDA = "Data da disputa"
+
+
 def duvidas(d, valor, fim, ex=None, objeto=""):
-    """[(curta, pergunta)]: o que o edital deixa em aberto e muda o preço ou o prazo."""
+    """[(curta, assunto, pergunta)]: o que o edital deixa em aberto e muda o preço ou o prazo. `curta` é para a tela do radar."""
     out = []
     ex = ex or {}
     tec = pedir_equivalente(ex)
@@ -362,27 +408,27 @@ def duvidas(d, valor, fim, ex=None, objeto=""):
     outros = outros_totais(d, valor)
     if outros:
         t = outros[0]
-        out.append((f"Dois valores máximos: {brl(valor)} e {brl(t['valor'])}",
-                    f"O valor estimado publicado é {brl(valor)}, mas a página {t['pagina']} informa {brl(t['valor'])}. Qual é o valor máximo aceito para a proposta?"))
+        out.append((f"Dois valores máximos: {brl(valor)} e {brl(t['valor'])}", "Valor máximo",
+                    f"O PNCP informa {brl(valor)} e a página {t['pagina']} do edital informa {brl(t['valor'])}. Qual é o valor máximo aceito para a proposta?"))
     sessao = fim.date() if fim else None
     com = d.get("comeca")
     if com and sessao and _dia(com["dia"]) < sessao:
-        out.append((f"O contrato começaria em {_dia(com['dia']):%d/%m}, antes da disputa",
+        out.append((f"O contrato começaria em {_dia(com['dia']):%d/%m}, antes da disputa", "Início do contrato",
                     f"A página {com['pagina']} indica início em {_dia(com['dia']):%d/%m/%Y}, data anterior à disputa, marcada para {sessao:%d/%m/%Y}. "
                     "O início e os 12 meses passam a contar da assinatura do contrato?".replace("os 12 meses", "a vigência")))
     ate = d.get("ate_dia")
     if ate and sessao and sessao <= _dia(ate["dia"]) <= sessao + timedelta(days=15):
         ass = d.get("assinar")
-        out.append((f"Só {(_dia(ate['dia']) - sessao).days} dias entre a disputa e o fim da migração",
+        out.append((f"Só {(_dia(ate['dia']) - sessao).days} dias entre a disputa e o fim da migração", "Prazo da migração",
                     f"A página {ate['pagina']} pede a transição concluída até {_dia(ate['dia']):%d/%m/%Y}. Como a disputa é em {sessao:%d/%m/%Y}"
                     + (f" e o prazo para assinar o contrato é de {_uteis(ass)}" if ass else "")
                     + ", essa data será mantida ou contará da assinatura?"))
     if re.search(r"HOSPEDAGEM|MIGRACAO", norm(objeto)) and re.search(r"\bSITES?\b|SITIO|PORTAL", norm(objeto)) and not d.get("ambiente"):
-        out.append(("O edital não diz o tamanho nem a tecnologia do site",
+        out.append(("O edital não diz o tamanho nem a tecnologia do site", "Site atual",
                     "Em qual tecnologia o site atual foi feito, quanto espaço em disco ele ocupa e quantos acessos recebe por mês?"))
-    out += [(f, f"Encontramos esta diferença no edital. {f}. Qual regra vale?") for f in ex.get("contradicoes", [])]
+    out += [(f, *perguntar_diferenca(f)) for f in ex.get("contradicoes", [])]
     if any(m["momento"] == "poc" and m["nivel"] == "nao_diz" for m in (ex.get("presenca") or {}).get("momentos", [])):
-        out.append(("Não diz se a demonstração é à distância", "A demonstração do sistema poderá ser feita à distância, por videoconferência?"))
+        out.append(("Não diz se a demonstração é à distância", "Demonstração do sistema", "A demonstração do sistema poderá ser feita à distância, por videoconferência?"))
     return out
 
 
@@ -399,20 +445,22 @@ def limite_perguntar(d, fim, modalidade):
 
 
 def email(c, perguntas, empresa):
-    """Assunto e texto prontos. Só vai o que é preciso para o órgão saber quem pergunta."""
+    """Assunto e texto prontos. perguntas = [(assunto, pergunta)]. Só vai o que é preciso para o órgão saber quem pergunta."""
     tipo = "Dispensa" if c.get("modalidade_id") == 8 else (c.get("modalidade") or "Licitação").split(" - ")[0]
     qual = f"{tipo} nº {c['numero']}/{c['ano']}" if c.get("numero") and "/" not in str(c["numero"]) else f"{tipo} nº {c.get('numero') or ''}".strip()
     de = "do" if norm(tipo).startswith(("PREG", "LEIL", "CREDENC", "CONCURSO", "DIALOGO")) else "da"
-    proc = f", processo {c['processo']}" if c.get("processo") else ""
-    linhas = "\n".join(f"{i}. {p}" for i, p in enumerate(perguntas, 1))
+    proc = f"processo {c['processo']}" if c.get("processo") else ""
+    um = len(perguntas) == 1
+    itens = "\n\n".join(f"{titulo}\n{p}" if um else f"{i}. {titulo}\n{p}" for i, (titulo, p) in enumerate(perguntas, 1))
+    fim = c.get("encerramento")
+    # a data não entra no fecho quando é ela que está em dúvida
+    fecho = (f"Agradecemos se puderem responder antes da disputa, marcada para {fim:%d/%m/%Y}."
+             if fim and all(t != DATA_EM_DUVIDA for t, _ in perguntas) else "Agradecemos se puderem responder antes da disputa.")
     quem = "\n".join(x for x in (empresa.get("representante"), empresa.get("razao_social"),
                                  f"CNPJ {empresa['cnpj']}" if empresa.get("cnpj") else None, empresa.get("telefone")) if x)
-    um = len(perguntas) == 1
-    return (f"Pedido de esclarecimento: {qual}{proc}",
-            f"Olá,\n\nTemos interesse em participar {de} {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'} antes de enviar a proposta:\n\n"
-            f"{linhas}\n\nReferência no PNCP: {c['id']}. A disputa está marcada para {c['encerramento']:%d/%m/%Y}. Agradecemos se puderem responder antes dessa data.\n\nAtenciosamente,\n{quem}"
-            if c.get("encerramento") else
-            f"Olá,\n\nTemos interesse em participar {de} {qual}{proc}, e gostaríamos de tirar {'uma dúvida' if um else 'algumas dúvidas'}:\n\n{linhas}\n\nAtenciosamente,\n{quem}")
+    return (f"Pedido de esclarecimento: {qual}" + (f", {proc}" if proc else ""),
+            f"Olá,\n\nTemos interesse em participar {de} {qual}{f' ({proc})' if proc else ''} e pedimos {'um esclarecimento' if um else 'os esclarecimentos abaixo'} "
+            f"antes de enviar a proposta.\n\n{itens}\n\n{fecho}\n\nAtenciosamente,\n{quem}\n\nReferência no PNCP: {c['id']}")
 
 
 # ------------------------------------------------------------------ os passos
@@ -523,7 +571,7 @@ def montar(conn, c, cfg, itens="", hab=None, ex=None, modulos=(), hoje=None):
     fora = [i.get("tipo") for i in (ex or {}).get("exigencias", []) if i["situacao"] == "falta" and i.get("tipo") and not (d.get("plantao") and "plantao" in norm(i["tipo"]).lower())]
     construir = sum(1 for i in (ex or {}).get("exigencias", []) if i["situacao"] == "falta" and not i.get("tipo"))
     contratado = conta(dict(p, plantao=PLANTONISTA), meses) if d.get("plantao") and not p["plantao"] else None
-    assunto, texto = email(c, [x[1] for x in ds], cfg.get("empresa") or {}) if ds else ("", "")
+    assunto, texto = email(c, [x[1:] for x in ds], cfg.get("empresa") or {}) if ds else ("", "")
     return dict(lido=bool(d), d=d, p=p, conta=k, meses=meses, teto=teto, inicial=preco["inicial"], publicado=publicado, teto_menor=bool(outros) and not suas.get("teto"),
                 minimo=minimo, costuma=costuma, parecidas=par["lista"], fica=par["fica"], veredito=veredito(teto, k, costuma, contratado),
                 contratado=contratado, fora=fora, construir=construir, folga=bool(teto and minimo and teto > 8 * minimo),
