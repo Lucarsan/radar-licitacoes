@@ -7,6 +7,7 @@ para não baixar os itens de novo a cada rodada.
   config "ufs"           o que aparece nas telas (padrão: só CE)
   config "ufs_telegram"  de quais estados os alertas e o resumo da manhã falam (padrão: só CE)
   config "ufs_buscadas"  {UF: quando a lista dela ficou completa pela última vez}
+  config "ufs_tentadas"  {UF: quando o robô começou a ler a lista dela pela última vez, tenha terminado ou não}
 """
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -110,13 +111,16 @@ def _de_sistemas(lista, segundos):
 
 
 def coletar(conn, cfg, mods, gravar, segundos=420):
-    """Uma passada pelos estados de fora que estão vencidos, o mais atrasado primeiro.
+    """Uma passada pelos estados de fora que estão vencidos, o que espera há mais tempo primeiro.
+    O que falhou ou ficou pela metade vai para o fim da fila: um estado grande ou com problema não trava os outros.
     gravar(conn, lista) é o gravar_compras do coletor. Devolve (novas, texto por estado, quantos falharam) ou None."""
+    conn = db.viva(conn)
+    tentadas = cfg.get("ufs_tentadas") or {}
     buscadas = {u: q for u, q in (cfg.get("ufs_buscadas") or {}).items() if u in NOMES}
     agora = db.agora()
     fila = sorted((u for u in de_fora(cfg)
                    if u not in buscadas or datetime.fromisoformat(buscadas[u]) < agora - timedelta(minutes=INTERVALO_MIN)),
-                  key=lambda u: buscadas.get(u, ""))
+                  key=lambda u: max(buscadas.get(u, ""), tentadas.get(u, "")))
     if not fila:
         return None
     fim, novas, textos, falhas = time.time() + segundos, [], [], 0
@@ -126,13 +130,17 @@ def coletar(conn, cfg, mods, gravar, segundos=420):
         if time.time() > fim:
             textos.append(f"{uf} fica para a próxima rodada")
             continue
+        conn = db.viva(conn)
+        db.marcar_buscada(conn, uf, db.agora(), "ufs_tentadas")
+        conn.commit()
         try:
-            lista = pncp.abertas(uf, mods, tentativas=3)
+            lista = pncp.abertas(uf, mods, tentativas=4)
         except RuntimeError as ex:
             print(f"lista do PNCP falhou para {uf}:", ex, flush=True)
             falhas += 1
             textos.append(f"{uf} falhou")
             continue
+        conn = db.viva(conn)   # a lista de um estado grande leva minutos
         vistas = dict(conn.execute("SELECT id, atualizado FROM compras_vistas WHERE uf = %s", (uf,)).fetchall())
         ja = {r[0] for r in conn.execute("SELECT id FROM compras WHERE uf = %s", (uf,)).fetchall()}
         conn.commit()
@@ -141,6 +149,7 @@ def coletar(conn, cfg, mods, gravar, segundos=420):
         a_ver = [c for c in lista if c["numeroControlePNCP"] not in ja
                  and not (c["numeroControlePNCP"] in vistas and vistas[c["numeroControlePNCP"]] == atual(c))]
         sim, nao = _de_sistemas(a_ver, max(30, fim - time.time()))
+        conn = db.viva(conn)
         n, _ = gravar(conn, conhecidas + sim)
         novas += n
         with conn.cursor() as cur:

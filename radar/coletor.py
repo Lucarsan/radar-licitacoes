@@ -19,6 +19,7 @@ from .telegram import e
 
 PAINEL = os.environ.get("PAINEL_URL", "").rstrip("/")
 MAX_ALERTAS = 8
+INTERROMPIDA = "interrompida: parou antes de terminar"
 
 
 _ts = db.data_pncp
@@ -315,6 +316,11 @@ def resumo_manha(conn, cfg):
     conn.commit()
 
 
+def fechar_interrompidas(conn):
+    """Só uma coleta roda por vez: a que ficou sem fim (o GitHub cancelou, o banco caiu) não está mais rodando."""
+    conn.execute("UPDATE coletas SET fim=now(), erro=%s WHERE fim IS NULL", (INTERROMPIDA,))
+
+
 def rodar():
     if not os.environ.get("DATABASE_URL"):
         print("DATABASE_URL ainda não configurado nos segredos do GitHub; nada a fazer.")
@@ -324,6 +330,7 @@ def rodar():
     respostas.preparar(conn)
     cfg = db.cfg(conn)
     primeira = conn.execute("SELECT count(*) FROM coletas WHERE fim IS NOT NULL").fetchone()[0] == 0
+    fechar_interrompidas(conn)
     cid = conn.execute("INSERT INTO coletas DEFAULT VALUES RETURNING id").fetchone()[0]
     conn.commit()
     try:
@@ -337,6 +344,7 @@ def rodar():
             lista = []
             db.registrar_fonte(conn, "PNCP", False, ex, cid)
         conn.commit()
+        conn = db.viva(conn)
         novas, alteradas = gravar_compras(conn, lista)
         try:  # M2A: as dispensas aparecem lá semanas antes de chegar ao PNCP
             m_novas, m_atual, m_junt = m2a.sincronizar(conn, ["CE"] + estados.de_fora(cfg))
@@ -344,30 +352,31 @@ def rodar():
             print(f"M2A: {len(m_novas)} novas, {len(m_atual)} atualizadas, {m_junt} já chegaram ao PNCP")
             db.registrar_fonte(conn, "M2A pública", True, f"{len(m_novas)} novas, {len(m_atual)} atualizadas", cid)
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("M2A falhou:", ex)
             db.registrar_fonte(conn, "M2A pública", False, ex, cid)
         conn.commit()
         try:
             fora = estados.coletar(conn, cfg, mods, gravar_compras) if lista else None  # PNCP fora do ar: nem tenta
+            conn = db.viva(conn)
             if fora:
                 novas += fora[0]
                 db.registrar_fonte(conn, "PNCP (outros estados)", not fora[2], fora[1], cid)
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("outros estados falhou:", ex)
             db.registrar_fonte(conn, "PNCP (outros estados)", False, ex, cid)
         conn.commit()
         try:
             print("situação relida no PNCP: %s de %s" % reler_paradas(conn))
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("releitura da situação falhou:", ex)
         n_itens = baixar_itens(conn)
         try:
             print("duplicadas escondidas:", duplicadas.marcar(conn))
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("duplicadas falhou:", ex)
         n_match = 0
         if servicos.PRODUTOS_LIGADO:  # preços de referência e casamento de itens: só servem para produtos
@@ -375,7 +384,7 @@ def rodar():
                 from . import precos
                 precos.recalcular_refs(conn)
             except Exception as ex:
-                conn.rollback()
+                conn = db.recuperar(conn)
                 print("referências não recalculadas:", ex)
             n_match = match.recalcular(conn, cfg)
         conn.commit()
@@ -389,7 +398,7 @@ def rodar():
             db.registrar_fonte(conn, "Licitaweb (Estado)", not falhou or (anx[0] + res[0]) > 0,
                                f"{anx[0]} anexos, {res[0]} vencedores" + (f", {falhou} falharam" if falhou else ""), cid)
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("portal CE falhou:", ex)
             db.registrar_fonte(conn, "Licitaweb (Estado)", False, ex, cid)
         conn.commit()
@@ -410,19 +419,19 @@ def rodar():
             if r:
                 print("manifesto do sistema:", r.get("erro") or f"{r.get('modulos')} módulos, {r.get('requisitos')} requisitos")
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("manifesto do sistema falhou:", ex)
         if telegram.chat_id(conn):
             alertas = alertar_novas(conn, cfg, primeira)
             try:
                 alertas += calendario.alertar(conn, telegram.enviar, PAINEL)
             except Exception as ex:
-                conn.rollback()
+                conn = db.recuperar(conn)
                 print("alerta de prazos falhou:", ex)
             try:
                 alertas += alertar_sistemas(conn, cfg)
             except Exception as ex:
-                conn.rollback()
+                conn = db.recuperar(conn)
                 print("alerta de sistemas falhou:", ex)
             resumo_manha(conn, cfg)
         else:
@@ -435,12 +444,12 @@ def rodar():
             if raiox.LIGADO:
                 print("raio-x:", raiox.atualizar(conn), "itens com resultado")
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("raio-x falhou:", ex)
         try:  # depois do raio-x, que acabou de trazer os resultados: ganhou, perdeu e a etapa de cada uma
             print("etapas:", etapas.rodada(conn, cfg, telegram.enviar), "licitações mudaram de etapa")
         except Exception as ex:
-            conn.rollback()
+            conn = db.recuperar(conn)
             print("etapas falhou:", ex)
         com_match = conn.execute("SELECT count(DISTINCT compra_id) FROM matches").fetchone()[0]
         conn.execute("UPDATE coletas SET fim=now(), novas=%s, com_match=%s, alertas=%s WHERE id=%s",
@@ -449,7 +458,7 @@ def rodar():
         print(f"abertas={len(lista)} novas={len(novas)} alteradas={len(alteradas)} itens_baixados={n_itens} "
               f"matches={n_match} compras_com_match={com_match} tipo_disputa_lido={n_julg} alertas={alertas}")
     except Exception:
-        conn.rollback()
+        conn = db.recuperar(conn)
         conn.execute("UPDATE coletas SET fim=now(), erro=%s WHERE id=%s", (traceback.format_exc()[-2000:], cid))
         conn.commit()
         raise

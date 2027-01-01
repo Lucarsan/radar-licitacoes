@@ -105,7 +105,7 @@ DOCS_PADRAO = [
 PADRAO = {"imposto_pct": 7, "frete_pct": 3, "margem_min_pct": 10, "taxas_pct": 0, "desconto_sem_historico_pct": 20,
           "validade_proposta_dias": 60, "empresa": {}, "cidade_base_ibge": "2304400",
           "raio_km": None, "modalidades": [8, 6, 7], "alertas_ativos": True, "resumo_hora": 7,
-          "ufs": ["CE"], "ufs_telegram": ["CE"], "ufs_buscadas": {}}  # estados: radar/estados.py
+          "ufs": ["CE"], "ufs_telegram": ["CE"], "ufs_buscadas": {}, "ufs_tentadas": {}}  # estados: radar/estados.py
 
 
 def agora():
@@ -118,6 +118,30 @@ def conectar():
     if not url:
         raise SystemExit("Falta a variável DATABASE_URL (endereço do banco no Neon).")
     return psycopg.connect(url, autocommit=False, connect_timeout=30)
+
+
+def recuperar(conn):
+    """Desfaz o que ficou pela metade; se o banco encerrou a conexão, devolve uma nova."""
+    try:
+        conn.rollback()
+        return conn
+    except Exception:
+        try:
+            conn.close()
+        except Exception:
+            pass
+        return conectar()
+
+
+def viva(conn):
+    """Para usar depois de um trecho demorado sem falar com o banco (o Neon dorme com 5 min sem uso e derruba as
+    conexões paradas). Devolve a mesma conexão, ou uma nova se ela caiu. Chamar sempre com tudo já gravado (commit)."""
+    try:
+        conn.execute("SELECT 1").fetchone()
+        conn.commit()
+        return conn
+    except Exception:
+        return recuperar(conn)
 
 
 _POOL = None
@@ -185,11 +209,11 @@ def set_cfg(conn, chave, valor):
                  (chave, json.dumps(valor, ensure_ascii=False)))
 
 
-def marcar_buscada(conn, uf, quando):
+def marcar_buscada(conn, uf, quando, chave="ufs_buscadas"):
     """Anota que a lista do estado ficou completa (soma na config sem apagar o que a tela mudou no meio da rodada)."""
-    conn.execute("""INSERT INTO config(chave, valor, atualizado) VALUES ('ufs_buscadas', jsonb_build_object(%s::text, %s::text), now())
+    conn.execute("""INSERT INTO config(chave, valor, atualizado) VALUES (%s, jsonb_build_object(%s::text, %s::text), now())
                     ON CONFLICT (chave) DO UPDATE SET valor = config.valor || excluded.valor, atualizado = now()""",
-                 (uf, quando.isoformat(timespec="seconds")))
+                 (chave, uf, quando.isoformat(timespec="seconds")))
 
 
 def data_pncp(s):

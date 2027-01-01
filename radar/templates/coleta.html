@@ -33,9 +33,9 @@
   <table><thead><tr><th>Início</th><th>Duração</th><th>Novas</th><th>Resultado</th></tr></thead><tbody>
   {% for inicio, fim, novas, erro, fontes in rodadas %}
     <tr><td>{{ inicio.astimezone(tz).strftime("%d/%m %H:%M") }}</td>
-      <td>{{ ((fim - inicio).total_seconds() / 60)|round|int ~ " min" if fim else "rodando" }}</td>
+      <td>{{ ((fim - inicio).total_seconds() / 60)|round|int ~ " min" if fim and not (erro or "").startswith("interrompida") else ("" if fim else "rodando") }}</td>
       <td>{{ novas if novas is not none else "" }}</td>
-      <td class="small">{% if erro %}<span style="color:#b91c1c">erro</span>{% elif fim %}
+      <td class="small">{% if erro %}<span style="color:#b91c1c">{{ "interrompida" if erro.startswith("interrompida") else "erro" }}</span>{% elif fim %}
         {% set ruins = fontes.items()|selectattr("1.ok", "false")|map(attribute="0")|list %}
         {{ "ok" if not ruins else "falhou: " ~ ruins|join(", ") }}{% endif %}</td></tr>
   {% endfor %}
