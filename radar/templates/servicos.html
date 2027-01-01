@@ -4,7 +4,7 @@
 {% block classe %}no-mapa{% endblock %}
 {% block cabeca %}<script src="/static/mapas/brasil.js?v=2" defer></script>
 {% for uf in ufs %}<script src="/static/mapas/{{ uf }}.js?v=2" defer></script>
-{% endfor %}<script src="/static/mapa.js?v=9" defer></script>{% endblock %}
+{% endfor %}<script src="/static/mapa.js?v=10" defer></script>{% endblock %}
 {% block cima %}
 <div class="ferramentas">
 <details class="solto estados">
@@ -85,7 +85,7 @@
     </div>
     <p class="vazio" id="vazio" hidden>Nenhuma licitação com esses filtros. <button type="button" class="link" id="limpar2">Limpar filtros</button></p>
     <p class="vazio" id="sem-selecionadas" hidden>Nada selecionado ainda. Marque a caixinha de uma licitação no radar e ela vem para cá.</p>
-    <section id="fora" hidden><h2>Descartadas <i></i></h2><div id="lista-fora"></div></section>
+    <section id="fora" hidden><h2><button type="button" id="abre-fora" aria-controls="lista-fora" aria-expanded="false"><span>Descartadas <i></i></span><b></b></button></h2><div id="lista-fora" hidden></div></section>
     <p class="vazio" id="rodape-lista" hidden><button type="button" class="link" id="voltar-radar">Voltar ao radar</button></p>
   </section>
 
