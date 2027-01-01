@@ -45,7 +45,7 @@
       {% if e.voce and e.tom != 'atrasado' %}<form method="post" action="/compra/{{ c.id }}/resposta-vista" class="inline"><button>Já vi</button></form>{% endif %}
       <span class="tiny muted">Para {{ e.para }}{% if e.conferido_em %}. Caixa conferida em {{ e.conferido_em.strftime('%d/%m às %H:%M') }}{% endif %}</span></div>
   </div>{% endfor %}
-  {% if ven.duvidas %}<ul class="v-duvidas">{% for curta, _ in ven.duvidas %}<li>{{ curta }}</li>{% endfor %}</ul>
+  {% if ven.duvidas %}<ul class="v-duvidas">{% for curta, _, _ in ven.duvidas %}<li>{{ curta }}</li>{% endfor %}</ul>
   {% if ven.perguntado and not ven.emails %}<form method="post" action="/compra/{{ c.id }}/perguntei" class="row"><span class="badge b-ok">Perguntado em {{ ven.perguntado.strftime('%d/%m') }}</span><input type="hidden" name="desfazer" value="1"><button class="link">Desfazer</button></form>{% endif %}
   {% if ven.ate and not ven.perguntado %}<div class="small">{% if ven.perguntar_passou %}<b>O prazo para perguntar acabou em {{ ven.ate.strftime('%d/%m') }}.</b> O órgão não é mais obrigado a responder: mande assim mesmo só se for ligar para cobrar.{% else %}<b>Pergunte até {{ ven.ate.strftime('%d/%m') }}.</b>{% if ven.ate_fonte == 'lei' %} É o prazo da lei; não achei outro no edital.{% endif %}{% endif %}</div>{% endif %}
   <details {{ 'open' if not ven.perguntado }}>
