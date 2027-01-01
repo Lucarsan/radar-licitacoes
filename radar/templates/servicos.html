@@ -4,7 +4,7 @@
 {% block classe %}no-mapa{% endblock %}
 {% block cabeca %}<script src="/static/mapas/brasil.js?v=2" defer></script>
 {% for uf in ufs %}<script src="/static/mapas/{{ uf }}.js?v=2" defer></script>
-{% endfor %}<script src="/static/mapa.js?v=8" defer></script>{% endblock %}
+{% endfor %}<script src="/static/mapa.js?v=9" defer></script>{% endblock %}
 {% block cima %}
 <div class="ferramentas">
 <details class="solto estados">
@@ -63,7 +63,7 @@
       <span class="c1"><button type="button" data-ordem="titulo">Licitação</button></span>
       <span class="c2"><button type="button" data-ordem="orgao">Órgão</button> e <button type="button" data-ordem="perto">distância</button></span>
       <span class="c3"><button type="button" data-ordem="tipo">Tipo</button></span>
-      <span class="cp"><button type="button" data-ordem="presencial">Presencial</button></span>
+      <span class="cp"><button type="button" data-ordem="presencial">O que impede</button></span>
       <span class="c4"><button type="button" data-ordem="valor">Valor total</button></span>
       <span class="c5"><button type="button" data-ordem="mensal">Por mês, se ganharmos</button></span>
       <span class="c6"><button type="button" data-ordem="prazo">Prazo</button></span>
@@ -71,13 +71,13 @@
     <div id="lista">
     {% for o in lista %}
       <div class="lin t-{{ o.tipo }}"><label class="marcar"><input type="checkbox" aria-label="Selecionar: {{ o.titulo }}, {{ o.quem }}"></label>
-      <button type="button" class="car{{ ' urg' if o.segundos < 172800 }}" data-id="{{ o.id }}" data-lugar="{{ o.lugar }}" data-grupo="{{ o.grupo }}"{{ ' data-nova="1"'|safe if o.nova }} data-motivo="{{ o.motivo or '' }}" data-presenca="{{ o.presenca }}" data-presencial="{{ o.presencial[0] }}" data-tipo="{{ o.tipo }}" data-modo="{{ o.acesso }}"
+      <button type="button" class="car{{ ' urg' if o.segundos < 172800 }}" data-id="{{ o.id }}" data-lugar="{{ o.lugar }}" data-grupo="{{ o.grupo }}"{{ ' data-nova="1"'|safe if o.nova }} data-motivo="{{ o.motivo or '' }}" data-impede="{{ o.impede }}" data-presencial="{{ o.entrada.grau }}" data-tipo="{{ o.tipo }}" data-modo="{{ o.acesso }}"
         data-lcc="{{ o.lcc.grupo }}" data-km="{{ o.km if o.km is not none else '' }}" data-valor="{{ (o.valor or 0)|float }}" data-mes="{{ (o.mensal.valor or 0)|round(2) }}" data-seg="{{ o.segundos|int }}"
         data-ibge="{{ o.ibge or '' }}" data-lat="{{ o.lat if o.lat is not none else '' }}" data-lon="{{ o.lon if o.lon is not none else '' }}"
         data-quem="{{ o.quem }}" data-falta="{{ o.prazo }}" data-busca="{{ o.busca }}">
         <span class="tt"><span class="nome">{{ o.titulo }}</span>{% if o.nova %} <em class="nova" title="Chegou ao radar hoje ou ontem">nova</em>{% endif %}</span><span class="vv">{{ brl(o.valor, 0) if o.valor else 'Sem valor' }}</span>
         <span class="oo">{{ o.quem }}{% if o.km %}, {{ o.km }} km{% endif %}</span><span class="mm" title="{{ o.mensal.explica }}">{% if o.mensal.valor %}<b>{{ brl(o.mensal.valor, 0) }}</b><i> por mês</i>{% endif %}{% for x in o.mensal.extras or [o.mensal.nota] %}<small>{{ x }}</small>{% endfor %}</span>
-        <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="pp p-{{ o.presencial[0] }}" title="{{ o.presencial[3] }}"><i>Presencial: </i><b>{{ o.presencial[1] }}</b>{% if o.presencial[2] %}<i>, </i><small>{{ o.presencial[2] }}</small>{% endif %}</span><span class="pz">{{ o.prazo }}<small>{{ 'sem data nova' if o.parada == 'suspensa' else 'pelo órgão' if o.parada else 'até ' ~ dt(o.encerramento) }}</small></span>
+        <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="pp p-{{ o.entrada.grau }}" title="{{ o.impede or o.entrada.frase }}"><b>{{ o.entrada.resposta }}</b>{% if o.entrada.curto %}<i>, </i><small>{{ o.entrada.curto }}</small>{% endif %}</span><span class="pz">{{ o.prazo }}<small>{{ 'sem data nova' if o.parada == 'suspensa' else 'pelo órgão' if o.parada else 'até ' ~ dt(o.encerramento) }}</small></span>
       </button>
       <button type="button" class="x tirar" aria-label="Descartar: {{ o.titulo }}, {{ o.quem }}" title="Descartar">&times;</button>
       <button type="button" class="motivo" title="Mudar o motivo" hidden></button></div>

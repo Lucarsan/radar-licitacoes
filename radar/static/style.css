@@ -764,3 +764,6 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .eq-ag li{display:flex;flex-direction:column;padding:6px 0;overflow-wrap:anywhere;font-size:14px}
 @media(max-width:1000px){.eq-areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.eq-cima,.eq-areas{grid-template-columns:minmax(0,1fr)}}
+.imp{padding:10px 14px;border-radius:12px;margin:10px 0}
+.imp ul{margin:4px 0 0;padding-left:18px}.imp li{margin:2px 0}.imp span{white-space:nowrap}
+.imp.ruim{background:var(--bad-bg);color:var(--bad)}.imp.duvida{background:var(--warn-bg);color:var(--warn)}.imp.bom{background:var(--ok-bg);color:var(--ok)}

@@ -85,7 +85,7 @@ def ler(cls):
         n = c["n"]
         if c["d"] != doc:
             doc, resta = c["d"], 0
-        if re.search(r"IMPUGNA|ESCLARECIMENTO|PARECER", norm(c["d"])):
+        if re.search(r"IMPUGNA|ESCLARECIMENTO|PARECER", norm(c["d"])) or re.search(r"NAO (SE )?CONSTITU\w+ (UMA )?(PROVA DE CONCEITO|POC\b)", n):
             continue
         if NAO.search(n) and not _TALVEZ.search(n):
             nega = nega or c
@@ -117,9 +117,11 @@ def ler(cls):
         so_excecao = any(re.search(r"EXCEPCIONA|DESDE QUE|SALVO|COMPROVAD|FORCA MAIOR", c["n"]) for c in longe)
         r["onde"] = "excecao" if so_excecao else "escolha"
         por("Onde", "No local. Pela internet só se o órgão aceitar" if so_excecao else "No local ou pela internet", aqui[0]["p"])
+        r["onde_trecho"] = aqui[0]["t"][:330]
     elif aqui:
         r["onde"] = "local"
         por("Onde", "No local", aqui[0]["p"])
+        r["onde_trecho"] = aqui[0]["t"][:330]
     elif longe:
         r["onde"] = "internet"
         por("Onde", "Pela internet", longe[0]["p"])
