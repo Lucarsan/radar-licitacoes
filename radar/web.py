@@ -2342,7 +2342,9 @@ def saude_coleta(conn):
                            WHERE fim IS NOT NULL ORDER BY id DESC LIMIT 6""").fetchall()
     rodando = conn.execute("""SELECT max(inicio) FROM coletas WHERE fim IS NULL
                               AND inicio > now() - interval '1 hour'""").fetchone()[0]
-    ok = next((r for r in rows if not r[4]), None)
+    ok = next((r for r in rows if not r[4]), None) or conn.execute(
+        """SELECT id, inicio, fim, novas, erro, fontes FROM coletas WHERE fim IS NOT NULL AND erro IS NULL
+           ORDER BY id DESC LIMIT 1""").fetchone()
     agora = datetime.now(rows[0][2].tzinfo) if rows else None
     idade = (agora - ok[2]).total_seconds() / 60 if ok else None
     fontes = {}

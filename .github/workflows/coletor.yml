@@ -13,7 +13,7 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-latest
-    timeout-minutes: 28
+    timeout-minutes: 40   # com o Brasil inteiro marcado a rodada passa de 28 min; a seguinte espera na fila
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

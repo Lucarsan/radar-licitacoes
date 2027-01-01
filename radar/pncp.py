@@ -3,10 +3,13 @@ import json
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
 BASE = "https://pncp.gov.br/api"
 UA = "radar-licitacoes/1.0 (LK Infortech)"
+PAGINAS_JUNTAS = 4
+CALMA = (3, 10, 30, 60)   # segundos depois de um 429 sem prazo: quase sempre é passageiro e sai em 2 ou 3 s
 
 
 def get(url, tentativas=5):
@@ -23,10 +26,11 @@ def get(url, tentativas=5):
                 return None
             erro = e
             if e.code == 429:  # PNCP pediu calma: espera o que ele mandar (ou cada vez mais)
+                espera = CALMA[min(i, len(CALMA) - 1)]
                 try:
-                    espera = max(int(e.headers.get("Retry-After") or 0), 20 * (i + 1))
+                    espera = max(int(e.headers.get("Retry-After") or 0), espera)
                 except ValueError:
-                    espera = 20 * (i + 1)
+                    pass
         except Exception as e:  # rede, timeout, JSON truncado
             erro = e
         if i < tentativas - 1:
@@ -35,20 +39,22 @@ def get(url, tentativas=5):
 
 
 def abertas(uf="CE", modalidades=(8, 6, 7), tentativas=5):
-    """Contratações com prazo de proposta em aberto."""
+    """Contratações com prazo de proposta em aberto. A primeira página diz quantas são; as outras vêm de 4 em 4
+    (São Paulo tem mais de 60: uma por vez levava mais de 5 minutos)."""
     fim = (date.today() + timedelta(days=365)).strftime("%Y%m%d")
+
+    def pagina(mod, p):
+        return get(f"{BASE}/consulta/v1/contratacoes/proposta?dataFinal={fim}&uf={uf}"
+                   f"&codigoModalidadeContratacao={mod}&pagina={p}&tamanhoPagina=50", tentativas) or {}
+
     out = []
-    for mod in modalidades:
-        p = 1
-        while True:
-            j = get(f"{BASE}/consulta/v1/contratacoes/proposta?dataFinal={fim}&uf={uf}"
-                    f"&codigoModalidadeContratacao={mod}&pagina={p}&tamanhoPagina=50", tentativas)
-            if not j or not j.get("data"):
-                break
-            out += j["data"]
-            if p >= (j.get("totalPaginas") or 1):
-                break
-            p += 1
+    with ThreadPoolExecutor(PAGINAS_JUNTAS) as ex:
+        for mod in modalidades:
+            j = pagina(mod, 1)
+            out += j.get("data") or []
+            resto = range(2, (j.get("totalPaginas") or 1) + 1) if j.get("data") else ()
+            for j in ex.map(lambda p: pagina(mod, p), resto):
+                out += j.get("data") or []
     return out
 
 
