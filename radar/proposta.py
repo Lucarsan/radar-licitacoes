@@ -375,11 +375,11 @@ def montar(conn, c, cfg, itens, ven, hab, ex=None):
         avisos.append(f"O preço inicial está abaixo do seu mínimo de {brl(ven['minimo'], 0)}")
     elif ven["minimo"] and minimo and minimo < ven["minimo"] - 1:
         avisos.append(f"O valor mínimo está abaixo do que paga a sua conta ({brl(ven['minimo'], 0)})")
-    aberta = bool(c.get("encerramento") and c["encerramento"] > db.agora())
+    aberta = bool(not c.get("parada") and c.get("encerramento") and c["encerramento"] > db.agora())
     com_lances = any(p["titulo"] == "Dar lances" for p in ven["passos"])
     return dict(lido=bool(d), d=d, precos={p["n"]: p for p in precos}, lista_precos=precos, total=total, minimo=minimo, teto=ven["teto"], canal=can, para=para,
                 conf=conf, marcados=marcados, marca=m, docs=docs, edital=marca([], conf, d, c.get("encerramento"), assinatura, "", can), aprovada=aprovada, caiu=bool(g["aprovada_em"]) and not aprovada and not g["enviada_em"], g=g,
-                erros=erros_preco(precos, total, minimo, ven["teto"]), avisos=avisos, aberta=aberta, com_lances=com_lances,
+                erros=erros_preco(precos, total, minimo, ven["teto"]), avisos=avisos, aberta=aberta, parada=c.get("parada"), com_lances=com_lances,
                 automatico=bool(ven["d"].get("robo")), validade=(d.get("validade") or {}).get("dias") or cfg.get("validade_proposta_dias") or 60,
                 salva=bool(g["itens"]))
 
@@ -395,7 +395,7 @@ def impede(p):
     """O que ainda não deixa aprovar, em frases."""
     out = list(p["erros"])
     if not p["aberta"]:
-        out.append("O prazo de envio acabou")
+        out.append(f"O órgão marcou a licitação como {p['parada']}" if p.get("parada") else "O prazo de envio acabou")
     if not p["lido"]:
         out.append("O radar ainda não leu as regras da proposta neste edital")
     out += sorted({x["trava"].rstrip(".") for x in p["conf"] if x["trava"]})

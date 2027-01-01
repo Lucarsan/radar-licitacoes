@@ -55,6 +55,30 @@ def gravar_compras(conn, lista):
     return novas, alteradas
 
 
+def reler_paradas(conn, limite=60):
+    """Situação e prazo, uma por uma, das suspensas e das que você selecionou ou acompanha. A lista do PNCP só traz quem está com o
+    prazo aberto: depois dele, uma suspensa que fosse remarcada ou revogada ficaria para sempre com a situação velha."""
+    pend = conn.execute("""
+        SELECT c.id, c.cnpj, c.ano, c.seq FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
+        WHERE c.id LIKE '%%-1-%%' AND c.cnpj <> '' AND c.duplicata_de IS NULL AND NOT c.descartada AND c.eh_sistema IS NOT FALSE
+          AND ((c.situacao = 'Suspensa' AND (c.selecionada OR a.compra_id IS NOT NULL OR c.encerramento > %(agora)s - interval '90 days'))
+               OR (c.encerramento > %(agora)s AND (c.selecionada OR a.compra_id IS NOT NULL)))
+        ORDER BY (c.selecionada OR a.compra_id IS NOT NULL) DESC, c.encerramento DESC LIMIT %(lim)s""",
+        dict(agora=db.agora(), lim=limite)).fetchall()
+    conn.commit()
+    achadas = []
+    for cid, cnpj, ano, seq in pend:
+        try:
+            c = pncp.compra(cnpj, ano, seq, tentativas=2)
+        except RuntimeError as ex:
+            print("situação falhou", cid, ex, flush=True)
+            continue
+        if c and c.get("numeroControlePNCP") == cid and c.get("situacaoCompraNome"):
+            achadas.append(c)
+    gravar_compras(conn, achadas)
+    return len(achadas), len(pend)
+
+
 def baixar_itens(conn, limite=1200):
     pend = conn.execute("""SELECT id, cnpj, ano, seq FROM compras WHERE NOT itens_ok
                            AND (encerramento IS NULL OR encerramento >= %s) ORDER BY encerramento LIMIT %s""",
@@ -233,7 +257,8 @@ def msg_sistema(o):
 def alertar_sistemas(conn, cfg):
     """Licitações de sistemas que pedem só módulos prontos e ainda não foram avisadas."""
     avisa = estados.telegram(cfg)
-    todas = [o for o in modulos.abertas(conn, cfg, ufs=list(estados.NOMES)) if o["situacao"] == "pode" and not o["notificado"]]
+    todas = [o for o in modulos.abertas(conn, cfg, ufs=list(estados.NOMES)) if o["situacao"] == "pode" and not o["notificado"]
+             and not o["parada"]]   # suspensa: o aviso sai quando o órgão retomar
     ops = [o for o in todas if (o["uf"] or estados.BASE) in avisa]
     habilitacao.marcar(conn, ops)
     enviados = 0
@@ -263,6 +288,7 @@ def resumo_manha(conn, cfg):
             linhas.append(f"{e(o['municipio'])}: lucro {brl(o['lucro'], 0)}, {e(o['a']['rotulo'].lower())}, até {dt(o['encerramento'])}")
     try:
         sis = modulos.abertas(conn, cfg, ufs=estados.telegram(cfg))
+        sis = [o for o in sis if not o["parada"]]
         pode = [o for o in sis if o["situacao"] == "pode"]
         quase = [o for o in sis if o["situacao"] == "quase"]
         linhas += ["", f"<b>Sistemas</b>: sistema pronto em {len(pode)} das abertas; {len(quase)} ficam a 1 módulo."]
@@ -332,6 +358,11 @@ def rodar():
             print("outros estados falhou:", ex)
             db.registrar_fonte(conn, "PNCP (outros estados)", False, ex, cid)
         conn.commit()
+        try:
+            print("situação relida no PNCP: %s de %s" % reler_paradas(conn))
+        except Exception as ex:
+            conn.rollback()
+            print("releitura da situação falhou:", ex)
         n_itens = baixar_itens(conn)
         try:
             print("duplicadas escondidas:", duplicadas.marcar(conn))

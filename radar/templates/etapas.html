@@ -26,7 +26,7 @@
     <li><a href="/etapas?{{ 'e=' ~ e ~ '&' if e }}id={{ x.id|urlencode }}#sel" class="ac-item {{ 'on' if sel and sel.id == x.id }}" {{ 'aria-current=true' if sel and sel.id == x.id }}>
       <span class="ac-l1"><b>{{ x.titulo }}</b></span>
       <span class="tiny muted ac-org">{{ x.quem }}</span>
-      <span class="et-passo {{ 'voce' if x.voce }}">{{ nomes[x.etapa] }}{% if x.dias >= 1 %}, há {{ x.dias }} {{ 'dia' if x.dias == 1 else 'dias' }}{% endif %}</span>
+      <span class="et-passo {{ 'voce' if x.voce }}">{{ nomes[x.etapa] }}{% if x.suspensa %}, suspensa pelo órgão{% elif x.dias >= 1 %}, há {{ x.dias }} {{ 'dia' if x.dias == 1 else 'dias' }}{% endif %}</span>
     </a></li>
   {% else %}<li class="muted small">Nenhuma nesta etapa agora.</li>
   {% endfor %}

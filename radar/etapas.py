@@ -137,6 +137,9 @@ def avaliar(x, agora):
                                     else "Você ganhou. Quando o contrato ou o empenho chegar, registre aqui.")
     if (x["situacao"] or "") in ("Revogada", "Anulada"):
         return "fora", False, f"O órgão marcou como {x['situacao'].lower()}."
+    if x["situacao"] == db.SUSPENSA:   # fica na etapa em que estava, sem prazo e sem nada para você fazer
+        etapa, _, passo = avaliar(dict(x, situacao=None, encerramento=None), agora)
+        return (etapa, False, passo) if etapa == "fora" else (etapa, False, "O órgão suspendeu a licitação e ainda não deu data nova. Espere.")
     if fase in _NA_DISPUTA:
         if not passou:
             return "participar", False, f"Proposta enviada. O envio fecha em {dt(fim)}." if fim else "Proposta enviada."
@@ -218,6 +221,9 @@ def ler(conn, agora=None):
     lista = []
     for r in rows:
         x = dict(zip(cols, r))
+        x["suspensa"] = x["situacao"] == db.SUSPENSA
+        if x["suspensa"]:   # o prazo do PNCP é o antigo: nem calendário, nem aviso, nem cobrança podem usar
+            x["encerramento"] = None
         x["valor"] = valor_edital.melhor(x["valor"], r[-2], r[-1])
         lista.append(x)
     habilitacao.marcar(conn, lista)

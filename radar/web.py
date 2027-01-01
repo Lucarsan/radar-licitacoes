@@ -343,7 +343,7 @@ def _resumo_lcc(lista):
 def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
     """Licitações abertas de serviço, já com as categorias. cats vazio = todas as categorias. Traz também as descartadas
     (o["lugar"] diz onde cada uma aparece). A que você selecionou ou descartou continua na tela até o prazo acabar, mesmo que mude
-    o filtro ou o estado marcado; a selecionada, mesmo que o órgão revogue."""
+    o filtro ou o estado marcado; a selecionada, mesmo que o órgão revogue. Suspensa e selecionada fica mesmo depois do prazo antigo."""
     mods = {"dispensa": [8], "pregao": [6, 7], "concorrencia": [4]}.get(tipo) \
         or list(cfg.get("modalidades") or [8, 6, 7]) + servicos.MODALIDADES_EXTRAS
     rows = conn.execute("""
@@ -356,7 +356,7 @@ def _servicos(conn, cfg, agora, cats, q="", raio="", tipo=""):
                c.visto_em, CASE WHEN c.descartada THEN 'descartadas' WHEN c.selecionada THEN 'selecionadas' ELSE 'radar' END, c.situacao,
                c.motivo_descarte
         FROM compras c LEFT JOIN acompanhamento a ON a.compra_id = c.id
-        WHERE c.encerramento > %(agora)s AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
+        WHERE """ + db.ABERTA_SQL + """ AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)
           AND (%(q)s = '' OR c.objeto ILIKE %(ql)s OR c.municipio ILIKE %(ql)s OR c.orgao ILIKE %(ql)s)
           AND ((c.selecionada AND NOT c.descartada) OR ((c.descartada OR coalesce(c.uf, 'CE') = ANY(%(ufs)s)) AND """ + db.VIVA_SQL + """))""",
         dict(agora=agora, mods=mods, q=q, ql=f"%{q}%", ufs=estados.marcados(cfg))).fetchall()
@@ -437,7 +437,7 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     lista = _servicos(conn, cfg, agora, [servicos.SISTEMAS], raio="0")
     _marcar_lcc(conn, lista)
     mensal.marcar(conn, lista)
-    lista.sort(key=lambda o: o["encerramento"])
+    lista.sort(key=lambda o: (bool(db.parada(o["situacao"])), o["encerramento"] or agora))
     ontem = (agora - timedelta(days=1)).date()
     onde = _no_mapa(conn, lista)
     lidas = {r[0]: r[1:] for r in conn.execute("""SELECT compra_id, dados->'presenca', dados->'lida' = 'true'::jsonb FROM exigencias_lidas
@@ -447,8 +447,10 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
         o["presenca"] = o["presencial"][3] if o["presencial"][0] == "sim" else ""
         o["tipo"] = tipo_compra(o["modalidade"])
         o["nova"] = bool(o["visto_em"]) and o["visto_em"].astimezone(db.TZ).date() >= ontem   # chegou ao radar hoje ou ontem
-        o["segundos"] = (o["encerramento"] - agora).total_seconds()
-        o["prazo"] = o["situacao"].lower() if o["situacao"] in ("Revogada", "Anulada") else falta(o["encerramento"], agora)
+        o["parada"] = db.parada(o["situacao"])
+        # parada não tem prazo: vai para o fim da ordem e não conta como urgente
+        o["segundos"] = 10 ** 9 if o["parada"] else (o["encerramento"] - agora).total_seconds()
+        o["prazo"] = o["parada"] or falta(o["encerramento"], agora)
         o["lat"], o["lon"] = onde.get(o["ibge"], (None, None))
         o["busca"] = norm(" ".join(str(o.get(k) or "") for k in ("titulo", "objeto", "quem", "orgao", "unidade", "municipio",
                                                                   "plataforma"))).lower()
@@ -566,7 +568,7 @@ def encerradas_lista(req: Request, q: str = "", tipo: str = "", periodo: str = "
         if modo == "disputaveis" and not o["disputavel"] or modo not in ("", "disputaveis") and o["acesso"] != modo:
             continue
         sit = (o["situacao"] or "").lower()
-        o["caiu"] = sit.startswith(("revogada", "anulada"))
+        o["caiu"] = sit.startswith(("revogada", "anulada", "suspensa"))
         o["completo"] = bool(o["itens_venc"]) and o["itens_venc"] >= (o["n_itens"] or 0)
         # desconto sobre o estimado só dos itens que têm vencedor (item deserto não puxa a conta)
         o["desconto"] = (1 - float(o["total_venc"]) / float(o["est_venc"])) if o["total_venc"] and o["est_venc"] else None
@@ -759,9 +761,18 @@ def _compra(conn, cid):
                   "descartada", "motivo_descarte", "processo", "modalidade_id", "valor_edital", "valor_edital_tipo", "valor_edital_meses",
                   "valor_edital_trecho", "valor_edital_fonte", "valor_edital_ok", "duplicata_de", "subitens_ok",
                   "acesso", "acesso_prazo", "acesso_trecho", "acesso_fonte", "uf"], r))
+    c["parada"] = db.parada(c["situacao"])
+    c["prazo_antigo"] = c["encerramento"]
+    if c["situacao"] == db.SUSPENSA:   # o prazo do PNCP não vale mais: nenhuma conta da página pode usar
+        c["encerramento"] = None
     c["acesso_nome"] = encerradas.ACESSO_NOME.get(c["acesso"], c["acesso"])
     c["disputavel"] = c["acesso"] in encerradas.DISPUTAVEIS
     return c
+
+
+def _sem_prazo_velho(c, prazos, titulo):
+    """Tira o fim do envio copiado do PNCP quando o órgão parou a licitação. Os prazos que você criou ficam."""
+    return [p for p in prazos if not c["parada"] or titulo(p) != calendario.FIM_ENVIO]
 
 
 def _itens_casados(conn, cid):
@@ -963,7 +974,8 @@ def compra(req: Request, cid: str, u=Depends(usuario), conn=Depends(conexao)):
         soltos = {i["numero"] for i in a["soltos"]}
         lista = [m for m in lista if m["numero"] in soltos]
     ex = exigencias.resumo(conn, [cid]).get(cid)
-    aberta = c["encerramento"] and c["encerramento"] > db.agora()
+    aberta = c["encerramento"] and c["encerramento"] > db.agora() and not c["parada"]
+    prazos = _sem_prazo_velho(c, prazos, lambda p: p[1])
     papeis = papelada.montar(ex["papelada"], exige, papelada.dados(conn), c["encerramento"], db.agora()) if ex and ex.get("papelada") else []
     ven = vencer.montar(conn, c, cfg, " | ".join(i[1] or "" for i in itens), hab, ex, c["lcc"]["modulos"]) if aberta else None
     return render(req, "compra.html", motivos=_motivos(conn), ven=ven, c=c, a=a, itens=itens, casados=casados, lista=lista,
@@ -1526,7 +1538,7 @@ def proposta_email(c: str, marca: str = Form(...), u=Depends(usuario), conn=Depe
         anexos.append((a["nome"] + ".pdf", ass.get(a["chave"]) or proposta.pdf(a["docx"])))
     if p["d"].get("docs_junto"):
         for nome, validade, dados, arq in conn.execute("SELECT nome, validade, arquivo, arquivo_nome FROM documentos WHERE arquivo IS NOT NULL ORDER BY ordem, id").fetchall():
-            if not validade or validade >= compra_["encerramento"].date():
+            if not validade or validade >= (compra_["encerramento"] or db.agora()).date():
                 anexos.append((re.sub(r"[/\\]", "-", nome) + "." + (arq or "x.pdf").rsplit(".", 1)[-1], bytes(dados)))
     if sum(len(b) for _, b in anexos) > 17 * 1024 * 1024:
         raise HTTPException(409, "Os anexos passam de 17 MB, o limite do e-mail.")
@@ -1609,6 +1621,7 @@ def _detalhe_etapa(conn, cid, cfg):
     prazos = [dict(id=i, titulo=t, quando=q, feito=f) for i, t, q, f in conn.execute(
         "SELECT id, titulo, quando, feito FROM prazos WHERE compra_id=%s ORDER BY quando", (cid,)).fetchall()]
     c = _compra(conn, cid)
+    prazos = _sem_prazo_velho(c, prazos, lambda p: p["titulo"])
     cnpj = re.sub(r"\D", "", (cfg.get("empresa") or {}).get("cnpj") or "")
     ganho = conn.execute("""SELECT sum(valor_unit * quantidade) FROM resultados_item WHERE compra_id=%s
                             AND regexp_replace(cnpj, '\D', '', 'g') = %s AND coalesce(situacao, '') NOT ILIKE 'cancel%%'""",
@@ -2375,8 +2388,8 @@ def _n_selecionadas():
     try:
         with db.pool().connection() as c:
             mods = list(db.cfg(c).get("modalidades") or [8, 6, 7]) + servicos.MODALIDADES_EXTRAS
-            return c.execute("""SELECT count(*) FROM compras WHERE selecionada AND NOT descartada AND encerramento > %s
-                                AND duplicata_de IS NULL AND modalidade_id = ANY(%s)""", (db.agora(), mods)).fetchone()[0]
+            return c.execute("""SELECT count(*) FROM compras c WHERE c.selecionada AND NOT c.descartada AND """ + db.ABERTA_SQL + """
+                                AND c.duplicata_de IS NULL AND c.modalidade_id = ANY(%(mods)s)""", dict(agora=db.agora(), mods=mods)).fetchone()[0]
     except Exception as ex:  # noqa: BLE001
         print("contagem das selecionadas falhou:", ex, flush=True)
         return None

@@ -8,14 +8,15 @@
 {% block topo %}<a class="voltar js-voltar" href="/">← Voltar</a>{% endblock %}
 {% block body %}
 {% set ac_tipo, ac_nome = acesso(c.disputa) %}
-{% set aberta = c.encerramento and c.encerramento > agora %}
+{% set aberta = c.encerramento and c.encerramento > agora and not c.parada %}
 <section class="lic-cab">
   <div>
     <div class="muted">{{ c.quem }}{% if c.km %}, {{ c.km }} km{% endif %}</div>
     <h1>{{ c.titulo }}</h1>
   </div>
   <dl class="fatos">
-    <div><dt>{{ 'Encerrada em' if not aberta else 'Propostas até' }}</dt><dd class="{{ 'urg' if aberta and (c.encerramento - agora).total_seconds() < 172800 }}">{{ dt(c.encerramento) }}<small>{% if aberta %}{{ falta(c.encerramento, agora) }}{% if c.abertura %}, aberta desde {{ dt(c.abertura) }}{% endif %}{% endif %}</small></dd></div>
+{% if c.parada %}    <div><dt>Situação no PNCP</dt><dd class="urg">{{ c.situacao }}<small>{{ 'sem data nova. O prazo antigo era ' ~ dt(c.prazo_antigo) if c.parada == 'suspensa' else 'o órgão cancelou a licitação' }}</small></dd></div>
+{% else %}    <div><dt>{{ 'Encerrada em' if not aberta else 'Propostas até' }}</dt><dd class="{{ 'urg' if aberta and (c.encerramento - agora).total_seconds() < 172800 }}">{{ dt(c.encerramento) }}<small>{% if aberta %}{{ falta(c.encerramento, agora) }}{% if c.abertura %}, aberta desde {{ dt(c.abertura) }}{% endif %}{% endif %}</small></dd></div>{% endif %}
     <div><dt>Valor estimado</dt><dd>{% set v = c.valor_edital if c.valor_edital_tipo == 'meses' else c.valor %}{{ brl(v, 0) if v else 'Sem valor' }}{% if c.valor_edital_tipo == 'meses' %}<small>por {{ c.valor_edital_meses }} meses</small>{% endif %}</dd></div>
     {% if aberta %}<div title="{{ c.mensal.explica }}"><dt>Por mês, se ganharmos</dt><dd>{{ brl(c.mensal.valor, 0) if c.mensal.valor else 'Não dá para dizer' }}{% for x in c.mensal.extras or [c.mensal.nota] %}<small>{{ x }}</small>{% endfor %}</dd></div>{% endif %}
     <div><dt>Como entra</dt><dd title="Modo de disputa no PNCP: {{ c.disputa or 'não informado' }}">{{ ac_nome if aberta else c.acesso_nome }}</dd></div>
@@ -54,7 +55,7 @@
 
 {% if c.duplicata_de %}<div class="panel small"><span><b>Publicação repetida no PNCP.</b> O órgão publicou esta mesma licitação duas vezes (mesmo processo, prazo e valor). O radar mostra só a outra: <a href="/compra/{{ c.duplicata_de }}">abrir a principal</a>.</span></div>{% endif %}
 
-{% if not c.disputavel and not (c.encerramento and c.encerramento > agora) %}<div class="panel small" style="background:var(--bad-bg)"><b>Não dava para disputar.</b>
+{% if not c.disputavel and not c.parada and not (c.encerramento and c.encerramento > agora) %}<div class="panel small" style="background:var(--bad-bg)"><b>Não dava para disputar.</b>
   {% if c.acesso == 'tarde' %}O aviso pedia propostas até {{ dt(c.acesso_prazo) }}, mas só chegou ao PNCP depois disso (o radar não tinha como ver a tempo).
   {% elif c.acesso == 'direta' %}Contratação direta, sem aviso para outros fornecedores.
   {% else %}Nenhum documento publicado prova que havia aviso com prazo para outras empresas mandarem proposta.{% endif %}

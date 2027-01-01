@@ -472,7 +472,7 @@ def _lances(c, d):
             return "Caprichar no preço da proposta", ("Não achei fase de lances: a proposta já é o seu preço final." if d else
                                                       "O edital ainda não foi lido: confira se há lances. Se não houver, a proposta já é o preço final.")
         h = d.get("lances")
-        t = f"Dia {dia}, das {h['inicio']} às {h['fim']}." if h else f"Começa em {dia}, quando fecha o envio."
+        t = (f"Dia {dia}, das" if dia else "Das") + f" {h['inicio']} às {h['fim']}." if h else f"Começa em {dia}, quando fecha o envio." if dia else "O órgão ainda vai marcar a data."
         if d.get("sem_prorrogar"):
             t += f" Acaba {'às ' + h['fim'] if h else 'na hora marcada'} em ponto, sem prorrogar: os minutos finais decidem."
         return "Dar lances", t
@@ -480,7 +480,7 @@ def _lances(c, d):
              "ABERTO-FECHADO": "Lances por 15 minutos e mais até 10 de surpresa. Depois, os melhores mandam um último preço fechado em 5 minutos.",
              "FECHADO-ABERTO": "Só as melhores propostas iniciais vão para os lances: comece com preço já competitivo.",
              "FECHADO": "Sem lances: a proposta já é o seu preço final."}.get(disputa.replace(" ", ""), "")
-    return ("Caprichar no preço da proposta" if disputa == "FECHADO" else "Dar lances"), f"Sessão a partir de {dia}. {regra}".strip()
+    return ("Caprichar no preço da proposta" if disputa == "FECHADO" else "Dar lances"), (f"Sessão a partir de {dia}. {regra}" if dia else f"O órgão ainda vai marcar a data. {regra}").strip()
 
 
 def passos(c, d, preco, hab=None, ex=None, perguntas=(), ate=None, hoje=None, andamento=None):
