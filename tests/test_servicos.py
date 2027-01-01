@@ -74,6 +74,7 @@ def test_licenca_de_programa_de_outra_empresa_nao_aparece():
     from radar import modulos
     for obj, itens in [
         ("AQUISIÇÃO DE 2 (DUAS) LICENÇAS DE USO DO SOFTWARE DE EDIÇÃO DE VÍDEO VEGAS PRO", "LICENCA DE USO PERPETUO DE SOFTWARE VEGAS PRO"),
+        ("Aquisição de softwares para atender necessidades especificadas da ASCOM e ESCon", ""),
         ("Aquisição de 3 licenças do software de edição de vídeo", ""),
         ("Licença anual de uso da plataforma de IA Claude Max 5x, processamento avançado de documentos extensos", ""),
         ("Aquisição de 15 (quinze) licenças de uso do software RadiAnt DICOM Viewer, para utilização por 60 meses", ""),
