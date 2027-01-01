@@ -73,6 +73,11 @@ def test_equipe():
     assert _eq("Serão contratados 368 Postos de Serviço-mês.", "Desenvolvimento por equipe alocada 16 profissionais simultâneos;")["n"] == 16
     assert _eq("O sistema deve permitir cadastrar equipe composta por no mínimo 5 técnicos.") is None
     assert _eq("A contratada deverá realizar treinamento para no mínimo 20 funcionários da Prefeitura.") is None
+    marcado = "3.3 Serviço com dedicação exclusiva de mão de obra? () Sim (X) Não"
+    condicao = "13.5. Em se tratando de serviços com dedicação exclusiva de mão de obra, serão aplicados os critérios da minuta."
+    assert _eq(marcado) is None and _eq(condicao) is None
+    assert ve(_p("nao"), True, "", "", None, dict(n=None, dedicada=True, trecho=marcado))[0] == "nao"
+    assert _eq("A parcela dos profissionais será tratada como serviço contínuo com regime de dedicação exclusiva de mão de obra.")["dedicada"]
     assert _eq("Serviço sem dedicação exclusiva de mão de obra.") is None
 
 

@@ -24,7 +24,8 @@ _FUNCAO = re.compile(r"^\W*[\d.,) ]*(O SISTEMA |A SOLUCAO |O MODULO )?(DEVE(RA)?
 _LISTA = re.compile(r"EQUIPE[^.;]{0,80}(COMPOSTA|FORMADA|CONSTITUIDA|MINIMA)[^.;]{0,40}:\W*$|^\W*[\d.]*\W*EQUIPE (TECNICA )?MINIMA\W*$")
 _ITEM = re.compile(r"^\W*([A-Z]\)|[IVX]+\W|[\d.]+\)?)?\W*" + _N + r"([A-Z]+ ){0,2}?(" + _GENTE[:-2] + r"|COORDENADOR|GERENTE|ESPECIALISTA|ENGENHEIRO|ARQUITETO|LIDER|SUPERVISOR)")
 _MAO = re.compile(r"(COM|EM) (REGIME DE )?DEDICACAO EXCLUSIVA DE MAO")
-_MAO_MODELO = re.compile(r"COM E SEM|QUANDO|ESPECIALMENTE|\bCASO\b|TIPIC|FISCA(L|IS)|N?OS CONTRATOS|CONTRATOS (DE|PARA|COM)|SOMENTE SE|MODELO|SE APLIC|SERA PREVISTA|NAO (SE|E|HA|HAVERA|CONFIG|CARACT)|SEM QUE|EXEMPLO|HIPOTESE|UTILIZADA PARA")
+_MAO_MODELO = re.compile(r"COM E SEM|QUANDO|ESPECIALMENTE|\bCASO\b|TIPIC|FISCA(L|IS)|N?OS CONTRATOS|CONTRATOS (DE|PARA|COM)|SOMENTE SE|MODELO|SE APLIC|SERA PREVISTA|NAO (SE|E|HA|HAVERA|CONFIG|CARACT)|SEM QUE|EXEMPLO|HIPOTESE|UTILIZADA PARA"
+                         r"|EM SE TRATANDO|PLANILHA DE CUSTOS|MAO DE OBRA ?\?|INSTRUCAO NORMATIVA")
 _SEM_MAO = re.compile(r"(SEM|NAO (HA|HAVERA|ENVOLVE|CONFIGURA|CARACTERIZA)[^.;]{0,40}) (REGIME DE )?DEDICACAO EXCLUSIVA")
 
 
@@ -131,6 +132,8 @@ def avaliar(presenca, prova=None, equipe=None, modalidade="", km=None):
     if m and m["nivel"] == "obriga" and _PARA_ENTRAR.search(norm(m["trecho"])) and "CONTRATADA" not in norm(m["trecho"]):
         por(impede, "base", "só empresa da região", "Só aceita empresa com base na região", m)
         ms.pop("escritorio")
+    if equipe and equipe.get("dedicada") and not equipe.get("n") and _MAO_MODELO.search(norm(equipe.get("trecho") or "")):
+        equipe = None   # leitura guardada antes de a regra saber que isto é texto de modelo
     if equipe:
         n = equipe.get("n")
         if equipe.get("dedicada"):

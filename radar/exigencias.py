@@ -840,7 +840,8 @@ def pendentes(conn):
 def gravar(conn, cid, dados, marca, fonte):
     conn.execute("""INSERT INTO exigencias_lidas (compra_id, versao, dados, arquivos, fonte, lido_em) VALUES (%s,%s,%s,%s,%s,now())
                     ON CONFLICT (compra_id) DO UPDATE SET versao=EXCLUDED.versao, dados=EXCLUDED.dados, arquivos=EXCLUDED.arquivos,
-                      fonte=EXCLUDED.fonte, lido_em=now()""",
+                      fonte=EXCLUDED.fonte, lido_em=now()
+                    WHERE exigencias_lidas.versao <= EXCLUDED.versao   -- rodada que começou com a regra velha não desfaz a nova""",
                  (cid, VERSAO, json.dumps(dados, ensure_ascii=False).replace("\\u0000", " "), marca, fonte.replace("\0", " ")))
     conn.commit()
 
