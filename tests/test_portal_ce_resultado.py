@@ -26,3 +26,17 @@ def test_deserta():
     status, venc = portal_ce.ler_resultado(h)
     assert status == "Deserta" and venc == []
     assert status.lower().startswith(portal_ce.FINAL_SEM_VENCEDOR)
+
+
+def test_manutencao_nao_e_bloqueio():
+    """01/01/2027: o portal do Estado respondia 403 com a página "SISTEMA EM MANUTENÇÃO!"."""
+    from types import SimpleNamespace
+
+    import pytest
+
+    def erro():
+        raise RuntimeError("403")
+    with pytest.raises(portal_ce.Manutencao):
+        portal_ce._conferir(SimpleNamespace(text="S2GPR SISTEMA EM MANUTEN&#199;&#195;O!", raise_for_status=erro))
+    with pytest.raises(RuntimeError, match="403"):
+        portal_ce._conferir(SimpleNamespace(text="Forbidden", raise_for_status=erro))
