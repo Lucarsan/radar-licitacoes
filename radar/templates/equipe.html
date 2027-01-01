@@ -27,6 +27,9 @@
     <li><a href="/compra/{{ x.id }}"><b>{{ x.titulo }}</b></a><small>{{ x.quem }}. Até {{ dt(x.fim) }}</small><span>{{ x.porque }}</span>
       {% if x.falta %}<span><b>Falta:</b> {{ x.falta|join(', ') }}.</span>{% endif %}</li>{% endfor %}</ul>
   {% else %}<p class="muted">Nenhuma esperando sua decisão.</p>{% endif %}
+  {% if d.garimpo.agora_nao %}<details><summary>Não dá agora: {{ d.garimpo.agora_nao|length }}</summary>
+    <ul class="eq-fila">{% for x in d.garimpo.agora_nao %}
+    <li><a href="/compra/{{ x.id }}"><b>{{ x.titulo }}</b></a><small>{{ x.quem }}. Até {{ dt(x.fim) }}</small><span>{{ x.porque }}</span></li>{% endfor %}</ul></details>{% endif %}
   <p class="tiny muted">{% if d.garimpo.ultima %}Última rodada em {{ dt(d.garimpo.ultima) }}, com {{ d.garimpo.lidas }} {{ 'licitação conferida' if d.garimpo.lidas == 1 else 'licitações conferidas' }}.{% else %}Ainda não rodou.{% endif %} Ao selecionar ou descartar, ela sai daqui.</p>
 </section>
 
