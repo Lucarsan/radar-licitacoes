@@ -47,6 +47,8 @@ def test_demonstracao_pelo_lugar():
     assert ve(_p("nao"), True, "", "", poc("nao_diz"))[0] == "depende"
     assert ve(_p("nao"), True, "", "", poc("internet"))[0] == "nao"
     assert ve(_p("nao"), True, "", "", poc("local", "ocorrerá preferencialmente de forma presencial"))[0] == "depende"
+    assert ve(_p("nao"), True, "", "", poc("local", "na sede da Prefeitura ou em ambiente virtual"))[0] == "depende"
+    assert ve(_p("nao"), True, "", "", poc("local", "É facultado aos demais licitantes o acompanhamento presencial da Prova de Conceito"))[0] == "depende"
 
 
 def test_edital_calado_usa_o_objeto():
@@ -87,3 +89,11 @@ def test_visita_e_base_na_regiao():
     assert {m["momento"] for m in d["presenca"]["momentos"] if m["nivel"] == "obriga"} == {"visita", "escritorio"}
     r = para_entrar(d["presenca"], True)
     assert {x["tipo"] for x in r["impede"]} == {"visita", "base"}
+
+
+def test_pesquisa_de_precos_e_mapa_de_riscos_nao_exigem_nada():
+    """Câmara de Guaramirim: a prova de conceito citada era a de outra cidade, na pesquisa de preços."""
+    d = analisar([("TR", ["O sistema será locado em plataforma web pela contratada, com suporte pela internet."]),
+                  ("3__PESQUISA_DE_PRECOS_RET.pdf", ["A homologação registra diligências e a licitante será convocada para prova de conceito presencial na sede da Prefeitura."]),
+                  ("3.1__MAPA_DE_RISCOS.pdf", ["Questionamentos sobre exigências presenciais e ausência de prova de conceito serão tratados na sede da Câmara."])], "SC")
+    assert d["poc"]["exige"] != "sim" and not [m for m in d["presenca"]["momentos"] if m["momento"] == "poc"]

@@ -32,6 +32,8 @@ _REQ = re.compile(r"REQUISIT|FUNCIONALIDADE|ROTINAS|ITENS|DESCRITIVO|CRITERIOS|T
 _TUDO = re.compile(r"(TOTALIDADE|INTEGRALIDADE) D[OA]S? (REQUISITOS|FUNCIONALIDADES|ITENS|TESTES)|(REQUISITOS|FUNCIONALIDADES)[^.;]{0,60}INTEGRALMENTE (ATENDID|DEMONSTRAD)")
 _ESSENCIAL = re.compile(r"(TODOS OS|TOTALIDADE D[OA]S|INTEGRAL D[OA]S) (REQUISITOS|FUNCIONALIDADES|TESTES|ITENS)[^.;]{0,50}(ESSENCIA|CRITIC)")
 _ELIMINA = re.compile(r"INABILITAD|ELIMINAT|DESCLASSIFIC|RECUSA(DA)? D?A? ?PROPOSTA|PROPOSTA[^.;]{0,30}RECUSAD|NAO ACEITACAO DA PROPOSTA")
+# papel que comenta, compara preço ou lista risco: o que ele cita não é exigência deste edital
+NAO_EXIGE = re.compile(r"IMPUGNA|ESCLARECIMENTO|PARECER|(PESQUISA|MAPA|COTACAO)[\W_]*(DE[\W_]*)?(PRECO|RISCO)|MATRIZ[\W_]*(DE[\W_]*)?RISCO")
 SEGUE = 8   # a regra costuma continuar nas frases seguintes sem repetir o nome
 
 
@@ -85,7 +87,7 @@ def ler(cls):
         n = c["n"]
         if c["d"] != doc:
             doc, resta = c["d"], 0
-        if re.search(r"IMPUGNA|ESCLARECIMENTO|PARECER", norm(c["d"])) or re.search(r"NAO (SE )?CONSTITU\w+ (UMA )?(PROVA DE CONCEITO|POC\b)", n):
+        if NAO_EXIGE.search(norm(c["d"])) or re.search(r"NAO (SE )?CONSTITU\w+ (UMA )?(PROVA DE CONCEITO|POC\b)", n):
             continue
         if NAO.search(n) and not _TALVEZ.search(n):
             nega = nega or c
