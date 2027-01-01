@@ -30,7 +30,7 @@ from . import avisos, db, entrada, habilitacao, papelada, poc, proposta, vencer
 from . import julgamento as J
 from .normaliza import norm
 
-VERSAO = 11   # suba quando a regra mudar: o robô relê as abertas
+VERSAO = 12   # suba quando a regra mudar: o robô relê as abertas
 
 MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS exigencias_lidas (
@@ -233,7 +233,7 @@ _TR = re.compile(r"MODELO DE EXECUCAO|REQUISITOS DA CONTRATACAO|EXECUCAO D[OA] (
 
 def _presenca(cls):
     """Cada trecho do edital que fala de estar no local: [{momento, nivel, texto, pagina, doc}]."""
-    out = []
+    out, cls = [], [c for c in cls if not poc.NAO_EXIGE.search(norm(c["d"]))]
 
     def por(momento, nivel, c):
         out.append(dict(momento=momento, nivel=nivel, trecho=_curto(c["t"], 420), pagina=c["p"], doc=c["d"]))

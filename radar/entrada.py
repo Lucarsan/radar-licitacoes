@@ -7,6 +7,7 @@ O outro impedimento é o tamanho: equipe que a LCC não tem por enquanto. Nada s
 import re
 
 from .normaliza import norm
+from .poc import NAO_EXIGE
 
 EQUIPE_IMPEDE = 3   # a LCC é o Lucas sozinho: 2 pessoas é "talvez", daqui para cima impede
 PERTO_KM = 50       # até aqui dá para ir e voltar no dia
@@ -45,7 +46,7 @@ def ler_equipe(cls):
 
     for i, c in enumerate(cls):
         n = c["n"]
-        if re.search(r"IMPUGNA|ESCLARECIMENTO|RESPOSTA", norm(c["d"])) or len(n) > 1500:
+        if NAO_EXIGE.search(norm(c["d"])) or "RESPOSTA" in norm(c["d"]) or len(n) > 1500:
             continue
         sem_mao = sem_mao or bool(_SEM_MAO.search(n))
         if not mao and _MAO.search(n) and not _MAO_MODELO.search(n) and not _SEM_MAO.search(n):
@@ -78,7 +79,8 @@ _DEPOIS = dict(implantacao="implantação", treinamento="treinamento", geral="to
 _PARA_ENTRAR = re.compile(r"ADMITID|HABILITA|PARTICIPA|LICITANTE|PROPOSTAS? DE EMPRESAS")
 _POC_LA = re.compile(r"PROVAS? ?DE CONCEITO|\bPOC\b|DEMONSTRA|CONFORMIDADE")
 _POC_OUTRO = re.compile(r"ACOMPANHA|ALEGA|QUESTIONAMENT|IMPUGNA|RISCO|FACULTAD|REPRESENTANTES OFICIAIS")
-_PREFERE = re.compile(r"PREFERENCIALMENTE|PODERA SER (REALIZADA|FEITA) (DE FORMA )?PRESENCIA")
+_PREFERE = re.compile(r"PREFERENCIALMENTE|PODERA SER (REALIZADA|FEITA) (DE FORMA )?PRESENCIA|\bOU (EM |POR |DE FORMA )?(AMBIENTE |MEIO )?VIRTUAL")
+_DOS_OUTROS = re.compile(r"(FACULTAD|ASSEGURAD|DIREITO)[^.;]{0,90}ACOMPANHA\w*[^.;]{0,20}PRESENCIAL")
 _SEM_PREPOSTO = re.compile(r"\bNAO (NECESSIT|PRECIS|SERA|E |HAVERA|HA )|DISPENSAD|DISPENSA-SE")
 
 
@@ -120,6 +122,8 @@ def avaliar(presenca, prova=None, equipe=None, modalidade="", km=None):
             onde, x = "local", m   # a frase do local estava longe da que convoca
         if onde == "local" and _PREFERE.search(norm(x["trecho"] or "")):
             onde = "excecao"
+        elif onde == "local" and _DOS_OUTROS.search(norm(x["trecho"] or "")):
+            onde = "nao_diz"   # quem assiste vai lá; de quem demonstra, não fala
         if onde == "local":
             presencial("poc", "demonstração no local", "O primeiro colocado demonstra o sistema no local, antes de assinar", x)
         elif onde == "excecao":
