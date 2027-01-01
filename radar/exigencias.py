@@ -331,6 +331,53 @@ def _resumir_presenca(achados):
     return dict(resposta=resposta, frase=frase, momentos=momentos)
 
 
+_SEM_PREPOSTO = re.compile(r"\bNAO (NECESSIT|PRECIS|SERA|E |HAVERA|HA )|DISPENSAD|DISPENSA-SE")
+
+
+def _preposto_la(p):
+    """O edital pede representante no local (e não diz que dispensa)."""
+    return any(m["momento"] == "preposto" and not _SEM_PREPOSTO.search(norm(m["trecho"])) for m in p.get("momentos", []))
+
+
+def acertar_presenca(p, modalidade=""):
+    """O que foi lido, sem contradizer o resto: licitação presencial sempre exige ir, e "não" não vale quando o edital pede
+    representante no local."""
+    if "PRESENCIAL" in norm(modalidade or "") and not any(m["momento"] == "sessao" and m["nivel"] == "obriga" for m in p["momentos"]):
+        resto = p["frase"].split("receber: ", 1)[1] if p["resposta"] == "sim" else ""
+        return dict(p, resposta="sim", frase="Sim, antes de receber: a disputa é no local" + (f". Também {resto}" if resto else ""))
+    if p["resposta"] == "nao" and _preposto_la(p):
+        return dict(p, resposta="depende", frase="Pode ser chamado: representante no local")
+    return p
+
+
+PRESENCIAL = dict(nao="Não", depende="Talvez", sim="Sim", sem="Sem resposta", ler="Ainda não lido")
+_MAIS_PESA = ("geral", "fixo", "escritorio", "sessao", "visita", "poc", "implantacao", "treinamento", "suporte", "reuniao", "preposto")
+
+
+def presencial(p, lida, modalidade=""):
+    """Coluna Presencial da lista: (grau, resposta, detalhe curto, frase inteira). Só diz "Não" quando o edital foi lido e dá para
+    fazer tudo remoto; p None = o robô ainda não leu."""
+    no_local = "PRESENCIAL" in norm(modalidade or "")
+    if (not p or not lida) and not no_local:
+        g, curto, frase = ("sem", "abrir o edital", "Os arquivos são imagem e não deu para ler") if p else ("ler", "", "O robô ainda vai ler este edital")
+        return g, PRESENCIAL[g], curto, frase
+    p = acertar_presenca(p or dict(resposta="nao_achei", frase="", momentos=[]), modalidade)
+    g = {"nao_achei": "sem"}.get(p["resposta"], p["resposta"])
+    if g == "nao":
+        curto = "tudo remoto"
+    elif g == "sem":
+        curto = "só tem o aviso"
+    else:
+        niveis = ("obriga",) if g == "sim" else ("depende", "nao_diz")
+        ks = {m["momento"] for m in p["momentos"] if m["nivel"] in niveis and (m["momento"] != "preposto" or _preposto_la(p))}
+        ks |= {"sessao"} if no_local else set()
+        if len(ks) > 1:
+            ks.discard("preposto")
+        nomes = [_FRASE[k] for k in _MAIS_PESA if k in ks]
+        curto = " e ".join(nomes) if len(nomes) < 3 else f"{nomes[0]}, {nomes[1]} e mais {len(nomes) - 2}"
+    return g, PRESENCIAL[g], curto, p["frase"]
+
+
 # ------------------------------------------------------------------ pagamento
 _EXTENSO = dict(TRES=3, CINCO=5, SETE=7, OITO=8, DEZ=10, QUINZE=15, VINTE=20, TRINTA=30, QUARENTA=40, SESSENTA=60)
 _PAGA = re.compile(r"\b(PAGAMENTOS?|PAG[AO]S?)\b(?:[^;]|; DA SEGUINTE){0,330}?\b(\d{1,3}|" + "|".join(_EXTENSO) + r")[Oº]? ?(?:\([^)]{0,30}\) ?)?DIAS?( UTEIS| UTIL| CORRIDOS)?( DO MES)?")
@@ -726,7 +773,8 @@ def resumo(conn, ids):
         "SELECT m.nome, r.texto, r.feito FROM sis_requisitos r JOIN sis_modulos m ON m.id = r.modulo_id").fetchall()}
     out = {cid: _juntar(d, feito) for cid, d in linhas}
     capas = {cid: d.get("capa") for cid, d in linhas}
-    for cid, fim, numero, ano in conn.execute("SELECT id, encerramento, numero, ano FROM compras WHERE id = ANY(%s)", (list(out),)).fetchall():
+    for cid, fim, numero, ano, modalidade in conn.execute("SELECT id, encerramento, numero, ano, modalidade FROM compras WHERE id = ANY(%s)", (list(out),)).fetchall():
+        out[cid]["presenca"] = acertar_presenca(out[cid]["presenca"], modalidade)
         out[cid]["contradicoes"] = avisos.diferencas(capas[cid], fim, numero, ano) + out[cid]["contradicoes"]
     return out
 

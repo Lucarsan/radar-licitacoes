@@ -9,7 +9,7 @@
   var celular = matchMedia("(max-width:900px)");
   var L = Array.prototype.map.call(document.querySelectorAll("#lista .car"), function (el) {
     var d = el.dataset;
-    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
+    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, presenca: d.presenca, presencial: d.presencial, titulo: el.querySelector(".tt").textContent, nomeTipo: el.querySelector(".dd2").textContent, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
       ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
       x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
   });
@@ -27,6 +27,36 @@
     return v >= 1e3 ? "R$ " + Math.round(v / 1e3) + " mil" : reais(v);
   }
 
+  /* Cada coluna: o que comparar e se o primeiro clique vai do maior para o menor. null = não se sabe: fica no fim nos dois sentidos. */
+  var COLUNAS = {
+    prazo: { v: function (o) { return o.seg; }, sobe: "Prazo mais curto primeiro", desce: "Prazo mais longo primeiro" },
+    presencial: { v: function (o) { return { nao: 0, depende: 1, sim: 2 }[o.presencial]; }, sobe: "As que dão para fazer tudo remoto primeiro", desce: "As que exigem ir até lá primeiro" },
+    valor: { v: function (o) { return o.valor || null; }, maior: true, sobe: "Menor valor primeiro", desce: "Maior valor primeiro" },
+    mensal: { v: function (o) { return o.mes || null; }, maior: true, sobe: "Menor valor por mês primeiro", desce: "Maior valor por mês primeiro" },
+    perto: { v: function (o) { return o.km; }, sobe: "Mais perto primeiro", desce: "Mais longe primeiro" },
+    titulo: { v: function (o) { return o.titulo; }, sobe: "De A a Z", desce: "De Z a A" },
+    orgao: { v: function (o) { return o.quem; }, sobe: "De A a Z", desce: "De Z a A" },
+    tipo: { v: function (o) { return o.nomeTipo; }, sobe: "De A a Z", desce: "De Z a A" }
+  };
+  function coluna(ordem) { var k = ordem.replace("-", ""); return COLUNAS[k] ? k : "prazo"; }
+  function descendo(ordem) { return !!COLUNAS[coluna(ordem)].maior !== (ordem.charAt(0) === "-"); }
+  function comparar(ordem) {
+    var v = COLUNAS[coluna(ordem)].v, lado = descendo(ordem) ? -1 : 1;
+    return function (a, b) {
+      var x = v(a), y = v(b), semX = x === null || x === undefined, semY = y === null || y === undefined;
+      if (semX || semY) return semX - semY || a.seg - b.seg;
+      return lado * (typeof x === "string" ? x.localeCompare(y, "pt-BR", { numeric: true }) : x - y) || a.seg - b.seg;
+    };
+  }
+  function titulos(ordem) {   // a seta mostra a coluna e o sentido; a dica diz o que o próximo clique faz
+    document.querySelectorAll("#cab [data-ordem]").forEach(function (b) {
+      var k = b.dataset.ordem, c = COLUNAS[k], on = k === coluna(ordem), desce = on && descendo(ordem);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.classList.toggle("desce", desce);
+      b.title = on ? (desce ? c.desce + ". Clique para inverter." : c.sobe + ". Clique para inverter.") : "Ordenar: " + (c.maior ? c.desce : c.sobe).toLowerCase().replace("de a a z", "de A a Z");
+    });
+  }
+
   function filtrar() {
     var termos = semAcento(campo("q")).split(/\s+/).filter(Boolean), raio = +campo("raio"), modo = campo("modo"), lcc = campo("lcc"),
         tipo = campo("tipo"), ordem = campo("ordem");
@@ -41,10 +71,7 @@
       i.textContent = antesDoTipo.filter(function (o) { return !t || o.tipo === t; }).length;
     });
     function doTipo(o) { return !tipo || o.tipo === tipo; }
-    var naOrdem = (ordem === "valor" ? function (a, b) { return b.valor - a.valor; }
-      : ordem === "mensal" ? function (a, b) { return b.mes - a.mes || a.seg - b.seg; }
-      : ordem === "perto" ? function (a, b) { return (a.km === null ? 9999 : a.km) - (b.km === null ? 9999 : b.km) || a.seg - b.seg; }
-      : function (a, b) { return a.seg - b.seg; });
+    var naOrdem = comparar(ordem);
     visiveis = antesDoTipo.filter(doTipo).sort(naOrdem);
     descartadas = ver === "radar" ? L.filter(function (o) { return o.lugar === "descartadas" && serve(o) && doTipo(o); }).sort(naOrdem) : [];
     L.forEach(function (o) { o.lin.hidden = true; });
@@ -56,7 +83,7 @@
     document.getElementById("sem-selecionadas").hidden = ver !== "selecionadas" || aqui.length > 0;
     paineis();
     document.getElementById("cab").hidden = !visiveis.length;
-    document.querySelectorAll("#cab [data-ordem]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.ordem === (ordem || "prazo") ? "true" : "false"); });
+    titulos(ordem);
     var mes = visiveis.reduce(function (s, o) { return s + o.mes; }, 0);
     var soma = visiveis.reduce(function (s, o) { return s + o.valor; }, 0), semana = visiveis.filter(function (o) { return o.seg < 7 * 86400; }).length;
     document.getElementById("soma").textContent = !visiveis.length ? "" :
@@ -492,10 +519,10 @@
     ev.preventDefault();
     abrirPainel(a.dataset.ver);
   });
-  document.getElementById("cab").addEventListener("click", function (ev) {   // clicar no título da coluna ordena por ela
+  document.getElementById("cab").addEventListener("click", function (ev) {   // clicar no título da coluna ordena por ela; de novo, inverte
     var b = ev.target.closest("[data-ordem]"), s = form.elements.ordem;
     if (!b) return;
-    s.value = b.dataset.ordem;
+    s.value = s.value === b.dataset.ordem ? "-" + b.dataset.ordem : b.dataset.ordem;
     s.dispatchEvent(new Event("change", { bubbles: true }));
   });
   document.getElementById("voltar-radar").addEventListener("click", function () { abrirPainel("radar"); });
