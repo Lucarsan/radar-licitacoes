@@ -22,7 +22,7 @@
   <table><thead><tr><th>Fonte</th><th>Situação</th><th>Última rodada</th></tr></thead><tbody>
   {% for nome, f in s.fontes.items() %}
     <tr><td>{{ nome }}</td>
-      <td style="color:{{ '#15803d' if f.ok else '#b91c1c' }}">{{ "ok" if f.ok else ("falhou" ~ (" (" ~ f.seguidas ~ "x seguidas)" if f.seguidas > 1 else "")) }}</td>
+      <td style="color:{{ '#15803d' if f.ok else '#b91c1c' }}">{{ "ok" if f.ok else "em manutenção" if "manutenção" in (f.txt or "") else ("falhou" ~ (" (" ~ f.seguidas ~ "x seguidas)" if f.seguidas > 1 else "")) }}</td>
       <td class="small">{{ f.txt }}</td></tr>
   {% endfor %}
   </tbody></table>
@@ -37,7 +37,8 @@
       <td>{{ novas if novas is not none else "" }}</td>
       <td class="small">{% if erro %}<span style="color:#b91c1c">{{ "interrompida" if erro.startswith("interrompida") else "erro" }}</span>{% elif fim %}
         {% set ruins = fontes.items()|selectattr("1.ok", "false")|map(attribute="0")|list %}
-        {{ "ok" if not ruins else "falhou: " ~ ruins|join(", ") }}{% endif %}</td></tr>
+        {% set parado = "manutenção" in (fontes.get("Licitaweb (Estado)", {}).get("txt") or "") %}
+        {{ "ok" if not ruins else ("ok, portal do Estado em manutenção" if parado and ruins|length == 1 else "falhou: " ~ ruins|join(", ")) }}{% endif %}</td></tr>
   {% endfor %}
   </tbody></table>
 </section>

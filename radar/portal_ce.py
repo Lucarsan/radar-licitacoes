@@ -85,6 +85,17 @@ def _nome_arquivo(cd):
     return m.group(1) if m else None
 
 
+class Manutencao(RuntimeError):
+    """O Licitaweb está fora do ar por decisão do Estado (a página de aviso vem com erro 403)."""
+
+
+def _conferir(r):
+    if "EM MANUTEN" in _html.unescape(r.text or "").upper():
+        raise Manutencao("o portal do Estado está em manutenção")
+    r.raise_for_status()
+    return r
+
+
 class Cotacao:
     """Uma cotação aberta no Licitaweb, numa sessão própria."""
 
@@ -104,8 +115,7 @@ class Cotacao:
         return r
 
     def abrir(self):
-        r = self.s.get(BASE + "PublicacaoList.seam", timeout=TIMEOUT, verify=self.v)
-        r.raise_for_status()
+        r = _conferir(self.s.get(BASE + "PublicacaoList.seam", timeout=TIMEOUT, verify=self.v))
         d, acao = _campos(r.text)
         url = requests.compat.urljoin(r.url, acao)
         d["formularioDeCrud:numeroCoepDecoration:numeroLicitacao"] = self.coep
@@ -278,6 +288,9 @@ def sincronizar(conn, limite=40, tempo_max=300):
         try:
             buscar(conn, cid, numero)
             ok += 1
+        except Manutencao:   # não marca como buscada: assim que o portal voltar, a próxima rodada baixa
+            conn.rollback()
+            raise
         except Exception as ex:
             conn.rollback()
             conn.execute("UPDATE compras SET portal_em=now() WHERE id=%s", (cid,))
@@ -361,6 +374,11 @@ def resultados(conn, limite=25, tempo_max=180):
             c = Cotacao(coep(numero))
             c.abrir()
             status, venc = ler_resultado(c.html)
+        except Manutencao:
+            conn.rollback()
+            conn.execute("UPDATE compras SET portal_res_em=now() - interval '17 hours' WHERE id=%s", (cid,))
+            conn.commit()
+            raise
         except Exception as ex:
             conn.rollback()
             falhas += 1
