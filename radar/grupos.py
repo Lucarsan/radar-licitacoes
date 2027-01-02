@@ -15,7 +15,7 @@ OUTROS = "Outros sistemas"
 _ERP = re.compile(r"GESTAO (INTEGRADA )?(PUBLICA|MUNICIPAL|GOVERNAMENTAL)|ERP GOVERNAMENTAL|\bSIAFIC\b|ADMINISTRACAO PUBLICA, EM CONFORMIDADE|"
                   r"SISTEMAS INFORMATIZADOS DIVERSOS|ADMINISTRACAO DE SECRETARIAS")
 # os módulos da administração: pedir três ou mais deles é comprar o sistema integrado
-_ADMIN = {"Contabilidade pública (SIM/TCE, MSC, SICONFI)", "Folha de pagamento / RH", "Patrimônio", "Almoxarifado / estoque",
+_ADMIN = {"Contabilidade pública (SIM/TCE, MSC, SICONFI)", "Folha de pagamento / RH", "Patrimônio", "Apuração de custos", "Almoxarifado / estoque",
           "Frota / combustível", "Licitações e compras", "Administração tributária (IPTU, ISS, dívida ativa)",
           "Portal da transparência / LAI", "Protocolo / processo eletrônico"}
 
