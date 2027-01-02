@@ -33,6 +33,9 @@
   {% if tr.abertas or tr.feitas %}<ul class="f-pend">{% for p in tr.abertas + tr.feitas %}{% set feita = loop.index > tr.abertas|length %}
     <li{% if feita %} class="feita"{% endif %}>{% if p.marca %}<label><input type="checkbox" value="{{ p.texto }}" {{ 'checked' if feita }}><span>{{ p.texto }}</span></label>
       {% else %}<span class="auto" title="{{ 'Muda sozinha quando o arquivo entra em Documentos' if p.cofre else 'Muda sozinha quando o edital for relido' }}"><i aria-hidden="true">{{ '✓' if feita }}</i>{% if p.cofre %}<a href="/documentos">{{ p.texto }}</a>{% else %}<span>{{ p.texto }}</span>{% endif %}</span>{% endif %}<small>{{ p.tipo }}</small></li>{% endfor %}</ul>{% endif %}
+  {% if tr.esperando %}<h4>Papéis com dia marcado</h4>
+  <ul class="f-pend">{% for p in tr.esperando %}
+    <li><span class="auto" title="Muda sozinha quando o arquivo entra em Documentos"><i aria-hidden="true"></i><a href="/documentos">{{ p.texto }}</a></span><small>{{ p.dia.strftime('%d/%m') }}</small></li>{% endfor %}</ul>{% endif %}
 </section>
 
 <p class="f-obj">{{ frase(c.objeto) }}</p>
