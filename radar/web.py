@@ -1397,7 +1397,16 @@ def marcar_pendencia(cid: str, texto: str = Form(...), feita: str = Form(""), u=
         raise HTTPException(404, "Pendência não encontrada")
     conn.commit()
     t = triagem.ler(conn, [cid])[cid]
-    return dict(secao=t["secao"], linha=t["linha"])
+    return dict(secao=t["secao"], linha=t["linha"], obra=t["obra"], obra_txt=t["obra_txt"])
+
+
+@app.post("/compra/{cid:path}/obra-vista")
+def obra_vista(cid: str, u=Depends(usuario), conn=Depends(conexao)):
+    """ "Ok, vi" no aviso de construção pronta."""
+    _compra(conn, cid)
+    triagem.vista(conn, cid)
+    conn.commit()
+    return RedirectResponse("/", status_code=303)
 
 
 @app.post("/compra/{cid:path}/nota")
@@ -1693,13 +1702,39 @@ def calendario_pagina(req: Request, m: str = "", u=Depends(usuario), conn=Depend
     except ValueError:   # sem mês escolhido: o do próximo prazo, para não abrir uma folha vazia
         prox = next((v["quando"].date() for v in pend if v["quando"].date() >= hoje), hoje)
         ini = prox.replace(day=1)
+    passaram = [v for v in evs if v["passou"] and not v["feito"] and not v["cobra"] and not v["se_ganhar"]]
+    feitos = [v for v in evs if v["feito"]]
     perto = [v for v in pend if (v["quando"].date() - hoje).days <= 30]
     decididas = {x["id"] for x in lista if x["fase"]}
     sem = [dict(titulo=x["titulo"], quem=x["quem"], id=x["id"], evs=[v for v in sem if v["compra_id"] == x["id"]]) for x in lista if x["id"] in decididas]
     return render(req, "calendario.html", semanas=calendario.mes(ini.year, ini.month, evs, hoje), nomes_dia=calendario.SEMANA,
                   mes=f"{calendario.MESES[ini.month - 1]} de {ini.year}", antes=etapas.soma_meses(ini, -1), depois=etapas.soma_meses(ini, 1),
-                  neste=hoje.replace(day=1) == ini, perto=perto, depois_30=[v for v in pend if v not in perto], sem=[g for g in sem if g["evs"]],
+                  neste=hoje.replace(day=1) == ini, perto=perto, depois_30=[v for v in pend if v not in perto], sem=[g for g in sem if g["evs"]], passaram=passaram, feitos=feitos,
                   vazio=not lista, hoje=hoje, agora=agora, meses3=[x[:3] for x in calendario.MESES])
+
+
+@app.post("/calendario/feito")
+def calendario_feito(compra_id: str = Form(""), chave: str = Form(...), dia: date = Form(...), feito: str = Form(""),
+                     u=Depends(usuario), conn=Depends(conexao)):
+    """O check de um item do calendário. Grava onde aquilo já é guardado, para as Etapas acompanharem."""
+    agora, sim = db.agora(), feito == "sim"
+    evs = calendario.ler(conn, agora)[0] if compra_id else calendario.certidoes(conn, agora.date())
+    v = next((v for v in evs if (v["compra_id"] or "") == compra_id and v["chave"] == chave and v["quando"].date() == dia), None)
+    if not v or not v["marca"]:
+        raise HTTPException(409, "Este item mudou. Atualize a página.")
+    if v["feito"] != sim:
+        if v["marca"] == "proposta":
+            etapa_mudar(compra_id, "proposta" if sim else "voltar", "", u, conn)
+        elif v["marca"] == "receber":
+            etapa_nota_mudar(compra_id, int(chave.split(":")[1]), "recebida" if sim else "aberta", "", u, conn)
+        elif v["marca"] == "manual":
+            conn.execute("UPDATE prazos SET feito=%s WHERE id=%s", (sim, v["prazo_id"]))
+        elif v["marca"] == "marco":
+            conn.execute("UPDATE calendario_marcos SET feito=%s WHERE compra_id=%s AND chave=%s", (sim, compra_id, chave))
+        else:
+            calendario.marcar(conn, v, sim)
+        conn.commit()
+    return Response(status_code=204)
 
 
 @app.post("/compra/{cid:path}/marco")

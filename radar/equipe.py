@@ -25,8 +25,8 @@ AREAS = [
         ("disputa", "Disputa", "parte", "Busca o resultado no PNCP e avisa se ganhou ou perdeu.",
          "Acompanhar os lances e o chat da sessão.", "/etapas?e=participar")]),
     ("Construir", [
-        ("construcao", "Construção", "parte", "Mostra o que falta no sistema. O Claude constrói quando você pede.",
-         "Começar sozinho quando você decide disputar.", "/etapas?e=construir"),
+        ("construcao", "Construção", "funciona", "Você seleciona, o Claude lê todos os documentos e constrói o que falta. De hora em hora, das 7h às 23h.",
+         "", "/etapas?e=construir"),
         ("qualidade", "Qualidade", "parte", "Roda os testes do sistema e marca os requisitos cumpridos.",
          "Ensaiar a prova de conceito de cada edital.", "/modulos")]),
     ("Entregar", [

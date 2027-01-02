@@ -29,7 +29,8 @@
 
 <section class="f-triagem">
   <h3>{{ secoes[tr.secao] }}</h3>
-  {% if tr.resumo or tr.secao == 'analisar' %}<p>{{ tr.resumo or tr.linha }}</p>{% endif %}
+  {% if tr.obra_txt %}<p class="obra o-{{ tr.obra }}" id="f-obra">{{ tr.obra_txt }}</p>{% endif %}
+  {% if tr.resumo %}<p>{{ tr.resumo }}</p>{% endif %}
   {% if tr.abertas or tr.feitas %}<ul class="f-pend">{% for p in tr.abertas + tr.feitas %}{% set feita = loop.index > tr.abertas|length %}
     <li{% if feita %} class="feita"{% endif %}>{% if p.marca %}<label><input type="checkbox" value="{{ p.texto }}" {{ 'checked' if feita }}><span>{{ p.texto }}</span></label>
       {% else %}<span class="auto" title="{{ 'Muda sozinha quando o arquivo entra em Documentos' if p.cofre else 'Muda sozinha quando o edital for relido' }}"><i aria-hidden="true">{{ '✓' if feita }}</i>{% if p.cofre %}<a href="/documentos">{{ p.texto }}</a>{% else %}<span>{{ p.texto }}</span>{% endif %}</span>{% endif %}<small>{{ p.tipo }}</small></li>{% endfor %}</ul>{% endif %}

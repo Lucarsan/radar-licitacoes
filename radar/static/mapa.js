@@ -631,6 +631,8 @@
     }).then(function (d) {
       var mudou = o.secao !== d.secao, s = o.lin.querySelector(".sit");
       o.secao = d.secao; s.textContent = s.title = d.linha;
+      var ob = o.lin.querySelector(".obra");
+      ob.className = "sit obra o-" + d.obra; ob.textContent = d.obra_txt; ob.hidden = d.obra === "nada";
       delete guardadas[o.id];
       if (o.lugar === "selecionadas" && mudou) { avisar("Foi para " + nomeDaSecao[d.secao] + "."); filtrar(); }
       if (sel === o) return buscarFicha(o.id).then(function (html) { if (sel === o) { corpo.innerHTML = html; naFicha(); } });

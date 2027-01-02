@@ -4,7 +4,7 @@
 {% block classe %}no-mapa{% endblock %}
 {% block cabeca %}<script src="/static/mapas/brasil.js?v=2" defer></script>
 {% for uf in ufs %}<script src="/static/mapas/{{ uf }}.js?v=2" defer></script>
-{% endfor %}<script src="/static/mapa.js?v=11" defer></script>{% endblock %}
+{% endfor %}<script src="/static/mapa.js?v=12" defer></script>{% endblock %}
 {% block cima %}
 <div class="ferramentas">
 <details class="solto estados">
@@ -58,7 +58,8 @@
   <section class="painel" aria-label="Lista de licitações">
     {{ ab.aviso_tarefa(tarefa, sync) }}
     {% if buscando %}<p class="buscando" role="status">Buscando no PNCP: {{ buscando|join(', ') }}. A primeira busca leva uns 10 minutos, recarregue depois.</p>{% endif %}
-    <div class="sobre"><p class="soma" id="soma" aria-live="polite"></p><button type="button" id="juntar" hidden></button></div>
+    {% for o in lista if o.lugar == 'selecionadas' and o.triagem.avisar %}<form class="buscando obra-aviso" method="post" action="/compra/{{ o.id }}/obra-vista" role="status"><span><b>Construção pronta:</b> <a href="/compra/{{ o.id }}">{{ o.titulo }}</a>, {{ o.quem }}</span><button>Ok, vi</button></form>
+    {% endfor %}<div class="sobre"><p class="soma" id="soma" aria-live="polite"></p><button type="button" id="juntar" hidden></button></div>
     <div class="cab" id="cab" hidden>
       <span class="c1"><button type="button" data-ordem="titulo">Licitação</button></span>
       <span class="c2"><button type="button" data-ordem="orgao">Órgão</button> e <button type="button" data-ordem="perto">distância</button></span>
@@ -75,7 +76,7 @@
         data-lcc="{{ o.lcc.grupo }}" data-km="{{ o.km if o.km is not none else '' }}" data-valor="{{ (o.valor or 0)|float }}" data-mes="{{ (o.mensal.valor or 0)|round(2) }}" data-seg="{{ o.segundos|int }}"
         data-ibge="{{ o.ibge or '' }}" data-lat="{{ o.lat if o.lat is not none else '' }}" data-lon="{{ o.lon if o.lon is not none else '' }}"
         data-quem="{{ o.quem }}" data-falta="{{ o.prazo }}" data-busca="{{ o.busca }}">
-        <span class="tt"><span class="nome">{{ o.titulo }}</span>{% if o.nova %} <em class="nova" title="Chegou ao radar hoje ou ontem">nova</em>{% endif %}<small class="sit" title="{{ o.triagem.linha }}">{{ o.triagem.linha }}</small>{% if o.triagem.chega and o.triagem.secao == 'pendencias' %}<small class="sit chega">{{ o.triagem.chega }}</small>{% endif %}</span><span class="vv">{{ brl(o.valor, 0) if o.valor else 'Sem valor' }}</span>
+        <span class="tt"><span class="nome">{{ o.titulo }}</span>{% if o.nova %} <em class="nova" title="Chegou ao radar hoje ou ontem">nova</em>{% endif %}<small class="sit" title="{{ o.triagem.linha }}">{{ o.triagem.linha }}</small>{% if o.triagem.chega and o.triagem.secao == 'pendencias' %}<small class="sit chega">{{ o.triagem.chega }}</small>{% endif %}<small class="sit obra o-{{ o.triagem.obra }}"{{ ' hidden' if o.triagem.obra == 'nada' }}>{{ o.triagem.obra_txt }}</small></span><span class="vv">{{ brl(o.valor, 0) if o.valor else 'Sem valor' }}</span>
         <span class="oo">{{ o.quem }}{% if o.km %}, {{ o.km }} km{% endif %}</span><span class="mm" title="{{ o.mensal.explica }}">{% if o.mensal.valor %}<b>{{ brl(o.mensal.valor, 0) }}</b><i> por mês</i>{% endif %}{% for x in o.mensal.extras or [o.mensal.nota] %}<small>{{ x }}</small>{% endfor %}</span>
         <span class="oo dd2">{{ o.modalidade|modalidade }}{% if o.fase %} · acompanhando{% endif %}</span><span class="pp p-{{ o.entrada.grau }}" title="{{ o.impede or o.entrada.frase }}"><b>{{ o.entrada.resposta }}</b>{% if o.entrada.curto %}<i>, </i><small>{{ o.entrada.curto }}</small>{% endif %}</span><span class="pz">{{ o.prazo }}<small>{{ 'sem data nova' if o.parada == 'suspensa' else 'pelo órgão' if o.parada else 'até ' ~ dt(o.encerramento) }}</small></span>
       </button>

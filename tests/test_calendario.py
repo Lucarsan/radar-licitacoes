@@ -83,3 +83,19 @@ def test_dia_recomendado_para_mandar():
     assert ver(encerramento=datetime(2027, 1, 11, 8, 0))[0]["enviar"]["quando"].date() == date(2027, 1, 8)   # segunda: sexta antes
     assert "enviar" not in ver(fase="proposta")[0] and "enviar" not in ver(fase=None)[0]
     assert not ver(datetime(2027, 1, 7, 7, 0))[0]["enviar"]["cobra"]   # passou do recomendado, o prazo do edital segue valendo
+
+
+def test_check_em_cada_item():
+    com, _ = cal.eventos(lic(modalidade_id=6, disputa="Aberto", d={}, perguntado=None, notas=[dict(id=3, numero="7", valor=1, vence_em=date(2026, 12, 1), recebida_em=None)],
+                             manuais=[(9, "Ligar", datetime(2026, 12, 30, 9), False)]), AGORA)
+    evs = {v["chave"]: v for v in cal.aplicar(com, {("1", "perguntar", date(2027, 1, 4)), ("1", "lances", date(2027, 1, 6))}, {"1": "interesse"})}
+    assert all(v["marca"] for v in evs.values())                       # todo item aberto tem check
+    assert evs["perguntar"]["feito"] and not evs["lances"]["feito"]     # marcado no dia antigo: a data mudou, volta aberto
+    assert (evs["proposta"]["marca"], evs["receber:3"]["marca"], evs["manual:9"]["marca"]) == ("proposta", "receber", "manual")
+
+
+def test_o_que_ja_foi_resolvido_por_outro_caminho_nao_se_desmarca():
+    for fase, marca in (("proposta", "proposta"), ("sessao", None)):
+        com, _ = cal.eventos(lic(fase=fase), AGORA)
+        v = next(v for v in cal.aplicar(com, set(), {"1": fase}) if v["chave"] == "proposta")
+        assert v["feito"] and v["marca"] == marca

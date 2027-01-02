@@ -2,22 +2,21 @@
 {% block title %}Calendário{% endblock %}
 {% macro destino(v) %}{{ '/etapas?id=' ~ (v.compra_id|urlencode) ~ '#sel' if v.compra_id else '/documentos' }}{% endmacro %}
 {% macro linha(v) %}
-  <li>
+  <li{% if v.feito %} class="feito"{% endif %}>
+    <label class="cal-ok" title="{{ 'Já resolvido' if not v.marca else 'Mandei a proposta' if v.marca == 'proposta' else 'Feito' }}"><input type="checkbox" data-compra="{{ v.compra_id or '' }}" data-chave="{{ v.chave }}" data-dia="{{ v.quando.date().isoformat() }}" aria-label="Feito: {{ v.titulo }}, {{ v.quem }}"{{ ' checked' if v.feito }}{{ ' disabled' if not v.marca }}></label>
     <div class="cal-d"><b>{{ v.quando.strftime('%d') }}</b><span>{{ meses3[v.quando.month - 1] }}{% if (v.quando.date() - hoje).days > 300 %} {{ v.quando.year }}{% endif %}</span></div>
     <div>
       <a href="{{ destino(v) }}"><b>{{ v.titulo }}</b></a>
-      <div class="small"><span class="cal-falta {{ 'ja' if v.cobra or (v.quando.date() - hoje).days <= 1 }}">{{ v.falta }}</span>{% if not v.dia_todo %}, às {{ v.quando.strftime('%H:%M') }}{% endif %}{% if v.se_ganhar %}, só se você ganhar{% endif %}{% if not v.decidida %}, você ainda não decidiu{% endif %}</div>
+      <div class="small"><span class="cal-falta {{ 'ja' if not v.feito and (v.cobra or (v.quando.date() - hoje).days <= 1) }}">{{ 'feito' if v.feito else 'passou' if v.passou and not v.cobra else v.falta }}</span>{% if not v.dia_todo %}, às {{ v.quando.strftime('%H:%M') }}{% endif %}{% if v.se_ganhar %}, só se você ganhar{% endif %}{% if not v.decidida %}, você ainda não decidiu{% endif %}</div>
       {% if v.lic %}<p class="small muted">{{ v.lic }}, {{ v.quem }}</p>{% endif %}
       {% if v.texto %}<p class="small">{{ v.texto }}</p>{% endif %}
-      {% if v.marco %}<div class="row">
-        <form method="post" action="/compra/{{ v.compra_id }}/marco"><input type="hidden" name="chave" value="{{ v.chave }}"><input type="hidden" name="acao" value="feito"><button>Já fiz</button></form>
-        <form method="post" action="/compra/{{ v.compra_id }}/marco"><input type="hidden" name="chave" value="{{ v.chave }}"><input type="hidden" name="acao" value="desfazer"><button class="link">Data errada</button></form></div>
-      {% elif v.prazo_id %}<div class="row"><form method="post" action="/prazo/{{ v.prazo_id }}/feito"><button>Já fiz</button></form></div>{% endif %}
+      {% if v.marco and not v.feito %}<div class="row">
+        <form method="post" action="/compra/{{ v.compra_id }}/marco"><input type="hidden" name="chave" value="{{ v.chave }}"><input type="hidden" name="acao" value="desfazer"><button class="link">Data errada</button></form></div>{% endif %}
     </div>
   </li>
 {% endmacro %}
 {% block topo %}<h1>Calendário</h1>
-<p class="et-resumo">O Telegram avisa 24 h e 2 h antes. O que não tem hora sai no resumo da manhã.</p>{% endblock %}
+<p class="et-resumo">O Telegram avisa 24 h e 2 h antes. O que não tem hora sai no resumo da manhã. O que você marca como feito para de avisar.</p>{% endblock %}
 {% block body %}
 <div class="cal">
   <section class="cal-mes" aria-label="Mês">
@@ -29,7 +28,7 @@
       <thead><tr>{% for n in nomes_dia %}<th scope="col">{{ n }}</th>{% endfor %}</tr></thead>
       <tbody>{% for s in semanas %}<tr>{% for d in s %}
         <td class="{{ 'fora' if d.fora }} {{ 'cal-hoje' if d.hoje }}"><span class="cal-n">{{ d.dia.day }}</span>
-          {% for v in d.evs %}<a class="cal-ev {{ 'cobra' if v.cobra else ('foi' if v.feito or v.passou else ('se' if v.se_ganhar else ('doc' if not v.compra_id))) }}" href="{{ destino(v) }}" title="{{ v.titulo }}. {{ v.lic or '' }} {{ v.quem }}">{% if not v.dia_todo %}{{ v.quando.strftime('%H:%M') }} {% endif %}{{ v.titulo }}</a>{% endfor %}</td>
+          {% for v in d.evs %}<a class="cal-ev {{ 'cobra' if v.cobra else ('foi' if v.feito or v.passou else ('se' if v.se_ganhar else ('doc' if not v.compra_id))) }}" href="{{ destino(v) }}" title="{{ v.titulo }}. {{ v.lic or '' }} {{ v.quem }}">{% if v.feito %}✓ {% endif %}{% if not v.dia_todo %}{{ v.quando.strftime('%H:%M') }} {% endif %}{{ v.titulo }}</a>{% endfor %}</td>
       {% endfor %}</tr>{% endfor %}</tbody>
     </table>
   </section>
@@ -41,6 +40,8 @@
       <ul class="cal-lista">{% for v in perto %}{{ linha(v) }}{% endfor %}</ul>
       {% if not perto and not vazio %}<p class="small muted">Nenhum prazo nos próximos 30 dias.</p>{% endif %}
       {% if depois_30 %}<details><summary>Mais tarde ({{ depois_30|length }})</summary><ul class="cal-lista">{% for v in depois_30 %}{{ linha(v) }}{% endfor %}</ul></details>{% endif %}
+      {% if passaram %}<details><summary>Passou e ficou sem marcar ({{ passaram|length }})</summary><ul class="cal-lista">{% for v in passaram|reverse %}{{ linha(v) }}{% endfor %}</ul></details>{% endif %}
+      {% if feitos %}<details><summary>Feitos ({{ feitos|length }})</summary><ul class="cal-lista">{% for v in feitos|reverse %}{{ linha(v) }}{% endfor %}</ul></details>{% endif %}
     </section>
     {% if sem %}
     <section class="panel">
@@ -56,4 +57,14 @@
     {% endif %}
   </div>
 </div>
+<script>
+document.querySelectorAll(".cal-ok input").forEach(function (c) {
+  c.addEventListener("change", function () {
+    c.disabled = true;
+    fetch("/calendario/feito", { method: "POST", credentials: "same-origin", body: new URLSearchParams({ compra_id: c.dataset.compra, chave: c.dataset.chave, dia: c.dataset.dia, feito: c.checked ? "sim" : "" }) })
+      .then(function (r) { if (!r.ok) throw 0; location.reload(); })
+      .catch(function () { c.checked = !c.checked; c.disabled = false; c.closest("li").querySelector(".cal-falta").textContent = "não deu para salvar, atualize a página"; });
+  });
+});
+</script>
 {% endblock %}

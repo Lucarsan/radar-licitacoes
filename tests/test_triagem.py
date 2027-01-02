@@ -52,3 +52,16 @@ def test_papel_com_dia_marcado_nao_conta_mas_nao_deixa_100_por_cento():
     assert em(5)["linha"] == "Faltam 2: Certidão de falência; Balanço registrado" and not em(5)["esperando"]   # o dia passou e não chegou
     assert em(4, papeis[:1], [(*FALENCIA, date(2027, 2, 1), True)])["secao"] == "prontas"
     assert em(4, [dict(papeis[0], dia="2027-01-19")])["linha"].startswith("Falta 1")   # chegaria depois da disputa
+
+
+def test_situacao_da_construcao():
+    agora = datetime(2027, 1, 2, 15, tzinfo=timezone.utc)
+    reg = lambda e, h=14, nota="": (e, nota, datetime(2027, 1, 2, h, tzinfo=timezone.utc))  # noqa: E731
+    sis = dict(texto="Tela de saldo", tipo="sistema")
+    em = lambda t, r=None: T.obra(t, r, agora)[0]  # noqa: E731
+    vazia = T.montar(None, [], FIM, None)
+    assert (em(vazia), em(vazia, reg("lendo")), em(vazia, reg("lendo", 11))) == ("fila", "lendo", "fila")   # leitura que caiu volta para a fila
+    assert em(ver([sis])) == "falta" and T.obra(ver([sis]), reg("construindo", nota="1 de 3"), agora)[1] == "Construindo: 1 de 3"
+    assert em(ver([dict(sis, feita=True)]), reg("construindo")) == "pronta"   # sai das pendências, ninguém precisa gravar
+    assert em(ver()) == "nada" and em(ver([dict(texto="Pedir a lista", tipo="edital")])) == "edital"
+    assert em(ver(atualizado=datetime(2027, 1, 2, 10))) == "fila" and em(ver([sis], descartar=True)) == "nada"
