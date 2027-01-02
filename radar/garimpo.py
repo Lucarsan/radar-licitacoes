@@ -1,6 +1,6 @@
 """Garimpo: o parecer de cada licitação nova (vale disputar ou não, por quê e o que falta).
 
-Quem lê o edital e grava o parecer é a rotina do Claude, de manhã, à tarde e à noite, nos dias úteis; ela escreve direto no
+Quem lê o edital e grava o parecer é a rotina do Claude, de manhã e à tarde nos dias úteis e toda noite; ela escreve direto no
 banco. Aqui ficam as tabelas, o que a tela mostra e a conta que diz se uma rodada deixou de acontecer.
 """
 from datetime import datetime, time, timedelta
@@ -25,6 +25,7 @@ MIGRACOES = [
        END $$""",
 ]
 HORAS = (8, 14, 20)      # horário de Fortaleza, de segunda a sexta
+FIM_DE_SEMANA = (20,)    # sábado e domingo: só a da noite
 TOLERANCIA = 2           # horas até dizer que a rodada não aconteceu
 
 
@@ -33,10 +34,9 @@ def esperada(agora):
     limite = agora - timedelta(hours=TOLERANCIA)
     dia = limite.date()
     while True:
-        if dia.weekday() < 5:
-            for h in reversed(HORAS):
-                if datetime.combine(dia, time(h)) <= limite:
-                    return datetime.combine(dia, time(h))
+        for h in reversed(HORAS if dia.weekday() < 5 else FIM_DE_SEMANA):
+            if datetime.combine(dia, time(h)) <= limite:
+                return datetime.combine(dia, time(h))
         dia -= timedelta(days=1)
 
 
