@@ -41,3 +41,14 @@ def test_edital_mexido_depois_da_analise_deixa_de_ser_pronta():
 def test_descartar_e_sem_analise():
     assert ver([dict(texto="x", tipo="papel")], descartar=True)["secao"] == "descartar"
     assert T.montar(None, [], FIM, None)["secao"] == "analisar"
+
+
+def test_papel_com_dia_marcado_nao_conta_mas_nao_deixa_100_por_cento():
+    papeis = [dict(texto="Certidão de falência", tipo="papel", doc="falência", dia="2027-01-04"), dict(texto="Balanço registrado: com índices", tipo="papel", doc="balanço", dia="2027-01-04")]
+    em = lambda dia, pend=papeis, docs=(): T.montar((False, "", pend, LIDA), list(docs), FIM, None, date(2027, 1, dia))  # noqa: E731
+    t = em(4)
+    assert (t["secao"], t["linha"], t["chega"]) == ("pendencias", "Quase pronta", "Chega segunda, 04/01: certidão de falência e balanço registrado")
+    assert em(4, papeis + [dict(texto="Cadastro no BNC", tipo="cadastro")])["linha"] == "Falta 1: Cadastro no BNC"
+    assert em(5)["linha"] == "Faltam 2: Certidão de falência; Balanço registrado" and not em(5)["esperando"]   # o dia passou e não chegou
+    assert em(4, papeis[:1], [(*FALENCIA, date(2027, 2, 1), True)])["secao"] == "prontas"
+    assert em(4, [dict(papeis[0], dia="2027-01-19")])["linha"].startswith("Falta 1")   # chegaria depois da disputa
