@@ -16,7 +16,7 @@ ESTADOS = {"funciona": "Funciona", "parte": "Em parte", "criar": "A criar"}
 # (área, [(chave, nome, estado, o que faz hoje, o que falta, página)])
 AREAS = [
     ("Ganhar", [
-        ("garimpo", "Garimpo", "funciona", "Lê as licitações novas de manhã, à tarde e à noite, nos dias úteis, e separa as que valem.", "", "#garimpo"),
+        ("garimpo", "Garimpo", "funciona", "Lê as licitações novas de manhã e à tarde nos dias úteis e toda noite. À noite, passa as que valem para Selecionadas.", "", "#garimpo"),
         ("edital", "Edital", "funciona", "Lê o edital das selecionadas e diz o que temos e o que falta.", "", "/etapas?e=apontar"),
         ("documentos", "Documentos", "parte", "Guarda as certidões e avisa quando vencem.",
          "Tirar sozinho as certidões que não pedem captcha nem senha.", "/documentos"),
