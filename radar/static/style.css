@@ -495,6 +495,10 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .sit{display:none}
 [data-ver=selecionadas] #lista .sit{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin-top:2px;font-size:14px;font-weight:400;line-height:1.35;color:var(--muted)}
 [data-ver=selecionadas] #lista .chega{-webkit-line-clamp:2}
+[data-ver=selecionadas] #lista .obra{font-weight:600;color:var(--muted)}[data-ver=selecionadas] #lista .obra[hidden]{display:none}
+#lista .obra.o-pronta,.f-triagem .o-pronta{color:var(--ok)}#lista .obra.o-lendo,#lista .obra.o-construindo,.f-triagem .o-lendo,.f-triagem .o-construindo{color:var(--acc-fg)}#lista .obra.o-falta,#lista .obra.o-parada,.f-triagem .o-falta,.f-triagem .o-parada{color:var(--warn)}
+.f-triagem .obra{font-weight:600}
+.obra-aviso{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--ok-bg);color:var(--ok)}.obra-aviso a{color:inherit}.obra-aviso button{flex:none}
 .f-triagem h4{margin:12px 0 0;font-size:14px;font-weight:600}
 .f-triagem{display:none}[data-em=selecionadas] .f-triagem{display:block}
 .f-pend{list-style:none;margin:6px 0 0;padding:0}
@@ -720,11 +724,13 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 .cal-ev.foi{background:var(--soft);color:var(--faint)}
 .cal-lado{display:flex;flex-direction:column;gap:16px}
 .cal-lista{list-style:none;margin:0;padding:0}
-.cal-lista li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.cal-lista li{display:grid;grid-template-columns:28px 44px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 .cal-lista li:first-child{border-top:0}
 .cal-d{text-align:center;line-height:1.15}.cal-d b{display:block;font-size:22px;font-variant-numeric:tabular-nums}.cal-d span{font-size:12px;color:var(--muted)}
 .cal-lista p{margin:2px 0 0}.cal-falta{font-weight:600;color:var(--muted)}.cal-falta.ja{color:var(--urg)}
 .cal-lista .row{margin-top:8px}
+.cal-ok{display:block;margin:0;padding:3px 0;cursor:pointer}.cal-ok input{width:22px;height:22px;margin:0;accent-color:var(--ok);cursor:pointer}.cal-ok input:disabled{cursor:default}
+.cal-lista .feito a b{color:var(--muted);text-decoration:line-through}
 .cal-dep{list-style:none;margin:0 0 8px;padding:0}.cal-dep li{padding:8px 0}.cal-dep b,.cal-dep span{display:block}
 @media(max-width:1000px){.cal{grid-template-columns:minmax(0,1fr)}.cal-lado{order:-1}}
 @media(max-width:640px){.cal td{height:52px;padding:3px}.cal-ev{height:8px;padding:0;border-radius:4px;overflow:hidden;text-indent:200%;white-space:nowrap;background:var(--accent)}.cal-ev.doc,.cal-ev.foi{background:var(--borda)}.cal-ev.cobra{background:var(--bad)}}

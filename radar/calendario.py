@@ -23,6 +23,11 @@ MIGRACOES = [
     """CREATE TABLE IF NOT EXISTS calendario_avisos (
          compra_id text NOT NULL REFERENCES compras(id) ON DELETE CASCADE, chave text NOT NULL, valor text,
          enviado timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (compra_id, chave))""",
+    # o check de cada item. Vale para o dia marcado: se o órgão muda a data ou a certidão é renovada, o item volta aberto.
+    # compra_id vazio = documento da empresa
+    """CREATE TABLE IF NOT EXISTS calendario_feitos (
+         compra_id text NOT NULL DEFAULT '', chave text NOT NULL, dia date NOT NULL,
+         feito_em timestamptz NOT NULL DEFAULT now(), PRIMARY KEY (compra_id, chave, dia))""",
 ]
 FIM_ENVIO = "Fim do envio de propostas"   # linha que o radar cria em prazos ao acompanhar; aqui a data vem da licitação
 CHAMADOS = {"ajustada": "Quando o órgão chamou?", "assinar": "Quando o órgão convocou?"}
@@ -79,7 +84,7 @@ def eventos(x, agora):
         if fase and not enviada:   # some quando você marca "Mandei a proposta"
             por("enviar", "Mandar a proposta (recomendado)", vencer.soma_uteis(fim.date(), -1),
                 "Recomendação nossa, não é prazo do edital: um dia útil antes do fim, para sobrar tempo se o portal falhar.")
-        por("proposta", "Fim do envio da proposta", fim, "Proposta já enviada." if enviada else "Prazo do edital.", feito=enviada)
+        por("proposta", "Fim do envio da proposta", fim, "Proposta já enviada." if enviada else "Prazo do edital. Marque quando a proposta tiver ido.", feito=enviada)
         disputa, h = vencer.norm(x["disputa"] or "").replace(" ", ""), d.get("lances")
         if x["modalidade_id"] == 8:
             ini, final = (_hora(h["inicio"]), _hora(h["fim"])) if h else (None, None)
@@ -133,6 +138,42 @@ def eventos(x, agora):
     return com, sem
 
 
+# ------------------------------------------------------------------ check de cada item
+def onde_marca(v, fase=None):
+    """Onde fica guardado o check deste item: cada coisa num lugar só, para o Calendário e as Etapas nunca discordarem.
+
+    'proposta' = o mesmo botão "Mandei a proposta" das Etapas; 'receber', 'manual' e 'marco' = registros que já existiam;
+    'feitos' = calendario_feitos; None = já resolvido por outro caminho (e-mail mandado, disputa em andamento), não se desmarca aqui."""
+    tipo = v["chave"].split(":")[0]
+    if tipo in ("enviar", "proposta"):
+        return "proposta" if not v["feito"] or fase == "proposta" else None
+    if tipo in ("receber", "manual"):
+        return tipo
+    if v.get("marco"):
+        return "marco"
+    return None if v["feito"] else "feitos"
+
+
+def aplicar(evs, feitos, fases=None):
+    """Põe em cada item o check guardado e diz onde ele se marca. feitos = {(compra_id ou '', chave, dia)}."""
+    for v in evs:
+        v["marca"] = onde_marca(v, (fases or {}).get(v["compra_id"]))
+        if v["marca"] == "feitos" and (v["compra_id"] or "", v["chave"], v["quando"].date()) in feitos:
+            v["feito"], v["cobra"] = True, False
+    return evs
+
+
+def _feitos(conn):
+    return set(conn.execute("SELECT compra_id, chave, dia FROM calendario_feitos").fetchall())
+
+
+def marcar(conn, v, feito):
+    """Grava o check dos itens que não têm outro lugar."""
+    k = (v["compra_id"] or "", v["chave"], v["quando"].date())
+    conn.execute("INSERT INTO calendario_feitos(compra_id, chave, dia) VALUES (%s,%s,%s) ON CONFLICT DO NOTHING" if feito
+                 else "DELETE FROM calendario_feitos WHERE compra_id=%s AND chave=%s AND dia=%s", k)
+
+
 # ------------------------------------------------------------------ banco
 def ler(conn, agora=None):
     """(com data, dependentes, licitações). Entram as acompanhadas e as Selecionadas ainda não decididas."""
@@ -163,15 +204,17 @@ def ler(conn, agora=None):
             ev.update(lic=x["titulo"], quem=x["quem"], decidida=bool(x["fase"]))
         com += a
         sem += b
+    aplicar(com, _feitos(conn), {x["id"]: x["fase"] for x in lista})
     com.sort(key=lambda v: (v["quando"], v["compra_id"]))
     return com, sem, lista
 
 
 def certidoes(conn, hoje):
     """Validade dos documentos da empresa, no mesmo formato dos prazos."""
-    return [dict(chave=f"doc:{i}", titulo=f"Vence: {curto(nome)}", texto="", quando=datetime.combine(v, time(0)), dia_todo=True, ate=None, feito=False,
+    docs = [dict(chave=f"doc:{i}", titulo=f"Vence: {curto(nome)}", texto="", quando=datetime.combine(v, time(0)), dia_todo=True, ate=None, feito=False,
                  passou=v < hoje, se_ganhar=False, cobra=v < hoje, compra_id=None, lic=None, quem="Documento da empresa", decidida=True)
             for i, nome, v in conn.execute("SELECT id, nome, validade FROM documentos WHERE validade IS NOT NULL ORDER BY validade").fetchall()]
+    return aplicar(docs, _feitos(conn))
 
 
 _CURTOS = [("FGTS", "FGTS"), ("trabalhista", "certidão trabalhista"), ("federa", "certidão federal"), ("estadua", "certidão estadual"),
@@ -275,7 +318,7 @@ def linhas_resumo(conn, agora=None):
                       ("Amanhã", [v for v in com if v["dia_todo"] and v["quando"].date() == hoje + timedelta(days=1)])):
         if evs:
             out += ["", f"<b>{nome}</b>"] + [escape(f"{'' if v['dia_todo'] else v['quando'].strftime('%H:%M') + ' '}{v['titulo']}, {v['quem']}") for v in evs]
-    docs = [(v, (v["quando"].date() - hoje).days) for v in certidoes(conn, hoje)]
+    docs = [(v, (v["quando"].date() - hoje).days) for v in certidoes(conn, hoje) if not v["feito"]]
     docs = [escape(f"{v['quando']:%d/%m} {v['titulo'].removeprefix('Vence: ')}") for v, n in docs if n in MARCAS_DOC]
     if docs:
         out += ["", "<b>Documentos vencendo</b>"] + docs

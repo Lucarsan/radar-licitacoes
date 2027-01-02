@@ -5,7 +5,7 @@ Quem lê o edital inteiro e grava a análise é a rotina do Claude, direto no ba
 disputa, publicação que o órgão mudou depois da análise). Papel com dia marcado para chegar ("dia") não conta como falta: aparece à
 parte, e a licitação em que só falte isso é "Quase pronta". "Descartar" é recomendação: quem descarta é o Lucas.
 """
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 from psycopg.types.json import Jsonb
 
@@ -20,12 +20,19 @@ MIGRACOES = [
          compra_id text PRIMARY KEY REFERENCES compras(id) ON DELETE CASCADE,
          descartar boolean NOT NULL DEFAULT false, resumo text NOT NULL DEFAULT '',
          pendencias jsonb NOT NULL DEFAULT '[]'::jsonb, conferido_em timestamptz NOT NULL DEFAULT now())""",
+    # em que pé está a leitura e a construção. O Claude grava lendo/construindo; "pronta" não se grava: sai das pendências de
+    # sistema todas feitas. visto_em = o Lucas já viu o aviso de pronta (volta a NULL quando começa outra construção)
+    """CREATE TABLE IF NOT EXISTS construcao (
+         compra_id text PRIMARY KEY REFERENCES compras(id) ON DELETE CASCADE,
+         estado text NOT NULL CHECK (estado IN ('lendo', 'construindo', 'parada', 'feita')), nota text NOT NULL DEFAULT '',
+         atualizado_em timestamptz NOT NULL DEFAULT now(), visto_em timestamptz)""",
 ]
+LEITURA_MAX = timedelta(hours=3)   # lendo há mais tempo que isso = a leitura caiu: volta para a fila
 SECOES = [("analisar", "Falta analisar"), ("prontas", "100% prontas pra participar"), ("pendencias", "Pendências"), ("descartar", "Descartar")]
 NOMES = dict(SECOES)
 TIPOS = {"papel": "Papel", "cadastro": "Cadastro", "sistema": "Sistema", "edital": "Edital", "dinheiro": "Dinheiro", "parceiro": "Parceiro"}
 DIAS = ("segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo")
-SEM_ANALISE = dict(secao="analisar", resumo="", abertas=[], esperando=[], chega="", feitas=[], linha="O Claude ainda vai ler o edital inteiro.")
+SEM_ANALISE = dict(secao="analisar", resumo="", abertas=[], esperando=[], chega="", feitas=[], linha="")
 
 
 def _no_cofre(docs, pedaco, ate):
@@ -70,7 +77,7 @@ def montar(linha, docs, encerramento, atualizado, hoje=None):
         if "REGULARIDADE" in norm(categoria) and val and dia and val.isoformat() < dia:
             abertas.append(dict(texto=f"Renovar {nome[:1].lower() + nome[1:]} (vence em {val:%d/%m})", tipo="Papel", marca=False, cofre=True))
     if atualizado and conferido and atualizado > conferido.astimezone(db.TZ).replace(tzinfo=None):
-        abertas.insert(0, dict(texto="Reler o edital, porque o órgão mexeu na publicação depois da análise", tipo="Edital", marca=False, cofre=False))
+        abertas.insert(0, dict(texto="Reler o edital, porque o órgão mexeu na publicação depois da análise", tipo="Edital", marca=False, cofre=False, reler=True))
     secao = "descartar" if descartar else "pendencias" if abertas or esperando else "prontas"
     if secao == "pendencias":
         frase = f"Falta{'m' if len(abertas) > 1 else ''} {len(abertas)}: " + "; ".join(map(_curto, abertas)) if abertas else "Quase pronta"
@@ -79,12 +86,52 @@ def montar(linha, docs, encerramento, atualizado, hoje=None):
     return dict(secao=secao, resumo=resumo, abertas=abertas, esperando=esperando, chega=_chega(esperando), feitas=feitas, linha=frase)
 
 
+def obra(t, reg, agora):
+    """(estado, frase) da leitura e da construção. t = montar(...); reg = (estado, nota, atualizado_em) ou None.
+
+    Estados: fila, lendo, construindo, parada, falta, pronta, edital (não dá para saber ainda) e nada."""
+    estado, nota, em = reg or (None, "", None)
+    nota = f": {nota}" if nota else ""
+    if estado == "lendo" and agora - em < LEITURA_MAX:
+        return "lendo", "Lendo os documentos, item por item"
+    if t["secao"] == "analisar":
+        return "fila", "Na fila: o Claude começa a ler em até 1 hora, das 7h às 23h"
+    if t["secao"] == "descartar":
+        return "nada", ""
+    if any(p.get("reler") for p in t["abertas"]):
+        return "fila", "Na fila para reler: o órgão mexeu na publicação"
+    abertas, feitas = ([p for p in t[k] if p["tipo"] == TIPOS["sistema"]] for k in ("abertas", "feitas"))
+    if abertas:
+        if estado == "construindo":
+            return "construindo", "Construindo" + nota
+        return ("parada", "Construção parada" + nota) if estado == "parada" else ("falta", "Construção ainda não começou")
+    if feitas:
+        return "pronta", "Construção pronta"
+    if any(p["tipo"] == TIPOS["edital"] for p in t["abertas"]):
+        return "edital", "Falta o edital completo para saber o que construir"
+    return "nada", "Nada a construir"
+
+
 def ler(conn, ids):
     """{id: montar(...)} de cada licitação pedida."""
     docs = conn.execute("SELECT nome, categoria, validade, arquivo IS NOT NULL FROM documentos").fetchall()
-    return {r[0]: montar(r[3:] if r[3] is not None else None, docs, r[1], r[2]) for r in conn.execute("""
-        SELECT c.id, c.encerramento, c.atualizado_pncp, t.descartar, t.resumo, t.pendencias, t.conferido_em
-        FROM compras c LEFT JOIN triagem t ON t.compra_id = c.id WHERE c.id = ANY(%s)""", (list(ids),)).fetchall()}
+    agora, out = datetime.now(timezone.utc), {}
+    for r in conn.execute("""
+            SELECT c.id, c.encerramento, c.atualizado_pncp, t.descartar, t.resumo, t.pendencias, t.conferido_em,
+                   o.estado, o.nota, o.atualizado_em, o.visto_em
+            FROM compras c LEFT JOIN triagem t ON t.compra_id = c.id LEFT JOIN construcao o ON o.compra_id = c.id
+            WHERE c.id = ANY(%s)""", (list(ids),)).fetchall():
+        t = montar(r[3:7] if r[3] is not None else None, docs, r[1], r[2])
+        t["obra"], t["obra_txt"] = obra(t, r[7:10] if r[7] else None, agora)
+        t["avisar"] = t["obra"] == "pronta" and not r[10]
+        out[r[0]] = t
+    return out
+
+
+def vista(conn, cid):
+    """O Lucas viu o aviso de construção pronta."""
+    conn.execute("""INSERT INTO construcao(compra_id, estado, visto_em) VALUES (%s, 'feita', now())
+                    ON CONFLICT (compra_id) DO UPDATE SET visto_em = now()""", (cid,))
 
 
 def marcar(conn, cid, texto, feita):
