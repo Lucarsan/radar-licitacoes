@@ -1,6 +1,6 @@
 """Módulos do sistema de governo: em que estado cada um está e quais licitações de sistemas abertas dá para disputar.
 
-- O catálogo (44 módulos + "Requisitos gerais") e os requisitos que se repetem nos TRs vêm de
+- O catálogo (45 módulos + "Requisitos gerais") e os requisitos que se repetem nos TRs vêm de
   db/modulos_2026.json.gz, tirado de 959 termos de referência de sistemas do Ceará em 2026
   (analises/requisitos_por_modulo_2026.xlsx). Entra no banco uma vez; depois estado e requisitos marcados
   ficam no banco.
@@ -33,6 +33,8 @@ REGRAS = {
     # "Gestão de pessoas para o controle de frequência" é ponto, não folha (Várzea Alegre).
     "Folha de pagamento / RH": r"FOLHA DE PAGAMENTO|FOLHA WEB|\bFOLHA\b|RECURSOS HUMANOS|GESTAO DE PESSOAS(?! PARA O CONTROLE DE:? FREQUENCIA)",
     "Patrimônio": r"PATRIMONI",
+    # Custo de cada unidade do órgão. "Planilha de custos" e "centro de custo" são de qualquer compra; não contam.
+    "Apuração de custos": r"(APURACAO|APROPRIACAO|MENSURACAO|CONTABILIDADE|GESTAO) DE CUSTOS|MODELO (CONCEITUAL )?DE CUSTOS|CUSTOS DO SETOR PUBLICO|CUSTOS DAS UNIDADES ADMINISTRATIVAS",
     "Almoxarifado / estoque": r"ALMOXARIF|ESTOQUE",
     "Frota / combustível": r"FROTA|VEICULOS SIM|CONTROLE DE VEICULOS",
     "Licitações e compras": r"\bLICITAC(AO|OES)\b(?! E CONTRATOS ADMINISTRATIVOS)|COMPRAS E CONTROLE",
@@ -206,6 +208,7 @@ def carregar(conn):
         atual = conn.execute("SELECT valor FROM config WHERE chave='catalogo_versao'").fetchone()
         if atual and atual[0] == versao:
             return 0
+        _modulos_novos(conn, dados)
         n = _sincronizar_requisitos(conn, dados)
         db.set_cfg(conn, "catalogo_versao", versao)
         return n
@@ -221,6 +224,18 @@ def carregar(conn):
                         [(ids[r[0]], r[1], r[2], r[3], r[4], r[5], r[6]) for r in dados["requisitos"] if r[0] in ids])
     db.set_cfg(conn, "catalogo_versao", versao)
     return len(ids)
+
+
+def _modulos_novos(conn, dados):
+    """Módulo que entrou no arquivo depois da primeira carga; a ordem da página segue a do arquivo."""
+    tem = {r[0] for r in conn.execute("SELECT nome FROM sis_modulos").fetchall()}
+    for i, m in enumerate(dados["modulos"]):
+        if m["modulo"] in tem:
+            conn.execute("UPDATE sis_modulos SET ordem=%s WHERE nome=%s", (i, m["modulo"]))
+        else:
+            conn.execute("""INSERT INTO sis_modulos(categoria, nome, ordem, dispensas, meses, mediana, trs, hoje, exemplo)
+                            VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                         (m["categoria"], m["modulo"], i, m["dispensas"], m["meses"], m["mediana"], m["trs"], m["hoje"], m["exemplo"]))
 
 
 def _sincronizar_requisitos(conn, dados):

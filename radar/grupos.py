@@ -62,7 +62,7 @@ _GRUPOS = [(g, re.compile(r), mods) for g, r, mods in [
      {"Patrimônio", "Almoxarifado / estoque", "Frota / combustível"}),
     ("Obras e meio ambiente", r"GESTAO URBANA|DEMANDAS URBANAS|LICENCIAMENTO AMBIENTAL", {"Licenciamento ambiental / obras"}),
     ("Nuvem, backup e segurança", r"(?!)", {"Hospedagem / nuvem / backup (como serviço à parte)", "Acesso remoto / segurança da informação"}),
-    (ERP, r"CONTABILIDADE PUBLICA", {"Contabilidade pública (SIM/TCE, MSC, SICONFI)", "Controle interno / auditoria"}),
+    (ERP, r"CONTABILIDADE PUBLICA", {"Contabilidade pública (SIM/TCE, MSC, SICONFI)", "Controle interno / auditoria", "Apuração de custos"}),
 ]]
 NOMES = [*dict.fromkeys([ERP] + [g for g, _, _ in _GRUPOS]), OUTROS]
 
