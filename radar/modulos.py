@@ -112,6 +112,8 @@ REGRAS = {
     "Gestão escolar / educacional": r"GESTAO (INTEGRADA )?(ESCOLAR|EDUCACIONAL|ACADEMICA|PEDAGOGICA|DA (REDE|EDUCACAO|SECRETARIA DE EDUCACAO)|DE ACOES PEDAGOGICAS)"
                                     r"|ADMINISTRACAO ESCOLAR|(CONTROLE|SISTEMA|SOFTWARE) (ACADEMICO|ESCOLAR)|DIARIO (DIGITAL|ELETRONICO|ONLINE)\b|DIARIOS? (DE CLASSE|ESCOLAR)"
                                     r"|(PRE-?|REDE DE |GESTAO DE |CONTROLE DE )MATRICULAS?\b|MATRICULAS? (ESCOLAR|DIGITA|ON-?LINE|DE ALUNO|DOS ALUNO)|(MERENDA|ALIMENTACAO) ESCOLAR|(GESTAO|GERENCIAMENTO) D[EO] TRANSPORTE ESCOLAR|SOFTWARE EDUCACIONAL INTEGRADO",
+    # Crédito por aluno para comprar em loja credenciada. Comprar o uniforme ou o material em si não é sistema.
+    "Auxílio escolar (material e uniforme)": r"(AUXILIO|CARTAO|VOUCHER|VALE|CREDITOS?|BENEFICIO)S?\b[^.;|]{0,60}?\b(UNIFORMES?|MATERIA(L|IS)) ?(ESCOLAR(ES)?)?\b(?=[^|]*ESCOLAR|[^|]*ALUNO)",
     # "Assistência social" sozinho é nome de secretaria (que também compra GED, ponto, IA, Adobe...): só o que é
     # sistema do CadÚnico / SUAS.
     "Gestão da assistência social / CadÚnico": r"CADASTRO UNICO|CADUNICO|SISTEMAS INFORMATIZADOS DO \(?MINISTERIO DO DESENVOLVIMENTO"

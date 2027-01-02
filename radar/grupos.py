@@ -35,7 +35,7 @@ _GRUPOS = [(g, re.compile(r), mods) for g, r, mods in [
      {"Ponto eletrônico / frequência"}),
     ("Educação", r"GESTAO ?(ESCOLAR|EDUCACIONAL|ACADEMICA)|ADMINISTRACAO ACADEMICA|(TECNOLOGIA|PLATAFORMA) EDUCACIONAL|ESTUDANTES|MATERIAIS ESCOLARES"
      r"|OBJETOS DE APRENDIZAGEM|AREA DA EDUCACAO|SECRETARIA MUNICIPAL DE EDUCACAO",
-     {"Gestão escolar / educacional"}),
+     {"Gestão escolar / educacional", "Auxílio escolar (material e uniforme)"}),
     ("Água e esgoto", r"\bAGUA\b.{0,20}ESGOTO|FATURAS? DE AGUA|GESTAO COMERCIAL DE", {"Gestão comercial de água (faturamento, leitura)"}),
     ("Previdência dos servidores", r"GESTAO PREVIDENCIARIA|(SISTEMA|CENSO)[^.;]{0,40}PREVIDENCIARI", {"RPPS / previdência"}),
     ("Folha e consignado", r"CONSIGNA(DO|VE|VEL|VEIS|CAO)\b|FOLHA DE PAGAMENTO|E-?SOCIAL", {"Folha de pagamento / RH"}),
