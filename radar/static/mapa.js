@@ -9,7 +9,7 @@
   var celular = matchMedia("(max-width:900px)");
   var L = Array.prototype.map.call(document.querySelectorAll("#lista .car"), function (el) {
     var d = el.dataset;
-    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, impede: d.impede, presencial: d.presencial, titulo: el.querySelector(".nome").textContent, grupo: d.grupo, nova: !!d.nova, nomeTipo: el.querySelector(".dd2").textContent, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
+    return { el: el, lin: el.parentNode, lugar: d.lugar, motivo: d.motivo, impede: d.impede, presencial: d.presencial, titulo: el.querySelector(".nome").textContent, grupo: d.grupo, secao: d.secao, nova: !!d.nova, nomeTipo: el.querySelector(".dd2").textContent, id: d.id, tipo: d.tipo, modo: d.modo, lcc: d.lcc, km: d.km === "" ? null : +d.km, valor: +d.valor, mes: +d.mes, seg: +d.seg,
       ibge: d.ibge, quem: d.quem, falta: d.falta, busca: d.busca,
       x: d.lon === "" ? null : (+d.lon + 41.45) * 199.24, y: d.lat === "" ? null : (-2.75 - d.lat) * 200 };
   });
@@ -62,10 +62,21 @@
      aparelho. Na busca por texto todos abrem, para o resultado aparecer. */
   var OUTROS = "Outros sistemas", abertos = {}, fechadosNaBusca = {}, buscaDe = "", junto = false, juntar = document.getElementById("juntar");
   try { junto = localStorage.getItem("radar-junto") === "sim"; (JSON.parse(localStorage.getItem("radar-grupos")) || []).forEach(function (g) { abertos[g] = true; }); } catch (e) {}
-  function agrupado() { return ver === "radar" && !junto; }
-  function aberto(g) { return campo("q").trim() ? !fechadosNaBusca[g] : !!abertos[g]; }
+  function agrupado() { return ver === "selecionadas" || !junto; }
+  /* Selecionadas: as seções da análise (radar/triagem.py), sempre nesta ordem e abertas; a que você fechar fica guardada. */
+  var SECOES = JSON.parse(lista.dataset.secoes), nomeDaSecao = {}, secoesFechadas = {};
+  SECOES.forEach(function (s) { nomeDaSecao[s[0]] = s[1]; });
+  try { (JSON.parse(localStorage.getItem("radar-secoes-fechadas")) || []).forEach(function (g) { secoesFechadas[g] = true; }); } catch (e) {}
+  function ehSecao(g) { return SECOES.some(function (s) { return s[1] === g; }); }
+  function grupoDe(o) { return o.lugar === "selecionadas" ? nomeDaSecao[o.secao] : o.grupo; }
+  function aberto(g) { return campo("q").trim() ? !fechadosNaBusca[g] : ehSecao(g) ? !secoesFechadas[g] : !!abertos[g]; }
   function abrir(g, sim) {
     if (campo("q").trim()) { fechadosNaBusca[g] = !sim; return; }
+    if (ehSecao(g)) {
+      if (sim) delete secoesFechadas[g]; else secoesFechadas[g] = true;
+      try { localStorage.setItem("radar-secoes-fechadas", JSON.stringify(Object.keys(secoesFechadas))); } catch (e) {}
+      return;
+    }
     if (sim) abertos[g] = true; else delete abertos[g];
     try { localStorage.setItem("radar-grupos", JSON.stringify(Object.keys(abertos))); } catch (e) {}
   }
@@ -84,14 +95,16 @@
     return { nome: nome, itens: itens, valor: soma("valor"), mes: soma("mes"), km: kms.length ? Math.min.apply(null, kms) : null,
       novas: itens.filter(function (o) { return o.nova; }).length, remotas: itens.filter(function (o) { return o.presencial === "nao"; }).length,
       talvez: itens.filter(function (o) { return o.presencial === "depende"; }).length, comMes: itens.filter(function (o) { return o.mes; }).length,
-      antes: itens.reduce(function (a, o) { return o.seg < a.seg ? o : a; }) };
+      antes: itens.length ? itens.reduce(function (a, o) { return o.seg < a.seg ? o : a; }) : null };
   }
   /* A ordem da coluna vale dentro do grupo e também entre os grupos, pelo número que o título do grupo mostra. */
   var DO_GRUPO = { prazo: function (g) { return g.antes.seg; }, presencial: function (g) { return -g.remotas * 1000 - g.talvez; }, valor: function (g) { return g.valor || null; },
     mensal: function (g) { return g.mes || null; }, perto: function (g) { return g.km; }, titulo: function (g) { return g.nome; } };
   function emGrupos(ordem) {
     var por = {}, gs = [], v = DO_GRUPO[coluna(ordem)], lado = descendo(ordem) ? -1 : 1;
-    visiveis.forEach(function (o) { if (!por[o.grupo]) { por[o.grupo] = []; gs.push(o.grupo); } por[o.grupo].push(o); });
+    visiveis.forEach(function (o) { var k = grupoDe(o); if (!por[k]) { por[k] = []; gs.push(k); } por[k].push(o); });
+    if (ver === "selecionadas")   // as três seções aparecem mesmo vazias; "Falta analisar", só quando há alguma
+      return SECOES.filter(function (s) { return por[s[1]] || s[0] !== "analisar"; }).map(function (s) { return resumir(s[1], por[s[1]] || []); });
     gs = gs.map(function (n) { return resumir(n, por[n]); });
     gs.sort(function (a, b) {
       if ((a.nome === OUTROS) !== (b.nome === OUTROS)) return a.nome === OUTROS ? 1 : -1;
@@ -116,7 +129,8 @@
     pedaco(n, "gn", g.nome);
     n.appendChild(document.createTextNode(" "));
     pedaco(n, "gq", g.itens.length);
-    if (g.novas) { n.appendChild(document.createTextNode(" ")); pedaco(n, "nova", plural(g.novas, "nova", "novas")).title = "Chegaram ao radar hoje ou ontem"; }
+    if (!g.itens.length) { b.disabled = true; pedaco(b, "g6", "nenhuma"); return b; }
+    if (g.novas && ver === "radar") { n.appendChild(document.createTextNode(" ")); pedaco(n, "nova", plural(g.novas, "nova", "novas")).title = "Chegaram ao radar hoje ou ontem"; }
     pedaco(b, "g2", g.km === null ? "" : !g.km ? "tem na sua cidade" : g.itens.length > 1 ? "a partir de " + g.km + " km" : g.km + " km");
     pedaco(b, "g3", TIPO_NOMES.map(function (t) {
       var q = g.itens.filter(function (o) { return o.tipo === t[0]; }).length;
@@ -133,7 +147,7 @@
     lista.querySelectorAll(".grp").forEach(function (b) { b.remove(); });
     juntar.hidden = ver !== "radar" || !visiveis.length;
     juntar.textContent = junto ? "Agrupar por categoria" : "Ver todas juntas";
-    if (!agrupado()) { visiveis.forEach(function (o) { o.lin.hidden = false; lista.appendChild(o.lin); }); return; }
+    if (!agrupado() || !visiveis.length) { visiveis.forEach(function (o) { o.lin.hidden = false; lista.appendChild(o.lin); }); return; }
     var gs = emGrupos(campo("ordem"));
     visiveis = [].concat.apply([], gs.map(function (g) { return g.itens; }));
     gs.forEach(function (g) {
@@ -142,7 +156,7 @@
       if (g.nome === foco) t.focus({ preventScroll: true });
     });
   }
-  function vizinhas(o) { return agrupado() ? visiveis.filter(function (x) { return x.grupo === o.grupo; }) : visiveis; }
+  function vizinhas(o) { return agrupado() ? visiveis.filter(function (x) { return grupoDe(x) === grupoDe(o); }) : visiveis; }
 
   function filtrar() {
     if (campo("q") !== buscaDe) { buscaDe = campo("q"); fechadosNaBusca = {}; }
@@ -219,10 +233,13 @@
     palco.dataset.ver = ver;
     document.getElementById("rodape-lista").hidden = ver === "radar";
   }
+  function primeiraAVista() {   // a que a ficha abre sozinha; nos grupos por categoria, nenhuma
+    return ver === "radar" && !junto ? null : visiveis.find(function (o) { return !agrupado() || aberto(grupoDe(o)); });
+  }
   function abrirPainel(qual) {
     ver = qual;
     filtrar();
-    if (!sel && visiveis[0] && !celular.matches && !agrupado()) escolher(visiveis[0]);
+    if (!sel && !celular.matches && primeiraAVista()) escolher(primeiraAVista());
     painel.scrollTop = 0;
   }
 
@@ -356,7 +373,7 @@
     ficha.hidden = !o;
     document.body.classList.toggle("com-ficha", !!o);
     if (o) {
-      if (deOnde !== "lista" && agrupado() && o.lugar === "radar" && !aberto(o.grupo)) { abrir(o.grupo, true); pintarLista(); }
+      if (deOnde !== "lista" && agrupado() && o.lugar === ver && !aberto(grupoDe(o))) { abrir(grupoDe(o), true); pintarLista(); }
       if (deOnde !== "lista" && o.lugar === "descartadas" && !aberto(FORA)) { abrir(FORA, true); pintarFora(); }
       ficha.dataset.em = o.lugar;
       var espera = setTimeout(function () { corpo.innerHTML = '<p class="muted">Abrindo…</p>'; }, 150);
@@ -604,6 +621,24 @@
     if (!b || !sel) return;
     if (b.dataset.lugar === "descartadas") perguntar(sel, b); else levar(sel, b.dataset.lugar);
   });
+  corpo.addEventListener("change", function (ev) {   // pendência resolvida: a licitação muda de seção na hora
+    var c = ev.target.closest(".f-pend input"), o = sel;
+    if (!c || !o) return;
+    c.disabled = true;
+    fetch("/compra/" + o.id + "/pendencia", { method: "POST", credentials: "same-origin", body: new URLSearchParams({ texto: c.value, feita: c.checked ? "sim" : "" }) }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (d) {
+      var mudou = o.secao !== d.secao, s = o.lin.querySelector(".sit");
+      o.secao = d.secao; s.textContent = s.title = d.linha;
+      delete guardadas[o.id];
+      if (o.lugar === "selecionadas" && mudou) { avisar("Foi para " + nomeDaSecao[d.secao] + "."); filtrar(); }
+      if (sel === o) return buscarFicha(o.id).then(function (html) { if (sel === o) { corpo.innerHTML = html; naFicha(); } });
+    }).catch(function () {
+      c.checked = !c.checked; c.disabled = false;
+      avisar("Não deu para salvar. Tente de novo.");
+    });
+  });
   // Oportunidades e Selecionadas são a mesma tela: troca sem recarregar
   document.querySelector(".linha").addEventListener("click", function (ev) {
     var a = ev.target.closest("[data-ver]");
@@ -692,7 +727,7 @@
   palco.dataset.vista = v;
   var pedida = palco.dataset.sel;
   filtrar();
-  var primeira = pedida ? visiveis.concat(descartadas).find(function (o) { return o.id === pedida; }) : celular.matches || agrupado() ? null : visiveis[0];
+  var primeira = pedida ? visiveis.concat(descartadas).find(function (o) { return o.id === pedida; }) : celular.matches ? null : primeiraAVista();
   if (primeira) escolher(primeira);
   enquadrar(); desenhar();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { altura(); agrupar(); enquadrar(); desenhar(); });

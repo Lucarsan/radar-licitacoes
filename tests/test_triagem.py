@@ -1,0 +1,43 @@
+"""Seções de Selecionadas (radar/triagem.py)."""
+from datetime import date, datetime, timezone
+
+from radar import triagem as T
+
+FIM = datetime(2027, 1, 18, 8, 30)
+LIDA = datetime(2027, 1, 2, 12, tzinfo=timezone.utc)
+FALENCIA = ("Certidão negativa de falência e recuperação judicial", "Econômico-financeira")
+
+
+def ver(pend=(), docs=(), descartar=False, atualizado=None):
+    return T.montar((descartar, "", list(pend), LIDA), list(docs), FIM, atualizado)
+
+
+def test_so_e_pronta_sem_nenhuma_pendencia():
+    assert ver()["secao"] == "prontas"
+    p = dict(texto="Cadastro no BNC", tipo="cadastro")
+    assert ver([p])["secao"] == "pendencias" and ver([p])["linha"] == "Falta 1: Cadastro no BNC"
+    assert ver([dict(p, feita=True)])["secao"] == "prontas"
+
+
+def test_papel_fecha_quando_entra_no_cofre_valido_ate_a_disputa():
+    p = [dict(texto="Certidão de falência", tipo="papel", doc="falência")]
+    assert ver(p, [(*FALENCIA, None, False)])["secao"] == "pendencias"
+    assert ver(p, [(*FALENCIA, date(2027, 1, 17), True)])["secao"] == "pendencias"
+    assert ver(p, [(*FALENCIA, date(2027, 2, 17), True)])["secao"] == "prontas"
+    assert ver([dict(p[0], ate="2027-02-28")], [(*FALENCIA, date(2027, 2, 17), True)])["secao"] == "pendencias"
+
+
+def test_certidao_que_vence_antes_vira_pendencia_sozinha():
+    fgts = lambda v: ("Certificado de regularidade do FGTS (CRF)", "Regularidade fiscal e trabalhista", v, True)  # noqa: E731
+    assert ver(docs=[fgts(date(2027, 1, 19))])["secao"] == "prontas"
+    assert ver(docs=[fgts(date(2027, 1, 17))])["abertas"][0]["texto"].endswith("(vence em 17/01)")
+
+
+def test_edital_mexido_depois_da_analise_deixa_de_ser_pronta():
+    assert ver(atualizado=datetime(2027, 1, 2, 8))["secao"] == "prontas"   # 12h UTC = 9h em Fortaleza
+    assert ver(atualizado=datetime(2027, 1, 2, 10))["secao"] == "pendencias"
+
+
+def test_descartar_e_sem_analise():
+    assert ver([dict(texto="x", tipo="papel")], descartar=True)["secao"] == "descartar"
+    assert T.montar(None, [], FIM, None)["secao"] == "analisar"

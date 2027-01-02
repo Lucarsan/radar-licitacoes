@@ -15,7 +15,7 @@ from fastapi.security import HTTPBasic, HTTPBasicCredentials
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, equipe, exigencias, ganhas, grupos as assuntos, habilitacao, julgamento, match, mensal, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, valor_edital, vencer, respostas
+from . import calendario, db, documentos, duplicadas, estados, etapas, portais, encerradas, equipe, exigencias, ganhas, grupos as assuntos, habilitacao, julgamento, match, mensal, modulos, oportunidade, papelada, plano, pncp, portal_ce, proposta, rotulos, servicos, tabelas, triagem, valor_edital, vencer, respostas
 from .fmt import brl, dt, falta, num, pct
 from .normaliza import cabeca, norm
 
@@ -442,7 +442,9 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     onde = _no_mapa(conn, lista)
     lidas = {r[0]: r[1:] for r in conn.execute("""SELECT compra_id, dados->'presenca', dados->'lida' = 'true'::jsonb, dados->'poc', dados->'equipe' FROM exigencias_lidas
                                                   WHERE compra_id = ANY(%s)""", ([o["id"] for o in lista],)).fetchall()}
+    analise = triagem.ler(conn, [o["id"] for o in lista])
     for o in lista:
+        o["triagem"] = analise[o["id"]]
         presenca, lida, poc, equipe = lidas.get(o["id"], (None, False, None, None))
         o["entrada"] = exigencias.para_entrar(presenca, lida, o["modalidade"], o["objeto"], poc, equipe, o["km"])
         o["impede"] = ". ".join(x["frase"] for x in o["entrada"]["impede"])
@@ -458,7 +460,7 @@ def oportunidades(req: Request, q: str = "", raio: str = "", tipo: str = "", ord
     ultima, abertas = _ultima_busca(conn, agora)
     return render(req, "servicos.html", lista=lista, q=q, raio=raio or str(int(cfg.get("raio_km") or 0)), tipo=tipo,
                   ordem=ordem, ordens=ORDENS_SERV, tipos=TIPOS, modo=modo, acessos=ACESSOS, lcc=lcc, resumo_lcc=_resumo_lcc([o for o in lista if o["lugar"] == "radar"]),
-                  sel=c, motivos=_motivos(conn), agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"), **_estados_tela(conn, cfg))
+                  sel=c, secoes=triagem.SECOES, motivos=_motivos(conn), agora=agora, ultima=ultima, abertas=abertas, tarefa=TAREFA, sync=req.query_params.get("sync"), **_estados_tela(conn, cfg))
 
 
 def _estados_tela(conn, cfg):
@@ -500,7 +502,7 @@ def ficha(req: Request, c: str, u=Depends(usuario), conn=Depends(conexao)):
     arqs = conn.execute("SELECT seq, titulo, tipo, url FROM compra_arquivos WHERE compra_id=%s ORDER BY seq", (c,)).fetchall()
     ac = conn.execute("SELECT fase FROM acompanhamento WHERE compra_id=%s", (c,)).fetchone()
     return render(req, "_ficha.html", c=o, itens=itens, arqs=arqs, fase=FASE_NOME.get(ac[0], ac[0]) if ac else None,
-                  agora=db.agora(), como=acesso(o["disputa"])[1], ex=exigencias.resumo(conn, [c]).get(c), cadastro=portais.cadastro(conn, rotulos.portal(o["plataforma"], o["link"])))
+                  agora=db.agora(), como=acesso(o["disputa"])[1], ex=exigencias.resumo(conn, [c]).get(c), tr=triagem.ler(conn, [c])[c], secoes=triagem.NOMES, cadastro=portais.cadastro(conn, rotulos.portal(o["plataforma"], o["link"])))
 
 
 @app.get("/servicos")
@@ -1386,6 +1388,16 @@ def mudar_lugar(cid: str, lugar: str = Form(...), motivo: str = Form(""), u=Depe
     if lugar == "selecionadas":
         _ler_edital_agora(conn, cid)
     return Response(status_code=204)
+
+
+@app.post("/compra/{cid:path}/pendencia")
+def marcar_pendencia(cid: str, texto: str = Form(...), feita: str = Form(""), u=Depends(usuario), conn=Depends(conexao)):
+    """Caixinha de cada pendência no quadro da direita. Devolve a seção em que a licitação ficou."""
+    if not triagem.marcar(conn, cid, texto, feita == "sim"):
+        raise HTTPException(404, "Pendência não encontrada")
+    conn.commit()
+    t = triagem.ler(conn, [cid])[cid]
+    return dict(secao=t["secao"], linha=t["linha"])
 
 
 @app.post("/compra/{cid:path}/nota")

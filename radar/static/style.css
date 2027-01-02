@@ -490,6 +490,19 @@ button.tirar{flex:none;width:40px;height:40px;margin-right:2px;border-radius:50%
 #abre-fora[aria-expanded=true]::before{transform:rotate(45deg)}
 #abre-fora b{color:var(--acc-fg);font-size:14px;font-weight:600}
 #fora h2 i{font-style:normal;font-weight:500;color:var(--muted);margin-left:3px}
+.grp:disabled{opacity:1;cursor:default}.grp:disabled:hover{background:var(--soft)}.grp:disabled::before{display:none}.grp:disabled .g6{grid-column:-2;color:var(--muted);font-weight:500}
+/* o que falta em cada uma, embaixo do nome: só em Selecionadas */
+.sit{display:none}
+[data-ver=selecionadas] #lista .sit{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin-top:2px;font-size:14px;font-weight:400;line-height:1.35;color:var(--muted)}
+.f-triagem{display:none}[data-em=selecionadas] .f-triagem{display:block}
+.f-pend{list-style:none;margin:6px 0 0;padding:0}
+.f-pend li{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:5px 0;font-size:14px;line-height:1.4}
+.f-pend label,.f-pend .auto{display:flex;flex-direction:row;align-items:flex-start;gap:10px;color:var(--fg);font-size:inherit}.f-pend label{cursor:pointer}
+.f-pend input,.f-pend i{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:var(--ok)}
+.f-pend i{display:grid;place-items:center;border:1px dashed #94a3b8;border-radius:4px;font-style:normal;font-size:12px;font-weight:700}
+.f-pend small{flex:none;color:var(--muted);font-size:13px}
+.f-pend .feita{color:var(--muted)}.f-pend .feita label,.f-pend .feita a,.f-pend .feita span{color:var(--muted);text-decoration:line-through}
+.f-pend .feita i{border:0;background:var(--ok);color:#fff}
 .motivos{display:flex;flex-direction:column;gap:12px;padding:18px}
 .motivos p{margin:-6px 0 0;font-size:14px}
 .motivos.solta{position:fixed;z-index:70;width:360px;max-width:calc(100vw - 24px);background:#fff;border-radius:26px;box-shadow:0 10px 32px rgba(18,32,43,.34)}
